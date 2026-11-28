@@ -17,19 +17,19 @@ permalink: /news/arthritis/
 
 ---
 
-### [Hotter than hot: Deep-sea vent worms hold key to studying fragile human proteins](https://www.straitstimes.com/singapore/health/hotter-than-hot-deep-sea-vent-worms-hold-key-to-studying-fragile-human-molecules)
-
-2026-11-28
-
-Source: [Straits Times](https://www.straitstimes.com/singapore/health/hotter-than-hot-deep-sea-vent-worms-hold-key-to-studying-fragile-human-molecules)
-
----
-
 ### [Active ageing programme, grocery distribution at Hindu temple draw seniors from minority groups](https://www.straitstimes.com/singapore/health/tailored-active-ageing-programme-grocery-distribution-at-hindu-temple-draw-minority-seniors)
 
 2026-11-28
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/tailored-active-ageing-programme-grocery-distribution-at-hindu-temple-draw-minority-seniors)
+
+---
+
+### [Age is just a number: Seniors take on ‘Hyrox’-style race](https://www.straitstimes.com/singapore/health/age-is-just-a-number-seniors-take-on-hyrox-style-race)
+
+2026-11-28
+
+Source: [Straits Times](https://www.straitstimes.com/singapore/health/age-is-just-a-number-seniors-take-on-hyrox-style-race)
 
 ---
 
