@@ -13,15 +13,7 @@ permalink: /news/arthritis/
 
 ---
 
-**3 articles** related to arthritis.
-
----
-
-### [Active ageing programme, grocery distribution at Hindu temple draw seniors from minority groups](https://www.straitstimes.com/singapore/health/tailored-active-ageing-programme-grocery-distribution-at-hindu-temple-draw-minority-seniors)
-
-2026-11-29
-
-Source: [Straits Times](https://www.straitstimes.com/singapore/health/tailored-active-ageing-programme-grocery-distribution-at-hindu-temple-draw-minority-seniors)
+**2 articles** related to arthritis.
 
 ---
 
