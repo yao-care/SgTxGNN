@@ -25,7 +25,7 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/tailored-a
 
 ---
 
-### [Age is just a number: Seniors take on ‘Hyrox’-style race](https://www.straitstimes.com/singapore/health/age-is-just-a-number-seniors-take-on-hyrox-style-race)
+### [Age is just a number: Seniors take on Hyrox-style race](https://www.straitstimes.com/singapore/health/age-is-just-a-number-seniors-take-on-hyrox-style-race)
 
 2026-11-29
 
