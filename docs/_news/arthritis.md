@@ -13,7 +13,7 @@ permalink: /news/arthritis/
 
 ---
 
-**2 articles** related to arthritis.
+**3 articles** related to arthritis.
 
 ---
 
@@ -22,6 +22,14 @@ permalink: /news/arthritis/
 2026-11-30
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/age-is-just-a-number-seniors-take-on-hyrox-style-race)
+
+---
+
+### [Briton owes CGH $60,000 after heart attack during 2023 Singapore transit; repayment deal struck](https://www.straitstimes.com/singapore/health/briton-owes-cgh-60000-after-heart-attack-during-2023-singapore-transit-repayment-deal-struck)
+
+2026-11-30
+
+Source: [Straits Times](https://www.straitstimes.com/singapore/health/briton-owes-cgh-60000-after-heart-attack-during-2023-singapore-transit-repayment-deal-struck)
 
 ---
 
