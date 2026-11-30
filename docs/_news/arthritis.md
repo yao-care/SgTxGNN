@@ -19,7 +19,7 @@ permalink: /news/arthritis/
 
 ### [Age is just a number: Seniors take on Hyrox-style race](https://www.straitstimes.com/singapore/health/age-is-just-a-number-seniors-take-on-hyrox-style-race)
 
-2026-11-29
+2026-11-30
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/age-is-just-a-number-seniors-take-on-hyrox-style-race)
 
@@ -27,7 +27,7 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/age-is-jus
 
 ### [Can creatine supplements make your brain stronger? Experts weigh the evidence](https://www.channelnewsasia.com/wellness/creatine-supplements-brain-benefits-6543726)
 
-2026-11-29
+2026-11-30
 
 Source: [CNA](https://www.channelnewsasia.com/wellness/creatine-supplements-brain-benefits-6543726)
 
