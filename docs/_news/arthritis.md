@@ -19,7 +19,7 @@ permalink: /news/arthritis/
 
 ### [Age is just a number: Seniors take on Hyrox-style race](https://www.straitstimes.com/singapore/health/age-is-just-a-number-seniors-take-on-hyrox-style-race)
 
-2026-11-30
+2026-12-01
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/age-is-just-a-number-seniors-take-on-hyrox-style-race)
 
@@ -27,7 +27,7 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/age-is-jus
 
 ### [Briton owes CGH $60,000 after heart attack during 2023 Singapore transit; repayment deal struck](https://www.straitstimes.com/singapore/health/briton-owes-cgh-60000-after-heart-attack-during-2023-singapore-transit-repayment-deal-struck)
 
-2026-11-30
+2026-12-01
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/briton-owes-cgh-60000-after-heart-attack-during-2023-singapore-transit-repayment-deal-struck)
 
@@ -35,7 +35,7 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/briton-owe
 
 ### [Can creatine supplements make your brain stronger? Experts weigh the evidence](https://www.channelnewsasia.com/wellness/creatine-supplements-brain-benefits-6543726)
 
-2026-11-30
+2026-12-01
 
 Source: [CNA](https://www.channelnewsasia.com/wellness/creatine-supplements-brain-benefits-6543726)
 

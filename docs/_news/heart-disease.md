@@ -19,7 +19,7 @@ permalink: /news/heart-disease/
 
 ### [Reclaiming a decade: NHG Health chairman Tan Tee How’s mission to add 10 healthy years to 1.5m lives](https://www.straitstimes.com/singapore/health/reclaiming-a-decade-nhg-health-chairman-tan-tee-hows-mission-to-add-10-healthy-years-to-1-5m-lives)
 
-2026-11-30
+2026-12-01
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/reclaiming-a-decade-nhg-health-chairman-tan-tee-hows-mission-to-add-10-healthy-years-to-1-5m-lives)
 
