@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **polyp of vocal cord**, but **
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for desonide: "The mechanism of action of desonide is unknown." ([DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96), label version 2020-07-31; accessed 2026-11-19.) Based on known information, desonide is a low-potency topical glucocorticoid with anti-inflammatory activity. Its efficacy in inflammatory skin disease is established, and mechanistically an anti-inflammatory effect could reduce swelling in inflammatory lesions.
+ChEMBL (EMBL-EBI) records the mechanism of action of desonide as: Glucocorticoid receptor agonist ([ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, desonide is a low-potency topical glucocorticoid with anti-inflammatory activity. Its efficacy in inflammatory skin disease is established, and mechanistically an anti-inflammatory effect could reduce swelling in inflammatory lesions.
 
 The link to vocal cord polyps is weak, however. These lesions are mainly mechanical or related to voice trauma, and are typically managed by voice therapy or surgery. A topical dermatologic cream or lotion has no established route of delivery to the larynx. The prediction therefore rests only on the model score.
 
@@ -128,7 +128,7 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96) |
+| 2026-12-01 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109) |
 | 2026-12-01 | "Both licences are valid single-ingredient products from Laboratoires Galderma." → The products in the table are single-ingredient products from Laboratoires Galderma. Th… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->

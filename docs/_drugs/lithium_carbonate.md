@@ -56,7 +56,7 @@ This prediction is supported by **0 clinical trials** and **0 publications**, so
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for lithium carbonate: "The mechanism of action of lithium as a mood stabilizing agent is unknown." ([DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544), label version 2022-11-03; accessed 2026-11-19.) Lithium is generally known to modulate GSK-3 and Wnt signalling, and these pathways take part in chondrocyte function and cartilage biology. That is background knowledge, not something shown by the data compiled for this report.
+ChEMBL (EMBL-EBI) records the mechanism of action of lithium carbonate as: Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor ([ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826), CC BY-SA 3.0; accessed 2026-12-01.) Lithium is generally known to modulate GSK-3 and Wnt signalling, and these pathways take part in chondrocyte function and cartilage biology. That is background knowledge, not something shown by the data compiled for this report.
 
 Pseudoachondroplasia is caused by COMP gene mutations, which lead to endoplasmic reticulum stress in chondrocytes and a defective cartilage matrix. The data compiled for this report do not support a direct link between lithium and this COMP-related pathology. The high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases (such as lithium's skeletal and joint indications: osteoarthritis, arthropathy, juvenile arthritis), not biological evidence.
 
@@ -123,7 +123,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-19 | "Detailed mechanism-of-action data are not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544) |
+| 2026-12-01 | "Detailed mechanism-of-action data are not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826) |
 
 <!-- review:end log -->
 

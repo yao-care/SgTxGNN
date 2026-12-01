@@ -56,7 +56,7 @@ Most of this evidence concerns hidradenitis suppurativa (also called "acne inver
 
 ## Why is This Prediction Reasonable?
 
-According to the Clinical Pharmacology section of the US FDA-approved prescribing information for acitretin: "The mechanism of action of acitretin is unknown." ([DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910), label version 2026-10-20; accessed 2026-11-19.) Based on known information, acitretin is a second-generation oral retinoid. It normalises keratinocyte differentiation and reduces follicular hyperkeratinisation. These effects give plausible biological support for a role in follicular disorders.
+ChEMBL (EMBL-EBI) records the mechanism of action of acitretin as: Retinoid receptor agonist ([ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, acitretin is a second-generation oral retinoid. It normalises keratinocyte differentiation and reduces follicular hyperkeratinisation. These effects give plausible biological support for a role in follicular disorders.
 
 Retinoids as a class reduce sebaceous gland activity, and isotretinoin is highly effective in acne. Acitretin has weaker direct sebosuppressive effects than isotretinoin. Its main clinical success has historically been in psoriasis and inherited keratinisation disorders.
 
@@ -149,7 +149,7 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131) |
 | 2026-11-24 | Removed: "A sixth licence, SIN15270P (NOVATRETIN CAPSULE 25MG), is also valid." | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-01 | "All six licences are for oral capsules." → The products in the table are oral capsules. | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
