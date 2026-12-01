@@ -6,7 +6,7 @@ title: TUCATINIB HEMI ETHANOLATE)
 parent: Known Uses Only (No New Predictions)
 nav_order: 670
 last_modified_date: 2026-03-11
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -24,5 +24,5 @@ evidence_level: N/A
 | Number of Registrations | 2 (valid: 2) |
 | Drug Name | TUCATINIB HEMI ETHANOLATE) |
 | DrugBank ID | [DB11652](https://go.drugbank.com/drugs/DB11652) |
-| HSA Status | Registered with Health Sciences Authority |
+| HSA Status | Marketed (valid licences: 2 of 2) |
 | DL Predictions (≥0.7) | 50 |

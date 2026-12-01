@@ -6,7 +6,7 @@ title: LEUPRORELIN ACETATE
 parent: Known Uses Only (No New Predictions)
 nav_order: 2
 last_modified_date: 2026-03-11
-last_modified_at: 2026-11-06
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -24,5 +24,5 @@ evidence_level: N/A
 | Number of Registrations | 7 (valid: 7) |
 | Drug Name | LEUPRORELIN ACETATE |
 | DrugBank ID | [DB00007](https://go.drugbank.com/drugs/DB00007) |
-| HSA Status | Registered with Health Sciences Authority |
+| HSA Status | Marketed (valid licences: 7 of 7) |
 | DL Predictions (≥0.7) | 35 |

@@ -6,7 +6,7 @@ title: LISDEXAMFETAMINE DIMESYLATE
 parent: Known Uses Only (No New Predictions)
 nav_order: 442
 last_modified_date: 2026-03-11
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -24,5 +24,5 @@ evidence_level: N/A
 | Number of Registrations | 6 (valid: 6) |
 | Drug Name | LISDEXAMFETAMINE DIMESYLATE |
 | DrugBank ID | [DB01255](https://go.drugbank.com/drugs/DB01255) |
-| HSA Status | Registered with Health Sciences Authority |
+| HSA Status | Marketed (valid licences: 6 of 6) |
 | DL Predictions (≥0.7) | 50 |

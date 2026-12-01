@@ -6,7 +6,7 @@ title: BETAHISTINE 2HCL
 parent: Known Uses Only (No New Predictions)
 nav_order: 543
 last_modified_date: 2026-03-11
-last_modified_at: 2026-11-06
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -24,5 +24,5 @@ evidence_level: N/A
 | Number of Registrations | 3 (valid: 3) |
 | Drug Name | BETAHISTINE 2HCL |
 | DrugBank ID | [DB06698](https://go.drugbank.com/drugs/DB06698) |
-| HSA Status | Registered with Health Sciences Authority |
+| HSA Status | Marketed (valid licences: 3 of 3) |
 | DL Predictions (≥0.7) | 50 |

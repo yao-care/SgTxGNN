@@ -7,7 +7,7 @@ evidence_level: L1
 indication_count: 4
 monitor_inn: "Ofatumumab"
 predicted_indications: ["follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma", "Langerhans cell histiocytosis"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-01
 description: "Ofatumumab: predicted new indication Follicular lymphoma (evidence level L1). Approved use: Acute lymphoblastic/lymphocytic leukemia and Richter syndrome"
 ---
 
@@ -50,7 +50,7 @@ Ofatumumab is an anti-CD20 monoclonal antibody. The TxGNN model (deep learning) 
 | Evidence Level | L1 (as assigned in the compiled data; see the note in the Conclusion) |
 | Singapore Market Status | Marketed (valid licences: 2 of 2) |
 | Number of Registrations | 2 (valid: 2) |
-| Number of Approvals | 2 licences (both single-ingredient products) |
+| Number of Approvals | 2 (valid: 2) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

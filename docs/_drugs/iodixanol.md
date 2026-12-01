@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Iodixanol"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-01
 description: "Iodixanol: predicted new indication Osteoarthritis (evidence level L5). Approved use: Not stated in the Singapore licence records"
 ---
 
@@ -52,7 +52,7 @@ This prediction is a computational signal only and is not supported by therapeut
 | Evidence Level | L5 |
 | Singapore Market Status | Marketed (valid licences: 4 of 4) |
 | Number of Registrations | 4 (valid: 4) |
-| Number of Approvals | 2 (both single-ingredient licences) |
+| Number of Approvals | 4 (valid: 4) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

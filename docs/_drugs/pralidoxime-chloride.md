@@ -6,7 +6,7 @@ title: PRALIDOXIME CHLORIDE
 parent: Known Uses Only (No New Predictions)
 nav_order: 235
 last_modified_date: 2026-03-11
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -24,5 +24,5 @@ evidence_level: N/A
 | Number of Registrations | 1 (valid: 1) |
 | Drug Name | PRALIDOXIME CHLORIDE |
 | DrugBank ID | [DB00733](https://go.drugbank.com/drugs/DB00733) |
-| HSA Status | Registered with Health Sciences Authority |
+| HSA Status | Marketed (valid licences: 1 of 1) |
 | DL Predictions (≥0.7) | 19 |

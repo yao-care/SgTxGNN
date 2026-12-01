@@ -6,7 +6,7 @@ title: TO CLINDAMYCIN
 parent: Known Uses Only (No New Predictions)
 nav_order: 413
 last_modified_date: 2026-03-11
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -24,5 +24,5 @@ evidence_level: N/A
 | Number of Registrations | 17 (valid: 17) |
 | Drug Name | TO CLINDAMYCIN |
 | DrugBank ID | [DB01190](https://go.drugbank.com/drugs/DB01190) |
-| HSA Status | Registered with Health Sciences Authority |
+| HSA Status | Marketed (valid licences: 17 of 17) |
 | DL Predictions (≥0.7) | 50 |

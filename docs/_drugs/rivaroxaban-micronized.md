@@ -6,7 +6,7 @@ title: RIVAROXABAN MICRONIZED
 parent: Known Uses Only (No New Predictions)
 nav_order: 522
 last_modified_date: 2026-03-11
-last_modified_at: 2026-11-06
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -24,5 +24,5 @@ evidence_level: N/A
 | Number of Registrations | 34 (valid: 34) |
 | Drug Name | RIVAROXABAN MICRONIZED |
 | DrugBank ID | [DB06228](https://go.drugbank.com/drugs/DB06228) |
-| HSA Status | Registered with Health Sciences Authority |
+| HSA Status | Marketed (valid licences: 34 of 34) |
 | DL Predictions (≥0.7) | 50 |

@@ -6,7 +6,7 @@ title: CLOZAPINE BASE
 parent: Known Uses Only (No New Predictions)
 nav_order: 103
 last_modified_date: 2026-03-11
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -24,5 +24,5 @@ evidence_level: N/A
 | Number of Registrations | 4 (valid: 4) |
 | Drug Name | CLOZAPINE BASE |
 | DrugBank ID | [DB00363](https://go.drugbank.com/drugs/DB00363) |
-| HSA Status | Registered with Health Sciences Authority |
+| HSA Status | Marketed (valid licences: 4 of 4) |
 | DL Predictions (≥0.7) | 50 |

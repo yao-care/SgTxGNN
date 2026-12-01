@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Durvalumab"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-01
 description: "Durvalumab: predicted new indication Uterine ligament adenocarcinoma (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
 ---
 
@@ -50,7 +50,7 @@ Durvalumab has a relation recorded in the knowledge graph with transitional cell
 | Evidence Level | L5 |
 | Singapore Market Status | Marketed (valid licences: 1 of 1) |
 | Number of Registrations | 1 (valid: 1) |
-| Number of Approvals | 1 (single-ingredient product) |
+| Number of Approvals | 1 (valid: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
