@@ -71,7 +71,13 @@ Currently no related clinical trials registered.
 
 ## Singapore Market Information
 
-Seven valid single-ingredient registrations are on record. No approved-indication text is listed in the records.
+The registrations are for single-ingredient products; the Quick Overview and the table above show their current number and status. No approved-indication text is listed in the records.
+
+<!-- review:begin sg-lic-20261201s-sertraline-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Seven valid single-ingredient registrations are on record." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-sertraline-1 -->
 
 <!-- licenses:begin -->
 
@@ -113,11 +119,12 @@ It is better treated as an extension of existing anxiety-related uses than as a 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available for this drug in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zoloft (sertraline hydrochloride) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7) |
+| 2026-12-01 | "Seven valid single-ingredient registrations are on record." → The registrations are for single-ingredient products; the Quick Overview and the table … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

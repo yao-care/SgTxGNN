@@ -111,13 +111,32 @@ Please refer to the package insert for key warnings and drug interaction informa
 **Decision: Hold**
 
 **Rationale:**
-Allergic urticaria is already within pheniramine's existing use, so this is not a genuine repurposing opportunity. No clinical trials were found, and the retrieved literature contains no efficacy data for pheniramine. The only registered Singapore product is an ophthalmic solution, which is not an obvious route for treating urticaria.
+Allergic urticaria is already within pheniramine's existing use, so this is not a genuine repurposing opportunity. No clinical trials were found, and the retrieved literature contains no efficacy data for pheniramine. The local product in the HSA data is an ophthalmic solution, which is not an obvious route for treating urticaria.
+
+<!-- review:begin sg-lic-20261201s-pheniramine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only registered Singapore product is an ophthalmic solution, which is not an obvious route for treating urticaria." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-pheniramine-1 -->
 
 **To proceed, the following is needed:**
 - The package insert warnings and contraindications from the HSA (currently missing and blocking safety screening)
 - Mechanism of action data from DrugBank
 - Confirmation of the approved indication and available systemic formulations in Singapore
 - Pheniramine-specific efficacy evidence for urticaria, compared with the second-generation antihistamines that are the usual standard of care
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "The only registered Singapore product is an ophthalmic solution, which is not an obviou…" → The local product in the HSA data is an ophthalmic solution, which is not an obvious ro… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

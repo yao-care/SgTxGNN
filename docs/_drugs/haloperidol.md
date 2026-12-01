@@ -91,7 +91,13 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-All four registrations are valid single-ingredient products, available as oral tablets and injections.
+The products in the table are single-ingredient products, available as oral tablets and injections. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-haloperidol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All four registrations are valid single-ingredient products, available as oral tablets and injections." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-haloperidol-1 -->
 
 ---
 
@@ -127,11 +133,12 @@ It has a Phase 3 placebo- and haloperidol-controlled trial (NCT00129220, n=224) 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: haloperidol decanoate prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d011250-a517-4c27-8ce3-d59d441ea61c) |
+| 2026-12-01 | "All four registrations are valid single-ingredient products, available as oral tablets …" → The products in the table are single-ingredient products, available as oral tablets and… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

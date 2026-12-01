@@ -98,7 +98,13 @@ This is indirect, preclinical evidence only. It does not show benefit in any liv
 
 <!-- licenses:end -->
 
-All five registrations are currently valid, and all are oral tablets.
+The products in the table are oral tablets. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-abacavir-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All five registrations are currently valid, and all are oral tablets." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-abacavir-1 -->
 
 ---
 
@@ -129,11 +135,12 @@ The only support is a 2004 laboratory study, with no clinical trials. SIV is an 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c) |
+| 2026-12-01 | "All five registrations are currently valid, and all are oral tablets." → The products in the table are oral tablets. The Quick Overview and the table above show… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ Evidence Level: **L4** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Aminophylline is a methylxanthine drug (a theophylline salt) that is registered in Singapore as an injection, although the approved indication text is not recorded in the data compiled for this report.
+Aminophylline is a methylxanthine drug (a theophylline salt); in the HSA register data compiled for this report it appears as an injection, although the approved indication text is not recorded in those data.
 The TxGNN model predicts it may be effective for **migraine disorder**, but there are **0 registered clinical trials** and only **4 publications** (one narrative review, two case reports and one old headache review) supporting this direction.
 The evidence is early-stage and should be treated as a research question, not as proof of efficacy.
+
+<!-- review:begin sg-lic-20261201s-aminophylline-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Aminophylline is a methylxanthine drug (a theophylline salt) that is registered in Singapore as an injection, although the approved indication text is not recorded in the data compiled for this report." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-aminophylline-1 -->
 
 ## Quick Overview
 
@@ -118,11 +124,12 @@ The migraine prediction has a high model score and a plausible adenosine-antagon
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: aminophylline prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52bbc6cd-4baf-7859-e063-6394a90ac87d) |
+| 2026-12-01 | "Aminophylline is a methylxanthine drug (a theophylline salt) that is registered in Sing…" → Aminophylline is a methylxanthine drug (a theophylline salt); in the HSA register data … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

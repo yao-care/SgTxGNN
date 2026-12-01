@@ -38,9 +38,15 @@ Evidence Level: **L1** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Ketamine is an injectable NMDA-receptor-blocking drug that is registered in Singapore as two single-ingredient injection products. The approved indication text is not available in the data compiled for this report.
+Ketamine is an injectable NMDA-receptor-blocking drug; in the HSA register data compiled for this report it appears as single-ingredient injection products. The approved indication text is not available in the data compiled for this report.
 The TxGNN model predicts it may be effective for **headache disorder**, with **8 clinical trials** and **19 publications** retrieved for this prediction.
 Several of these trials are small, and the key Phase 3 trial is still recruiting.
+
+<!-- review:begin sg-lic-20261201s-ketamine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ketamine is an injectable NMDA-receptor-blocking drug that is registered in Singapore as two single-ingredient injection products." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-ketamine-2 -->
 
 ---
 
@@ -111,7 +117,13 @@ Other retrieved papers concern ketamine in depression, and they say little about
 
 <!-- licenses:end -->
 
-Both are single-ingredient products with valid status. Only injectable forms are registered, so the intranasal and oral routes studied in some trials have no local product.
+The products in the table are single-ingredient products. The Quick Overview and the table above show the current number and status of HSA registrations. Only injectable forms are registered, so the intranasal and oral routes studied in some trials have no local product.
+
+<!-- review:begin sg-lic-20261201s-ketamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both are single-ingredient products with valid status." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-ketamine-1 -->
 
 ---
 
@@ -144,11 +156,13 @@ Ketamine has a plausible NMDA-related mechanism and several randomized trials in
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data from DrugBank are not available in the data compiled for this report, so t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ketalar (ketamine hydrochloride) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063) |
+| 2026-12-01 | "Both are single-ingredient products with valid status." → The products in the table are single-ingredient products. The Quick Overview and the ta… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Ketamine is an injectable NMDA-receptor-blocking drug that is registered in Singapore a…" → Ketamine is an injectable NMDA-receptor-blocking drug; in the HSA register data compile… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

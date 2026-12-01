@@ -38,7 +38,13 @@ Evidence Level: **L1** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Nepafenac is a topical NSAID prodrug eye drop, marketed in Singapore as Nevanac® 1 mg/ml eye drops suspension. The TxGNN model predicts it may be effective for **eye disease**, a broad category that largely overlaps with its existing use in postoperative ocular inflammation. The data compiled for this report include **40 clinical trials** and **20 publications** for this prediction, so the evidence is strong, although the prediction is closer to an approved use than to true repurposing.
+Nepafenac is a topical NSAID prodrug eye drop, listed in the HSA register data compiled for this report as Nevanac® 1 mg/ml eye drops suspension. The TxGNN model predicts it may be effective for **eye disease**, a broad category that largely overlaps with its existing use in postoperative ocular inflammation. The data compiled for this report include **40 clinical trials** and **20 publications** for this prediction, so the evidence is strong, although the prediction is closer to an approved use than to true repurposing.
+
+<!-- review:begin sg-lic-20261201s-nepafenac-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Nepafenac is a topical NSAID prodrug eye drop, marketed in Singapore as Nevanac® 1 mg/ml eye drops suspension." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-nepafenac-1 -->
 
 ## Quick Overview
 
@@ -136,11 +142,12 @@ Multiple completed Phase 3 trials, including large randomised trials after catar
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in DrugBank" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ilevro (nepafenac) prescribing information, Harrow Eye, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10f411d3-a81e-074a-e063-6294a90ab547) |
+| 2026-12-01 | "Nepafenac is a topical NSAID prodrug eye drop, marketed in Singapore as Nevanac® 1 mg/m…" → Nepafenac is a topical NSAID prodrug eye drop, listed in the HSA register data compiled… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

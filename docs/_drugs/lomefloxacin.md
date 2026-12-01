@@ -96,7 +96,13 @@ Please refer to the package insert for the remaining safety information (warning
 **Decision: Hold**
 
 **Rationale:**
-The prediction for laryngotracheitis has a high model score but no supporting trials or literature, and the main disease is usually viral. The product is marketed in Singapore, but the label safety data has not been reviewed, so it is not ready to advance beyond a research question.
+The prediction for laryngotracheitis has a high model score but no supporting trials or literature, and the main disease is usually viral. The label safety data has not been reviewed, so this prediction is not ready to advance beyond a research question.
+
+<!-- review:begin sg-lic-20261201s-lomefloxacin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The product is marketed in Singapore, but the label safety data has not been reviewed, so it is not ready to advance beyond a research question." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-lomefloxacin-1 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications from the Singapore regulator (HSA), which is a blocking gap for safety screening
@@ -104,6 +110,19 @@ The prediction for laryngotracheitis has a high model score but no supporting tr
 - A literature and trial search on fluoroquinolones in bacterial laryngotracheitis or other upper airway infections
 - A review of whether bacterial laryngotracheitis is a realistic target, and of the cardiovascular safety signals
 - A check of the approved indication text for the Singapore licence
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "The product is marketed in Singapore, but the label safety data has not been reviewed, …" → The label safety data has not been reviewed, so this prediction is not ready to advance… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

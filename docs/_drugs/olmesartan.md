@@ -122,7 +122,13 @@ Showing 5 of 7 HSA registrations.
 
 <!-- licenses:end -->
 
-All 7 licenses are valid (oral film-coated tablets). Two more Azoren strengths (SIN13966P, SIN13965P) are not shown here.
+The registrations are for oral film-coated tablets. The Quick Overview and the table above show the current number and status of HSA registrations. Two more Azoren strengths (SIN13966P, SIN13965P) are not shown here.
+
+<!-- review:begin sg-lic-20261201s-olmesartan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 7 licenses are valid (oral film-coated tablets)." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-olmesartan-1 -->
 
 ---
 
@@ -147,6 +153,19 @@ The top prediction, Prinzmetal angina, rests on a model score alone, with no tri
 - Approved indication text for the Singapore licenses
 - For migraine: verification of the study designs of the 2006 reports and a review of olmesartan-specific data, followed by a controlled trial design in the relevant population
 - For Prinzmetal angina: any mechanistic or clinical evidence beyond the model prediction, and comparison against calcium channel blockers and nitrates
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All 7 licenses are valid (oral film-coated tablets)." → The registrations are for oral film-coated tablets. The Quick Overview and the table ab… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

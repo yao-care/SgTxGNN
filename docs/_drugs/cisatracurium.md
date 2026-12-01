@@ -94,7 +94,13 @@ For other predicted indications, a few publications were retrieved. None shows t
 
 <!-- licenses:end -->
 
-Both products are valid single-ingredient registrations, manufactured by GlaxoSmithKline Manufacturing S.p.A.
+The products in the table are single-ingredient products, manufactured by GlaxoSmithKline Manufacturing S.p.A. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-cisatracurium-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both products are valid single-ingredient registrations, manufactured by GlaxoSmithKline Manufacturing S.p.A." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-cisatracurium-1 -->
 
 ## Safety Considerations
 
@@ -124,11 +130,12 @@ The TxGNN score is very high, but it is not backed by any clinical trial or rele
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: cisatracurium besylate prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67908e20-044d-454d-9c51-bf106e817bd0) |
+| 2026-12-01 | "Both products are valid single-ingredient registrations, manufactured by GlaxoSmithKlin…" → The products in the table are single-ingredient products, manufactured by GlaxoSmithKli… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

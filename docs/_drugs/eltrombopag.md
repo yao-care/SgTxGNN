@@ -92,7 +92,13 @@ These studies concern patients who happen to have HIV, not the treatment of HIV 
 
 <!-- licenses:end -->
 
-Both licences are valid single-ingredient products, with oral film-coated tablets as the only dosage form.
+The products in the table are single-ingredient oral film-coated tablets. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-eltrombopag-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both licences are valid single-ingredient products, with oral film-coated tablets as the only dosage form." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-eltrombopag-1 -->
 
 ## Safety Considerations
 
@@ -119,11 +125,12 @@ No cited study directly tests eltrombopag as a treatment for HIV infection, so t
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action text is also missing from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
+| 2026-12-01 | "Both licences are valid single-ingredient products, with oral film-coated tablets as th…" → The products in the table are single-ingredient oral film-coated tablets. The Quick Ove… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

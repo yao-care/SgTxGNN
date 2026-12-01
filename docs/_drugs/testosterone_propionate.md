@@ -58,7 +58,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 <!-- licenses:end -->
 
-The product is a valid single-ingredient registration, manufactured by EVER Pharma Jena GmbH.
+The product in the table (SUSTANON 250) is listed in the data as a combination product, manufactured by EVER Pharma Jena GmbH. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-testosterone_propionate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The product is a valid single-ingredient registration, manufactured by EVER Pharma Jena GmbH." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-testosterone_propionate-1 -->
 
 ---
 
@@ -70,6 +76,18 @@ The product is a valid single-ingredient registration, manufactured by EVER Phar
 Please refer to the package insert for full warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "The product is a valid single-ingredient registration, manufactured by EVER Pharma Jena…" → The product in the table (SUSTANON 250) is listed in the data as a combination product,… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

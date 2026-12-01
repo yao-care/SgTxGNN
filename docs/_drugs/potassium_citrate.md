@@ -79,11 +79,11 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-All three are currently valid. The records contain no approved indication text.
+The Quick Overview and the table above show the current number and status of HSA registrations. The records contain no approved indication text.
 
 <!-- review:begin sg-lic-20261106-potassium_citrate-1 -->
 
-> **Review correction (2026-11-06)**: Originally stated: "All three are single-ingredient products and currently valid." Removed: it described the products as single-ingredient or combination products in a way that did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+> **Review correction (2026-12-01)**: Originally stated: "All three are single-ingredient products and currently valid." Removed: it described the products as single-ingredient or combination products in a way that did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). Updated 2026-12-01: fixed licence counts or status removed; the current number and status are in the Quick Overview and the table under Singapore Market Information. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261106-potassium_citrate-1 -->
 
@@ -125,7 +125,7 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-06 | Removed: "single-ingredient products and" | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | Removed: "single-ingredient products and" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

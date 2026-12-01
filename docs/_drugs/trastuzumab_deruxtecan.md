@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate (a topoisomerase I inhibitor payload attached to an antibody) used in oncology, and it is registered in Singapore as ENHERTU.
+Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate (a topoisomerase I inhibitor payload attached to an antibody) used in oncology; in the HSA register data compiled for this report it appears as ENHERTU.
 The TxGNN model ranks **drug-induced osteoporosis** as its top predicted new indication, but there are **0 clinical trials** and **0 publications** supporting this direction.
 This is a model-only prediction (Evidence Level L5) with no identifiable mechanistic link, so the recommendation is to hold.
+
+<!-- review:begin sg-lic-20261201s-trastuzumab_deruxtecan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate (a topoisomerase I inhibitor payload attached to an antibody) used in oncology, and it is registered in Singapore as ENHERTU." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-trastuzumab_deruxtecan-1 -->
 
 ---
 
@@ -134,11 +140,12 @@ Using a toxic oncology agent in a non-oncologic bone condition would also raise 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enhertu (fam-trastuzumab deruxtecan-nxki) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6) |
+| 2026-12-01 | "Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate (a topoisomerase I in…" → Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate (a topoisomerase I in… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

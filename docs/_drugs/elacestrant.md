@@ -57,7 +57,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 <!-- licenses:end -->
 
-Both licences are valid single-ingredient products (oral route), manufactured by Catalent Greenville, Inc.
+The products in the table are single-ingredient products (oral route), manufactured by Catalent Greenville, Inc. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-elacestrant-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both licences are valid single-ingredient products (oral route), manufactured by Catalent Greenville, Inc." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-elacestrant-1 -->
 
 ## Cytotoxicity
 
@@ -74,6 +80,18 @@ Both licences are valid single-ingredient products (oral route), manufactured by
 Please refer to the package insert for safety information.
 
 No drug-interaction records were found in the data compiled for this report.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Both licences are valid single-ingredient products (oral route), manufactured by Catale…" → The products in the table are single-ingredient products (oral route), manufactured by … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -112,7 +112,13 @@ The closest literature relates to the rank 3 prediction (specific developmental 
 
 ## Singapore Market Information
 
-Methylphenidate has 15 valid single-ingredient registrations in Singapore, all oral. The licence records contain no approved indication text. The five main authorizations are listed below:
+Methylphenidate's registrations in Singapore are for single-ingredient oral products; the Quick Overview shows their current number and status. The licence records contain no approved indication text. The five main authorizations are listed below:
+
+<!-- review:begin sg-lic-20261201s-methylphenidate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Methylphenidate has 15 valid single-ingredient registrations in Singapore, all oral." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-methylphenidate-1 -->
 
 <!-- licenses:begin -->
 
@@ -158,11 +164,12 @@ Please refer to the package insert for the official warnings, as these were not 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metadate Cd (methylphenidate hydrochloride) prescribing information, Lannett Company, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29f06562-6b6a-4ca6-b62e-d08a45fb3dd4) |
+| 2026-12-01 | "Methylphenidate has 15 valid single-ingredient registrations in Singapore, all oral." → Methylphenidate's registrations in Singapore are for single-ingredient oral products; t… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

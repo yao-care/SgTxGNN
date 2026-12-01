@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Hyaluronidase is an enzyme injection that is registered and marketed in Singapore, although the register does not state its approved indication.
+Hyaluronidase is an enzyme injection that appears in the HSA register data compiled for this report, although the register does not state its approved indication.
 The TxGNN model predicts it may be effective for **esotropia** (inward-turning eye), but **no clinical trials** and only **1 publication** exist for this prediction.
 That publication describes strabismus as a *complication* after eye anaesthesia, not as something hyaluronidase treats, so the evidence is very weak.
+
+<!-- review:begin sg-lic-20261201s-hyaluronidase-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Hyaluronidase is an enzyme injection that is registered and marketed in Singapore, although the register does not state its approved indication." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-hyaluronidase-1 -->
 
 ---
 
@@ -92,7 +98,13 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
-All registered forms are injectable. The license is valid, and it is a single-ingredient product.
+All registered forms are injectable. It is a single-ingredient product. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-hyaluronidase-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The license is valid, and it is a single-ingredient product." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-hyaluronidase-2 -->
 
 ---
 
@@ -123,11 +135,13 @@ There are no trials, and the only publication describes strabismus as a complica
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hylenex Recombinant (hyaluronidase) prescribing information, Antares Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3023cc56-ed4b-4e87-b3a1-81b20943f658) |
+| 2026-12-01 | "Hyaluronidase is an enzyme injection that is registered and marketed in Singapore, alth…" → Hyaluronidase is an enzyme injection that appears in the HSA register data compiled for… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "The license is valid, and it is a single-ingredient product." → It is a single-ingredient product. The Quick Overview and the table above show the curr… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

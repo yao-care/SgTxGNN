@@ -104,7 +104,13 @@ Two further trials are not listed: NCT01263418 (withdrawn, 0 enrolled) and NCT01
 
 <!-- licenses:end -->
 
-Both licences are valid single-ingredient products from Novartis Pharma Stein AG. The licence records contain no approved-indication text. The 20 mg pre-filled presentation is a subcutaneous formulation, which differs from the intravenous ofatumumab used in the lymphoma trials above.
+The products in the table are single-ingredient products from Novartis Pharma Stein AG. The Quick Overview and the table above show the current number and status of HSA registrations. The licence records contain no approved-indication text. The 20 mg pre-filled presentation is a subcutaneous formulation, which differs from the intravenous ofatumumab used in the lymphoma trials above.
+
+<!-- review:begin sg-lic-20261201s-ofatumumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both licences are valid single-ingredient products from Novartis Pharma Stein AG." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-ofatumumab-1 -->
 
 ## Cytotoxicity
 
@@ -139,11 +145,12 @@ Multiple Phase 2 trials and publications study ofatumumab directly in follicular
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not available in the drug record, so this description comes from the mechanistic analysis compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Kesimpta (ofatumumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3) |
+| 2026-12-01 | "Both licences are valid single-ingredient products from Novartis Pharma Stein AG." → The products in the table are single-ingredient products from Novartis Pharma Stein AG.… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

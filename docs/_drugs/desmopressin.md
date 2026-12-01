@@ -119,13 +119,19 @@ Showing 5 of 7 HSA registrations.
 
 <!-- licenses:end -->
 
-All seven registrations are single-ingredient products. Oral, nasal and injectable routes are therefore all available in Singapore.
+The products in the table are single-ingredient products for oral, nasal and injectable use.
 
 <!-- review:begin sg-lic-20261124b-desmopressin-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "Two further licences are valid: MINIRIN Nasal Spray 10 mcg/dose (SIN03760P, spray) and MINIRIN Injection 4 mcg/ml (SIN04482P, injection)." Removed: the licence(s) named here as additional to the table are already shown in the program-generated table above (HSA register of therapeutic products as of 2026-11-06), so the sentence no longer matches the table. The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261124b-desmopressin-1 -->
+
+<!-- review:begin sg-lic-20261201s-desmopressin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All seven registrations are single-ingredient products. Oral, nasal and injectable routes are therefore all available in Singapore." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-desmopressin-1 -->
 
 ---
 
@@ -162,7 +168,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ddavp (desmopressin acetate) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651f6fee-a2c7-431b-8d5d-58b156c72244) |
-| 2026-11-24 | Removed: "Two further licences are valid: MINIRIN Nasal Spray … and MINIRIN Injection …" | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-11-24 | Removed: "Two further licences are valid: MINIRIN Nasal Spray … and MINIRIN Injection …" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "All seven registrations are single-ingredient products. Oral, nasal and injectable rout…" → The products in the table are single-ingredient products for oral, nasal and injectable… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

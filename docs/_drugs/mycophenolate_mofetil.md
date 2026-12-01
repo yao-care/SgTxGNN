@@ -120,7 +120,13 @@ Showing 5 of 11 HSA registrations.
 
 <!-- licenses:end -->
 
-All 11 licences are valid single-ingredient products. Oral (capsule and tablet) and injectable forms are available.
+The registrations are for single-ingredient products. The Quick Overview and the table above show the current number and status of HSA registrations. Oral (capsule and tablet) and injectable forms are available.
+
+<!-- review:begin sg-lic-20261201s-mycophenolate_mofetil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 11 licences are valid single-ingredient products." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-mycophenolate_mofetil-1 -->
 
 ---
 
@@ -170,6 +176,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "The only directly relevant trial was withdrawn, and the completed Phase 2 trial focused on a different agent" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-24 | Removed: "The mechanistic link (IMPDH inhibition and potentiation of nucleoside analogues) is plausible, but the clinical data are small, the only dir" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
+| 2026-12-01 | "All 11 licences are valid single-ingredient products." → The registrations are for single-ingredient products. The Quick Overview and the table … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

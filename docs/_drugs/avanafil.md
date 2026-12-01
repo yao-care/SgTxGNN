@@ -58,7 +58,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 <!-- licenses:end -->
 
-All three are single-ingredient products from MENARINI VON HEYDEN GmbH, and all are currently valid. Only the oral route is available.
+The products in the table are single-ingredient products from MENARINI VON HEYDEN GmbH. The Quick Overview and the table above show the current number and status of HSA registrations. Only the oral route is available.
+
+<!-- review:begin sg-lic-20261201s-avanafil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three are single-ingredient products from MENARINI VON HEYDEN GmbH, and all are currently valid." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-avanafil-1 -->
 
 ## Safety Considerations
 
@@ -68,6 +74,18 @@ All three are single-ingredient products from MENARINI VON HEYDEN GmbH, and all 
 - Cardiovascular safety (hypotension, interactions with nitrates and antihypertensives) would need review in any new patient population, particularly stroke.
 
 Please refer to the package insert for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All three are single-ingredient products from MENARINI VON HEYDEN GmbH, and all are cur…" → The products in the table are single-ingredient products from MENARINI VON HEYDEN GmbH.… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

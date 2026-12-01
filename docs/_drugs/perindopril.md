@@ -103,11 +103,11 @@ Many of the other retrieved papers (herbal formulas, hepatocellular carcinoma, i
 
 ## Singapore Market Information
 
-None is cancelled. The approved-indication text is not available in the data compiled for this report. Main authorisations:
+The Quick Overview and the table above show the current number and status of HSA registrations. The approved-indication text is not available in the data compiled for this report. Main authorisations:
 
 <!-- review:begin sg-lic-20261106-perindopril-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Perindopril is marketed in Singapore, with 20 valid registrations. All are combination products and none is cancelled." Removed: the number or status of product registrations stated here did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+> **Review correction (2026-12-01)**: Originally stated: "Perindopril is marketed in Singapore, with 20 valid registrations. All are combination products and none is cancelled." Removed: the number or status of product registrations stated here did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Updated 2026-12-01: fixed licence counts or status removed; the current number and status are in the Quick Overview and the table under Singapore Market Information. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261106-perindopril-1 -->
 
@@ -159,7 +159,7 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "Perindopril is marketed in Singapore, with 20 valid registrations. All are combination products and n" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | Removed: "Perindopril is marketed in Singapore, with 20 valid registrations. All are combination products and n" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

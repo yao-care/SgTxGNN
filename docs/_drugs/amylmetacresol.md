@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Amylmetacresol is a topical antiseptic used in throat lozenges and is marketed in Singapore as a single-ingredient lozenge product.
+Amylmetacresol is a topical antiseptic used in throat lozenges; in the HSA register data compiled for this report it appears in a combination lozenge product (Strepsils Max Plus).
 The TxGNN model predicts it may be effective for **cauda equina syndrome**, but there are currently **0 clinical trials** and **0 publications** supporting this prediction.
 It is a model prediction only, with no supporting studies.
+
+<!-- review:begin sg-lic-20261201s-amylmetacresol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Amylmetacresol is a topical antiseptic used in throat lozenges and is marketed in Singapore as a single-ingredient lozenge product." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-amylmetacresol-1 -->
 
 ## Quick Overview
 
@@ -96,6 +102,19 @@ The prediction rests on a model score alone. There are no clinical trials or pub
 - Mechanism of action data (for example, from DrugBank)
 - Any preclinical or clinical evidence linking amylmetacresol to the predicted conditions
 - An assessment of route compatibility, since a topical oropharyngeal product is unlikely to be suitable for neurological, bowel or ocular targets
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Amylmetacresol is a topical antiseptic used in throat lozenges and is marketed in Singa…" → Amylmetacresol is a topical antiseptic used in throat lozenges; in the HSA register dat… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

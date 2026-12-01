@@ -158,13 +158,19 @@ Showing 5 of 7 HSA registrations.
 
 <!-- licenses:end -->
 
-All 7 are single-ingredient products, and none is cancelled. Both oral and injectable routes are available.
+The registrations are for single-ingredient products. The Quick Overview and the table above show the current number and status of HSA registrations. Both oral and injectable routes are available.
 
 <!-- review:begin sg-lic-20261124b-methotrexate-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "Two further licenses are valid: SIN00242P (DBL Methotrexate Injection BP 1 g/10 ml) and SIN17136P (Methotrexate Remedica film-coated tablet 2.5 mg)." Removed: the licence(s) named here as additional to the table are already shown in the program-generated table above (HSA register of therapeutic products as of 2026-11-06), so the sentence no longer matches the table. The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261124b-methotrexate-1 -->
+
+<!-- review:begin sg-lic-20261201s-methotrexate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 7 are single-ingredient products, and none is cancelled." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-methotrexate-1 -->
 
 ## Cytotoxicity
 
@@ -211,6 +217,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
 | 2026-11-24 | Removed: "Two further licenses are valid: SIN00242P … and SIN17136P …" | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "All 7 are single-ingredient products, and none is cancelled." → The registrations are for single-ingredient products. The Quick Overview and the table … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

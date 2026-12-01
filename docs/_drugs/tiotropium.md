@@ -93,7 +93,13 @@ None of these publications directly studies tiotropium in respiratory malformati
 
 <!-- licenses:end -->
 
-Both licences are currently valid. SPIOLTO® is a two-ingredient inhalation product (2.5 µg / 2.5 µg), so its licence does not describe the single-ingredient drug.
+The Quick Overview and the table above show the current number and status of HSA registrations. SPIOLTO® is a two-ingredient inhalation product (2.5 µg / 2.5 µg), so its licence does not describe the single-ingredient drug.
+
+<!-- review:begin sg-lic-20261201s-tiotropium-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both licences are currently valid." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-tiotropium-1 -->
 
 ## Safety Considerations
 
@@ -123,11 +129,12 @@ The prediction score is very high (0.9995), but no trial or publication studies 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
+| 2026-12-01 | "Both licences are currently valid." → The Quick Overview and the table above show the current number and status of HSA regist… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

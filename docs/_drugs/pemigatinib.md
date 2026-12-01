@@ -86,7 +86,13 @@ Currently no related literature available for the predicted indication, multiple
 
 <!-- licenses:end -->
 
-All three licences are valid single-ingredient products (oral tablets) from Lonza Tampa LLC.
+The products in the table are single-ingredient products (oral tablets) from Lonza Tampa LLC. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-pemigatinib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three licences are valid single-ingredient products (oral tablets) from Lonza Tampa LLC." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-pemigatinib-1 -->
 
 ## Cytotoxicity
 
@@ -132,11 +138,12 @@ The prediction rests on the model score only (evidence level L5). There are no c
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data from DrugBank is not available for this report, and t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pemazyre (pemigatinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4) |
+| 2026-12-01 | "All three licences are valid single-ingredient products (oral tablets) from Lonza Tampa…" → The products in the table are single-ingredient products (oral tablets) from Lonza Tamp… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

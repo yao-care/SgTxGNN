@@ -58,7 +58,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 <!-- licenses:end -->
 
-This is one valid single-ingredient license, held by Wyeth Pharmaceutical Division of Wyeth Holdings LLC. The record contains no approved-indication text.
+The product in the table is a single-ingredient product, held by Wyeth Pharmaceutical Division of Wyeth Holdings LLC. The Quick Overview and the table above show the current number and status of HSA registrations. The record contains no approved-indication text.
+
+<!-- review:begin sg-lic-20261201s-gemtuzumab_ozogamicin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This is one valid single-ingredient license, held by Wyeth Pharmaceutical Division of Wyeth Holdings LLC." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-gemtuzumab_ozogamicin-1 -->
 
 ---
 
@@ -87,6 +93,18 @@ This is one valid single-ingredient license, held by Wyeth Pharmaceutical Divisi
 Please refer to the package insert for warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "This is one valid single-ingredient license, held by Wyeth Pharmaceutical Division of W…" → The product in the table is a single-ingredient product, held by Wyeth Pharmaceutical D… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

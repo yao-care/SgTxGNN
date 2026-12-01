@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Misoprostol is a prostaglandin E1 analogue, marketed in Singapore as Cytotec tablets, and it is best known for protecting the stomach lining. The TxGNN model predicts it may be effective for **amenorrhea**, with **0 registered clinical trials** and **7 publications** currently retrieved. Those publications mainly cover medical abortion and do not test misoprostol as a treatment for amenorrhea, so the evidence is weak.
+Misoprostol is a prostaglandin E1 analogue, listed in the HSA register data compiled for this report as Cytotec tablets, and it is best known for protecting the stomach lining. The TxGNN model predicts it may be effective for **amenorrhea**, with **0 registered clinical trials** and **7 publications** currently retrieved. Those publications mainly cover medical abortion and do not test misoprostol as a treatment for amenorrhea, so the evidence is weak.
+
+<!-- review:begin sg-lic-20261201s-misoprostol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Misoprostol is a prostaglandin E1 analogue, marketed in Singapore as Cytotec tablets, and it is best known for protecting the stomach lining." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-misoprostol-1 -->
 
 ## Quick Overview
 
@@ -120,11 +126,12 @@ The TxGNN score for amenorrhea is very high (0.9964), but no clinical trials exi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: diclofenac sodium and misoprostol prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7701e8c-4e16-4165-8b83-de2c08d5ded3) |
+| 2026-12-01 | "Misoprostol is a prostaglandin E1 analogue, marketed in Singapore as Cytotec tablets, a…" → Misoprostol is a prostaglandin E1 analogue, listed in the HSA register data compiled fo… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

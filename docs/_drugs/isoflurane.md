@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Isoflurane is a volatile inhalational anaesthetic, registered in Singapore as an inhalation anaesthetic solution.
+Isoflurane is a volatile inhalational anaesthetic, listed in the HSA register data compiled for this report as an inhalation anaesthetic solution.
 The TxGNN model predicts it may be effective for **Prinzmetal angina**, but **no clinical trials and no publications** support this prediction. It rests on the model score alone.
+
+<!-- review:begin sg-lic-20261201s-isoflurane-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Isoflurane is a volatile inhalational anaesthetic, registered in Singapore as an inhalation anaesthetic solution." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-isoflurane-1 -->
 
 ## Quick Overview
 
@@ -107,12 +113,13 @@ The Prinzmetal angina prediction has no trials or publications behind it. Isoflu
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1256 (isoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256) |
 | 2026-11-20 | "Its anaesthetic use is established, but the compiled data do not describe a mechanism" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1256 (isoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256) |
+| 2026-12-01 | "Isoflurane is a volatile inhalational anaesthetic, registered in Singapore as an inhala…" → Isoflurane is a volatile inhalational anaesthetic, listed in the HSA register data comp… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

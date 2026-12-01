@@ -58,7 +58,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 <!-- licenses:end -->
 
-All three are single-ingredient, valid registrations, and all are injectable.
+The products in the table are single-ingredient injectable products. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-anidulafungin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three are single-ingredient, valid registrations, and all are injectable." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-anidulafungin-1 -->
 
 ## Safety Considerations
 
@@ -66,6 +72,18 @@ All three are single-ingredient, valid registrations, and all are injectable.
 - **Drug Interactions**: One interaction is recorded, with **cyclosporine** (Minor severity).
 
 Please refer to the package insert for further safety information.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All three are single-ingredient, valid registrations, and all are injectable." → The products in the table are single-ingredient injectable products. The Quick Overview… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

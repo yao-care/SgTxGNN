@@ -58,7 +58,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 <!-- licenses:end -->
 
-All three licences are valid single-ingredient products, and none has been cancelled. Pasireotide is available only as an injectable in Singapore.
+The products in the table are single-ingredient products. The Quick Overview and the table above show the current number and status of HSA registrations. Pasireotide is available only as an injectable in Singapore.
+
+<!-- review:begin sg-lic-20261201s-pasireotide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three licences are valid single-ingredient products, and none has been cancelled." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-pasireotide-1 -->
 
 ## Safety Considerations
 
@@ -70,6 +76,18 @@ All three licences are valid single-ingredient products, and none has been cance
   Most of the other interactions reviewed are Moderate. They include antidiabetic agents (acarbose, metformin, pioglitazone, alogliptin, saxagliptin, linagliptin, canagliflozin, dapagliflozin, empagliflozin, chlorpropamide, albiglutide, dulaglutide), laxatives (bisacodyl, picosulfuric acid, polyethylene glycol), loperamide and famotidine. Co-administration with antidiabetic drugs needs attention because pasireotide can affect glucose control.
 
 Please refer to the package insert for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All three licences are valid single-ingredient products, and none has been cancelled." → The products in the table are single-ingredient products. The Quick Overview and the ta… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

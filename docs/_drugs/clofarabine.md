@@ -38,8 +38,14 @@ Evidence Level: **L1** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Clofarabine is a purine nucleoside analog chemotherapy drug that is currently marketed in Singapore.
+Clofarabine is a purine nucleoside analog chemotherapy drug that appears in the HSA register data compiled for this report.
 The TxGNN model predicts it may be effective for **myeloid leukemia**. The data compiled for this report include **2 completed Phase 3 randomized trials** and about **40 further clinical trials** of clofarabine in myeloid leukemia, plus review literature supporting this direction.
+
+<!-- review:begin sg-lic-20261201s-clofarabine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clofarabine is a purine nucleoside analog chemotherapy drug that is currently marketed in Singapore." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-clofarabine-1 -->
 
 ---
 
@@ -145,7 +151,13 @@ Please refer to the package insert for full warnings and contraindications.
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-Two completed Phase 3 randomized trials (n=727 and n=326) and many Phase 1/2 studies directly address clofarabine in myeloid leukemia, which supports an L1 evidence level. The drug is already marketed in Singapore as a single-ingredient product. However, the published literature is mostly reviews, and the safety profile of this cytotoxic drug demands careful controls.
+Two completed Phase 3 randomized trials (n=727 and n=326) and many Phase 1/2 studies directly address clofarabine in myeloid leukemia, which supports an L1 evidence level. However, the published literature is mostly reviews, and the safety profile of this cytotoxic drug demands careful controls.
+
+<!-- review:begin sg-lic-20261201s-clofarabine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is already marketed in Singapore as a single-ingredient product." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-clofarabine-2 -->
 
 **To proceed, the following is needed:**
 - Review the published results of the two Phase 3 trials (NCT02085408, NCT00317642) for efficacy, survival, and toxicity outcomes in myeloid leukemia
@@ -158,11 +170,13 @@ Two completed Phase 3 randomized trials (n=727 and n=326) and many Phase 1/2 stu
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not recorded in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: clofarabine prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26b2de66-6518-49ab-820e-492454cbc873) |
+| 2026-12-01 | "Clofarabine is a purine nucleoside analog chemotherapy drug that is currently marketed …" → Clofarabine is a purine nucleoside analog chemotherapy drug that appears in the HSA reg… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "The drug is already marketed in Singapore as a single-ingredient product." → (removed) | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

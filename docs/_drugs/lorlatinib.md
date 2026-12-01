@@ -99,7 +99,13 @@ The literature found for lower-ranked predictions does not support them as new i
 
 <!-- licenses:end -->
 
-Both registrations are valid single-agent licences held by Pfizer Manufacturing Deutschland GmbH, and the route is oral.
+The products in the table are single-agent products held by Pfizer Manufacturing Deutschland GmbH, and the route is oral. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-lorlatinib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both registrations are valid single-agent licences held by Pfizer Manufacturing Deutschland GmbH, and the route is oral." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-lorlatinib-1 -->
 
 ## Cytotoxicity
 
@@ -138,11 +144,12 @@ The top prediction, gingival fibromatosis, has a high model score but no clinica
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lorbrena (lorlatinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b34d62d-e02a-4af3-bc0d-1571dd4ee76d) |
+| 2026-12-01 | "Both registrations are valid single-agent licences held by Pfizer Manufacturing Deutsch…" → The products in the table are single-agent products held by Pfizer Manufacturing Deutsc… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

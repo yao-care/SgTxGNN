@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Laronidase is a recombinant human alpha-L-iduronidase enzyme replacement therapy that is marketed in Singapore. The TxGNN model predicts it may be relevant to **Sanfilippo syndrome** (score 0.9922). However, there are **no registered clinical trials** and **none of the 8 publications** compiled for this report tests laronidase in Sanfilippo syndrome, so the prediction currently rests on the model alone.
+Laronidase is a recombinant human alpha-L-iduronidase enzyme replacement therapy that appears in the HSA register data compiled for this report. The TxGNN model predicts it may be relevant to **Sanfilippo syndrome** (score 0.9922). However, there are **no registered clinical trials** and **none of the 8 publications** compiled for this report tests laronidase in Sanfilippo syndrome, so the prediction currently rests on the model alone.
+
+<!-- review:begin sg-lic-20261201s-laronidase-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Laronidase is a recombinant human alpha-L-iduronidase enzyme replacement therapy that is marketed in Singapore." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-laronidase-1 -->
 
 ## Quick Overview
 
@@ -93,7 +99,13 @@ None of these publications studies laronidase in Sanfilippo syndrome. They conce
 
 <!-- licenses:end -->
 
-The one authorization on record is a valid single-ingredient licence (Vetter Pharma-Fertigung GmbH & Co. KG and BioMarin Pharmaceutical Inc).
+The product in the table is a single-ingredient product (Vetter Pharma-Fertigung GmbH & Co. KG and BioMarin Pharmaceutical Inc). The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-laronidase-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The one authorization on record is a valid single-ingredient licence (Vetter Pharma-Fertigung GmbH & Co. KG and BioMarin Pharmaceutical Inc)." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-laronidase-2 -->
 
 ## Safety Considerations
 
@@ -119,11 +131,13 @@ The prediction score is high, but the evidence level is L5. No trial or publicat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aldurazyme (laronidase) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a80ac249-cae4-41f3-88bb-344088b20e60) |
+| 2026-12-01 | "Laronidase is a recombinant human alpha-L-iduronidase enzyme replacement therapy that i…" → Laronidase is a recombinant human alpha-L-iduronidase enzyme replacement therapy that a… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "The one authorization on record is a valid single-ingredient licence (Vetter Pharma-Fer…" → The product in the table is a single-ingredient product (Vetter Pharma-Fertigung GmbH &… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

@@ -92,7 +92,13 @@ Showing 5 of 10 HSA registrations.
 
 <!-- licenses:end -->
 
-A sixth registration, SIN17220P (VARADIN 7.5MG, GENEPHARM S.A), is also valid.
+The registrations also include SIN17220P (VARADIN 7.5MG, GENEPHARM S.A).
+
+<!-- review:begin sg-lic-20261201s-ivabradine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "A sixth registration, SIN17220P (VARADIN 7.5MG, GENEPHARM S.A), is also valid." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-ivabradine-1 -->
 
 ## Safety Considerations
 
@@ -135,6 +141,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "Six single-ingredient oral products hold valid registrations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-20 | "Detailed mechanism data was not available in the data compiled for this report, so this description is based on general pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Corlanor (ivabradine) prescribing information, Amgen Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92018a65-38f6-45f7-91d4-a34921b81d0d) |
+| 2026-12-01 | "A sixth registration, SIN17220P (VARADIN 7.5MG, GENEPHARM S.A), is also valid." → The registrations also include SIN17220P (VARADIN 7.5MG, GENEPHARM S.A). | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

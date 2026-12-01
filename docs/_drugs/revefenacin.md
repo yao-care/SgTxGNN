@@ -91,7 +91,13 @@ Currently no related literature available for bronchitis.
 
 <!-- licenses:end -->
 
-The registration is a valid single-ingredient product. No approved indication text is recorded for it in the data compiled for this report.
+The product in the table is a single-ingredient product. The Quick Overview and the table above show the current number and status of HSA registrations. No approved indication text is recorded for it in the data compiled for this report.
+
+<!-- review:begin sg-lic-20261201s-revefenacin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The registration is a valid single-ingredient product." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-revefenacin-1 -->
 
 ---
 
@@ -125,11 +131,12 @@ The bronchitis prediction rests on one early-phase trial in COPD patients, with 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data from DrugBank is currently unavailable" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Yupelri (revefenacin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dfebf04-7c90-436a-9b16-750d3c1ee0a6) |
+| 2026-12-01 | "The registration is a valid single-ingredient product." → The product in the table is a single-ingredient product. The Quick Overview and the tab… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

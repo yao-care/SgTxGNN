@@ -51,8 +51,14 @@ The TxGNN model predicts it may be effective for **botryoid-type embryonal rhabd
 | Evidence Level | L5 |
 | Singapore Market Status | Marketed (valid licences: 3 of 3) |
 | Number of Registrations | 3 (valid: 3) |
-| Number of Approvals | 3 registrations (all single-ingredient, all valid) |
+| Number of Approvals | See the Number of Registrations row (current number and status) |
 | Recommended Decision | Hold |
+
+<!-- review:begin sg-lic-20261201s-fluorouracil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Number of Approvals / 3 registrations (all single-ingredient, all valid)" Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-fluorouracil-1 -->
 
 ## Why is This Prediction Reasonable?
 
@@ -120,11 +126,12 @@ The prediction is supported only by the model score (0.9975), with no registered
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Favlyxa (fluorouracil) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1daf714b-704c-4bcc-b6e0-6f0eb2bfe66b) |
+| 2026-12-01 | "&#124; Number of Approvals &#124; 3 registrations (all single-ingredient, all valid) &#124;" → &#124; Number of Approvals &#124; See the Number of Registrations row (current number and status) &#124; | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

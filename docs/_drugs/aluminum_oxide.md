@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Aluminum oxide is marketed in Singapore as an aluminium hydroxide antacid suspension, although the licence records do not state an approved indication.
+In the HSA register data compiled for this report, aluminum oxide appears in an aluminium hydroxide antacid suspension, although the licence records do not state an approved indication.
 The TxGNN model predicts it may be effective for **rheumatoid arthritis**, but there are **0 clinical trials** and only **1 publication** (a 1978 hip implant report), which does not support a therapeutic effect.
 This is essentially a computational prediction with no real supporting evidence.
+
+<!-- review:begin sg-lic-20261201s-aluminum_oxide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Aluminum oxide is marketed in Singapore as an aluminium hydroxide antacid suspension, although the licence records do not state an approved indication." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-aluminum_oxide-1 -->
 
 ## Quick Overview
 
@@ -56,7 +62,13 @@ This is essentially a computational prediction with no real supporting evidence.
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, aluminum oxide is the active component of aluminium hydroxide oral suspensions registered in Singapore. These products are antacid mixtures, but the licence records do not list an approved indication.
+Currently, detailed mechanism of action data is not available. Based on known information, aluminum oxide is the active component of aluminium hydroxide oral suspensions; such a product appears in the HSA register data compiled for this report. These products are antacid mixtures, but the licence records do not list an approved indication.
+
+<!-- review:begin sg-lic-20261201s-aluminum_oxide-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Based on known information, aluminum oxide is the active component of aluminium hydroxide oral suspensions registered in Singapore." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-aluminum_oxide-2 -->
 
 No pharmacological mechanism links aluminum oxide to rheumatoid arthritis. The only publication found describes an alumina ceramic hip implant. This is a structural implant material, not a disease-modifying therapy. Any connection is indirect: patients with joint destruction, which can include rheumatoid arthritis, may receive joint replacements.
 
@@ -98,6 +110,20 @@ The prediction rests only on a model score. There are no clinical trials, the si
 - Mechanism of action data for aluminum oxide
 - Evidence of a biological link to rheumatoid arthritis (preclinical or clinical)
 - Confirmation of the approved indications of the registered products
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Aluminum oxide is marketed in Singapore as an aluminium hydroxide antacid suspension, a…" → In the HSA register data compiled for this report, aluminum oxide appears in an alumini… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Based on known information, aluminum oxide is the active component of aluminium hydroxi…" → Based on known information, aluminum oxide is the active component of aluminium hydroxi… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

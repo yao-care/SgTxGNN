@@ -94,7 +94,13 @@ For reference, literature found for treatment-refractory schizophrenia:
 
 ## Singapore Market Information
 
-Paliperidone has 17 valid single-ingredient registrations. The approved indication text is not recorded in the licence data. Five representative authorisations:
+Paliperidone's registrations are for single-ingredient products; the Quick Overview shows their current number and status. The approved indication text is not recorded in the licence data. Five representative authorisations:
+
+<!-- review:begin sg-lic-20261201s-paliperidone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Paliperidone has 17 valid single-ingredient registrations." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-paliperidone-1 -->
 
 <!-- licenses:begin -->
 
@@ -156,6 +162,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Invega (paliperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916) |
 | 2026-11-24 | Removed from the list of remaining registrations: "Invega tablets" (already in the table) | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Paliperidone has 17 valid single-ingredient registrations." → Paliperidone's registrations are for single-ingredient products; the Quick Overview sho… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

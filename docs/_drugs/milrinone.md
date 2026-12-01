@@ -86,7 +86,13 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-The only registered product is an injectable. A systemic injection is a poor fit for a non-life-threatening condition like alopecia, so route compatibility would need to be addressed if this direction were pursued.
+The local product in the HSA data is an injectable. A systemic injection is a poor fit for a non-life-threatening condition like alopecia, so route compatibility would need to be addressed if this direction were pursued.
+
+<!-- review:begin sg-lic-20261201s-milrinone-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only registered product is an injectable." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-milrinone-2 -->
 
 ---
 
@@ -110,7 +116,13 @@ The alopecia prediction has a very high model score but no supporting trials, li
 - Preclinical or mechanistic evidence linking PDE3 inhibition or cAMP signalling to hair follicle biology
 - Package insert warnings and contraindications from the HSA, to complete the safety screening
 - Mechanism-of-action data from DrugBank
-- An assessment of route compatibility, since only an injectable form is registered in Singapore
+- An assessment of route compatibility, since the local product in the HSA data is an injectable form
+
+<!-- review:begin sg-lic-20261201s-milrinone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "An assessment of route compatibility, since only an injectable form is registered in Singapore" Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-milrinone-1 -->
 
 **Note on other predictions:** Among the other predicted indications compiled for milrinone, **congestive heart failure** and **acute pulmonary heart disease** have much stronger support (L2, Proceed with Guardrails). They are better candidates for further evaluation than alopecia. However, congestive heart failure is already milrinone's established use, so it is not a repurposing opportunity. The pulmonary heart disease support comes mainly from acute heart failure studies and one Phase 4 comparison with dobutamine.
 
@@ -118,11 +130,13 @@ The alopecia prediction has a very high model score but no supporting trials, li
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action text is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Milrinone Lactate In Dextrose (milrinone lactate) prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=838da14b-c070-4c09-b088-99e7c64d9964) |
+| 2026-12-01 | "- An assessment of route compatibility, since only an injectable form is registered in …" → - An assessment of route compatibility, since the local product in the HSA data is an i… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "The only registered product is an injectable." → The local product in the HSA data is an injectable. | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Cinchocaine (dibucaine) is an amide-type local anesthetic that blocks voltage-gated sodium channels, and it is currently marketed in Singapore as a topical ointment.
+Cinchocaine (dibucaine) is an amide-type local anesthetic that blocks voltage-gated sodium channels; in the HSA register data compiled for this report it appears in a topical ointment (PROCTOSEDYL OINTMENT, a combination product).
 The TxGNN model predicts it may be effective for **Bronchitis**, but **no clinical trials and no publications** were found to support this direction.
+
+<!-- review:begin sg-lic-20261201s-cinchocaine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Cinchocaine (dibucaine) is an amide-type local anesthetic that blocks voltage-gated sodium channels, and it is currently marketed in Singapore as a topical ointment." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-cinchocaine-1 -->
 
 ## Quick Overview
 
@@ -95,6 +101,19 @@ The prediction rests only on a model score. There are no clinical trials or publ
 - Mechanism of action data (MOA)
 - Preclinical or clinical studies directly addressing bronchitis
 - Assessment of whether a suitable route of administration exists, since only an ointment is currently registered
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Cinchocaine (dibucaine) is an amide-type local anesthetic that blocks voltage-gated sod…" → Cinchocaine (dibucaine) is an amide-type local anesthetic that blocks voltage-gated sod… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

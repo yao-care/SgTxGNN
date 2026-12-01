@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Fenoterol is a beta-2 adrenergic agonist marketed in Singapore as an inhaled or nebulised bronchodilator.
+Fenoterol is a beta-2 adrenergic agonist bronchodilator; in the HSA register data compiled for this report it appears in an inhalation solution for inhaled or nebulised use (BERODUAL, a combination product).
 The TxGNN model predicts it may be effective for **multiple system atrophy**, but there are **0 clinical trials** and **0 publications** supporting this prediction.
 The prediction rests on the model score alone (evidence level L5), and the pharmacology argues against it.
+
+<!-- review:begin sg-lic-20261201s-fenoterol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Fenoterol is a beta-2 adrenergic agonist marketed in Singapore as an inhaled or nebulised bronchodilator." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-fenoterol-1 -->
 
 ## Quick Overview
 
@@ -121,11 +127,12 @@ The prediction for multiple system atrophy is supported only by a model score, w
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL32800 (fenoterol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL32800) |
+| 2026-12-01 | "Fenoterol is a beta-2 adrenergic agonist marketed in Singapore as an inhaled or nebulis…" → Fenoterol is a beta-2 adrenergic agonist bronchodilator; in the HSA register data compi… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

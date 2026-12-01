@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Sacituzumab govitecan is a Trop-2-directed antibody-drug conjugate carrying a topoisomerase I inhibitor payload (SN-38), and it is marketed in Singapore as Trodelvy. The TxGNN model predicts it may be effective for **drug-induced osteoporosis**, but **0 clinical trials** and **0 publications** currently support this direction, so the prediction rests on the model alone.
+Sacituzumab govitecan is a Trop-2-directed antibody-drug conjugate carrying a topoisomerase I inhibitor payload (SN-38); in the HSA register data compiled for this report it appears as Trodelvy. The TxGNN model predicts it may be effective for **drug-induced osteoporosis**, but **0 clinical trials** and **0 publications** currently support this direction, so the prediction rests on the model alone.
+
+<!-- review:begin sg-lic-20261201s-sacituzumab_govitecan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Sacituzumab govitecan is a Trop-2-directed antibody-drug conjugate carrying a topoisomerase I inhibitor payload (SN-38), and it is marketed in Singapore as Trodelvy." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-sacituzumab_govitecan-1 -->
 
 ## Quick Overview
 
@@ -114,11 +120,12 @@ The prediction is supported only by the model score (Evidence Level L5). There a
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trodelvy (sacituzumab govitecan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d) |
+| 2026-12-01 | "Sacituzumab govitecan is a Trop-2-directed antibody-drug conjugate carrying a topoisome…" → Sacituzumab govitecan is a Trop-2-directed antibody-drug conjugate carrying a topoisome… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

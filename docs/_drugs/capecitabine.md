@@ -86,13 +86,19 @@ Showing 5 of 10 HSA registrations.
 
 <!-- licenses:end -->
 
-These are 5 of 10 valid single-ingredient registrations. The others are KAPETRAL 500 mg, INTACAPE (150 mg and 500 mg) and INCITABINE (150 mg and 500 mg).
+These are single-ingredient registrations; the Quick Overview shows the current number and status of HSA registrations. The others are KAPETRAL 500 mg, INTACAPE (150 mg and 500 mg) and INCITABINE (150 mg and 500 mg).
 
 <!-- review:begin sg-lic-20261124b-capecitabine-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "The others are CAPETERO (150 mg and 500 mg), INTACAPE 150 mg, and INCITABINE (150 mg and 500 mg)." Corrected: the products or dosage forms named here did not match the program-generated table and the HSA register data for this ingredient (the HSA register of therapeutic products as of 2026-11-06). Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261124b-capecitabine-1 -->
+
+<!-- review:begin sg-lic-20261201s-capecitabine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "These are 5 of 10 valid single-ingredient registrations." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-capecitabine-1 -->
 
 ## Cytotoxicity
 
@@ -138,6 +144,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
 | 2026-11-24 | Corrected: the registrations not shown in the table (CAPETERO is already in the table) | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "These are 5 of 10 valid single-ingredient registrations." → These are single-ingredient registrations; the Quick Overview shows the current number … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

@@ -59,7 +59,13 @@ According to the Clinical Pharmacology section of the US FDA-approved prescribin
 
 Pericoronitis is a polymicrobial infection (streptococci and anaerobes) around a partially erupted tooth. Because benzylpenicillin is active against many of these organisms, the prediction is biologically plausible. However, the data compiled for this report contain no trials or literature on this disease, and the high score is a model output only.
 
-There are also practical concerns. Benzylpenicillin is marketed in Singapore only as an injectable powder, and its limited oral bioavailability makes it a less natural fit for a typically localised dental infection. Whether an injectable route is appropriate for this condition has not been assessed.
+There are also practical concerns. In the HSA register data compiled for this report, benzylpenicillin appears as an injectable powder, and its limited oral bioavailability makes it a less natural fit for a typically localised dental infection. Whether an injectable route is appropriate for this condition has not been assessed.
+
+<!-- review:begin sg-lic-20261201s-benzylpenicillin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Benzylpenicillin is marketed in Singapore only as an injectable powder, and its limited oral bioavailability makes it a less natural fit for a typically localised dental infection." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-benzylpenicillin-1 -->
 
 ## Clinical Trial Evidence
 
@@ -99,19 +105,27 @@ The prediction is biologically plausible for a bacterial dental infection, but i
 
 **To proceed, the following is needed:**
 - Clinical and literature evidence on benzylpenicillin (or other penicillins) in pericoronitis
-- Assessment of route suitability, since only an injectable form is registered locally
+- Assessment of route suitability, since the local product in the HSA data is an injectable form
 - Package insert warnings and contraindications from the HSA
 - Detailed mechanism of action data
+
+<!-- review:begin sg-lic-20261201s-benzylpenicillin-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Assessment of route suitability, since only an injectable form is registered locally" Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-benzylpenicillin-2 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pfizerpen (penicillin g potassium) prescribing information, Roerig](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=efef4846-9497-41af-8dd6-518f86eca7f2) |
+| 2026-12-01 | "Benzylpenicillin is marketed in Singapore only as an injectable powder, and its limited…" → In the HSA register data compiled for this report, benzylpenicillin appears as an injec… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "- Assessment of route suitability, since only an injectable form is registered locally" → - Assessment of route suitability, since the local product in the HSA data is an inject… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Paraldehyde is a legacy sedative-hypnotic and anticonvulsant, registered in Singapore as an injection. The TxGNN model predicts it may be effective for **irritable bowel syndrome**, but **no clinical trials and no publications** currently support this prediction, so it rests on a computational score alone.
+Paraldehyde is a legacy sedative-hypnotic and anticonvulsant, listed in the HSA register data compiled for this report as an injection. The TxGNN model predicts it may be effective for **irritable bowel syndrome**, but **no clinical trials and no publications** currently support this prediction, so it rests on a computational score alone.
+
+<!-- review:begin sg-lic-20261201s-paraldehyde-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Paraldehyde is a legacy sedative-hypnotic and anticonvulsant, registered in Singapore as an injection." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-paraldehyde-1 -->
 
 ## Quick Overview
 
@@ -120,6 +126,19 @@ The prediction for irritable bowel syndrome is supported only by a model score, 
 - Preclinical or early clinical evidence for irritable bowel syndrome
 - Remapping of the obsolete neurogenic bladder term to a current disease concept, if that indication is to be revisited
 - Confirmation of the original approved indication, which is blank in the registration record
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Paraldehyde is a legacy sedative-hypnotic and anticonvulsant, registered in Singapore a…" → Paraldehyde is a legacy sedative-hypnotic and anticonvulsant, listed in the HSA registe… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Desogestrel is a progestin used in hormonal contraception and is marketed in Singapore as a single-ingredient tablet (Mercilon).
+Desogestrel is a progestin used in hormonal contraception; in the HSA register data compiled for this report it appears in a combination tablet (Mercilon).
 The TxGNN model predicts it may be effective for **amenorrhea**,
 with **1 clinical trial** and **11 publications** currently linked to this direction. The trial does not clearly test desogestrel directly, and most of the publications are reviews or indirect studies.
+
+<!-- review:begin sg-lic-20261201s-desogestrel-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Desogestrel is a progestin used in hormonal contraception and is marketed in Singapore as a single-ingredient tablet (Mercilon)." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-desogestrel-1 -->
 
 ## Quick Overview
 
@@ -118,11 +124,12 @@ Amenorrhea has a very high model score and plausible hormonal biology. However, 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1533 (desogestrel): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1533) |
+| 2026-12-01 | "Desogestrel is a progestin used in hormonal contraception and is marketed in Singapore …" → Desogestrel is a progestin used in hormonal contraception; in the HSA register data com… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

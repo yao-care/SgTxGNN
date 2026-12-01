@@ -59,7 +59,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 <!-- licenses:end -->
 
-Both authorizations are valid single-ingredient products from Amgen Manufacturing Limited LLC.
+The products in the table are single-ingredient products from Amgen Manufacturing Limited LLC. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-tezepelumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both authorizations are valid single-ingredient products from Amgen Manufacturing Limited LLC." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-tezepelumab-1 -->
 
 ---
 
@@ -70,6 +76,18 @@ Please refer to the package insert for safety information.
 No drug-drug interaction records were found, and no knowledge-graph contraindicated diseases were identified. This should not be read as evidence of safety, because the package insert data have not yet been obtained.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Both authorizations are valid single-ingredient products from Amgen Manufacturing Limit…" → The products in the table are single-ingredient products from Amgen Manufacturing Limit… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

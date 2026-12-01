@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Titanium dioxide is an inert pigment and UV-blocking agent. In Singapore it is registered as a single-ingredient ointment, but no approved indication is recorded.
+Titanium dioxide is an inert pigment and UV-blocking agent. In the HSA register data compiled for this report it appears in an ointment (VEELANZ'S OINTMENT, listed as a combination product), but no approved indication is recorded.
 The TxGNN model predicts it may be effective for **drug-induced osteoporosis**, but **0 clinical trials** and **0 publications** support this prediction.
 The evidence is a model prediction only, so this is a low-confidence signal.
+
+<!-- review:begin sg-lic-20261201s-titanium_dioxide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "In Singapore it is registered as a single-ingredient ointment, but no approved indication is recorded." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-titanium_dioxide-1 -->
 
 ## Quick Overview
 
@@ -96,7 +102,27 @@ The prediction rests on the model score alone. There are no clinical trials, no 
 - Package insert warnings and contraindications from the Singapore regulator (HSA), which are needed before any safety screening
 - The approved indication of the registered ointment, to establish the original use
 - Preclinical or clinical studies showing a therapeutic effect on drug-induced osteoporosis
-- A route compatibility assessment, since the only registered form is a topical ointment and a systemic bone indication would need a different route
+- A route compatibility assessment, since the local product in the HSA data is a topical ointment and a systemic bone indication would need a different route
+
+<!-- review:begin sg-lic-20261201s-titanium_dioxide-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "A route compatibility assessment, since the only registered form is a topical ointment and a systemic bone indication would need a different route" Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-titanium_dioxide-2 -->
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "In Singapore it is registered as a single-ingredient ointment, but no approved indicati…" → In the HSA register data compiled for this report it appears in an ointment (VEELANZ'S … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "- A route compatibility assessment, since the only registered form is a topical ointmen…" → - A route compatibility assessment, since the local product in the HSA data is a topica… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

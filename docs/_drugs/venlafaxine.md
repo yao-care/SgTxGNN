@@ -50,7 +50,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 ## Singapore Market Information
 
-Venlafaxine has 7 valid single-ingredient registrations in Singapore, all oral. The first 5 are listed below. Approved indication text is not available in the licence records.
+Venlafaxine's registrations in Singapore are for single-ingredient oral products; the Quick Overview shows their current number and status. The first 5 are listed below. Approved indication text is not available in the licence records.
+
+<!-- review:begin sg-lic-20261201s-venlafaxine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Venlafaxine has 7 valid single-ingredient registrations in Singapore, all oral." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-venlafaxine-1 -->
 
 <!-- licenses:begin -->
 
@@ -89,6 +95,18 @@ Showing 5 of 7 HSA registrations.
 - **Population concern:** Ohdo syndrome mainly affects children, and no paediatric safety or efficacy data exist for this use.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Venlafaxine has 7 valid single-ingredient registrations in Singapore, all oral." → Venlafaxine's registrations in Singapore are for single-ingredient oral products; the Q… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

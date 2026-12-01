@@ -48,7 +48,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 ## Singapore Market Information
 
-There are 15 valid single-ingredient registrations. The records compiled for this report include no approved indication text. Main authorizations:
+The registrations are for single-ingredient products; the Quick Overview and the table above show their current number and status. The records compiled for this report include no approved indication text. Main authorizations:
+
+<!-- review:begin sg-lic-20261201s-semaglutide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There are 15 valid single-ingredient registrations." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-semaglutide-1 -->
 
 <!-- licenses:begin -->
 
@@ -75,6 +81,18 @@ The remaining registrations are additional RYBELSUS (14 mg) and WEGOVY strengths
 Package insert warnings and contraindications were not available. Please refer to the package insert for further safety information.
 
 For the lipodystrophy-type predictions, semaglutide's fat- and weight-reducing effects and subcutaneous injection could add safety concerns rather than benefit.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "There are 15 valid single-ingredient registrations." → The registrations are for single-ingredient products; the Quick Overview and the table … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

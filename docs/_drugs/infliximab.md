@@ -64,7 +64,13 @@ The Singapore licence records compiled for this report carry no approved-indicat
 
 <!-- licenses:end -->
 
-All five registrations are valid single-ingredient products, and none is cancelled. All are injectable (intravenous infusion or subcutaneous).
+The products in the table are single-ingredient products. The Quick Overview and the table above show the current number and status of HSA registrations. All are injectable (intravenous infusion or subcutaneous).
+
+<!-- review:begin sg-lic-20261201s-infliximab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All five registrations are valid single-ingredient products, and none is cancelled." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-infliximab-1 -->
 
 ---
 
@@ -81,6 +87,18 @@ All five registrations are valid single-ingredient products, and none is cancell
 For warnings and contraindications, please refer to the package insert.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All five registrations are valid single-ingredient products, and none is cancelled." → The products in the table are single-ingredient products. The Quick Overview and the ta… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

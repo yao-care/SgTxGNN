@@ -102,13 +102,19 @@ Showing 5 of 10 HSA registrations.
 
 <!-- licenses:end -->
 
-Five of the ten valid licences are shown. All ten are oral film-coated tablets and injectable forms.
+The Quick Overview and the table above show the current number and status of HSA registrations. All ten are oral film-coated tablets and injectable forms.
 
 <!-- review:begin sg-lic-20261106-thiamine-1 -->
 
 > **Review correction (2026-11-06)**: Originally stated: "All ten are recorded as single-ingredient products, with oral film-coated tablets and injectable forms." Removed: it described the products as single-ingredient or combination products in a way that did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261106-thiamine-1 -->
+
+<!-- review:begin sg-lic-20261201s-thiamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Five of the ten valid licences are shown." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-thiamine-1 -->
 
 ## Safety Considerations
 
@@ -136,6 +142,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "recorded as single-ingredient products, with" | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Five of the ten valid licences are shown." → The Quick Overview and the table above show the current number and status of HSA regist… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

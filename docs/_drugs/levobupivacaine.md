@@ -118,7 +118,26 @@ The top prediction, gastroduodenitis, rests on a model score alone. There are no
 - Approved indication text for the Singapore registration
 - Mechanism of action data
 - For migraine as a research question: studies that specifically use levobupivacaine in nerve blocks for headache
-- Route compatibility assessment: the only registered form is an injectable, and the predicted indications have not been checked against it
+- Route compatibility assessment: the local product in the HSA data is an injectable, and the predicted indications have not been checked against it
+
+<!-- review:begin sg-lic-20261201s-levobupivacaine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Route compatibility assessment: the only registered form is an injectable, and the predicted indications have not been checked against it" Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-levobupivacaine-1 -->
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "- Route compatibility assessment: the only registered form is an injectable, and the pr…" → - Route compatibility assessment: the local product in the HSA data is an injectable, a… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

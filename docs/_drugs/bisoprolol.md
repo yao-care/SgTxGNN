@@ -84,11 +84,11 @@ Showing 5 of 24 HSA registrations.
 
 <!-- licenses:end -->
 
-Bisoprolol is marketed in Singapore, and the compiled data show valid licences with no cancelled ones. The detailed licence table is added by the site program.
+The Quick Overview and the table above show the current number and status of HSA registrations. The detailed licence table is added by the site program.
 
 <!-- review:begin sg-lic-20261106-bisoprolol-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Bisoprolol is marketed in Singapore, and the compiled data show valid licences with no cancelled ones. The licence records may be partial." Removed: it conflicted with the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+> **Review correction (2026-12-01)**: Originally stated: "Bisoprolol is marketed in Singapore, and the compiled data show valid licences with no cancelled ones. The licence records may be partial." Removed: it conflicted with the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Updated 2026-12-01: fixed licence counts or status removed; the current number and status are in the Quick Overview and the table under Singapore Market Information. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261106-bisoprolol-1 -->
 
@@ -128,7 +128,7 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "The licence records may be partial" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | Removed: "The licence records may be partial" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: bisoprolol fumarate prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6517d564-ea55-4084-a8ab-34fea548c24e) |
 
 <!-- review:end log -->

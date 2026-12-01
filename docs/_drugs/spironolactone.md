@@ -82,7 +82,13 @@ Currently no related literature available.
 
 ## Singapore Market Information
 
-Seven oral spironolactone products hold valid single-ingredient licences in Singapore, and none are cancelled. The licence records contain no approved indication text. The five listed below are a selection of the seven.
+The registrations are for single-ingredient oral spironolactone products; the Quick Overview and the table above show their current number and status. The licence records contain no approved indication text. The five listed below are a selection of the seven.
+
+<!-- review:begin sg-lic-20261201s-spironolactone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Seven oral spironolactone products hold valid single-ingredient licences in Singapore, and none are cancelled." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-spironolactone-1 -->
 
 <!-- licenses:begin -->
 
@@ -131,11 +137,12 @@ The prediction has no supporting trials or literature, and the mechanism is a po
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
+| 2026-12-01 | "Seven oral spironolactone products hold valid single-ingredient licences in Singapore, …" → The registrations are for single-ingredient oral spironolactone products; the Quick Ove… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

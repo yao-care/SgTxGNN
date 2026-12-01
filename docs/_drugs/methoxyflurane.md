@@ -38,7 +38,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 {: .text-alpha }
 
 ## Summary
-The TxGNN deep-learning model has no candidate with a score of 0.99 or higher for Methoxyflurane, so there is currently no new predicted indication. No recorded uses are listed for this drug in the data used for this page. In Singapore, the drug's market status is "Marketed (valid licences: 1 of 1)".
+The TxGNN deep-learning model has no candidate with a score of 0.99 or higher for Methoxyflurane, so there is currently no new predicted indication. No recorded uses are listed for this drug in the data used for this page. The Quick Overview shows the drug's current HSA registration status in Singapore.
+
+<!-- review:begin sg-lic-20261201s-methoxyflurane-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "In Singapore, the drug's market status is "Marketed (valid licences: 1 of 1)"." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-methoxyflurane-1 -->
 
 ## Quick overview
 
@@ -95,6 +101,18 @@ The TxGNN deep-learning model has no candidate with a score of 0.99 or higher fo
 Please refer to the package insert for the full warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "In Singapore, the drug's market status is "Marketed (valid licences: 1 of 1)"." → The Quick Overview shows the drug's current HSA registration status in Singapore. | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -126,18 +126,25 @@ The prediction rests only on a model score. There are no clinical trials, no sup
 - Package insert warnings and contraindications from HSA, and the approved indication text for the licence
 - Mechanism of action data from DrugBank
 - Preclinical evidence of an effect on hair follicles or hair growth
-- Assessment of whether a topical route is feasible, since only an injectable form is registered in Singapore
+- Assessment of whether a topical route is feasible, since the local product in the HSA data is an injectable form
 - Re-examination of whether the alopecia prediction is a minoxidil-related TxGNN model (deep learning) artefact
+
+<!-- review:begin sg-lic-20261201s-dobutamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Assessment of whether a topical route is feasible, since only an injectable form is registered in Singapore" Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-dobutamine-1 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dobutamine Hydrochloride In Dextrose (dobutamine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b17b98b-e06d-42ed-925f-69aa2699dead) |
+| 2026-12-01 | "- Assessment of whether a topical route is feasible, since only an injectable form is r…" → - Assessment of whether a topical route is feasible, since the local product in the HSA… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

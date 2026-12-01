@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Peppermint oil is marketed in Singapore as an enteric-coated oral capsule, but no approved indication is recorded for it in the registration data.
+In the HSA register data compiled for this report, peppermint oil appears as an enteric-coated oral capsule, but no approved indication is recorded for it in the registration data.
 The TxGNN model predicts it may be effective for **leprosy**, with a very high score.
 However, there are **0 clinical trials** and **0 publications** supporting this specific prediction, so it rests on model output alone.
+
+<!-- review:begin sg-lic-20261201s-peppermint_oil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Peppermint oil is marketed in Singapore as an enteric-coated oral capsule, but no approved indication is recorded for it in the registration data." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-peppermint_oil-1 -->
 
 ## Quick Overview
 
@@ -55,7 +61,13 @@ However, there are **0 clinical trials** and **0 publications** supporting this 
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Peppermint oil is a plant-derived oil rich in menthol, and it is registered in Singapore as a single-ingredient oral product. The registration record does not state an approved indication, so the link between an "original indication" and leprosy cannot be drawn from the available data.
+Currently, detailed mechanism of action data is not available. Peppermint oil is a plant-derived oil rich in menthol; in the HSA register data compiled for this report it appears as a single-ingredient oral product. The registration record does not state an approved indication, so the link between an "original indication" and leprosy cannot be drawn from the available data.
+
+<!-- review:begin sg-lic-20261201s-peppermint_oil-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Peppermint oil is a plant-derived oil rich in menthol, and it is registered in Singapore as a single-ingredient oral product." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-peppermint_oil-2 -->
 
 The high score (0.9980) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. No mechanistic link to leprosy has been established. Laboratory antimicrobial activity of essential oils does not show efficacy against *Mycobacterium leprae*. This prediction should be treated as a hypothesis only.
 
@@ -77,7 +89,13 @@ Currently no related literature available for leprosy.
 
 <!-- licenses:end -->
 
-The product is a single-ingredient, currently valid registration. It is manufactured by Tillotts Pharma AG, with the capsule coating step also handled by SwissCo Services AG.
+The product is a single-ingredient product. The Quick Overview and the table above show the current number and status of HSA registrations. It is manufactured by Tillotts Pharma AG, with the capsule coating step also handled by SwissCo Services AG.
+
+<!-- review:begin sg-lic-20261201s-peppermint_oil-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The product is a single-ingredient, currently valid registration." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-peppermint_oil-3 -->
 
 ## Safety Considerations
 
@@ -100,6 +118,21 @@ The leprosy prediction has no supporting trials, no literature, and no plausible
 - Mechanism of action data, retrievable from DrugBank
 - For leprosy: any preclinical or clinical evidence showing activity against *M. leprae*; without it, the prediction should stay on hold
 - For cardiovascular disease: the full results of the hypertension trial, and a larger confirmatory study if the signal holds
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Peppermint oil is marketed in Singapore as an enteric-coated oral capsule, but no appro…" → In the HSA register data compiled for this report, peppermint oil appears as an enteric… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Peppermint oil is a plant-derived oil rich in menthol, and it is registered in Singapor…" → Peppermint oil is a plant-derived oil rich in menthol; in the HSA register data compile… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "The product is a single-ingredient, currently valid registration." → The product is a single-ingredient product. The Quick Overview and the table above show… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

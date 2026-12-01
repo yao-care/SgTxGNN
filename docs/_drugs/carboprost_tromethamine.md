@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Carboprost tromethamine is a 15-methyl prostaglandin F2α analogue, registered in Singapore as an injectable product (HEMABATE); the registration record does not list an approved indication.
+Carboprost tromethamine is a 15-methyl prostaglandin F2α analogue; in the HSA register data compiled for this report it appears as an injectable product (HEMABATE), and the registration record does not list an approved indication.
 The TxGNN model predicts it may be effective for **atypical coarctation of aorta** with a very high score, but there are **0 clinical trials** and **0 publications** supporting this direction.
 The prediction rests on the model alone and has no biological or clinical backing.
+
+<!-- review:begin sg-lic-20261201s-carboprost_tromethamine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Carboprost tromethamine is a 15-methyl prostaglandin F2α analogue, registered in Singapore as an injectable product (HEMABATE); the registration record does not list an approved indication." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-carboprost_tromethamine-2 -->
 
 ## Quick Overview
 
@@ -87,7 +93,13 @@ Primary hereditary glaucoma is the most biologically plausible of the group, but
 
 <!-- licenses:end -->
 
-The product is a single-ingredient injection from Pharmacia & Upjohn Company LLC, and its registration is valid.
+The product is a single-ingredient injection from Pharmacia & Upjohn Company LLC. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-carboprost_tromethamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The product is a single-ingredient injection from Pharmacia & Upjohn Company LLC, and its registration is valid." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-carboprost_tromethamine-1 -->
 
 ## Safety Considerations
 
@@ -113,11 +125,13 @@ The prediction has no clinical trials or literature behind it. The drug's vasoco
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hemabate (carboprost tromethamine) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d282998-ff0c-480a-bd80-155606ef0a65) |
+| 2026-12-01 | "The product is a single-ingredient injection from Pharmacia & Upjohn Company LLC, and i…" → The product is a single-ingredient injection from Pharmacia & Upjohn Company LLC. The Q… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Carboprost tromethamine is a 15-methyl prostaglandin F2α analogue, registered in Singap…" → Carboprost tromethamine is a 15-methyl prostaglandin F2α analogue; in the HSA register … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

@@ -78,7 +78,13 @@ Showing 5 of 7 HSA registrations.
 
 <!-- licenses:end -->
 
-Seven valid single-ingredient licences exist in total. Both injectable and oral forms are available.
+The registrations are for single-ingredient products; the Quick Overview and the table above show their current number and status. Both injectable and oral forms are available.
+
+<!-- review:begin sg-lic-20261201s-granisetron-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Seven valid single-ingredient licences exist in total." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-granisetron-1 -->
 
 ## Safety Considerations
 
@@ -106,11 +112,12 @@ The prediction has Evidence Level L5, with no clinical trials or literature. The
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report, and t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sustol (granisetron) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7c7ffdd-8270-4030-bc1e-a1cb28a6de56) |
+| 2026-12-01 | "Seven valid single-ingredient licences exist in total." → The registrations are for single-ingredient products; the Quick Overview and the table … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

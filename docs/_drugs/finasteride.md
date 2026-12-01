@@ -95,11 +95,11 @@ Showing 5 of 10 HSA registrations.
 
 <!-- licenses:end -->
 
-Ten single-ingredient licences are valid in total; none are cancelled.
+The registrations are for single-ingredient products; the Quick Overview and the table above show their current number and status.
 
 <!-- review:begin sg-lic-20261124b-finasteride-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Ten single-ingredient oral licences are valid in total; none are cancelled." Corrected: the dosage forms stated here did not match the HSA register data for this ingredient (the HSA register of therapeutic products as of 2026-11-06). The registrations are oral tablets and one cutaneous spray (FINJUVE). Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+> **Review correction (2026-12-01)**: Originally stated: "Ten single-ingredient oral licences are valid in total; none are cancelled." Corrected: the dosage forms stated here did not match the HSA register data for this ingredient (the HSA register of therapeutic products as of 2026-11-06). The registrations are oral tablets and one cutaneous spray (FINJUVE). Updated 2026-12-01: fixed licence counts or status removed; the current number and status are in the Quick Overview and the table under Singapore Market Information. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261124b-finasteride-1 -->
 
@@ -135,7 +135,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Proscar (finasteride) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b) |
-| 2026-11-24 | Removed: "oral" (one licence is a cutaneous spray) | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | Removed: "oral" (one licence is a cutaneous spray) | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

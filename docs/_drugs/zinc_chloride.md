@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Zinc chloride is a trace element used in parenteral nutrition products, and it is registered in Singapore in three infusion concentrates.
+Zinc chloride is a trace element used in parenteral nutrition products; in the HSA register data compiled for this report it appears in infusion concentrates.
 The TxGNN model predicts it may be effective for **severe nonproliferative diabetic retinopathy**, but **no clinical trials and no publications** currently support this specific prediction. The evidence rests on model prediction alone.
+
+<!-- review:begin sg-lic-20261201s-zinc_chloride-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Zinc chloride is a trace element used in parenteral nutrition products, and it is registered in Singapore in three infusion concentrates." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-zinc_chloride-1 -->
 
 ## Quick Overview
 
@@ -85,11 +91,11 @@ This is animal data only. No human studies were compiled.
 
 <!-- licenses:end -->
 
-All registrations are valid licences, and none has been cancelled. All are injectable forms.
+The Quick Overview and the table above show the current number and status of HSA registrations. All are injectable forms.
 
 <!-- review:begin sg-lic-20261106-zinc_chloride-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "All three registrations are valid single-ingredient licences, and none has been cancelled." Removed: it described the products as single-ingredient or combination products in a way that did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+> **Review correction (2026-12-01)**: Originally stated: "All three registrations are valid single-ingredient licences, and none has been cancelled." Removed: it described the products as single-ingredient or combination products in a way that did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). Updated 2026-12-01: fixed licence counts or status removed; the current number and status are in the Quick Overview and the table under Singapore Market Information. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261106-zinc_chloride-1 -->
 
@@ -121,8 +127,9 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "single-ingredient" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: zinc sulfate prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49698d00-f44b-4b1f-ae34-6b9067911757) |
+| 2026-12-01 | "Zinc chloride is a trace element used in parenteral nutrition products, and it is regis…" → Zinc chloride is a trace element used in parenteral nutrition products; in the HSA regi… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

@@ -89,7 +89,13 @@ None of these studies is a randomized trial of oxymetazoline for nasal cavity di
 
 ## Singapore Market Information
 
-Ten valid single-ingredient licences are registered. The approved indication text is not available for any of them. The five main ones are:
+The registrations are for single-ingredient products; the Quick Overview and the table above show their current number and status. The approved indication text is not available for any of them. The five main ones are:
+
+<!-- review:begin sg-lic-20261201s-oxymetazoline-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ten valid single-ingredient licences are registered." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-oxymetazoline-1 -->
 
 <!-- licenses:begin -->
 
@@ -139,11 +145,12 @@ Oxymetazoline is already marketed in Singapore as a nasal decongestant, so "nasa
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Rhofade (oxymetazoline hydrochloride) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34298db6-647d-480d-88a8-dc53258a5164) |
+| 2026-12-01 | "Ten valid single-ingredient licences are registered." → The registrations are for single-ingredient products; the Quick Overview and the table … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

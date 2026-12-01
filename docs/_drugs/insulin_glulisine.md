@@ -120,7 +120,13 @@ Warnings and contraindications from the package insert were not available in the
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-Type 1 diabetes is a core use of insulin glulisine, backed by many completed Phase 2 to Phase 4 trials and published RCTs, systematic reviews and pump studies. The drug is already marketed in Singapore. The main gaps are in labelling and safety documentation, not in evidence of efficacy.
+Type 1 diabetes is a core use of insulin glulisine, backed by many completed Phase 2 to Phase 4 trials and published RCTs, systematic reviews and pump studies. The main gaps are in labelling and safety documentation, not in evidence of efficacy.
+
+<!-- review:begin sg-lic-20261201s-insulin_glulisine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is already marketed in Singapore." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-insulin_glulisine-1 -->
 
 **To proceed, the following is needed:**
 - The package insert from the Health Sciences Authority (HSA) with warnings and contraindications, which is a blocking gap for safety screening
@@ -135,11 +141,12 @@ Type 1 diabetes is a core use of insulin glulisine, backed by many completed Pha
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description relies on general pharmacological knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Apidra (insulin glulisine) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7af6a7a-8046-4fb4-9979-4ec4230b23aa) |
+| 2026-12-01 | "The drug is already marketed in Singapore." → (removed) | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

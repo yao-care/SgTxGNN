@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Fludrocortisone is a synthetic corticosteroid with mainly mineralocorticoid activity, registered in Singapore as Florinef tablets.
+Fludrocortisone is a synthetic corticosteroid with mainly mineralocorticoid activity, listed in the HSA register data compiled for this report as Florinef tablets.
 The TxGNN model ranks **primary cutaneous T-cell lymphoma** as its top predicted new indication, but **no clinical trials and no publications** support it.
 The prediction rests on model output alone. The score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
+
+<!-- review:begin sg-lic-20261201s-fludrocortisone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Fludrocortisone is a synthetic corticosteroid with mainly mineralocorticoid activity, registered in Singapore as Florinef tablets." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-fludrocortisone-1 -->
 
 ---
 
@@ -133,11 +139,12 @@ The prediction for primary cutaneous T-cell lymphoma is model output only (L5). 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fludrocortisone acetate prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=933e28ef-05e8-419e-a786-21eab67f33a2) |
+| 2026-12-01 | "Fludrocortisone is a synthetic corticosteroid with mainly mineralocorticoid activity, r…" → Fludrocortisone is a synthetic corticosteroid with mainly mineralocorticoid activity, l… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

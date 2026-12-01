@@ -93,7 +93,13 @@ Currently no related literature available for the predicted indication.
 
 <!-- licenses:end -->
 
-All four registrations are valid and held by Allergan Pharmaceuticals Ireland. The data compiled for this report do not include approved indication text. The Ganfort products contain bimatoprost combined with timolol.
+The products in the table are held by Allergan Pharmaceuticals Ireland. The Quick Overview and the table above show the current number and status of HSA registrations. The data compiled for this report do not include approved indication text. The Ganfort products contain bimatoprost combined with timolol.
+
+<!-- review:begin sg-lic-20261201s-bimatoprost-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All four registrations are valid and held by Allergan Pharmaceuticals Ireland." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-bimatoprost-1 -->
 
 ---
 
@@ -123,11 +129,12 @@ The top-ranked prediction is supported only by a model score (L5), with no trial
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Durysta (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f59da84-0bcc-4c84-b3e2-e215681ef341) |
+| 2026-12-01 | "All four registrations are valid and held by Allergan Pharmaceuticals Ireland." → The products in the table are held by Allergan Pharmaceuticals Ireland. The Quick Overv… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Sodium sulfate is an osmotic saline laxative, registered in Singapore as a component of an oral bowel-preparation solution (FORTRANS).
+Sodium sulfate is an osmotic saline laxative, listed in the HSA register data compiled for this report as a component of an oral bowel-preparation solution (FORTRANS).
 The TxGNN model predicts it may be effective for **dyspepsia**, but **no clinical trials** and only **3 preclinical or unrelated publications** support this, and none of them tests sodium sulfate as a treatment.
 The prediction is best read as a model artifact, not an actionable lead.
+
+<!-- review:begin sg-lic-20261201s-sodium_sulfate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Sodium sulfate is an osmotic saline laxative, registered in Singapore as a component of an oral bowel-preparation solution (FORTRANS)." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-sodium_sulfate-1 -->
 
 ---
 
@@ -117,6 +123,19 @@ The prediction is supported only by a model score. There are no clinical trials,
 - Mechanism of action data (for example from DrugBank)
 - A clear mechanistic hypothesis for dyspepsia, followed by relevant preclinical or clinical evidence
 - Review of the other predicted indications only if new, direct evidence emerges
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Sodium sulfate is an osmotic saline laxative, registered in Singapore as a component of…" → Sodium sulfate is an osmotic saline laxative, listed in the HSA register data compiled … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

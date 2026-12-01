@@ -59,7 +59,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 <!-- licenses:end -->
 
-All four licences are valid single-ingredient injectable products.
+The products in the table are single-ingredient injectable products. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-gadoteric_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All four licences are valid single-ingredient injectable products." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-gadoteric_acid-1 -->
 
 ## Safety Considerations
 
@@ -69,6 +75,18 @@ All four licences are valid single-ingredient injectable products.
 - **Class concerns**: Gadolinium-based agents carry a risk of nephrogenic systemic fibrosis in patients with renal impairment, and gadolinium retention has been reported. These points come from the mechanistic assessment, not from label text.
 
 Please refer to the package insert for the full warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All four licences are valid single-ingredient injectable products." → The products in the table are single-ingredient injectable products. The Quick Overview… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

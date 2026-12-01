@@ -90,7 +90,13 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-Both licences are valid single-ingredient products manufactured by Santen Pharmaceutical Co., Ltd. (Shiga Plant and Noto Plant respectively).
+The products in the table are single-ingredient products manufactured by Santen Pharmaceutical Co., Ltd. (Shiga Plant and Noto Plant respectively).
+
+<!-- review:begin sg-lic-20261201s-omidenepag_isopropyl-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both licences are valid single-ingredient products manufactured by Santen Pharmaceutical Co., Ltd." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-omidenepag_isopropyl-1 -->
 
 ---
 
@@ -118,11 +124,12 @@ The prediction has no clinical trials or publications behind it (Evidence Level 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Omlonti (omidenepag isopropyl) prescribing information, Ocuvex Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4258e437-7e92-4b09-baf1-01cb158cfc05) |
+| 2026-12-01 | "Both licences are valid single-ingredient products manufactured by Santen Pharmaceutica…" → The products in the table are single-ingredient products manufactured by Santen Pharmac… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

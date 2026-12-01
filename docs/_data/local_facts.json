@@ -21,11 +21,11 @@
   "items_current": 5969
  },
  "reviews": {
-  "records": 1011,
-  "pages": 705,
-  "public_pages_with_records": 672,
+  "records": 1299,
+  "pages": 759,
+  "public_pages_with_records": 701,
   "by_action": {
-   "correct": 392,
+   "correct": 680,
    "mechanism": 619
   }
  },
@@ -120,6 +120,15 @@
    "i": "punctate epithelial keratoconjunctivitis"
   },
   {
+   "t": "Cabergoline",
+   "u": "/drugs/cabergoline/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 4,
+   "i": "progeria-short stature-pigmented nevi syndrome"
+  },
+  {
    "t": "Felypressin",
    "u": "/drugs/felypressin/",
    "l": "L5",
@@ -127,6 +136,15 @@
    "lv": 0,
    "r": 4,
    "i": "drug-induced osteoporosis"
+  },
+  {
+   "t": "Mycophenolate Mofetil",
+   "u": "/drugs/mycophenolate-mofetil/",
+   "l": "L2",
+   "lt": 11,
+   "lv": 11,
+   "r": 4,
+   "i": "HIV infectious disease"
   },
   {
    "t": "Varenicline",
@@ -138,31 +156,13 @@
    "i": "migraine disorder"
   },
   {
-   "t": "Alpha-Tocopherol Acetate",
-   "u": "/drugs/alpha-tocopherol-acetate/",
+   "t": "Zinc Gluconate",
+   "u": "/drugs/zinc-gluconate/",
    "l": "L5",
-   "lt": 0,
-   "lv": 0,
-   "r": 3,
-   "i": "drug-induced osteoporosis"
-  },
-  {
-   "t": "Bicalutamide",
-   "u": "/drugs/bicalutamide/",
-   "l": "L4",
-   "lt": 4,
-   "lv": 4,
-   "r": 3,
-   "i": "hypertrichosis (disease)"
-  },
-  {
-   "t": "Budesonide",
-   "u": "/drugs/budesonide/",
-   "l": "L5",
-   "lt": 19,
-   "lv": 19,
-   "r": 3,
-   "i": "atopic eczema"
+   "lt": 1,
+   "lv": 1,
+   "r": 4,
+   "i": "anemia of prematurity"
   }
  ],
  "example": {
@@ -176,198 +176,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Warfarin",
-   "u": "/drugs/warfarin/",
-   "s": "Removed: \"the Marevan 3 mg tablet (SIN08019P) is the one not shown above\"",
-   "d": "2026-11-24"
+   "t": "Zinc Gluconate",
+   "u": "/drugs/zinc-gluconate/",
+   "s": "\"Neither is directly about the infusion product registered in Singapore, but both are re…\" → Neither is…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Vinorelbine",
-   "u": "/drugs/vinorelbine/",
-   "s": "Corrected: \"Both an injectable and an oral route are available\" → only oral soft capsules",
-   "d": "2026-11-24"
+   "t": "Zinc Chloride",
+   "u": "/drugs/zinc-chloride/",
+   "s": "\"Zinc chloride is a trace element used in parenteral nutrition products, and it is regis…\" → Zinc chloride is…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valine",
-   "u": "/drugs/valine/",
-   "s": "Removed from the products not shown in the table: Trophamine, Vaminolact (already in the table) and Nutrineal…",
-   "d": "2026-11-24"
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "\"Zanubrutinib is already marketed in Singapore, but the evidence for this new indication…\" → For…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "Corrected: \"The remaining 10 registrations include amino acid, peritoneal dialysis, … (Nutrineal PD4, …)\" →…",
-   "d": "2026-11-24"
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "\"Voxilaprevir is an HCV NS3/4A protease inhibitor, marketed in Singapore as part of a fi…\" → Voxilaprevir is…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "Corrected: the product types that contain tryptophan",
-   "d": "2026-11-24"
+   "t": "Vonoprazan",
+   "u": "/drugs/vonoprazan/",
+   "s": "\"Both licences are valid single-ingredient products from Takeda Pharmaceutical Company L…\" → The products in…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Triprolidine",
-   "u": "/drugs/triprolidine/",
-   "s": "Corrected: the registrations not shown in the table",
-   "d": "2026-11-24"
+   "t": "Vitamin A",
+   "u": "/drugs/vitamin-a/",
+   "s": "\"All three licences are currently valid and for injectable products. No cancelled regist…\" → The products in…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "\"All three licences are valid single-ingredient products (oral route) held by AbbVie.\" → The products in the…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vasopressin",
+   "u": "/drugs/vasopressin/",
+   "s": "\"Vasopressin is a peptide hormone marketed in Singapore as an injection, but the data co…\" → Vasopressin is a…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vancomycin",
+   "u": "/drugs/vancomycin/",
+   "s": "\"All 10 licences are valid single-ingredient products.\" → The registrations are for single-ingredient…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Valbenazine",
+   "u": "/drugs/valbenazine/",
+   "s": "\"The product is a single-ingredient, valid registration manufactured by Patheon France S…\" → The product is a…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Ursodeoxycholic Acid",
+   "u": "/drugs/ursodeoxycholic-acid/",
+   "s": "\"All five registrations are single-ingredient products, valid, and oral.\" → The products in the table are…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Uracil",
+   "u": "/drugs/uracil/",
+   "s": "\" Cytotoxicity Classification  Uracil itself is a nucleobase; it is marketed locally i…\" →  Cytotoxicity…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Upadacitinib",
+   "u": "/drugs/upadacitinib/",
+   "s": "\"All three are valid single-ingredient oral products from AbbVie.\" → The products in the table are…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Turoctocog Alfa",
+   "u": "/drugs/turoctocog-alfa/",
+   "s": "\"All four registrations are valid single-ingredient products, and none has been cancelled.\" → The products in…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Trimebutine",
+   "u": "/drugs/trimebutine/",
+   "s": "\"Trimebutine is an oral opioid-receptor-active gut motility modulator that is marketed i…\" → Trimebutine is…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Treosulfan",
+   "u": "/drugs/treosulfan/",
+   "s": "\"Both licences are valid single-ingredient products from Oncotec Pharma Produktion GmbH.\" → The products in…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "\"Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate (a topoisomerase I in…\" → Trastuzumab…",
+   "d": "2026-12-01"
   },
   {
    "t": "Topiramate",
    "u": "/drugs/topiramate/",
-   "s": "Corrected: \"The other five registrations are further strengths of Trokendi XR (50, 100 and 200 mg) and…",
-   "d": "2026-11-24"
+   "s": "\"Topiramate has 10 valid single-ingredient registrations and none cancelled.\" → Topiramate's registrations…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Theophylline",
-   "u": "/drugs/theophylline/",
-   "s": "Removed: \"Three further licences are held: …\"",
-   "d": "2026-11-24"
+   "t": "Titanium Dioxide",
+   "u": "/drugs/titanium-dioxide/",
+   "s": "\"- A route compatibility assessment, since the only registered form is a topical ointmen…\" → - A route…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tetracycline",
-   "u": "/drugs/tetracycline/",
-   "s": "Corrected: \"a topical or ophthalmic formulation is not among the registrations\" → an ophthalmic formulation…",
-   "d": "2026-11-24"
+   "t": "Tipiracil",
+   "u": "/drugs/tipiracil/",
+   "s": "\"Both authorizations are currently valid, are held by Taiho Pharmaceutical Co., Ltd.\" → The products in the…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Temozolomide",
-   "u": "/drugs/temozolomide/",
-   "s": "Removed: \"Three further single-ingredient licences are also valid: …\"",
-   "d": "2026-11-24"
+   "t": "Tiotropium",
+   "u": "/drugs/tiotropium/",
+   "s": "\"Both licences are currently valid.\" → The Quick Overview and the table above show the current number and…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sodium Carbonate",
-   "u": "/drugs/sodium-carbonate/",
-   "s": "Corrected: sodium carbonate is a component of several combination products, not of a single injectable product",
-   "d": "2026-11-24"
+   "t": "Tildrakizumab",
+   "u": "/drugs/tildrakizumab/",
+   "s": "\"The product is an injectable only, and the licence is valid.\" → The product is an injectable. The Quick…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sodium Acetate",
-   "u": "/drugs/sodium-acetate/",
-   "s": "Removed: \"The remaining registrations include peritoneal dialysis solutions (Dianeal, …), Lactoride 500…",
-   "d": "2026-11-24"
+   "t": "Thyrotropin Alfa",
+   "u": "/drugs/thyrotropin-alfa/",
+   "s": "\"Thyrotropin alfa is a recombinant human thyroid-stimulating hormone (TSH), marketed in …\" → Thyrotropin alfa…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "Removed: the peritoneal dialysis solution (Nutrineal), which is not in the HSA data for this ingredient",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Selpercatinib",
-   "u": "/drugs/selpercatinib/",
-   "s": "Corrected dosage forms: \"marketed in Singapore as TANSTRIVE capsules\" → \"marketed in Singapore as TANSTRIVE…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Ropivacaine",
-   "u": "/drugs/ropivacaine/",
-   "s": "Removed: \"Two further Ropivacaine-AFT injection licences (0.75% and 1%) are also valid, giving 7…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Risdiplam",
-   "u": "/drugs/risdiplam/",
-   "s": "Corrected dosage forms: \"risdiplam is available only as an oral solution\" → \"risdiplam is available only as…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Polymyxin B",
-   "u": "/drugs/polymyxin-b/",
-   "s": "Corrected: \"single-ingredient licences\" → combination products",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Piroxicam",
-   "u": "/drugs/piroxicam/",
-   "s": "Removed: \"The remaining two licences are ROXIFEN GEL … and ROSIDEN GEL (SIN05100P).\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Phenylephrine",
-   "u": "/drugs/phenylephrine/",
-   "s": "Removed: \"capsules\" (no capsule is registered)",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Pantothenic Acid",
-   "u": "/drugs/pantothenic-acid/",
-   "s": "Corrected dosage forms: \"The Singapore product is a multivitamin injection\" → \"The Singapore products are…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Paliperidone",
-   "u": "/drugs/paliperidone/",
-   "s": "Removed from the list of remaining registrations: \"Invega tablets\" (already in the table)",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Palbociclib",
-   "u": "/drugs/palbociclib/",
-   "s": "Corrected dosage forms: \"marketed in Singapore as an oral film-coated tablet\" → \"marketed in Singapore as…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Methotrexate",
-   "u": "/drugs/methotrexate/",
-   "s": "Removed: \"Two further licenses are valid: SIN00242P … and SIN17136P …\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Methionine",
-   "u": "/drugs/methionine/",
-   "s": "Removed: \"(plus one sterile peritoneal dialysis solution)\"",
-   "d": "2026-11-24"
+   "t": "Thiamine",
+   "u": "/drugs/thiamine/",
+   "s": "\"Five of the ten valid licences are shown.\" → The Quick Overview and the table above show the current number…",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Warfarin",
-   "u": "/drugs/warfarin/",
-   "s": "Removed: \"the Marevan 3 mg tablet (SIN08019P) is the one not shown above\"",
-   "d": "2026-11-24"
+   "t": "Zinc Gluconate",
+   "u": "/drugs/zinc-gluconate/",
+   "s": "\"Neither is directly about the infusion product registered in Singapore, but both are re…\" → Neither is…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Vinorelbine",
-   "u": "/drugs/vinorelbine/",
-   "s": "Corrected: \"Both an injectable and an oral route are available\" → only oral soft capsules",
-   "d": "2026-11-24"
+   "t": "Zinc Chloride",
+   "u": "/drugs/zinc-chloride/",
+   "s": "\"Zinc chloride is a trace element used in parenteral nutrition products, and it is regis…\" → Zinc chloride is…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valine",
-   "u": "/drugs/valine/",
-   "s": "Removed from the products not shown in the table: Trophamine, Vaminolact (already in the table) and Nutrineal…",
-   "d": "2026-11-24"
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "\"Zanubrutinib is already marketed in Singapore, but the evidence for this new indication…\" → For…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "Corrected: \"The remaining 10 registrations include amino acid, peritoneal dialysis, … (Nutrineal PD4, …)\" →…",
-   "d": "2026-11-24"
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "\"Voxilaprevir is an HCV NS3/4A protease inhibitor, marketed in Singapore as part of a fi…\" → Voxilaprevir is…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "Corrected: the product types that contain tryptophan",
-   "d": "2026-11-24"
+   "t": "Vonoprazan",
+   "u": "/drugs/vonoprazan/",
+   "s": "\"Both licences are valid single-ingredient products from Takeda Pharmaceutical Company L…\" → The products in…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Triprolidine",
-   "u": "/drugs/triprolidine/",
-   "s": "Corrected: the registrations not shown in the table",
-   "d": "2026-11-24"
+   "t": "Vitamin A",
+   "u": "/drugs/vitamin-a/",
+   "s": "\"All three licences are currently valid and for injectable products. No cancelled regist…\" → The products in…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Topiramate",
-   "u": "/drugs/topiramate/",
-   "s": "Corrected: \"The other five registrations are further strengths of Trokendi XR (50, 100 and 200 mg) and…",
-   "d": "2026-11-24"
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "\"All three licences are valid single-ingredient products (oral route) held by AbbVie.\" → The products in the…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Theophylline",
-   "u": "/drugs/theophylline/",
-   "s": "Removed: \"Three further licences are held: …\"",
-   "d": "2026-11-24"
+   "t": "Vasopressin",
+   "u": "/drugs/vasopressin/",
+   "s": "\"Vasopressin is a peptide hormone marketed in Singapore as an injection, but the data co…\" → Vasopressin is a…",
+   "d": "2026-12-01"
   }
  ],
  "files": {

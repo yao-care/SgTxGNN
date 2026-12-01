@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Cyproheptadine is an oral antihistamine tablet marketed in Singapore.
+Cyproheptadine is an oral antihistamine tablet that appears in the HSA register data compiled for this report.
 The TxGNN model predicts it may be effective for **nasal cavity disease**, but no clinical trials or publications were found to support this direction, so the prediction rests on the model alone.
+
+<!-- review:begin sg-lic-20261201s-cyproheptadine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Cyproheptadine is an oral antihistamine tablet marketed in Singapore." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-cyproheptadine-1 -->
 
 ## Quick Overview
 
@@ -69,7 +75,13 @@ According to the Clinical Pharmacology section of the US FDA-approved prescribin
 
 <!-- licenses:end -->
 
-The product is an oral tablet made by Yung Shin Pharmaceutical Ind Co Ltd. It is a single-ingredient product with a valid licence.
+The product is an oral tablet made by Yung Shin Pharmaceutical Ind Co Ltd. It is a single-ingredient product. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-cyproheptadine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "It is a single-ingredient product with a valid licence." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-cyproheptadine-2 -->
 
 ## Safety Considerations
 
@@ -104,11 +116,13 @@ The prediction has a high model score (0.9921) but no supporting clinical trials
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyproheptadine Hydrochloride Solution (cyproheptadine hydrochloride) prescribing information, Method Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1acfd050-6c07-a269-e063-6394a90a77e8) |
+| 2026-12-01 | "Cyproheptadine is an oral antihistamine tablet marketed in Singapore." → Cyproheptadine is an oral antihistamine tablet that appears in the HSA register data co… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "It is a single-ingredient product with a valid licence." → It is a single-ingredient product. The Quick Overview and the table above show the curr… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

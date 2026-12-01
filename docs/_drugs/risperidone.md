@@ -70,7 +70,13 @@ Currently no related literature available.
 
 ## Singapore Market Information
 
-Risperidone has 16 valid licences in Singapore, covering oral tablets, oral solutions and injectable products. The main ones are listed below.
+Risperidone's registrations in Singapore cover oral tablets, oral solutions and injectable products; the Quick Overview shows their current number and status. The main ones are listed below.
+
+<!-- review:begin sg-lic-20261201s-risperidone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Risperidone has 16 valid licences in Singapore, covering oral tablets, oral solutions and injectable products." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-risperidone-1 -->
 
 <!-- licenses:begin -->
 
@@ -108,11 +114,12 @@ The prediction has no supporting clinical trials or publications, so its evidenc
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data for risperidone is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Risperdal (risperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0) |
+| 2026-12-01 | "Risperidone has 16 valid licences in Singapore, covering oral tablets, oral solutions a…" → Risperidone's registrations in Singapore cover oral tablets, oral solutions and injecta… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

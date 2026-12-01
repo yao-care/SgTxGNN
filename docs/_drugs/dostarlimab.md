@@ -58,7 +58,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 <!-- licenses:end -->
 
-The product is an injectable (intravenous infusion) and is currently valid.
+The product is an injectable (intravenous infusion). The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-dostarlimab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The product is an injectable (intravenous infusion) and is currently valid." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-dostarlimab-1 -->
 
 ---
 
@@ -82,6 +88,18 @@ The product is an injectable (intravenous infusion) and is currently valid.
 For full safety information, please refer to the package insert.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "The product is an injectable (intravenous infusion) and is currently valid." → The product is an injectable (intravenous infusion). The Quick Overview and the table a… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -91,11 +91,11 @@ Currently no related literature available for myiasis.
 
 <!-- licenses:end -->
 
-No topical formulation is registered.
+The HSA data for this ingredient contain no topical formulation.
 
 <!-- review:begin sg-lic-20261106-griseofulvin-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "All three licences are valid single-ingredient oral products. No topical formulation is registered." Removed: the number or status of product registrations stated here did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+> **Review correction (2026-12-01)**: Originally stated: "All three licences are valid single-ingredient oral products. No topical formulation is registered." Removed: the number or status of product registrations stated here did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Updated 2026-12-01: fixed licence counts or status removed; the current number and status are in the Quick Overview and the table under Singapore Market Information. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261106-griseofulvin-1 -->
 
@@ -131,7 +131,13 @@ The prediction rests on model output alone. There are no clinical trials or publ
 - Package insert warnings and contraindications from the HSA, as the safety screening cannot proceed without them
 - Mechanism of action data
 - Any in vitro, animal or clinical evidence of griseofulvin activity against fly larvae (or, alternatively, a review of other predicted indications with more plausible links, such as systemic fungal infections)
-- Confirmation of route compatibility, since only oral tablets are registered in Singapore
+- Confirmation of route compatibility, since the local product in the HSA data is an oral tablet
+
+<!-- review:begin sg-lic-20261201s-griseofulvin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Confirmation of route compatibility, since only oral tablets are registered in Singapore" Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-griseofulvin-1 -->
 
 <!-- review:begin log -->
 
@@ -141,8 +147,9 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "All three licences are valid single-ingredient oral products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | Removed: "All three licences are valid single-ingredient oral products" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: griseofulvin prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98829d90-b289-4bec-a625-7af412a5cb2d) |
+| 2026-12-01 | "- Confirmation of route compatibility, since only oral tablets are registered in Singapore" → - Confirmation of route compatibility, since the local product in the HSA data is an or… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

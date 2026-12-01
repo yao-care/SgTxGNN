@@ -70,7 +70,13 @@ Currently no related literature available.
 
 ## Singapore Market Information
 
-Cyclophosphamide is marketed in Singapore, with five valid single-ingredient licences. The approved indication text is not recorded in the local data.
+The products in the table are single-ingredient products. The Quick Overview and the table above show the current number and status of HSA registrations. The approved indication text is not recorded in the local data.
+
+<!-- review:begin sg-lic-20261201s-cyclophosphamide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Cyclophosphamide is marketed in Singapore, with five valid single-ingredient licences." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-cyclophosphamide-1 -->
 
 <!-- licenses:begin -->
 
@@ -127,11 +133,12 @@ The prediction rests on a model score alone (Evidence Level L5), with no trials 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Frindovyx (cyclophosphamide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ad8ea65-4c98-487a-9c8d-df778765ec5e) |
+| 2026-12-01 | "Cyclophosphamide is marketed in Singapore, with five valid single-ingredient licences." → The products in the table are single-ingredient products. The Quick Overview and the ta… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

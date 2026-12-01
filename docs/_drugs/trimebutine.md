@@ -38,7 +38,13 @@ Evidence Level: **L2** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Trimebutine is an oral opioid-receptor-active gut motility modulator that is marketed in Singapore as a single-ingredient tablet. The TxGNN model predicts it may be useful for **migraine disorder**, but the support is limited to **0 registered clinical trials** and **3 publications**, only one of which is a randomized trial. The trial tested trimebutine as an add-on to a triptan, not as a stand-alone migraine treatment.
+Trimebutine is an oral opioid-receptor-active gut motility modulator; in the HSA register data compiled for this report it appears as a single-ingredient tablet. The TxGNN model predicts it may be useful for **migraine disorder**, but the support is limited to **0 registered clinical trials** and **3 publications**, only one of which is a randomized trial. The trial tested trimebutine as an add-on to a triptan, not as a stand-alone migraine treatment.
+
+<!-- review:begin sg-lic-20261201s-trimebutine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Trimebutine is an oral opioid-receptor-active gut motility modulator that is marketed in Singapore as a single-ingredient tablet." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-trimebutine-1 -->
 
 ---
 
@@ -113,6 +119,19 @@ The only controlled evidence is a single small trial of trimebutine combined wit
 - Full review of the 2006 cross-over trial (sample size, endpoints, effect size), and independent replication
 - A confirmatory trial in the adjunctive-use setting, if the research question is pursued
 - Merging the closely related migraine and headache predictions into one assessment
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Trimebutine is an oral opioid-receptor-active gut motility modulator that is marketed i…" → Trimebutine is an oral opioid-receptor-active gut motility modulator; in the HSA regist… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

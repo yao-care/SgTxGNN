@@ -71,7 +71,13 @@ Currently no related literature available.
 
 ## Singapore Market Information
 
-Six valid single-ingredient licences, all oral film-coated tablets. Approved indication text was not available for any of them.
+The registrations are for single-ingredient oral film-coated tablets. The Quick Overview and the table above show the current number and status of HSA registrations. Approved indication text was not available for any of them.
+
+<!-- review:begin sg-lic-20261201s-ofloxacin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Six valid single-ingredient licences, all oral film-coated tablets." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-ofloxacin-1 -->
 
 <!-- licenses:begin -->
 
@@ -87,7 +93,13 @@ Showing 5 of 6 HSA registrations.
 
 <!-- licenses:end -->
 
-A sixth licence, SIN13219P (FLOVID 200, HOVID Bhd., film-coated tablet), is also valid.
+The registrations also include SIN13219P (FLOVID 200, HOVID Bhd., film-coated tablet).
+
+<!-- review:begin sg-lic-20261201s-ofloxacin-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "A sixth licence, SIN13219P (FLOVID 200, HOVID Bhd., film-coated tablet), is also valid." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-ofloxacin-2 -->
 
 ## Safety Considerations
 
@@ -118,11 +130,13 @@ The prediction for hyperamylasemia has no trials, no literature, and no plausibl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ofloxacin Otic (ofloxacin) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42366170-e536-46a1-9735-d76e5820a9de) |
+| 2026-12-01 | "Six valid single-ingredient licences, all oral film-coated tablets." → The registrations are for single-ingredient oral film-coated tablets. The Quick Overvie… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "A sixth licence, SIN13219P (FLOVID 200, HOVID Bhd., film-coated tablet), is also valid." → The registrations also include SIN13219P (FLOVID 200, HOVID Bhd., film-coated tablet). | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

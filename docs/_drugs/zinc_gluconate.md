@@ -80,7 +80,13 @@ Currently no related literature available for anemia of prematurity.
 
 <!-- licenses:end -->
 
-The only registered product is an injectable (infusion) formulation made by Laboratoire AGUETTANT.
+The local product in the HSA data is an injectable (infusion) formulation made by Laboratoire AGUETTANT.
+
+<!-- review:begin sg-lic-20261201s-zinc_gluconate-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only registered product is an injectable (infusion) formulation made by Laboratoire AGUETTANT." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-zinc_gluconate-2 -->
 
 ## Safety Considerations
 
@@ -94,7 +100,13 @@ The only registered product is an injectable (infusion) formulation made by Labo
 - **Drug Interactions**: The interaction query returned 100 records. The ones listed here are mostly minor.
   - Moderate: alendronic acid, risedronic acid, ibandronate (bisphosphonates), tetracycline, baloxavir marboxil. These are likely chelation or absorption effects, so dosing separation may be needed.
   - Minor: immunosuppressants and biologics such as abatacept, adalimumab, azathioprine, baricitinib, belimumab, and corticosteroids such as hydrocortisone, dexamethasone, betamethasone and triamcinolone.
-- **Signals from literature retrieved for other predictions**: Intranasal zinc gluconate has been linked to loss of smell (anosmia), and chronic excess zinc intake has been linked to copper-deficiency anemia. Neither is directly about the infusion product registered in Singapore, but both are relevant to any new use.
+- **Signals from literature retrieved for other predictions**: Intranasal zinc gluconate has been linked to loss of smell (anosmia), and chronic excess zinc intake has been linked to copper-deficiency anemia. Neither is directly about the infusion product in the HSA data, but both are relevant to any new use.
+
+<!-- review:begin sg-lic-20261201s-zinc_gluconate-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Neither is directly about the infusion product registered in Singapore, but both are relevant to any new use." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-zinc_gluconate-3 -->
 
 Package insert warnings were not available for this report. Please refer to the package insert for full safety information.
 
@@ -103,7 +115,13 @@ Package insert warnings were not available for this report. Please refer to the 
 **Decision: Hold**
 
 **Rationale:**
-The prediction score is very high, but the evidence is model output only (L5), with no trials or publications for anemia of prematurity. Zinc's known potential to cause copper-deficiency anemia is a specific concern in preterm infants. The drug is registered in Singapore only as an infusion, and no approved indication text is available.
+The prediction score is very high, but the evidence is model output only (L5), with no trials or publications for anemia of prematurity. Zinc's known potential to cause copper-deficiency anemia is a specific concern in preterm infants. In the HSA register data compiled for this report, zinc gluconate appears as an infusion concentrate, and no approved indication text is available.
+
+<!-- review:begin sg-lic-20261201s-zinc_gluconate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is registered in Singapore only as an infusion, and no approved indication text is available." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-zinc_gluconate-1 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications from HSA (a blocking gap for safety screening)
@@ -134,11 +152,14 @@ Other predictions ranked by the model had similarly limited support, and none ch
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: zinc sulfate prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49698d00-f44b-4b1f-ae34-6b9067911757) |
+| 2026-12-01 | "The drug is registered in Singapore only as an infusion, and no approved indication tex…" → In the HSA register data compiled for this report, zinc gluconate appears as an infusio… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "The only registered product is an injectable (infusion) formulation made by Laboratoire…" → The local product in the HSA data is an injectable (infusion) formulation made by Labor… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Neither is directly about the infusion product registered in Singapore, but both are re…" → Neither is directly about the infusion product in the HSA data, but both are relevant t… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

@@ -81,7 +81,13 @@ Currently no related literature available.
 
 ## Singapore Market Information
 
-Topiramate has 10 valid single-ingredient registrations and none cancelled. The five main authorizations are below.
+Topiramate's registrations are for single-ingredient products; the Quick Overview shows their current number and status. The five main authorizations are below.
+
+<!-- review:begin sg-lic-20261201s-topiramate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Topiramate has 10 valid single-ingredient registrations and none cancelled." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-topiramate-1 -->
 
 <!-- licenses:begin -->
 
@@ -143,6 +149,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trokendi Xr (topiramate) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dc7957e-a3e5-46bb-aa66-f3250f872f5e) |
 | 2026-11-24 | Corrected: "The other five registrations are further strengths of Trokendi XR (50, 100 and 200 mg) and Topiron (25 and 100 mg)" → "… of Trokendi XR and Topiron" | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Topiramate has 10 valid single-ingredient registrations and none cancelled." → Topiramate's registrations are for single-ingredient products; the Quick Overview shows… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

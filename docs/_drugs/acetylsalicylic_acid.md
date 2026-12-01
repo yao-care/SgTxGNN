@@ -82,7 +82,13 @@ Showing 5 of 10 HSA registrations.
 
 <!-- licenses:end -->
 
-Aspirin is marketed in Singapore, and all local licences in the data compiled for this report are valid. Products are oral forms (enteric-coated tablets, plain tablets and capsules), several as single-ingredient aspirin.
+The Quick Overview and the table above show the current number and status of the local licences in the data compiled for this report. Products are oral forms (enteric-coated tablets, plain tablets and capsules), several as single-ingredient aspirin.
+
+<!-- review:begin sg-lic-20261201s-acetylsalicylic_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Aspirin is marketed in Singapore, and all local licences in the data compiled for this report are valid." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-acetylsalicylic_acid-1 -->
 
 ## Safety Considerations
 
@@ -107,11 +113,12 @@ The prediction has a high model score (0.9959) but no supporting trials or publi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for aspirin were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aspirin And Extended - Release Dipyridamole Capsules, 25 Mg / 200 Mg (aspirin and extended - release dipyridamole) prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6e652e1-b2e4-47ba-bed2-c5e902f8b8f1) |
+| 2026-12-01 | "Aspirin is marketed in Singapore, and all local licences in the data compiled for this …" → The Quick Overview and the table above show the current number and status of the local … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

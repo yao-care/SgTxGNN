@@ -62,7 +62,11 @@ Showing 5 of 6 HSA registrations.
 
 <!-- licenses:end -->
 
-A sixth licence (SIN15272P, Glyxambi 25 mg/5 mg) is also valid.
+<!-- review:begin sg-lic-20261201s-linagliptin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "A sixth licence (SIN15272P, Glyxambi 25 mg/5 mg) is also valid." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-linagliptin-1 -->
 
 ## Safety Considerations
 
@@ -75,6 +79,18 @@ A sixth licence (SIN15272P, Glyxambi 25 mg/5 mg) is also valid.
   - Minor examples are topical hydrocortisone and topical alclometasone.
 
 For the full warnings and contraindications, please refer to the package insert.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "A sixth licence (SIN15272P, Glyxambi 25 mg/5 mg) is also valid." → (removed) | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

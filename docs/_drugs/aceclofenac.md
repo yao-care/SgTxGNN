@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Aceclofenac is a non-steroidal anti-inflammatory drug (NSAID) that is marketed in Singapore.
+Aceclofenac is a non-steroidal anti-inflammatory drug (NSAID); in the HSA register data compiled for this report it appears as a film-coated tablet.
 The TxGNN model predicts it may be effective for **brachyolmia-amelogenesis imperfecta syndrome**,
 but **no clinical trials and no publications** currently support this direction. This is a model prediction only.
+
+<!-- review:begin sg-lic-20261201s-aceclofenac-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Aceclofenac is a non-steroidal anti-inflammatory drug (NSAID) that is marketed in Singapore." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-aceclofenac-1 -->
 
 ## Quick Overview
 
@@ -93,6 +99,19 @@ The prediction rests on the model score alone (Evidence Level L5). There are no 
 - Mechanism of action data for aceclofenac and a plausible biological link to this disease
 - Package insert warnings and contraindications from the HSA, so safety screening can begin
 - Any preclinical or clinical study that directly addresses brachyolmia-amelogenesis imperfecta syndrome
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Aceclofenac is a non-steroidal anti-inflammatory drug (NSAID) that is marketed in Singa…" → Aceclofenac is a non-steroidal anti-inflammatory drug (NSAID); in the HSA register data… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

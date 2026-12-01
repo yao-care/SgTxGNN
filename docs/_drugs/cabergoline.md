@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Cabergoline is an oral dopamine D2 receptor agonist marketed in Singapore.
+Cabergoline is an oral dopamine D2 receptor agonist that appears in the HSA register data compiled for this report.
 The TxGNN model predicts it may be relevant to **progeria-short stature-pigmented nevi syndrome**, but the data compiled for this report contain **no clinical trials and no publications** on this disease. The prediction rests on the model score alone.
+
+<!-- review:begin sg-lic-20261201s-cabergoline-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Cabergoline is an oral dopamine D2 receptor agonist marketed in Singapore." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-cabergoline-1 -->
 
 ## Quick Overview
 
@@ -69,7 +75,13 @@ Currently no related literature available.
 
 ## Singapore Market Information
 
-One valid single-ingredient licence is recorded, and no licences are cancelled.
+The product in the table is a single-ingredient product. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-cabergoline-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "One valid single-ingredient licence is recorded, and no licences are cancelled." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-cabergoline-2 -->
 
 <!-- licenses:begin -->
 
@@ -79,7 +91,13 @@ One valid single-ingredient licence is recorded, and no licences are cancelled.
 
 <!-- licenses:end -->
 
-The approved indication text is not recorded in the local data. The only registered route is oral.
+The approved indication text is not recorded in the local data. The local product in the HSA data is for oral use.
+
+<!-- review:begin sg-lic-20261201s-cabergoline-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only registered route is oral." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-cabergoline-3 -->
 
 ## Safety Considerations
 
@@ -108,11 +126,14 @@ The prediction has no supporting clinical trials, no publications and no identif
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: cabergoline prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e497366b-a124-4d7f-bd45-a883c392d4bb) |
+| 2026-12-01 | "Cabergoline is an oral dopamine D2 receptor agonist marketed in Singapore." → Cabergoline is an oral dopamine D2 receptor agonist that appears in the HSA register da… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "One valid single-ingredient licence is recorded, and no licences are cancelled." → The product in the table is a single-ingredient product. The Quick Overview and the tab… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "The only registered route is oral." → The local product in the HSA data is for oral use. | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

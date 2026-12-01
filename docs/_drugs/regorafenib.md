@@ -121,7 +121,13 @@ Package insert warnings and contraindications were not available. Please refer t
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-Regorafenib is marketed in Singapore and has randomised Phase 2 data in sarcoma. However, the liposarcoma-specific results (SARC024 and REGOSARC) did not show benefit and do not support routine use. The recommendation therefore applies only to a cautious, research-oriented approach. Given the negative randomised signal, a **Hold** for routine clinical use would also be defensible.
+Regorafenib has randomised Phase 2 data in sarcoma. However, the liposarcoma-specific results (SARC024 and REGOSARC) did not show benefit and do not support routine use. The recommendation therefore applies only to a cautious, research-oriented approach. Given the negative randomised signal, a **Hold** for routine clinical use would also be defensible.
+
+<!-- review:begin sg-lic-20261201s-regorafenib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Regorafenib is marketed in Singapore and has randomised Phase 2 data in sarcoma." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-regorafenib-1 -->
 
 **To proceed, the following is needed:**
 - Review of the Singapore package insert, including warnings, contraindications and approved indications, since the available record has none
@@ -134,11 +140,12 @@ Regorafenib is marketed in Singapore and has randomised Phase 2 data in sarcoma.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available from the drug database, so this description comes from the published literature" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Stivarga (regorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7) |
+| 2026-12-01 | "Regorafenib is marketed in Singapore and has randomised Phase 2 data in sarcoma." → Regorafenib has randomised Phase 2 data in sarcoma. | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

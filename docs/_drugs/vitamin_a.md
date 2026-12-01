@@ -89,7 +89,13 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-All three licences are currently valid and for injectable products. No cancelled registrations were found.
+The products in the table are injectable products. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-vitamin_a-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three licences are currently valid and for injectable products. No cancelled registrations were found." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-vitamin_a-1 -->
 
 ---
 
@@ -122,6 +128,19 @@ The prediction has a very high score from the TxGNN model (deep learning) but no
 - Any biological or clinical evidence linking vitamin A to prothrombin or coagulation-factor function
 - Package insert warnings and contraindications for the registered Singapore products
 - Consideration of other predicted indications for vitamin A with more evidence behind them. One example is perinatal disease, where systematic reviews of vitamin A in very-low-birth-weight infants exist. This is a separate question and would need its own evaluation.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All three licences are currently valid and for injectable products. No cancelled regist…" → The products in the table are injectable products. The Quick Overview and the table abo… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

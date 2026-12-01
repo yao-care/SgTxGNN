@@ -38,9 +38,15 @@ Evidence Level: **L2** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Propofol is an intravenous anaesthetic and sedative that is marketed in Singapore under 6 valid registrations.
+Propofol is an intravenous anaesthetic and sedative that appears in the HSA register data compiled for this report.
 The TxGNN model predicts it may be effective for **migraine disorder**, particularly acute and refractory migraine treated in the emergency department.
 Currently **3 clinical trials** (1 completed Phase 2/3) and **20 publications**, including several randomised trials and systematic reviews, support this direction.
+
+<!-- review:begin sg-lic-20261201s-propofol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Propofol is an intravenous anaesthetic and sedative that is marketed in Singapore under 6 valid registrations." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-propofol-1 -->
 
 ## Quick Overview
 
@@ -103,7 +109,13 @@ Showing 5 of 6 HSA registrations.
 
 <!-- licenses:end -->
 
-A sixth registration, SIN17047P (Baxter Propofol MCT-LCT Emulsion for Injection or Infusion 1% w/v, injection/emulsion), is also valid.
+The registrations also include SIN17047P (Baxter Propofol MCT-LCT Emulsion for Injection or Infusion 1% w/v, injection/emulsion).
+
+<!-- review:begin sg-lic-20261201s-propofol-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "A sixth registration, SIN17047P (Baxter Propofol MCT-LCT Emulsion for Injection or Infusion 1% w/v, injection/emulsion), is also valid." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-propofol-2 -->
 
 ## Safety Considerations
 
@@ -139,11 +151,13 @@ One completed Phase 2/3 trial in paediatric migraine, several randomised trials 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Diprivan (propofol) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3105799-a4b6-f3f4-e6e2-b2b29bbdb538) |
+| 2026-12-01 | "Propofol is an intravenous anaesthetic and sedative that is marketed in Singapore under…" → Propofol is an intravenous anaesthetic and sedative that appears in the HSA register da… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "A sixth registration, SIN17047P (Baxter Propofol MCT-LCT Emulsion for Injection or Infu…" → The registrations also include SIN17047P (Baxter Propofol MCT-LCT Emulsion for Injectio… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

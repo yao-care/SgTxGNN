@@ -38,7 +38,13 @@ Evidence Level: **L4** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Ribociclib is an oral CDK4/6 inhibitor marketed in Singapore as Kisqali. It is used for hormone receptor-positive, HER2-negative breast cancer. The TxGNN model predicts it may be effective for **myeloid leukemia**, but there are **0 clinical trials** and only **1 relevant preclinical publication** supporting this direction, so the prediction rests mainly on the model score.
+Ribociclib is an oral CDK4/6 inhibitor, listed in the HSA register data compiled for this report as Kisqali. It is used for hormone receptor-positive, HER2-negative breast cancer. The TxGNN model predicts it may be effective for **myeloid leukemia**, but there are **0 clinical trials** and only **1 relevant preclinical publication** supporting this direction, so the prediction rests mainly on the model score.
+
+<!-- review:begin sg-lic-20261201s-ribociclib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ribociclib is an oral CDK4/6 inhibitor marketed in Singapore as Kisqali." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-ribociclib-1 -->
 
 ## Quick Overview
 
@@ -115,11 +121,12 @@ The only support for myeloid leukemia is a high model score plus one indirect pr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8) |
+| 2026-12-01 | "Ribociclib is an oral CDK4/6 inhibitor marketed in Singapore as Kisqali." → Ribociclib is an oral CDK4/6 inhibitor, listed in the HSA register data compiled for th… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

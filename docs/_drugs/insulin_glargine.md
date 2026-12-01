@@ -78,13 +78,19 @@ Showing 5 of 6 HSA registrations.
 
 <!-- licenses:end -->
 
-One further registration, SIN15542P (Soliqua 100 units/ml + 33 mcg/ml pre-filled pen), is also valid. None is cancelled.
+The registrations also include SIN15542P (Soliqua 100 units/ml + 33 mcg/ml pre-filled pen). The Quick Overview and the table above show the current number and status of HSA registrations.
 
 <!-- review:begin sg-lic-20261106-insulin_glargine-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "All six registrations are single-ingredient entries and none is cancelled." Removed: the number or status of product registrations stated here did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+> **Review correction (2026-12-01)**: Originally stated: "All six registrations are single-ingredient entries and none is cancelled." Removed: the number or status of product registrations stated here did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Updated 2026-12-01: fixed licence counts or status removed; the current number and status are in the Quick Overview and the table under Singapore Market Information. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261106-insulin_glargine-1 -->
+
+<!-- review:begin sg-lic-20261201s-insulin_glargine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "One further registration, SIN15542P (Soliqua 100 units/ml + 33 mcg/ml pre-filled pen), is also valid." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-insulin_glargine-1 -->
 
 ## Safety Considerations
 
@@ -122,8 +128,9 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "All six registrations are single-ingredient entries and n" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | Removed: "All six registrations are single-ingredient entries and n" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Langlara (insulin glargine-aldy) prescribing information, Lanexa Biologics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5328761e-59d3-ca7a-e063-6394a90ae810) |
+| 2026-12-01 | "One further registration, SIN15542P (Soliqua 100 units/ml + 33 mcg/ml pre-filled pen), …" → The registrations also include SIN15542P (Soliqua 100 units/ml + 33 mcg/ml pre-filled p… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

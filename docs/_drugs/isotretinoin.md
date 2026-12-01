@@ -93,13 +93,19 @@ Showing 5 of 8 HSA registrations.
 
 <!-- licenses:end -->
 
-Eight licences are valid in total (all single-ingredient oral capsules).
+The registrations are for single-ingredient oral capsules; the Quick Overview and the table above show their current number and status.
 
 <!-- review:begin sg-lic-20261124b-isotretinoin-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "The remaining three are ROACCUTANE 20 mg (SIN04921P), ROACCUTANE 10 mg (SIN04920P) and NIMEGEN SOFT CAP. 10 mg (SIN10767P)." Removed: the licence(s) named here as additional to the table are already shown in the program-generated table above (HSA register of therapeutic products as of 2026-11-06), so the sentence no longer matches the table. The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261124b-isotretinoin-1 -->
+
+<!-- review:begin sg-lic-20261201s-isotretinoin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Eight licences are valid in total (all single-ingredient oral capsules)." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-isotretinoin-1 -->
 
 ## Safety Considerations
 
@@ -138,7 +144,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee) |
-| 2026-11-24 | Removed: "The remaining three are ROACCUTANE 20 mg … and NIMEGEN SOFT CAP. 10 mg (SIN10767P)." | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-11-24 | Removed: "The remaining three are ROACCUTANE 20 mg … and NIMEGEN SOFT CAP. 10 mg (SIN10767P)." | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Eight licences are valid in total (all single-ingredient oral capsules)." → The registrations are for single-ingredient oral capsules; the Quick Overview and the t… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

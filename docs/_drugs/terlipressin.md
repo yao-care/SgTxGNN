@@ -110,7 +110,13 @@ Pulmonary hypertension (TxGNN score 0.9956) is the only prediction in the top 10
 
 <!-- licenses:end -->
 
-Both are valid single-ingredient licences, and neither is cancelled.
+The products in the table are single-ingredient products. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-terlipressin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both are valid single-ingredient licences, and neither is cancelled." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-terlipressin-1 -->
 
 ---
 
@@ -135,6 +141,19 @@ There are no trials or relevant publications, no plausible mechanism, and no oph
 - Package insert warnings and contraindications, and the approved indications for the two Singapore licences
 - Detailed mechanism-of-action data (for example, from DrugBank)
 - For pulmonary hypertension: a systematic review and well-designed prospective studies that separate pulmonary from portal hypertension populations, plus a safety assessment of pulmonary vascular resistance effects
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Both are valid single-ingredient licences, and neither is cancelled." → The products in the table are single-ingredient products. The Quick Overview and the ta… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

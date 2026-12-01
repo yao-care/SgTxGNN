@@ -81,11 +81,17 @@ Currently no related literature available for this disease.
 
 | Item | Content |
 |------|------|
-| Cytotoxicity Classification | Uracil itself is a nucleobase; it is marketed locally in a fluoropyrimidine-based (cytotoxic) combination capsule, so the product is conventional cytotoxic chemotherapy |
+| Cytotoxicity Classification | Uracil itself is a nucleobase; in the local HSA data it appears in a fluoropyrimidine-based (cytotoxic) combination capsule, so the product is conventional cytotoxic chemotherapy |
 | Myelosuppression Risk | Please refer to the package insert warnings and precautions |
 | Emetogenicity Classification | Please refer to the package insert warnings and precautions |
 | Monitoring Items | Please refer to the package insert warnings and precautions (typically CBC, liver and renal function) |
 | Handling Protection | Follow local cytotoxic drug handling regulations for the combination product |
+
+<!-- review:begin sg-lic-20261201s-uracil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Cytotoxicity Classification / Uracil itself is a nucleobase; it is marketed locally in a fluoropyrimidine-based (cytotoxic) combination capsule, so the product is conventional cytotoxic chemotherapy" Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-uracil-1 -->
 
 ## Safety Considerations
 
@@ -103,6 +109,18 @@ The prediction has a high model score (0.9936) but no supporting trials or publi
 - Mechanism of action data for uracil
 - Package insert warnings and contraindications for safety screening
 - A clear clinical rationale, given that benign lesions are normally managed by observation or endoscopic/surgical removal
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "&#124; Cytotoxicity Classification &#124; Uracil itself is a nucleobase; it is marketed locally i…" → &#124; Cytotoxicity Classification &#124; Uracil itself is a nucleobase; in the local HSA data it… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

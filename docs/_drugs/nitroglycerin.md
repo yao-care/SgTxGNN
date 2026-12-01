@@ -107,7 +107,13 @@ In pulmonary hypertension the same pathway can lower pulmonary vascular resistan
 
 <!-- licenses:end -->
 
-All five registrations are valid single-ingredient products. No inhaled or nebulized product is registered, so the route studied for pulmonary hypertension would be off-label in Singapore.
+The products in the table are single-ingredient products. The Quick Overview and the table above show the current number and status of HSA registrations. No inhaled or nebulized product is registered, so the route studied for pulmonary hypertension would be off-label in Singapore.
+
+<!-- review:begin sg-lic-20261201s-nitroglycerin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All five registrations are valid single-ingredient products." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-nitroglycerin-1 -->
 
 ---
 
@@ -151,11 +157,12 @@ All five registrations are valid single-ingredient products. No inhaled or nebul
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nitroglycerin Lingual (nitroglycerin) prescribing information, Allegis Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fadd07b7-189b-4678-ad0f-bf1e4d3d1300) |
+| 2026-12-01 | "All five registrations are valid single-ingredient products." → The products in the table are single-ingredient products. The Quick Overview and the ta… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

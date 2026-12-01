@@ -83,7 +83,13 @@ This is a single, very small, uncontrolled report. It is hypothesis-generating o
 
 <!-- licenses:end -->
 
-Manufacturer: Pfizer Manufacturing Deutschland GmbH. This is the only valid single-ingredient registration.
+Manufacturer: Pfizer Manufacturing Deutschland GmbH. The product in the table is a single-ingredient product. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-doxazosin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This is the only valid single-ingredient registration." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-doxazosin-1 -->
 
 ## Safety Considerations
 
@@ -108,7 +114,13 @@ The package insert warnings and contraindications for the Singapore-registered p
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests mainly on a computational score and a single small, uncontrolled 1997 case series. There are no registered trials, and the mechanistic rationale is indirect. Doxazosin is already marketed in Singapore, which lowers access barriers, but the evidence is not yet sufficient to move forward. The migraine hypothesis may be kept as a research question.
+The prediction rests mainly on a computational score and a single small, uncontrolled 1997 case series. There are no registered trials, and the mechanistic rationale is indirect. The evidence is not yet sufficient to move forward; the Quick Overview shows doxazosin's current HSA registration status. The migraine hypothesis may be kept as a research question.
+
+<!-- review:begin sg-lic-20261201s-doxazosin-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Doxazosin is already marketed in Singapore, which lowers access barriers, but the evidence is not yet sufficient to move forward." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-doxazosin-2 -->
 
 **To proceed, the following is needed:**
 - Singapore package insert warnings and contraindications (a blocking gap for safety screening)
@@ -121,11 +133,13 @@ The prediction rests mainly on a computational score and a single small, uncontr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cardura (doxazosin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e1f5e49-2da1-43ab-9795-228a8bcc5a82) |
+| 2026-12-01 | "This is the only valid single-ingredient registration." → The product in the table is a single-ingredient product. The Quick Overview and the tab… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Doxazosin is already marketed in Singapore, which lowers access barriers, but the evide…" → The evidence is not yet sufficient to move forward; the Quick Overview shows doxazosin'… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

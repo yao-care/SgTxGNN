@@ -95,7 +95,13 @@ The mechanism above comes from the literature compiled for this report. Accordin
 
 <!-- licenses:end -->
 
-All listed licences are currently valid, and the product is available as an oral tablet. The approved indication text is not recorded in the local data.
+The products in the table are oral tablets. The Quick Overview and the table above show the current number and status of HSA registrations. The approved indication text is not recorded in the local data.
+
+<!-- review:begin sg-lic-20261201s-sorafenib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All listed licences are currently valid, and the product is available as an oral tablet." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-sorafenib-1 -->
 
 ## Cytotoxicity
 
@@ -134,11 +140,12 @@ The prediction score is very high (0.9982), but no study tests sorafenib in lipo
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data from the drug database are not available. The mechanism above comes from the literature compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Nexavar (sorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50667e4-5ebc-4968-a646-d605058dbef0) |
+| 2026-12-01 | "All listed licences are currently valid, and the product is available as an oral tablet." → The products in the table are oral tablets. The Quick Overview and the table above show… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

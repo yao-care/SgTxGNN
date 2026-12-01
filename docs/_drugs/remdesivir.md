@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Remdesivir is a nucleotide analogue antiviral that inhibits viral RNA polymerase. It is marketed in Singapore as an intravenous infusion, and the approved indication text is not available in the data compiled for this report.
+Remdesivir is a nucleotide analogue antiviral that inhibits viral RNA polymerase. In the HSA register data compiled for this report it appears as an intravenous infusion product, and the approved indication text is not available in those data.
 The TxGNN model predicts it may be effective for **multiple endocrine neoplasia** (score 0.9950), but there are **0 clinical trials** and **0 publications** supporting this prediction.
 This is a model prediction only, with no identifiable mechanistic link.
+
+<!-- review:begin sg-lic-20261201s-remdesivir-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "It is marketed in Singapore as an intravenous infusion, and the approved indication text is not available in the data compiled for this report." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-remdesivir-1 -->
 
 ---
 
@@ -129,11 +135,12 @@ The prediction rests on model output alone (evidence level L5). There are no tri
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Veklury (remdesivir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0978fa8-53ff-4ca2-82a7-567fd3e958ca) |
+| 2026-12-01 | "It is marketed in Singapore as an intravenous infusion, and the approved indication tex…" → In the HSA register data compiled for this report it appears as an intravenous infusion… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

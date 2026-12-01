@@ -81,7 +81,13 @@ Currently no related clinical trials registered.
 
 ## Singapore Market Information
 
-All 8 registrations are valid single-ingredient oral film-coated tablets (10 mg). The licence records contain no approved indication text. The five listed below are a selection.
+The registrations are for single-ingredient oral film-coated tablets (10 mg). The Quick Overview and the table above show the current number and status of HSA registrations. The licence records contain no approved indication text. The five listed below are a selection.
+
+<!-- review:begin sg-lic-20261201s-memantine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 8 registrations are valid single-ingredient oral film-coated tablets (10 mg)." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-memantine-1 -->
 
 <!-- licenses:begin -->
 
@@ -144,11 +150,12 @@ The pulmonary hypertension prediction scores very high (0.9954), but there are n
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e) |
+| 2026-12-01 | "All 8 registrations are valid single-ingredient oral film-coated tablets (10 mg)." → The registrations are for single-ingredient oral film-coated tablets (10 mg). The Quick… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

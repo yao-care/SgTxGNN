@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Vasopressin is a peptide hormone marketed in Singapore as an injection, but the data compiled for this report do not specify an approved indication.
+Vasopressin is a peptide hormone that appears in the HSA register data compiled for this report as an injection, but those data do not specify an approved indication.
 The TxGNN model predicts it may be effective for **congenital prothrombin deficiency**, but **no clinical trials** and only **3 publications** exist, and none of them study vasopressin in this condition.
 The prediction rests essentially on model output alone, so the evidence is weak.
+
+<!-- review:begin sg-lic-20261201s-vasopressin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Vasopressin is a peptide hormone marketed in Singapore as an injection, but the data compiled for this report do not specify an approved indication." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-vasopressin-1 -->
 
 ## Quick Overview
 
@@ -112,11 +118,12 @@ No clinical trials exist, the literature concerns desmopressin in factor VIII/V 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data for vasopressin is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vasostrict (vasopressin) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1147beb-743e-4c62-8927-91192447f8b8) |
+| 2026-12-01 | "Vasopressin is a peptide hormone marketed in Singapore as an injection, but the data co…" → Vasopressin is a peptide hormone that appears in the HSA register data compiled for thi… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

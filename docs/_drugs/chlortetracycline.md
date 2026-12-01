@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Chlortetracycline is a tetracycline-class antibiotic that is registered in Singapore as an ophthalmic ointment.
+Chlortetracycline is a tetracycline-class antibiotic; in the HSA register data compiled for this report it appears as an ophthalmic ointment.
 The TxGNN model predicts it may be effective for **postinfectious vasculitis**,
 but **no clinical trials and no publications** currently support this prediction, so it rests on the model prediction alone.
+
+<!-- review:begin sg-lic-20261201s-chlortetracycline-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Chlortetracycline is a tetracycline-class antibiotic that is registered in Singapore as an ophthalmic ointment." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-chlortetracycline-1 -->
 
 ## Quick Overview
 
@@ -87,13 +93,33 @@ Please refer to the package insert for safety information. No drug interaction r
 **Decision: Hold**
 
 **Rationale:**
-The prediction has a high model score (0.9982) but no supporting clinical trials or publications, so the evidence level is L5. The only registered product is a topical ophthalmic ointment, and its suitability for a systemic post-infectious inflammatory condition is not established.
+The prediction has a high model score (0.9982) but no supporting clinical trials or publications, so the evidence level is L5. The local product in the HSA data is a topical ophthalmic ointment, and its suitability for a systemic post-infectious inflammatory condition is not established.
+
+<!-- review:begin sg-lic-20261201s-chlortetracycline-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only registered product is a topical ophthalmic ointment, and its suitability for a systemic post-infectious inflammatory condition is not established." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-chlortetracycline-2 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications from the Singapore regulator (HSA), which are currently missing and block safety screening
 - Detailed mechanism of action data
 - Preclinical or clinical studies that directly examine chlortetracycline in postinfectious vasculitis
 - An assessment of route and formulation compatibility with the intended use
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Chlortetracycline is a tetracycline-class antibiotic that is registered in Singapore as…" → Chlortetracycline is a tetracycline-class antibiotic; in the HSA register data compiled… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "The only registered product is a topical ophthalmic ointment, and its suitability for a…" → The local product in the HSA data is a topical ophthalmic ointment, and its suitability… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

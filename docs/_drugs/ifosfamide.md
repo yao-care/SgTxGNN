@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Ifosfamide is an alkylating chemotherapy drug that is registered in Singapore as an injectable anticancer product. The TxGNN model predicts it may be effective for **female breast carcinoma**. Support comes from **6 clinical trials** (mostly older, early-phase, combination-regimen studies) and **about 20 publications** (reviews, Phase 2 studies and small cohorts), but no completed randomized Phase 2/3 trial isolates ifosfamide's effect in breast cancer.
+Ifosfamide is an alkylating chemotherapy drug; in the HSA register data compiled for this report it appears as an injectable anticancer product. The TxGNN model predicts it may be effective for **female breast carcinoma**. Support comes from **6 clinical trials** (mostly older, early-phase, combination-regimen studies) and **about 20 publications** (reviews, Phase 2 studies and small cohorts), but no completed randomized Phase 2/3 trial isolates ifosfamide's effect in breast cancer.
+
+<!-- review:begin sg-lic-20261201s-ifosfamide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ifosfamide is an alkylating chemotherapy drug that is registered in Singapore as an injectable anticancer product." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-ifosfamide-1 -->
 
 ---
 
@@ -147,11 +153,12 @@ The breast cancer evidence is mostly older Phase 1/2 work and reviews, and ifosf
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description reflects the drug's established pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Ifex (ifosfamide) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7241707-7538-4d1a-91e7-3a25a91e0b9a) |
+| 2026-12-01 | "Ifosfamide is an alkylating chemotherapy drug that is registered in Singapore as an inj…" → Ifosfamide is an alkylating chemotherapy drug; in the HSA register data compiled for th… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

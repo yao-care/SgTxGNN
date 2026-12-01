@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Lurbinectedin is an injectable anticancer drug registered in Singapore as a single-ingredient product (ZEPZELCA). The TxGNN model predicts it may be effective for **multiple endocrine neoplasia**, but there are currently **0 clinical trials** and **0 publications** supporting this prediction, so it rests on the model's computation alone.
+Lurbinectedin is an injectable anticancer drug, listed in the HSA register data compiled for this report as a single-ingredient product (ZEPZELCA). The TxGNN model predicts it may be effective for **multiple endocrine neoplasia**, but there are currently **0 clinical trials** and **0 publications** supporting this prediction, so it rests on the model's computation alone.
+
+<!-- review:begin sg-lic-20261201s-lurbinectedin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Lurbinectedin is an injectable anticancer drug registered in Singapore as a single-ingredient product (ZEPZELCA)." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-lurbinectedin-1 -->
 
 ## Quick Overview
 
@@ -108,6 +114,19 @@ The prediction is supported only by the TxGNN model score, with no registered cl
 - A literature and trial search specific to lurbinectedin in neuroendocrine or multiple endocrine neoplasia-related tumours
 - Preclinical or early-phase clinical evidence in the predicted indication
 - A review of the major drug interactions and a safety monitoring plan
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Lurbinectedin is an injectable anticancer drug registered in Singapore as a single-ingr…" → Lurbinectedin is an injectable anticancer drug, listed in the HSA register data compile… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

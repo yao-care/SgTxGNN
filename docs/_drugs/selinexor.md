@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Selinexor is an oral XPO1 (exportin 1) inhibitor marketed in Singapore as XPOVIO, but the registered indication text is not available in the data compiled for this report.
+Selinexor is an oral XPO1 (exportin 1) inhibitor, listed in the HSA register data compiled for this report as XPOVIO, but the registered indication text is not available in those data.
 The TxGNN model's top-ranked prediction is **drug-induced osteoporosis**, which has **no clinical trials and no publications** behind it, so it is a computational prediction only.
+
+<!-- review:begin sg-lic-20261201s-selinexor-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Selinexor is an oral XPO1 (exportin 1) inhibitor marketed in Singapore as XPOVIO, but the registered indication text is not available in the data compiled for this report." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-selinexor-1 -->
 
 ## Quick Overview
 
@@ -133,11 +139,12 @@ The top prediction, drug-induced osteoporosis, rests on a model score alone (L5)
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xpovio (selinexor) prescribing information, Karyopharm Therapeutics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6dd2682-75a6-4863-90a8-a3197f6f78a8) |
+| 2026-12-01 | "Selinexor is an oral XPO1 (exportin 1) inhibitor marketed in Singapore as XPOVIO, but t…" → Selinexor is an oral XPO1 (exportin 1) inhibitor, listed in the HSA register data compi… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

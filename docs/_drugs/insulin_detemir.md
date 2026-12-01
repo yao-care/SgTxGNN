@@ -108,7 +108,13 @@ The 10 most relevant of the 20 publications are listed below, with randomised tr
 
 <!-- licenses:end -->
 
-Both licences are valid single-ingredient products from Novo Nordisk, and none has been cancelled.
+The products in the table are single-ingredient products from Novo Nordisk. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-insulin_detemir-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both licences are valid single-ingredient products from Novo Nordisk, and none has been cancelled." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-insulin_detemir-2 -->
 
 ## Safety Considerations
 
@@ -126,7 +132,13 @@ Please refer to the package insert for warnings and contraindications.
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-Multiple completed Phase 3 trials and several systematic reviews support insulin detemir in type 1 diabetes, and two licences are valid in Singapore. This is an established use, not a new indication. Any further work should be framed as confirming and positioning existing use. The other predicted indications (ranks 2–10) have no supporting evidence and should remain on Hold, except pancreatic agenesis, which is best treated as a research question.
+Multiple completed Phase 3 trials and several systematic reviews support insulin detemir in type 1 diabetes; the Quick Overview shows its current HSA registration status. This is an established use, not a new indication. Any further work should be framed as confirming and positioning existing use. The other predicted indications (ranks 2–10) have no supporting evidence and should remain on Hold, except pancreatic agenesis, which is best treated as a research question.
+
+<!-- review:begin sg-lic-20261201s-insulin_detemir-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Multiple completed Phase 3 trials and several systematic reviews support insulin detemir in type 1 diabetes, and two licences are valid in Singapore." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-insulin_detemir-1 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications from the HSA, which are currently missing
@@ -139,11 +151,13 @@ Multiple completed Phase 3 trials and several systematic reviews support insulin
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Levemir (insulin detemir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82192527-99aa-4b53-8ce9-9173668d309c) |
+| 2026-12-01 | "Multiple completed Phase 3 trials and several systematic reviews support insulin detemi…" → Multiple completed Phase 3 trials and several systematic reviews support insulin detemi… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Both licences are valid single-ingredient products from Novo Nordisk, and none has been…" → The products in the table are single-ingredient products from Novo Nordisk. The Quick O… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

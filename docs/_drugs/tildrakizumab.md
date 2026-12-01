@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Tildrakizumab is an anti-IL-23 p19 monoclonal antibody that is registered and marketed in Singapore as ILUMYA, but the registration record compiled for this report does not list an approved indication.
+Tildrakizumab is an anti-IL-23 p19 monoclonal antibody, listed in the HSA register data compiled for this report as ILUMYA, but the registration record compiled for this report does not list an approved indication.
 The TxGNN model predicts it may be effective for **severe nonproliferative diabetic retinopathy**.
 Currently there are **0 clinical trials** and **0 publications** supporting this prediction, so it rests on the computational score alone.
+
+<!-- review:begin sg-lic-20261201s-tildrakizumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Tildrakizumab is an anti-IL-23 p19 monoclonal antibody that is registered and marketed in Singapore as ILUMYA, but the registration record compiled for this report does not list an approved indication." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-tildrakizumab-1 -->
 
 ## Quick Overview
 
@@ -92,7 +98,13 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-The manufacturer is Vetter Pharma-Fertigung GmbH & Co. Kommanditgesellschaft. The product is an injectable only, and the licence is valid.
+The manufacturer is Vetter Pharma-Fertigung GmbH & Co. Kommanditgesellschaft. The product is an injectable. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-tildrakizumab-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The product is an injectable only, and the licence is valid." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-tildrakizumab-2 -->
 
 ## Safety Considerations
 
@@ -122,11 +134,13 @@ The prediction is supported only by a model score. There are no clinical trials 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ilumya (tildrakizumab-asmn) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6a322bb-51b9-4f0e-8642-62a9682ffcde) |
+| 2026-12-01 | "Tildrakizumab is an anti-IL-23 p19 monoclonal antibody that is registered and marketed …" → Tildrakizumab is an anti-IL-23 p19 monoclonal antibody, listed in the HSA register data… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "The product is an injectable only, and the licence is valid." → The product is an injectable. The Quick Overview and the table above show the current n… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

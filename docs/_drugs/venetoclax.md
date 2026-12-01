@@ -92,7 +92,13 @@ Currently no related literature available for this specific indication.
 
 <!-- licenses:end -->
 
-All three licences are valid single-ingredient products (oral route) held by AbbVie. Approved indication text is not recorded for these licences.
+The products in the table are single-ingredient products (oral route) held by AbbVie. The Quick Overview and the table above show the current number and status of HSA registrations. Approved indication text is not recorded for these licences.
+
+<!-- review:begin sg-lic-20261201s-venetoclax-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three licences are valid single-ingredient products (oral route) held by AbbVie." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-venetoclax-1 -->
 
 ---
 
@@ -137,11 +143,12 @@ The prediction is mechanistically plausible but has no trials or publications sp
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
+| 2026-12-01 | "All three licences are valid single-ingredient products (oral route) held by AbbVie." → The products in the table are single-ingredient products (oral route) held by AbbVie. T… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Ergometrine is an ergot alkaloid uterotonic, and in Singapore it is registered as a single-ingredient injection (Syntometrine Injection).
+Ergometrine is an ergot alkaloid uterotonic; in the HSA register data compiled for this report it appears in a combination injection (Syntometrine Injection).
 The TxGNN model predicts it may be effective for **hypertrichosis**, but **no clinical trials and no publications** support this prediction.
 It is a computational signal only, and a plausible biological link has not been identified.
+
+<!-- review:begin sg-lic-20261201s-ergometrine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ergometrine is an ergot alkaloid uterotonic, and in Singapore it is registered as a single-ingredient injection (Syntometrine Injection)." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-ergometrine-1 -->
 
 ## Quick Overview
 
@@ -103,6 +109,19 @@ The prediction has no trial or literature support and no plausible mechanistic l
 - Mechanism of action data
 - A documented biological hypothesis linking ergometrine to hair growth before any further evaluation
 - If migraine is pursued, studies that directly assess ergometrine, together with a vascular safety assessment
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Ergometrine is an ergot alkaloid uterotonic, and in Singapore it is registered as a sin…" → Ergometrine is an ergot alkaloid uterotonic; in the HSA register data compiled for this… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

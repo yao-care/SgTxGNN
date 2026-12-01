@@ -56,13 +56,31 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 <!-- licenses:end -->
 
-The only registered product is an injectable formulation, so any use in acne would need a route-compatibility assessment (for example, a topical or oral product).
+The local product in the HSA data is an injectable formulation, so any use in acne would need a route-compatibility assessment (for example, a topical or oral product).
+
+<!-- review:begin sg-lic-20261201s-artesunate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only registered product is an injectable formulation, so any use in acne would need a route-compatibility assessment (for example, a topical or oral product)." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-artesunate-1 -->
 
 ## Safety Considerations
 
 - **Drug Interactions**: 74 interactions were identified. Among those listed, one is classified as **Major**: eluxadoline. The others shown are Moderate, including eliglustat, rolapitant, cobicistat, eltrombopag, fostamatinib, alpelisib, valsartan, apalutamide, atazanavir, axitinib, brigatinib, cabozantinib, diclofenac, capmatinib, carbamazepine, ceritinib, crizotinib, daclatasvir and darolutamide.
 
 Please refer to the package insert for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "The only registered product is an injectable formulation, so any use in acne would need…" → The local product in the HSA data is an injectable formulation, so any use in acne woul… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -100,18 +100,25 @@ The only support is two preclinical rat electrophysiology studies and a high mod
 - Package insert warnings and contraindications from HSA (currently missing and blocking safety screening)
 - Detailed mechanism of action data
 - Preclinical studies testing sulpiride directly in inherited retinal dystrophy models, with functional and structural outcomes
-- Assessment of whether systemic dosing is feasible, or whether an ocular route would be needed (route compatibility has not been assessed; only an oral tablet is registered in Singapore)
+- Assessment of whether systemic dosing is feasible, or whether an ocular route would be needed (route compatibility has not been assessed; the local product in the HSA data is an oral tablet)
 - A safety review for long-term use in the target population, since sulpiride is an antipsychotic
+
+<!-- review:begin sg-lic-20261201s-sulpiride-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Assessment of whether systemic dosing is feasible, or whether an ocular route would be needed (route compatibility has not been assessed; only an oral tablet is registered in Singapore)" Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-sulpiride-1 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL26 (sulpiride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL26) |
+| 2026-12-01 | "- Assessment of whether systemic dosing is feasible, or whether an ocular route would b…" → - Assessment of whether systemic dosing is feasible, or whether an ocular route would b… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

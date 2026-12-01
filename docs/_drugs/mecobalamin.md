@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Mecobalamin (methylcobalamin, the coenzyme form of vitamin B12) is registered in Singapore in four single-ingredient products, but the data compiled for this report do not list an approved indication text.
+Mecobalamin (methylcobalamin, the coenzyme form of vitamin B12) appears in the HSA register data compiled for this report in single-ingredient products, but those data do not list an approved indication text.
 The TxGNN model ranks **sclerosing cholangitis** as its top prediction, but this is a computational prediction only, with **0 clinical trials** and **0 publications** supporting it.
 The only publication found for any of the top 10 predictions concerns colorectal cancer (a 1989 study of supportive care after rectal cancer surgery), and it does not address the sclerosing cholangitis prediction.
+
+<!-- review:begin sg-lic-20261201s-mecobalamin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Mecobalamin (methylcobalamin, the coenzyme form of vitamin B12) is registered in Singapore in four single-ingredient products, but the data compiled for this report do not list an approved indication text." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-mecobalamin-1 -->
 
 ---
 
@@ -123,6 +129,19 @@ The sclerosing cholangitis prediction rests only on a model score, with no clini
 - A systematic literature search for mecobalamin in sclerosing cholangitis and other cholestatic liver diseases
 - Review of the knowledge-graph contraindication signals, especially chronic atrophic gastritis and Leber hereditary optic neuropathy
 - Assessment of route compatibility (oral and injectable forms are available in Singapore) once a credible mechanistic rationale exists
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Mecobalamin (methylcobalamin, the coenzyme form of vitamin B12) is registered in Singap…" → Mecobalamin (methylcobalamin, the coenzyme form of vitamin B12) appears in the HSA regi… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

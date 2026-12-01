@@ -86,7 +86,13 @@ Currently no related literature available for the top-ranked prediction. The tab
 
 ## Singapore Market Information
 
-All 14 licences are valid single-ingredient products. Indication text is not recorded for any of them. The five main authorisations are listed below.
+The registrations are for single-ingredient products. The Quick Overview and the table above show the current number and status of HSA registrations. Indication text is not recorded for any of them. The five main authorisations are listed below.
+
+<!-- review:begin sg-lic-20261201s-mesalazine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 14 licences are valid single-ingredient products." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-mesalazine-1 -->
 
 <!-- licenses:begin -->
 
@@ -142,6 +148,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lialda (mesalamine) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3098a080-be86-4265-9818-7fc4beab77b7) |
 | 2026-11-24 | Corrected: the products listed as the remaining licences (Pentasa, Salofalk, Asacol, Mezavant XL) | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "All 14 licences are valid single-ingredient products." → The registrations are for single-ingredient products. The Quick Overview and the table … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

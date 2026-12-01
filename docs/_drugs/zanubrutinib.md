@@ -145,7 +145,13 @@ Package insert warnings and contraindications were not available for this report
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN score is high, but no clinical study has tested zanubrutinib in myeloid leukemia. The only trial retrieved is a Phase 1 study of a different drug, and the supporting literature concerns B-cell malignancies. Zanubrutinib is already marketed in Singapore, but the evidence for this new indication is limited to a mechanistic hypothesis.
+The TxGNN score is high, but no clinical study has tested zanubrutinib in myeloid leukemia. The only trial retrieved is a Phase 1 study of a different drug, and the supporting literature concerns B-cell malignancies. For zanubrutinib, the evidence for this new indication is limited to a mechanistic hypothesis.
+
+<!-- review:begin sg-lic-20261201s-zanubrutinib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Zanubrutinib is already marketed in Singapore, but the evidence for this new indication is limited to a mechanistic hypothesis." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-zanubrutinib-1 -->
 
 **To proceed, the following is needed:**
 - Preclinical or early clinical data on zanubrutinib in myeloid leukemia (AML or CML)
@@ -158,11 +164,12 @@ The TxGNN score is high, but no clinical study has tested zanubrutinib in myeloi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Brukinsa (zanubrutinib) prescribing information, BeOne Medicines USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902) |
+| 2026-12-01 | "Zanubrutinib is already marketed in Singapore, but the evidence for this new indication…" → For zanubrutinib, the evidence for this new indication is limited to a mechanistic hypo… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

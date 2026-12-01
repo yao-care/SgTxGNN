@@ -77,7 +77,13 @@ Currently no related literature available.
 
 ## Singapore Market Information
 
-All six licences are valid single-ingredient 2% w/w ointments. The five main ones are listed below. No approved-indication text is recorded for any of them.
+The registrations are for single-ingredient 2% w/w ointments. The Quick Overview and the table above show the current number and status of HSA registrations. The five main ones are listed below. No approved-indication text is recorded for any of them.
+
+<!-- review:begin sg-lic-20261201s-mupirocin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All six licences are valid single-ingredient 2% w/w ointments." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-mupirocin-1 -->
 
 <!-- licenses:begin -->
 
@@ -113,6 +119,18 @@ The prediction rests on model score alone, with no trials or literature. A topic
 - A rationale for a systemic or intrapleural formulation, with pharmacokinetic and safety data, if this indication is to be pursued at all.
 - Package insert warnings and contraindications from the Singapore Health Sciences Authority (HSA).
 - Detailed mechanism of action data from DrugBank.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All six licences are valid single-ingredient 2% w/w ointments." → The registrations are for single-ingredient 2% w/w ointments. The Quick Overview and th… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

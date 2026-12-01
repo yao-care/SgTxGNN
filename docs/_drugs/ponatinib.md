@@ -78,7 +78,13 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-Both licences are single-ingredient products, currently valid, and manufactured by Patheon Inc. and Takeda Ireland Limited.
+The products in the table are single-ingredient products manufactured by Patheon Inc. and Takeda Ireland Limited. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-ponatinib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both licences are single-ingredient products, currently valid, and manufactured by Patheon Inc. and Takeda Ireland Limited." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-ponatinib-1 -->
 
 ## Cytotoxicity
 
@@ -122,11 +128,12 @@ Among the other top-ranked predictions, **liposarcoma** has the most relevant su
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Iclusig (ponatinib hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=16d804b6-4957-43ee-b18c-3b36ec37c5ac) |
+| 2026-12-01 | "Both licences are single-ingredient products, currently valid, and manufactured by Path…" → The products in the table are single-ingredient products manufactured by Patheon Inc. a… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

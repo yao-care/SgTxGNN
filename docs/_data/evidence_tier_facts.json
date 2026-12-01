@@ -9,7 +9,7 @@
   "with_current": 44,
   "none_current": 0,
   "without_data": 1,
-  "with_reviews": 44,
+  "with_reviews": 45,
   "rows": [
    {
     "t": "Bendamustine",
@@ -29,8 +29,8 @@
     "i": "myelodysplastic syndrome",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both are single-ingredient products with valid status.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -40,8 +40,8 @@
     "i": "myeloid leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not recorded in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "\"The drug is already marketed in Singapore as a single-ingredient product.\" → (removed)",
     "x": 0
    },
    {
@@ -62,8 +62,8 @@
     "i": "Ewing sarcoma",
     "lt": 11,
     "lv": 11,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data was not available in the drug record\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"There are 11 valid single-ingredient registrations.\" → The registrations are for single-ingredient products…",
     "x": 0
    },
    {
@@ -73,8 +73,8 @@
     "i": "headache disorder",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data from DrugBank are not available in the data compiled for this report, so…",
+    "r": 3,
+    "rs": "\"Ketamine is an injectable NMDA-receptor-blocking drug that is registered in Singapore a…\" → Ketamine is an…",
     "x": 0
    },
    {
@@ -84,8 +84,8 @@
     "i": "eye disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in DrugBank\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Nepafenac is a topical NSAID prodrug eye drop, marketed in Singapore as Nevanac® 1 mg/m…\" → Nepafenac is a…",
     "x": 0
    },
    {
@@ -95,8 +95,8 @@
     "i": "follicular lymphoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the drug record, so this description comes from the…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products from Novartis Pharma Stein AG.\" → The products in the…",
     "x": 0
    },
    {
@@ -106,8 +106,8 @@
     "i": "hepatitis E virus infection",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "\"Both licences are valid, single-ingredient products held by F. Hoffmann-La Roche Ltd.\" → The products in the…",
     "x": 0
    },
    {
@@ -172,8 +172,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not currently available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All four licences are valid single-ingredient oral products.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -194,8 +194,8 @@
     "i": "Ewing sarcoma",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for docetaxel is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"Twelve single-ingredient licences are valid in total; the five above are the main examp…\" → The products in…",
     "x": 0
    },
    {
@@ -205,8 +205,8 @@
     "i": "liposarcoma",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All five registrations are valid single-ingredient oral tablets from Novartis.\" → The products in the table…",
     "x": 0
    },
    {
@@ -326,8 +326,8 @@
     "i": "HIV infectious disease",
     "lt": 11,
     "lv": 11,
-    "r": 3,
-    "rs": "Removed: \"The mechanistic link (IMPDH inhibition and potentiation of nucleoside analogues) is plausible, but…",
+    "r": 4,
+    "rs": "\"All 11 licences are valid single-ingredient products.\" → The registrations are for single-ingredient…",
     "x": 0
    },
    {
@@ -337,8 +337,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both products are single-ingredient oral capsules made by Apotex Inc and are currently …\" → The products in…",
     "x": 0
    },
    {
@@ -370,8 +370,8 @@
     "i": "seborrheic dermatitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"It is currently valid, and the Singapore register shows no cancelled registrations.\" → The Quick Overview…",
     "x": 0
    },
    {
@@ -403,8 +403,8 @@
     "i": "migraine disorder",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data was not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "\"A sixth registration, SIN17047P (Baxter Propofol MCT-LCT Emulsion for Injection or Infu…\" → The…",
     "x": 0
    },
    {
@@ -414,8 +414,8 @@
     "i": "liposarcoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available from the drug database, so this description comes from…",
+    "r": 2,
+    "rs": "\"Regorafenib is marketed in Singapore and has randomised Phase 2 data in sarcoma.\" → Regorafenib has…",
     "x": 0
    },
    {
@@ -480,8 +480,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Trimebutine is an oral opioid-receptor-active gut motility modulator that is marketed i…\" → Trimebutine is…",
     "x": 0
    },
    {
@@ -526,7 +526,7 @@
   "with_current": 75,
   "none_current": 0,
   "without_data": 1,
-  "with_reviews": 72,
+  "with_reviews": 73,
   "rows": [
    {
     "t": "Acitretin",
@@ -535,8 +535,8 @@
     "i": "acne (disease)",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"A sixth licence, SIN15270P (NOVATRETIN CAPSULE 25MG), is also valid.\"",
+    "r": 3,
+    "rs": "\"All six licences are for oral capsules.\" → The products in the table are oral capsules.",
     "x": 0
    },
    {
@@ -546,8 +546,8 @@
     "i": "insomnia (disease)",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All seven single-ingredient licences are valid.\" → The products in the table are single-ingredient products.…",
     "x": 0
    },
    {
@@ -645,8 +645,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for imipramine is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"Both are single-ingredient oral products from Apotex Inc and are currently valid.\" → The products in the…",
     "x": 0
    },
    {
@@ -678,8 +678,8 @@
     "i": "breast fibrocystic disease",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three licences are valid single-ingredient products.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -711,8 +711,8 @@
     "i": "pulmonary hypertension",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All five registrations are valid single-ingredient products.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -756,7 +756,7 @@
     "lt": 19,
     "lv": 19,
     "r": 3,
-    "rs": "Corrected: the product types that contain tryptophan",
+    "rs": "Removed: \"single-ingredient\"",
     "x": 0
    },
    {
@@ -777,8 +777,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Aminophylline is a methylxanthine drug (a theophylline salt) that is registered in Sing…\" → Aminophylline is…",
     "x": 0
    },
    {
@@ -832,8 +832,8 @@
     "i": "rheumatoid arthritis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both products are single-ingredient, valid licences held by Sun Pharmaceutical Industri…\" → The products in…",
     "x": 0
    },
    {
@@ -887,8 +887,8 @@
     "i": "small cell lung carcinoma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three registrations are valid single-ingredient injectable products.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -898,8 +898,8 @@
     "i": "HIV infectious disease",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"A sixth licence, SIN17087P (Ferasiro 360 mg), is also valid.\"",
+    "r": 3,
+    "rs": "\"All six licences are single-ingredient oral products.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -964,8 +964,8 @@
     "i": "hyperphosphatemia (disease)",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action text is not available in the data compiled for this report. The mechanistic…",
+    "r": 2,
+    "rs": "\"All three authorizations are currently valid.\" → The Quick Overview and the table above show the current…",
     "x": 0
    },
    {
@@ -1085,8 +1085,8 @@
     "i": "obstructive lung disease",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All four products are injectable single-ingredient products with valid status.\" → The products in the table…",
     "x": 0
    },
    {
@@ -1119,7 +1119,7 @@
     "lt": 4,
     "lv": 4,
     "r": 3,
-    "rs": "Corrected: \"single-ingredient licences\" → combination products",
+    "rs": "Removed: \"single-ingredient registrations\"",
     "x": 0
    },
    {
@@ -1151,8 +1151,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three licences are valid single-ingredient products, and none is cancelled.\" → The products in the table…",
     "x": 0
    },
    {
@@ -1184,8 +1184,8 @@
     "i": "methemoglobinemia",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "\"- For tendinopathy or fibromyalgia: a controlled comparative study against lidocaine or…\" → - For…",
     "x": 0
    },
    {
@@ -1217,8 +1217,8 @@
     "i": "myeloid leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Ribociclib is an oral CDK4/6 inhibitor marketed in Singapore as Kisqali.\" → Ribociclib is an oral CDK4/6…",
     "x": 0
    },
    {
@@ -1228,8 +1228,8 @@
     "i": "conjunctivitis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both are valid single-ingredient oral products from Royce Pharma Manufacturing Sdn. Bhd.\" → The products in…",
     "x": 0
    },
    {
@@ -1349,8 +1349,8 @@
     "i": "hepatitis B virus infection",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Voxilaprevir is an HCV NS3/4A protease inhibitor, marketed in Singapore as part of a fi…\" → Voxilaprevir is…",
     "x": 0
    },
    {
@@ -1383,7 +1383,7 @@
   "with_current": 591,
   "none_current": 0,
   "without_data": 11,
-  "with_reviews": 555,
+  "with_reviews": 581,
   "rows": [
    {
     "t": "Amlodipine",
@@ -1623,8 +1623,8 @@
     "i": "nasal cavity disease",
     "lt": 24,
     "lv": 24,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Other cetirizine products are also valid in Singapore.\" → Other cetirizine products also appear in the HSA…",
     "x": 0
    },
    {
@@ -1689,8 +1689,8 @@
     "i": "hypermobility of coccyx",
     "lt": 21,
     "lv": 21,
-    "r": 2,
-    "rs": "Corrected dosage presentations: no vial is registered",
+    "r": 3,
+    "rs": "\"No licence is cancelled.\" → (removed)",
     "x": 0
    },
    {
@@ -1755,8 +1755,8 @@
     "i": "duodenal obstruction",
     "lt": 20,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Omeprazole has 20 valid single-ingredient registrations in Singapore, covering oral cap…\" → Omeprazole's…",
     "x": 0
    },
    {
@@ -1953,8 +1953,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 17,
     "lv": 17,
-    "r": 2,
-    "rs": "Removed from the list of remaining registrations: \"Invega tablets\" (already in the table)",
+    "r": 3,
+    "rs": "\"Paliperidone has 17 valid single-ingredient registrations.\" → Paliperidone's registrations are for…",
     "x": 0
    },
    {
@@ -1975,8 +1975,8 @@
     "i": "hyperamylasemia",
     "lt": 16,
     "lv": 16,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All 16 registrations are valid single-ingredient products, available as oral tablets, o…\" → The…",
     "x": 0
    },
    {
@@ -2063,8 +2063,8 @@
     "i": "gaze palsy, familial horizontal, with progressive scoliosis",
     "lt": 16,
     "lv": 16,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data for risperidone is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"Risperidone has 16 valid licences in Singapore, covering oral tablets, oral solutions a…\" → Risperidone's…",
     "x": 0
    },
    {
@@ -2096,8 +2096,8 @@
     "i": "faciodigitogenital syndrome",
     "lt": 15,
     "lv": 15,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Methylphenidate has 15 valid single-ingredient registrations in Singapore, all oral.\" → Methylphenidate's…",
     "x": 0
    },
    {
@@ -2173,8 +2173,8 @@
     "i": "congenital hypotrichosis with juvenile macular dystrophy",
     "lt": 14,
     "lv": 14,
-    "r": 2,
-    "rs": "Corrected: the products listed as the remaining licences (Pentasa, Salofalk, Asacol, Mezavant XL)",
+    "r": 3,
+    "rs": "\"All 14 licences are valid single-ingredient products.\" → The registrations are for single-ingredient…",
     "x": 0
    },
    {
@@ -2184,8 +2184,8 @@
     "i": "parameningeal embryonal rhabdomyosarcoma",
     "lt": 14,
     "lv": 14,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Paclitaxel has 14 valid single-ingredient registrations in Singapore and no cancelled o…\" → Paclitaxel's…",
     "x": 0
    },
    {
@@ -2228,8 +2228,8 @@
     "i": "cholesterol-ester transfer protein deficiency",
     "lt": 13,
     "lv": 13,
-    "r": 2,
-    "rs": "Removed: \"Number of approvals: 13 single-ingredient licences, all valid, none cancelled\"",
+    "r": 3,
+    "rs": "\"Showing 5 of 13 authorisations.\" → (removed)",
     "x": 0
    },
    {
@@ -2305,8 +2305,8 @@
     "i": "thrombophilia due to protein C deficiency, autosomal recessive",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Twelve valid single-ingredient registrations exist.\" → The registrations are for single-ingredient products…",
     "x": 0
    },
    {
@@ -2349,8 +2349,8 @@
     "i": "neuroblastoma",
     "lt": 11,
     "lv": 11,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All 11 licences are valid single-ingredient products.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -2371,8 +2371,8 @@
     "i": "female breast carcinoma",
     "lt": 11,
     "lv": 11,
-    "r": 2,
-    "rs": "Corrected: \"Six further irinotecan licences are registered (…)\" → \"All irinotecan licences …\"",
+    "r": 3,
+    "rs": "\"All 11 licences are single-ingredient products with valid status.\" → The registrations are for…",
     "x": 0
    },
    {
@@ -2382,8 +2382,8 @@
     "i": "nipple carcinoma",
     "lt": 11,
     "lv": 11,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All 11 licences for single-ingredient letrozole products are valid, and none are cancel…\" → The…",
     "x": 0
    },
    {
@@ -2426,8 +2426,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for aspirin were not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"Aspirin is marketed in Singapore, and all local licences in the data compiled for this …\" → The Quick…",
     "x": 0
    },
    {
@@ -2437,8 +2437,8 @@
     "i": "gastric adenocarcinoma and proximal polyposis of the stomach",
     "lt": 10,
     "lv": 10,
-    "r": 2,
-    "rs": "Corrected: the registrations not shown in the table (CAPETERO is already in the table)",
+    "r": 3,
+    "rs": "\"These are 5 of 10 valid single-ingredient registrations.\" → These are single-ingredient registrations; the…",
     "x": 0
    },
    {
@@ -2492,8 +2492,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 10,
     "lv": 10,
-    "r": 2,
-    "rs": "Removed: \"Six single-ingredient oral products hold valid registrations\"",
+    "r": 3,
+    "rs": "\"A sixth registration, SIN17220P (VARADIN 7.5MG, GENEPHARM S.A), is also valid.\" → The registrations also…",
     "x": 0
    },
    {
@@ -2503,8 +2503,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All 10 licences are valid single-ingredient oral tablets.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -2514,8 +2514,8 @@
     "i": "nasal cavity disease",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Ten valid single-ingredient licences are registered.\" → The registrations are for single-ingredient…",
     "x": 0
    },
    {
@@ -2558,8 +2558,8 @@
     "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "Removed: \"recorded as single-ingredient products, with\"",
+    "r": 2,
+    "rs": "\"Five of the ten valid licences are shown.\" → The Quick Overview and the table above show the current number…",
     "x": 0
    },
    {
@@ -2569,8 +2569,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 10,
     "lv": 10,
-    "r": 2,
-    "rs": "Corrected: \"The other five registrations are further strengths of Trokendi XR (50, 100 and 200 mg) and…",
+    "r": 3,
+    "rs": "\"Topiramate has 10 valid single-ingredient registrations and none cancelled.\" → Topiramate's registrations…",
     "x": 0
    },
    {
@@ -2591,8 +2591,8 @@
     "i": "diffuse scleroderma",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All 10 licences are valid single-ingredient products.\" → The registrations are for single-ingredient…",
     "x": 0
    },
    {
@@ -2613,8 +2613,8 @@
     "i": "epiglottis neoplasm",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All 9 licences in the local data are valid; only the first five are listed here.\" → The Quick Overview and…",
     "x": 0
    },
    {
@@ -2657,8 +2657,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"There are 9 valid single-ingredient registrations in total.\" → The registrations are for single-ingredient…",
     "x": 0
    },
    {
@@ -2811,8 +2811,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Removed: \"The remaining three are ROACCUTANE 20 mg … and NIMEGEN SOFT CAP. 10 mg (SIN10767P).\"",
+    "r": 3,
+    "rs": "\"Eight licences are valid in total (all single-ingredient oral capsules).\" → The registrations are for…",
     "x": 0
    },
    {
@@ -2833,8 +2833,8 @@
     "i": "pulmonary hypertension",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All 8 registrations are valid single-ingredient oral film-coated tablets (10 mg).\" → The registrations are…",
     "x": 0
    },
    {
@@ -2888,8 +2888,8 @@
     "i": "cauda equina neoplasm",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Removed: \"Three further single-ingredient licences are also valid: …\"",
+    "r": 3,
+    "rs": "\"All 8 licences are oral capsules.\" → The registrations are for oral capsules; the Quick Overview and the…",
     "x": 0
    },
    {
@@ -2899,8 +2899,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All seven licences in the data are valid single-ingredient products; the five above are…\" → The products in…",
     "x": 0
    },
    {
@@ -2943,8 +2943,8 @@
     "i": "congenital prothrombin deficiency",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "Removed: \"Two further licences are valid: MINIRIN Nasal Spray … and MINIRIN Injection …\"",
+    "r": 3,
+    "rs": "\"All seven registrations are single-ingredient products. Oral, nasal and injectable rout…\" → The products in…",
     "x": 0
    },
    {
@@ -2965,8 +2965,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "Removed: \"The two not shown above are SIN08388P … and SIN10340P …\"",
+    "r": 3,
+    "rs": "\"Seven valid single-ingredient licences are registered in total (none cancelled).\" → The registrations are…",
     "x": 0
    },
    {
@@ -2976,8 +2976,8 @@
     "i": "rosacea conjunctivitis",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Removed: \"Two further single-ingredient registrations exist: Telfast Oral Suspension … and Telfast D Tablet …\"",
+    "r": 2,
+    "rs": "\"The drug is marketed, with 7 valid licences of 7 and none cancelled.\" → The Quick Overview and the table…",
     "x": 0
    },
    {
@@ -2987,8 +2987,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report, and t\" replaced…",
+    "r": 2,
+    "rs": "\"Seven valid single-ingredient licences exist in total.\" → The registrations are for single-ingredient…",
     "x": 0
    },
    {
@@ -2998,8 +2998,8 @@
     "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Removed: \"and all 6 of 6 licences are valid single-ingredient registrations\"",
+    "r": 2,
+    "rs": "\"A sixth authorization, SIN14341P (Nutritrace Concentrate for solution for infusion), is…\" → The…",
     "x": 0
    },
    {
@@ -3020,8 +3020,8 @@
     "i": "pulmonary blastoma",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "Removed: \"Two further licenses are valid: SIN00242P … and SIN17136P …\"",
+    "r": 3,
+    "rs": "\"All 7 are single-ingredient products, and none is cancelled.\" → The registrations are for single-ingredient…",
     "x": 0
    },
    {
@@ -3053,8 +3053,8 @@
     "i": "Prinzmetal angina",
     "lt": 7,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"All 7 licenses are valid (oral film-coated tablets).\" → The registrations are for oral film-coated tablets.…",
     "x": 0
    },
    {
@@ -3086,8 +3086,8 @@
     "i": "schizoid personality disorder",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available for this drug in the data compiled for this…",
+    "r": 2,
+    "rs": "\"Seven valid single-ingredient registrations are on record.\" → The registrations are for single-ingredient…",
     "x": 0
    },
    {
@@ -3097,8 +3097,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Seven oral spironolactone products hold valid single-ingredient licences in Singapore, …\" → The…",
     "x": 0
    },
    {
@@ -3306,8 +3306,8 @@
     "i": "thrombophilia due to protein C deficiency, autosomal recessive",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"single-ingredient\"",
+    "r": 3,
+    "rs": "\"A sixth licence, SIN12253P (Heparinised Saline Injection 10 iu/ml, B. Braun), is also v…\" → The…",
     "x": 0
    },
    {
@@ -3328,8 +3328,8 @@
     "i": "autoimmune oophoritis",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"All six registrations are single-ingredient entries and n\"",
+    "r": 3,
+    "rs": "\"One further registration, SIN15542P (Soliqua 100 units/ml + 33 mcg/ml pre-filled pen), …\" → The…",
     "x": 0
    },
    {
@@ -3350,8 +3350,8 @@
     "i": "specific developmental disorder",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"A sixth licence, SIN15845P (70 mg), is also valid.\" → The registrations also include SIN15845P (70 mg).",
     "x": 0
    },
    {
@@ -3383,8 +3383,8 @@
     "i": "pleural empyema (disease)",
     "lt": 6,
     "lv": 6,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"All six licences are valid single-ingredient 2% w/w ointments.\" → The registrations are for…",
     "x": 0
    },
    {
@@ -3394,8 +3394,8 @@
     "i": "hyperamylasemia",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 3,
+    "rs": "\"A sixth licence, SIN13219P (FLOVID 200, HOVID Bhd., film-coated tablet), is also valid.\" → The registrations…",
     "x": 0
    },
    {
@@ -3482,8 +3482,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All five registrations are currently valid, and all are oral tablets.\" → The products in the table are oral…",
     "x": 0
    },
    {
@@ -3537,8 +3537,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"The drug is currently marketed in Singapore. All registered products are oral tablets, …\" → The products in…",
     "x": 0
    },
    {
@@ -3559,8 +3559,8 @@
     "i": "vertebral anomalies and variable endocrine and T-cell dysfunction",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Cyclophosphamide is marketed in Singapore, with five valid single-ingredient licences.\" → The products in…",
     "x": 0
    },
    {
@@ -3614,8 +3614,8 @@
     "i": "fibromatosis, gingival",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All five registrations are valid single-ingredient oral products.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -3636,8 +3636,8 @@
     "i": "rosacea conjunctivitis",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All five are valid, single-ingredient oral products. None has been cancelled.\" → The products in the table…",
     "x": 0
    },
    {
@@ -3691,8 +3691,8 @@
     "i": "pseudo-von Willebrand disease",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All five licences are valid single-ingredient products from CSL Behring GmbH (brand AFS…\" → The products in…",
     "x": 0
    },
    {
@@ -3746,8 +3746,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this report\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All five registrations are valid single-ingredient products.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -3757,8 +3757,8 @@
     "i": "Ohdo syndrome and variants",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All five licences are valid single-ingredient oral products.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -3823,8 +3823,8 @@
     "i": "peptic ulcer perforation",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available for this report\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Ranitidine is marketed in Singapore, and all 5 licences recorded are currently valid.\" → The Quick Overview…",
     "x": 0
    },
    {
@@ -3867,8 +3867,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All five licences are valid single-ingredient oral tablets.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -3878,8 +3878,8 @@
     "i": "duodenal ulcer (disease)",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Teriparatide is registered in Singapore as five valid single-ingredient injectable prod…\" → In the HSA…",
     "x": 0
    },
    {
@@ -3889,8 +3889,8 @@
     "i": "homozygous familial hypercholesterolemia",
     "lt": 5,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"All five registrations are single-ingredient products, valid, and oral.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -3999,8 +3999,8 @@
     "i": "malformation syndrome with odontal and/or periodontal component",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All four registrations are valid and held by Allergan Pharmaceuticals Ireland.\" → The products in the table…",
     "x": 0
    },
    {
@@ -4043,8 +4043,8 @@
     "i": "ectothrix infectious disease",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\" Number of Approvals  4 licences (all single-ingredient, all valid) \" →  Number of Approvals  See the Number…",
     "x": 0
    },
    {
@@ -4098,8 +4098,8 @@
     "i": "attention deficit hyperactivity disorder, inattentive type",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All four licences are valid single-ingredient oral products.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -4120,8 +4120,8 @@
     "i": "hypermobility of coccyx",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, but t\" replaced…",
+    "r": 2,
+    "rs": "\"All four licences are valid single-ingredient products.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -4131,8 +4131,8 @@
     "i": "congenital disorder of glycosylation with defective fucosylation",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All four registrations are valid single-ingredient products, available as oral tablets …\" → The products in…",
     "x": 0
    },
    {
@@ -4142,8 +4142,8 @@
     "i": "diffuse scleroderma",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"This drug is marketed in this country: 4 of 4 licences are valid.\" → The Quick Overview and the table above…",
     "x": 0
    },
    {
@@ -4186,8 +4186,8 @@
     "i": "acute urate nephropathy",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available for this report\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All four licences are valid single-ingredient products, and none has been cancelled.\" → The products in the…",
     "x": 0
    },
    {
@@ -4197,8 +4197,8 @@
     "i": "sclerosing cholangitis",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Mecobalamin (methylcobalamin, the coenzyme form of vitamin B12) is registered in Singap…\" → Mecobalamin…",
     "x": 0
    },
    {
@@ -4230,8 +4230,8 @@
     "i": "hypervitaminosis",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All four are valid single-ingredient oral products.\" → The products in the table are single-ingredient oral…",
     "x": 0
    },
    {
@@ -4263,8 +4263,8 @@
     "i": "migraine disorder",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All four registrations are valid, single-ingredient injectable products.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -4274,8 +4274,8 @@
     "i": "uterine corpus perivascular epithelioid cell tumor",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All four registrations are valid single-ingredient oral products from Novartis Pharma S…\" → The products in…",
     "x": 0
    },
    {
@@ -4307,8 +4307,8 @@
     "i": "liposarcoma",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data from the drug database are not available. The mechanism above comes from…",
+    "r": 2,
+    "rs": "\"All listed licences are currently valid, and the product is available as an oral tablet.\" → The products in…",
     "x": 0
    },
    {
@@ -4351,8 +4351,8 @@
     "i": "primary release disorder of platelets",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "\"All four registrations are valid single-ingredient products, and none has been cancelled.\" → The products in…",
     "x": 0
    },
    {
@@ -4362,8 +4362,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All three are single-ingredient products from Apotex Inc and are currently valid.\" → The products in the…",
     "x": 0
    },
    {
@@ -4384,8 +4384,8 @@
     "i": "coenurosis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three licences are valid single-ingredient oral products.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -4406,8 +4406,8 @@
     "i": "pulmonary hypertension",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three licences are held by Novartis Pharma Stein AG and are currently valid.\" → The products in the…",
     "x": 0
    },
    {
@@ -4450,8 +4450,8 @@
     "i": "uterine ligament adenocarcinoma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three licences are single-ingredient products and currently valid.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -4461,8 +4461,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data for azathioprine is not available in the data compiled for this…",
+    "r": 2,
+    "rs": "\"Azathioprine is marketed in Singapore as single-ingredient oral tablets (plain and film…\" → In the HSA…",
     "x": 0
    },
    {
@@ -4483,8 +4483,8 @@
     "i": "rheumatoid arthritis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data for this drug is not available in the data compiled for this…",
+    "r": 2,
+    "rs": "\"All three licences are valid single-ingredient products.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -4560,8 +4560,8 @@
     "i": "pulmonary hypertension",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three licences are valid, held by Janssen Cilag SpA, and are for the oral route.\" → The products in the…",
     "x": 0
    },
    {
@@ -4593,8 +4593,8 @@
     "i": "botryoid-type embryonal rhabdomyosarcoma of the vagina",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\" Number of Approvals  3 registrations (all single-ingredient, all valid) \" →  Number of Approvals  See the…",
     "x": 0
    },
    {
@@ -4604,8 +4604,8 @@
     "i": "schizoid personality disorder",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All three products are oral, single-ingredient and currently valid.\" → The products in the table are oral…",
     "x": 0
    },
    {
@@ -4626,8 +4626,8 @@
     "i": "psychogenic movement disorders",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three licences are valid, single-ingredient, oral products from Janssen.\" → The products in the table…",
     "x": 0
    },
    {
@@ -4659,8 +4659,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three are valid single-ingredient oral products, and none has been cancelled.\" → The products in the…",
     "x": 0
    },
    {
@@ -4692,8 +4692,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three licences are valid single-ingredient products (manufacturer: Ipsen Pharma Bio…\" → The products in…",
     "x": 0
    },
    {
@@ -4725,8 +4725,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three are valid single-ingredient oral tablet licences.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -4747,8 +4747,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available from the compiled data\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three licences are valid single-ingredient oral tablets.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -4769,8 +4769,8 @@
     "i": "primary release disorder of platelets",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All three licences are valid, held by F. Hoffmann-La Roche AG, and are for the injectab…\" → The products in…",
     "x": 0
    },
    {
@@ -4780,8 +4780,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All three are valid single-ingredient registrations for oral use.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -4846,8 +4846,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data from DrugBank is not available for this report, and t\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three licences are valid single-ingredient products (oral tablets) from Lonza Tampa…\" → The products in…",
     "x": 0
    },
    {
@@ -4879,8 +4879,8 @@
     "i": "acrodermatitis chronica atrophicans",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Removed: \"single-ingredient\"",
+    "r": 2,
+    "rs": "\"None has been cancelled.\" → (removed)",
     "x": 0
    },
    {
@@ -4890,8 +4890,8 @@
     "i": "opsismodysplasia",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All three registrations are valid single-ingredient oral products.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -4901,8 +4901,8 @@
     "i": "CMM7",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not otherwise available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All three licences are valid single-ingredient products.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -4934,8 +4934,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All three licences are valid single-ingredient products from Menarini-Von Heyden GmbH, …\" → The products in…",
     "x": 0
    },
    {
@@ -4978,8 +4978,8 @@
     "i": "cecum villous adenoma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this report\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All three licences are currently valid, and all are oral capsules.\" → The products in the table are oral…",
     "x": 0
    },
    {
@@ -5033,8 +5033,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All three are valid single-ingredient oral products from AbbVie.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -5044,8 +5044,8 @@
     "i": "Hodgkins lymphoma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All three licences are valid single-ingredient products (oral route) held by AbbVie.\" → The products in the…",
     "x": 0
    },
    {
@@ -5055,8 +5055,8 @@
     "i": "congenital prothrombin deficiency",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"All three licences are currently valid and for injectable products. No cancelled regist…\" → The products in…",
     "x": 0
    },
    {
@@ -5077,8 +5077,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Removed: \"single-ingredient\"",
+    "r": 3,
+    "rs": "\"Zinc chloride is a trace element used in parenteral nutrition products, and it is regis…\" → Zinc chloride is…",
     "x": 0
    },
    {
@@ -5099,8 +5099,8 @@
     "i": "exercise-induced malignant hyperthermia",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Both authorizations are single-ingredient products and currently valid.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -5132,8 +5132,8 @@
     "i": "ichthyosis, X-linked, without steroid sulfatase deficiency",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -5154,8 +5154,8 @@
     "i": "dysthymic disorder",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Removed: \"single-ingredient\"",
+    "r": 2,
+    "rs": "\"None are cancelled.\" → (removed)",
     "x": 0
    },
    {
@@ -5187,8 +5187,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Both licences are valid single-ingredient products, and no licences have been cancelled.\" → The products in…",
     "x": 0
    },
    {
@@ -5264,8 +5264,8 @@
     "i": "thrombocytopenia due to immune destruction",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for benralizumab is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"Both licences are currently valid and are for the single-ingredient product.\" → The products in the table…",
     "x": 0
    },
    {
@@ -5385,8 +5385,8 @@
     "i": "cauda equina syndrome",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both products are valid single-ingredient registrations, manufactured by GlaxoSmithKlin…\" → The products in…",
     "x": 0
    },
    {
@@ -5407,8 +5407,8 @@
     "i": "gastroduodenitis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products from Vetter Pharma-Fertigung GmbH & Co.\" → The products…",
     "x": 0
    },
    {
@@ -5418,8 +5418,8 @@
     "i": "Gingival fibromatosis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both licences are single-ingredient products, valid, and made by Pfizer Manufacturing D…\" → The products in…",
     "x": 0
    },
    {
@@ -5451,8 +5451,8 @@
     "i": "migraine disorder",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Both licences are valid single-ingredient products from MENARINI - VON HEYDEN GmbH, ora…\" → The products in…",
     "x": 0
    },
    {
@@ -5473,8 +5473,8 @@
     "i": "polyp of vocal cord",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products from Laboratoires Galderma.\" → The products in the table…",
     "x": 0
    },
    {
@@ -5550,8 +5550,8 @@
     "i": "HIV infectious disease",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action text is also missing from the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products, with oral film-coated tablets as th…\" → The products in…",
     "x": 0
    },
    {
@@ -5561,8 +5561,8 @@
     "i": "pseudo-von Willebrand disease",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data was not available in the data compiled for this report, but t\" replaced…",
+    "r": 2,
+    "rs": "\"Both products are valid single-ingredient registrations, manufactured by Chugai Pharma …\" → The products in…",
     "x": 0
    },
    {
@@ -5583,8 +5583,8 @@
     "i": "autosomal recessive familial Mediterranean fever",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "\"The product is a valid single-ingredient registration.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -5605,8 +5605,8 @@
     "i": "symptomatic form of hemophilia in female carriers",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, but t\" replaced…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products from Amgen Manufacturing Limited LLC.\" → The products in…",
     "x": 0
    },
    {
@@ -5616,8 +5616,8 @@
     "i": "pulmonary hypertension owing to lung disease and/or hypoxia",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Both are valid single-ingredient licences held by Boryung Corporation (oral route).\" → The products in the…",
     "x": 0
    },
    {
@@ -5649,8 +5649,8 @@
     "i": "heparin cofactor 2 deficiency",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Both licenses are valid single-ingredient products from Eli Lilly and Company.\" → The products in the table…",
     "x": 0
    },
    {
@@ -5693,8 +5693,8 @@
     "i": "pulmonary hypertension with unclear multifactorial mechanism",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both are single-ingredient, valid licences held by PT Mitsubishi Tanabe Pharma Indonesi…\" → The products in…",
     "x": 0
    },
    {
@@ -5704,8 +5704,8 @@
     "i": "autoimmune oophoritis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "\"Both licences are valid single-ingredient products from Novo Nordisk, and none has been…\" → The products in…",
     "x": 0
    },
    {
@@ -5726,8 +5726,8 @@
     "i": "alopecia",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Both are single-ingredient oral products from Apotex Inc and are currently valid.\" → The products in the…",
     "x": 0
    },
    {
@@ -5770,8 +5770,8 @@
     "i": "fibromatosis, gingival",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Both registrations are valid single-agent licences held by Pfizer Manufacturing Deutsch…\" → The products in…",
     "x": 0
    },
    {
@@ -5792,8 +5792,8 @@
     "i": "hereditary breast ovarian cancer syndrome",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both are valid single-ingredient oral licences.\" → The products in the table are single-ingredient oral…",
     "x": 0
    },
    {
@@ -5814,8 +5814,8 @@
     "i": "homozygous familial hypercholesterolemia",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Both are valid single-ingredient products (manufacturer: Bayer AG).\" → The products in the table are…",
     "x": 0
    },
    {
@@ -5847,8 +5847,8 @@
     "i": "rheumatoid arthritis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient oral tablets from Apotex Inc.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -5869,8 +5869,8 @@
     "i": "pancreatitis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products manufactured by Santen Pharmaceutica…\" → The products in…",
     "x": 0
    },
    {
@@ -5880,8 +5880,8 @@
     "i": "hypervitaminosis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both products are single-ingredient, valid, oral formulations.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -5891,8 +5891,8 @@
     "i": "cecum villous adenoma",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Both authorizations are currently valid, and the product is supplied as an oral capsule…\" → The product is…",
     "x": 0
    },
    {
@@ -5902,8 +5902,8 @@
     "i": "fibromatosis, gingival",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data were not available in the data compiled for this report, but t\" replaced…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products, and both are injectable (intravenou…\" → The products in…",
     "x": 0
    },
    {
@@ -5913,8 +5913,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient oral products.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -5924,8 +5924,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both authorizations are valid single-ingredient oral tablets.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -5935,8 +5935,8 @@
     "i": "extracutaneous mastocytoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products (oral), manufactured by Delpharm Mil…\" → The products in…",
     "x": 0
    },
    {
@@ -5957,8 +5957,8 @@
     "i": "fibromatosis, gingival",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "\"Both licences are single-ingredient products, currently valid, and manufactured by Path…\" → The products in…",
     "x": 0
    },
    {
@@ -5979,8 +5979,8 @@
     "i": "hypoalphalipoproteinemia",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient oral products from Janssen Cilag S.p.A.\" → The products in the…",
     "x": 0
    },
    {
@@ -6001,8 +6001,8 @@
     "i": "uterine ligament adenocarcinoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -6056,8 +6056,8 @@
     "i": "ectothrix infectious disease",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for sertaconazole is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -6067,8 +6067,8 @@
     "i": "extracutaneous mastocytoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled records\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both registrations are valid single-ingredient products from Cilag AG.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -6089,8 +6089,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"The product is a valid single-ingredient licence.\" → The products in the table are single-ingredient…",
     "x": 0
    },
    {
@@ -6100,8 +6100,8 @@
     "i": "post-infectious syndrome",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Both licences are valid, single-ingredient products.\" → The products in the table are single-ingredient…",
     "x": 8
    },
    {
@@ -6111,8 +6111,8 @@
     "i": "congenital coronary artery anomaly",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"The registration is valid and the product is a single-ingredient injectable.\" → The products in the table…",
     "x": 0
    },
    {
@@ -6133,8 +6133,8 @@
     "i": "open-angle glaucoma",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Both are valid single-ingredient licences, and neither is cancelled.\" → The products in the table are…",
     "x": 0
    },
    {
@@ -6144,8 +6144,8 @@
     "i": "respiratory malformation",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Both licences are currently valid.\" → The Quick Overview and the table above show the current number and…",
     "x": 0
    },
    {
@@ -6155,8 +6155,8 @@
     "i": "cecum villous adenoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both authorizations are currently valid, are held by Taiho Pharmaceutical Co., Ltd.\" → The products in the…",
     "x": 0
    },
    {
@@ -6166,8 +6166,8 @@
     "i": "diabetic cataract",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products from Oncotec Pharma Produktion GmbH.\" → The products in…",
     "x": 0
    },
    {
@@ -6188,8 +6188,8 @@
     "i": "peptic ulcer perforation",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Both licences are valid single-ingredient products from Takeda Pharmaceutical Company L…\" → The products in…",
     "x": 0
    },
    {
@@ -6199,8 +6199,8 @@
     "i": "brachyolmia-amelogenesis imperfecta syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Aceclofenac is a non-steroidal anti-inflammatory drug (NSAID) that is marketed in Singa…\" → Aceclofenac is a…",
     "x": 0
    },
    {
@@ -6232,8 +6232,8 @@
     "i": "adult polyglucosan body disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"The product is a single-ingredient injectable (manufacturer: Genzyme Ireland Limited) w…\" → The product is a…",
     "x": 0
    },
    {
@@ -6243,8 +6243,8 @@
     "i": "rheumatoid arthritis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "\"Based on known information, aluminum oxide is the active component of aluminium hydroxi…\" → Based on known…",
     "x": 0
    },
    {
@@ -6254,8 +6254,8 @@
     "i": "Rasmussen subacute encephalitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Amantadine is an oral capsule medicine marketed in Singapore, acting on the central ner…\" → Amantadine is an…",
     "x": 0
    },
    {
@@ -6276,8 +6276,8 @@
     "i": "cauda equina syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Amylmetacresol is a topical antiseptic used in throat lozenges and is marketed in Singa…\" → Amylmetacresol…",
     "x": 0
    },
    {
@@ -6309,8 +6309,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 3,
+    "rs": "\"Bacitracin is a polypeptide antibiotic, available in Singapore as a topical ointment.\" → Bacitracin is a…",
     "x": 0
    },
    {
@@ -6331,8 +6331,8 @@
     "i": "pericoronitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
+    "r": 3,
+    "rs": "\"- Assessment of route suitability, since only an injectable form is registered locally\" → - Assessment of…",
     "x": 0
    },
    {
@@ -6342,8 +6342,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Bictegravir is already marketed in Singapore for its original HIV use.\" → Bictegravir's established use is…",
     "x": 0
    },
    {
@@ -6353,8 +6353,8 @@
     "i": "cauda equina neoplasm",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Bleomycin is a cytotoxic antineoplastic agent that is marketed in Singapore as an injec…\" → Bleomycin is a…",
     "x": 0
    },
    {
@@ -6375,8 +6375,8 @@
     "i": "congenital disorder of glycosylation with defective fucosylation",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Bromocriptine is a dopamine receptor agonist that is registered and marketed in Singapo…\" → Bromocriptine is…",
     "x": 0
    },
    {
@@ -6386,8 +6386,8 @@
     "i": "female breast carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"The drug is already marketed in Singapore, with significant myelosuppression risk.\" → The drug carries a…",
     "x": 0
    },
    {
@@ -6397,8 +6397,8 @@
     "i": "progeria-short stature-pigmented nevi syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 4,
+    "rs": "\"The only registered route is oral.\" → The local product in the HSA data is for oral use.",
     "x": 0
    },
    {
@@ -6408,8 +6408,8 @@
     "i": "nasal cavity disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Carbinoxamine is an oral first-generation antihistamine marketed in Singapore.\" → Carbinoxamine is an oral…",
     "x": 0
    },
    {
@@ -6419,8 +6419,8 @@
     "i": "atypical coarctation of aorta",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled record\" replaced with a…",
+    "r": 3,
+    "rs": "\"Carboprost tromethamine is a 15-methyl prostaglandin F2α analogue, registered in Singap…\" → Carboprost…",
     "x": 0
    },
    {
@@ -6485,8 +6485,8 @@
     "i": "postinfectious vasculitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "\"The only registered product is a topical ophthalmic ointment, and its suitability for a…\" → The local…",
     "x": 0
    },
    {
@@ -6496,8 +6496,8 @@
     "i": "bronchitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Cinchocaine (dibucaine) is an amide-type local anesthetic that blocks voltage-gated sod…\" → Cinchocaine…",
     "x": 0
    },
    {
@@ -6507,8 +6507,8 @@
     "i": "parameningeal embryonal rhabdomyosarcoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Cladribine is a purine nucleoside analogue that is marketed in Singapore as an oral tab…\" → Cladribine is a…",
     "x": 0
    },
    {
@@ -6529,8 +6529,8 @@
     "i": "nasal cavity disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available for this report\" replaced with a sourced…",
+    "r": 3,
+    "rs": "\"It is a single-ingredient product with a valid licence.\" → It is a single-ingredient product. The Quick…",
     "x": 0
    },
    {
@@ -6562,8 +6562,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Desogestrel is a progestin used in hormonal contraception and is marketed in Singapore …\" → Desogestrel is a…",
     "x": 0
    },
    {
@@ -6584,8 +6584,8 @@
     "i": "alopecia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"- Assessment of whether a topical route is feasible, since only an injectable form is r…\" → - Assessment of…",
     "x": 0
    },
    {
@@ -6606,8 +6606,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "\"Doxazosin is already marketed in Singapore, which lowers access barriers, but the evide…\" → The evidence is…",
     "x": 0
    },
    {
@@ -6672,8 +6672,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Ergometrine is an ergot alkaloid uterotonic, and in Singapore it is registered as a sin…\" → Ergometrine is…",
     "x": 0
    },
    {
@@ -6727,8 +6727,8 @@
     "i": "multiple system atrophy",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Fenoterol is a beta-2 adrenergic agonist marketed in Singapore as an inhaled or nebulis…\" → Fenoterol is a…",
     "x": 0
    },
    {
@@ -6738,8 +6738,8 @@
     "i": "primary cutaneous T-cell lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Fludrocortisone is a synthetic corticosteroid with mainly mineralocorticoid activity, r…\" → Fludrocortisone…",
     "x": 0
    },
    {
@@ -6782,8 +6782,8 @@
     "i": "sclerosing cholangitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Framycetin is an aminoglycoside antibiotic marketed in Singapore as a topical ointment …\" → Framycetin is an…",
     "x": 0
    },
    {
@@ -6804,8 +6804,8 @@
     "i": "HIV infectious disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Glecaprevir is an oral NS3/4A viral protease inhibitor that is marketed in Singapore.\" → Glecaprevir is an…",
     "x": 0
    },
    {
@@ -6815,8 +6815,8 @@
     "i": "irritable bowel syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data for glucagon is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"Glucagon is a peptide hormone given by injection and currently marketed in Singapore.\" → Glucagon is a…",
     "x": 0
    },
    {
@@ -6826,8 +6826,8 @@
     "i": "myiasis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"All three licences are valid single-ingredient oral products\"",
+    "r": 3,
+    "rs": "\"- Confirmation of route compatibility, since only oral tablets are registered in Singapore\" → - Confirmation…",
     "x": 0
    },
    {
@@ -6837,8 +6837,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Human immunoglobulin G is a plasma-derived antibody product that is registered and mark…\" → Human…",
     "x": 0
    },
    {
@@ -6848,8 +6848,8 @@
     "i": "esotropia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
+    "r": 3,
+    "rs": "\"The license is valid, and it is a single-ingredient product.\" → It is a single-ingredient product. The Quick…",
     "x": 0
    },
    {
@@ -6859,8 +6859,8 @@
     "i": "seborrheic keratosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "\"Hydroquinone is currently available in Singapore only as a topical cream.\" → In the HSA register data…",
     "x": 0
    },
    {
@@ -6870,8 +6870,8 @@
     "i": "female breast carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"The single licence is valid, covers a single-ingredient oral product, and is held by Ko…\" → The product in…",
     "x": 0
    },
    {
@@ -6881,8 +6881,8 @@
     "i": "female breast carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "\"Ifosfamide is an alkylating chemotherapy drug that is registered in Singapore as an inj…\" → Ifosfamide is an…",
     "x": 0
    },
    {
@@ -6925,8 +6925,8 @@
     "i": "potassium deficiency disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Inclisiran is a small interfering RNA (siRNA) drug marketed in Singapore as LEQVIO, whi…\" → Inclisiran is a…",
     "x": 0
    },
    {
@@ -6936,8 +6936,8 @@
     "i": "thiamine-responsive dysfunction syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "\"The drug is already marketed in Singapore.\" → (removed)",
     "x": 0
    },
    {
@@ -6958,8 +6958,8 @@
     "i": "choroideremia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available from the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"This is a single-ingredient product with a valid registration, and it is an injectable …\" → The product in…",
     "x": 0
    },
    {
@@ -6969,8 +6969,8 @@
     "i": "Prinzmetal angina",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "\"Its anaesthetic use is established, but the compiled data do not describe a mechanism\" replaced with a…",
+    "r": 3,
+    "rs": "\"Isoflurane is a volatile inhalational anaesthetic, registered in Singapore as an inhala…\" → Isoflurane is a…",
     "x": 0
    },
    {
@@ -6980,8 +6980,8 @@
     "i": "vulvovaginal candidiasis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Ivermectin is registered in Singapore as a single-ingredient topical cream.\" → In the HSA register data…",
     "x": 0
    },
    {
@@ -7002,8 +7002,8 @@
     "i": "Sanfilippo syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "\"The one authorization on record is a valid single-ingredient licence (Vetter Pharma-Fer…\" → The product in…",
     "x": 0
    },
    {
@@ -7024,8 +7024,8 @@
     "i": "gastroduodenitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"- Route compatibility assessment: the only registered form is an injectable, and the pr…\" → - Route…",
     "x": 0
    },
    {
@@ -7068,8 +7068,8 @@
     "i": "laryngotracheitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"The product is marketed in Singapore, but the label safety data has not been reviewed, …\" → The label safety…",
     "x": 0
    },
    {
@@ -7079,8 +7079,8 @@
     "i": "endothrix infectious disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "\"The one registration is valid and is for a single-ingredient product.\" → The product in the table is a…",
     "x": 0
    },
    {
@@ -7090,8 +7090,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Lurbinectedin is an injectable anticancer drug registered in Singapore as a single-ingr…\" → Lurbinectedin is…",
     "x": 0
    },
    {
@@ -7112,8 +7112,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Maraviroc is a CCR5 antagonist marketed in Singapore as an oral film-coated tablet.\" → Maraviroc is a CCR5…",
     "x": 0
    },
    {
@@ -7145,8 +7145,8 @@
     "i": "alopecia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action text is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "\"The only registered product is an injectable.\" → The local product in the HSA data is an injectable.",
     "x": 0
    },
    {
@@ -7156,8 +7156,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Misoprostol is a prostaglandin E1 analogue, marketed in Singapore as Cytotec tablets, a…\" → Misoprostol is a…",
     "x": 0
    },
    {
@@ -7200,8 +7200,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "\"The registration is valid and is a single-ingredient listing.\" → The product in the table (EVRA transdermal…",
     "x": 0
    },
    {
@@ -7277,8 +7277,8 @@
     "i": "irritable bowel syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Paraldehyde is a legacy sedative-hypnotic and anticonvulsant, registered in Singapore a…\" → Paraldehyde is a…",
     "x": 0
    },
    {
@@ -7299,8 +7299,8 @@
     "i": "leprosy",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "\"The product is a single-ingredient, currently valid registration.\" → The product is a single-ingredient…",
     "x": 0
    },
    {
@@ -7310,8 +7310,8 @@
     "i": "nasal cavity disease",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"The only registered Singapore product is an ophthalmic solution, which is not an obviou…\" → The local…",
     "x": 0
    },
    {
@@ -7365,8 +7365,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"- Route compatibility assessment (injectable and oral forms are available in Singapore).\" → - Route…",
     "x": 0
    },
    {
@@ -7442,8 +7442,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"It is marketed in Singapore as an intravenous infusion, and the approved indication tex…\" → In the HSA…",
     "x": 0
    },
    {
@@ -7453,8 +7453,8 @@
     "i": "bronchitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data from DrugBank is currently unavailable\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"The registration is a valid single-ingredient product.\" → The product in the table is a single-ingredient…",
     "x": 0
    },
    {
@@ -7530,8 +7530,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Sacituzumab govitecan is a Trop-2-directed antibody-drug conjugate carrying a topoisome…\" → Sacituzumab…",
     "x": 0
    },
    {
@@ -7563,8 +7563,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Selinexor is an oral XPO1 (exportin 1) inhibitor marketed in Singapore as XPOVIO, but t…\" → Selinexor is an…",
     "x": 0
    },
    {
@@ -7574,8 +7574,8 @@
     "i": "dyspepsia",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Sodium sulfate is an osmotic saline laxative, registered in Singapore as a component of…\" → Sodium sulfate…",
     "x": 0
    },
    {
@@ -7596,8 +7596,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Soybean oil is a lipid source used in injectable lipid emulsions for nutrition, and it …\" → Soybean oil is a…",
     "x": 0
    },
    {
@@ -7618,8 +7618,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"- Assessment of whether systemic dosing is feasible, or whether an ocular route would b…\" → - Assessment of…",
     "x": 0
    },
    {
@@ -7629,8 +7629,8 @@
     "i": "esotropia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"The product is an injectable (intravenous infusion) with one valid single-ingredient li…\" → The product is a…",
     "x": 0
    },
    {
@@ -7651,8 +7651,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Thyrotropin alfa is a recombinant human thyroid-stimulating hormone (TSH), marketed in …\" → Thyrotropin alfa…",
     "x": 0
    },
    {
@@ -7662,8 +7662,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 3,
+    "rs": "\"The product is an injectable only, and the licence is valid.\" → The product is an injectable. The Quick…",
     "x": 0
    },
    {
@@ -7673,8 +7673,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "\"- A route compatibility assessment, since the only registered form is a topical ointmen…\" → - A route…",
     "x": 0
    },
    {
@@ -7695,8 +7695,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate (a topoisomerase I in…\" → Trastuzumab…",
     "x": 0
    },
    {
@@ -7761,8 +7761,8 @@
     "i": "lipoma of colon",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\" Cytotoxicity Classification  Uracil itself is a nucleobase; it is marketed locally i…\" →  Cytotoxicity…",
     "x": 0
    },
    {
@@ -7772,8 +7772,8 @@
     "i": "psychogenic movement disorders",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"The product is a single-ingredient, valid registration manufactured by Patheon France S…\" → The product is a…",
     "x": 0
    },
    {
@@ -7783,8 +7783,8 @@
     "i": "congenital prothrombin deficiency",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data for vasopressin is not available\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Vasopressin is a peptide hormone marketed in Singapore as an injection, but the data co…\" → Vasopressin is a…",
     "x": 0
    },
    {
@@ -7849,8 +7849,8 @@
     "i": "myeloid leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Zanubrutinib is already marketed in Singapore, but the evidence for this new indication…\" → For…",
     "x": 0
    },
    {
@@ -7871,8 +7871,8 @@
     "i": "anemia of prematurity",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
+    "r": 4,
+    "rs": "\"Neither is directly about the infusion product registered in Singapore, but both are re…\" → Neither is…",
     "x": 0
    },
    {

@@ -97,11 +97,11 @@ Currently no related clinical trials registered.
 
 ## Singapore Market Information
 
-All licences are valid registrations. No approved indication text was recorded for any of them. The five main ones are:
+The Quick Overview and the table above show the current number and status of HSA registrations. No approved indication text was recorded for any of them. The five main ones are:
 
 <!-- review:begin sg-lic-20261106-tryptophan-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "All 19 licences are valid single-ingredient registrations." Removed: it described the products as single-ingredient or combination products in a way that did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+> **Review correction (2026-12-01)**: Originally stated: "All 19 licences are valid single-ingredient registrations." Removed: it described the products as single-ingredient or combination products in a way that did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). Updated 2026-12-01: fixed licence counts or status removed; the current number and status are in the Quick Overview and the table under Singapore Market Information. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261106-tryptophan-1 -->
 
@@ -177,7 +177,7 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "single-ingredient" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-24 | Removed from the list of registrations not shown: Trophamine, Vaminolact (already in the table) and Nutrineal PD4 (not in the HSA data for this ingredient) | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-24 | Corrected: the product types that contain tryptophan | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 

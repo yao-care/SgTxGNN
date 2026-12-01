@@ -56,7 +56,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 <!-- licenses:end -->
 
-This is the only valid registration (single-ingredient product, manufactured by HP Halden Pharma AS). It is an injectable product only, and no formulation for ocular use is registered.
+The product in the table (ADDAVEN) is a concentrate for infusion, listed in the data as a combination product and manufactured by HP Halden Pharma AS; the HSA data for this ingredient contain no formulation for ocular use. The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-chromic_chloride-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This is the only valid registration (single-ingredient product, manufactured by HP Halden Pharma AS). It is an injectable product only, and no formulation for ocular use is registered." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-chromic_chloride-1 -->
 
 ## Safety Considerations
 
@@ -71,6 +77,18 @@ This is the only valid registration (single-ingredient product, manufactured by 
   Concurrent use may require glucose monitoring.
 
 Please refer to the package insert for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "This is the only valid registration (single-ingredient product, manufactured by HP Hald…" → The product in the table (ADDAVEN) is a concentrate for infusion, listed in the data as… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

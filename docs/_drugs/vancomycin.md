@@ -88,7 +88,13 @@ Currently no related clinical trials registered.
 
 ## Singapore Market Information
 
-All 10 licences are valid single-ingredient products. No approved-indication text is recorded for them. The five main authorisations are listed below.
+The registrations are for single-ingredient products. The Quick Overview and the table above show the current number and status of HSA registrations. No approved-indication text is recorded for them. The five main authorisations are listed below.
+
+<!-- review:begin sg-lic-20261201s-vancomycin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 10 licences are valid single-ingredient products." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-vancomycin-1 -->
 
 <!-- licenses:begin -->
 
@@ -136,11 +142,12 @@ The prediction has an L5 evidence level. It has no clinical trials, no mechanist
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560) |
+| 2026-12-01 | "All 10 licences are valid single-ingredient products." → The registrations are for single-ingredient products. The Quick Overview and the table … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

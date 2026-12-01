@@ -95,7 +95,13 @@ No randomised controlled trials were found for this indication.
 
 ## Singapore Market Information
 
-Omeprazole has 20 valid single-ingredient registrations in Singapore, covering oral capsules and tablets and lyophilised powder for injection. The table shows 5 of them.
+Omeprazole's registrations in Singapore are for single-ingredient products, covering oral capsules and tablets and lyophilised powder for injection; the Quick Overview shows their current number and status. The table shows 5 of them.
+
+<!-- review:begin sg-lic-20261201s-omeprazole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Omeprazole has 20 valid single-ingredient registrations in Singapore, covering oral capsules and tablets and lyophilised powder for injection." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-omeprazole-1 -->
 
 <!-- licenses:begin -->
 
@@ -140,11 +146,12 @@ The prediction score is high, but the only trial is a non-interventional diagnos
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prilosec (omeprazole magnesium) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179) |
+| 2026-12-01 | "Omeprazole has 20 valid single-ingredient registrations in Singapore, covering oral cap…" → Omeprazole's registrations in Singapore are for single-ingredient products, covering or… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

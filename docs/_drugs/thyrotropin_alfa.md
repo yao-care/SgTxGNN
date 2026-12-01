@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Thyrotropin alfa is a recombinant human thyroid-stimulating hormone (TSH), marketed in Singapore as Thyrogen, and used in thyroid-related diagnostic and adjunctive settings.
+Thyrotropin alfa is a recombinant human thyroid-stimulating hormone (TSH), listed in the HSA register data compiled for this report as Thyrogen, and used in thyroid-related diagnostic and adjunctive settings.
 The TxGNN model predicts it may be effective for **migraine disorder**, but there are currently **0 clinical trials** and **0 publications** supporting this direction. The prediction rests on the model score alone.
+
+<!-- review:begin sg-lic-20261201s-thyrotropin_alfa-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Thyrotropin alfa is a recombinant human thyroid-stimulating hormone (TSH), marketed in Singapore as Thyrogen, and used in thyroid-related diagnostic and adjunctive settings." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-thyrotropin_alfa-1 -->
 
 ## Quick Overview
 
@@ -109,11 +115,12 @@ The migraine prediction is supported only by a TxGNN model (deep learning) score
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Thyrogen (thyrotropin alfa) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b52dfa36-f90b-4e19-9b5e-26db9d04df2b) |
+| 2026-12-01 | "Thyrotropin alfa is a recombinant human thyroid-stimulating hormone (TSH), marketed in …" → Thyrotropin alfa is a recombinant human thyroid-stimulating hormone (TSH), listed in th… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

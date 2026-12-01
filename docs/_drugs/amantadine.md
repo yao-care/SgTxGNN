@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Amantadine is an oral capsule medicine marketed in Singapore, acting on the central nervous system.
+Amantadine is an oral capsule medicine acting on the central nervous system; it appears in the HSA register data compiled for this report.
 The TxGNN model predicts it may be relevant to **Rasmussen subacute encephalitis**, with a score of **0.9948**.
 However, **no clinical trials and no publications** currently support this specific prediction, so it remains a model-only signal.
+
+<!-- review:begin sg-lic-20261201s-amantadine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Amantadine is an oral capsule medicine marketed in Singapore, acting on the central nervous system." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-amantadine-1 -->
 
 ## Quick Overview
 
@@ -102,11 +108,12 @@ The prediction score is very high (0.9948), but there are no clinical trials or 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gocovri (amantadine) prescribing information, Adamas Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82ff865f-78f3-4c94-b6a9-727a54944b28) |
+| 2026-12-01 | "Amantadine is an oral capsule medicine marketed in Singapore, acting on the central ner…" → Amantadine is an oral capsule medicine acting on the central nervous system; it appears… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

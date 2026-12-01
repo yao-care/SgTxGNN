@@ -76,7 +76,7 @@ Currently no related clinical trials registered.
 
 ## Singapore Market Information
 
-The licence records contain no approved-indication text, so no indication is listed. Showing 5 of 13 authorisations.
+The licence records contain no approved-indication text, so no indication is listed.
 
 <!-- licenses:begin -->
 
@@ -91,6 +91,12 @@ The licence records contain no approved-indication text, so no indication is lis
 Showing 5 of 13 HSA registrations.
 
 <!-- licenses:end -->
+
+<!-- review:begin sg-lic-20261201s-fenofibrate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Showing 5 of 13 authorisations." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-fenofibrate-1 -->
 
 Oral capsule and tablet forms are available.
 
@@ -134,6 +140,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "Number of approvals: 13 single-ingredient licences, all valid, none cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Antara (fenofibrate) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=24790a18-0291-4b88-a724-acac43b616ce) |
+| 2026-12-01 | "Showing 5 of 13 authorisations." → (removed) | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

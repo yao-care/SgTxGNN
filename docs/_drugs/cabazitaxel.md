@@ -115,7 +115,13 @@ Please also refer to the package insert for full warnings and contraindications.
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-Randomised phase II data (GENEVIEVE and its long-term follow-up) directly study cabazitaxel in breast cancer, and the mechanism is plausible given the taxane class. However, no registered trials are in the compiled data, and the published results are early-phase or preclinical, so confirmatory evidence is lacking. The drug is already marketed in Singapore, with significant myelosuppression risk.
+Randomised phase II data (GENEVIEVE and its long-term follow-up) directly study cabazitaxel in breast cancer, and the mechanism is plausible given the taxane class. However, no registered trials are in the compiled data, and the published results are early-phase or preclinical, so confirmatory evidence is lacking. The drug carries a significant myelosuppression risk.
+
+<!-- review:begin sg-lic-20261201s-cabazitaxel-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is already marketed in Singapore, with significant myelosuppression risk." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-cabazitaxel-1 -->
 
 **To proceed, the following is needed:**
 - Review of the GENEVIEVE efficacy results (pCR and long-term survival) against standard taxanes
@@ -127,11 +133,12 @@ Randomised phase II data (GENEVIEVE and its long-term follow-up) directly study 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jevtana (cabazitaxel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de3d9c26-572b-4ea4-9b2d-dd58a2b3e8fa) |
+| 2026-12-01 | "The drug is already marketed in Singapore, with significant myelosuppression risk." → The drug carries a significant myelosuppression risk. | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

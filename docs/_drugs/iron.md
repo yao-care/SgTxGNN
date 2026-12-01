@@ -94,13 +94,19 @@ Showing 5 of 7 HSA registrations.
 
 <!-- licenses:end -->
 
-A sixth authorization, SIN14341P (Nutritrace Concentrate for solution for infusion), is also valid. The drug is marketed in this country; none is cancelled. Approved indication text was not available for these products. The list covers oral and injectable routes, and some products (for example Velphoro and Nutritrace) are likely to serve purposes other than treating iron deficiency anemia.
+The registrations also include SIN14341P (Nutritrace Concentrate for solution for infusion). The Quick Overview and the table above show the current number and status of HSA registrations. Approved indication text was not available for these products. The list covers oral and injectable routes, and some products (for example Velphoro and Nutritrace) are likely to serve purposes other than treating iron deficiency anemia.
 
 <!-- review:begin sg-lic-20261106-iron-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "The drug is marketed in this country, and all 6 of 6 licences are valid single-ingredient registrations; none is cancelled." Removed: the number or status of product registrations stated here did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed in this country, and all 6 of 6 licences are valid single-ingredient registrations; none is cancelled." Removed: the number or status of product registrations stated here did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Updated 2026-12-01: fixed licence counts or status removed; the current number and status are in the Quick Overview and the table under Singapore Market Information. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
 
 <!-- review:end sg-lic-20261106-iron-1 -->
+
+<!-- review:begin sg-lic-20261201s-iron-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "A sixth authorization, SIN14341P (Nutritrace Concentrate for solution for infusion), is also valid." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-iron-1 -->
 
 ---
 
@@ -140,7 +146,8 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "and all 6 of 6 licences are valid single-ingredient registrations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | Removed: "and all 6 of 6 licences are valid single-ingredient registrations" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "A sixth authorization, SIN14341P (Nutritrace Concentrate for solution for infusion), is…" → The registrations also include SIN14341P (Nutritrace Concentrate for solution for infus… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

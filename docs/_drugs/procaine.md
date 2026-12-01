@@ -114,7 +114,13 @@ For the most relevant modern signal in a secondary prediction (tendinitis):
 
 <!-- licenses:end -->
 
-The licence is a valid single-ingredient product (manufacturer: ICM Pharma Pte. Ltd.).
+The product in the table is a single-ingredient product (manufacturer: ICM Pharma Pte. Ltd.). The Quick Overview and the table above show the current number and status of HSA registrations.
+
+<!-- review:begin sg-lic-20261201s-procaine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The licence is a valid single-ingredient product (manufacturer: ICM Pharma Pte. Ltd.)." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-procaine-1 -->
 
 ---
 
@@ -138,8 +144,28 @@ The top-ranked prediction, methemoglobinemia, is an adverse effect of procaine a
 **To proceed, the following is needed:**
 - The HSA package insert, to confirm warnings, contraindications, and the approved indication for the licensed lotion.
 - Detailed mechanism of action data.
-- For tendinopathy or fibromyalgia: a controlled comparative study against lidocaine or other local anaesthetics, using a procaine formulation and route registered in Singapore (the only licence is a topical lotion).
+- For tendinopathy or fibromyalgia: a controlled comparative study against lidocaine or other local anaesthetics, using a procaine formulation and route registered in Singapore (the local product in the HSA data is a topical lotion).
 - A formal methemoglobinemia risk assessment, including monitoring in patients with methemoglobin reductase deficiency.
+
+<!-- review:begin sg-lic-20261201s-procaine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "For tendinopathy or fibromyalgia: a controlled comparative study against lidocaine or other local anaesthetics, using a procaine formulation and route registered in Singapore (the only licence is a topical lotion)." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly HSA register data. The Quick Overview and the table under Singapore Market Information show the current number and status of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+
+<!-- review:end sg-lic-20261201s-procaine-2 -->
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "The licence is a valid single-ingredient product (manufacturer: ICM Pharma Pte. Ltd.)." → The product in the table is a single-ingredient product (manufacturer: ICM Pharma Pte. … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "- For tendinopathy or fibromyalgia: a controlled comparative study against lidocaine or…" → - For tendinopathy or fibromyalgia: a controlled comparative study against lidocaine or… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.
