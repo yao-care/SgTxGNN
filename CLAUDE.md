@@ -593,3 +593,11 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - 跨站量測（measure-r4）列的 20 個證據包 21 筆（公開頁 hydrocortisone_succinate、hydrocortisone_acetate）逐筆看過，都是量測的比對比重建規則寬，不是漏收：不同鹽或酯（diclofenac_potassium←DICLOFENAC SODIUM、betamethasone_dipropionate←valerate、leuprorelin_acetate←mesilate）、
   鹽類頁不收無鹽成分（hydrocortisone_succinate／acetate／sodium_succinate←「Hydrocortisone」ENCORT，已在 hydrocortisone 證據包；lidocaine_hcl 系列、prilocaine_hcl←Lidocaine&&Prilocaine 鹼基）、成分沒有本藥（l-cysteine、l-aspartic_acid、l-glutamic_acid←SIN17327P 心肌保護液）、
   cetirizine_hcl←Cetirizine Dihydrochloride（已在 cetirizine、cetirizine_dihydrochloride 證據包）、劑量字串頁 rosuvastatin_calcium_20_8000mg…（頁名含 free acid、noindex）。頁面、證據包、快照都沒有變；checker 0、gate exit 0。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：模擬 266 句、寬掃另 62 句；新紀錄 `sg-lic-20261201s-*` 288 筆、既有紀錄同 id 重發 40 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。持有人說法照留（只講程式表上的產品）。
+- 驗證：同一支模擬重掃 0 句（另註明者除外）；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
