@@ -56,7 +56,7 @@ The most evidence-backed candidate in the list is **amenorrhea** (11 publication
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for norgestimate and ethinyl estradiol (a combination product containing ethinylestradiol): "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), label version 2026-10-12; accessed 2026-12-01.) Based on known information, ethinylestradiol is a synthetic estrogen widely used in combined hormonal contraceptives. It is established for acne and for estrogen-deficiency conditions, and in principle estrogen signalling could be relevant to other hormone-sensitive conditions.
+ChEMBL (EMBL-EBI) records the mechanism of action of ethinylestradiol as: Estrogen receptor alpha agonist ([ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, ethinylestradiol is a synthetic estrogen widely used in combined hormonal contraceptives. It is established for acne and for estrogen-deficiency conditions, and in principle estrogen signalling could be relevant to other hormone-sensitive conditions.
 
 For the top-ranked prediction, **elevated plasma zinc**, no mechanistic link has been identified. Estrogen-containing contraceptives are generally reported to alter circulating trace metals rather than treat a disorder of them, so this prediction is not credible without further evidence.
 
@@ -136,7 +136,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Two further registrations exist (SIN12423P, EVRA transdermal patch; SIN14894P, LIZA film-coated tablets), giving 7 valid single-ingredient l" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
-| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691) |
 
 <!-- review:end log -->
 
