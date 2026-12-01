@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **Ureaplasma urethritis**, but 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Ceftolozane is a beta-lactam cephalosporin, a class that blocks bacterial cell wall synthesis. It is active against Gram-negative bacilli, including *Pseudomonas aeruginosa*.
+ChEMBL (EMBL-EBI) records the mechanism of action of ceftolozane as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250), CC BY-SA 3.0; accessed 2026-12-01.) Ceftolozane is a beta-lactam cephalosporin, a class that blocks bacterial cell wall synthesis. It is active against Gram-negative bacilli, including *Pseudomonas aeruginosa*.
 
 Ureaplasma species have no cell wall. Beta-lactam antibiotics are therefore expected to be intrinsically ineffective against them. The high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. In short, the prediction is **not biologically plausible** on current knowledge.
 
@@ -117,11 +117,12 @@ The prediction rests on model output alone (L5). Ureaplasma lacks a cell wall, s
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "This is one single-ingredient licence and its status is valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250) |
 
 <!-- review:end log -->
 

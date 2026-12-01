@@ -56,7 +56,7 @@ This prediction is best viewed as a computational signal and not as supported ev
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Piperacillin is known to be a beta-lactam antibiotic that inhibits bacterial cell wall synthesis. It has no established anti-inflammatory or immunomodulatory action relevant to rheumatoid arthritis.
+ChEMBL (EMBL-EBI) records the mechanism of action of piperacillin as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; accessed 2026-12-01.) Piperacillin is known to be a beta-lactam antibiotic that inhibits bacterial cell wall synthesis. It has no established anti-inflammatory or immunomodulatory action relevant to rheumatoid arthritis.
 
 The original indication (bacterial infection) and the predicted indication (an autoimmune joint disease) do not share a clear pathway. The high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. The retrieved literature describes patients with rheumatoid arthritis who were treated for infections, or who had adverse events from other drugs such as methotrexate. This shows co-occurrence, not benefit.
 
@@ -122,6 +122,19 @@ The prediction rests only on a model score. There are no clinical trials, no pla
 - Preclinical or clinical studies that directly test piperacillin in rheumatoid arthritis
 - The Singapore package insert (approved indications, warnings and contraindications), needed before any safety screening
 - Review of the lower-ranked predictions only if new supporting evidence appears (for example, sclerosing cholangitis)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

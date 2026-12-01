@@ -54,7 +54,7 @@ Choline salicylate is a salicylate used in topical oral gels for pain relief. Th
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not currently available. Choline salicylate is a non-acetylated salicylate, a class known for analgesic and anti-inflammatory activity through effects on prostanoid pathways.
+ChEMBL (EMBL-EBI) records the mechanism of action of choline salicylate as: Diagnostic agent ([ChEMBL CHEMBL2095207 (choline c-11): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207), CC BY-SA 3.0; accessed 2026-12-01.) Choline salicylate is a non-acetylated salicylate, a class known for analgesic and anti-inflammatory activity through effects on prostanoid pathways.
 
 A plausible but unproven link is that prostanoid modulation could influence the vasospasm underlying Prinzmetal angina. However, this link is uncertain. High-dose aspirin has been reported to potentially worsen vasospastic angina, and non-acetylated salicylates have minimal antiplatelet activity, which weakens the rationale. The high score reflects a model inference, not demonstrated clinical benefit.
 
@@ -101,11 +101,12 @@ The prediction rests on a model score alone, with no clinical trials or literatu
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "All three licences are valid single-ingredient products, and all are topical gels" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2095207 (choline c-11): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207) |
 
 <!-- review:end log -->
 

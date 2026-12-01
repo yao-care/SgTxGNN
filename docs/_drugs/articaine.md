@@ -56,7 +56,7 @@ The high score comes from the TxGNN model (deep learning) and may reflect simila
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the compiled data. Articaine is known to be an amide local anaesthetic that blocks voltage-gated sodium channels, producing reversible loss of nerve conduction.
+ChEMBL (EMBL-EBI) records the mechanism of action of articaine as: Sodium channel alpha subunit blocker ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819), CC BY-SA 3.0; accessed 2026-12-01.) Articaine is known to be an amide local anaesthetic that blocks voltage-gated sodium channels, producing reversible loss of nerve conduction.
 
 Gout, in contrast, is driven by monosodium urate crystal deposition and NLRP3 inflammasome-mediated inflammation. No clear mechanistic link between sodium channel blockade and urate-driven inflammation was identified. The high TxGNN score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence of therapeutic benefit.
 
@@ -117,11 +117,12 @@ The prediction rests on model output alone (L5). There are no clinical trials or
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819) |
 
 <!-- review:end log -->
 

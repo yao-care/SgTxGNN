@@ -59,7 +59,7 @@ Allergic urticaria largely overlaps with an indication triprolidine already has,
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available. Based on known information, triprolidine is a first-generation H1-receptor antagonist. Its efficacy in allergic rhinitis and other histamine-driven conditions is established, and mechanistically it may be applicable to allergic urticaria.
+ChEMBL (EMBL-EBI) records the mechanism of action of triprolidine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL3188034 (triprolidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3188034), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, triprolidine is a first-generation H1-receptor antagonist. Its efficacy in allergic rhinitis and other histamine-driven conditions is established, and mechanistically it may be applicable to allergic urticaria.
 
 Histamine release from activated mast cells is the core driver of wheal and itch in allergic urticaria. Blocking H1 receptors is therefore a rational approach.
 
@@ -149,12 +149,13 @@ No clinical trials exist, and the available literature is indirect (a class revi
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Eleven valid single-ingredient registrations are on file" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-24 | Corrected: the registrations not shown in the table | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3188034 (triprolidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3188034) |
 
 <!-- review:end log -->
 

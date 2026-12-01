@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **allergic urticaria**, but **n
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on known pharmacology, cyclizine blocks histamine H1 receptors and also has anticholinergic activity, and its central H1 and muscarinic blockade underlies its antiemetic use.
+ChEMBL (EMBL-EBI) records the mechanism of action of cyclizine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, cyclizine blocks histamine H1 receptors and also has anticholinergic activity, and its central H1 and muscarinic blockade underlies its antiemetic use.
 
 Allergic urticaria is a histamine-mediated condition, and H1 blockade is the established mechanism for symptom relief. That makes the predicted link biologically plausible. However, the high score (0.9998) is a computational prediction only. No cyclizine-specific study in urticaria was supplied.
 
@@ -101,6 +101,19 @@ The only support for allergic urticaria is a model prediction and a plausible H1
 - Package insert warnings and contraindications from the HSA
 - Mechanism of action data
 - A benefit-risk assessment of sedation and anticholinergic effects for chronic or repeated use
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

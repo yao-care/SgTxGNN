@@ -60,7 +60,7 @@ but there are currently **no registered clinical trials** and only **indirect, c
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available for this drug. Based on general class knowledge, trifluoperazine is a phenothiazine antipsychotic with potent dopamine D2 receptor antagonism. Its efficacy in schizophrenia is established, and mechanistically it may be applicable to mania.
+ChEMBL (EMBL-EBI) records the mechanism of action of trifluoperazine as: Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist ([ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040), CC BY-SA 3.0; accessed 2026-12-01.) Based on general class knowledge, trifluoperazine is a phenothiazine antipsychotic with potent dopamine D2 receptor antagonism. Its efficacy in schizophrenia is established, and mechanistically it may be applicable to mania.
 
 D2 blockade is the mechanism shared by antipsychotics used for acute mania, so the link is biologically plausible. Schizophrenia and manic episodes of bipolar disorder are both psychotic-spectrum conditions, and several antipsychotics are used in both.
 
@@ -135,6 +135,19 @@ The prediction is biologically plausible because D2 antagonists are used in acut
 - A targeted literature search for trifluoperazine in mania, including older comparative trials
 - A comparison against existing antipsychotics approved for mania, including efficacy and safety
 - A safety plan for the contraindicated populations listed above
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

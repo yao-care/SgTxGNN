@@ -54,7 +54,7 @@ Alfentanil is a short-acting opioid injection marketed in Singapore. The TxGNN m
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Alfentanil is known as a mu-opioid receptor agonist.
+ChEMBL (EMBL-EBI) records the mechanism of action of alfentanil as: Mu opioid receptor agonist ([ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531), CC BY-SA 3.0; accessed 2026-12-01.) Alfentanil is known as a mu-opioid receptor agonist.
 
 The mechanistic link to the predicted disease is weak. Opioids can influence vasopressin release, but nephrogenic syndrome of inappropriate antidiuresis is caused by gain-of-function mutations in the vasopressin V2 receptor (AVPR2). This is a renal receptor defect that works independently of vasopressin secretion. A drug acting on vasopressin release would therefore not be expected to correct it. The high model score is not backed by any trial or literature evidence.
 
@@ -87,6 +87,19 @@ The prediction has a high model score but no supporting trials or publications, 
 - Preclinical or clinical studies directly addressing this disease
 - Package insert warnings and contraindications from HSA for safety screening
 - Review of the interaction profile, especially the major-level interactions
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

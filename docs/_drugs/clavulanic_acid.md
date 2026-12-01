@@ -55,7 +55,7 @@ The TxGNN model predicts it may be relevant for **Ureaplasma urethritis**, but *
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the data compiled for this report. Clavulanic acid is known as a beta-lactamase inhibitor: it has little antibacterial activity of its own and works by restoring the activity of amoxicillin against beta-lactamase-producing bacteria.
+ChEMBL (EMBL-EBI) records the mechanism of action of clavulanic acid as: Bacterial beta-lactamase TEM inhibitor ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003), CC BY-SA 3.0; accessed 2026-12-01.) Clavulanic acid is known as a beta-lactamase inhibitor: it has little antibacterial activity of its own and works by restoring the activity of amoxicillin against beta-lactamase-producing bacteria.
 
 This is exactly why the prediction is hard to justify. Ureaplasma has no cell wall, so beta-lactam antibiotics such as amoxicillin are not expected to work against it, and there is no beta-lactamase for clavulanate to block. The literature retrieved for this prediction covers urethritis in general (a *Pasteurella bettyae* case report, diagnostic reviews, empirical-treatment reviews and a paper on anaerobes in prostatitis). None of it tests clavulanate against Ureaplasma. The high score most likely reflects the model's closeness to other urethritis indications rather than a real mechanistic link.
 
@@ -109,6 +109,19 @@ Ureaplasma lacks a cell wall and is not expected to respond to beta-lactams, and
 - Laboratory data on Ureaplasma susceptibility to amoxicillin/clavulanate
 - Any clinical study that directly treats Ureaplasma urethritis with clavulanate
 - Mechanism-of-action data and package insert safety information (warnings and contraindications)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -59,7 +59,7 @@ The TxGNN model predicts it may be effective for **hypotrichosis simplex of the 
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the compiled records. From pharmacology data, naphazoline binds alpha-1A, alpha-2A and alpha-2C adrenoceptors. It is a vasoconstrictor that temporarily reduces eye redness by narrowing swollen blood vessels.
+ChEMBL (EMBL-EBI) records the mechanism of action of naphazoline as: Adrenergic receptor alpha agonist ([ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706), CC BY-SA 3.0; accessed 2026-12-01.) From pharmacology data, naphazoline binds alpha-1A, alpha-2A and alpha-2C adrenoceptors. It is a vasoconstrictor that temporarily reduces eye redness by narrowing swollen blood vessels.
 
 The prediction is **not well supported mechanistically**. Hypotrichosis simplex of the scalp is a genetic hair disorder, and no known mechanism links alpha-adrenergic vasoconstriction to hair follicle growth. Vasoconstriction could even reduce scalp blood flow, the opposite of what a hair-growth agent needs. The high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
 
@@ -131,11 +131,12 @@ The prediction is computational only (L5), with no clinical trials or relevant p
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled records" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
 
 <!-- review:end log -->
 

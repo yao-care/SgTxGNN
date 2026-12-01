@@ -62,7 +62,7 @@ but **no clinical trials and no publications** currently support this prediction
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available for this drug. Chlortetracycline belongs to the tetracycline class, which inhibits bacterial protein synthesis. Tetracyclines are also known to have anti-inflammatory effects, such as inhibition of matrix metalloproteinases and modulation of neutrophil function.
+ChEMBL (EMBL-EBI) records the mechanism of action of chlortetracycline as: Bacterial 70S ribosome inhibitor ([ChEMBL CHEMBL2146063 (chlortetracycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2146063), CC BY-SA 3.0; accessed 2026-12-01.) Chlortetracycline belongs to the tetracycline class, which inhibits bacterial protein synthesis. Tetracyclines are also known to have anti-inflammatory effects, such as inhibition of matrix metalloproteinases and modulation of neutrophil function.
 
 Postinfectious vasculitis is an inflammatory condition that follows an infection. A link through tetracycline-class anti-inflammatory activity is plausible, but it is unverified. No trials or publications were provided to confirm it, and the prediction should be treated as a hypothesis only.
 
@@ -111,12 +111,13 @@ The prediction has a high model score (0.9982) but no supporting clinical trials
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Chlortetracycline is a tetracycline-class antibiotic that is registered in Singapore as…" → Chlortetracycline is a tetracycline-class antibiotic; in the HSA register data compiled… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-01 | "The only registered product is a topical ophthalmic ointment, and its suitability for a…" → The local product in the HSA data is a topical ophthalmic ointment, and its suitability… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2146063 (chlortetracycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2146063) |
 
 <!-- review:end log -->
 

@@ -56,7 +56,7 @@ but **no clinical trials and no publications** currently support this direction,
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general knowledge, fexofenadine is a selective peripheral H1-receptor antagonist. It blocks histamine-mediated itching, redness and swelling, and it is already used for allergic and atopic conjunctivitis.
+ChEMBL (EMBL-EBI) records the mechanism of action of fexofenadine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; accessed 2026-12-01.) Based on general knowledge, fexofenadine is a selective peripheral H1-receptor antagonist. It blocks histamine-mediated itching, redness and swelling, and it is already used for allergic and atopic conjunctivitis.
 
 A histamine-driven component could plausibly contribute to ocular surface inflammation in rosacea, which is the basis for the prediction. However, rosacea conjunctivitis is mainly driven by meibomian gland dysfunction, microbial and Demodex factors, and innate immune and neurovascular dysregulation. H1 blockade does not address these causes.
 
@@ -135,12 +135,13 @@ The prediction rests on model score alone (L5). No trials or publications exist,
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Two further single-ingredient registrations exist: Telfast Oral Suspension … and Telfast D Tablet …" | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-01 | "The drug is marketed, with 7 valid licences of 7 and none cancelled." → The Quick Overview and the table above show the current number and status of HSA regist… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
 
 <!-- review:end log -->
 

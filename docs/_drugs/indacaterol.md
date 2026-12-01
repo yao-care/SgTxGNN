@@ -59,7 +59,7 @@ The TxGNN model predicts it may be effective for **nephrogenic syndrome of inapp
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data are not available in the data compiled for this report. Indacaterol is known to be an ultra-long-acting beta2-adrenergic agonist. It activates a Gs-coupled receptor and raises intracellular cAMP.
+ChEMBL (EMBL-EBI) records the mechanism of action of indacaterol as: Beta-2 adrenergic receptor agonist ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; accessed 2026-12-01.) Indacaterol is known to be an ultra-long-acting beta2-adrenergic agonist. It activates a Gs-coupled receptor and raises intracellular cAMP.
 
 NSIAD is caused by gain-of-function variants in the vasopressin V2 receptor (AVPR2). The V2 receptor is also Gs-coupled and raises cAMP. This shared signalling pathway is the only conceivable link, and no direct connection between beta2-agonism and this disease has been established. Beta2-agonism would, if anything, be expected to add to cAMP signalling rather than counteract the overactive V2 receptor.
 
@@ -121,6 +121,19 @@ The NSIAD prediction has only a model score. There are no trials or publications
 - **Bronchial disease (rank 7, score 0.9918):** This prediction has the strongest evidence in this analysis (Evidence Level L1, "Proceed with Guardrails"). It is supported by several completed Phase 3 trials in asthma, including NCT02554786 (n=2,216), NCT00529529 (n=805) and NCT01079130 (n=511), and by the IRIDIUM RCT (PMID 32653074, *Lancet Respir Med*, 2020).
 - **Caveat:** This is largely an existing drug class use rather than true repurposing. Stand-alone LABA use in asthma carries a safety concern, so use should be restricted to combinations with an inhaled corticosteroid.
 - **Other predictions (ranks 2–6 and 8–10):** headache disorder, trigeminal autonomic cephalalgia, paratenonitis, calcific tendinitis, hypertrichosis, myositis, anaphylaxis and Ambras-type hypertrichosis. All have no supporting evidence and are rated "Hold".
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -60,7 +60,7 @@ This prediction largely overlaps with the existing use of the drug, so it is an 
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available from the compiled sources. Based on known pharmacology, xylometazoline is a topical alpha-adrenergic agonist. It constricts blood vessels in the nasal mucosa, which reduces swelling and lowers nasal airway resistance. Pharmacology records link it to alpha-2 adrenoceptor subtypes (2A, 2B, 2C) and the alpha-1D adrenoceptor, although affinity data at the human targets are not available, so a primary target has not been confirmed.
+ChEMBL (EMBL-EBI) records the mechanism of action of xylometazoline as: Adrenergic receptor alpha agonist ([ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, xylometazoline is a topical alpha-adrenergic agonist. It constricts blood vessels in the nasal mucosa, which reduces swelling and lowers nasal airway resistance. Pharmacology records link it to alpha-2 adrenoceptor subtypes (2A, 2B, 2C) and the alpha-1D adrenoceptor, although affinity data at the human targets are not available, so a primary target has not been confirmed.
 
 The original indications (common cold and pharyngitis) involve upper airway mucosal congestion. "Nasal cavity disease" is a broad category that covers this same problem. Decongestion, widening of the nasal cavity and preparing the nose for endoscopy all rely on the same vasoconstrictive effect. The prediction is therefore mechanistically reasonable, but it largely restates the drug's current use.
 
@@ -123,6 +123,19 @@ The nasal cavity disease prediction is mechanistically sound and supported by sm
 - A defined scope for "nasal cavity disease" (for example procedural decongestion versus symptomatic treatment)
 - A limit on duration of use to prevent rebound congestion
 - Cardiovascular and cerebrovascular safety screening for patients with hypertension, heart disease, diabetes or thyroid disease
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available from the compiled sources" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

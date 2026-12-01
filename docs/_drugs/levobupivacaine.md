@@ -55,7 +55,7 @@ The TxGNN model ranks **gastroduodenitis** as its top predicted new indication, 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on known information, levobupivacaine is a long-acting amide local anaesthetic, and it is understood to act by blocking voltage-gated sodium channels in nerve fibres. Its anaesthetic and analgesic efficacy is established, but this does not extend to inflammatory gastrointestinal disease.
+ChEMBL (EMBL-EBI) records the mechanism of action of levobupivacaine as: Sodium channel protein type IV alpha subunit blocker ([ChEMBL CHEMBL1200749 (levobupivacaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200749), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, levobupivacaine is a long-acting amide local anaesthetic, and it is understood to act by blocking voltage-gated sodium channels in nerve fibres. Its anaesthetic and analgesic efficacy is established, but this does not extend to inflammatory gastrointestinal disease.
 
 For gastroduodenitis, no mechanistic link could be identified.
 
@@ -130,11 +130,12 @@ The top prediction, gastroduodenitis, rests on a model score alone. There are no
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "- Route compatibility assessment: the only registered form is an injectable, and the pr…" → - Route compatibility assessment: the local product in the HSA data is an injectable, a… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200749 (levobupivacaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200749) |
 
 <!-- review:end log -->
 

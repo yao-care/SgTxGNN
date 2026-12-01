@@ -61,7 +61,7 @@ The TxGNN model predicts it may be effective for **epiglottitis**, but there are
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Ethambutol is a well-established anti-mycobacterial agent. Its efficacy in pulmonary tuberculosis is proven, and it is generally understood to act on mycobacterial cell wall synthesis (arabinosyl transferase inhibition).
+ChEMBL (EMBL-EBI) records the mechanism of action of ethambutol as: Arabinosyltransferase A inhibitor ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; accessed 2026-12-01.) Ethambutol is a well-established anti-mycobacterial agent. Its efficacy in pulmonary tuberculosis is proven, and it is generally understood to act on mycobacterial cell wall synthesis (arabinosyl transferase inhibition).
 
 The only retrieved paper describes laryngeal tuberculosis. In that series, the epiglottis was one of the affected sites, and patients were treated with multi-drug anti-TB regimens that included ethambutol. This is the existing anti-TB indication applied to a specific anatomical site, not a genuine repurposing signal. Epiglottitis is typically bacterial (for example, *Haemophilus influenzae*), and ethambutol has no known activity against these organisms. The high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
 
@@ -115,12 +115,13 @@ Epiglottitis has no registered trials and only one case series, which concerns t
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "*Note: The registered Singapore product labels in the data compiled for this report have no approved-indication text. The original indicatio" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-24 | Removed: "Both products are single-ingredient, currently valid, oral tablets made by Sunward Pharmaceutical Private Limited" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) |
 
 <!-- review:end log -->
 

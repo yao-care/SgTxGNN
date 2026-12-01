@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **HIV infectious disease**, wit
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, pamidronic acid is a nitrogen-containing bisphosphonate that inhibits osteoclast-mediated bone resorption. This is why it works in hypercalcemia of malignancy and Paget disease.
+ChEMBL (EMBL-EBI) records the mechanism of action of pamidronic acid as: Farnesyl diphosphate synthase inhibitor ([ChEMBL CHEMBL3989401 (pamidronate disodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989401), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, pamidronic acid is a nitrogen-containing bisphosphonate that inhibits osteoclast-mediated bone resorption. This is why it works in hypercalcemia of malignancy and Paget disease.
 
 A possible but unverified link is that nitrogen-containing bisphosphonates inhibit farnesyl pyrophosphate synthase. This may affect prenylation-dependent pathways and gamma-delta T cell activity. HIV-associated bone loss is a separate, bone-related context. The data compiled for this report do not confirm any of these links.
 
@@ -124,6 +124,19 @@ The HIV prediction has a high model score but no clinical trials, no literature 
 - A targeted literature and trial search on bisphosphonates in HIV, particularly HIV-associated bone loss and gamma-delta T cell effects
 - Approved indication text for the Singapore licence SIN11543P
 - Evaluation of the kidney disease and osteonecrosis of the jaw associations in people living with HIV, who often take nephrotoxic antiretrovirals
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3989401 (pamidronate disodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989401) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

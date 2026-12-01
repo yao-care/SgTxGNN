@@ -59,7 +59,7 @@ The TxGNN model's top-ranked prediction is **methemoglobinemia**, but the publis
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available. Procaine is an ester-type local anaesthetic. Its anaesthetic effect is generally attributed to sodium channel blockade, although the data compiled for this report did not confirm a primary molecular target. Pharmacology records list ryanodine receptors (RyR1 and RyR2) as related targets, without supporting bioactivity data.
+ChEMBL (EMBL-EBI) records the mechanism of action of procaine as: Sodium channel alpha subunit blocker ([ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841), CC BY-SA 3.0; accessed 2026-12-01.) Procaine is an ester-type local anaesthetic. Its anaesthetic effect is generally attributed to sodium channel blockade, although the data compiled for this report did not confirm a primary molecular target. Pharmacology records list ryanodine receptors (RyR1 and RyR2) as related targets, without supporting bioactivity data.
 
 The prediction is **not mechanistically reasonable as a therapy**. The literature links procaine, like lignocaine, to *inducing* methemoglobinemia, including a case of methemoglobinemia after intravenous procaine and a clinical observation of methemoglobin levels under intravenous procaine anaesthesia. Aromatic amine metabolites of local anaesthetics can oxidise haemoglobin iron. The high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, such as drug-induced methemoglobinemia, not biological evidence of therapeutic potential. This should be treated as a **safety signal**, not a repurposing opportunity.
 
@@ -157,12 +157,13 @@ The top-ranked prediction, methemoglobinemia, is an adverse effect of procaine a
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "The licence is a valid single-ingredient product (manufacturer: ICM Pharma Pte. Ltd.)." → The product in the table is a single-ingredient product (manufacturer: ICM Pharma Pte. … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-01 | "- For tendinopathy or fibromyalgia: a controlled comparative study against lidocaine or…" → - For tendinopathy or fibromyalgia: a controlled comparative study against lidocaine or… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841) |
 
 <!-- review:end log -->
 

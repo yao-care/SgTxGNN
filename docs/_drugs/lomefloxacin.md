@@ -56,7 +56,7 @@ but **no clinical trials and no publications** currently support this direction,
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available for this drug. Based on known information, lomefloxacin is a fluoroquinolone antibacterial with activity against respiratory pathogens. Its use in bronchitis is established, so it may mechanistically be applicable to other airway infections.
+ChEMBL (EMBL-EBI) records the mechanism of action of lomefloxacin as: Bacterial DNA gyrase inhibitor ([ChEMBL CHEMBL1728 (lomefloxacin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1728), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, lomefloxacin is a fluoroquinolone antibacterial with activity against respiratory pathogens. Its use in bronchitis is established, so it may mechanistically be applicable to other airway infections.
 
 Laryngotracheitis is an infection of the upper and central airway. It lies close to the bronchi anatomically and can share some bacterial causes, which gives the prediction some indirect plausibility.
 
@@ -115,11 +115,12 @@ The prediction for laryngotracheitis has a high model score but no supporting tr
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "The product is marketed in Singapore, but the label safety data has not been reviewed, …" → The label safety data has not been reviewed, so this prediction is not ready to advance… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1728 (lomefloxacin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1728) |
 
 <!-- review:end log -->
 

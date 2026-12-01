@@ -55,7 +55,7 @@ The TxGNN model predicts it may be useful for **ureter tuberculosis**, but **no 
 
 ## Why is This Prediction Reasonable?
 
-Avibactam is a non-beta-lactam beta-lactamase inhibitor (diazabicyclooctane). It restores the activity of ceftazidime against Ambler class A, class C and some class D enzymes. Detailed mechanism of action data is not available in the data compiled for this report, so this description comes from general pharmacological knowledge.
+Avibactam is a non-beta-lactam beta-lactamase inhibitor (diazabicyclooctane). It restores the activity of ceftazidime against Ambler class A, class C and some class D enzymes. This description comes from general pharmacological knowledge. ChEMBL (EMBL-EBI) records the mechanism of action of avibactam as: Bacterial beta-lactamase TEM inhibitor ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; accessed 2026-12-01.)
 
 *Mycobacterium tuberculosis* produces a chromosomally encoded class A beta-lactamase (BlaC). Preclinical work has reported that avibactam can inhibit BlaC, which gives a plausible but indirect rationale. The high score probably reflects the shared genitourinary infection context of the original pyelonephritis relation, rather than any direct evidence in tuberculosis.
 
@@ -111,11 +111,12 @@ The prediction rests only on a model score, with no clinical trials or publicati
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The number of approvals is 1 licence, which is valid and marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report, so this description comes from general pharmacological knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
 
 <!-- review:end log -->
 
