@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 107
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 description: "Arginine: predicted new indication Gastroparesis (evidence level L4). Approved use: Not stated in the licence data compiled for this report (products are…"
 monitor_inn: "Arginine"
 predicted_indications: ["gastroparesis (disease)"]
@@ -56,7 +56,7 @@ but there are currently **no registered clinical trials** and only **9 publicati
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, arginine is the substrate for nitric oxide synthase, which produces nitric oxide (NO). It is a standard component of amino acid infusions and parenteral nutrition, and mechanistically it may be applicable to gastroparesis.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for arginine: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), label version 2024-04-02; accessed 2026-12-01.) Based on known information, arginine is the substrate for nitric oxide synthase, which produces nitric oxide (NO). It is a standard component of amino acid infusions and parenteral nutrition, and mechanistically it may be applicable to gastroparesis.
 
 The link to gastroparesis runs through NO signalling. Nitrergic nerves use NO to relax the stomach and pylorus, and this relaxation is needed for normal gastric accommodation and emptying. One mouse study found that glucocorticoids induced gastroparesis by depleting L-arginine, which suggests that arginine shortage may impair this pathway. A rat model of Parkinson's disease also showed impaired nitrergic relaxation in the pyloric sphincter.
 
@@ -136,11 +136,12 @@ The TxGNN score is high (0.9942), but the supporting evidence is limited to anim
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "A further 15 valid single-ingredient registrations exist, mainly parenteral nutrition emulsions and amino acid infusions (for example SmofKa" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 

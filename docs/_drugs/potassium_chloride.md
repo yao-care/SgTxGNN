@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 812
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 monitor_inn: "Potassium chloride"
 predicted_indications: ["renal tubular acidosis"]
 description: "Potassium Chloride: predicted new indication Renal tubular acidosis (evidence level L4). In Singapore: 44 HSA registrations (44 valid)"
@@ -56,7 +56,7 @@ The prediction mainly reflects supportive correction of low potassium rather tha
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, potassium chloride is an electrolyte replacement, its efficacy in potassium deficiency is well established, and mechanistically it may be applicable to the low potassium that accompanies renal tubular acidosis.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for potassium chloride: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), label version 2026-11-03; accessed 2026-12-01.) Based on known information, potassium chloride is an electrolyte replacement, its efficacy in potassium deficiency is well established, and mechanistically it may be applicable to the low potassium that accompanies renal tubular acidosis.
 
 Distal renal tubular acidosis commonly causes renal potassium wasting and hypokalaemia, sometimes severe enough to cause periodic paralysis. In the retrieved case reports, patients with severe hypokalaemia were treated with intravenous or oral potassium chloride alongside alkali therapy.
 
@@ -144,11 +144,12 @@ All other predictions have evidence level L5 and a **Hold** recommendation.
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "There are 20 valid single-ingredient licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 
 <!-- review:end log -->
 

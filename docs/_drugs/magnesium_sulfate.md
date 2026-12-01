@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 8
 monitor_inn: "Magnesium sulfate"
 predicted_indications: ["thrombotic disease", "pharyngitis", "nasal cavity disease", "psychotic disorder", "acute laryngopharyngitis", "headache disorder", "trigeminal autonomic cephalalgia", "treatment-refractory schizophrenia"]
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 description: "Magnesium Sulfate: predicted new indication Thrombotic disease (evidence level L3). In Singapore: 6 HSA registrations (6 valid)"
 ---
 
@@ -56,7 +56,7 @@ Evidence level is **L3**.
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not currently available. Based on the published literature, magnesium has plausible antithrombotic effects: it can inhibit platelet aggregation and interfere with calcium-dependent steps of the coagulation cascade.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for magnesium sulfate: "Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system." ([DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a), label version 2026-09-30; accessed 2026-12-01.) Based on the published literature, magnesium has plausible antithrombotic effects: it can inhibit platelet aggregation and interfere with calcium-dependent steps of the coagulation cascade.
 
 Animal studies support this. Magnesium sulfate reduced platelet deposition and thrombus formation after arterial injury in rabbits, dogs and rats (PMIDs 7368083, 3441141, 11816720). A small nonrandomized pilot study also tested magnesium in patients undergoing coronary stenting, where stent thrombosis is the concern (PMID 14506544).
 
@@ -113,6 +113,18 @@ The evidence level is L3. The only randomised trial is in TTP, a narrow subtype,
 - Mechanism of action data
 - Package insert warnings and contraindications
 - Dose and route definition, with a bleeding-risk assessment and a review of interactions with antithrombotic drugs
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

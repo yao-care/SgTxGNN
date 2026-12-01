@@ -5,7 +5,7 @@ parent: Low Evidence (L5)
 nav_order: 923
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 description: "Sodium Sulfate: predicted new indication Dyspepsia (evidence level L5). Approved use: Not stated in the registration data (osmotic laxative / bowel prepara…"
 monitor_inn: "Sodium sulfate"
 predicted_indications: ["dyspepsia"]
@@ -66,7 +66,7 @@ The prediction is best read as a model artifact, not an actionable lead.
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available. Based on known information, sodium sulfate is an osmotic saline laxative: it is poorly absorbed and draws water into the bowel lumen, which promotes evacuation.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate (a combination product containing sodium sulfate): "The primary mode of action is osmotic action of polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, sodium ascorbate, and ascorbic acid, which induce a laxative effect." ([DailyMed: Moviprep (polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate) prescribing information, Salix Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ff46193-2a3b-4de0-9572-775dda8cd8b2), label version 2025-10-31; accessed 2026-12-01.) Based on known information, sodium sulfate is an osmotic saline laxative: it is poorly absorbed and draws water into the bowel lumen, which promotes evacuation.
 
 This action has no known link to the pathophysiology of functional dyspepsia (impaired gastric accommodation, visceral hypersensitivity, delayed gastric emptying and similar mechanisms). The three papers retrieved for this prediction mostly use **dextran sodium sulfate (DSS)**, a different chemical used to induce colitis in animals. They do not show any therapeutic benefit of sodium sulfate. The high TxGNN score most likely reflects a TxGNN model (deep learning) artifact, not a real pharmacological relationship.
 
@@ -128,11 +128,12 @@ The prediction is supported only by a model score. There are no clinical trials,
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Sodium sulfate is an osmotic saline laxative, registered in Singapore as a component of…" → Sodium sulfate is an osmotic saline laxative, listed in the HSA register data compiled … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Moviprep (polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate) prescribing information, Salix Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ff46193-2a3b-4de0-9572-775dda8cd8b2) |
 
 <!-- review:end log -->
 
