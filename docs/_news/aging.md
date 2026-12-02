@@ -17,11 +17,11 @@ permalink: /news/aging/
 
 ---
 
-### [6 things longevity experts wish people would stop saying](https://www.channelnewsasia.com/wellness/longevity-experts-advice-6472236)
+### [6 things longevity experts wish people would stop saying](https://www.channelnewsasia.com/lifestyle/wellness/longevity-experts-advice-6472236)
 
-2026-12-01
+2026-12-02
 
-Source: [CNA](https://www.channelnewsasia.com/wellness/longevity-experts-advice-6472236)
+Source: [CNA](https://www.channelnewsasia.com/lifestyle/wellness/longevity-experts-advice-6472236)
 
 ---
 

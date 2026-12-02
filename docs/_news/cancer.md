@@ -13,23 +13,31 @@ permalink: /news/cancer/
 
 ---
 
-**2 articles** related to cancer.
+**3 articles** related to cancer.
 
 ---
 
-### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/women/breast-cancer-ethnicity-singapore-6474356)
+### [Lien Foundation, NCCS bring TCM into supportive cancer care](https://www.straitstimes.com/singapore/health/lien-foundation-nccs-bring-tcm-into-supportive-cancer-care)
 
-2026-12-01
+2026-12-02
 
-Source: [CNA](https://www.channelnewsasia.com/women/breast-cancer-ethnicity-singapore-6474356)
+Source: [Straits Times](https://www.straitstimes.com/singapore/health/lien-foundation-nccs-bring-tcm-into-supportive-cancer-care)
 
 ---
 
-### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/women/positive-hpv-test-cervical-cancer-risk-6527016)
+### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
-2026-12-01
+2026-12-02
 
-Source: [CNA](https://www.channelnewsasia.com/women/positive-hpv-test-cervical-cancer-risk-6527016)
+Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
+
+---
+
+### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
+
+2026-12-02
+
+Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
 ---
 
