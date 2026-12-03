@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/iodine/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/iodine/">
+<meta http-equiv="refresh" content="0; url=/drugs/iodine/">
+<script>location="/drugs/iodine/"</script>
+<a href="/drugs/iodine/">/drugs/iodine/</a>
+</html>

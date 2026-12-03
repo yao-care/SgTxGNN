@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/dabrafenib/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/dabrafenib/">
+<meta http-equiv="refresh" content="0; url=/drugs/dabrafenib/">
+<script>location="/drugs/dabrafenib/"</script>
+<a href="/drugs/dabrafenib/">/drugs/dabrafenib/</a>
+</html>

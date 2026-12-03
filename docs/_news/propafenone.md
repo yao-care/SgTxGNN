@@ -1,0 +1,207 @@
+---
+layout: default
+title: "Propafenone News"
+parent: Health News
+nav_exclude: true
+description: "Health news related to Propafenone. 6 predicted indications."
+permalink: /news/propafenone/
+last_modified_at: 2026-12-03
+---
+
+# Propafenone News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Propafenone?">
+<strong>Propafenone</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Propafenone with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (6)</strong>:<ul>
+<li>manic bipolar affective disorder</li>
+<li>periodic paralysis with transient compartment-like syndrome</li>
+<li>Prinzmetal angina</li>
+<li>arrhythmogenic right ventricular cardiomyopathy</li>
+<li>nephrogenic syndrome of inappropriate antidiuresis</li>
+<li>trichotillomania</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/propafenone/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (12)
+
+### [Studies on Navajo Nation link uranium waste to kidney and heart disease, cleanup sees little progress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9TTk90RFZXcTR1eFJrTjU0RjU0aEJwcW1RUjRsWlp5RXkzUEYyd3ZlSkF4UWloX2l5NUwyNjFTSXhGNGZzaWhyZnZlQmIzallVNXM0V0s3c19teE9MaFRYNmo0akxCZWhnUjFRN1dNbHBKbFBiWXpUM1pfNkdJQXU2UWFWS2JudHhrY2FQZjlMUkk?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9TTk90RFZXcTR1eFJrTjU0RjU0aEJwcW1RUjRsWlp5RXkzUEYyd3ZlSkF4UWloX2l5NUwyNjFTSXhGNGZzaWhyZnZlQmIzallVNXM0V0s3c19teE9MaFRYNmo0akxCZWhnUjFRN1dNbHBKbFBiWXpUM1pfNkdJQXU2UWFWS2JudHhrY2FQZjlMUkk?oc=5)
+
+---
+
+### [Novo Veteran Takes Charge at AnaCardio as Heart Failure Drug Enters Critical Phase II Trial - International Business Times, Singapore Edition](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUUtKTk5CdkxlU1VjNDVxSjJLcE5ZUXNvNHAyRWN0Rloxa19PUW1aY3h6TDM4UE84cHlIQUl4WWYyZ082NkU2ZlgtbE11ZW53VUxGRG9fS2c4UC1VdW5XREplZmJXRnhOVVVrVW1zemRHZm84TENCUVhYZW1uQm9vOXpXdGxhdmdOd3ZuR1U2M2x6XzhyTFRES3pVZzFET1ZvV3U3WXk5MWVwY3NVQU93SFRidGM?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [International Business Times, Singapore Edition](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUUtKTk5CdkxlU1VjNDVxSjJLcE5ZUXNvNHAyRWN0Rloxa19PUW1aY3h6TDM4UE84cHlIQUl4WWYyZ082NkU2ZlgtbE11ZW53VUxGRG9fS2c4UC1VdW5XREplZmJXRnhOVVVrVW1zemRHZm84TENCUVhYZW1uQm9vOXpXdGxhdmdOd3ZuR1U2M2x6XzhyTFRES3pVZzFET1ZvV3U3WXk5MWVwY3NVQU93SFRidGM?oc=5)
+
+---
+
+### [Anusar Appoints Veteran Heart Failure Medical Device Executive Jim Dillon as Chief Executive Officer - The Tennessean](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdUh4SG5LYmpCaXFCZWRZOFkwNmUyX3JBSTZ6NDhRVGgzNjN6VDlwa3d1UTBzSnBtNGZYemEzTG93STNhOExtczZDa0M5YUFpR1VBOXRxRWRMWkJZamgtRTd5UjR2X3BybXNNSlZrSlpWb2YtbUxzR09paVFMUkhnLW02cUlaQXFDYUR6b2o4TThqdWlHcEs5dDRDWmxOV282S0dHZl9KVU5jTE9GaHd4bHpiSVVFTFFPUE1jMzltU0I3Y0VSZU9rSU9iajlpS19mRnZOQnZGMWU3RWR3UXN4alppS0sxUUttUUE4?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [The Tennessean](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdUh4SG5LYmpCaXFCZWRZOFkwNmUyX3JBSTZ6NDhRVGgzNjN6VDlwa3d1UTBzSnBtNGZYemEzTG93STNhOExtczZDa0M5YUFpR1VBOXRxRWRMWkJZamgtRTd5UjR2X3BybXNNSlZrSlpWb2YtbUxzR09paVFMUkhnLW02cUlaQXFDYUR6b2o4TThqdWlHcEs5dDRDWmxOV282S0dHZl9KVU5jTE9GaHd4bHpiSVVFTFFPUE1jMzltU0I3Y0VSZU9rSU9iajlpS19mRnZOQnZGMWU3RWR3UXN4alppS0sxUUttUUE4?oc=5) · [Montgomery Advertiser](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRExIOEVvTS1MR2VpYjZuenV5ZTFwN2xuM2hhRURjdEVwUE5NVmxUZGxjb2FXb2FfVDNNV1A2NGdzZUw5TEVDSGlfV0tHYkxBTHE2RnU1MjZuNjBiVmprVm1McDdCRlBTWTZlNWFiam44ZHNfcWJLc0w0TkFYWnRiMFhfLUVxdzhuTExtXzNUUVpHSVhqZjI2VTBMYjN1T1hCMUxpdUFybUM1bVNpa2hNazI4ZHF2cG02QlRsX3gybWVhb25QZGYxeThPTTFBSEoxQWxZelZlbEtzMHhVMFJWYjlZYkVHSlZGdFpiMURwcGJzZDljdWRYMg?oc=5) · [York Daily Record](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX1hPTlg1Y3ZqeHNPWXYwUFFXell3X3JkWUNWTUdRS21nWnBvbF9vaVNrWF9iZFJ0VkN2ZUV2Yno4ZUpOaFM4SXBxUHVrSW9tSHJ5YzVITG9wYk1yWm1ZQzM0eUZ1R2ZlNzNkMy1Lb3hGZkV0X21SOHJIQWwzb2FOME84Smx0aGRRZWdfTzQxdkVkRUdDMy1tOGdwb01SU0Y4d0JHeWRISGRLWWlXaHgzZzVDVjZsa09fUkIxV0FzamxsWWg4RlJ3dTFYS3JrQTFBLThlc0tvaUIzTTFJQ1ZXQlJB?oc=5)
+
+---
+
+### [AnaCardio appoints Mads Frederik Rasmussen as Chief Executive Officer as company starts Phase 2b heart failure study - The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxNUGZ6SjdyMEhfQjdOWDdHb3p4TU5IMUxraW9JMUwzWmVZcV9xRWRpd3huTEpaLXhVcTYtYVl5NWtudlRFaFJpWHlyOTBZcjlVV3ZNMEVkSHpqbzB2MHlCTkdnQnJmcjNoRDFTODJWSmQtbjIxeTJpV1JVTWczTm1iWUJiNmpSX3FmeUthRW1ZajM1eHkxTnJfZGhJc3U0czN4Y3VKYkhEV1d6QnRwTkFJS2lGSV9fMjdTVS01V3NMc1NuYjZuLWxMQXM0eVo4dWltbkptVklWa1dQSjByNWRTZzJBUGNLNWFoNFM5dDNiWElLQ0IwaWxReXRFU21WM0dGVzRMM1ZMS1U0bTR5WmJ6N1htQU9jbXVFX3JwcUMxSdIBnwJBVV95cUxNUGZ6SjdyMEhfQjdOWDdHb3p4TU5IMUxraW9JMUwzWmVZcV9xRWRpd3huTEpaLXhVcTYtYVl5NWtudlRFaFJpWHlyOTBZcjlVV3ZNMEVkSHpqbzB2MHlCTkdnQnJmcjNoRDFTODJWSmQtbjIxeTJpV1JVTWczTm1iWUJiNmpSX3FmeUthRW1ZajM1eHkxTnJfZGhJc3U0czN4Y3VKYkhEV1d6QnRwTkFJS2lGSV9fMjdTVS01V3NMc1NuYjZuLWxMQXM0eVo4dWltbkptVklWa1dQSjByNWRTZzJBUGNLNWFoNFM5dDNiWElLQ0IwaWxReXRFU21WM0dGVzRMM1ZMS1U0bTR5WmJ6N1htQU9jbXVFX3JwcUMxSQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxNUGZ6SjdyMEhfQjdOWDdHb3p4TU5IMUxraW9JMUwzWmVZcV9xRWRpd3huTEpaLXhVcTYtYVl5NWtudlRFaFJpWHlyOTBZcjlVV3ZNMEVkSHpqbzB2MHlCTkdnQnJmcjNoRDFTODJWSmQtbjIxeTJpV1JVTWczTm1iWUJiNmpSX3FmeUthRW1ZajM1eHkxTnJfZGhJc3U0czN4Y3VKYkhEV1d6QnRwTkFJS2lGSV9fMjdTVS01V3NMc1NuYjZuLWxMQXM0eVo4dWltbkptVklWa1dQSjByNWRTZzJBUGNLNWFoNFM5dDNiWElLQ0IwaWxReXRFU21WM0dGVzRMM1ZMS1U0bTR5WmJ6N1htQU9jbXVFX3JwcUMxSdIBnwJBVV95cUxNUGZ6SjdyMEhfQjdOWDdHb3p4TU5IMUxraW9JMUwzWmVZcV9xRWRpd3huTEpaLXhVcTYtYVl5NWtudlRFaFJpWHlyOTBZcjlVV3ZNMEVkSHpqbzB2MHlCTkdnQnJmcjNoRDFTODJWSmQtbjIxeTJpV1JVTWczTm1iWUJiNmpSX3FmeUthRW1ZajM1eHkxTnJfZGhJc3U0czN4Y3VKYkhEV1d6QnRwTkFJS2lGSV9fMjdTVS01V3NMc1NuYjZuLWxMQXM0eVo4dWltbkptVklWa1dQSjByNWRTZzJBUGNLNWFoNFM5dDNiWElLQ0IwaWxReXRFU21WM0dGVzRMM1ZMS1U0bTR5WmJ6N1htQU9jbXVFX3JwcUMxSQ?oc=5)
+
+---
+
+### [GSK Eyes Major Market Expansion With Shingrix Heart Disease Trial](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ0VoTlZTU0VGWkVQTTMwdWhJdUpiRFlJUVNfbW5wU1hRd1d5Tm0xQjVLN3pNZ3FnRkotZEVPV25oZnAtcVpwZmpsQkpzcGJSSG1xcXZGM3BFZ0hPYkdnam5lMjlzV1Vva191TUtYYTFZeG5nNnk5UWxGSmZCXzhXYWhINlltYWdFQTdVczFZclZNTUNJbWZyeDJmS1ZQM204LU1uaTNHMjFGT3Byci03bVZxRW5JQVdYSk9yWHNR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Benzinga](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ0VoTlZTU0VGWkVQTTMwdWhJdUpiRFlJUVNfbW5wU1hRd1d5Tm0xQjVLN3pNZ3FnRkotZEVPV25oZnAtcVpwZmpsQkpzcGJSSG1xcXZGM3BFZ0hPYkdnam5lMjlzV1Vva191TUtYYTFZeG5nNnk5UWxGSmZCXzhXYWhINlltYWdFQTdVczFZclZNTUNJbWZyeDJmS1ZQM204LU1uaTNHMjFGT3Byci03bVZxRW5JQVdYSk9yWHNR?oc=5)
+
+---
+
+### [Hidden Heart Disease May Leave Warning Signs in Your Neck and Legs](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWc3VHpEZ3VzRWpkMmhiS01LZXBaUmFFZDlKZ0lCblc3bnNqVWlaU3ZscWlja1dsLU5SaUo1SVFPMGR1blhudm5kN1NMTnpoMHdtM21Rel9TcFFNT0xKYWhJSW5Ld0FRa3VMR2tHX2diYkdHelgwOGdYTUM4MG1SU0gzdGVBVHBsMDdLWmFMSG45ZUhEMHk4?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWc3VHpEZ3VzRWpkMmhiS01LZXBaUmFFZDlKZ0lCblc3bnNqVWlaU3ZscWlja1dsLU5SaUo1SVFPMGR1blhudm5kN1NMTnpoMHdtM21Rel9TcFFNT0xKYWhJSW5Ld0FRa3VMR2tHX2diYkdHelgwOGdYTUM4MG1SU0gzdGVBVHBsMDdLWmFMSG45ZUhEMHk4?oc=5)
+
+---
+
+### [Relief Cardiovascular Raises $62M to Advance Implantable Heart Failure Therapy](https://news.google.com/rss/articles/CBMitwFBVV95cUxPVU4tQ3NMZ2FHRkFsZTBGYV9QNGRqM2t6eU9ZbElYdk0yOWphZFFqeHFpNkVmZkV6VmF2ZW83a3F5VUVabWwwdFNUX0NCa2hWUHl3cjdMTkNWQXhCRUs4RlRBYmxzODFObjRxLWZXeFRsMloxVzVBakNyYkJrYmNTTjBlWkI3R2lld0d4aGlVemhRLXFrMWpXTzRYMUJ5NExUVTNZbEVUUTZXY3ZvdmlTTXZTMnFfRzQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [citybiz](https://news.google.com/rss/articles/CBMitwFBVV95cUxPVU4tQ3NMZ2FHRkFsZTBGYV9QNGRqM2t6eU9ZbElYdk0yOWphZFFqeHFpNkVmZkV6VmF2ZW83a3F5VUVabWwwdFNUX0NCa2hWUHl3cjdMTkNWQXhCRUs4RlRBYmxzODFObjRxLWZXeFRsMloxVzVBakNyYkJrYmNTTjBlWkI3R2lld0d4aGlVemhRLXFrMWpXTzRYMUJ5NExUVTNZbEVUUTZXY3ZvdmlTTXZTMnFfRzQ?oc=5)
+
+---
+
+### [Watch live: A Hidden Cause of Heart Failure — Policy Solutions for Early Detection - The Hill](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN3pBYXp6aUhrSVZpWWVUYUlxQ0tXNHBIcnVxb1lpd1dWejl0VF9HY1F2U01mTUNSMTU4T3g5TDVwaXNXc05hVGZBNTlUeDdfUGx2RjlXNkJLRXY3bU9uOXVLUnFpTm5IZmRiR3otNVZKZVZLQ282a24xWmJydVhnSmVMTGVoQ0cteEdOOTJWNURJLUt6dGhEaVUyb0U2Z0FvVG9JamZlQ3dTV0VDekU00gG0AUFVX3lxTFBOTnNyUlhzSU9vZUlMWkVGSUlTampwSFZxWFZ0aUtnM29FMDhIRjNjNldwYkZ6TzVBSXhBcWRPZkNLRlljUHVBS1h0VkVJZE13UHZhNU9wSTI3SkVicTFzMThMdHRFZVVYUEJrUWVvRHY3OC0yTS1mUHlFdm10X3JpeXR3Y1ppdFFaQXRHcGFfUmxkVmdVMTQwbmVUSlkzLVZZaW1NdWV4ZlVuREI2X0tKZWRRRQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [The Hill](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN3pBYXp6aUhrSVZpWWVUYUlxQ0tXNHBIcnVxb1lpd1dWejl0VF9HY1F2U01mTUNSMTU4T3g5TDVwaXNXc05hVGZBNTlUeDdfUGx2RjlXNkJLRXY3bU9uOXVLUnFpTm5IZmRiR3otNVZKZVZLQ282a24xWmJydVhnSmVMTGVoQ0cteEdOOTJWNURJLUt6dGhEaVUyb0U2Z0FvVG9JamZlQ3dTV0VDekU00gG0AUFVX3lxTFBOTnNyUlhzSU9vZUlMWkVGSUlTampwSFZxWFZ0aUtnM29FMDhIRjNjNldwYkZ6TzVBSXhBcWRPZkNLRlljUHVBS1h0VkVJZE13UHZhNU9wSTI3SkVicTFzMThMdHRFZVVYUEJrUWVvRHY3OC0yTS1mUHlFdm10X3JpeXR3Y1ppdFFaQXRHcGFfUmxkVmdVMTQwbmVUSlkzLVZZaW1NdWV4ZlVuREI2X0tKZWRRRQ?oc=5)
+
+---
+
+### [Relief Cardiovascular secures $62m to develop heart failure device - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1RCQk15N2liVkRyY2dBRWNfb3IzajFpMEtNY3FyYWs0SUtScEQxRExDUHg4RUJ3OVpmVDYyTG95QkNqXzh0M2xYTGxBM05KQVQ1THRWTU0yUDlwS2d5US1kUEVVTU4zWTlRV29Ja1A2bW5SX1poWUtlVWl6NGc2QnlLd1Ixa1NQMXZQMWdTSDU?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1RCQk15N2liVkRyY2dBRWNfb3IzajFpMEtNY3FyYWs0SUtScEQxRExDUHg4RUJ3OVpmVDYyTG95QkNqXzh0M2xYTGxBM05KQVQ1THRWTU0yUDlwS2d5US1kUEVVTU4zWTlRV29Ja1A2bW5SX1poWUtlVWl6NGc2QnlLd1Ixa1NQMXZQMWdTSDU?oc=5)
+
+---
+
+### [Ex-Novo exec takes helm at heart failure biotech AnaCardio - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMitwFBVV95cUxObnRHcWNHRXRxTXVNc0R2bjd0a25paEJ1bVUzWDdSOVREb0d5X0pWVGVmWlpzOXZ2QzVrNXFkcm1QRnY0akUwLURzRzZ6M3VVSmxzWUxNaEJfU2poQlJBUjJGSUdDblVoRnBvOTU3QWgtZTRhZzFWMWo4YTBvSjBMdkUxYXd4WUxkeGk1YlBMTGE5QkV4RGcyYmpoekNoeGJWd1Y5TzNSRDkwOVVSY3c1VVBOcjViUWs?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMitwFBVV95cUxObnRHcWNHRXRxTXVNc0R2bjd0a25paEJ1bVUzWDdSOVREb0d5X0pWVGVmWlpzOXZ2QzVrNXFkcm1QRnY0akUwLURzRzZ6M3VVSmxzWUxNaEJfU2poQlJBUjJGSUdDblVoRnBvOTU3QWgtZTRhZzFWMWo4YTBvSjBMdkUxYXd4WUxkeGk1YlBMTGE5QkV4RGcyYmpoekNoeGJWd1Y5TzNSRDkwOVVSY3c1VVBOcjViUWs?oc=5)
+
+---
+
+### [Retrospective Study Links Corticosteroids to Physiological Myocardial FDG Uptake in Sarcoidosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaVA0eEk4QmtPZlV2am1sTzZYYlZZLUtPbklhcVlRVlFPazNnRGVzMzVXOWdJUXplS0ozRFNVRllvNXJfMG1lUzBLeHg2T3Q4Y2t2aE54NzRuLXVTT19jUjBNV2xKMzMtNlNXeFhKTUNKSC1PUjlfcnRFdU1Sel9XODZ4MUJrTEJXNlRYcDM5d21kWWVYeEptcDZNQ3JhNWdKTzVEOGxzUWtwNkRnM19oQnE4SmVaOTdYelpCdg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">myocardial</span>
+
+<span class="news-basis">Link: “myocardial” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaVA0eEk4QmtPZlV2am1sTzZYYlZZLUtPbklhcVlRVlFPazNnRGVzMzVXOWdJUXplS0ozRFNVRllvNXJfMG1lUzBLeHg2T3Q4Y2t2aE54NzRuLXVTT19jUjBNV2xKMzMtNlNXeFhKTUNKSC1PUjlfcnRFdU1Sel9XODZ4MUJrTEJXNlRYcDM5d21kWWVYeEptcDZNQ3JhNWdKTzVEOGxzUWtwNkRnM19oQnE4SmVaOTdYelpCdg?oc=5)
+
+---
+
+### [Doctor names three signs of heart disease that start in your hands - The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDRhTlZZME12X3ZYR3A0bzRTVjRfZlpTNDgwUUl6THJ3cXpCREc0andGaHJNVi1xMFJ4UHJWNWVKTGkzazdValE5UnNHQUN3WGltMjU4bDJHMDA0S2FXaFpvSW5lVlZRMEkxdG5jeWo1dFFBUjhEcUhZcG10Yno5Z0U2bUpNd9IBiwFBVV95cUxOLW1XakREYlB0S0RoLXRTdEt3OVFyTFdYazZwZHJPbU9jRzVXSjJaSFZZMHg0bUstUkpaMWljbkJQNmNHbGxCZUlsOWQxeEphdTh5TmNEQUtvVzdjRFNscWFoZnVpNUpsaHR2Tm81R0NjeThhTFFORE9EMjNnTVpOWEN4ZHgwcUxtU1N3?oc=5)
+
+2026-11-29 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDRhTlZZME12X3ZYR3A0bzRTVjRfZlpTNDgwUUl6THJ3cXpCREc0andGaHJNVi1xMFJ4UHJWNWVKTGkzazdValE5UnNHQUN3WGltMjU4bDJHMDA0S2FXaFpvSW5lVlZRMEkxdG5jeWo1dFFBUjhEcUhZcG10Yno5Z0U2bUpNd9IBiwFBVV95cUxOLW1XakREYlB0S0RoLXRTdEt3OVFyTFdYazZwZHJPbU9jRzVXSjJaSFZZMHg0bUstUkpaMWljbkJQNmNHbGxCZUlsOWQxeEphdTh5TmNEQUtvVzdjRFNscWFoZnVpNUpsaHR2Tm81R0NjeThhTFFORE9EMjNnTVpOWEN4ZHgwcUxtU1N3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/dosulepin/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/dosulepin/">
+<meta http-equiv="refresh" content="0; url=/drugs/dosulepin/">
+<script>location="/drugs/dosulepin/"</script>
+<a href="/drugs/dosulepin/">/drugs/dosulepin/</a>
+</html>
