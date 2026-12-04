@@ -1,0 +1,88 @@
+---
+layout: default
+title: "melanoma News"
+parent: Health News
+nav_exclude: true
+description: "Health news about melanoma. 5 articles, 4 related drugs."
+permalink: /news/melanoma/
+last_modified_at: 2026-12-04
+---
+
+# melanoma News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about melanoma?">
+<strong>melanoma</strong> currently has <strong>5 news articles</strong> and 4 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “melanoma” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Carfilzomib</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">Hydroxyurea</a></li>
+<li><a href="{{ '/drugs/ipilimumab/' | relative_url }}">Ipilimumab</a></li>
+<li><a href="{{ '/drugs/trametinib/' | relative_url }}">Trametinib</a></li>
+</ul>
+</div>
+
+## Related News (5)
+
+### [OncLive Weekly News Quiz (12/4/2026): Did You Miss Crucial CNS Lymphoma, Endometrial, Uveal Melanoma, and Lung Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
+
+2026-12-04
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
+
+---
+
+### [Weighing Options When Melanoma Progresses - Cure Today](https://news.google.com/rss/articles/CBMifEFVX3lxTE51dTF4YjhjTlUxdERBSWpSNDdaUlNFQmRlTjVuVlpPY2ZBQmIwcWU0X3VydExyaWh1c1hiVlZJNVYxU1RVZHhvbmN6NE1XZnI4YVpia09adWhxVEpkTEtYUTYxbDRORzB6a0xTbUpvOEltMFhHQWI5WjFZeTY?oc=5)
+
+2026-12-04
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMifEFVX3lxTE51dTF4YjhjTlUxdERBSWpSNDdaUlNFQmRlTjVuVlpPY2ZBQmIwcWU0X3VydExyaWh1c1hiVlZJNVYxU1RVZHhvbmN6NE1XZnI4YVpia09adWhxVEpkTEtYUTYxbDRORzB6a0xTbUpvOEltMFhHQWI5WjFZeTY?oc=5)
+
+---
+
+### [Facing a Diagnosis of Advanced Melanoma - Cure Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBsT3Z0aUxfWktURFFmM05YY0xxdlYwSi1TQ1k1X3JCNDl3WUFoVEJ1el9ZSE5zV19xVjNlWGFmb0JWMHhlemdzMHVSejZ1MGVCLXFvQzctc1F6OXhBRHFyUVpmaUxGREJJNC1ERGIwamgtMHloQ2N2cTN3?oc=5)
+
+2026-12-04
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBsT3Z0aUxfWktURFFmM05YY0xxdlYwSi1TQ1k1X3JCNDl3WUFoVEJ1el9ZSE5zV19xVjNlWGFmb0JWMHhlemdzMHVSejZ1MGVCLXFvQzctc1F6OXhBRHFyUVpmaUxGREJJNC1ERGIwamgtMHloQ2N2cTN3?oc=5)
+
+---
+
+### [Updates to the Regulatory Framework for Preventing Melanoma Recurrence Prompt a Sharp Rise in Moderna’s Stock Price](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMzdyOTJWVXVYU1l3M0ZSZ2NobEdILXBfVUp4Y05NRUVVUXg5V0tHQ2tFa1EwYXRSSWZfd0YxbTFQWlV4RzdrejIyLXFpenFKZUU3NTRHRWpxWmJnNHVTd1RWdzRZODJTNllHMUh2WGx1V1lhWHZxSkVIYVlZa01UUjhXT3dQTVVVa0NzU0R3NTdnTmtDSl83MVl6Y2o2WVBqOUk3N2ZNdmFweU5KVm1rS3lpSWdBS0NIbzU2RF95bmJHdkNLd0lnOGoxcjhpcFBubm96RXhtbVM1SkUzZWhjVw?oc=5)
+
+2026-12-04
+
+Source: [NAI500](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMzdyOTJWVXVYU1l3M0ZSZ2NobEdILXBfVUp4Y05NRUVVUXg5V0tHQ2tFa1EwYXRSSWZfd0YxbTFQWlV4RzdrejIyLXFpenFKZUU3NTRHRWpxWmJnNHVTd1RWdzRZODJTNllHMUh2WGx1V1lhWHZxSkVIYVlZa01UUjhXT3dQTVVVa0NzU0R3NTdnTmtDSl83MVl6Y2o2WVBqOUk3N2ZNdmFweU5KVm1rS3lpSWdBS0NIbzU2RF95bmJHdkNLd0lnOGoxcjhpcFBubm96RXhtbVM1SkUzZWhjVw?oc=5)
+
+---
+
+### [DTL Promotes Melanoma Growth and Angiogenesis via CCN1 in Preclinical Models](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUxZcG8wSDBUTXRsSFViRG9nckI0R1RHeXpqeWk2U1pNYURtbUU0QXNLOXBLdzZuRDJjOFFjT3hqdWYyM2hIWDM2Z1ljcGxPZXdCdGlKNExFdE9wcHBVbzN3SnVvbWhFNGZjcGQ3NFpKZ21BdnRNS1JqTUpNR2N4S1hXXzNoYU85bWNTTk1Zc3RFbjBrZTBXQ2pHX09KQTdwQzRJ?oc=5)
+
+2026-12-04
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUxZcG8wSDBUTXRsSFViRG9nckI0R1RHeXpqeWk2U1pNYURtbUU0QXNLOXBLdzZuRDJjOFFjT3hqdWYyM2hIWDM2Z1ljcGxPZXdCdGlKNExFdE9wcHBVbzN3SnVvbWhFNGZjcGQ3NFpKZ21BdnRNS1JqTUpNR2N4S1hXXzNoYU85bWNTTk1Zc3RFbjBrZTBXQ2pHX09KQTdwQzRJ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

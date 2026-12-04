@@ -1,0 +1,88 @@
+---
+layout: default
+title: "migraines (migraine disorder) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about migraines (migraine disorder). 1 articles, 44 related drugs."
+permalink: /news/migraine-disorder/
+last_modified_at: 2026-12-04
+---
+
+# migraines (migraine disorder) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about migraines (migraine disorder)?">
+<strong>migraines (migraine disorder)</strong> currently has <strong>1 news articles</strong> and 44 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “migraines” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/alverine/' | relative_url }}">Alverine</a></li>
+<li><a href="{{ '/drugs/aminophylline/' | relative_url }}">Aminophylline</a></li>
+<li><a href="{{ '/drugs/apixaban/' | relative_url }}">Apixaban</a></li>
+<li><a href="{{ '/drugs/atropine/' | relative_url }}">Atropine</a></li>
+<li><a href="{{ '/drugs/bromazepam/' | relative_url }}">Bromazepam</a></li>
+<li><a href="{{ '/drugs/camphor/' | relative_url }}">Camphor</a></li>
+<li><a href="{{ '/drugs/cisatracurium/' | relative_url }}">Cisatracurium</a></li>
+<li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
+<li><a href="{{ '/drugs/dapoxetine/' | relative_url }}">Dapoxetine</a></li>
+<li><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Dexketoprofen</a></li>
+<li><a href="{{ '/drugs/dexmedetomidine/' | relative_url }}">Dexmedetomidine</a></li>
+<li><a href="{{ '/drugs/dobutamine/' | relative_url }}">Dobutamine</a></li>
+<li><a href="{{ '/drugs/doxazosin/' | relative_url }}">Doxazosin</a></li>
+<li><a href="{{ '/drugs/ergometrine/' | relative_url }}">Ergometrine</a></li>
+<li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
+<li><a href="{{ '/drugs/exemestane/' | relative_url }}">Exemestane</a></li>
+<li><a href="{{ '/drugs/glycerin/' | relative_url }}">Glycerin</a></li>
+<li><a href="{{ '/drugs/inclisiran/' | relative_url }}">Inclisiran</a></li>
+<li><a href="{{ '/drugs/isoflurane/' | relative_url }}">Isoflurane</a></li>
+<li><a href="{{ '/drugs/memantine/' | relative_url }}">Memantine</a></li>
+<li><a href="{{ '/drugs/milrinone/' | relative_url }}">Milrinone</a></li>
+<li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>
+<li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>
+<li><a href="{{ '/drugs/palonosetron/' | relative_url }}">Palonosetron</a></li>
+<li><a href="{{ '/drugs/parecoxib/' | relative_url }}">Parecoxib</a></li>
+<li><a href="{{ '/drugs/pregabalin/' | relative_url }}">Pregabalin</a></li>
+<li><a href="{{ '/drugs/prilocaine/' | relative_url }}">Prilocaine</a></li>
+<li><a href="{{ '/drugs/propofol/' | relative_url }}">Propofol</a></li>
+<li><a href="{{ '/drugs/rocuronium/' | relative_url }}">Rocuronium</a></li>
+<li><a href="{{ '/drugs/ropivacaine/' | relative_url }}">Ropivacaine</a></li>
+<li><a href="{{ '/drugs/selpercatinib/' | relative_url }}">Selpercatinib</a></li>
+<li><a href="{{ '/drugs/sevoflurane/' | relative_url }}">Sevoflurane</a></li>
+<li><a href="{{ '/drugs/terazosin/' | relative_url }}">Terazosin</a></li>
+<li><a href="{{ '/drugs/trimebutine/' | relative_url }}">Trimebutine</a></li>
+<li><a href="{{ '/drugs/varenicline/' | relative_url }}">Varenicline</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/caffeine/' | relative_url }}">Caffeine</a></li>
+</ul>
+</div>
+
+## Related News (1)
+
+### [Why cold weather makes joint pain, muscle aches and migraines feel worse - India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtUzlqS1RpZ3JlQlBoZnhVVnlJZEEzWnN3eUVjMGZRZE1fNTk4VnZfWVRtcU9TVnd4S2d4dkR5eDQwTXhEbHYzSlRIUzZlUUNvSzI2ekQtWkw4MmRMR2ZvV2xCV3UwOUVNVHV5cGZIWnlpSWZ6eThEdTdxMGVTeXR3WG8yTUxYUDNZaXRWYVZnWmlFbnlGSVRWWjc3NzNnSXRSQW9vXzJIRldJYnhZN05ieFpEbjNrZmVIRnphaHpDQVFNRXluUtIBzgFBVV95cUxQbGZXSl9FS0dHLXF6YTVScF9RTWEySDFMRUt5Rnd5RG02MXp6ZTFYTGNDNW1oT1Z2S0dFc0NTc3pKb3Zibl91ZGZ2V2xIQmZiR3NBRDdIWjVRNEk1TnRKSENhUmNlVFVqbktnUjNRSE93ZDFOV0phT1FWWjRrdk0wb1JQNUY5REZDSW1XTHI2ekZORDVBR2dkNWIxLTJPN3diNzR6dlpjdlgwY195UHBDRDVhWFBDME05dllXVHU5ZjVYeFdGeFM0RlRvb1lUQQ?oc=5)
+
+2026-12-04
+
+Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtUzlqS1RpZ3JlQlBoZnhVVnlJZEEzWnN3eUVjMGZRZE1fNTk4VnZfWVRtcU9TVnd4S2d4dkR5eDQwTXhEbHYzSlRIUzZlUUNvSzI2ekQtWkw4MmRMR2ZvV2xCV3UwOUVNVHV5cGZIWnlpSWZ6eThEdTdxMGVTeXR3WG8yTUxYUDNZaXRWYVZnWmlFbnlGSVRWWjc3NzNnSXRSQW9vXzJIRldJYnhZN05ieFpEbjNrZmVIRnphaHpDQVFNRXluUtIBzgFBVV95cUxQbGZXSl9FS0dHLXF6YTVScF9RTWEySDFMRUt5Rnd5RG02MXp6ZTFYTGNDNW1oT1Z2S0dFc0NTc3pKb3Zibl91ZGZ2V2xIQmZiR3NBRDdIWjVRNEk1TnRKSENhUmNlVFVqbktnUjNRSE93ZDFOV0phT1FWWjRrdk0wb1JQNUY5REZDSW1XTHI2ekZORDVBR2dkNWIxLTJPN3diNzR6dlpjdlgwY195UHBDRDVhWFBDME05dllXVHU5ZjVYeFdGeFM0RlRvb1lUQQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

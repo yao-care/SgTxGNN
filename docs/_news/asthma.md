@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about asthma. 1 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # asthma News
@@ -35,7 +35,7 @@ This page brings together the latest health news about “asthma” and lists th
 
 ### [She thought she was healthy – until asthma left her gasping; KTPH clinic tackles adult-onset asthma](https://www.straitstimes.com/singapore/health/she-thought-she-was-healthy-until-asthma-left-her-gasping-ktph-clinic-tackles-adult-onset-asthma)
 
-2026-12-03
+2026-12-04
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/she-thought-she-was-healthy-until-asthma-left-her-gasping-ktph-clinic-tackles-adult-onset-asthma)
 
