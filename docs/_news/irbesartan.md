@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Irbesartan?">
-<strong>Irbesartan</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
+<strong>Irbesartan</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Irbesartan with the latest h
 <p><a href="{{ '/drugs/irbesartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Pregnancy High Blood Pressure Was Linked to Nearly Double the Risk of Major Heart Events in English Mothers - Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxBN1hLOFdLQVRERFRwQnBhSnZUSF84YVdSVTZrTnNPMTl1d2Y4ZElQOW9KdV9JRHBuQXFKM21YeEFKd0sxNE5feDd1dzlLOUViMzg5YnpKVHJTQmpkMkhsVFI3WXBYQkxJdGlvaVNWZmUtUHozRzlYOUlnaDdpbkI0bW1DZlJKRVh6YkFLU3BVYlptVVNROEJR?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Irbesartan with the latest h
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxBN1hLOFdLQVRERFRwQnBhSnZUSF84YVdSVTZrTnNPMTl1d2Y4ZElQOW9KdV9JRHBuQXFKM21YeEFKd0sxNE5feDd1dzlLOUViMzg5YnpKVHJTQmpkMkhsVFI3WXBYQkxJdGlvaVNWZmUtUHozRzlYOUlnaDdpbkI0bW1DZlJKRVh6YkFLU3BVYlptVVNROEJR?oc=5)
+
+---
+
+### [Key Drivers of the Diabetic Foot Ulcer Market: Impact of the Aging](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
 
 ---
 

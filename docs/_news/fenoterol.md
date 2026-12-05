@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Fenoterol?">
-<strong>Fenoterol</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
+<strong>Fenoterol</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fenoterol with the latest he
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Need new pots and pans? Walmart has 3 cookware sets starting at just $49](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYmd0LWlMQThUaFdkQi1GMFp4Z19JX0VXdkZaX3NJV0MtbTRpSFF4ZG9rYXh3Sy1iZHVzUkl0QWdaa2Z4Qk84a2FSdXRhbElKVk1Bdmdwal9kay1HVUR0VXBFODgxOHE4YkhtNXlnTXVWclJFTTlBY0pKdm52S01wLWZjUUdjQ0xZd3lha0R6LVdnRm5IbF9TMU9wbjF4RHV5VjJPWF9QVkZqSlZqUEhVVFBjRmN5R3NpcUxFQUZ4NjU?oc=5)
 
@@ -139,6 +139,16 @@ Source: [CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHpsN1
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [Sportstar](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ1FXM0s3ZmVhNU5Tc1JFcldLTnJNRlhIWmdScXlUZnF3dmdIekZxTWxlY3FnWmtXSjRCakdhUXJVWTlaVFdtc19sUVFrRHBibFJ4NDRVdTBLdU8tNm1mZS04QmVzdS1kZURSWXNkdGI0TnBrMHJqODhNWEZVSTl5SXRFS1VRUWliMjZqUklnTXU0SDliUkwxWExQNlRETjhXN3RmZS1uM3hWNDZaRUEwOHR3cDRSNWZpNWtsbEkzX3JQanFZU19WeXRyWGRxbFlpa05PUTlGdTM1YTJhQVBmNw?oc=5)
+
+---
+
+### [Q&A: Recognizing & Managing POTS in Clinical Practice - Physicians Weekly](https://news.google.com/rss/articles/CBMikAFBVV95cUxOajhEeGdRenRKeWs1OGRtSFhfbVB6bEJoMmNMWHdwWG9aMHFLWG9FbmxCcnp2TGl6VUMySGVBZTl2MV9aaFliR2pnR0R2R3A3WU12WjRkLUwzQ21reTdkYUlwVE5rUWRQbnhWZC1FNlFYakFScE4xVVpkSTJEN0Zib2x6NkFsUm8yRDEtRU9YcVI?oc=5)
+
+2026-12-02 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMikAFBVV95cUxOajhEeGdRenRKeWs1OGRtSFhfbVB6bEJoMmNMWHdwWG9aMHFLWG9FbmxCcnp2TGl6VUMySGVBZTl2MV9aaFliR2pnR0R2R3A3WU12WjRkLUwzQ21reTdkYUlwVE5rUWRQbnhWZC1FNlFYakFScE4xVVpkSTJEN0Zib2x6NkFsUm8yRDEtRU9YcVI?oc=5)
 
 ---
 

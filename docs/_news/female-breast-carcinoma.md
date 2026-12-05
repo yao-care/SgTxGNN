@@ -3,7 +3,7 @@ layout: default
 title: "breast cancer (female breast carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer (female breast carcinoma). 10 articles, 8 related drugs."
+description: "Health news about breast cancer (female breast carcinoma). 11 articles, 8 related drugs."
 permalink: /news/female-breast-carcinoma/
 last_modified_at: 2026-12-05
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer (female breast carcinoma)?">
-<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>10 news articles</strong> and 8 related drugs.
+<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>11 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
@@ -108,6 +108,14 @@ Source: [The Journal](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSG9HV
 2026-12-04
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGItMGxNcC1nRDFmUGs5amdrWmx1Wmw1cnZzWnByci1LYUNFTFVxYW1LcUZra1NZZjJYWmE4Um14ZklHWmNRelVwU1RPczVZV09fN3lPT09OYVlNM2cwM2ctM0NNZlYtbUo3bXVpQkdhZDVLTkFMYWdiMXVOX2dmMnE2T1FYVENWVjN4YVAwRUNtVXljbGU3dlhmWGc?oc=5)
+
+---
+
+### [Fluid Drained From a Woman's Heart Sac Set Into Jelly, and Her Breast Cancer Had Returned](https://news.google.com/rss/articles/CBMiswFBVV95cUxONTd4a21ybW5iNWFrelVSYjM2Y2x1UW5kSmRHMEl4akJzTzVIaGU2bzNsRC1nNGdPd1Bpay0zRERYaTZpSTdYQm5RRUJqRGtxYmtSNGxUV2FMWTlWLTloYlNFaDNwdXJjQkZLbVAtVjZ2UU1Vc1ZCY0QzMkFNRE5NMXBtenVpLTF3SGhBUjdhQ1FocldwcVZmUE55RGE3eWJ4WWttQmRBT0RIUE0ycXMxYUV2MA?oc=5)
+
+2026-11-30
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiswFBVV95cUxONTd4a21ybW5iNWFrelVSYjM2Y2x1UW5kSmRHMEl4akJzTzVIaGU2bzNsRC1nNGdPd1Bpay0zRERYaTZpSTdYQm5RRUJqRGtxYmtSNGxUV2FMWTlWLTloYlNFaDNwdXJjQkZLbVAtVjZ2UU1Vc1ZCY0QzMkFNRE5NMXBtenVpLTF3SGhBUjdhQ1FocldwcVZmUE55RGE3eWJ4WWttQmRBT0RIUE0ycXMxYUV2MA?oc=5)
 
 ---
 

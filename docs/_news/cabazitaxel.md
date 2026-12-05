@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cabazitaxel?">
-<strong>Cabazitaxel</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Cabazitaxel</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <p><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
@@ -131,6 +131,16 @@ Source: [The Journal](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSG9HV
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGItMGxNcC1nRDFmUGs5amdrWmx1Wmw1cnZzWnByci1LYUNFTFVxYW1LcUZra1NZZjJYWmE4Um14ZklHWmNRelVwU1RPczVZV09fN3lPT09OYVlNM2cwM2ctM0NNZlYtbUo3bXVpQkdhZDVLTkFMYWdiMXVOX2dmMnE2T1FYVENWVjN4YVAwRUNtVXljbGU3dlhmWGc?oc=5)
+
+---
+
+### [Fluid Drained From a Woman's Heart Sac Set Into Jelly, and Her Breast Cancer Had Returned](https://news.google.com/rss/articles/CBMiswFBVV95cUxONTd4a21ybW5iNWFrelVSYjM2Y2x1UW5kSmRHMEl4akJzTzVIaGU2bzNsRC1nNGdPd1Bpay0zRERYaTZpSTdYQm5RRUJqRGtxYmtSNGxUV2FMWTlWLTloYlNFaDNwdXJjQkZLbVAtVjZ2UU1Vc1ZCY0QzMkFNRE5NMXBtenVpLTF3SGhBUjdhQ1FocldwcVZmUE55RGE3eWJ4WWttQmRBT0RIUE0ycXMxYUV2MA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiswFBVV95cUxONTd4a21ybW5iNWFrelVSYjM2Y2x1UW5kSmRHMEl4akJzTzVIaGU2bzNsRC1nNGdPd1Bpay0zRERYaTZpSTdYQm5RRUJqRGtxYmtSNGxUV2FMWTlWLTloYlNFaDNwdXJjQkZLbVAtVjZ2UU1Vc1ZCY0QzMkFNRE5NMXBtenVpLTF3SGhBUjdhQ1FocldwcVZmUE55RGE3eWJ4WWttQmRBT0RIUE0ycXMxYUV2MA?oc=5)
 
 ---
 

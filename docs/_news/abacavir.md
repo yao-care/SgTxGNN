@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Abacavir?">
-<strong>Abacavir</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
+<strong>Abacavir</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Abacavir with the latest hea
 <p><a href="{{ '/drugs/abacavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (7)
 
 ### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
 
@@ -54,6 +54,36 @@ Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFe
 <span class="news-basis">Link: “hiv” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
+
+---
+
+### [Dentists emphasize that dental checkups are key in the early detection of HIV](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnFqdVJYUXloazBlT0tUVTFueGVrZDZsYnFFWGEzbnNFcTVmQzNPVkZXcG00anR3NUJXbFgyTEhmeFhlRkFuTG9uS0FNS2d2TlozcXdGOVQxMEJzbDVZMi1vNGRyNHJuYTZqQnBEcHkxTjlSeThzRFh6c3A5OFI5clY4dml3c0xSNHQyaGNudW5NQkQzc3hSWlAzbEl6VTZJVlJUbzF5NF94WWU1eWlCWFFrNNIBuAFBVV95cUxPenFERzdscnFSWkxtME9KLUVQV1hQcVVwbnBlU3laeXEzWDlud3NhTVN3WmRJSDhraFQ3em9mVldNWkRrV3VDdC1RVG9STnNQa1M1ejV6Q05fYkRvenRYZ1FJYi1QcnZSWmxnY094RUdCcm1qRUpUZlhYaDIzd0NaWHdoeVB0aVEtV19VMmljc3RyS2FLRmRjUnk5QlZZckh1R2Y5Vm84NjhpOHpEdmtzZUhqTTlhYTh5?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnFqdVJYUXloazBlT0tUVTFueGVrZDZsYnFFWGEzbnNFcTVmQzNPVkZXcG00anR3NUJXbFgyTEhmeFhlRkFuTG9uS0FNS2d2TlozcXdGOVQxMEJzbDVZMi1vNGRyNHJuYTZqQnBEcHkxTjlSeThzRFh6c3A5OFI5clY4dml3c0xSNHQyaGNudW5NQkQzc3hSWlAzbEl6VTZJVlJUbzF5NF94WWU1eWlCWFFrNNIBuAFBVV95cUxPenFERzdscnFSWkxtME9KLUVQV1hQcVVwbnBlU3laeXEzWDlud3NhTVN3WmRJSDhraFQ3em9mVldNWkRrV3VDdC1RVG9STnNQa1M1ejV6Q05fYkRvenRYZ1FJYi1QcnZSWmxnY094RUdCcm1qRUpUZlhYaDIzd0NaWHdoeVB0aVEtV19VMmljc3RyS2FLRmRjUnk5QlZZckh1R2Y5Vm84NjhpOHpEdmtzZUhqTTlhYTh5?oc=5)
+
+---
+
+### [Oral manifestations of HIV: The importance of dentistry in detection - Dental Tribune US](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFVtdFd4NHRlLXFrU2ZQbVhncXFta2tlUnhZbEt3V19aQ3ZTdG1yVVFfamN3Z1c5UVVyTG95MkNhM0ZjaDh4ZVRrTFRuUVlvVVYydTlaNWZDWU5lZm4xcVE0ZzRXSWtEelotLXlwTHEtR1lrRGxDR1JLUFdENHc2RlJGWWwtWFRvTXBfcl9ZTGhncWpfazgyd19obHZDbTBkZzBqT3czSQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Dental Tribune US](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFVtdFd4NHRlLXFrU2ZQbVhncXFta2tlUnhZbEt3V19aQ3ZTdG1yVVFfamN3Z1c5UVVyTG95MkNhM0ZjaDh4ZVRrTFRuUVlvVVYydTlaNWZDWU5lZm4xcVE0ZzRXSWtEelotLXlwTHEtR1lrRGxDR1JLUFdENHc2RlJGWWwtWFRvTXBfcl9ZTGhncWpfazgyd19obHZDbTBkZzBqT3czSQ?oc=5)
+
+---
+
+### [World AIDS Day 2026: Doctor shares when to test for HIV if you experience frequent night sweats and recurring infections | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "POTS (postural orthostatic tachycardia syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about POTS (postural orthostatic tachycardia syndrome). 10 articles, 3 related drugs."
+description: "Health news about POTS (postural orthostatic tachycardia syndrome). 11 articles, 3 related drugs."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
 last_modified_at: 2026-12-05
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “POTS” and lists the 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Need new pots and pans? Walmart has 3 cookware sets starting at just $49](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYmd0LWlMQThUaFdkQi1GMFp4Z19JX0VXdkZaX3NJV0MtbTRpSFF4ZG9rYXh3Sy1iZHVzUkl0QWdaa2Z4Qk84a2FSdXRhbElKVk1Bdmdwal9kay1HVUR0VXBFODgxOHE4YkhtNXlnTXVWclJFTTlBY0pKdm52S01wLWZjUUdjQ0xZd3lha0R6LVdnRm5IbF9TMU9wbjF4RHV5VjJPWF9QVkZqSlZqUEhVVFBjRmN5R3NpcUxFQUZ4NjU?oc=5)
 
@@ -110,6 +110,14 @@ Source: [CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHpsN1
 2026-12-04
 
 Source: [Sportstar](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ1FXM0s3ZmVhNU5Tc1JFcldLTnJNRlhIWmdScXlUZnF3dmdIekZxTWxlY3FnWmtXSjRCakdhUXJVWTlaVFdtc19sUVFrRHBibFJ4NDRVdTBLdU8tNm1mZS04QmVzdS1kZURSWXNkdGI0TnBrMHJqODhNWEZVSTl5SXRFS1VRUWliMjZqUklnTXU0SDliUkwxWExQNlRETjhXN3RmZS1uM3hWNDZaRUEwOHR3cDRSNWZpNWtsbEkzX3JQanFZU19WeXRyWGRxbFlpa05PUTlGdTM1YTJhQVBmNw?oc=5)
+
+---
+
+### [Q&A: Recognizing & Managing POTS in Clinical Practice - Physicians Weekly](https://news.google.com/rss/articles/CBMikAFBVV95cUxOajhEeGdRenRKeWs1OGRtSFhfbVB6bEJoMmNMWHdwWG9aMHFLWG9FbmxCcnp2TGl6VUMySGVBZTl2MV9aaFliR2pnR0R2R3A3WU12WjRkLUwzQ21reTdkYUlwVE5rUWRQbnhWZC1FNlFYakFScE4xVVpkSTJEN0Zib2x6NkFsUm8yRDEtRU9YcVI?oc=5)
+
+2026-12-02
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMikAFBVV95cUxOajhEeGdRenRKeWs1OGRtSFhfbVB6bEJoMmNMWHdwWG9aMHFLWG9FbmxCcnp2TGl6VUMySGVBZTl2MV9aaFliR2pnR0R2R3A3WU12WjRkLUwzQ21reTdkYUlwVE5rUWRQbnhWZC1FNlFYakFScE4xVVpkSTJEN0Zib2x6NkFsUm8yRDEtRU9YcVI?oc=5)
 
 ---
 

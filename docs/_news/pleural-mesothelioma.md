@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 10 articles, 1 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 13 articles, 1 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (10)
+## Related News (13)
 
 ### [Mesothelioma Talc Case to Remain Where Victim Wants It](https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVBEeTI4RDVKN1pRdllQNUxRVDduaExFWXA4Rm5iSkE2WFJQYm9LVkdjQU92bTQzclVpOEM1Q29CbjMyM1VfTTljMW15U2Nnby1VTDlaYjl2WnRHUDR5dW52VERVUXpqZGNVU2pBa2xVZGN5b25Sck53OTV6cUNzQWdEa3NwWFJaZmZxcGxfN2tvMHVPOTdhTGxheTZzczA?oc=5)
 
@@ -101,6 +101,30 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxQb
 2026-12-02
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVklraHJ3ZXlVcll0djVyZ0VoRkluVkRNUUkxNWUxV0QtQzFnY0ZsXzlqcTJ1T2VfTTRmdFNZSTJhelVWdFpOOFlwSnRkTjR2ZXhiUG5BaEE3aUlOaUlPRXd2LUtDbHNYNkJleGNzclBMZDFXU2J5OVVkUEpPZmhpSGZNWF9TVENZdGJSejVpZGxqeWpMT3R1Zg?oc=5)
+
+---
+
+### [Talcum Powder Mesothelioma Lawsuit - Sokolove Law](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXUlFJdjR0UzhZZnVCZzBOTUxPSzM5SlFVMjZacmNrbS1HZnZ0Z2k3RHNIeWxub3FybzQ4Nng0d09PUkNJM21Za2lyTWZabUtsNFRrcnIwLVBMeFlGbzZ3aC1UUnJwWk5EdXZzclg4cWlCOEE2ZnZVNndSRVBmQQ?oc=5)
+
+2026-12-02
+
+Source: [Sokolove Law](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXUlFJdjR0UzhZZnVCZzBOTUxPSzM5SlFVMjZacmNrbS1HZnZ0Z2k3RHNIeWxub3FybzQ4Nng0d09PUkNJM21Za2lyTWZabUtsNFRrcnIwLVBMeFlGbzZ3aC1UUnJwWk5EdXZzclg4cWlCOEE2ZnZVNndSRVBmQQ?oc=5)
+
+---
+
+### [What Is the Mesothelioma Lawsuit About in 2026? - Sokolove Law](https://news.google.com/rss/articles/CBMid0FVX3lxTE51Q2pYYW5oai1QMGJmTTUwLS1Wb2pxVWxjMVhHbUNCQnZjc3lPaHhhVHItSG15ekZVM1FaWjJCQmRLOGNNRFlwdDlqTVl5OXBTcmljY0JXQzhLQ2xfR2dvYzVWRTZvY1E0MzJPa3pVUGVtc0t4MHJB?oc=5)
+
+2026-12-01
+
+Source: [Sokolove Law](https://news.google.com/rss/articles/CBMid0FVX3lxTE51Q2pYYW5oai1QMGJmTTUwLS1Wb2pxVWxjMVhHbUNCQnZjc3lPaHhhVHItSG15ekZVM1FaWjJCQmRLOGNNRFlwdDlqTVl5OXBTcmljY0JXQzhLQ2xfR2dvYzVWRTZvY1E0MzJPa3pVUGVtc0t4MHJB?oc=5)
+
+---
+
+### [Mesothelioma Settlements | $1 Million+ Average Payouts - Sokolove Law](https://news.google.com/rss/articles/CBMie0FVX3lxTE96azdwQlB4N3d6MzFLbUdiX1EtOXJyOWQ2QVJ3MnRlWU8yd3VaeXNZUXFoSHg4LW9oWDBjd2NiaGFhZms3b2tfU0VMaEJEZXNPaVhMYksydHdnT2d4MXFlRHRjM3BrQmlsbEYyd05Ia1NjcUFSZzVWbWs0Zw?oc=5)
+
+2026-12-01
+
+Source: [Sokolove Law](https://news.google.com/rss/articles/CBMie0FVX3lxTE96azdwQlB4N3d6MzFLbUdiX1EtOXJyOWQ2QVJ3MnRlWU8yd3VaeXNZUXFoSHg4LW9oWDBjd2NiaGFhZms3b2tfU0VMaEJEZXNPaVhMYksydHdnT2d4MXFlRHRjM3BrQmlsbEYyd05Ia1NjcUFSZzVWbWs0Zw?oc=5)
 
 ---
 

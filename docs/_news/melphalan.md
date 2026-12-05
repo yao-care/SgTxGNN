@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Melphalan?">
-<strong>Melphalan</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
+<strong>Melphalan</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Melphalan with the latest he
 <p><a href="{{ '/drugs/melphalan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
@@ -130,6 +130,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQb
 
 ---
 
+### [Fluid Drained From a Woman's Heart Sac Set Into Jelly, and Her Breast Cancer Had Returned](https://news.google.com/rss/articles/CBMiswFBVV95cUxONTd4a21ybW5iNWFrelVSYjM2Y2x1UW5kSmRHMEl4akJzTzVIaGU2bzNsRC1nNGdPd1Bpay0zRERYaTZpSTdYQm5RRUJqRGtxYmtSNGxUV2FMWTlWLTloYlNFaDNwdXJjQkZLbVAtVjZ2UU1Vc1ZCY0QzMkFNRE5NMXBtenVpLTF3SGhBUjdhQ1FocldwcVZmUE55RGE3eWJ4WWttQmRBT0RIUE0ycXMxYUV2MA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiswFBVV95cUxONTd4a21ybW5iNWFrelVSYjM2Y2x1UW5kSmRHMEl4akJzTzVIaGU2bzNsRC1nNGdPd1Bpay0zRERYaTZpSTdYQm5RRUJqRGtxYmtSNGxUV2FMWTlWLTloYlNFaDNwdXJjQkZLbVAtVjZ2UU1Vc1ZCY0QzMkFNRE5NMXBtenVpLTF3SGhBUjdhQ1FocldwcVZmUE55RGE3eWJ4WWttQmRBT0RIUE0ycXMxYUV2MA?oc=5)
+
+---
+
 ### [Breast Cancer and GLP-1s: Weight Loss, Safety, and Next Steps](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSksxckpwNFNnVVRWQmhjWFZmYXpub3NEX0xRb09uV2pXdWV6cFdIOE5fWFN4T2V6NXUtUGpTbDZUdTR2aG43MFpFTGowWFBheGxtREVlRS1RUVMxYjNGcHd2dWdoSDR4cnpfeDB3S29Yb0F5aFdxNHNPZlhDdkZOVC1udmJJOVZrWXJ6Yk1idTRTWUVPQ3FpR1NXQk5ZMk0?oc=5)
 
 2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -137,6 +147,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQb
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSksxckpwNFNnVVRWQmhjWFZmYXpub3NEX0xRb09uV2pXdWV6cFdIOE5fWFN4T2V6NXUtUGpTbDZUdTR2aG43MFpFTGowWFBheGxtREVlRS1RUVMxYjNGcHd2dWdoSDR4cnpfeDB3S29Yb0F5aFdxNHNPZlhDdkZOVC1udmJJOVZrWXJ6Yk1idTRTWUVPQ3FpR1NXQk5ZMk0?oc=5)
+
+---
+
+### [Infusion-Aligned Oral Cryotherapy Reduces Severe Mucositis in Split-Dose Melphalan Conditioning](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYnY3Q215QUU4Smd6cUlITXE1WlIwR2VNMlFDWFRGYjktenNWS2w5SGd3VnZmS1FicW5vbnozMVA5NjJ5VXpOeVBudnRxQVVjUzUyOFhTU1lTZ2YyVzZwaHhGZ0RBNFlxbC0yWlcxM0VSbzJLRGVCY2szeWtjLXVwd0tOZE82WGpLamFzREFzeWRCbzBfYV81aE0zeWtkYkM2WTVfZlRWcHJUWW9FSjIzN3d5aGh4SnJXVUZ6Vg?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Melphalan</span>
+
+<span class="news-basis">Link: “melphalan” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYnY3Q215QUU4Smd6cUlITXE1WlIwR2VNMlFDWFRGYjktenNWS2w5SGd3VnZmS1FicW5vbnozMVA5NjJ5VXpOeVBudnRxQVVjUzUyOFhTU1lTZ2YyVzZwaHhGZ0RBNFlxbC0yWlcxM0VSbzJLRGVCY2szeWtjLXVwd0tOZE82WGpLamFzREFzeWRCbzBfYV81aE0zeWtkYkM2WTVfZlRWcHJUWW9FSjIzN3d5aGh4SnJXVUZ6Vg?oc=5)
 
 ---
 
