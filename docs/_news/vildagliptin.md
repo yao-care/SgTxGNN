@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vildagliptin. 9 predicted indications."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Vildagliptin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Vildagliptin?">
-<strong>Vildagliptin</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Vildagliptin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Sogroya Label Expands; New Diabetic Ketoacidosis Algorithm; Brain Stim for Obesity? - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
+
+---
+
+### [Combined Nanoparticles and Nisin Suppress MRSA and Accelerate Diabetic Wound Healing](https://news.google.com/rss/articles/CBMirgFBVV95cUxON2RDQThRNVpnTVduRWJNX2xKZHRjZEZCTnF6RndZb09hRk9BbFY2ckRvOXJWNE14TDd6NUZCTVFnMEVrSkJhblJVaDhWSzJ3WVBYeDh4WHdTd0U3UUJ3VEIwSzZOc2ZRbk92NzZJVUN5c0lWZDhHcjhnNG9nazY0NHBnTFFsVG5ENFozQlNxbUFHOFAxeEh6akdiRGpabVVsUHJ6c0RkQzBtMFd5eEE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxON2RDQThRNVpnTVduRWJNX2xKZHRjZEZCTnF6RndZb09hRk9BbFY2ckRvOXJWNE14TDd6NUZCTVFnMEVrSkJhblJVaDhWSzJ3WVBYeDh4WHdTd0U3UUJ3VEIwSzZOc2ZRbk92NzZJVUN5c0lWZDhHcjhnNG9nazY0NHBnTFFsVG5ENFozQlNxbUFHOFAxeEh6akdiRGpabVVsUHJ6c0RkQzBtMFd5eEE?oc=5)
+
+---
 
 ### [Does HGH Raise or Lower Blood Sugar? A Close Look at the Evidence - Comité Asesor de Vacunas de la AEP](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPempySWU2UnRxcDlZVlhib3RsaHVPVmZTZVlEUGxYSTZGM2ZBanZtWFhFYVlheUgydy0taXBYVEktSFc5dERnUHMxY2NwRVI5bXlpREpMLU5GNkY3ZXdiMjFUOXZYbzdJNHVJVEw1aXFJeEdyakU2VkU1aWotSUZHUkY4UHFBTmJ3SnlPb2hTbHN4Y3FRUlBiTXctM2RJRVhUSUNEaDVpQ0JIMHlPaWs5UUpPQWczRUI1QXdIMWRHbGJHRUJ3RFlmaW9LYkZPUEhoUlV4NXFIekFkbVZBOGR1YW5vLWdoQXM?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nintedanib. 3 predicted indications."
 permalink: /news/nintedanib/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Nintedanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Nintedanib?">
-<strong>Nintedanib</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Nintedanib</strong> currently has <strong>10 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Nintedanib with the latest h
 <p><a href="{{ '/drugs/nintedanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (10)
+
+### [Patient-Reported Outcomes Support Lurbinectedin/Atezolizumab in ES-SCLC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
+
+2026-12-04 <span class="news-drug-tag">Atezolizumab</span> <span class="news-drug-tag">Lurbinectedin</span> <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
+
+---
 
 ### [Cspc Pharmaceutical Group Limited Presents Results from Phase Iii Clinical Study of Sys6010 for Egfr-Mutated Locally Advanced or Metastatic Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWXJxZjZvN3M3NXk0QnRmY2QyV3NNZ2R6VmFkTHZQcmMydFMwTzhGblI3OTY3WnFmbGFQZmFjWWd2dm9yS0JZRHladnpvT0pVLXlWY3hhM0xrNVZnczBNbDFBV1NMeGxzS0tYS2FGUjFmUjlhSEkyLWMzRGlYR3dEWHVqUkh6cHNJZU44RGFiZkM0TDA2ZS15MThKcEl0Z01kWkJwUzBNbVdhNnBPTDJkSWZBTmlFOFlRSnoza3hIb210YWUxcTZmU0dIVkJzc0hMMnB4UGxzNm12eGJDN3BJNE5ObWVnMEJr?oc=5)
 
@@ -44,6 +54,86 @@ This page combines the AI-predicted indications for Nintedanib with the latest h
 <span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
 
 Source: [marketscreener.com](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWXJxZjZvN3M3NXk0QnRmY2QyV3NNZ2R6VmFkTHZQcmMydFMwTzhGblI3OTY3WnFmbGFQZmFjWWd2dm9yS0JZRHladnpvT0pVLXlWY3hhM0xrNVZnczBNbDFBV1NMeGxzS0tYS2FGUjFmUjlhSEkyLWMzRGlYR3dEWHVqUkh6cHNJZU44RGFiZkM0TDA2ZS15MThKcEl0Z01kWkJwUzBNbVdhNnBPTDJkSWZBTmlFOFlRSnoza3hIb210YWUxcTZmU0dIVkJzc0hMMnB4UGxzNm12eGJDN3BJNE5ObWVnMEJr?oc=5)
+
+---
+
+### [Martin Reck: Whether Chemoimmunotherapy Works Better in Asian Patients With Extensive-Stage SCLC](https://news.google.com/rss/articles/CBMibEFVX3lxTE9yU1hVV1prMDlpZTNFMnpGZ0d0S0pqSUhMcWo0N0tRZmhRem5mTUx3dGViN3JTbXptTnpXVDFwTTRVVFlVUFRCcllvUHZaR2xmUmhOaThEMVV5V0hTa24xWTRpNUtGb1FQbGNmaQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE9yU1hVV1prMDlpZTNFMnpGZ0d0S0pqSUhMcWo0N0tRZmhRem5mTUx3dGViN3JTbXptTnpXVDFwTTRVVFlVUFRCcllvUHZaR2xmUmhOaThEMVV5V0hTa24xWTRpNUtGb1FQbGNmaQ?oc=5)
+
+---
+
+### [Low-Dose CT Screening May Improve Outcomes in Small Cell Lung Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSHBUZ1o0ZzFzT2pTZTZmdDdYVXJCdXRxRDlZeUtDbUViWExEUVNJMHRJektsLVZSRTgtS0J3enlIVmNkdGpTT3VHRUpLa2ZCN0NCTU01SC1kMF9DVUtCalZ6ckZNUmZ5dlBVRW5lc0VqWDRkNVJEb0ZWcVRIVFJTbTFoaGhja1ZXa2otUEE2aVEtby1yRjEybEEyUzNhV0VCaUl3VGZuRWdwZi1MY0RrQmpjWDhkSW8?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSHBUZ1o0ZzFzT2pTZTZmdDdYVXJCdXRxRDlZeUtDbUViWExEUVNJMHRJektsLVZSRTgtS0J3enlIVmNkdGpTT3VHRUpLa2ZCN0NCTU01SC1kMF9DVUtCalZ6ckZNUmZ5dlBVRW5lc0VqWDRkNVJEb0ZWcVRIVFJTbTFoaGhja1ZXa2otUEE2aVEtby1yRjEybEEyUzNhV0VCaUl3VGZuRWdwZi1MY0RrQmpjWDhkSW8?oc=5)
+
+---
+
+### [Austria Completes EU JCA-Based HTAs of Imdylltra and Zepzelca for ES-SCLC - NAVLIN DAILY](https://news.google.com/rss/articles/CBMitgFBVV95cUxObXRjT3VaVUswNzVjWFJvd09pRHRLZ25sMFhGaktkRUFjQk01MElrQVZ3UHRIdHJMS1F1NEtuWEw4MTlkaWdSWXFWM3VfclVPdk9uOWlhdzBrczJfelVZNjFQcG9LTWl6blR6TnBuTDY2cE9VVWRqbzlIUWl3OFBoWTZTb1VwajJLam9yUkhRVENaSjJuWVVjNVhMUDhMNXF3blpYRGRLZXdSWS01UWd3eEVCSktRQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMitgFBVV95cUxObXRjT3VaVUswNzVjWFJvd09pRHRLZ25sMFhGaktkRUFjQk01MElrQVZ3UHRIdHJMS1F1NEtuWEw4MTlkaWdSWXFWM3VfclVPdk9uOWlhdzBrczJfelVZNjFQcG9LTWl6blR6TnBuTDY2cE9VVWRqbzlIUWl3OFBoWTZTb1VwajJLam9yUkhRVENaSjJuWVVjNVhMUDhMNXF3blpYRGRLZXdSWS01UWd3eEVCSktRQQ?oc=5)
+
+---
+
+### [Martin Luther King, Jr. - Civil Rights, SCLC, Nonviolence](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5)
+
+2026-12-02 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5)
+
+---
+
+### [Misty Shields Marks First Small Cell SMASHERS Day to Unite the SCLC Community](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZ0kzNWJoTmpWS1BWMjdqUE5FRWt2MDVXZmZ6MnpCZHJYdE1fMDNkVDNBbnFJWTFsYmZjLUdOWTBGRVJVd1FQVXVLRnQwbURqTVlVLUI3LUx0c1cteXc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZ0kzNWJoTmpWS1BWMjdqUE5FRWt2MDVXZmZ6MnpCZHJYdE1fMDNkVDNBbnFJWTFsYmZjLUdOWTBGRVJVd1FQVXVLRnQwbURqTVlVLUI3LUx0c1cteXc?oc=5)
+
+---
+
+### [ADRIATIC Establishes Consolidative Durvalumab in Limited-Stage SCLC](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ1N6YkZ0YXJENlNFQnJxUU12RzFFZnBYNElBQ3lYekVlMEZhVFZjM0NiLUo3MEJKX1pyQnVYU283TE9QVUFXMDRmanZnV2RuUWZqRjZfMjVycHkxRE1HOUY0Y1lBSlNHYnZBZE8xY1BTa0UzZ1pXNFFNY1JZNnJEYTYxNW9UMXZrN3VWLVNSMmVMSFgwWWRiMEVDVHc?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Durvalumab</span> <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ1N6YkZ0YXJENlNFQnJxUU12RzFFZnBYNElBQ3lYekVlMEZhVFZjM0NiLUo3MEJKX1pyQnVYU283TE9QVUFXMDRmanZnV2RuUWZqRjZfMjVycHkxRE1HOUY0Y1lBSlNHYnZBZE8xY1BTa0UzZ1pXNFFNY1JZNnJEYTYxNW9UMXZrN3VWLVNSMmVMSFgwWWRiMEVDVHc?oc=5)
+
+---
+
+### [Aakash Desai: First-in-Human Study of Clesitamig in SCLC](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pV2RlcjRqclZnbjZrd0xDRzNNVERhSlVqN2wzcXd6SVBjVlZibzZxNU5DX19rUk5nWEJJOEItVm44d2Z6U0FBUmlYYVRhM1VIMktRQ3B0bzdjN1RvU3ZFaFpfb25ZaVExNktKT3JB?oc=5)
+
+2026-11-29 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pV2RlcjRqclZnbjZrd0xDRzNNVERhSlVqN2wzcXd6SVBjVlZibzZxNU5DX19rUk5nWEJJOEItVm44d2Z6U0FBUmlYYVRhM1VIMktRQ3B0bzdjN1RvU3ZFaFpfb25ZaVExNktKT3JB?oc=5)
+
+---
+
+### [Lurbinectedin Plus Atezolizumab Preserves Quality of Life in ES-SCLC - Targeted Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUVIbk0yNXlJVXZNalBhSlVwME9KMzJvc3lONDlmbXJFcWhadnNlLXpuVThqWUZzSzRyWW92bEh1MTJubnk2SEtCT01WN1UzMjFCTkxiODFLZnVoRGd2dktYWTBZYkpLanJnMVBUMjBzWWRVVWVCb2x4Y1FvUFBzN3dHWHJyYWZscnppT1pCLUIxZlNRRHc?oc=5)
+
+2026-11-29 <span class="news-drug-tag">Atezolizumab</span> <span class="news-drug-tag">Lurbinectedin</span> <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUVIbk0yNXlJVXZNalBhSlVwME9KMzJvc3lONDlmbXJFcWhadnNlLXpuVThqWUZzSzRyWW92bEh1MTJubnk2SEtCT01WN1UzMjFCTkxiODFLZnVoRGd2dktYWTBZYkpLanJnMVBUMjBzWWRVVWVCb2x4Y1FvUFBzN3dHWHJyYWZscnppT1pCLUIxZlNRRHc?oc=5)
 
 ---
 

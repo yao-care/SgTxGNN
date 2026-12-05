@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trabectedin. 1 predicted indications."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Trabectedin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Trabectedin?">
-<strong>Trabectedin</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
+<strong>Trabectedin</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,11 +33,11 @@ This page combines the AI-predicted indications for Trabectedin with the latest 
 <p><a href="{{ '/drugs/trabectedin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
@@ -122,6 +122,16 @@ Source: [The Journal](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSG9HV
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGItMGxNcC1nRDFmUGs5amdrWmx1Wmw1cnZzWnByci1LYUNFTFVxYW1LcUZra1NZZjJYWmE4Um14ZklHWmNRelVwU1RPczVZV09fN3lPT09OYVlNM2cwM2ctM0NNZlYtbUo3bXVpQkdhZDVLTkFMYWdiMXVOX2dmMnE2T1FYVENWVjN4YVAwRUNtVXljbGU3dlhmWGc?oc=5)
+
+---
+
+### [Breast Cancer and GLP-1s: Weight Loss, Safety, and Next Steps](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSksxckpwNFNnVVRWQmhjWFZmYXpub3NEX0xRb09uV2pXdWV6cFdIOE5fWFN4T2V6NXUtUGpTbDZUdTR2aG43MFpFTGowWFBheGxtREVlRS1RUVMxYjNGcHd2dWdoSDR4cnpfeDB3S29Yb0F5aFdxNHNPZlhDdkZOVC1udmJJOVZrWXJ6Yk1idTRTWUVPQ3FpR1NXQk5ZMk0?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSksxckpwNFNnVVRWQmhjWFZmYXpub3NEX0xRb09uV2pXdWV6cFdIOE5fWFN4T2V6NXUtUGpTbDZUdTR2aG43MFpFTGowWFBheGxtREVlRS1RUVMxYjNGcHd2dWdoSDR4cnpfeDB3S29Yb0F5aFdxNHNPZlhDdkZOVC1udmJJOVZrWXJ6Yk1idTRTWUVPQ3FpR1NXQk5ZMk0?oc=5)
 
 ---
 

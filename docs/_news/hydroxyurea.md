@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Hydroxyurea News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Hydroxyurea?">
-<strong>Hydroxyurea</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
+<strong>Hydroxyurea</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,11 +38,11 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <p><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
@@ -177,6 +177,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQb
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUxZcG8wSDBUTXRsSFViRG9nckI0R1RHeXpqeWk2U1pNYURtbUU0QXNLOXBLdzZuRDJjOFFjT3hqdWYyM2hIWDM2Z1ljcGxPZXdCdGlKNExFdE9wcHBVbzN3SnVvbWhFNGZjcGQ3NFpKZ21BdnRNS1JqTUpNR2N4S1hXXzNoYU85bWNTTk1Zc3RFbjBrZTBXQ2pHX09KQTdwQzRJ?oc=5)
+
+---
+
+### [Breast Cancer and GLP-1s: Weight Loss, Safety, and Next Steps](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSksxckpwNFNnVVRWQmhjWFZmYXpub3NEX0xRb09uV2pXdWV6cFdIOE5fWFN4T2V6NXUtUGpTbDZUdTR2aG43MFpFTGowWFBheGxtREVlRS1RUVMxYjNGcHd2dWdoSDR4cnpfeDB3S29Yb0F5aFdxNHNPZlhDdkZOVC1udmJJOVZrWXJ6Yk1idTRTWUVPQ3FpR1NXQk5ZMk0?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSksxckpwNFNnVVRWQmhjWFZmYXpub3NEX0xRb09uV2pXdWV6cFdIOE5fWFN4T2V6NXUtUGpTbDZUdTR2aG43MFpFTGowWFBheGxtREVlRS1RUVMxYjNGcHd2dWdoSDR4cnpfeDB3S29Yb0F5aFdxNHNPZlhDdkZOVC1udmJJOVZrWXJ6Yk1idTRTWUVPQ3FpR1NXQk5ZMk0?oc=5)
 
 ---
 

@@ -1,16 +1,189 @@
 ---
-layout: id_redirect
-permalink: /news/fenoterol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Fenoterol News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Fenoterol. 8 predicted indications."
+permalink: /news/fenoterol/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/fenoterol/">
-<meta http-equiv="refresh" content="0; url=/drugs/fenoterol/">
-<script>location="/drugs/fenoterol/"</script>
-<a href="/drugs/fenoterol/">/drugs/fenoterol/</a>
-</html>
+
+# Fenoterol News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Fenoterol?">
+<strong>Fenoterol</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Fenoterol with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (8)</strong>:<ul>
+<li>multiple system atrophy</li>
+<li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
+<li>variably protease-sensitive prionopathy</li>
+<li>open-angle glaucoma</li>
+<li>Raynaud disease</li>
+<li>primary hereditary glaucoma</li>
+<li>sinoatrial block</li>
+<li>sinoatrial node disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/fenoterol/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (10)
+
+### [Need new pots and pans? Walmart has 3 cookware sets starting at just $49](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYmd0LWlMQThUaFdkQi1GMFp4Z19JX0VXdkZaX3NJV0MtbTRpSFF4ZG9rYXh3Sy1iZHVzUkl0QWdaa2Z4Qk84a2FSdXRhbElKVk1Bdmdwal9kay1HVUR0VXBFODgxOHE4YkhtNXlnTXVWclJFTTlBY0pKdm52S01wLWZjUUdjQ0xZd3lha0R6LVdnRm5IbF9TMU9wbjF4RHV5VjJPWF9QVkZqSlZqUEhVVFBjRmN5R3NpcUxFQUZ4NjU?oc=5)
+
+2026-12-05 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [PennLive.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYmd0LWlMQThUaFdkQi1GMFp4Z19JX0VXdkZaX3NJV0MtbTRpSFF4ZG9rYXh3Sy1iZHVzUkl0QWdaa2Z4Qk84a2FSdXRhbElKVk1Bdmdwal9kay1HVUR0VXBFODgxOHE4YkhtNXlnTXVWclJFTTlBY0pKdm52S01wLWZjUUdjQ0xZd3lha0R6LVdnRm5IbF9TMU9wbjF4RHV5VjJPWF9QVkZqSlZqUEhVVFBjRmN5R3NpcUxFQUZ4NjU?oc=5)
+
+---
+
+### [Pots – Teaser Trailer | Co-op Treasure Hunting Game](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9iWW0yV2NHcmlUNUZIUEdUVnBXT3VQU191UWJpTE5xRFhMNHE5Rmw0V3dvdVR1Wl9KZkU3U2JyaUxCZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9iWW0yV2NHcmlUNUZIUEdUVnBXT3VQU191UWJpTE5xRFhMNHE5Rmw0V3dvdVR1Wl9KZkU3U2JyaUxCZw?oc=5)
+
+---
+
+### [Senators' Shane Pinto: Pots lone goal in loss - CBS Sports](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVZiWG9YMDNEOEhWWFNFUTJ6XzIzcWpqX1VKeDhHM2xiTi1fWUZnUFRjaGw1RDQycENYMDFmcXRRSmhsYmwtZGpqcHFqaURsYzAyRWg1Z1lDeVJEYlQ5LTJwdnR3NXR3SElNQXZVbVJaZl8wcWRhdkN3ZHE3M210NnVraHlvdkhaQnNLQ1JHSi1vMlAt?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVZiWG9YMDNEOEhWWFNFUTJ6XzIzcWpqX1VKeDhHM2xiTi1fWUZnUFRjaGw1RDQycENYMDFmcXRRSmhsYmwtZGpqcHFqaURsYzAyRWg1Z1lDeVJEYlQ5LTJwdnR3NXR3SElNQXZVbVJaZl8wcWRhdkN3ZHE3M210NnVraHlvdkhaQnNLQ1JHSi1vMlAt?oc=5)
+
+---
+
+### [Shane Pinto News: Pots lone goal in loss](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSXV5djZPbll0cUdGMDN5ZWdydFB1aTVXVzYxWkdCTGN6VTBnUDNIbnYzV0lqdnBRcVNwYXI4Y1JCMzM3aUt5Q1dEaGh5TmF5a3dqV3QxS0hyZXphRk15ZktVZTdKWVM3eEFhM3AxTkk3emhFY0RWWnU0UEJYWTc0SU5uOG9nSFVTNk5RSUFTRllEUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [RotoWire](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSXV5djZPbll0cUdGMDN5ZWdydFB1aTVXVzYxWkdCTGN6VTBnUDNIbnYzV0lqdnBRcVNwYXI4Y1JCMzM3aUt5Q1dEaGh5TmF5a3dqV3QxS0hyZXphRk15ZktVZTdKWVM3eEFhM3AxTkk3emhFY0RWWnU0UEJYWTc0SU5uOG9nSFVTNk5RSUFTRllEUQ?oc=5)
+
+---
+
+### [Euro 2028 qualifying draw date, start time, format and confirmed pots](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUF3aDYzeTdReFdtQ3VsRW03M2lPQ0lSekVBdjJmSjI4YVBQdnV0Q1hzZmZPTG1NUkdJMlljMzlDN2NuaHd2dnVaSm5fNElsbzllYTZORkktbjRpcGFCdzFZZHJjNG51aUtyU3FQQ0VOazYzV01vZVl4bVEydFpnenJraXFrdXJya2Z0ZENJanB0cXJXR01RZk9R?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [talkSPORT](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUF3aDYzeTdReFdtQ3VsRW03M2lPQ0lSekVBdjJmSjI4YVBQdnV0Q1hzZmZPTG1NUkdJMlljMzlDN2NuaHd2dnVaSm5fNElsbzllYTZORkktbjRpcGFCdzFZZHJjNG51aUtyU3FQQ0VOazYzV01vZVl4bVEydFpnenJraXFrdXJya2Z0ZENJanB0cXJXR01RZk9R?oc=5)
+
+---
+
+### [12 Winter Plants For Pots That Will Brighten Even The Dreariest Days - Southern Living](https://news.google.com/rss/articles/CBMib0FVX3lxTFA0THEzbUppdkVwNGgyRUZIUFo5TDNwNVZiRzJFNE5YX0FsbkR6YVoxVUxHcHJCYjk1Z0RaMGdFdkR6TEl2NExZS0pTdWNpbTNTOGtwSE5QTEptZThOMTNiWUFTTHYwYXpFZlZXQVZ6RQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Southern Living](https://news.google.com/rss/articles/CBMib0FVX3lxTFA0THEzbUppdkVwNGgyRUZIUFo5TDNwNVZiRzJFNE5YX0FsbkR6YVoxVUxHcHJCYjk1Z0RaMGdFdkR6TEl2NExZS0pTdWNpbTNTOGtwSE5QTEptZThOMTNiWUFTTHYwYXpFZlZXQVZ6RQ?oc=5)
+
+---
+
+### [All set: here's how the EURO 2028 qualifying draw pots will look 🏆](https://news.google.com/rss/articles/CBMipgFBVV95cUxObTd4am9CdmJqMVRuRmF6dERsWGtiMXFMOGVxTlg0Qi1scV9DczhCRkVuSE5GUUpZV3MyTHRqMzNqaTJBbUxxeGJnOWo5WVRzWkRfNmpPdFNoRXRWYkNPN25UNmdlUWVZVDczcERpb3pNeW9VeldVVTVxdnNMLU8yMTNYTFpkYWZWLTFsV1hlUDFna0dVcTZOYndyVl9MQXJZQXNCdEVR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [OneFootball](https://news.google.com/rss/articles/CBMipgFBVV95cUxObTd4am9CdmJqMVRuRmF6dERsWGtiMXFMOGVxTlg0Qi1scV9DczhCRkVuSE5GUUpZV3MyTHRqMzNqaTJBbUxxeGJnOWo5WVRzWkRfNmpPdFNoRXRWYkNPN25UNmdlUWVZVDczcERpb3pNeW9VeldVVTVxdnNMLU8yMTNYTFpkYWZWLTFsV1hlUDFna0dVcTZOYndyVl9MQXJZQXNCdEVR?oc=5)
+
+---
+
+### [A ceramic coating. "Cool-ing Pots" by Haitam Daoudi and cruz.atelier](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQWRzLXItUU02Y1lIMHI1Snd1bk5fb3VGWHQ3V1IxcUhzS0R3UWN5b1F3bzlWdG1WbVg5dng3S1FVeXhwcTFBal9DNVdReTJfaUxzZmkyb2pFWW1BWTFVOVNFczA0b1h5T0RvWFBWSW9PUnpfZ3BPZ1RrbUhTQ0JGQXVaNHdOZmVqOEkzVVF3amlIaEJKLS1r?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Metalocus](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQWRzLXItUU02Y1lIMHI1Snd1bk5fb3VGWHQ3V1IxcUhzS0R3UWN5b1F3bzlWdG1WbVg5dng3S1FVeXhwcTFBal9DNVdReTJfaUxzZmkyb2pFWW1BWTFVOVNFczA0b1h5T0RvWFBWSW9PUnpfZ3BPZ1RrbUhTQ0JGQXVaNHdOZmVqOEkzVVF3amlIaEJKLS1r?oc=5)
+
+---
+
+### [Islanders' Simon Holmstrom: Pots game-winner in Philly - CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHpsN1NJOEVKT09rVkw1VHJzTHl4bElrNWFydWN0RG1rME1BRzd0WlRKc0JzMzZaSE45dzhoSFdaaWJWSU80UUJJNGVtOEdFaHB2cmRmU1FyX3gycjRCcXZvWXB0emNId0F1SHZzNFpFVlZhakp4YW03R1dYeVZJejFsdDUtdGtkRlh2dnBfOU9ISUdwOExkRG9FWGFCa3o5?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHpsN1NJOEVKT09rVkw1VHJzTHl4bElrNWFydWN0RG1rME1BRzd0WlRKc0JzMzZaSE45dzhoSFdaaWJWSU80UUJJNGVtOEdFaHB2cmRmU1FyX3gycjRCcXZvWXB0emNId0F1SHZzNFpFVlZhakp4YW03R1dYeVZJejFsdDUtdGtkRlh2dnBfOU9ISUdwOExkRG9FWGFCa3o5?oc=5)
+
+---
+
+### [EURO 2028 qualifying — Group stage draw pots announced; Spain, France in Pot 1](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ1FXM0s3ZmVhNU5Tc1JFcldLTnJNRlhIWmdScXlUZnF3dmdIekZxTWxlY3FnWmtXSjRCakdhUXJVWTlaVFdtc19sUVFrRHBibFJ4NDRVdTBLdU8tNm1mZS04QmVzdS1kZURSWXNkdGI0TnBrMHJqODhNWEZVSTl5SXRFS1VRUWliMjZqUklnTXU0SDliUkwxWExQNlRETjhXN3RmZS1uM3hWNDZaRUEwOHR3cDRSNWZpNWtsbEkzX3JQanFZU19WeXRyWGRxbFlpa05PUTlGdTM1YTJhQVBmNw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Sportstar](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ1FXM0s3ZmVhNU5Tc1JFcldLTnJNRlhIWmdScXlUZnF3dmdIekZxTWxlY3FnWmtXSjRCakdhUXJVWTlaVFdtc19sUVFrRHBibFJ4NDRVdTBLdU8tNm1mZS04QmVzdS1kZURSWXNkdGI0TnBrMHJqODhNWEZVSTl5SXRFS1VRUWliMjZqUklnTXU0SDliUkwxWExQNlRETjhXN3RmZS1uM3hWNDZaRUEwOHR3cDRSNWZpNWtsbEkzX3JQanFZU19WeXRyWGRxbFlpa05PUTlGdTM1YTJhQVBmNw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
