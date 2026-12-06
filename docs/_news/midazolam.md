@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Experts Weigh In on Whether Anxiety Rings Actually Work or If They Fail to Tackle the Root Cause - Trend Hunter](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFN4ektuOENNajIwTkVuOFBiZGNZRjE4b2psaGNnU2xYVVhHY1Q2amk5U3V6SmI1NlJhQlZPdUYwUHFZN054a0N4TU1raTZsdm5rMXFFZlJKZE0wdk1hVzJ6RFNvNmlJTng5bHFOZ0o4WVNPb0JlYkctX3g2bmpaRnBMdkhKbWZuR1JlVTV4a05WQVhZS2pnV2ZXTktLQkk?oc=5)
 
@@ -142,6 +142,16 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMT
 <span class="news-basis">Link: “panic” → original (approved) indication</span>
 
 Source: [SIDE-LINE](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IU0taRXdISi1TaUY4eC13aDE0anJiSWduS1h2aHV4bDJGRUtpZ3Uza3UxSTFKUXNueVpqMXQ4RTJPeElzOFZuV19CUDJrcndNUmNKbnhaaURTUFZBODNqMVRGMA?oc=5)
+
+---
+
+### [Duchenne Muscular Dystrophy and Anxiety: 7 Ways to Cope - Everyday Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1Zhd0YzZ3RIVTZsUk5paUtkN2FoamhaSmxtWnVLX0g0MUZCcHJnaGhsb1J2ZjNvMHlsQXhDd2xLTjJWYjNIZXJGOW1COWcyajE4U1pZLV9qTjZtSGxRVllEbmhDNElmYXVDRUk4TlA3ZXgweEIwVW1hMnZ5NlM1T3YwZEM4Y3YzcjlfQUVRcnlDMkpTUlo1Tw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1Zhd0YzZ3RIVTZsUk5paUtkN2FoamhaSmxtWnVLX0g0MUZCcHJnaGhsb1J2ZjNvMHlsQXhDd2xLTjJWYjNIZXJGOW1COWcyajE4U1pZLV9qTjZtSGxRVllEbmhDNElmYXVDRUk4TlA3ZXgweEIwVW1hMnZ5NlM1T3YwZEM4Y3YzcjlfQUVRcnlDMkpTUlo1Tw?oc=5)
 
 ---
 

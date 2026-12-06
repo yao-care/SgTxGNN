@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [SCAD opens ‘Common Threads’ at Atlanta History Center Dec. 18 - Rough Draft Atlanta](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWljdGxVbWlybHFKZERrVmwzYm5hN1lZQ2VVM2FoNkl6U1N1NjhaLUJ1SUVDYm9XQ0tqdEo5MkxpOFZzeVZJbXpHTVBVOEl2T1ktTkt6cXBEblFjTXlZTGNLMGNSVTlIZkhpQXhQdHhiTUp6eDk2Z3owNE1hVVROajZxM1ZHbkVNaFlUTVY0YzI4MWh4dl92UUVYRDEyVExhdnc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Rough Draft Atlanta](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWljdGxVbWlybHFKZERrVmwzYm5hN1lZQ2VVM2FoNkl6U1N1NjhaLUJ1SUVDYm9XQ0tqdEo5MkxpOFZzeVZJbXpHTVBVOEl2T1ktTkt6cXBEblFjTXlZTGNLMGNSVTlIZkhpQXhQdHhiTUp6eDk2Z3owNE1hVVROajZxM1ZHbkVNaFlUTVY0YzI4MWh4dl92UUVYRDEyVExhdnc?oc=5)
+
+---
 
 ### [The Glaucoma Market Is Projected to Grow to $10.62 Billion by 2030](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmphdU5QQjIxZHBPYmdfYjBORjRFNmJwQWFNZDVHTGpVRkhWQjBUaVRaWWZXM2x3Smx1aU9lU05BeEE3M2c2aW56eUc0U3BUN044WHluTUhoX2Nyb3hsMG82OFkza3N0bTBtWGVTUEVBZ1hOSjR2RmRPVE4yeTFJdlNEbkxTSW0waUZ6ODU1bnFFbkJUYU1qVzdFaXU1MktpamdR?oc=5)
 

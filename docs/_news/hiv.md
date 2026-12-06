@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (hiv) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv). 7 articles, 12 related drugs."
+description: "Health news about AIDS (hiv). 8 articles, 12 related drugs."
 permalink: /news/hiv/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # AIDS (hiv) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (hiv)?">
-<strong>AIDS (hiv)</strong> currently has <strong>7 news articles</strong> and 12 related drugs.
+<strong>AIDS (hiv)</strong> currently has <strong>8 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [How has testing donated blood for HIV made blood transfusions safer?](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUtuOW9la2h3SEdfUXdtSER3dkFqWmlOZ0QycjktYXFQd1FNNVBXd1h3T24xeG91U1VLTGxkNzdzdkQtMmN5WjYwNDRYRVp4R1hlRHR2OHZnWklUR3NZemY5dzhWbG5hTHBodUpGbFd3ZW1IZzhIZzlBUEl4TXFtSHVHV3U4RlpsZTBVTDFTZ2ZDVG8xUWdYenFsLUdiSUVTSXVjTg?oc=5)
+
+2026-12-05
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUtuOW9la2h3SEdfUXdtSER3dkFqWmlOZ0QycjktYXFQd1FNNVBXd1h3T24xeG91U1VLTGxkNzdzdkQtMmN5WjYwNDRYRVp4R1hlRHR2OHZnWklUR3NZemY5dzhWbG5hTHBodUpGbFd3ZW1IZzhIZzlBUEl4TXFtSHVHV3U4RlpsZTBVTDFTZ2ZDVG8xUWdYenFsLUdiSUVTSXVjTg?oc=5)
+
+---
 
 ### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
 
