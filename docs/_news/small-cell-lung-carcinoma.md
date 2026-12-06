@@ -3,9 +3,9 @@ layout: default
 title: "SCLC (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about SCLC (small cell lung carcinoma). 10 articles, 8 related drugs."
+description: "Health news about SCLC (small cell lung carcinoma). 13 articles, 8 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # SCLC (small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about SCLC (small cell lung carcinoma)?">
-<strong>SCLC (small cell lung carcinoma)</strong> currently has <strong>10 news articles</strong> and 8 related drugs.
+<strong>SCLC (small cell lung carcinoma)</strong> currently has <strong>13 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “SCLC” and lists the 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Benjamin Besse: LAGOON Results Raise Questions About Chemotherapy Outcomes in Second-Line SCLC](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uTldyeDZuTEVaMUhOUW1xWVRxemJjSGRvYmRwclEyRngxcmIydnF5VWJ2RlVGV2lkV0Y3TXhWazdvWFBzdGZMZVhMeVJFVlFxQnNnR1gyY3pPdWt6OUxYTjJKX0ZnNEk?oc=5)
+
+2026-12-06
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uTldyeDZuTEVaMUhOUW1xWVRxemJjSGRvYmRwclEyRngxcmIydnF5VWJ2RlVGV2lkV0Y3TXhWazdvWFBzdGZMZVhMeVJFVlFxQnNnR1gyY3pPdWt6OUxYTjJKX0ZnNEk?oc=5)
+
+---
 
 ### [Patient-Reported Outcomes Support Lurbinectedin/Atezolizumab in ES-SCLC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
 
@@ -99,6 +107,22 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cH
 2026-12-01
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZ0kzNWJoTmpWS1BWMjdqUE5FRWt2MDVXZmZ6MnpCZHJYdE1fMDNkVDNBbnFJWTFsYmZjLUdOWTBGRVJVd1FQVXVLRnQwbURqTVlVLUI3LUx0c1cteXc?oc=5)
+
+---
+
+### [Real-World Data on Potential Gaps in Lambert-Eaton Myasthenic Syndrome (LEMS) Recognition, Testing, and Treatment in Patients with Small Cell Lung Cancer (SCLC) to be Presented at the NACLC 2026 from Study Co-Sponsored by Catalyst Pharmaceuti - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0xmUGl4YXVGWUoxOGx5ZUI4VGo3LXB0VTBnZ1VqdjZEU1lTZ0NsWmNja3RHcXRHMDFnQW5RelFPNTA4NWYwU0JkTi1VM3EzMHVHbE9Xd2ZkbVRldVJkRXBoVEc5bVpzSHlKRWprYmxZUHlJRGJLN0c4ZUdXM2hTLW1LMGo2a3ZrSmtIRlFyQmhEZF9PUUE?oc=5)
+
+2026-12-01
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0xmUGl4YXVGWUoxOGx5ZUI4VGo3LXB0VTBnZ1VqdjZEU1lTZ0NsWmNja3RHcXRHMDFnQW5RelFPNTA4NWYwU0JkTi1VM3EzMHVHbE9Xd2ZkbVRldVJkRXBoVEc5bVpzSHlKRWprYmxZUHlJRGJLN0c4ZUdXM2hTLW1LMGo2a3ZrSmtIRlFyQmhEZF9PUUE?oc=5)
+
+---
+
+### [MAVERICK and the Declining Role of Prophylactic Cranial Irradiation in SCLC](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0tDT0NkckFSbFdjM0hQQzR5Z1RsTTU4WG9NZWt6XzdmZjBXYTJEM1ZkWHRBWGZWUGI4QW16Z1JlcUJhZk56czlfczhFb1BqdlROUFJUVl9zaXlLQWF0d2JMSlZ3VXFMU0loRDE1RWRoZUd1RnRvLTZ2eVVRQUJIUjNGQXdudUlCdFNVOUhxWFVMeGRjN2tpSWxweFNjZk9JYnIwTGRfUQ?oc=5)
+
+2026-11-30
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0tDT0NkckFSbFdjM0hQQzR5Z1RsTTU4WG9NZWt6XzdmZjBXYTJEM1ZkWHRBWGZWUGI4QW16Z1JlcUJhZk56czlfczhFb1BqdlROUFJUVl9zaXlLQWF0d2JMSlZ3VXFMU0loRDE1RWRoZUd1RnRvLTZ2eVVRQUJIUjNGQXdudUlCdFNVOUhxWFVMeGRjN2tpSWxweFNjZk9JYnIwTGRfUQ?oc=5)
 
 ---
 

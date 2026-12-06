@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mitoxantrone. 7 predicted indications."
 permalink: /news/mitoxantrone/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Mitoxantrone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Mitoxantrone?">
-<strong>Mitoxantrone</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
+<strong>Mitoxantrone</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 <p><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Benjamin Besse: LAGOON Results Raise Questions About Chemotherapy Outcomes in Second-Line SCLC](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uTldyeDZuTEVaMUhOUW1xWVRxemJjSGRvYmRwclEyRngxcmIydnF5VWJ2RlVGV2lkV0Y3TXhWazdvWFBzdGZMZVhMeVJFVlFxQnNnR1gyY3pPdWt6OUxYTjJKX0ZnNEk?oc=5)
+
+2026-12-06 <span class="news-indication-tag">chemotherapy</span> <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uTldyeDZuTEVaMUhOUW1xWVRxemJjSGRvYmRwclEyRngxcmIydnF5VWJ2RlVGV2lkV0Y3TXhWazdvWFBzdGZMZVhMeVJFVlFxQnNnR1gyY3pPdWt6OUxYTjJKX0ZnNEk?oc=5)
+
+---
 
 ### [Patient-Reported Outcomes Support Lurbinectedin/Atezolizumab in ES-SCLC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
 
@@ -108,6 +118,26 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cH
 <span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZ0kzNWJoTmpWS1BWMjdqUE5FRWt2MDVXZmZ6MnpCZHJYdE1fMDNkVDNBbnFJWTFsYmZjLUdOWTBGRVJVd1FQVXVLRnQwbURqTVlVLUI3LUx0c1cteXc?oc=5)
+
+---
+
+### [Real-World Data on Potential Gaps in Lambert-Eaton Myasthenic Syndrome (LEMS) Recognition, Testing, and Treatment in Patients with Small Cell Lung Cancer (SCLC) to be Presented at the NACLC 2026 from Study Co-Sponsored by Catalyst Pharmaceuti - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0xmUGl4YXVGWUoxOGx5ZUI4VGo3LXB0VTBnZ1VqdjZEU1lTZ0NsWmNja3RHcXRHMDFnQW5RelFPNTA4NWYwU0JkTi1VM3EzMHVHbE9Xd2ZkbVRldVJkRXBoVEc5bVpzSHlKRWprYmxZUHlJRGJLN0c4ZUdXM2hTLW1LMGo2a3ZrSmtIRlFyQmhEZF9PUUE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0xmUGl4YXVGWUoxOGx5ZUI4VGo3LXB0VTBnZ1VqdjZEU1lTZ0NsWmNja3RHcXRHMDFnQW5RelFPNTA4NWYwU0JkTi1VM3EzMHVHbE9Xd2ZkbVRldVJkRXBoVEc5bVpzSHlKRWprYmxZUHlJRGJLN0c4ZUdXM2hTLW1LMGo2a3ZrSmtIRlFyQmhEZF9PUUE?oc=5)
+
+---
+
+### [MAVERICK and the Declining Role of Prophylactic Cranial Irradiation in SCLC](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0tDT0NkckFSbFdjM0hQQzR5Z1RsTTU4WG9NZWt6XzdmZjBXYTJEM1ZkWHRBWGZWUGI4QW16Z1JlcUJhZk56czlfczhFb1BqdlROUFJUVl9zaXlLQWF0d2JMSlZ3VXFMU0loRDE1RWRoZUd1RnRvLTZ2eVVRQUJIUjNGQXdudUlCdFNVOUhxWFVMeGRjN2tpSWxweFNjZk9JYnIwTGRfUQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0tDT0NkckFSbFdjM0hQQzR5Z1RsTTU4WG9NZWt6XzdmZjBXYTJEM1ZkWHRBWGZWUGI4QW16Z1JlcUJhZk56czlfczhFb1BqdlROUFJUVl9zaXlLQWF0d2JMSlZ3VXFMU0loRDE1RWRoZUd1RnRvLTZ2eVVRQUJIUjNGQXdudUlCdFNVOUhxWFVMeGRjN2tpSWxweFNjZk9JYnIwTGRfUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabotegravir. 5 predicted indications."
 permalink: /news/cabotegravir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Cabotegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cabotegravir?">
-<strong>Cabotegravir</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
+<strong>Cabotegravir</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Cabotegravir with the latest
 <p><a href="{{ '/drugs/cabotegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [How has testing donated blood for HIV made blood transfusions safer?](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUtuOW9la2h3SEdfUXdtSER3dkFqWmlOZ0QycjktYXFQd1FNNVBXd1h3T24xeG91U1VLTGxkNzdzdkQtMmN5WjYwNDRYRVp4R1hlRHR2OHZnWklUR3NZemY5dzhWbG5hTHBodUpGbFd3ZW1IZzhIZzlBUEl4TXFtSHVHV3U4RlpsZTBVTDFTZ2ZDVG8xUWdYenFsLUdiSUVTSXVjTg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUtuOW9la2h3SEdfUXdtSER3dkFqWmlOZ0QycjktYXFQd1FNNVBXd1h3T24xeG91U1VLTGxkNzdzdkQtMmN5WjYwNDRYRVp4R1hlRHR2OHZnWklUR3NZemY5dzhWbG5hTHBodUpGbFd3ZW1IZzhIZzlBUEl4TXFtSHVHV3U4RlpsZTBVTDFTZ2ZDVG8xUWdYenFsLUdiSUVTSXVjTg?oc=5)
+
+---
 
 ### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
 

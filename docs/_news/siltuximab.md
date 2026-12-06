@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Siltuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>16 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,87 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (16)
+
+### [GCC organises drive to clean waste traps along streets in San Thome zone - MYLAPORE TIMES -](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSEU4UDJCbVR4ZXh5YnBfZ0x2ajlIYUlCcHdXM0hPN1VVMUpjNm5UakRJNWduR0tKZm5iSWpMdUgzWjZCSTI0UTNVZUI5Zk5kU3g3VUZWcWx2d3ZPVzByQWJrUEhLclNjcm4yZ1J4R0I2MVEwRDZYTTFpQXlyaWZXS0pEYndPRFRzS1EtTk0wV28tV1VmTDc0cU1OYlYxcEc3SjJMNlNmSGdzRnhxYXBCSw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [MYLAPORE TIMES -](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSEU4UDJCbVR4ZXh5YnBfZ0x2ajlIYUlCcHdXM0hPN1VVMUpjNm5UakRJNWduR0tKZm5iSWpMdUgzWjZCSTI0UTNVZUI5Zk5kU3g3VUZWcWx2d3ZPVzByQWJrUEhLclNjcm4yZ1J4R0I2MVEwRDZYTTFpQXlyaWZXS0pEYndPRFRzS1EtTk0wV28tV1VmTDc0cU1OYlYxcEc3SjJMNlNmSGdzRnhxYXBCSw?oc=5)
+
+---
+
+### [One injured after fallen tree traps vehicles, slows traffic in Selangor - The Straits Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNnliMFRlZDJIVTRlZk15S3dLdnAzY3dGZkpnaXZhd2lpVEVCZXBHNzNnbjhucVhSX3ZyR0s5QldKdDFvbjlpRUV3QngxQnBQVG1HNFFZNE9oZUF5MEtiSXd4a1Vjb3NNdWw4blNXZUVyUy16a05TQm5yaThSdjZLR0J2MVRuMGV5WGROUmg5a1NaRzgwTE15c3VGZ3p5ZHNON0o4ejlCd0VoV3VPcS0zY0dn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [The Straits Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNnliMFRlZDJIVTRlZk15S3dLdnAzY3dGZkpnaXZhd2lpVEVCZXBHNzNnbjhucVhSX3ZyR0s5QldKdDFvbjlpRUV3QngxQnBQVG1HNFFZNE9oZUF5MEtiSXd4a1Vjb3NNdWw4blNXZUVyUy16a05TQm5yaThSdjZLR0J2MVRuMGV5WGROUmg5a1NaRzgwTE15c3VGZ3p5ZHNON0o4ejlCd0VoV3VPcS0zY0dn?oc=5) · [The Straits Times](https://news.google.com/rss/articles/CBMiXkFVX3lxTE13OE1ZWjBna0Q2SC1wMkxNVDFLUVl3WlRPOFQ2T1JNOGpGTTRNM3RGcDU2VF80VWd1UGM0Q2tlMmI2RlFTTEJiSkhhRGFrZkJZS3NUUGdJdWROVmh1UHc?oc=5)
+
+---
+
+### [Santa sails in after lobster traps, town tree light up Christmas Walk - The Marblehead Independent](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcW1rV1VDazEtSE15NzAxcEE1WVFaV3NxVlJPU0pZdklwUkpTWU1idEZmU2lJcGpXd1NuNk1lTEZZdzdrczVzaUMwdkhHSktBV1pNeUZtU2ZMa1VIY1VkdV9rZVZyVVlibUpwUWllMUdFenBNdFNoX082RjgxWnNDeVBPZmN1SV9lcUJDcWdkSHZwaWZRM1NzMkFVUW5WSlpNN0FpcTNvUVlnY0k?oc=5)
+
+2026-12-06 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [The Marblehead Independent](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcW1rV1VDazEtSE15NzAxcEE1WVFaV3NxVlJPU0pZdklwUkpTWU1idEZmU2lJcGpXd1NuNk1lTEZZdzdrczVzaUMwdkhHSktBV1pNeUZtU2ZMa1VIY1VkdV9rZVZyVVlibUpwUWllMUdFenBNdFNoX082RjgxWnNDeVBPZmN1SV9lcUJDcWdkSHZwaWZRM1NzMkFVUW5WSlpNN0FpcTNvUVlnY0k?oc=5)
+
+---
+
+### [Man Utd fan blockade traps team at Carrington over three hours before Coventry match](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbTA5MDdoeHhvV0RwMnBUc2NzdWlySjl5aWY0ZmdGTC14X2tMVXNKMmU3Q1NVWndyYWRnd1Y0MGUzLVU5dTJ2U1lVS0lWNHM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbTA5MDdoeHhvV0RwMnBUc2NzdWlySjl5aWY0ZmdGTC14X2tMVXNKMmU3Q1NVWndyYWRnd1Y0MGUzLVU5dTJ2U1lVS0lWNHM?oc=5)
+
+---
+
+### [How Honey Traps Work in China](https://news.google.com/rss/articles/CBMicEFVX3lxTFB2ZHk1NWtaV3ZxYTlsTHQtbzNkbU9JZVY2UDVfNUJ3QS0zblhGUzEtOXBFcUxHb19MV2lRdFlCc1J4eE4xWWpLNi1fQWlZVW5ZQkxXT2pLWUR2c0xkMmF2cWZzMFg5dWRsT0dOVTFWaHo?oc=5)
+
+2026-12-05 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Newsweek](https://news.google.com/rss/articles/CBMicEFVX3lxTFB2ZHk1NWtaV3ZxYTlsTHQtbzNkbU9JZVY2UDVfNUJ3QS0zblhGUzEtOXBFcUxHb19MV2lRdFlCc1J4eE4xWWpLNi1fQWlZVW5ZQkxXT2pLWUR2c0xkMmF2cWZzMFg5dWRsT0dOVTFWaHo?oc=5)
+
+---
+
+### [China Tunnel Fire Kills 26 As Truck Blaze Traps Motorists - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMihwFBVV95cUxPM01YTlhTWWwwVmZFd2ctZGhnbENtMWtQTXdKS3Rkb0lXSVdncW9QX1FGZUlNVzQtZG5OUG5NcTRNaEJRaHp0QmRNOEt4eFIxY1pyZTNZd0ZfN3FpaW5DUFVyRHl0eEdpblFRdDl4Z3lGQTIwdmFza1hwRGhta3JVaVYwblhFQlE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMihwFBVV95cUxPM01YTlhTWWwwVmZFd2ctZGhnbENtMWtQTXdKS3Rkb0lXSVdncW9QX1FGZUlNVzQtZG5OUG5NcTRNaEJRaHp0QmRNOEt4eFIxY1pyZTNZd0ZfN3FpaW5DUFVyRHl0eEdpblFRdDl4Z3lGQTIwdmFza1hwRGhta3JVaVYwblhFQlE?oc=5)
+
+---
+
+### [4 High-Yield Telecom Stocks Retirees Should Buy Next Week, and None Are Yield Traps - 24/7 Wall St.](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaU10aXN5eUtjaTM4WVgwTnljN050amVsY242VGJWaGsyaU1rWE04T2tGWm9ZUC0yOGdWUVdFSzN1TEYzeHVBQm9mQ2tmWElycTRrWk5FQmFTX0o5TU9aLWwtQmFzRl96ckJXeVZWNVpSWU95OWdnRmpYTmZEWlZuUkxQazltQUtGMzBLMDZOQ21YNzlNWTBFeXQ1UlhQMFlMYngzVV91a0l0THVyR3o1clNyeDNzYnFNbW03WHdZU3Zlb0I3?oc=5)
+
+2026-12-05 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [24/7 Wall St.](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaU10aXN5eUtjaTM4WVgwTnljN050amVsY242VGJWaGsyaU1rWE04T2tGWm9ZUC0yOGdWUVdFSzN1TEYzeHVBQm9mQ2tmWElycTRrWk5FQmFTX0o5TU9aLWwtQmFzRl96ckJXeVZWNVpSWU95OWdnRmpYTmZEWlZuUkxQazltQUtGMzBLMDZOQ21YNzlNWTBFeXQ1UlhQMFlMYngzVV91a0l0THVyR3o1clNyeDNzYnFNbW03WHdZU3Zlb0I3?oc=5)
+
+---
+
+### [Truck fire traps vehicles in Chinese traffic tunnel, killing 26 people - The Globe and Mail](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnRHbGE0NkNPTmtkVk9hZTV0OXMwbC1nSFpBUVR0RzBob2J6QW5aUC1mUkNaYkNSQ1E0aUhMeWU3LWVKRnJSek4xanBWZTZpbGhCUHhXTUpaUG43am8teFFXNjVuYnViNHhEdWNvckFsWnRyQ0dCU0R1TjIxbU54SUxDcWdaRTNiemR1WVd1MlRNZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnRHbGE0NkNPTmtkVk9hZTV0OXMwbC1nSFpBUVR0RzBob2J6QW5aUC1mUkNaYkNSQ1E0aUhMeWU3LWVKRnJSek4xanBWZTZpbGhCUHhXTUpaUG43am8teFFXNjVuYnViNHhEdWNvckFsWnRyQ0dCU0R1TjIxbU54SUxDcWdaRTNiemR1WVd1MlRNZw?oc=5)
+
+---
 
 ### ['I would do it again’: Montana rancher charged for removing traps that caught her dogs - The Missoulian](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTMwTWQwR3RVbS03RE5HOXF1X0RmWEIwRXRNY3lFZ0dGdTZKOTRIb3dZSWlKWGRWd3RsUjJLd0tZRjAtWTBvSk9ES3Q2LU56NkpKZ3pkLXQ4YWloTTBIZm1yb1NNSVRjY0FFSHVRc1d0YWFEVUJ3ZTFhaHNad0ZsM0tPNDlhVG1nSGxoNHE1N3NNSV9RZ1ZB?oc=5)
 
