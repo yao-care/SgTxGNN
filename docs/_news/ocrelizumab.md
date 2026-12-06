@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>16 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [Autoimmune Hepatitis Clinical Trials: What You Need to Know - Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
 
@@ -66,6 +66,16 @@ Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVXFnd
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [London Daily News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2FpVkYtMVl2RjE4Z25rQmJpWXVTbFZFOENvX0pvU2hZNXU0ek0wbWY4UnQybzd6am50cUlza0tyRGtoMENRS1VnMHhPeG9nc1BhdnNDQVFIWHdLTUlhNUdud0xFQmYzWU9oVVlpSkFnVTJJejl4dnR3QzgyV0oyT2gweHdEdEVUYTdIMjRIa2dpU01lZE1DUTFjUDgtNGo5YlE?oc=5)
+
+---
+
+### [Recurrent Fluctuating Encephalopathy With Focal Neurological Deficits and Coexisting Cerebrovascular Abnormalities: A Case Report](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdWZ0MnBQdVRqaHF5c2tuT2wxeUJfUGVwV21fcVAwbzRHc3JjRVdneUFfQlpCQ0dEUlp3dlYzWE1QRnRFdDVGaGd0eEFNX0ktVk55TTdxZEpFT1RTQ1VtODVQRzBSNkI0djJ4Q2t4YzZjTXZReWp2MU5rb0xNeERCajM4S0NWOWQ1YU02N3VNa1dNZWhWR181bjZjZFFqVU5VN05kUEx2X2ZoLTFpU3U0bVUwQjVMRTM5Mk1CMzBBZ0NEcWxIekV1QTZRSUNVWmJCb1VBRzJRb3JMaWRlbk5UdWRDWVM0MmNXcXY3b0E0MG9JeTRRRXUxUXZ2VQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cerebrovascular</span> <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdWZ0MnBQdVRqaHF5c2tuT2wxeUJfUGVwV21fcVAwbzRHc3JjRVdneUFfQlpCQ0dEUlp3dlYzWE1QRnRFdDVGaGd0eEFNX0ktVk55TTdxZEpFT1RTQ1VtODVQRzBSNkI0djJ4Q2t4YzZjTXZReWp2MU5rb0xNeERCajM4S0NWOWQ1YU02N3VNa1dNZWhWR181bjZjZFFqVU5VN05kUEx2X2ZoLTFpU3U0bVUwQjVMRTM5Mk1CMzBBZ0NEcWxIekV1QTZRSUNVWmJCb1VBRzJRb3JMaWRlbk5UdWRDWVM0MmNXcXY3b0E0MG9JeTRRRXUxUXZ2VQ?oc=5)
 
 ---
 

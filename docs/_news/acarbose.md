@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Acarbose?">
-<strong>Acarbose</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Acarbose</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Females show stronger type 2 diabetes comorbidity odds in Austrian claims data](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSV9JRVhfTGQ3bTJ2bFVQUzN2TUN0b2NGN1dBcVlzazhkZmxyUUV6MGNPOG9LZ25PSjM4dGpQV3lkbkcwRXdHaExPZUtXX05LdkhpU3lCLUZMNkRldWxwUnJ1U0NPREpocDl0cGlMMnVKY3c4cU52di02NWVmekhiMmRfMU0xa1ZkV2RQQThWMzBTLThTUmhFby1ZbjVLa011ZzI5WFRB?oc=5)
+
+2026-12-06 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSV9JRVhfTGQ3bTJ2bFVQUzN2TUN0b2NGN1dBcVlzazhkZmxyUUV6MGNPOG9LZ25PSjM4dGpQV3lkbkcwRXdHaExPZUtXX05LdkhpU3lCLUZMNkRldWxwUnJ1U0NPREpocDl0cGlMMnVKY3c4cU52di02NWVmekhiMmRfMU0xa1ZkV2RQQThWMzBTLThTUmhFby1ZbjVLa011ZzI5WFRB?oc=5)
+
+---
 
 ### [How Diabetes and Blood Lipids Influence the Alzheimer's Marker p-tau217 in Native American Populations](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2hUdk80ZnNhSG9rWHM5T3F0T3Qxb1dOZnkyRGQxeUFGZ3NCNXZFVFFyZWQzbUE1d0Z2b1VIYkloLWlleGhXVVphajRjWnhLQVFRYWJQbEt0cTdNN2o4OUtBRmx1SDNTcUYtWlFWQk5MV2QxeEpfemRHY2o3YXduRU52X3luanRQOElxdmE4V2NWZlBTVmlleW1CbU1jd1poVE1iV1JmeDlWLW9MZmEwOE9keklwN0JkNmt1aWNYZU9ER25tc2HSAcwBQVVfeXFMTmFDRG1tOWNoVHZPNGZzYUhva1hzOU9xdE90MW9XTmZ5MkRkMXlBRmdzQjV2RVRRcmVkM21BNXdGdm9VSGJJaC1pZXhoV1VaYWo0Y1p4S0FRUWFiUGxLdHE3TTdqODlLQUZsdUgzU3FGLVpRVkJOTFdkMXhKX3pkR2NqN2F3bkVOdl95bmp0UDhJcXZhOFdjVmZQU1ZpZXltQm1NY3daaFRNYldSZng5Vi1vTGZhMDhPZHpJcDdCZDZrdWljWGVPREdubXNh?oc=5)
 
@@ -50,6 +60,26 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Inkorr](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2hUdk80ZnNhSG9rWHM5T3F0T3Qxb1dOZnkyRGQxeUFGZ3NCNXZFVFFyZWQzbUE1d0Z2b1VIYkloLWlleGhXVVphajRjWnhLQVFRYWJQbEt0cTdNN2o4OUtBRmx1SDNTcUYtWlFWQk5MV2QxeEpfemRHY2o3YXduRU52X3luanRQOElxdmE4V2NWZlBTVmlleW1CbU1jd1poVE1iV1JmeDlWLW9MZmEwOE9keklwN0JkNmt1aWNYZU9ER25tc2HSAcwBQVVfeXFMTmFDRG1tOWNoVHZPNGZzYUhva1hzOU9xdE90MW9XTmZ5MkRkMXlBRmdzQjV2RVRRcmVkM21BNXdGdm9VSGJJaC1pZXhoV1VaYWo0Y1p4S0FRUWFiUGxLdHE3TTdqODlLQUZsdUgzU3FGLVpRVkJOTFdkMXhKX3pkR2NqN2F3bkVOdl95bmp0UDhJcXZhOFdjVmZQU1ZpZXltQm1NY3daaFRNYldSZng5Vi1vTGZhMDhPZHpJcDdCZDZrdWljWGVPREdubXNh?oc=5)
+
+---
+
+### [Chinese doctors raise concerns over late diabetes cases, kidney risks and surgical supply shortages - Vanuatu Daily Post](https://news.google.com/rss/articles/CBMiigJBVV95cUxOTTRjRXNtd2lzSlpRUUpQZ3pYcUcyNFZvRWwzUzRfNFU3LUlLWUlJT3NBdElDcDFGdTdkRV9oeUJqVDZ2X0ZCdHJpb1VUOU5ramZjMFBrUzNIUzZuaGVsQW9oekNsWTMyOEF6bmV1YkJMZEEycGlQemloRm9jODh5WG43ZUM0RkVhdEpLVEluOEFPSTVnSXRrSmVwTDRMZmVJbWQ0dFdxQjhWZjliUy1pVjBEZFZiTVpfVTRKemNyLUVDMkI3Z3lhcDF6aGw0YnBnOTBpTTRndzNKQkNlWjJHQ0FaWFBWOVBzU3lQamxZbkJ2T1JGYVh0TFdFTS16YUxfZmxiVDVoS2NMZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Vanuatu Daily Post](https://news.google.com/rss/articles/CBMiigJBVV95cUxOTTRjRXNtd2lzSlpRUUpQZ3pYcUcyNFZvRWwzUzRfNFU3LUlLWUlJT3NBdElDcDFGdTdkRV9oeUJqVDZ2X0ZCdHJpb1VUOU5ramZjMFBrUzNIUzZuaGVsQW9oekNsWTMyOEF6bmV1YkJMZEEycGlQemloRm9jODh5WG43ZUM0RkVhdEpLVEluOEFPSTVnSXRrSmVwTDRMZmVJbWQ0dFdxQjhWZjliUy1pVjBEZFZiTVpfVTRKemNyLUVDMkI3Z3lhcDF6aGw0YnBnOTBpTTRndzNKQkNlWjJHQ0FaWFBWOVBzU3lQamxZbkJ2T1JGYVh0TFdFTS16YUxfZmxiVDVoS2NMZw?oc=5)
+
+---
+
+### [How Does Type 2 Diabetes Affect Ischemic Stroke Incidence? - Neurology Advisor](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUhOY1E5d2RteGV4MWk2TDRJVXF3MnRSVU81Sy1GUUtaQjhxdHZibGxINldEdERlQnhXUU1MQWptaGRxR0EyMzZ2LXdsbnY4X05LRXJvRGd3bFJMc19xX0FYa2d1c0x0Zk93cEFzRGFybkg5a2FGWFVtQ2tUZEwwdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUhOY1E5d2RteGV4MWk2TDRJVXF3MnRSVU81Sy1GUUtaQjhxdHZibGxINldEdERlQnhXUU1MQWptaGRxR0EyMzZ2LXdsbnY4X05LRXJvRGd3bFJMc19xX0FYa2d1c0x0Zk93cEFzRGFybkg5a2FGWFVtQ2tUZEwwdw?oc=5)
 
 ---
 

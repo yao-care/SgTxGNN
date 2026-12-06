@@ -1,16 +1,139 @@
 ---
-layout: id_redirect
-permalink: /news/lactulose/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Lactulose News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Lactulose. 8 predicted indications."
+permalink: /news/lactulose/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/lactulose/">
-<meta http-equiv="refresh" content="0; url=/drugs/lactulose/">
-<script>location="/drugs/lactulose/"</script>
-<a href="/drugs/lactulose/">/drugs/lactulose/</a>
-</html>
+
+# Lactulose News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Lactulose?">
+<strong>Lactulose</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Lactulose with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (8)</strong>:<ul>
+<li>acute urate nephropathy</li>
+<li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 kidney stone</span></li>
+<li>obstructive jaundice</li>
+<li>bile duct disease</li>
+<li>biliary tract disease</li>
+<li>hyperphosphatemia (disease)</li>
+<li>exercise-induced malignant hyperthermia</li>
+<li>bile duct neoplasm</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (5)
+
+### [PSH introduces new kidney stone treatment - FBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1vTVFaWWJIWXdJUmREU0tyX1htX3JrcWppSWp6WHZEQ2xwZDlEOFp6ejZVZS12T3h2d1Q3MlRnaTlPbS12clk3OW5NMmZTS25FRC05NktnNVMzNVF2SHVfcENvZWlSdVV4V3BSeVZnMTZ6MllrZWd1ZFhTd0VRSTA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [FBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1vTVFaWWJIWXdJUmREU0tyX1htX3JrcWppSWp6WHZEQ2xwZDlEOFp6ejZVZS12T3h2d1Q3MlRnaTlPbS12clk3OW5NMmZTS25FRC05NktnNVMzNVF2SHVfcENvZWlSdVV4V3BSeVZnMTZ6MllrZWd1ZFhTd0VRSTA?oc=5)
+
+---
+
+### [From Sydney Sweeney’s bathwater to Star Trek star’s kidney stone - oddest celeb auction lots as darts legend sells TOE - The Sun](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcUk2NTlsWUhsc1pEVnpUMGllRUc3SDQ2b3Y5a3dyMlpKWElockJJX1BfYndCcDdkSkdqZDN4X0p2U2pWdlFwT1ZQMUEwNWpEN2N1b1dFRXFGWURIajRrdG5xeFVaLVZJdVVxZGJMVzhjT2pfb2pTdmtOTXJOYlV3c21adWgwNlJ5V3I3Nl9lUmN2dw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcUk2NTlsWUhsc1pEVnpUMGllRUc3SDQ2b3Y5a3dyMlpKWElockJJX1BfYndCcDdkSkdqZDN4X0p2U2pWdlFwT1ZQMUEwNWpEN2N1b1dFRXFGWURIajRrdG5xeFVaLVZJdVVxZGJMVzhjT2pfb2pTdmtOTXJOYlV3c21adWgwNlJ5V3I3Nl9lUmN2dw?oc=5)
+
+---
+
+### [Hyderabad Doctors Remove 272 Kidney Stones From Meghalaya Man’s Only Functioning Kidney - The Sentinel - of this Land, for its People](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc25venRrTmZhZkNXLVRoa2ppbklPUEtYTkF3QXdzMEVTbjBnSGEzOVZ3b1N5ZjJ1cjJfZS04dEdSc0JEN1htdlVXYmF3Zm9kc1BpaU9tODJzb1dXZTRUZzVrNklBVGVXMDZsMmRXTGxCN1c4aldPQy1Da0pJckhDZDlGNUs4ZmpydV9zVXJSY0RoVUE3NjkwZ1pvUkRCeFdnLVZmTUVTRF8xM2ZtaFp1d2poZXUtUl8wS1lUdHRtV2FUV1hIakh4TdIB1gFBVV95cUxOY2V4bEVwcGZ0aHBxdWN1UUd6VmZUVi03ZnVraVFrOEdXR0JFRktfTEh5VDY4dTB3ellVS3diTlR0b1JvWC1uTHRsZVpSbWNMWmRRUy1tekxnc3M4bDBkTThuY0JlTkJxekZDc0l2UmNfQ0xhLWdRWGp4aGYxX0dXWkRRZkF1cnUxSTdhODlqSjlBM3FzTVdfZ1FBN2NScmk4NHJSNEpreFkxaHQ1QkRBaU9Gdi1qQzRhdE5MWVY4bmI1dXNyXzE2SUMtekJpNU53ZWlVS0tR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">kidney stones</span>
+
+<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [The Sentinel - of this Land, for its People](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc25venRrTmZhZkNXLVRoa2ppbklPUEtYTkF3QXdzMEVTbjBnSGEzOVZ3b1N5ZjJ1cjJfZS04dEdSc0JEN1htdlVXYmF3Zm9kc1BpaU9tODJzb1dXZTRUZzVrNklBVGVXMDZsMmRXTGxCN1c4aldPQy1Da0pJckhDZDlGNUs4ZmpydV9zVXJSY0RoVUE3NjkwZ1pvUkRCeFdnLVZmTUVTRF8xM2ZtaFp1d2poZXUtUl8wS1lUdHRtV2FUV1hIakh4TdIB1gFBVV95cUxOY2V4bEVwcGZ0aHBxdWN1UUd6VmZUVi03ZnVraVFrOEdXR0JFRktfTEh5VDY4dTB3ellVS3diTlR0b1JvWC1uTHRsZVpSbWNMWmRRUy1tekxnc3M4bDBkTThuY0JlTkJxekZDc0l2UmNfQ0xhLWdRWGp4aGYxX0dXWkRRZkF1cnUxSTdhODlqSjlBM3FzTVdfZ1FBN2NScmk4NHJSNEpreFkxaHQ1QkRBaU9Gdi1qQzRhdE5MWVY4bmI1dXNyXzE2SUMtekJpNU53ZWlVS0tR?oc=5)
+
+---
+
+### [Even small hydration gains may help prevent kidney stones - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxNbGhDb1B0RldiWHM3ekhBbF9pSWRuWjBiYTQ1TnNma1dCM044aW8yU3ZDOE1zVmc1T2pzZTFBWXZoN0s5N0lOeU5PczhLd3dGUXlYaWVOcWRJOEJHTzFqQlpmanQ4U2laQXhONHRGU2hVVTdXQ1R4VjVjSWZvOVplSlY1bnF1UQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">kidney stones</span>
+
+<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxNbGhDb1B0RldiWHM3ekhBbF9pSWRuWjBiYTQ1TnNma1dCM044aW8yU3ZDOE1zVmc1T2pzZTFBWXZoN0s5N0lOeU5PczhLd3dGUXlYaWVOcWRJOEJHTzFqQlpmanQ4U2laQXhONHRGU2hVVTdXQ1R4VjVjSWZvOVplSlY1bnF1UQ?oc=5) · [UW Medicine | Newsroom](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTVGVHBRb25DLUx4MmRONkxlM2pvQlFnTE56SjZCUmF0aUhUa21jcXhPbW45U3A2bGJ1VWZyeWgyaWVFaXRxRHE4dWExaW9PX0FkSnlOcThWUUx1Mk1KMDluUXR3bkg5YjJkby0yVnB5TEdfeDYwUURoZXpQSTBXb0FwR1NXX1RBNjkzNFdBbzI1YTBBU3gwWEtWWQ?oc=5)
+
+---
+
+### [Among the bones of a Bronze Age man buried in southwestern Russia, archaeologists found a grape-sized stone. It was most likely a 5,300-year-old kidney stone - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMipwJBVV95cUxNVi1iaG9vLTc4emJBeVZLSlZld04tZ2luVWlHRTZMS3U3OEU2b01jZU1jNnNsLUNPSzQwZG9vMXllOXR3N0t5bXRyZ2h6d0cxXzR5bm41SFVoSVFLbmY5YjJ0TjVwYlVKWW9oQzI2am9ZTEdnMmptZzNGQWtEZjQxZW5SdUFYdjRMRGYtZzhFdUVFQ3FWWlpKdVhMaC1yN3ZaNV9TaWRxa2RxOFRkQllxUmQtOXM5YVo5cFlReXpjaGdZSTdILS13TVZkMEJvdkxXRmt6c3RoamxUSUptSTVUQXdJWE8zUllBX2xzTTctcllqb29qaGNtV2p5bmhJTnV2QzJ1TzczeWxLYTlMaFNwTmtweXpTS2VmZUZ3ZTB4RkpDUVhDNXZr?oc=5)
+
+2026-12-03 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMipwJBVV95cUxNVi1iaG9vLTc4emJBeVZLSlZld04tZ2luVWlHRTZMS3U3OEU2b01jZU1jNnNsLUNPSzQwZG9vMXllOXR3N0t5bXRyZ2h6d0cxXzR5bm41SFVoSVFLbmY5YjJ0TjVwYlVKWW9oQzI2am9ZTEdnMmptZzNGQWtEZjQxZW5SdUFYdjRMRGYtZzhFdUVFQ3FWWlpKdVhMaC1yN3ZaNV9TaWRxa2RxOFRkQllxUmQtOXM5YVo5cFlReXpjaGdZSTdILS13TVZkMEJvdkxXRmt6c3RoamxUSUptSTVUQXdJWE8zUllBX2xzTTctcllqb29qaGNtV2p5bmhJTnV2QzJ1TzczeWxLYTlMaFNwTmtweXpTS2VmZUZ3ZTB4RkpDUVhDNXZr?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

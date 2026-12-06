@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "glaucoma News"
+title: "intraocular pressure (glaucoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 5 articles, 4 related drugs."
+description: "Health news about intraocular pressure (glaucoma). 7 articles, 4 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
-# glaucoma News
+# intraocular pressure (glaucoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>5 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about intraocular pressure (glaucoma)?">
+<strong>intraocular pressure (glaucoma)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “glaucoma” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “intraocular pressure” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
 
 ### [The Glaucoma Market Is Projected to Grow to $10.62 Billion by 2030](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmphdU5QQjIxZHBPYmdfYjBORjRFNmJwQWFNZDVHTGpVRkhWQjBUaVRaWWZXM2x3Smx1aU9lU05BeEE3M2c2aW56eUc0U3BUN044WHluTUhoX2Nyb3hsMG82OFkza3N0bTBtWGVTUEVBZ1hOSjR2RmRPVE4yeTFJdlNEbkxTSW0waUZ6ODU1bnFFbkJUYU1qVzdFaXU1MktpamdR?oc=5)
 
@@ -71,6 +71,22 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHdTd2g4Rnd2M1ZUeDk2WFlUNmhrdThxNlhMQm53Y3o2bm41b3JqZGxJU2pYUjZ1Zzl4X0h1T29uS0ZzLWszTGZBLTNVMGlQWnZGSmtyNW5Fc09LeW5zNmlxd1dIamF3VDU2VHNRWE5NQmlIVmpJWlI2cFpETU9ON2FXV0QtdnJQWUJHNjlUcHo1X09pU1FJSXNsSnZ5eDZSQ3I4TlNMWXZxd3dFcnJyX24yMFJhSlVJZkVF?oc=5)
+
+---
+
+### [Glaucoma, Steroid Use Increase Pediatric Ocular Hypertension Risk - Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
+
+2026-12-01
+
+Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
+
+---
+
+### [Intraocular pressure spikes after intravitreal injections: a fifteen-year retrospective study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PVkZGem92Zk1rMW5BdUxXTjFRbU80REFmMFlmZThVNG9CZHBXd3hhVDJpeVRWNkhFVXY3TUJfcXZVbGdsdFplNWZ1cEdIaDk1N3oyem5qcHlMNzAtTUFj?oc=5)
+
+2026-11-30
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PVkZGem92Zk1rMW5BdUxXTjFRbU80REFmMFlmZThVNG9CZHBXd3hhVDJpeVRWNkhFVXY3TUJfcXZVbGdsdFplNWZ1cEdIaDk1N3oyem5qcHlMNzAtTUFj?oc=5)
 
 ---
 

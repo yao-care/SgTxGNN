@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Propafenone?">
-<strong>Propafenone</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
+<strong>Propafenone</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (18)
 
 ### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+---
+
+### [A Double-Edged Picture: Stroke and Cardiac Care in Caserta Hospitals - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPby1jY0taZ01pRGZFZEN6Z3dNTXJXbXpIRWV1Yzd2ZU9HNGpXMjA1WWJtaENzWGJYMGZ2bnpkcEo1UTRuLW94MS1uSGstRVlTTTJuT2dER3VCZVhsTlVaekR2YlNiWlkyQTFGSEJOTkpVWjFzc0Z4cmJHNDJ2YWE3LUpjdGtEOThCT0sxM0hVcTRoOVVIYlZUTUtIRGNzbjdmcU1wSlZJVmhiTXcy0gGyAUFVX3lxTE8yRUpRU3JLOHVIZWs4emFjdndxZ25oRzE2bGhuZFhCbENJSnZpY1JXUW05Qm00WEowTkttNzJ0TXdPRzc2aUZrQ1FrcExQT2t2Y2U3c2VyZEJMeHVfLXlweUJrV19XVFRRRHhkWk9DUTBvSVZlUlFFNzB0b2s2em5PUE9haEdGeGpJMERUcEJCZjZGMU1YM3I0Z2VWMTl0cWRmRHJpZjZQZHZPVWNCSUgzdUE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiac</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPby1jY0taZ01pRGZFZEN6Z3dNTXJXbXpIRWV1Yzd2ZU9HNGpXMjA1WWJtaENzWGJYMGZ2bnpkcEo1UTRuLW94MS1uSGstRVlTTTJuT2dER3VCZVhsTlVaekR2YlNiWlkyQTFGSEJOTkpVWjFzc0Z4cmJHNDJ2YWE3LUpjdGtEOThCT0sxM0hVcTRoOVVIYlZUTUtIRGNzbjdmcU1wSlZJVmhiTXcy0gGyAUFVX3lxTE8yRUpRU3JLOHVIZWs4emFjdndxZ25oRzE2bGhuZFhCbENJSnZpY1JXUW05Qm00WEowTkttNzJ0TXdPRzc2aUZrQ1FrcExQT2t2Y2U3c2VyZEJMeHVfLXlweUJrV19XVFRRRHhkWk9DUTBvSVZlUlFFNzB0b2s2em5PUE9haEdGeGpJMERUcEJCZjZGMU1YM3I0Z2VWMTl0cWRmRHJpZjZQZHZPVWNCSUgzdUE?oc=5)
 
 ---
 
@@ -157,6 +167,36 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1R
 <span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMitwFBVV95cUxObnRHcWNHRXRxTXVNc0R2bjd0a25paEJ1bVUzWDdSOVREb0d5X0pWVGVmWlpzOXZ2QzVrNXFkcm1QRnY0akUwLURzRzZ6M3VVSmxzWUxNaEJfU2poQlJBUjJGSUdDblVoRnBvOTU3QWgtZTRhZzFWMWo4YTBvSjBMdkUxYXd4WUxkeGk1YlBMTGE5QkV4RGcyYmpoekNoeGJWd1Y5TzNSRDkwOVVSY3c1VVBOcjViUWs?oc=5)
+
+---
+
+### [Can I get the new NHS AI heart scan? CaRi-Heart is for people already sent for a cardiac CT](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcW1EblQzRzZQVk13elg1WXVLSHpYa3BpMzBsUE0tSjkyTGNFNVhOSmZyMVZUTk1ka0pwbHNkcnJVUzVjdjRuSXhLSkZqQkNrY2NDMnF5NXhBZ3hhSEloTW5oV1VFLVpDNlNHZ3JKcXlhZXRWcXY1dlF1bDJtWTR6d2FZbm9MSjVSdm1hOEl1SHQ4ajFKcGxDWlM0aVJxQVd2X05QbUd6UXFFNkRqUkE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcW1EblQzRzZQVk13elg1WXVLSHpYa3BpMzBsUE0tSjkyTGNFNVhOSmZyMVZUTk1ka0pwbHNkcnJVUzVjdjRuSXhLSkZqQkNrY2NDMnF5NXhBZ3hhSEloTW5oV1VFLVpDNlNHZ3JKcXlhZXRWcXY1dlF1bDJtWTR6d2FZbm9MSjVSdm1hOEl1SHQ4ajFKcGxDWlM0aVJxQVd2X05QbUd6UXFFNkRqUkE?oc=5)
+
+---
+
+### [Mobile health app improves outcomes in Indian heart failure randomized trial](https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0VOSkZ3dGEwa2NmZzh4ZkYxempweTZYUGk4OEhGaS1pUHF2NWRsRzR6UzJTZlBRTVZiMm1VUUpzUjZnZENrLWFxSFJzb1g1STJkcDBIUXh0ek8zb2hkYXVpV0EtUVFOQTBRMWFMbF9Rbms2VTdVTkg0aHg0WFhPZEloZjN4ZEE5eTFNV2FXcWwtbTFVQVFsT2dSTmhoRU5EN1VF?oc=5)
+
+2026-12-02 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0VOSkZ3dGEwa2NmZzh4ZkYxempweTZYUGk4OEhGaS1pUHF2NWRsRzR6UzJTZlBRTVZiMm1VUUpzUjZnZENrLWFxSFJzb1g1STJkcDBIUXh0ek8zb2hkYXVpV0EtUVFOQTBRMWFMbF9Rbms2VTdVTkg0aHg0WFhPZEloZjN4ZEE5eTFNV2FXcWwtbTFVQVFsT2dSTmhoRU5EN1VF?oc=5)
+
+---
+
+### [Delivery Barriers Limit Cardiac mRNA Therapy Despite Early Local Clinical Feasibility](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdjRkUTZyMUUzREoyQ0I5cGdmQWctOGdhQWdOMi1KZ0c2MGY3dmxDdmM1cGN4TmIxYVFsZGY5VDNYRm1FZTlZVmlibUZlQ3pPMTB5M1RrcllNMk80bkgwQXQyOEJya1dvWm1PM0J0TUg4NmhMMXZmWnVKSmluaUNKNTY3TDNXeFk0WU1HVlZHOExBakJUeDJlRFdWX0pjaU1xVjlMWm5DVlRqRWlKS3N3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdjRkUTZyMUUzREoyQ0I5cGdmQWctOGdhQWdOMi1KZ0c2MGY3dmxDdmM1cGN4TmIxYVFsZGY5VDNYRm1FZTlZVmlibUZlQ3pPMTB5M1RrcllNMk80bkgwQXQyOEJya1dvWm1PM0J0TUg4NmhMMXZmWnVKSmluaUNKNTY3TDNXeFk0WU1HVlZHOExBakJUeDJlRFdWX0pjaU1xVjlMWm5DVlRqRWlKS3N3?oc=5)
 
 ---
 
