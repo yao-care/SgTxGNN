@@ -2,8 +2,8 @@
   "resourceType": "Bundle",
   "id": "all-predictions",
   "type": "collection",
-  "timestamp": "2026-11-15T13:02:55.262512",
-  "total": 993,
+  "timestamp": "2026-12-06T11:51:08.237841",
+  "total": 966,
   "link": [
     {
       "relation": "self",
@@ -1852,46 +1852,6 @@
       }
     },
     {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/bemiparin-sodium",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "bemiparin-sodium",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "bemiparin-sodium",
-              "display": "BEMIPARIN SODIUM"
-            }
-          ],
-          "text": "BEMIPARIN SODIUM"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "N/A"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/benserazide",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -2327,46 +2287,6 @@
           {
             "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
             "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/bosentan-monohydrate-129.083mg-eqv.-to-bosentan",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "bosentan-monohydrate-129.083mg-eqv.-to-bosentan",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "bosentan-monohydrate-129.083mg-eqv.-to-bosentan",
-              "display": "BOSENTAN MONOHYDRATE 129.083MG EQV. TO BOSENTAN"
-            }
-          ],
-          "text": "BOSENTAN MONOHYDRATE 129.083MG EQV. TO BOSENTAN"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L4"
           }
         ]
       }
@@ -3852,46 +3772,6 @@
       }
     },
     {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/chlordiazepoxide-hcl",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "chlordiazepoxide-hcl",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "chlordiazepoxide-hcl",
-              "display": "CHLORDIAZEPOXIDE HCL"
-            }
-          ],
-          "text": "CHLORDIAZEPOXIDE HCL"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/cholecalciferol",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -4607,46 +4487,6 @@
           {
             "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
             "valueCode": "N/A"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/codeine-phosphate",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "codeine-phosphate",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "codeine-phosphate",
-              "display": "CODEINE PHOSPHATE"
-            }
-          ],
-          "text": "CODEINE PHOSPHATE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
           }
         ]
       }
@@ -18492,46 +18332,6 @@
       }
     },
     {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/enoxaparin-sodium",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "enoxaparin-sodium",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "enoxaparin-sodium",
-              "display": "ENOXAPARIN SODIUM"
-            }
-          ],
-          "text": "ENOXAPARIN SODIUM"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/entacapone",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -20012,86 +19812,6 @@
       }
     },
     {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/fondaparinux-sodium",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "fondaparinux-sodium",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "fondaparinux-sodium",
-              "display": "FONDAPARINUX SODIUM"
-            }
-          ],
-          "text": "FONDAPARINUX SODIUM"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "N/A"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/formoterol-fumarate-dihydrate",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "formoterol-fumarate-dihydrate",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "formoterol-fumarate-dihydrate",
-              "display": "FORMOTEROL FUMARATE DIHYDRATE"
-            }
-          ],
-          "text": "FORMOTEROL FUMARATE DIHYDRATE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/fosaprepitant",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -20932,46 +20652,6 @@
       }
     },
     {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/hydralazine-hcl",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "hydralazine-hcl",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "hydralazine-hcl",
-              "display": "HYDRALAZINE HCL"
-            }
-          ],
-          "text": "HYDRALAZINE HCL"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "N/A"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/hydrochlorothiazide",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -21391,46 +21071,6 @@
             }
           ],
           "text": "IMATINIB"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/imipenem-monohydrate-530mg-corresponding-to-imipenem",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "imipenem-monohydrate-530mg-corresponding-to-imipenem",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "imipenem-monohydrate-530mg-corresponding-to-imipenem",
-              "display": "IMIPENEM MONOHYDRATE 530MG CORRESPONDING TO IMIPENEM"
-            }
-          ],
-          "text": "IMIPENEM MONOHYDRATE 530MG CORRESPONDING TO IMIPENEM"
         },
         "intendedJurisdiction": [
           {
@@ -22447,46 +22087,6 @@
           {
             "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
             "valueCode": "N/A"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/labetalol-hcl",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "labetalol-hcl",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "labetalol-hcl",
-              "display": "LABETALOL HCL"
-            }
-          ],
-          "text": "LABETALOL HCL"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
           }
         ]
       }
@@ -24132,126 +23732,6 @@
       }
     },
     {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/memantine-hydrochloride",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "memantine-hydrochloride",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "memantine-hydrochloride",
-              "display": "MEMANTINE HYDROCHLORIDE"
-            }
-          ],
-          "text": "MEMANTINE HYDROCHLORIDE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/meperidine-43.57mg-as-meperidine-hydrochloride",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "meperidine-43.57mg-as-meperidine-hydrochloride",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "meperidine-43.57mg-as-meperidine-hydrochloride",
-              "display": "MEPERIDINE 43.57MG AS MEPERIDINE HYDROCHLORIDE"
-            }
-          ],
-          "text": "MEPERIDINE 43.57MG AS MEPERIDINE HYDROCHLORIDE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/mepivacaine-hcl",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "mepivacaine-hcl",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "mepivacaine-hcl",
-              "display": "MEPIVACAINE HCL"
-            }
-          ],
-          "text": "MEPIVACAINE HCL"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/mesalazine",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -24271,46 +23751,6 @@
             }
           ],
           "text": "MESALAZINE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/metformin-hydrochloride",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "metformin-hydrochloride",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "metformin-hydrochloride",
-              "display": "METFORMIN HYDROCHLORIDE"
-            }
-          ],
-          "text": "METFORMIN HYDROCHLORIDE"
         },
         "intendedJurisdiction": [
           {
@@ -24407,46 +23847,6 @@
           {
             "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
             "valueCode": "N/A"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/methylprednisolone-sodium-succinate-633.60mg-equv-methylprednisolone",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "methylprednisolone-sodium-succinate-633.60mg-equv-methylprednisolone",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "methylprednisolone-sodium-succinate-633.60mg-equv-methylprednisolone",
-              "display": "METHYLPREDNISOLONE SODIUM SUCCINATE 633.60MG EQUV METHYLPREDNISOLONE"
-            }
-          ],
-          "text": "METHYLPREDNISOLONE SODIUM SUCCINATE 633.60MG EQUV METHYLPREDNISOLONE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
           }
         ]
       }
@@ -24972,46 +24372,6 @@
       }
     },
     {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/naloxone-hcl",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "naloxone-hcl",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "naloxone-hcl",
-              "display": "NALOXONE HCL"
-            }
-          ],
-          "text": "NALOXONE HCL"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "N/A"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/nandrolone-decanoate",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -25247,46 +24607,6 @@
           {
             "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
             "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/neomycin-sulfate",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "neomycin-sulfate",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "neomycin-sulfate",
-              "display": "NEOMYCIN SULFATE"
-            }
-          ],
-          "text": "NEOMYCIN SULFATE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "N/A"
           }
         ]
       }
@@ -26311,46 +25631,6 @@
             }
           ],
           "text": "ORLISTAT"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/orphenadrine-citrate",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "orphenadrine-citrate",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "orphenadrine-citrate",
-              "display": "ORPHENADRINE CITRATE"
-            }
-          ],
-          "text": "ORPHENADRINE CITRATE"
         },
         "intendedJurisdiction": [
           {
@@ -27572,46 +26852,6 @@
       }
     },
     {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/piperacillin-sodium-4.25310g-eq-to-piperacillin",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "piperacillin-sodium-4.25310g-eq-to-piperacillin",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "piperacillin-sodium-4.25310g-eq-to-piperacillin",
-              "display": "PIPERACILLIN SODIUM 4.25310G EQ TO PIPERACILLIN"
-            }
-          ],
-          "text": "PIPERACILLIN SODIUM 4.25310G EQ TO PIPERACILLIN"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/pirfenidone",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -28252,46 +27492,6 @@
       }
     },
     {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/prilocaine-hcl",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "prilocaine-hcl",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "prilocaine-hcl",
-              "display": "PRILOCAINE HCL"
-            }
-          ],
-          "text": "PRILOCAINE HCL"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/probenecid",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -28367,46 +27567,6 @@
           {
             "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
             "valueCode": "L4"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/proparacaine-hcl",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "proparacaine-hcl",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "proparacaine-hcl",
-              "display": "PROPARACAINE HCL"
-            }
-          ],
-          "text": "PROPARACAINE HCL"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "N/A"
           }
         ]
       }
@@ -28612,46 +27772,6 @@
       }
     },
     {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/raloxifene-hydrochloride",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "raloxifene-hydrochloride",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "raloxifene-hydrochloride",
-              "display": "RALOXIFENE HYDROCHLORIDE"
-            }
-          ],
-          "text": "RALOXIFENE HYDROCHLORIDE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/ramipril",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -28791,46 +27911,6 @@
             }
           ],
           "text": "RANOLAZINE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/rasagiline-mesylate-1.56mg-equivalent-rasagiline",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "rasagiline-mesylate-1.56mg-equivalent-rasagiline",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "rasagiline-mesylate-1.56mg-equivalent-rasagiline",
-              "display": "RASAGILINE MESYLATE 1.56MG EQUIVALENT RASAGILINE"
-            }
-          ],
-          "text": "RASAGILINE MESYLATE 1.56MG EQUIVALENT RASAGILINE"
         },
         "intendedJurisdiction": [
           {
@@ -31092,86 +30172,6 @@
       }
     },
     {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/tenofovir-disoproxil-fumarate",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "tenofovir-disoproxil-fumarate",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "tenofovir-disoproxil-fumarate",
-              "display": "TENOFOVIR DISOPROXIL FUMARATE"
-            }
-          ],
-          "text": "TENOFOVIR DISOPROXIL FUMARATE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L4"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/terbutaline-sulfate",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "terbutaline-sulfate",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "terbutaline-sulfate",
-              "display": "TERBUTALINE SULFATE"
-            }
-          ],
-          "text": "TERBUTALINE SULFATE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/teriflunomide",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -31247,46 +30247,6 @@
           {
             "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
             "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/testosterone-1%",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "testosterone-1%",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "testosterone-1%",
-              "display": "TESTOSTERONE 1%"
-            }
-          ],
-          "text": "TESTOSTERONE 1%"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "N/A"
           }
         ]
       }
@@ -31687,46 +30647,6 @@
           {
             "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
             "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/tirofiban-hydrochloride-monohydrate",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "tirofiban-hydrochloride-monohydrate",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "tirofiban-hydrochloride-monohydrate",
-              "display": "TIROFIBAN HYDROCHLORIDE MONOHYDRATE"
-            }
-          ],
-          "text": "TIROFIBAN HYDROCHLORIDE MONOHYDRATE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "N/A"
           }
         ]
       }
