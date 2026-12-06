@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Propafenone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Propafenone?">
-<strong>Propafenone</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
+<strong>Propafenone</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,33 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <li>Prinzmetal angina</li>
 <li>arrhythmogenic right ventricular cardiomyopathy</li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
-<li>trichotillomania</li>
+<li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+---
+
+### [Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
+
+2026-12-03 <span class="news-indication-tag">trichotillomania</span>
+
+<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
+
+Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
+
+---
 
 ### [Studies on Navajo Nation link uranium waste to kidney and heart disease, cleanup sees little progress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9TTk90RFZXcTR1eFJrTjU0RjU0aEJwcW1RUjRsWlp5RXkzUEYyd3ZlSkF4UWloX2l5NUwyNjFTSXhGNGZzaWhyZnZlQmIzallVNXM0V0s3c19teE9MaFRYNmo0akxCZWhnUjFRN1dNbHBKbFBiWXpUM1pfNkdJQXU2UWFWS2JudHhrY2FQZjlMUkk?oc=5)
 

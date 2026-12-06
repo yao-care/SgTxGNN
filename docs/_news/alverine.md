@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Alverine. 9 predicted indications."
 permalink: /news/alverine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Alverine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Alverine?">
-<strong>Alverine</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Alverine</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Alverine with the latest hea
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>dysthymic disorder</li>
 <li>neurotic disorder</li>
-<li>anxiety disorder</li>
+<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety disorder</span></li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>neurotic depression</li>
 <li class="indication-matched">melancholia<span class="indication-tag">📰 melancholia</span></li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Alverine with the latest hea
 <p><a href="{{ '/drugs/alverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Jung Hyung-don Leaves ‘Please Take Care of My Refrigerator’ Due to Anxiety Disorder... ‘It Was Originally Ahn Jung-hwan’s’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1EUFNIQzJNUWN3UWpZNmZPTEtTUGp3UDBURTZpek9Fa1lwQXdSYklGbGZXMlFfRThZVW1NNnBkVEdDSWhCd2lPbnFCaUZ2a3BHNGtRY2dnUFJHLXhtTDZsTQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">anxiety disorder</span>
+
+<span class="news-basis">Link: “anxiety disorder” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1EUFNIQzJNUWN3UWpZNmZPTEtTUGp3UDBURTZpek9Fa1lwQXdSYklGbGZXMlFfRThZVW1NNnBkVEdDSWhCd2lPbnFCaUZ2a3BHNGtRY2dnUFJHLXhtTDZsTQ?oc=5)
+
+---
 
 ### [Why cold weather makes joint pain, muscle aches and migraines feel worse - India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtUzlqS1RpZ3JlQlBoZnhVVnlJZEEzWnN3eUVjMGZRZE1fNTk4VnZfWVRtcU9TVnd4S2d4dkR5eDQwTXhEbHYzSlRIUzZlUUNvSzI2ekQtWkw4MmRMR2ZvV2xCV3UwOUVNVHV5cGZIWnlpSWZ6eThEdTdxMGVTeXR3WG8yTUxYUDNZaXRWYVZnWmlFbnlGSVRWWjc3NzNnSXRSQW9vXzJIRldJYnhZN05ieFpEbjNrZmVIRnphaHpDQVFNRXluUtIBzgFBVV95cUxQbGZXSl9FS0dHLXF6YTVScF9RTWEySDFMRUt5Rnd5RG02MXp6ZTFYTGNDNW1oT1Z2S0dFc0NTc3pKb3Zibl91ZGZ2V2xIQmZiR3NBRDdIWjVRNEk1TnRKSENhUmNlVFVqbktnUjNRSE93ZDFOV0phT1FWWjRrdk0wb1JQNUY5REZDSW1XTHI2ekZORDVBR2dkNWIxLTJPN3diNzR6dlpjdlgwY195UHBDRDVhWFBDME05dllXVHU5ZjVYeFdGeFM0RlRvb1lUQQ?oc=5)
 

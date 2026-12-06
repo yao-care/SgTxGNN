@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sunitinib. 5 predicted indications."
 permalink: /news/sunitinib/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Sunitinib News
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Sunitinib with the latest he
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-05 <span class="news-indication-tag">cancer</span>
+2026-12-06 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
@@ -51,7 +51,7 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+2026-12-06 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
@@ -61,7 +61,7 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethn
 
 ### [Lien Foundation, NCCS bring TCM into supportive cancer care](https://www.straitstimes.com/singapore/health/lien-foundation-nccs-bring-tcm-into-supportive-cancer-care)
 
-2026-12-05 <span class="news-indication-tag">cancer</span>
+2026-12-06 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
@@ -189,6 +189,16 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaW
 
 ---
 
+### [AbbVie’s plan for expanded cancer drug use hits snag - Crain's Chicago Business](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUDZQVF9xQmM4aFlabzhsWnh1NFpESE9QNlBjdGpDQ3o1aDhibF9sVUJYLWpjbnhaYXBQZkFlYW9XWnZrbkY5OVRhVklCMzM5clZzbnJnalcxVUNZS3VCemNYQ0pVSkZ5TUVnWE9qbGZOaDF3dmlHNU1ncHpqbjl0VkswbHU3TnhBcXVrQS1FR2tEYTJkSnln?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Crain's Chicago Business](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUDZQVF9xQmM4aFlabzhsWnh1NFpESE9QNlBjdGpDQ3o1aDhibF9sVUJYLWpjbnhaYXBQZkFlYW9XWnZrbkY5OVRhVklCMzM5clZzbnJnalcxVUNZS3VCemNYQ0pVSkZ5TUVnWE9qbGZOaDF3dmlHNU1ncHpqbjl0VkswbHU3TnhBcXVrQS1FR2tEYTJkSnln?oc=5)
+
+---
+
 ### [How Asia Pacific innovation is reshaping global oncology ASCO Breakthrough Program Committee Chair on bridging the gap between laboratory discovery, clinical trial design, and patient care - The Cancer Letter](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxRFIzc2xrTWEzNnlWQzVzVXRyaFlFUDQ5OHEwcjNPQjhMTFZtQnZxY0dTT3JkMElvOEY4TWJsRHd5eTJUVndIQ3JwUlhfRGR1QmVoQ2RRaTBKY1VhZTI2ZDFyaG4?oc=5)
 
 2026-12-04 <span class="news-indication-tag">cancer</span>
@@ -266,6 +276,16 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWFdfR
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zSXA1QjZfZThBMzh5eE5JRFlidWNIVVMzRlRJRTh2WHpYazljT0lfXzc5Vi05elZFMm9NUDlrQnZDdlRHRUVPZHZZLVZyWEFGdV80?oc=5)
+
+---
+
+### [Zaloblideg Earns FDA Fast Track Designation in R/R nTFHL-AI Lymphoma - Targeted Oncology](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2I4RGlaYlpnYUw2Tkx0cHFINWxLLU05bVJuUTJTSExNd19QTm1wczRRRlBPVklYaXBqVWxYZ3k3UnVmNlVYazVRSnlHZzZXR0lGQ1BucGFkLVVsNGYyTjdYcW8tRmtXODFOX2ZaS0NtODAwd1lwWkowV2NzYUlla3JkVGJLRlluRWlfUlZNUUpiQ3ZxWDBEYw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2I4RGlaYlpnYUw2Tkx0cHFINWxLLU05bVJuUTJTSExNd19QTm1wczRRRlBPVklYaXBqVWxYZ3k3UnVmNlVYazVRSnlHZzZXR0lGQ1BucGFkLVVsNGYyTjdYcW8tRmtXODFOX2ZaS0NtODAwd1lwWkowV2NzYUlla3JkVGJLRlluRWlfUlZNUUpiQ3ZxWDBEYw?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [Palm Beach Daily News](https://news.google.com/rss/articles/CBMijgJBVV9
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [TIKR.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNYmE5M3JBdXpVeDNocHJuNzJNRk1sOWUtMFJPRGhLdDJGV1MzczJOaTMzQ1MwTVU5eDZSNnF2c29tMVhjNng3NlRMXzUxaGxkei1sNGRKa0NEc0g1bGhUUElGRHYxVXBycWxQbWJXYXlGOERFLTJTaF95MUFDSGtFeHdQdFZxekVSWHJTWWNtZVhsbkc4SXNYZ2FPVmNhT1pscTh5eWY2VGFvelNFNE9OWXNFN3E4NVN4d1VXQTZR?oc=5)
-
----
-
-### [MASCC Clinical Practice Statement Guides Nutrition Symptom Management in Advanced Cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2xabldQMVlwTVpWR2pIQ3g4d2gtNXlJQ01TdkpjWDR4NjcydTMxSVVjVzVhQTdBMk9DOS1zSEFHaGxKR2ZMMlNtZS0xbGk3X3dnbk54MHlRaEs0a0dCTFNNVVU3MzhUTU52MVpWdFJDUmNZNlFoYkxYZXAxeE5WaTVpSDRKV3JNSERWazNnaUY0OFNmVkhJcXBwdlpVUnNnYmVCVnBuaHBZMldwcXhob09KWQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2xabldQMVlwTVpWR2pIQ3g4d2gtNXlJQ01TdkpjWDR4NjcydTMxSVVjVzVhQTdBMk9DOS1zSEFHaGxKR2ZMMlNtZS0xbGk3X3dnbk54MHlRaEs0a0dCTFNNVVU3MzhUTU52MVpWdFJDUmNZNlFoYkxYZXAxeE5WaTVpSDRKV3JNSERWazNnaUY0OFNmVkhJcXBwdlpVUnNnYmVCVnBuaHBZMldwcXhob09KWQ?oc=5)
-
----
-
-### [Pivots Away From Frontline Chemotherapy Headline Key ASH Lymphoma Abstracts](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUkNXa0FGY2ZoTDN0dTd5N0oyRU05Vm5sVXQ1TVowTFliYU1MSVBMZnVOOHV3dnoxa2I3SmFGMjJDM1hsbEMzSjljTnhkTmdzUkp6Y2VLVUZGeDExWE1kNU5abk94aENGWWxDSjBOaDBXa3ZHUE9wdFJNQktpSGlGaTBucTU4QXBFeGppbzk1QUNRenF4U0IyMzJTQlNackFzSnd3QnQtRQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chemotherapy</span>
-
-<span class="news-basis">Link: “chemotherapy” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUkNXa0FGY2ZoTDN0dTd5N0oyRU05Vm5sVXQ1TVowTFliYU1MSVBMZnVOOHV3dnoxa2I3SmFGMjJDM1hsbEMzSjljTnhkTmdzUkp6Y2VLVUZGeDExWE1kNU5abk94aENGWWxDSjBOaDBXa3ZHUE9wdFJNQktpSGlGaTBucTU4QXBFeGppbzk1QUNRenF4U0IyMzJTQlNackFzSnd3QnQtRQ?oc=5)
 
 ---
 

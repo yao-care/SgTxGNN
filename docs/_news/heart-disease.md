@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "heart failure (heart disease) News"
+title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (heart disease). 12 articles, 1 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 13 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
-# heart failure (heart disease) News
+# cardiovascular disease (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
-<strong>heart failure (heart disease)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “heart failure” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cardiovascular disease” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+---
 
 ### [Studies on Navajo Nation link uranium waste to kidney and heart disease, cleanup sees little progress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9TTk90RFZXcTR1eFJrTjU0RjU0aEJwcW1RUjRsWlp5RXkzUEYyd3ZlSkF4UWloX2l5NUwyNjFTSXhGNGZzaWhyZnZlQmIzallVNXM0V0s3c19teE9MaFRYNmo0akxCZWhnUjFRN1dNbHBKbFBiWXpUM1pfNkdJQXU2UWFWS2JudHhrY2FQZjlMUkk?oc=5)
 

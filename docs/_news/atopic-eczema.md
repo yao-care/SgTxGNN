@@ -1,0 +1,83 @@
+---
+layout: default
+title: "atopic dermatitis (atopic eczema) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about atopic dermatitis (atopic eczema). 4 articles, 9 related drugs."
+permalink: /news/atopic-eczema/
+last_modified_at: 2026-12-06
+---
+
+# atopic dermatitis (atopic eczema) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about atopic dermatitis (atopic eczema)?">
+<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>4 news articles</strong> and 9 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “atopic dermatitis” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/budesonide/' | relative_url }}">Budesonide</a></li>
+<li><a href="{{ '/drugs/montelukast/' | relative_url }}">Montelukast</a></li>
+<li><a href="{{ '/drugs/omalizumab/' | relative_url }}">Omalizumab</a></li>
+<li><a href="{{ '/drugs/prilocaine/' | relative_url }}">Prilocaine</a></li>
+<li><a href="{{ '/drugs/salmeterol/' | relative_url }}">Salmeterol</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/pimecrolimus/' | relative_url }}">Pimecrolimus</a></li>
+<li><a href="{{ '/drugs/tacrolimus/' | relative_url }}">Tacrolimus</a></li>
+</ul>
+</div>
+
+## Related News (4)
+
+### [Rethinking Atopic Dermatitis Through the Lens of Type 2 Inflammation - Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTJHSUFIV3VTelRmeDJLMTFuZDRMOGlkQjlBcjJGMGVuREE4clM0dTVYYU1SUjh4Z0Y4ZmtFMEJVT1hsc211NHd4WjlIQmYwQ3d2MkFrVm1rWGZTQmYwbEdpN2QtclRhLXhFMllpdEdtNDhTTERSVFV1b0I3YVlacWFkNnRDb0g3UnoydTFrSF9KNjhaa094b1J1R3JBUXI3b2JPWFpqN3RjUQ?oc=5)
+
+2026-12-05
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTJHSUFIV3VTelRmeDJLMTFuZDRMOGlkQjlBcjJGMGVuREE4clM0dTVYYU1SUjh4Z0Y4ZmtFMEJVT1hsc211NHd4WjlIQmYwQ3d2MkFrVm1rWGZTQmYwbEdpN2QtclRhLXhFMllpdEdtNDhTTERSVFV1b0I3YVlacWFkNnRDb0g3UnoydTFrSF9KNjhaa094b1J1R3JBUXI3b2JPWFpqN3RjUQ?oc=5)
+
+---
+
+### [Which Patients With Atopic Dermatitis Could Benefit From JNJ-7528? - Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
+
+2026-12-04
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
+
+---
+
+### [Dupilumab Effective and Safe for Pediatric Atopic Dermatitis: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQlA1d0M1S0c4YkdzQ2F4WUpEUnBiVjV6bWdNVEpMWWdGaFhBQnc3UUs3cERDSW9ZODFRNmNZTkkyU1RRVU8xUDUzZEUzXzVHT0c1cUZRN0k1b2x4QUZIR3daUk5HcnNMeUpSN3BUU2RjYmxVc2ZvOUs2U0VSVGpNTGlUZEZGTnl4QkpFU1hlWjgyTDRsMW51WTJJOUFPcHRmTERUck5uOWFCbnNRN2NndHFwbVM3TkZmZjBhLWQ4YTM2aUZhWUstWmVfOUvSAcwBQVVfeXFMUEJQNXdDNUtHOGJHc0NheFlKRFJwYlY1em1nTVRKTFlnRmhYQUJ3N1FLN3BEQ0lvWTgxUTZjWU5JMlNUUVVPMVA1M2RFM181R09HNXFGUTdJNW9seEFGSEd3WlJOR3JzTHlKUjdwVFNkY2JsVXNmbzlLNlNFUlRqTUxpVGRGRk55eEJKRVNYZVo4Mkw0bDFudVkySTlBT3B0ZkxEVHJObjlhQm5zUTdjZ3RxcG1TN05GZmYwYS1kOGEzNmlGYVlLLVplXzlL?oc=5)
+
+2026-12-04
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQlA1d0M1S0c4YkdzQ2F4WUpEUnBiVjV6bWdNVEpMWWdGaFhBQnc3UUs3cERDSW9ZODFRNmNZTkkyU1RRVU8xUDUzZEUzXzVHT0c1cUZRN0k1b2x4QUZIR3daUk5HcnNMeUpSN3BUU2RjYmxVc2ZvOUs2U0VSVGpNTGlUZEZGTnl4QkpFU1hlWjgyTDRsMW51WTJJOUFPcHRmTERUck5uOWFCbnNRN2NndHFwbVM3TkZmZjBhLWQ4YTM2aUZhWUstWmVfOUvSAcwBQVVfeXFMUEJQNXdDNUtHOGJHc0NheFlKRFJwYlY1em1nTVRKTFlnRmhYQUJ3N1FLN3BEQ0lvWTgxUTZjWU5JMlNUUVVPMVA1M2RFM181R09HNXFGUTdJNW9seEFGSEd3WlJOR3JzTHlKUjdwVFNkY2JsVXNmbzlLNlNFUlRqTUxpVGRGRk55eEJKRVNYZVo4Mkw0bDFudVkySTlBT3B0ZkxEVHJObjlhQm5zUTdjZ3RxcG1TN05GZmYwYS1kOGEzNmlGYVlLLVplXzlL?oc=5)
+
+---
+
+### [Long-term responses to abrocitinib in atopic dermatitis may be shaped by baseline disease severity - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
+
+2026-12-01
+
+Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

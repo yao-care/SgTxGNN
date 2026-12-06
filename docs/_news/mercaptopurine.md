@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Mercaptopurine News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <li>pulmonary blastoma</li>
 <li>Hodgkins lymphoma</li>
 <li>primary pulmonary lymphoma</li>
-<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 SCLC</span></li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 small cell lung cancer</span></li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 </ul></li>
 </ul>
@@ -44,7 +44,7 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-05 <span class="news-indication-tag">cancer</span>
+2026-12-06 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
@@ -54,7 +54,7 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+2026-12-06 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
@@ -64,7 +64,7 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethn
 
 ### [Lien Foundation, NCCS bring TCM into supportive cancer care](https://www.straitstimes.com/singapore/health/lien-foundation-nccs-bring-tcm-into-supportive-cancer-care)
 
-2026-12-05 <span class="news-indication-tag">cancer</span>
+2026-12-06 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
@@ -192,6 +192,16 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaW
 
 ---
 
+### [AbbVie’s plan for expanded cancer drug use hits snag - Crain's Chicago Business](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUDZQVF9xQmM4aFlabzhsWnh1NFpESE9QNlBjdGpDQ3o1aDhibF9sVUJYLWpjbnhaYXBQZkFlYW9XWnZrbkY5OVRhVklCMzM5clZzbnJnalcxVUNZS3VCemNYQ0pVSkZ5TUVnWE9qbGZOaDF3dmlHNU1ncHpqbjl0VkswbHU3TnhBcXVrQS1FR2tEYTJkSnln?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [Crain's Chicago Business](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUDZQVF9xQmM4aFlabzhsWnh1NFpESE9QNlBjdGpDQ3o1aDhibF9sVUJYLWpjbnhaYXBQZkFlYW9XWnZrbkY5OVRhVklCMzM5clZzbnJnalcxVUNZS3VCemNYQ0pVSkZ5TUVnWE9qbGZOaDF3dmlHNU1ncHpqbjl0VkswbHU3TnhBcXVrQS1FR2tEYTJkSnln?oc=5)
+
+---
+
 ### [How Asia Pacific innovation is reshaping global oncology ASCO Breakthrough Program Committee Chair on bridging the gap between laboratory discovery, clinical trial design, and patient care - The Cancer Letter](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxRFIzc2xrTWEzNnlWQzVzVXRyaFlFUDQ5OHEwcjNPQjhMTFZtQnZxY0dTT3JkMElvOEY4TWJsRHd5eTJUVndIQ3JwUlhfRGR1QmVoQ2RRaTBKY1VhZTI2ZDFyaG4?oc=5)
 
 2026-12-04 <span class="news-indication-tag">cancer</span>
@@ -279,6 +289,16 @@ Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/art
 <span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
+
+---
+
+### [Zaloblideg Earns FDA Fast Track Designation in R/R nTFHL-AI Lymphoma - Targeted Oncology](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2I4RGlaYlpnYUw2Tkx0cHFINWxLLU05bVJuUTJTSExNd19QTm1wczRRRlBPVklYaXBqVWxYZ3k3UnVmNlVYazVRSnlHZzZXR0lGQ1BucGFkLVVsNGYyTjdYcW8tRmtXODFOX2ZaS0NtODAwd1lwWkowV2NzYUlla3JkVGJLRlluRWlfUlZNUUpiQ3ZxWDBEYw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2I4RGlaYlpnYUw2Tkx0cHFINWxLLU05bVJuUTJTSExNd19QTm1wczRRRlBPVklYaXBqVWxYZ3k3UnVmNlVYazVRSnlHZzZXR0lGQ1BucGFkLVVsNGYyTjdYcW8tRmtXODFOX2ZaS0NtODAwd1lwWkowV2NzYUlla3JkVGJLRlluRWlfUlZNUUpiQ3ZxWDBEYw?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQb
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [Palm Beach Daily News](https://news.google.com/rss/articles/CBMijgJBVV95cUxOU1pacWptdmFHSkJMWDktSndnSG5kWEl5ZjBZdzZ2a2JpU0gzUkxGSFYtYm1SS3RNeHJGQ2s3ak5FOTg1YUxLeWhxeHRJVExfbUdhRnp5c1hDazJ5azF4bV9aOWVHNG9wV3BPeF9yVURGZG5nazVoQlRJbm5kbTJ2ZjduTU4tR1pjZWFXa1J5WmwwTnQ2YmRCS3VKZWVqbUVYSFRqSDkwb3ZNRFphM00tNkIya05XOHNmMDAwMVU0cF9HSkNiMk5TLTVjdHdyQmtqRVBkbGxaMzlwSG9vbGhrb08welJFLTlZSlI3OEUxb2Faa3ZQdkptWk5tcmJGN1RIcVNyeldrbTEwcE5qOHc?oc=5)
-
----
-
-### [Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?](https://news.google.com/rss/articles/CBMivgFBVV95cUxNYmE5M3JBdXpVeDNocHJuNzJNRk1sOWUtMFJPRGhLdDJGV1MzczJOaTMzQ1MwTVU5eDZSNnF2c29tMVhjNng3NlRMXzUxaGxkei1sNGRKa0NEc0g1bGhUUElGRHYxVXBycWxQbWJXYXlGOERFLTJTaF95MUFDSGtFeHdQdFZxekVSWHJTWWNtZVhsbkc4SXNYZ2FPVmNhT1pscTh5eWY2VGFvelNFNE9OWXNFN3E4NVN4d1VXQTZR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [TIKR.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNYmE5M3JBdXpVeDNocHJuNzJNRk1sOWUtMFJPRGhLdDJGV1MzczJOaTMzQ1MwTVU5eDZSNnF2c29tMVhjNng3NlRMXzUxaGxkei1sNGRKa0NEc0g1bGhUUElGRHYxVXBycWxQbWJXYXlGOERFLTJTaF95MUFDSGtFeHdQdFZxekVSWHJTWWNtZVhsbkc4SXNYZ2FPVmNhT1pscTh5eWY2VGFvelNFNE9OWXNFN3E4NVN4d1VXQTZR?oc=5)
-
----
-
-### [Martin Reck: Whether Chemoimmunotherapy Works Better in Asian Patients With Extensive-Stage SCLC](https://news.google.com/rss/articles/CBMibEFVX3lxTE9yU1hVV1prMDlpZTNFMnpGZ0d0S0pqSUhMcWo0N0tRZmhRem5mTUx3dGViN3JTbXptTnpXVDFwTTRVVFlVUFRCcllvUHZaR2xmUmhOaThEMVV5V0hTa24xWTRpNUtGb1FQbGNmaQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">SCLC</span>
-
-<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE9yU1hVV1prMDlpZTNFMnpGZ0d0S0pqSUhMcWo0N0tRZmhRem5mTUx3dGViN3JTbXptTnpXVDFwTTRVVFlVUFRCcllvUHZaR2xmUmhOaThEMVV5V0hTa24xWTRpNUtGb1FQbGNmaQ?oc=5)
 
 ---
 

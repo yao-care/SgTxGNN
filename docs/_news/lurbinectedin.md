@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lurbinectedin. 10 predicted indications."
 permalink: /news/lurbinectedin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Lurbinectedin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Lurbinectedin?">
-<strong>Lurbinectedin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Lurbinectedin</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Lurbinectedin with the lates
 <li>multiple endocrine neoplasia</li>
 <li>HIV infectious disease</li>
 <li>rheumatoid arthritis</li>
-<li>amyotrophic lateral sclerosis</li>
+<li class="indication-matched">amyotrophic lateral sclerosis<span class="indication-tag">📰 amyotrophic lateral sclerosis</span></li>
 <li>cytomegalovirus infection</li>
 <li>simian immunodeficiency virus infection</li>
 <li>feline acquired immunodeficiency syndrome</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lurbinectedin with the lates
 <p><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [A novel small molecule drug did not appear to delay progression of amyotrophic lateral sclerosis - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlFyT01XenVDcXNSQXVyck9OQkJGTDZLbFktUXgyQjJYMllWZlRHMEZ1NThtOHc4M3h5ajcxc2xoZWJ4VDNyVVdFdUhpZThMN21UU1o4Rk9oWE4wMTRGSzRBeE1yWUQzZUJOMGJONndYRkh0TGpnU1QybUZaM1dLdE03UGFURE9xd1hxNWhnQWNxWmpldGZSbFZzczhXZ2RtVDZsV3YxVjFIZFoyMTRlZ1JuZ0luYTRVV3lYRFZpZE0wVGpxdVdxYw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">amyotrophic lateral sclerosis</span>
+
+<span class="news-basis">Link: “amyotrophic lateral sclerosis” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlFyT01XenVDcXNSQXVyck9OQkJGTDZLbFktUXgyQjJYMllWZlRHMEZ1NThtOHc4M3h5ajcxc2xoZWJ4VDNyVVdFdUhpZThMN21UU1o4Rk9oWE4wMTRGSzRBeE1yWUQzZUJOMGJONndYRkh0TGpnU1QybUZaM1dLdE03UGFURE9xd1hxNWhnQWNxWmpldGZSbFZzczhXZ2RtVDZsV3YxVjFIZFoyMTRlZ1JuZ0luYTRVV3lYRFZpZE0wVGpxdVdxYw?oc=5)
+
+---
 
 ### [Patient-Reported Outcomes Support Lurbinectedin/Atezolizumab in ES-SCLC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
 

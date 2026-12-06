@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamivudine. 5 predicted indications."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Lamivudine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Lamivudine?">
-<strong>Lamivudine</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Lamivudine</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Lamivudine with the latest h
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Autoimmune Hepatitis Clinical Trials: What You Need to Know - Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
+
+---
 
 ### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
 

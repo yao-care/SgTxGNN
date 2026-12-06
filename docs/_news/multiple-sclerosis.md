@@ -3,9 +3,9 @@ layout: default
 title: "autoimmune (multiple sclerosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about autoimmune (multiple sclerosis). 6 articles, 4 related drugs."
+description: "Health news about autoimmune (multiple sclerosis). 16 articles, 4 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # autoimmune (multiple sclerosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about autoimmune (multiple sclerosis)?">
-<strong>autoimmune (multiple sclerosis)</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
+<strong>autoimmune (multiple sclerosis)</strong> currently has <strong>16 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,93 @@ This page brings together the latest health news about “autoimmune” and list
 </ul>
 </div>
 
-## Related News (6)
+## Related News (16)
+
+### [Autoimmune Hepatitis Clinical Trials: What You Need to Know - Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
+
+2026-12-05
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
+
+---
+
+### ["I work with very sweaty men" - Female WWE Star Reveals Why She Turned Down Treatment Gor Her Autoimmune Condition](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVXFndUNpUGhIRDFuWGZvU24yN3JVbGVkczEyUlVQTVIwaE1xRW1VbW1EenVrUk44cmhmRy1rV1FuSEY4M3Bob09qV25yem5FbVRYb3NyRXVaUm9vOVlrYUNNdnQzZkVhLW5NY3lIUENpTHljNmw5dzk0U0thN0ZFTV9NSmYzaFRMbW1oc3NRZ1N0QUNCTC1pcFFqN0liXzVJZVByeFE1SDJKM21kaVhUdWl2Y2k3cEVrMklfWjF1T3FydlNRTnVEVDBmUm0zUW5EV3RB?oc=5)
+
+2026-12-05
+
+Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVXFndUNpUGhIRDFuWGZvU24yN3JVbGVkczEyUlVQTVIwaE1xRW1VbW1EenVrUk44cmhmRy1rV1FuSEY4M3Bob09qV25yem5FbVRYb3NyRXVaUm9vOVlrYUNNdnQzZkVhLW5NY3lIUENpTHljNmw5dzk0U0thN0ZFTV9NSmYzaFRMbW1oc3NRZ1N0QUNCTC1pcFFqN0liXzVJZVByeFE1SDJKM21kaVhUdWl2Y2k3cEVrMklfWjF1T3FydlNRTnVEVDBmUm0zUW5EV3RB?oc=5)
+
+---
+
+### [US programme declines to advance 14 petitions on autoimmune conditions - London Daily News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2FpVkYtMVl2RjE4Z25rQmJpWXVTbFZFOENvX0pvU2hZNXU0ek0wbWY4UnQybzd6am50cUlza0tyRGtoMENRS1VnMHhPeG9nc1BhdnNDQVFIWHdLTUlhNUdud0xFQmYzWU9oVVlpSkFnVTJJejl4dnR3QzgyV0oyT2gweHdEdEVUYTdIMjRIa2dpU01lZE1DUTFjUDgtNGo5YlE?oc=5)
+
+2026-12-05
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2FpVkYtMVl2RjE4Z25rQmJpWXVTbFZFOENvX0pvU2hZNXU0ek0wbWY4UnQybzd6am50cUlza0tyRGtoMENRS1VnMHhPeG9nc1BhdnNDQVFIWHdLTUlhNUdud0xFQmYzWU9oVVlpSkFnVTJJejl4dnR3QzgyV0oyT2gweHdEdEVUYTdIMjRIa2dpU01lZE1DUTFjUDgtNGo5YlE?oc=5)
+
+---
+
+### [Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus - Fierce Pharma](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5)
+
+2026-12-04
+
+Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5)
+
+---
+
+### [Changes in blood stem cells may raise risk of autoimmune hemolytic anemia - Cold Agglutinin Disease News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVNmOUVwUVlIQndPbTN6YWFwV2lZMVJNb1J2ak9vRE1YTnE0eWppM2VUU0xKcGxnQk9jY3Y4dmpMel94aGFUWGtZV1FVTVhMeTRnYWRDOW5kLURMbWRPeF9UOGZkUjYzN3UtaUh5UnVxd0M0S2VvZW5WQjdfNV9PT2xXQ1ZKbWRqeU5ZbUpxeGlXRk0xOWFJ?oc=5)
+
+2026-12-04
+
+Source: [Cold Agglutinin Disease News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVNmOUVwUVlIQndPbTN6YWFwV2lZMVJNb1J2ak9vRE1YTnE0eWppM2VUU0xKcGxnQk9jY3Y4dmpMel94aGFUWGtZV1FVTVhMeTRnYWRDOW5kLURMbWRPeF9UOGZkUjYzN3UtaUh5UnVxd0M0S2VvZW5WQjdfNV9PT2xXQ1ZKbWRqeU5ZbUpxeGlXRk0xOWFJ?oc=5)
+
+---
 
 ### [Off-label drug equally effective in MS with 6-month or 1-year dosing - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
 
 2026-12-04
 
 Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
+
+---
+
+### [Case Report Documents Autoimmune HIT With Hemorrhage and Thrombosis After Neurosurgery](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1Nra3VjbGZaZ0FYZWk4VzhlOVBUdldYeGNvUy1mcEp6Q3J5cy1GV0wtN3Z6MW0xZkFoVTVhWWxEN2FWOXZnWWNCSjVGN3dvY0NFdmlLNjl3Wl83NV9mSUFtRjQ3TjNYMG5FNHhkN1d0dmt4ZXdRaXE2SnVFN0RwS3ppSGNmbXd6LVlxdEFoMUVZbDE4eENheUU0QVd0eE54MVdxQUwzTG40bzFPSU9rYQ?oc=5)
+
+2026-12-04
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1Nra3VjbGZaZ0FYZWk4VzhlOVBUdldYeGNvUy1mcEp6Q3J5cy1GV0wtN3Z6MW0xZkFoVTVhWWxEN2FWOXZnWWNCSjVGN3dvY0NFdmlLNjl3Wl83NV9mSUFtRjQ3TjNYMG5FNHhkN1d0dmt4ZXdRaXE2SnVFN0RwS3ppSGNmbXd6LVlxdEFoMUVZbDE4eENheUU0QVd0eE54MVdxQUwzTG40bzFPSU9rYQ?oc=5)
+
+---
+
+### [‘The doctor basically told me I was lying’: 10 women with autoimmune conditions on being misdiagnosed - The Guardian](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOUdJUzB5ejkyeVBPME0zTFpuNGpBMjBQX2VMWGp2Y1dqVGFIczVVLVQ1ZXJfejJyd2djNENpbjczN2NJVFE3MDFoWnROZ1g5S1dfems3bjdzZE5iWVZPcW5TaldPT250WlRhazRyWmdQdWc0eHlMcTI1SzA4OEdiMFFlR2picC1EOTRUemlUX3FWVTA?oc=5)
+
+2026-12-04
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOUdJUzB5ejkyeVBPME0zTFpuNGpBMjBQX2VMWGp2Y1dqVGFIczVVLVQ1ZXJfejJyd2djNENpbjczN2NJVFE3MDFoWnROZ1g5S1dfems3bjdzZE5iWVZPcW5TaldPT250WlRhazRyWmdQdWc0eHlMcTI1SzA4OEdiMFFlR2picC1EOTRUemlUX3FWVTA?oc=5)
+
+---
+
+### [Hansa Biopharma taps Insilico's AI to design therapeutic enzymes for autoimmune disease](https://news.google.com/rss/articles/CBMiggFBVV95cUxOck8xcHdONzl0WFVtRGp3OG10VnFDZ1Myd0JpSUpqM0lTOVNDZm1LNFVNVGdHaXlNMWdEcFVFZ2YtUkMzendUVi0yY1NUUXhpeHNnNHlLTGR1amMzSFZ2enNEYkdzZUpqckJvc1RqM3JMcWdra1hCN0xUMklraFlDOEFn?oc=5)
+
+2026-12-04
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMiggFBVV95cUxOck8xcHdONzl0WFVtRGp3OG10VnFDZ1Myd0JpSUpqM0lTOVNDZm1LNFVNVGdHaXlNMWdEcFVFZ2YtUkMzendUVi0yY1NUUXhpeHNnNHlLTGR1amMzSFZ2enNEYkdzZUpqckJvc1RqM3JMcWdra1hCN0xUMklraFlDOEFn?oc=5)
+
+---
+
+### [Anti-Contactin-1 Autoimmune Nodopathy With Severe Syndrome of Inappropriate Antidiuretic Hormone Secretion (SIADH) and Renal Involvement: A Case Report](https://news.google.com/rss/articles/CBMilgJBVV95cUxQUFJ2azNNeEVEendrajZlbkpObVpqZXliMkpGUy1SRmJRRkRlU1p4cnpaTTdvOTFfMTFCN0h0RzEtVlppV2ZGQmJpZTdWT3FHQXgtcU95LVFpeHJ1bEsxSFMteWRyOWFoMlBuc0huMkFtaFptSW1OdHQ4cm91YzhrMVlRekczdFRlMV85NHQ3bDZrNlhObC1RRnQ1X3k3dF9JbnZUbnJ3RFFVY3QtbDRSaGswY1VSa1l2Q2xmWlFDU1Q3VkhqYVNfczUxU0dkTkFYbDB4emNzN0c2NHdzaE83RlByS1B6T21qNkxxTVNrS1pYWHNWb29QX3VlWVRpcklESG9LMWlJZk11cTF5NWZBQVBNeWR3dw?oc=5)
+
+2026-12-04
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxQUFJ2azNNeEVEendrajZlbkpObVpqZXliMkpGUy1SRmJRRkRlU1p4cnpaTTdvOTFfMTFCN0h0RzEtVlppV2ZGQmJpZTdWT3FHQXgtcU95LVFpeHJ1bEsxSFMteWRyOWFoMlBuc0huMkFtaFptSW1OdHQ4cm91YzhrMVlRekczdFRlMV85NHQ3bDZrNlhObC1RRnQ1X3k3dF9JbnZUbnJ3RFFVY3QtbDRSaGswY1VSa1l2Q2xmWlFDU1Q3VkhqYVNfczUxU0dkTkFYbDB4emNzN0c2NHdzaE83RlByS1B6T21qNkxxTVNrS1pYWHNWb29QX3VlWVRpcklESG9LMWlJZk11cTF5NWZBQVBNeWR3dw?oc=5)
+
+---
+
+### [Survey reveals poor knowledge of pulmonary risk in patients with systemic autoimmune disease](https://news.google.com/rss/articles/CBMixwFBVV95cUxNVlY0OXJFNHhKQktyWXNvTzNNVDZvVThzWnpQdWEtUXZkc3FjeEFob1VMcWZ5cm9fUDBqTUZ1QjNZY2RCNnlUUF9Zb3ltbmtaVW1EMEFSWkFHbHVfOS16RmlpZHlvVlV1TjRKaVVVdV9vRERsM0hxRHYtYVdHT1lhWjgxWjZUV2RwX05wTHZOcjg2ZkE1eXF5d0hlbzNWdGZwaThJRW9fQ3A1RURsdnZQVWFGcGxiX0xaSG42VHVsbW8ySWdSSDMw0gHMAUFVX3lxTE1xZ2huZ3JZbVgxUlV6Z3kyQXlsSHFhZW1WQ0R1cFFvemIycUVhckxKSEhNeWFVOEhpLTVpTkNPejFpOWpnbjJFM3hBSWRaNl9xeGg1bXF3OE5PWTRYNTB4OGQ2dnc1eFpaNVVNOEExdHJzUWRNSk1uYzdVdXVIM2U4Ri1hd3NjMnBZUF9aVnpHRXRiS21HeWFMVVM5aVBvQThYMENPTXFacnhzLUUtT01WZnVEQ0kxYXNpd1hnaTNPbkhXcWg3VTI5Ry15RQ?oc=5)
+
+2026-12-04
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxNVlY0OXJFNHhKQktyWXNvTzNNVDZvVThzWnpQdWEtUXZkc3FjeEFob1VMcWZ5cm9fUDBqTUZ1QjNZY2RCNnlUUF9Zb3ltbmtaVW1EMEFSWkFHbHVfOS16RmlpZHlvVlV1TjRKaVVVdV9vRERsM0hxRHYtYVdHT1lhWjgxWjZUV2RwX05wTHZOcjg2ZkE1eXF5d0hlbzNWdGZwaThJRW9fQ3A1RURsdnZQVWFGcGxiX0xaSG42VHVsbW8ySWdSSDMw0gHMAUFVX3lxTE1xZ2huZ3JZbVgxUlV6Z3kyQXlsSHFhZW1WQ0R1cFFvemIycUVhckxKSEhNeWFVOEhpLTVpTkNPejFpOWpnbjJFM3hBSWRaNl9xeGg1bXF3OE5PWTRYNTB4OGQ2dnc1eFpaNVVNOEExdHJzUWRNSk1uYzdVdXVIM2U4Ri1hd3NjMnBZUF9aVnpHRXRiS21HeWFMVVM5aVBvQThYMENPTXFacnhzLUUtT01WZnVEQ0kxYXNpd1hnaTNPbkhXcWg3VTI5Ry15RQ?oc=5)
 
 ---
 

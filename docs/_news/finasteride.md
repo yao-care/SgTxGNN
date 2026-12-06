@@ -1,16 +1,97 @@
 ---
-layout: id_redirect
-permalink: /news/finasteride/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Finasteride News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Finasteride. 6 predicted indications."
+permalink: /news/finasteride/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/finasteride/">
-<meta http-equiv="refresh" content="0; url=/drugs/finasteride/">
-<script>location="/drugs/finasteride/"</script>
-<a href="/drugs/finasteride/">/drugs/finasteride/</a>
-</html>
+
+# Finasteride News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Finasteride?">
+<strong>Finasteride</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Finasteride with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (6)</strong>:<ul>
+<li>Ambras type hypertrichosis universalis congenita</li>
+<li>hypertrichosis (disease)</li>
+<li>malformation syndrome with odontal and/or periodontal component</li>
+<li>syndrome with a Dandy-Walker malformation as major feature</li>
+<li>isolated genetic hair shaft abnormality</li>
+<li>familial isolated trichomegaly</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/finasteride/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (1)
+
+### [Suicide warning for men’s baldness, prostate medications: finasteride and dutasteride](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Dutasteride</span> <span class="news-drug-tag">Finasteride</span> <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “finasteride” → the news mentions this drug</span>
+
+Source: [SMH.com.au](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
