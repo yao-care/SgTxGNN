@@ -31,7 +31,7 @@
 
 下載預訓練模型:
     # 模型會自動下載，或手動下載：
-    # https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj
+    # https://github.com/yao-care/TwTxGNN/releases/tag/data-20261016 (TwTxGNN-model_ckpt.tar.gz.part-*)
     # 解壓縮到 model_ckpt/ 目錄
 
 產生檔案:
