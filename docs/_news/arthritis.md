@@ -3,9 +3,9 @@ layout: default
 title: "joint pain (arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about joint pain (arthritis). 11 articles, 4 related drugs."
+description: "Health news about joint pain (arthritis). 12 articles, 4 related drugs."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # joint pain (arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about joint pain (arthritis)?">
-<strong>joint pain (arthritis)</strong> currently has <strong>11 news articles</strong> and 4 related drugs.
+<strong>joint pain (arthritis)</strong> currently has <strong>12 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “joint pain” and list
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Lizzo Opens Up About Weight, Joint Pain And Finding A Healthier Balance - Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
 
@@ -104,6 +104,14 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtU
 2026-12-03
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
+
+---
+
+### [Pain and Quality-of-Life Outcomes Following Botulinum Toxin Injection in Patients With Bruxism-Associated Temporomandibular Joint Pain](https://news.google.com/rss/articles/CBMigwJBVV95cUxNX1BvN0NMSXBnZXdOVUpRajhKY0Z4ZjNQUExOekNNT2pZalBKNFY1ZFFHZlNIeTItNzVEb0ZCbm1CXzVMalFCQXNZMGxtei1HVmZWUmtEblFfNEhNRVVWVmZvM2pqSEY2dDFETVh3b0c3RGJJQldweENpUHlaWGNSZmJ5NVdMN1NrX0NEQ013LTR0MjVRMW1keVpTMVRFVnIwTXhQalJjcExXMmZrdHBHZTJkSXZZcWIxUmxIS0NWdndPS01iZDVYNUs1UklRb24tWlNIT3l4Y3FiOVZUU0o1UTZRMGNsbkdVQU9WT25MMFB5cmVfckdQa3FQa0xRQ2RtRFdR?oc=5)
+
+2026-12-02
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxNX1BvN0NMSXBnZXdOVUpRajhKY0Z4ZjNQUExOekNNT2pZalBKNFY1ZFFHZlNIeTItNzVEb0ZCbm1CXzVMalFCQXNZMGxtei1HVmZWUmtEblFfNEhNRVVWVmZvM2pqSEY2dDFETVh3b0c3RGJJQldweENpUHlaWGNSZmJ5NVdMN1NrX0NEQ013LTR0MjVRMW1keVpTMVRFVnIwTXhQalJjcExXMmZrdHBHZTJkSXZZcWIxUmxIS0NWdndPS01iZDVYNUs1UklRb24tWlNIT3l4Y3FiOVZUU0o1UTZRMGNsbkdVQU9WT25MMFB5cmVfckdQa3FQa0xRQ2RtRFdR?oc=5)
 
 ---
 

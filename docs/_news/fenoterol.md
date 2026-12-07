@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenoterol. 8 predicted indications."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Fenoterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Fenoterol?">
-<strong>Fenoterol</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
+<strong>Fenoterol</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Fenoterol with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li>multiple system atrophy</li>
+<li class="indication-matched">multiple system atrophy<span class="indication-tag">📰 multiple system atrophy</span></li>
 <li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>variably protease-sensitive prionopathy</li>
 <li>open-angle glaucoma</li>
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fenoterol with the latest he
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (20)
 
 ### [Pots & Pans (ca. 1960) by LeRoy Neiman - For Sale](https://news.google.com/rss/articles/CBMiakFVX3lxTE50eGtzYXVzTjBmT2FCbWg2TXhfREIxbi1PZ0xXb0FIWHBiZjljM196QnFvdWx4bWwyNTNYRDlGTERjRHNXN0dLZlNpZXZ6N1FBdDVES3RwUTl5bDhoX0RSaXZaOHVjeHRwdnc?oc=5)
 
@@ -209,6 +209,26 @@ Source: [CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHpsN1
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [Sportstar](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ1FXM0s3ZmVhNU5Tc1JFcldLTnJNRlhIWmdScXlUZnF3dmdIekZxTWxlY3FnWmtXSjRCakdhUXJVWTlaVFdtc19sUVFrRHBibFJ4NDRVdTBLdU8tNm1mZS04QmVzdS1kZURSWXNkdGI0TnBrMHJqODhNWEZVSTl5SXRFS1VRUWliMjZqUklnTXU0SDliUkwxWExQNlRETjhXN3RmZS1uM3hWNDZaRUEwOHR3cDRSNWZpNWtsbEkzX3JQanFZU19WeXRyWGRxbFlpa05PUTlGdTM1YTJhQVBmNw?oc=5)
+
+---
+
+### [Why Alterity Therapeutics (ASX:ATH) is seeking a path to fund its Phase 3 trial in multiple system atrophy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CVW50cXpIUlA0MFVhRzl2RUp1OXcxZWxYSFlmQmJUV09tSHVudk8wWTdPbjM3R2RoVFJSSG1xaF9BLXV2U3VTUzhJTlBTbVVSbkVGSk8yb1JaQXNiYnFmdms4ZGR5enR5U0R1a2RJcDJCN2JSYjJNdTItOVhLcG9zXzJuV29ZQ2dPdjJlZEtLbWxCTmQxQnNIYTZFd0lVMVNNU05Jc0Vrak5wWGUxVEs4ekdFTWRYQ1h1dlRYZmstTDZ3S2FHcVZpZWlsSnhaakdBc3NpQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">multiple system atrophy</span>
+
+<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CVW50cXpIUlA0MFVhRzl2RUp1OXcxZWxYSFlmQmJUV09tSHVudk8wWTdPbjM3R2RoVFJSSG1xaF9BLXV2U3VTUzhJTlBTbVVSbkVGSk8yb1JaQXNiYnFmdms4ZGR5enR5U0R1a2RJcDJCN2JSYjJNdTItOVhLcG9zXzJuV29ZQ2dPdjJlZEtLbWxCTmQxQnNIYTZFd0lVMVNNU05Jc0Vrak5wWGUxVEs4ekdFTWRYQ1h1dlRYZmstTDZ3S2FHcVZpZWlsSnhaakdBc3NpQQ?oc=5)
+
+---
+
+### [What Does Alterity Therapeutics' (ASX:ATH) FDA Meeting Outcome Mean for Its Multiple System Atrophy Program?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjBPcGFCdHRybmpVWUd4dUJCdnNrblAwNE9QblEyWDhrUDJYd2pDem9HY0k4SENTcndwM1czdV9DOFpYTVlOQURCemZnbE8tUm9CemRpU3BhMDdkaDhVVlBfSGExbExvMUVuMC1BbHc4a29ybV9PTGp0cG5FSlk1RmVQYW05eC15dG15dzk1OEd4Y3Zuc1h4Z1A5eEV0c29QMmNiMWlsSEdYRXJONDlYU2JKYzVzVTRocUx6Wjl3SXdSS2p5VGVzbkJuRS1YTHE4ZXlibXF4MTZIQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">multiple system atrophy</span>
+
+<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjBPcGFCdHRybmpVWUd4dUJCdnNrblAwNE9QblEyWDhrUDJYd2pDem9HY0k4SENTcndwM1czdV9DOFpYTVlOQURCemZnbE8tUm9CemRpU3BhMDdkaDhVVlBfSGExbExvMUVuMC1BbHc4a29ybV9PTGp0cG5FSlk1RmVQYW05eC15dG15dzk1OEd4Y3Zuc1h4Z1A5eEV0c29QMmNiMWlsSEdYRXJONDlYU2JKYzVzVTRocUx6Wjl3SXdSS2p5VGVzbkJuRS1YTHE4ZXlibXF4MTZIQQ?oc=5)
 
 ---
 

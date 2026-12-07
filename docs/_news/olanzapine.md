@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Olanzapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [From Betel Nuts to Xanomeline-Trospium: The Origin Story of Muscarinic Treatment for Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
+
+2026-12-05 <span class="news-drug-tag">Trospium</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
+
+---
 
 ### [Schools urged to identify early signs of depression among students - The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSmJPZmdOQXNPdzB5VHVya2NzelFFeEtLbkNRcW96eHF0ZjFYTHBYR2JZQXlZaV8xQ3laYXRlSG9QZ2ZBNFp1S0tJUGR4YWlSeFgwQU9RVWFvNVJ0ZmRxTDBOelh6V1A3NW9LUGpKd0UxaVdXdGlXa3k5ajh2VW4xQ3B3ejlKWVVFbVdjUjRGMlRfbEdJeHUzVzBxV25iczM1Q2NjaHdHdUU3UE84M1Bnd29NRDN4SjlneWdoajl5SXXSAcABQVVfeXFMTUpiT2ZnTkFzT3cweVR1cmtjc3pRRXhLS25DUXFvenhxdGYxWExwWEdiWUF5WWlfMUN5WmF0ZUhvUGdmQTRadUtLSVBkeGFpUnhYMEFPUVVhbzVSdGZkcUwwTnpYeldQNzVvS1BqSndFMWlXV3RpV2t5OWo4dlVuMUNwd3o5SllVRW1XY1I0RjJUX2xHSXh1M1cwcVduYnMzNUNjY2h3R3VFN1BPODNQZ3dvTUQzeEo5Z3lnaGo5eUl1?oc=5)
 

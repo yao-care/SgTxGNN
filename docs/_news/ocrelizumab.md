@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>19 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>29 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,57 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (29)
+
+### [A Woman With Multiple Sclerosis Faces a Diagnostic Challenge](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUs5Zm81ZHdUcjlkXzh4eGxscEJMMHpNTlIxcTRnTnM0T2pocDh6REhtQ0FKLTI2VjhWWjd2ZXJLaUl0RkZESG1mVUo3czhVdzNtUUJCTC1kalpBbUtIV3lyU2RpUTFXRWdtelJfS3llZDJnM3BZWWdwSDlZNTZkQUtMNWw4QXpTNDUtM3RROTJtSVdGeVVVb1JyNGZ2aTBmMmhJ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUs5Zm81ZHdUcjlkXzh4eGxscEJMMHpNTlIxcTRnTnM0T2pocDh6REhtQ0FKLTI2VjhWWjd2ZXJLaUl0RkZESG1mVUo3czhVdzNtUUJCTC1kalpBbUtIV3lyU2RpUTFXRWdtelJfS3llZDJnM3BZWWdwSDlZNTZkQUtMNWw4QXpTNDUtM3RROTJtSVdGeVVVb1JyNGZ2aTBmMmhJ?oc=5)
+
+---
+
+### [Northern Spain multiple sclerosis cohort shows nearly triple expected mortality](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHJ6M3RpUWw4b3dKMEVBa3hzaTh5WFRDamwtRnVlN1VQeWVzd2ZVeTkwRVN0U0M3N2hIRDNCQ25DVGg3ZHptTlBNNndrMWU3eldURmZHZlhxRzZ5SUxtNDNaOHIyWjdhS3E3c3Bia1piLS1HNHZtUjZrc3BuQlpWOWFzZi01SGJZSFdrTmdKVkkyU1NCOU9DdEdpaVZCMTk5ZjhaalVUQQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHJ6M3RpUWw4b3dKMEVBa3hzaTh5WFRDamwtRnVlN1VQeWVzd2ZVeTkwRVN0U0M3N2hIRDNCQ25DVGg3ZHptTlBNNndrMWU3eldURmZHZlhxRzZ5SUxtNDNaOHIyWjdhS3E3c3Bia1piLS1HNHZtUjZrc3BuQlpWOWFzZi01SGJZSFdrTmdKVkkyU1NCOU9DdEdpaVZCMTk5ZjhaalVUQQ?oc=5)
+
+---
+
+### [Comprehensive clinics simplify care for neurological diseases - Penn Medicine](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVE5wakFTTERlenhlYm9yNDVrU1A1US1Sd2JkTVczc2RuSjU2T0xvYl9lZ3J1T1MtdExNSENmVUFkbEx6OTNlMUJHYk5OTUtTeXAyZU1hLUtiM2JHX25YZXZESmw2bGJ1RlRzNnNRaE40VnUySzd4UjNoTTU4OTFtYnhtelZjeTZkZWM4amJaNzBqU0hucEIxRmNvRQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Penn Medicine](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVE5wakFTTERlenhlYm9yNDVrU1A1US1Sd2JkTVczc2RuSjU2T0xvYl9lZ3J1T1MtdExNSENmVUFkbEx6OTNlMUJHYk5OTUtTeXAyZU1hLUtiM2JHX25YZXZESmw2bGJ1RlRzNnNRaE40VnUySzd4UjNoTTU4OTFtYnhtelZjeTZkZWM4amJaNzBqU0hucEIxRmNvRQ?oc=5)
+
+---
+
+### [Multiple Sclerosis and Secondary Psychosis: Case Report and Literature Review - Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
+
+2026-12-06 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
+
+---
+
+### [Infection Risk Varies Across Multiple Sclerosis Therapies](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWlPQkRtSFFfSFY2Zld5TEZjNW9Gbl9qNjNPWEJVME9JY1BlUDFGZUd2RWlSa3ppY1lYRkdyUG80Z1R0aGJuMUdFWHRSMTByaUFXUzhzRjI4bGxxZTFTeWRObmpObHozZUt0TkZPWGozV0I0R0lOckcxVjJFazN1OVg0ci1GeFl1aXJjU1ZtRTJvaS1ySHlqemFwcGtUWGhVd3c?oc=5)
+
+2026-12-06 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWlPQkRtSFFfSFY2Zld5TEZjNW9Gbl9qNjNPWEJVME9JY1BlUDFGZUd2RWlSa3ppY1lYRkdyUG80Z1R0aGJuMUdFWHRSMTByaUFXUzhzRjI4bGxxZTFTeWRObmpObHozZUt0TkZPWGozV0I0R0lOckcxVjJFazN1OVg0ci1GeFl1aXJjU1ZtRTJvaS1ySHlqemFwcGtUWGhVd3c?oc=5)
+
+---
 
 ### [Autoimmune Hepatitis Clinical Trials: What You Need to Know - Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
 
@@ -159,6 +209,16 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxNVlY0OX
 
 ---
 
+### [Fred Hutch at ASH: Fecal Microbiome Transplantation, Hospice Use for Blood Cancer Patients, Autoimmune CAR-T Insights — and More | Newswise](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVkJPbTFFQWtzYXNQNU5kck1feS0yOFhMUnRSelA0WDBFdmpHZzVsdkRJUDBCNmo1RDltcGY3YVlkdHpOeS1kVklrUHhyQmNuMU1xRURxZGZBUmIyakkwZ2FiQmVhOGtHb2Q4VXBQUHp4aURRcG8tZTQwYmNEMVBhTDdYMnBIaEZjdlhPVjNiakIxWGVrSXllcVl2aWlIU09Uclh4aEc0blFTYTY2bExKMEM0WXNvU1FaWmtaUEFQajVUamk2VEJTc3E0Q1Vsel9xU2dNMG9DMndJMTh0OVlLZjVXOWc0LUtUSkFDSjB30gHuAUFVX3lxTE5WQk9tMUVBa3Nhc1A1TmRyTV95LTI4WExSdFJ6UDRYMEV2akdnNWx2RElQMEI2ajVEOW1wZjdhWWR0ek55LWRWSWtQeHJCY24xTXFFRHFkZkFSYjJqSTBnYWJCZWE4a0dvZDhVcFBQenhpRFFwby1lNDBiY0QxUGFMN1gycEhoRmN2WE9WM2JqQjFYZWtJeWVxWXZpaUhTT1RyWHhoRzRuUVNhNjZsTEowQzRZc29TUVpaa1pQQVBqNVRqaTZUQlNzcTRDVWx6X3FTZ00wb0Myd0kxOHQ5WUtmNVc5ZzQtS1RKQUNKMHc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">autoimmune</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVkJPbTFFQWtzYXNQNU5kck1feS0yOFhMUnRSelA0WDBFdmpHZzVsdkRJUDBCNmo1RDltcGY3YVlkdHpOeS1kVklrUHhyQmNuMU1xRURxZGZBUmIyakkwZ2FiQmVhOGtHb2Q4VXBQUHp4aURRcG8tZTQwYmNEMVBhTDdYMnBIaEZjdlhPVjNiakIxWGVrSXllcVl2aWlIU09Uclh4aEc0blFTYTY2bExKMEM0WXNvU1FaWmtaUEFQajVUamk2VEJTc3E0Q1Vsel9xU2dNMG9DMndJMTh0OVlLZjVXOWc0LUtUSkFDSjB30gHuAUFVX3lxTE5WQk9tMUVBa3Nhc1A1TmRyTV95LTI4WExSdFJ6UDRYMEV2akdnNWx2RElQMEI2ajVEOW1wZjdhWWR0ek55LWRWSWtQeHJCY24xTXFFRHFkZkFSYjJqSTBnYWJCZWE4a0dvZDhVcFBQenhpRFFwby1lNDBiY0QxUGFMN1gycEhoRmN2WE9WM2JqQjFYZWtJeWVxWXZpaUhTT1RyWHhoRzRuUVNhNjZsTEowQzRZc29TUVpaa1pQQVBqNVRqaTZUQlNzcTRDVWx6X3FTZ00wb0Myd0kxOHQ5WUtmNVc5ZzQtS1RKQUNKMHc?oc=5)
+
+---
+
 ### [Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
 
 2026-12-03 <span class="news-indication-tag">multiple sclerosis</span> <span class="news-indication-tag">relapsing-remitting multiple sclerosis</span>
@@ -169,6 +229,16 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4
 
 ---
 
+### [Three Neurological Research Programmes Return With Different Questions for Their Next Studies](https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1NFOHFZWldKREo2VDh5akw4N0RVdzViaHduUm80ZHZhV1ppM3hRVWlzQUpPeV9sbE1pc3UtR1kwWHJKSnJiZE1YRzg4aER5Z2FoQkk4RUhhQjlzaUZJcE9IcGJ2R0xId3FYNzNEaDRpN3l2MU10dWY0ckNaTWRoZ0hIaE54NVNqTU4wajNxQ3hEbFZVZ1lFcGdTaVlxOEthc3VDejFvUVNZdE5rOHdnaXkyTnI4WHNvZmZOQWJySlhIbHhSZTZ3VmowV3Q?oc=5)
+
+2026-12-03 <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1NFOHFZWldKREo2VDh5akw4N0RVdzViaHduUm80ZHZhV1ppM3hRVWlzQUpPeV9sbE1pc3UtR1kwWHJKSnJiZE1YRzg4aER5Z2FoQkk4RUhhQjlzaUZJcE9IcGJ2R0xId3FYNzNEaDRpN3l2MU10dWY0ckNaTWRoZ0hIaE54NVNqTU4wajNxQ3hEbFZVZ1lFcGdTaVlxOEthc3VDejFvUVNZdE5rOHdnaXkyTnI4WHNvZmZOQWJySlhIbHhSZTZ3VmowV3Q?oc=5)
+
+---
+
 ### [Updates in Relapsing Multiple Sclerosis From MS Toronto 2026](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTlpvVnVpc1M4dldnR2FLLW5xb1ZiSFdTQXkyZGhpaVJCS3hXLUFCY09ZS0VKZDRtd2d2alR0V0lNenN5dzNmVk93Q3ZBS2VpdHpUUVd3cFVRYTRHdlYxV01Tb0gteFF3elBPVFRLMXpncTU5by1HZ2pYRlVuX2xyV05GTk9yR3BsU2VWTXEwNDhkZVNXQ1duczJvLVdVSGhQLVZ6RmU3RQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">multiple sclerosis</span>
@@ -176,6 +246,16 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTlpvVnVpc1M4dldnR2FLLW5xb1ZiSFdTQXkyZGhpaVJCS3hXLUFCY09ZS0VKZDRtd2d2alR0V0lNenN5dzNmVk93Q3ZBS2VpdHpUUVd3cFVRYTRHdlYxV01Tb0gteFF3elBPVFRLMXpncTU5by1HZ2pYRlVuX2xyV05GTk9yR3BsU2VWTXEwNDhkZVNXQ1duczJvLVdVSGhQLVZ6RmU3RQ?oc=5)
+
+---
+
+### [Long-term data back safety of experimental nasal spray for MS - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxNM0hhU0dfbEdJVFN4aFVvNUVZOF9kdnhHSjZuc1pGc3lUUFJGNUEwZDBuc1JXS3l0LTYyRUZ2SUdrX1BRZ2doU01RZ0E4Tm1zV1lkRExybm92c0c3MVNtQXdqSS14cWM5UVRMV05hSk1SQ0kzQ0VnOXJ3b3p0R2cwUWYzZk5Lcmo2SzZBamQ1QnN0V0VwLTBONDY1M0ZPOHdwanBqWmlKNUJEbC1od3JMVjdTTjVHbFE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxNM0hhU0dfbEdJVFN4aFVvNUVZOF9kdnhHSjZuc1pGc3lUUFJGNUEwZDBuc1JXS3l0LTYyRUZ2SUdrX1BRZ2doU01RZ0E4Tm1zV1lkRExybm92c0c3MVNtQXdqSS14cWM5UVRMV05hSk1SQ0kzQ0VnOXJ3b3p0R2cwUWYzZk5Lcmo2SzZBamQ1QnN0V0VwLTBONDY1M0ZPOHdwanBqWmlKNUJEbC1od3JMVjdTTjVHbFE?oc=5)
 
 ---
 
@@ -206,6 +286,26 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTRmei1Z
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVR1ZVZBTXlPQ0d5c1lRbnlXd2stVTdBSTdPRGcyQ2xJODZKT2hqbWM0b2l4azlIR3N6Sndva012WGY2a2xQZ2tjbVBOX0luc2h2TzRrZkU3TlgtSWJIdVlrdjFYMFRVSkJpdmphZlhIX3JDcDdRY3dZWmFPTkFMY1QxY3VvaGhpZVVGMFQwTWZubDliZWpudzVfSFhxVlk?oc=5)
+
+---
+
+### [Off-the-Shelf CAR-T: Century Stem Cell Therapy Cleared for 10 Autoimmune Diseases, Dose Undisclosed - Tech Times](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY2tTNzJqTWhnUFBpYklaMDhVc1dDS212WFp3UEw2WWFObVY3ai1RaWM0R3p5ZjdsZzFhenNMWmlHMk13VGhXa0FKcXg3aUZkZXJLdG1VY1kzbjRrdUg2NmNLelNVRDA3c0stWHN0T0E0aU4zQU5UcklvT3dnbHR1Yi00aExJQlo4SVJRVzJsRHlUaUV0czg2YnItTEQtZlRZSHVJak5PRW1ST0x2RXRsdUo1SVRNS3U3bHBDU3p6YWNZUE9mNnVwYm5OSFd4RGpqSWVvcHY3cVhyWEhN?oc=5)
+
+2026-12-02 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Tech Times](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY2tTNzJqTWhnUFBpYklaMDhVc1dDS212WFp3UEw2WWFObVY3ai1RaWM0R3p5ZjdsZzFhenNMWmlHMk13VGhXa0FKcXg3aUZkZXJLdG1VY1kzbjRrdUg2NmNLelNVRDA3c0stWHN0T0E0aU4zQU5UcklvT3dnbHR1Yi00aExJQlo4SVJRVzJsRHlUaUV0czg2YnItTEQtZlRZSHVJak5PRW1ST0x2RXRsdUo1SVRNS3U3bHBDU3p6YWNZUE9mNnVwYm5OSFd4RGpqSWVvcHY3cVhyWEhN?oc=5)
+
+---
+
+### [“Exagen Forward: Building the Autoimmune Platform” Webcast Set for December 15, 2026 - Yahoo Finance](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnd4bkNOZWU5OTVxZmZWam1EblJOLWVXVm9HdTI4bllpMlYtTVZrV2pNY1lqR2dlaGpVZjd3OTdFUmNqTDNpWmo5N2RYQWN1T0JRMl9RMzBoZUt2aHhsZGlPVVhfaHRjbi1IWmZKazdHajFIRmJKcmlncTJkQVZCV2ZEX3NkWFAtdDluM0xFeGhxbVNLRllLQ0Z1RU1oc0E1SWJQV2RUUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnd4bkNOZWU5OTVxZmZWam1EblJOLWVXVm9HdTI4bllpMlYtTVZrV2pNY1lqR2dlaGpVZjd3OTdFUmNqTDNpWmo5N2RYQWN1T0JRMl9RMzBoZUt2aHhsZGlPVVhfaHRjbi1IWmZKazdHajFIRmJKcmlncTJkQVZCV2ZEX3NkWFAtdDluM0xFeGhxbVNLRllLQ0Z1RU1oc0E1SWJQV2RUUQ?oc=5)
 
 ---
 

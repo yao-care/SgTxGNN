@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Hydroxyurea News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Hydroxyurea?">
-<strong>Hydroxyurea</strong> currently has <strong>24 news articles</strong>, with 6 predicted indications.
+<strong>Hydroxyurea</strong> currently has <strong>25 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,11 +38,11 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <p><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
-2026-12-06 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
@@ -97,6 +97,16 @@ Source: [News18](https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFNHYWRrd3
 <span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hMGRQV3pOZjB2VVJENWo4STZSb0lkUV9UVWZLZXJSVUdmc1NyS0pZZ2ZYZjZvOWF2dUtxSjV3cHBjR2hxWnVtLVdod0Q5czVORF80RnplMXdvN2JTeUI4?oc=5)
+
+---
+
+### [ROPEG-PV: Ropeginterferon Alfa-2b in Polycythemia Vera With Hydroxyurea Intolerance or Prior Cutaneous Malignancies](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uczVkUE1ueTlFWlo2ZnBHdEhEZEQweDRRODdKT19EQ2Z6Mm9SeVE2TUhWZ3ZfNDRRM3RXV21YOHhTYy1abzI4aXY5WlIzM1FNb1hNMXRwTWx2ZTl6dDF3bVgwQ0xWRnFJclZ4bnMtOXh1dkNMbmpReQ?oc=5)
+
+2026-12-04 <span class="news-drug-tag">Hydroxyurea</span> <span class="news-drug-tag">Ropeginterferon Alfa-2B</span>
+
+<span class="news-basis">Link: “hydroxyurea” → the news mentions this drug</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uczVkUE1ueTlFWlo2ZnBHdEhEZEQweDRRODdKT19EQ2Z6Mm9SeVE2TUhWZ3ZfNDRRM3RXV21YOHhTYy1abzI4aXY5WlIzM1FNb1hNMXRwTWx2ZTl6dDF3bVgwQ0xWRnFJclZ4bnMtOXh1dkNMbmpReQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acarbose. 9 predicted indications."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Acarbose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Acarbose?">
-<strong>Acarbose</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
+<strong>Acarbose</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Impaired Heart Strain Linked to Long-Term Outcomes in Diabetic HFpEF Cohort](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHZTeHBVUWVPSElVMDN4THhpbnZwM3diSllLMG5kRmRkM3JMX25ST0dYY2xaQUJkV3NKQVRoTnZjWTkwZmxwM2lqOEdQUmhNcVZPTmtqTUktX0tva29MeTkzUlFuQTk3X0FkWG15S2l3U203SGgyR1dQOWc0YkF1aFJOMkVkT3h1OWEycnlKMFp0V0k0SWFzcVM5RnotOHBVWEE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHZTeHBVUWVPSElVMDN4THhpbnZwM3diSllLMG5kRmRkM3JMX25ST0dYY2xaQUJkV3NKQVRoTnZjWTkwZmxwM2lqOEdQUmhNcVZPTmtqTUktX0tva29MeTkzUlFuQTk3X0FkWG15S2l3U203SGgyR1dQOWc0YkF1aFJOMkVkT3h1OWEycnlKMFp0V0k0SWFzcVM5RnotOHBVWEE?oc=5)
+
+---
 
 ### [Females show stronger type 2 diabetes comorbidity odds in Austrian claims data](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSV9JRVhfTGQ3bTJ2bFVQUzN2TUN0b2NGN1dBcVlzazhkZmxyUUV6MGNPOG9LZ25PSjM4dGpQV3lkbkcwRXdHaExPZUtXX05LdkhpU3lCLUZMNkRldWxwUnJ1U0NPREpocDl0cGlMMnVKY3c4cU52di02NWVmekhiMmRfMU0xa1ZkV2RQQThWMzBTLThTUmhFby1ZbjVLa011ZzI5WFRB?oc=5)
 

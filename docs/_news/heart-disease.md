@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiovascular disease (heart disease) News"
+title: "myocardial (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 17 articles, 1 related drugs."
+description: "Health news about myocardial (heart disease). 20 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# cardiovascular disease (heart disease) News
+# myocardial (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about myocardial (heart disease)?">
+<strong>myocardial (heart disease)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiovascular disease” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “myocardial” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (17)
+## Related News (20)
+
+### [Machine learning moderately predicts myocardial injury after on-pump bypass surgery](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDM0a2w4Q00tZkxlZFcyX2ZZU01lNWUtRlc0c05CR21QRkt6b3YwbmRqZkRpOWlsVU40MG9GMTVVUHBsdUdkTEZ1bURsZTVZa3dhSzdoUTZ3R3NzZFJmc3YwdjdpTU9jVWZFRU1zZmdKVEVfWXNwYnR5Z2VBb18xeGJSX1VPLTFOdFI4RzlZWUhvZmx3NU9yc1BqNGFOc0xQc2lrNXdqMlFZNTNV?oc=5)
+
+2026-12-07
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDM0a2w4Q00tZkxlZFcyX2ZZU01lNWUtRlc0c05CR21QRkt6b3YwbmRqZkRpOWlsVU40MG9GMTVVUHBsdUdkTEZ1bURsZTVZa3dhSzdoUTZ3R3NzZFJmc3YwdjdpTU9jVWZFRU1zZmdKVEVfWXNwYnR5Z2VBb18xeGJSX1VPLTFOdFI4RzlZWUhvZmx3NU9yc1BqNGFOc0xQc2lrNXdqMlFZNTNV?oc=5)
+
+---
+
+### [Review Finds Uneven Evidence for Copper-Driven Cell Death in Cardiovascular Disease](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVdTN0xGOTB1N1dITjhzSTIta2V2SzU2NW9tSFNMSUo3NUcxa3RrSGg5T2xhdk5nTlFORUhHXzNKNUpHWjBzQVZLak9hbDNRalJUNEhWZFM4U05HRnV5NEQyTVBJX0FuZlpsSXE4WWx1c3ZiRmFtRTk5blg3MWRpamszZDZsSF9ndEltWEZVRGFTWHBXaktQQlI1QzJhRWptaGh1RVRab1hjWGFP?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVdTN0xGOTB1N1dITjhzSTIta2V2SzU2NW9tSFNMSUo3NUcxa3RrSGg5T2xhdk5nTlFORUhHXzNKNUpHWjBzQVZLak9hbDNRalJUNEhWZFM4U05HRnV5NEQyTVBJX0FuZlpsSXE4WWx1c3ZiRmFtRTk5blg3MWRpamszZDZsSF9ndEltWEZVRGFTWHBXaktQQlI1QzJhRWptaGh1RVRab1hjWGFP?oc=5)
+
+---
 
 ### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
 
@@ -157,6 +173,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxPd
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaVA0eEk4QmtPZlV2am1sTzZYYlZZLUtPbklhcVlRVlFPazNnRGVzMzVXOWdJUXplS0ozRFNVRllvNXJfMG1lUzBLeHg2T3Q4Y2t2aE54NzRuLXVTT19jUjBNV2xKMzMtNlNXeFhKTUNKSC1PUjlfcnRFdU1Sel9XODZ4MUJrTEJXNlRYcDM5d21kWWVYeEptcDZNQ3JhNWdKTzVEOGxzUWtwNkRnM19oQnE4SmVaOTdYelpCdg?oc=5)
+
+---
+
+### [Predicting the unpredictable from cardiac CT by forecasting cardiovascular events through AI](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HNFlUWkVoNG5DaDl5Y19fQlRpcjgzV0NuZERYNWNmV1FZVWxtOHlDTGJVcDRNYnpjbTl1a213SWRXeVExeWk5eHRiX2lwbnU0bVBOT3BsMW9WdDRtbzk0?oc=5)
+
+2026-12-01
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HNFlUWkVoNG5DaDl5Y19fQlRpcjgzV0NuZERYNWNmV1FZVWxtOHlDTGJVcDRNYnpjbTl1a213SWRXeVExeWk5eHRiX2lwbnU0bVBOT3BsMW9WdDRtbzk0?oc=5)
 
 ---
 

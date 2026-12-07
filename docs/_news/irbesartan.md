@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irbesartan. 3 predicted indications."
 permalink: /news/irbesartan/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Irbesartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Irbesartan?">
-<strong>Irbesartan</strong> currently has <strong>12 news articles</strong>, with 3 predicted indications.
+<strong>Irbesartan</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Irbesartan with the latest h
 <p><a href="{{ '/drugs/irbesartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Impaired Heart Strain Linked to Long-Term Outcomes in Diabetic HFpEF Cohort](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHZTeHBVUWVPSElVMDN4THhpbnZwM3diSllLMG5kRmRkM3JMX25ST0dYY2xaQUJkV3NKQVRoTnZjWTkwZmxwM2lqOEdQUmhNcVZPTmtqTUktX0tva29MeTkzUlFuQTk3X0FkWG15S2l3U203SGgyR1dQOWc0YkF1aFJOMkVkT3h1OWEycnlKMFp0V0k0SWFzcVM5RnotOHBVWEE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHZTeHBVUWVPSElVMDN4THhpbnZwM3diSllLMG5kRmRkM3JMX25ST0dYY2xaQUJkV3NKQVRoTnZjWTkwZmxwM2lqOEdQUmhNcVZPTmtqTUktX0tva29MeTkzUlFuQTk3X0FkWG15S2l3U203SGgyR1dQOWc0YkF1aFJOMkVkT3h1OWEycnlKMFp0V0k0SWFzcVM5RnotOHBVWEE?oc=5)
+
+---
+
+### [The woman suffered a heart attack after a hypertensive episode.](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlhETzQ2Z0hPQzVBSWczT0p5Y1dFbE1kZENmMDNac2sxTHVXakZqckZrS3lxUVZnS2t6MGtkYTZXSTN6OXFTdGVnSEJpY2FNQTdndEp4a01VMEFDX3cwc0dUaThuazhibThmN254T0dlc0tzQzNDaW5NNDRucU5NOXN3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hypertensive</span>
+
+<span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlhETzQ2Z0hPQzVBSWczT0p5Y1dFbE1kZENmMDNac2sxTHVXakZqckZrS3lxUVZnS2t6MGtkYTZXSTN6OXFTdGVnSEJpY2FNQTdndEp4a01VMEFDX3cwc0dUaThuazhibThmN254T0dlc0tzQzNDaW5NNDRucU5NOXN3?oc=5)
+
+---
 
 ### [Females show stronger type 2 diabetes comorbidity odds in Austrian claims data](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSV9JRVhfTGQ3bTJ2bFVQUzN2TUN0b2NGN1dBcVlzazhkZmxyUUV6MGNPOG9LZ25PSjM4dGpQV3lkbkcwRXdHaExPZUtXX05LdkhpU3lCLUZMNkRldWxwUnJ1U0NPREpocDl0cGlMMnVKY3c4cU52di02NWVmekhiMmRfMU0xa1ZkV2RQQThWMzBTLThTUmhFby1ZbjVLa011ZzI5WFRB?oc=5)
 

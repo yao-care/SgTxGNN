@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meloxicam. 8 predicted indications."
 permalink: /news/meloxicam/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Meloxicam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Meloxicam?">
-<strong>Meloxicam</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
+<strong>Meloxicam</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Meloxicam with the latest he
 <p><a href="{{ '/drugs/meloxicam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Lizzo Opens Up About Weight, Joint Pain And Finding A Healthier Balance - Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
 
@@ -129,6 +129,16 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtU
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
+
+---
+
+### [Pain and Quality-of-Life Outcomes Following Botulinum Toxin Injection in Patients With Bruxism-Associated Temporomandibular Joint Pain](https://news.google.com/rss/articles/CBMigwJBVV95cUxNX1BvN0NMSXBnZXdOVUpRajhKY0Z4ZjNQUExOekNNT2pZalBKNFY1ZFFHZlNIeTItNzVEb0ZCbm1CXzVMalFCQXNZMGxtei1HVmZWUmtEblFfNEhNRVVWVmZvM2pqSEY2dDFETVh3b0c3RGJJQldweENpUHlaWGNSZmJ5NVdMN1NrX0NEQ013LTR0MjVRMW1keVpTMVRFVnIwTXhQalJjcExXMmZrdHBHZTJkSXZZcWIxUmxIS0NWdndPS01iZDVYNUs1UklRb24tWlNIT3l4Y3FiOVZUU0o1UTZRMGNsbkdVQU9WT25MMFB5cmVfckdQa3FQa0xRQ2RtRFdR?oc=5)
+
+2026-12-02 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxNX1BvN0NMSXBnZXdOVUpRajhKY0Z4ZjNQUExOekNNT2pZalBKNFY1ZFFHZlNIeTItNzVEb0ZCbm1CXzVMalFCQXNZMGxtei1HVmZWUmtEblFfNEhNRVVWVmZvM2pqSEY2dDFETVh3b0c3RGJJQldweENpUHlaWGNSZmJ5NVdMN1NrX0NEQ013LTR0MjVRMW1keVpTMVRFVnIwTXhQalJjcExXMmZrdHBHZTJkSXZZcWIxUmxIS0NWdndPS01iZDVYNUs1UklRb24tWlNIT3l4Y3FiOVZUU0o1UTZRMGNsbkdVQU9WT25MMFB5cmVfckdQa3FQa0xRQ2RtRFdR?oc=5)
 
 ---
 

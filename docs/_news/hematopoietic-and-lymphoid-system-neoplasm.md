@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 2 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 4 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Amin Firoozmand: Grateful to Be Part of the Blood Cancer United Community Improving Patient Lives](https://news.google.com/rss/articles/CBMickFVX3lxTE10djQxU3hjQWQyNnFWWGUxTmhES3VadV9sMkpPOWRNVHR4S2lzTEN4OUJ4NnlXZFdtTVB1b1BkREdGM0FDMnJCcmppQ3dWN3dtaGluN2VxaDN3dU02cDE0bHEycGVUaldJNDZCczFPN2t5dw?oc=5)
+
+2026-12-07
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE10djQxU3hjQWQyNnFWWGUxTmhES3VadV9sMkpPOWRNVHR4S2lzTEN4OUJ4NnlXZFdtTVB1b1BkREdGM0FDMnJCcmppQ3dWN3dtaGluN2VxaDN3dU02cDE0bHEycGVUaldJNDZCczFPN2t5dw?oc=5)
+
+---
 
 ### [Wall Township Dog Battling Aggressive Form Of Blood Cancer](https://news.google.com/rss/articles/CBMikwFBVV95cUxPVEY5VmdvYmlDaEs3NWs5NTdhWTFHd19uaXk4TjJ4T0tEZVpieWNrMW9PbldZWVhCMUNGcnA0MUpRSzhTTlJQa2lRVnRxZTZKbGYxaEdZYzVLb05Lc3FRSkpYVzBOWWhKdjBwQ3BRaXlwcGVhREJLZlhmV2txTEIxVE1tckdNVS1ETVp3Wk04OWx3Sk3SAagBQVVfeXFMTnlVdUZ1aWlFeWZNU0N0N29ZelBzSTBkVkNsYm5abk5fc1VxMFA3NGdBdXI1VjZBZDNnR0R5MWtDSzNSdEtPWFppM1F4OFFyQWpmNDIxWk9GaFVDSVdrdXNPOFZXX1N4YmlXVWpwU2V5eUtqOWJiN3pjeW9ZYzI5SmJmcm40M3BXYjNxTExXc1ZCZ2dYSGdIVlJkdW9VaDRBcEI0ZFRZX1Jl?oc=5)
 
@@ -45,6 +53,14 @@ Source: [Patch](https://news.google.com/rss/articles/CBMikwFBVV95cUxPVEY5VmdvYml
 2026-12-04
 
 Source: [더바이오](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQXlweWhWNVZ1VzZ1YnQ3NUpxV3h1LWdzNV9OZk52YzNUUmtKVmRHRnBJa243MVRQbm95VDB5QmtaNWVOU3RocXJlMHB6dlRVREhTbnpKQS1USTRhZ2VIWm51ZG1XM1BwcVhocGNibFfSAXBBVV95cUxOREF5cHloVjVWdVc2dWJ0NzVKcVd4dS1nczVfTmZOdmMzVFJrSlZkR0ZwSWtuNzFUUG5veVQweUJrWjVlTlN0aHFyZTBwenZUVURIU256SkEtVEk0YWdlSFpudWRtVzNQcHFYaHBjYmxX?oc=5)
+
+---
+
+### [Fred Hutch at ASH: Fecal Microbiome Transplantation, Hospice Use for Blood Cancer Patients, Autoimmune CAR-T Insights — and More | Newswise](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVkJPbTFFQWtzYXNQNU5kck1feS0yOFhMUnRSelA0WDBFdmpHZzVsdkRJUDBCNmo1RDltcGY3YVlkdHpOeS1kVklrUHhyQmNuMU1xRURxZGZBUmIyakkwZ2FiQmVhOGtHb2Q4VXBQUHp4aURRcG8tZTQwYmNEMVBhTDdYMnBIaEZjdlhPVjNiakIxWGVrSXllcVl2aWlIU09Uclh4aEc0blFTYTY2bExKMEM0WXNvU1FaWmtaUEFQajVUamk2VEJTc3E0Q1Vsel9xU2dNMG9DMndJMTh0OVlLZjVXOWc0LUtUSkFDSjB30gHuAUFVX3lxTE5WQk9tMUVBa3Nhc1A1TmRyTV95LTI4WExSdFJ6UDRYMEV2akdnNWx2RElQMEI2ajVEOW1wZjdhWWR0ek55LWRWSWtQeHJCY24xTXFFRHFkZkFSYjJqSTBnYWJCZWE4a0dvZDhVcFBQenhpRFFwby1lNDBiY0QxUGFMN1gycEhoRmN2WE9WM2JqQjFYZWtJeWVxWXZpaUhTT1RyWHhoRzRuUVNhNjZsTEowQzRZc29TUVpaa1pQQVBqNVRqaTZUQlNzcTRDVWx6X3FTZ00wb0Myd0kxOHQ5WUtmNVc5ZzQtS1RKQUNKMHc?oc=5)
+
+2026-12-04
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVkJPbTFFQWtzYXNQNU5kck1feS0yOFhMUnRSelA0WDBFdmpHZzVsdkRJUDBCNmo1RDltcGY3YVlkdHpOeS1kVklrUHhyQmNuMU1xRURxZGZBUmIyakkwZ2FiQmVhOGtHb2Q4VXBQUHp4aURRcG8tZTQwYmNEMVBhTDdYMnBIaEZjdlhPVjNiakIxWGVrSXllcVl2aWlIU09Uclh4aEc0blFTYTY2bExKMEM0WXNvU1FaWmtaUEFQajVUamk2VEJTc3E0Q1Vsel9xU2dNMG9DMndJMTh0OVlLZjVXOWc0LUtUSkFDSjB30gHuAUFVX3lxTE5WQk9tMUVBa3Nhc1A1TmRyTV95LTI4WExSdFJ6UDRYMEV2akdnNWx2RElQMEI2ajVEOW1wZjdhWWR0ek55LWRWSWtQeHJCY24xTXFFRHFkZkFSYjJqSTBnYWJCZWE4a0dvZDhVcFBQenhpRFFwby1lNDBiY0QxUGFMN1gycEhoRmN2WE9WM2JqQjFYZWtJeWVxWXZpaUhTT1RyWHhoRzRuUVNhNjZsTEowQzRZc29TUVpaa1pQQVBqNVRqaTZUQlNzcTRDVWx6X3FTZ00wb0Myd0kxOHQ5WUtmNVc5ZzQtS1RKQUNKMHc?oc=5)
 
 ---
 

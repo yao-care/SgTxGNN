@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "multiple myeloma (plasma cell myeloma) News"
+title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 1 articles, 1 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 9 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# multiple myeloma (plasma cell myeloma) News
+# myeloma (plasma cell myeloma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “multiple myeloma” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “myeloma” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (1)
+## Related News (9)
+
+### [Sydney team uses blood CTCs to flag myeloma resistance - the limbic](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVNPMXRwY0EzNi0zM3BCQjVFMzFWU1VyS0syNnVidHE1WGVHVUVwV0xSMGpiaTJIV3dDN0RWLWF1VFY0aDN0eFlFMkFRcEtPOUNVdldrUllWWTktT2hMTWx4RW5pRUdnd3hmX1FiZWNoc0p6aEpPSDJxaEhjVlNPMmdfLTBrYXNRN3Fzay03dmhSeU0?oc=5)
+
+2026-12-07
+
+Source: [the limbic](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVNPMXRwY0EzNi0zM3BCQjVFMzFWU1VyS0syNnVidHE1WGVHVUVwV0xSMGpiaTJIV3dDN0RWLWF1VFY0aDN0eFlFMkFRcEtPOUNVdldrUllWWTktT2hMTWx4RW5pRUdnd3hmX1FiZWNoc0p6aEpPSDJxaEhjVlNPMmdfLTBrYXNRN3Fzay03dmhSeU0?oc=5)
+
+---
+
+### [Simplified serum Raman test flags multiple myeloma with 96 percent accuracy](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDhQdnJkUkRjNXJpQUZoN1RHSlpEN1VhbDhHbmxXWTFjT09EVEEzR1FDZTdkeDlrSEZBUDJ5emlGNjdPcjBxT3RWMnJEeXNsUjlyRmoyU0h5eS0ycTlyZlI1dGY2Yl9TMGJ0VTBvY1hsbGVJSy0wY0RWbUl4ODNDN2tCVVk0cmNCeEdRdkxhRkllclV4UjF3Sk54bzZobm44VkE?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDhQdnJkUkRjNXJpQUZoN1RHSlpEN1VhbDhHbmxXWTFjT09EVEEzR1FDZTdkeDlrSEZBUDJ5emlGNjdPcjBxT3RWMnJEeXNsUjlyRmoyU0h5eS0ycTlyZlI1dGY2Yl9TMGJ0VTBvY1hsbGVJSy0wY0RWbUl4ODNDN2tCVVk0cmNCeEdRdkxhRkllclV4UjF3Sk54bzZobm44VkE?oc=5)
+
+---
+
+### [Ankit Kansagra: Elranatamab After Prior BCMA Therapy Shows 46% Response Rate in Relapsed Multiple Myeloma](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TThTc2h0LU4tZ0tzX2xMbjh0UlMzQWRjZkRjTDJ4dmctamR3aUhMb1BILXQ5Z1dHYXJiVUpZRGVYdkJxMU9nOW1KaUhTdVk1QXdVQWl0LW9OQnlaVXF3?oc=5)
+
+2026-12-06
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TThTc2h0LU4tZ0tzX2xMbjh0UlMzQWRjZkRjTDJ4dmctamR3aUhMb1BILXQ5Z1dHYXJiVUpZRGVYdkJxMU9nOW1KaUhTdVk1QXdVQWl0LW9OQnlaVXF3?oc=5)
+
+---
+
+### [Interpreting a PFS Gap for Teclistamab After Prior BCMA Therapy in Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3p6WVo4WnpVN2VWQVFyUHlLTkRJSzlaUlJ0TWFVQjhLM0JiREFrOXdzTzVPejJVVlRuY2RIYkdReXpmSkFvd0p6VEhtSUdFcFVYX2JCUXNzd2tqTXFnSWFGMVdqa0FSSlZmcDRLQkJvRzFJaDZMb3l4ZzJsOXJ4aWRnQVV6U3lkaWJPRVBrejhQX2xGeTV0czZPMnpic0lXUGNRS1ZXNFdpdXdZUmc?oc=5)
+
+2026-12-06
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3p6WVo4WnpVN2VWQVFyUHlLTkRJSzlaUlJ0TWFVQjhLM0JiREFrOXdzTzVPejJVVlRuY2RIYkdReXpmSkFvd0p6VEhtSUdFcFVYX2JCUXNzd2tqTXFnSWFGMVdqa0FSSlZmcDRLQkJvRzFJaDZMb3l4ZzJsOXJ4aWRnQVV6U3lkaWJPRVBrejhQX2xGeTV0czZPMnpic0lXUGNRS1ZXNFdpdXdZUmc?oc=5)
+
+---
+
+### [Relocation, Caregiver Needs Limit CAR T Access in Multiple Myeloma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNclY4MVBLMjdlSVNoNzVkRHQyVFlYVXNJQ3FhSUJiQl92YlVTOGdzU2VyZF9xSmQ3UnZJSzRlaG9DandmczZpdjNuMG1LY1VwcVhfWUhYWktWbmNCNE5TSHo3NEdFZ0NYN3daa1h0V1dCWTg0b01Hc1NSdWNqRnlPQktySURxM2ZQQlMzRzd2eFd5WFJOd0E?oc=5)
+
+2026-12-06
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMilgFBVV95cUxNclY4MVBLMjdlSVNoNzVkRHQyVFlYVXNJQ3FhSUJiQl92YlVTOGdzU2VyZF9xSmQ3UnZJSzRlaG9DandmczZpdjNuMG1LY1VwcVhfWUhYWktWbmNCNE5TSHo3NEdFZ0NYN3daa1h0V1dCWTg0b01Hc1NSdWNqRnlPQktySURxM2ZQQlMzRzd2eFd5WFJOd0E?oc=5)
+
+---
+
+### [Should We Still Transplant in Multiple Myeloma? Evaluating the Role of Autologous Stem Cell Transplant in the Era of Novel Immunotherapies - Pharmacy Times](https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ3VwUng4NVVqTHp4aEhGRHRHOVlTWVA5VTEzYWFlZ2w3b25aVG9KcjhrazBUczh6ck1GZVRxalFPVnJqQ0ZvQ2JxTnVSX2hxVmVwZDJua3hFcTJHUm9TRWx4a0pNWjNzZU1GUmJsLVZDZVpYcVF6NnlLNzFDR0t1SkRyejlFT3NjZG9iSENjZVBSMTQ2dG00Q2R1bzRpZDdlVXlPc05VeThjd0JGV2w2RG1wWHk1d0JycXNiLU9qNzFOUHkzX1JHS1dsR25UYjBOWEhDbVBONV90SE8tWDVrNXdJUVpaeE9pdzRHV01PZno3VHpNTWp5aGxZeVhKVjBoNEE?oc=5)
+
+2026-12-06
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ3VwUng4NVVqTHp4aEhGRHRHOVlTWVA5VTEzYWFlZ2w3b25aVG9KcjhrazBUczh6ck1GZVRxalFPVnJqQ0ZvQ2JxTnVSX2hxVmVwZDJua3hFcTJHUm9TRWx4a0pNWjNzZU1GUmJsLVZDZVpYcVF6NnlLNzFDR0t1SkRyejlFT3NjZG9iSENjZVBSMTQ2dG00Q2R1bzRpZDdlVXlPc05VeThjd0JGV2w2RG1wWHk1d0JycXNiLU9qNzFOUHkzX1JHS1dsR25UYjBOWEhDbVBONV90SE8tWDVrNXdJUVpaeE9pdzRHV01PZno3VHpNTWp5aGxZeVhKVjBoNEE?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 6th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTFBNZTlyUVpuS21FUHRmWlZvLS1EdktBT0N4T2d0RUtqMTB5YmJhbGRNdllrRkxqYi0zckVZdlg4TU5LenIwR3hsWHphY19OUzF3dVNmbTdUdkJjbVBpQzU3UzByVlZ2WGl1aDdvWHV3?oc=5)
+
+2026-12-06
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBNZTlyUVpuS21FUHRmWlZvLS1EdktBT0N4T2d0RUtqMTB5YmJhbGRNdllrRkxqYi0zckVZdlg4TU5LenIwR3hsWHphY19OUzF3dVNmbTdUdkJjbVBpQzU3UzByVlZ2WGl1aDdvWHV3?oc=5)
+
+---
+
+### [FDA clears EXENT for myeloma monitoring](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTUycDVOeFVrZDNUcFhTem1vc1FWSXFTMmNFeXlyS1BOb2xYdjhVNjEtcy1ZRERpeVB0R3lwRm90SFVTb2J3WVhJV29jLVNhcXN1Zl8yUDVmVHRCTGluOWNKRnhXSEMtUGlpMlZJWmF0U2tGTFl5SmowLU52c0xJZ2JUUV9OaVdya25jNFVudkh5QVhBTFlCM3VBYjNVZDZUMlhiLXdkak5PZ0NQMTd0WXJLZWprYzZn?oc=5)
+
+2026-12-05
+
+Source: [SelectScience](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTUycDVOeFVrZDNUcFhTem1vc1FWSXFTMmNFeXlyS1BOb2xYdjhVNjEtcy1ZRERpeVB0R3lwRm90SFVTb2J3WVhJV29jLVNhcXN1Zl8yUDVmVHRCTGluOWNKRnhXSEMtUGlpMlZJWmF0U2tGTFl5SmowLU52c0xJZ2JUUV9OaVdya25jNFVudkh5QVhBTFlCM3VBYjNVZDZUMlhiLXdkak5PZ0NQMTd0WXJLZWprYzZn?oc=5)
+
+---
 
 ### [Inflammatory Polyarthritis Evolving Into Secondary Haemophagocytic Lymphohistiocytosis in a Patient With Multiple Myeloma in Remission: A Case of Prolonged Diagnostic Uncertainty](https://news.google.com/rss/articles/CBMi1gJBVV95cUxNdEJ3S0d2QjdjMzdlR29uN0pTTjRWN0dZZUdOdHc4bmFiQTBFczlSY1J6MnlTWkxXVUVDT3FfUW5IVk9YdmJJNkFleDB2TTJ6czJTeDhBdHgyeUQtNmFGeFpNY2NVU1V4cDBQNXNJV01MbTBTeTB4c0c0M25HQzQzaGRiVk9oTkJlYVZwbXBIVzZnTnpFMndIRVc5THFwM3B4cWs1QmJPeTFldGZaV1NtdUEwNkVKUnN1a3ZMalRtYWwwSlozT01vTW1FVHI3bG9vRHB0WnNjTS1GSHd4NHh6NjZNUC1CV3E2UWJzdFJHUGRRRHhhZW9IUXZiT0FQTUdkT3FnRVoya1U5M09SN0JfLVJvd0ZDUWpNdEt5WUd0S1JycElsdEg2UWhBWDYtYVUtZDFydXZlZ2hZS0RyamhxYi1Md0hFY3hadzByY3hFUmlMTTBEQkE?oc=5)
 
