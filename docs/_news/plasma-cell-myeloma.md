@@ -3,9 +3,9 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 9 articles, 1 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 10 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Chemo, T-Cell Redirection Yield Best Responses After Talquetamab in Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGJUQm14OVBaNFF0ZEVKVlZaaHhQdW5ySGhSR3RtNDFQNkVfNGlEeFU0dUxsa2FueTExbEdUX3ZwWU0xRjF4U2NpRWVjY2lMU2JDa1kyTTBhRWtieG1Yc3pBUUZZRHRySTF4N1hoRUdJaENtd3dmZTA0MWdFRmNvM0paZkR2ZEZIYWk5SWllblV1UlRxam9OY1IwRUliZVh4VGZhc25HbndVdnIweUE?oc=5)
+
+2026-12-08
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGJUQm14OVBaNFF0ZEVKVlZaaHhQdW5ySGhSR3RtNDFQNkVfNGlEeFU0dUxsa2FueTExbEdUX3ZwWU0xRjF4U2NpRWVjY2lMU2JDa1kyTTBhRWtieG1Yc3pBUUZZRHRySTF4N1hoRUdJaENtd3dmZTA0MWdFRmNvM0paZkR2ZEZIYWk5SWllblV1UlRxam9OY1IwRUliZVh4VGZhc25HbndVdnIweUE?oc=5)
+
+---
 
 ### [Sydney team uses blood CTCs to flag myeloma resistance - the limbic](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVNPMXRwY0EzNi0zM3BCQjVFMzFWU1VyS0syNnVidHE1WGVHVUVwV0xSMGpiaTJIV3dDN0RWLWF1VFY0aDN0eFlFMkFRcEtPOUNVdldrUllWWTktT2hMTWx4RW5pRUdnd3hmX1FiZWNoc0p6aEpPSDJxaEhjVlNPMmdfLTBrYXNRN3Fzay03dmhSeU0?oc=5)
 

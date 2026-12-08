@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 13 articles, 1 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 14 articles, 1 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Study Shows Chemotherapy Duration Shapes Mesothelioma Survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG5CVGVnTEN6TVRLWmtYZnljNnA1ZVJBYV91MVhNZWR1b3hqU0QtdVBIbENpUHlud0R4NUdqVHJyLThYemlOakxGVUI5VEM3ZlRUZEpDNzFsTEYxV1JDcC1GUWh6emZFMlFQb2xEM2p5MFMzWHN5czJkang3ai1mRHRFT2ZYNmdqZXdJRVQwYlduUnNpbGZRY2RBRnotNDhyakQ3S2JrWmlGUQ?oc=5)
+
+2026-12-08
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG5CVGVnTEN6TVRLWmtYZnljNnA1ZVJBYV91MVhNZWR1b3hqU0QtdVBIbENpUHlud0R4NUdqVHJyLThYemlOakxGVUI5VEM3ZlRUZEpDNzFsTEYxV1JDcC1GUWh6emZFMlFQb2xEM2p5MFMzWHN5czJkang3ai1mRHRFT2ZYNmdqZXdJRVQwYlduUnNpbGZRY2RBRnotNDhyakQ3S2JrWmlGUQ?oc=5)
+
+---
 
 ### [Mesothelioma Talc Case to Remain Where Victim Wants It](https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVBEeTI4RDVKN1pRdllQNUxRVDduaExFWXA4Rm5iSkE2WFJQYm9LVkdjQU92bTQzclVpOEM1Q29CbjMyM1VfTTljMW15U2Nnby1VTDlaYjl2WnRHUDR5dW52VERVUXpqZGNVU2pBa2xVZGN5b25Sck53OTV6cUNzQWdEa3NwWFJaZmZxcGxfN2tvMHVPOTdhTGxheTZzczA?oc=5)
 

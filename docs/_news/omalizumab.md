@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Omalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [European Commission Approves Amneal’s Adcomfo®, An Omalizumab Biosimilar To XOLAIR - Legal 500](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTJtUmZCdlMtVU9zNGZtbHRPSHRoN0Vyc0JJeTdfOFQ4TER2V0dvbDZFbWNLX29kSC1maDNXd00zXy1JaFpVdzNPRmhvNHdOZGJBOGhKSWxiaHVYUUlFSk5mWWYtVEdqUl82aWVRWnJINkxnSDFuME9nbXVraWczLUhqSC1ZeWpCby1mLVlUX0RqaXpjNk41U281RkRhc3VncXI3eHBLQ2NxN2J6M0RaZmR1NlhLdWlNWjRvNGw0N29aUGU1OVNhcjEwY0pYQnlPb1pROGNXZmxwVkdmNkx0SXV0VkRCbTJVdGt0U2xSNDV2SzQ2R2FVZ1ZJazE?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Omalizumab</span>
+
+<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
+
+Source: [Legal 500](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTJtUmZCdlMtVU9zNGZtbHRPSHRoN0Vyc0JJeTdfOFQ4TER2V0dvbDZFbWNLX29kSC1maDNXd00zXy1JaFpVdzNPRmhvNHdOZGJBOGhKSWxiaHVYUUlFSk5mWWYtVEdqUl82aWVRWnJINkxnSDFuME9nbXVraWczLUhqSC1ZeWpCby1mLVlUX0RqaXpjNk41U281RkRhc3VncXI3eHBLQ2NxN2J6M0RaZmR1NlhLdWlNWjRvNGw0N29aUGU1OVNhcjEwY0pYQnlPb1pROGNXZmxwVkdmNkx0SXV0VkRCbTJVdGt0U2xSNDV2SzQ2R2FVZ1ZJazE?oc=5)
+
+---
 
 ### [Rethinking Atopic Dermatitis Through the Lens of Type 2 Inflammation - Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTJHSUFIV3VTelRmeDJLMTFuZDRMOGlkQjlBcjJGMGVuREE4clM0dTVYYU1SUjh4Z0Y4ZmtFMEJVT1hsc211NHd4WjlIQmYwQ3d2MkFrVm1rWGZTQmYwbEdpN2QtclRhLXhFMllpdEdtNDhTTERSVFV1b0I3YVlacWFkNnRDb0g3UnoydTFrSF9KNjhaa094b1J1R3JBUXI3b2JPWFpqN3RjUQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 <li>postinfectious vasculitis</li>
 <li>post-bacterial disorder</li>
 <li>post-infectious syndrome</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Red Eye Alert: Health Experts Warn Against Misdiagnosing Conjunctivitis as Apollo - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82QmxuQUFRMk9OUmhHeUJPSDVONDJtMkh0cE5FM1NpbG9DMUlDa1VvbEdRSFZtTUg2T1dsTmhkakVYNDVGWi04a1F0ZGJ3YzRmcFlWWUJmYmtRSjZBd1c40gFcQVVfeXFMT3VXdUk0VnMzNXlmWnhYdXFfSFUzNTZSeXVhX1NJTE41Und4Z3V2bXVnYjZwQ2lTMjNXbXVaZzM3YW1YWFBscDE3a0ZQYVdLNnEteENXOVA3ZmRjeGY?oc=5)
+
+2026-12-07 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L4)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82QmxuQUFRMk9OUmhHeUJPSDVONDJtMkh0cE5FM1NpbG9DMUlDa1VvbEdRSFZtTUg2T1dsTmhkakVYNDVGWi04a1F0ZGJ3YzRmcFlWWUJmYmtRSjZBd1c40gFcQVVfeXFMT3VXdUk0VnMzNXlmWnhYdXFfSFUzNTZSeXVhX1NJTE41Und4Z3V2bXVnYjZwQ2lTMjNXbXVaZzM3YW1YWFBscDE3a0ZQYVdLNnEteENXOVA3ZmRjeGY?oc=5) · [Modern Ghana](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5MkV1MVl6T0Z2a01JR0JLTHVyTEs4bkxUSVVVT3JNbE05WXlxZ3ptN0NDd0pyTThYS0ZEUDFhRkYxSlZ3dTlGTGRoNUM1ZFJETmdUd3hIXy1pd3RV0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5) · [3News](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbGRYdE15bm5PZmdUV3ZNNlFMcERTMEVwMzRtZ2o3dHdNdnI4RERNLTV2WXNLYl9tN1N0cmZLQlg5ODdlY3NROEVIaWNKZ0R2T2E4Y0x1NVpiRVlPbS0xeGQwNV8xYk9oVmZJaVhSZ05jc2F2Qnc5OEdLNDZkeFRVcmNYWEZSUQ?oc=5)
+
+---
 
 ### [What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
 

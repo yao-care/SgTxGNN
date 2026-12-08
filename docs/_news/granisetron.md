@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Granisetron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 <li>bronchitis</li>
 <li>cold urticaria</li>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Red Eye Alert: Health Experts Warn Against Misdiagnosing Conjunctivitis as Apollo - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82QmxuQUFRMk9OUmhHeUJPSDVONDJtMkh0cE5FM1NpbG9DMUlDa1VvbEdRSFZtTUg2T1dsTmhkakVYNDVGWi04a1F0ZGJ3YzRmcFlWWUJmYmtRSjZBd1c40gFcQVVfeXFMT3VXdUk0VnMzNXlmWnhYdXFfSFUzNTZSeXVhX1NJTE41Und4Z3V2bXVnYjZwQ2lTMjNXbXVaZzM3YW1YWFBscDE3a0ZQYVdLNnEteENXOVA3ZmRjeGY?oc=5)
+
+2026-12-07 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82QmxuQUFRMk9OUmhHeUJPSDVONDJtMkh0cE5FM1NpbG9DMUlDa1VvbEdRSFZtTUg2T1dsTmhkakVYNDVGWi04a1F0ZGJ3YzRmcFlWWUJmYmtRSjZBd1c40gFcQVVfeXFMT3VXdUk0VnMzNXlmWnhYdXFfSFUzNTZSeXVhX1NJTE41Und4Z3V2bXVnYjZwQ2lTMjNXbXVaZzM3YW1YWFBscDE3a0ZQYVdLNnEteENXOVA3ZmRjeGY?oc=5) · [Modern Ghana](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5MkV1MVl6T0Z2a01JR0JLTHVyTEs4bkxUSVVVT3JNbE05WXlxZ3ptN0NDd0pyTThYS0ZEUDFhRkYxSlZ3dTlGTGRoNUM1ZFJETmdUd3hIXy1pd3RV0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5) · [3News](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbGRYdE15bm5PZmdUV3ZNNlFMcERTMEVwMzRtZ2o3dHdNdnI4RERNLTV2WXNLYl9tN1N0cmZLQlg5ODdlY3NROEVIaWNKZ0R2T2E4Y0x1NVpiRVlPbS0xeGQwNV8xYk9oVmZJaVhSZ05jc2F2Qnc5OEdLNDZkeFRVcmNYWEZSUQ?oc=5)
+
+---
 
 ### [Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5)
 

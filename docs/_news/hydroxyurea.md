@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Hydroxyurea?">
-<strong>Hydroxyurea</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
+<strong>Hydroxyurea</strong> currently has <strong>34 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <p><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
@@ -47,6 +47,26 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
+
+---
+
+### [Keytruda delayed cancer progression in a subset of metastatic breast cancer patients—but the trial did not show longer survival - Medical Daily](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlVPVVE3OE5VT29aZjVBbWdUYnlRQ2NnZGJScVhoa1Bzam5lZHkwTTkzUXNsWUdyYURYbG10SWNXSkx0cUtJNTVDV2dVdzZBbFNnWmtaSEdxNWllZ19XRTVRX05zbkR5QzBFUWlxOVBpSk9kUjlmSGo3dU9janE1aTVaQ3dDSTh4VWgyQzdkMlhrZGJvR3c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlVPVVE3OE5VT29aZjVBbWdUYnlRQ2NnZGJScVhoa1Bzam5lZHkwTTkzUXNsWUdyYURYbG10SWNXSkx0cUtJNTVDV2dVdzZBbFNnWmtaSEdxNWllZ19XRTVRX05zbkR5QzBFUWlxOVBpSk9kUjlmSGo3dU9janE1aTVaQ3dDSTh4VWgyQzdkMlhrZGJvR3c?oc=5)
+
+---
+
+### [More than half of high-risk breast cancer patients avoided chemotherapy in the RIBOLARIS trial—but survival results are still pending - Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3NvRUtOSEJsbDk5RDl6aS1jVnB5YlJsUnk0ZWlySU9HUUVHVldmVWVjOEFQTHRQdERhNGRtRUVYWmwwY0ptQWJFZUJZWFZZeno2ZWhuNXlFQm5RdlJPQjRTd20xcTdPcGNXYW1veGVaeTA5eFNmSkNBUUtRay14QkN4c25uZk9zOVFKbDQwS3pHb0pZakhBdXhFWkRtQURmbWhnQWpB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3NvRUtOSEJsbDk5RDl6aS1jVnB5YlJsUnk0ZWlySU9HUUVHVldmVWVjOEFQTHRQdERhNGRtRUVYWmwwY0ptQWJFZUJZWFZZeno2ZWhuNXlFQm5RdlJPQjRTd20xcTdPcGNXYW1veGVaeTA5eFNmSkNBUUtRay14QkN4c25uZk9zOVFKbDQwS3pHb0pZakhBdXhFWkRtQURmbWhnQWpB?oc=5)
 
 ---
 

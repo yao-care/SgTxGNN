@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,9 +28,9 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">staphylococcus aureus infection<span class="indication-tag">📰 MRSA</span></li>
-<li>chronic rhinosinusitis</li>
+<li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic rhinosinusitis</span></li>
 <li>chronic ethmoidal sinusitis</li>
-<li>sinusitis</li>
+<li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>paratyphoid fever</li>
 <li>bronchitis</li>
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (9)
+
+### [Sinus Dilation Devices Market To 2035: Chronic Sinusitis Burden Supports Growth - News and Statistics](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlJnT2FOV2ZfZTdwajRMWU1icVJraDA4QXVUNnBtN1piaDVId3p4NnJMQUl4ajdtS1U3LTVsS1dQY2dJUGVtd1FRZklRb0phYjdvZ2JabU5XU24wU1lMQmxrNkd5YXk0bFZycFFWTU82ZEYteVBleFNkVTJQQ0VjbnRnMDBwQS1nWElKOGdiU0FPVkRFeDBkbDhnTG1GM3FnZ196cl9hWUlmd1hfTXItbk1XV3M0azg3OFpiT1Z2UXoxZE5DX0NULUtYZkFkNTdrTTVKOUtJOGJ0NDJx?oc=5)
+
+2026-12-07 <span class="news-indication-tag">chronic sinusitis</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “chronic sinusitis” → predicted indication “chronic rhinosinusitis” (L5); “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlJnT2FOV2ZfZTdwajRMWU1icVJraDA4QXVUNnBtN1piaDVId3p4NnJMQUl4ajdtS1U3LTVsS1dQY2dJUGVtd1FRZklRb0phYjdvZ2JabU5XU24wU1lMQmxrNkd5YXk0bFZycFFWTU82ZEYteVBleFNkVTJQQ0VjbnRnMDBwQS1nWElKOGdiU0FPVkRFeDBkbDhnTG1GM3FnZ196cl9hWUlmd1hfTXItbk1XV3M0azg3OFpiT1Z2UXoxZE5DX0NULUtYZkFkNTdrTTVKOUtJOGJ0NDJx?oc=5)
+
+---
+
+### [chronic rhinosinusitis with nasal polyps (CRSwNP) treatment](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWFnQkRwU0hPVGhMamFsMVVwWmRPa2RqRnJ6M2YzY3piRlFrMDRJVHpFbFdjRXlxbmVJUW5Vbl9DOERMdVEzblluWFQwNzFabzdpbm1SMVJ6a2E3Um10WkdXVko2dEJkdUVDNjFPQjNrazVSdFVOb3BqTG93TnF1VldRSkdrRmxMU0xQSHYzYl8tNk1ybksyOQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWFnQkRwU0hPVGhMamFsMVVwWmRPa2RqRnJ6M2YzY3piRlFrMDRJVHpFbFdjRXlxbmVJUW5Vbl9DOERMdVEzblluWFQwNzFabzdpbm1SMVJ6a2E3Um10WkdXVko2dEJkdUVDNjFPQjNrazVSdFVOb3BqTG93TnF1VldRSkdrRmxMU0xQSHYzYl8tNk1ybksyOQ?oc=5)
+
+---
+
+### [Sinusitis Drugs Market in Canada: Size, Trends and Forecast to 2035](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVV9sMkZUME8xcnkwS2VxUllHRV8wY1RmN1FzTEV5eWxsTFhpV1ZVdTN1QWtkN0ZoVk1OSmZ4dnhIanFYNF9acE5oc1UtdkpYZWhyUlJMOTVQQzd6aWt6LU1XaU85RjQybWxlSFRMMGRGa1N2VXBUMzZ3LTUxMFpJelctdkVJeGV3MU02Z2QxRGtXYXg4VktRR1dfeWhrSXMwRU55c093?oc=5)
+
+2026-12-05 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVV9sMkZUME8xcnkwS2VxUllHRV8wY1RmN1FzTEV5eWxsTFhpV1ZVdTN1QWtkN0ZoVk1OSmZ4dnhIanFYNF9acE5oc1UtdkpYZWhyUlJMOTVQQzd6aWt6LU1XaU85RjQybWxlSFRMMGRGa1N2VXBUMzZ3LTUxMFpJelctdkVJeGV3MU02Z2QxRGtXYXg4VktRR1dfeWhrSXMwRU55c093?oc=5)
+
+---
 
 ### [Ray Nicholson: from MRSA infection to starring in The Mosquito Bowl](https://news.google.com/rss/articles/CBMisgFBVV95cUxNYk5xanl6a1MxaW0zM2p1aHJsTEZqTnZQckdzb1owbndxMVNkejFlcHZMMDFGTHRLLVpjU0RwUkVlRG1QTERsRWRZNHoyd1Faa1ByTjhDbWpfYkwwcGx5OEdmZTBWNmlqR1FBTlVHNTZ4SWhVRE1keTVpaGFNY2dka3BOTXN0ZkVNWW0zYjFTLWxTdHRiS1FUQkRHbTE4WEx0bWRDUDlWVVV1dmlPMkMzbUln?oc=5)
 
@@ -50,6 +80,16 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
 
 Source: [Foro3D](https://news.google.com/rss/articles/CBMisgFBVV95cUxNYk5xanl6a1MxaW0zM2p1aHJsTEZqTnZQckdzb1owbndxMVNkejFlcHZMMDFGTHRLLVpjU0RwUkVlRG1QTERsRWRZNHoyd1Faa1ByTjhDbWpfYkwwcGx5OEdmZTBWNmlqR1FBTlVHNTZ4SWhVRE1keTVpaGFNY2dka3BOTXN0ZkVNWW0zYjFTLWxTdHRiS1FUQkRHbTE4WEx0bWRDUDlWVVV1dmlPMkMzbUln?oc=5)
+
+---
+
+### [New-Onset Vitiligo Associated With Dupilumab Therapy in a Patient With Chronic Rhinosinusitis With Nasal Polyps: A Case Report](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
+
+2026-12-03 <span class="news-drug-tag">Dupilumab</span> <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
 
 ---
 

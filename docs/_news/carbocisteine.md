@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Carbocisteine?">
-<strong>Carbocisteine</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
+<strong>Carbocisteine</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Respiratory infections this winter: what to watch out for and how to stay protected - The Hindu](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRkR3NjYzVU9qRVpkU3c0SmdBbFk4eTdmTGg0WjBuaFJwU1JwWURjVDc0QnpVWTA2VWZ3QkwteHc4UzhtVHJVOE9vZFlwaTlVSWdaVExRQVg1dU1Ub0J0bGpUSVY3U0ZTaVpjeU9jd2xteVg4Y3FfbVdUdEh5bEdQNHJVTnBKRHdrX1hlR00zMmx5UjVSby1tWlBHLTVDMktiSXh4X1dxN3RmZ2hXSTVSOWI0RTlZenp4SHNhV1V6c2tiMXB6R0dyTzNDcFN2WHNlYzNlckpCSm9XX1nSAeIBQVVfeXFMUE5wekJvNU9LRjlfVjZ2a0tnZGdKbDhkWUFTMDFsQjhoaTkySllWRnFsUUJoWTUwbFhoSy13dmdqY2ltZzRWM0R0Y1VRUU1zMEFhQTVJRTNtLURxVmR1ZV90dHpFdVJIS0dqYk5QaW8yS1EtOFdlWkhyOFlBdDhSYXBROGdLOGhvLUl1b0l4Ri1xdnU5aVRGUkQ2bVY5TmUtX29wUV8tdWdoTzRabFk3TmNqclVGamJ4bGtJLV9yNElnZDM1ZW1iYXktaWpkMEpIdU1MNHRpOERCSE5fQXlXaXRTdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRkR3NjYzVU9qRVpkU3c0SmdBbFk4eTdmTGg0WjBuaFJwU1JwWURjVDc0QnpVWTA2VWZ3QkwteHc4UzhtVHJVOE9vZFlwaTlVSWdaVExRQVg1dU1Ub0J0bGpUSVY3U0ZTaVpjeU9jd2xteVg4Y3FfbVdUdEh5bEdQNHJVTnBKRHdrX1hlR00zMmx5UjVSby1tWlBHLTVDMktiSXh4X1dxN3RmZ2hXSTVSOWI0RTlZenp4SHNhV1V6c2tiMXB6R0dyTzNDcFN2WHNlYzNlckpCSm9XX1nSAeIBQVVfeXFMUE5wekJvNU9LRjlfVjZ2a0tnZGdKbDhkWUFTMDFsQjhoaTkySllWRnFsUUJoWTUwbFhoSy13dmdqY2ltZzRWM0R0Y1VRUU1zMEFhQTVJRTNtLURxVmR1ZV90dHpFdVJIS0dqYk5QaW8yS1EtOFdlWkhyOFlBdDhSYXBROGdLOGhvLUl1b0l4Ri1xdnU5aVRGUkQ2bVY5TmUtX29wUV8tdWdoTzRabFk3TmNqclVGamJ4bGtJLV9yNElnZDM1ZW1iYXktaWpkMEpIdU1MNHRpOERCSE5fQXlXaXRTdw?oc=5)
+
+---
 
 ### [Drinks that help lower uric acid and reduce kidney pressure](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDJfcklrRHFXdTJsZzZSZEtjb3BxcF9PZG5nNU1LRUNYc2UwNHhka0txOUZKd2xFWGNJUkljWHNXd1RJVHZJclNCTmdTS3FleGI1YUJRNi1FYnkyd0liekZrYkFvWWVRS3U3QzJNZjdqOHY0Y1VCNVNWckh2aFRPZkFRM0piZ1NBeUZ4SVlERmlEQkwwaWZFTjI4dGJrNFp0NWJPYk05ekJBMmFM?oc=5)
 

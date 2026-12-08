@@ -3,7 +3,7 @@ layout: default
 title: "breast cancer (female breast carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer (female breast carcinoma). 19 articles, 8 related drugs."
+description: "Health news about breast cancer (female breast carcinoma). 21 articles, 8 related drugs."
 permalink: /news/female-breast-carcinoma/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer (female breast carcinoma)?">
-<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>19 news articles</strong> and 8 related drugs.
+<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>21 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,13 +37,29 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (19)
+## Related News (21)
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
 2026-12-08
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
+
+---
+
+### [Keytruda delayed cancer progression in a subset of metastatic breast cancer patients—but the trial did not show longer survival - Medical Daily](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlVPVVE3OE5VT29aZjVBbWdUYnlRQ2NnZGJScVhoa1Bzam5lZHkwTTkzUXNsWUdyYURYbG10SWNXSkx0cUtJNTVDV2dVdzZBbFNnWmtaSEdxNWllZ19XRTVRX05zbkR5QzBFUWlxOVBpSk9kUjlmSGo3dU9janE1aTVaQ3dDSTh4VWgyQzdkMlhrZGJvR3c?oc=5)
+
+2026-12-08
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlVPVVE3OE5VT29aZjVBbWdUYnlRQ2NnZGJScVhoa1Bzam5lZHkwTTkzUXNsWUdyYURYbG10SWNXSkx0cUtJNTVDV2dVdzZBbFNnWmtaSEdxNWllZ19XRTVRX05zbkR5QzBFUWlxOVBpSk9kUjlmSGo3dU9janE1aTVaQ3dDSTh4VWgyQzdkMlhrZGJvR3c?oc=5)
+
+---
+
+### [More than half of high-risk breast cancer patients avoided chemotherapy in the RIBOLARIS trial—but survival results are still pending - Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3NvRUtOSEJsbDk5RDl6aS1jVnB5YlJsUnk0ZWlySU9HUUVHVldmVWVjOEFQTHRQdERhNGRtRUVYWmwwY0ptQWJFZUJZWFZZeno2ZWhuNXlFQm5RdlJPQjRTd20xcTdPcGNXYW1veGVaeTA5eFNmSkNBUUtRay14QkN4c25uZk9zOVFKbDQwS3pHb0pZakhBdXhFWkRtQURmbWhnQWpB?oc=5)
+
+2026-12-08
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3NvRUtOSEJsbDk5RDl6aS1jVnB5YlJsUnk0ZWlySU9HUUVHVldmVWVjOEFQTHRQdERhNGRtRUVYWmwwY0ptQWJFZUJZWFZZeno2ZWhuNXlFQm5RdlJPQjRTd20xcTdPcGNXYW1veGVaeTA5eFNmSkNBUUtRay14QkN4c25uZk9zOVFKbDQwS3pHb0pZakhBdXhFWkRtQURmbWhnQWpB?oc=5)
 
 ---
 

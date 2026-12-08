@@ -3,7 +3,7 @@ layout: default
 title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 25 articles, 1 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 28 articles, 1 related drugs."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (25)
+## Related News (28)
 
 ### [Dietary Exposure To Common Food Contaminants Linked To Hypertension, Diabetes, And Cardiovascular Disease - Eurasia Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOUtaSEFYLVQ5Z3RoQUhsYlQxaDFjTkVWN1hBczJzVk85TUp6UWdjV3ZieHc1RzhIVE5KS3hHUzd4Q3V1dXpnTXV0WDllM3hDZS03ODM3dDZoVkY2a1ZmVzl3V0NkNkRmQkpXazc3MlBTLTdwWDFRcDdFaHJQNk01RjJ6X3dhQWY5YVZDR29iWTRobGNWTzNaWVdDTUpBb0h0dlNBVk9STlZ5eHQ3dVRsWXl1b2FzbWhXWHA0Nm5jaHZFVVpQd3FfTXBtM09LZmhfZXJsTzU2anV0TFk?oc=5)
 
@@ -48,6 +48,14 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcD
 
 ---
 
+### [Relief Cardiovascular raises $62M to develop smart heart failure implant](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXhwbmx5SlZ3aVdxQm9SM2xNSy1JN2dzcmRMNFg1MmdoZUdFNHpzVWRLRFRWdkNGNGFZT0taQkF6Rk1Xb0xjOTl0RkNKcWVQWWhwdjF3ckljZS1rT04xNEtocVVOekR0dy1BTGFJZ09Mc0RHRk4wYjJQUWk2Q2JUUnpuUEZfbGRpZzBDRmtjSDNPTUk3LU92ZWYzMThvcHU1?oc=5)
+
+2026-12-07
+
+Source: [MassDevice](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXhwbmx5SlZ3aVdxQm9SM2xNSy1JN2dzcmRMNFg1MmdoZUdFNHpzVWRLRFRWdkNGNGFZT0taQkF6Rk1Xb0xjOTl0RkNKcWVQWWhwdjF3ckljZS1rT04xNEtocVVOekR0dy1BTGFJZ09Mc0RHRk4wYjJQUWk2Q2JUUnpuUEZfbGRpZzBDRmtjSDNPTUk3LU92ZWYzMThvcHU1?oc=5)
+
+---
+
 ### [Machine learning moderately predicts myocardial injury after on-pump bypass surgery](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDM0a2w4Q00tZkxlZFcyX2ZZU01lNWUtRlc0c05CR21QRkt6b3YwbmRqZkRpOWlsVU40MG9GMTVVUHBsdUdkTEZ1bURsZTVZa3dhSzdoUTZ3R3NzZFJmc3YwdjdpTU9jVWZFRU1zZmdKVEVfWXNwYnR5Z2VBb18xeGJSX1VPLTFOdFI4RzlZWUhvZmx3NU9yc1BqNGFOc0xQc2lrNXdqMlFZNTNV?oc=5)
 
 2026-12-07
@@ -56,11 +64,27 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxNU
 
 ---
 
+### [Sleep apnea test signals flag heart failure without ECG in new study](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHloX2FjUGdnNER2LVNsWjVIU3Nqc3JqOVdNYTE0MF9VN0lXWE9ocGZLVmtHeDFDRkxUWjVPNVo3SmUxQy10VTN0RXBRSlNqQkRNMmZycXl4Z25USVp6cGRuVkhJRnQ2M3VKVkJVZk5qWldOY1FzWGpqclE5RmJ5TmxSb0thZ0xpcno5SnJXSXl4MmUxYjJPMA?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHloX2FjUGdnNER2LVNsWjVIU3Nqc3JqOVdNYTE0MF9VN0lXWE9ocGZLVmtHeDFDRkxUWjVPNVo3SmUxQy10VTN0RXBRSlNqQkRNMmZycXl4Z25USVp6cGRuVkhJRnQ2M3VKVkJVZk5qWldOY1FzWGpqclE5RmJ5TmxSb0thZ0xpcno5SnJXSXl4MmUxYjJPMA?oc=5)
+
+---
+
 ### [Review Finds Uneven Evidence for Copper-Driven Cell Death in Cardiovascular Disease](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVdTN0xGOTB1N1dITjhzSTIta2V2SzU2NW9tSFNMSUo3NUcxa3RrSGg5T2xhdk5nTlFORUhHXzNKNUpHWjBzQVZLak9hbDNRalJUNEhWZFM4U05HRnV5NEQyTVBJX0FuZlpsSXE4WWx1c3ZiRmFtRTk5blg3MWRpamszZDZsSF9ndEltWEZVRGFTWHBXaktQQlI1QzJhRWptaGh1RVRab1hjWGFP?oc=5)
 
 2026-12-06
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVdTN0xGOTB1N1dITjhzSTIta2V2SzU2NW9tSFNMSUo3NUcxa3RrSGg5T2xhdk5nTlFORUhHXzNKNUpHWjBzQVZLak9hbDNRalJUNEhWZFM4U05HRnV5NEQyTVBJX0FuZlpsSXE4WWx1c3ZiRmFtRTk5blg3MWRpamszZDZsSF9ndEltWEZVRGFTWHBXaktQQlI1QzJhRWptaGh1RVRab1hjWGFP?oc=5)
+
+---
+
+### [Wilt Chamberlain Cause of Death: Congestive Heart Failure and the Final Decline of the NBA's 100-Point Legend](https://news.google.com/rss/articles/CBMizgFBVV95cUxObnV6b1puczdjcmV6ZFlpcVdBbHVJRXI3bjkySE9tQjgzTnFRMndxejMzanZ1M2FjSG1oMVg0RkhOZElUelAzYUhqcWlhTHhjZ0I5dm1GQ1VQdEZpRTBKTEs3V0hvX2NPVVUzb2Rqd1VTRVRqUTE1ZUl6Y1ItZGdLYzh2Rk8yS2dPR09rSjRINVFTQVNIYWliS1prTUt5dGV0SndaS2VRMTZrbkRXZjZEVFp6emljN0VjRk5XLXpWVXRkOFk2enpwamx1UGh1dw?oc=5)
+
+2026-12-05
+
+Source: [mcgoo.com.au](https://news.google.com/rss/articles/CBMizgFBVV95cUxObnV6b1puczdjcmV6ZFlpcVdBbHVJRXI3bjkySE9tQjgzTnFRMndxejMzanZ1M2FjSG1oMVg0RkhOZElUelAzYUhqcWlhTHhjZ0I5dm1GQ1VQdEZpRTBKTEs3V0hvX2NPVVUzb2Rqd1VTRVRqUTE1ZUl6Y1ItZGdLYzh2Rk8yS2dPR09rSjRINVFTQVNIYWliS1prTUt5dGV0SndaS2VRMTZrbkRXZjZEVFp6emljN0VjRk5XLXpWVXRkOFk2enpwamx1UGh1dw?oc=5)
 
 ---
 

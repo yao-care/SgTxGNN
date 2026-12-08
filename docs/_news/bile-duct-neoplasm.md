@@ -1,0 +1,86 @@
+---
+layout: default
+title: "cholangiocarcinoma (bile duct neoplasm) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about cholangiocarcinoma (bile duct neoplasm). 6 articles, 1 related drugs."
+permalink: /news/bile-duct-neoplasm/
+last_modified_at: 2026-12-08
+---
+
+# cholangiocarcinoma (bile duct neoplasm) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about cholangiocarcinoma (bile duct neoplasm)?">
+<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “cholangiocarcinoma” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/lactulose/' | relative_url }}">Lactulose</a></li>
+</ul>
+</div>
+
+## Related News (6)
+
+### [FDA Approved OncoSil Post-Approval Study Protocol for Distal Cholangiocarcinoma in the U.S](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jaTdfcE9JRXN5Tm5UbzNoZERSZkUtLWNHVVdUYUJ0TFZZYW1IUDJOZkltZ2tCR2R3ck5NUGhiR1NsY1R3RUxvblVrVmZwem5WVkZSRkRWNmtLQ1hfNEtvejloQVZybzVLdzkzekxzbl9TMUo1X0VR?oc=5)
+
+2026-12-08
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jaTdfcE9JRXN5Tm5UbzNoZERSZkUtLWNHVVdUYUJ0TFZZYW1IUDJOZkltZ2tCR2R3ck5NUGhiR1NsY1R3RUxvblVrVmZwem5WVkZSRkRWNmtLQ1hfNEtvejloQVZybzVLdzkzekxzbl9TMUo1X0VR?oc=5)
+
+---
+
+### [GENFIT (GNFT) Advanced GNS561 Program After Positive Early-Stage Results In Bile Duct Cancer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUmwxdG1ZZjZyV0N3OGNvSkZVQ2NmT2Vsd0dLbFh0WDBMSE1mZjRsUlE0MVlUUnRQMDFrbUVQYjkxX1BLb3MwZFpPT1E4cXZZM1M1eXRzTnk2VmhUb2d4VXdfTVhtY1ZibjBKcnI2dGh4NFl4WWozX1RoZ200dmhpWGxPOHNDc0J6TWhPSFJzclpuM2FlbE5NT3JCanFERzdRTEpuR282Y1JHQXp1aThRbkpqckMw?oc=5)
+
+2026-12-08
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUmwxdG1ZZjZyV0N3OGNvSkZVQ2NmT2Vsd0dLbFh0WDBMSE1mZjRsUlE0MVlUUnRQMDFrbUVQYjkxX1BLb3MwZFpPT1E4cXZZM1M1eXRzTnk2VmhUb2d4VXdfTVhtY1ZibjBKcnI2dGh4NFl4WWozX1RoZ200dmhpWGxPOHNDc0J6TWhPSFJzclpuM2FlbE5NT3JCanFERzdRTEpuR282Y1JHQXp1aThRbkpqckMw?oc=5)
+
+---
+
+### [GENFIT: Positive Data from Phase 1b Study of GNS561 in Cholangiocarcinoma Support Launch of Phase 2a - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnRMWW9FaWxnRXQ3cm8taUViS3FXQXU0ZGNjUTNfai10Mi1sYVBlYUZUUTdvV2h3NW1lSnFQaDNqUDJ6cGlWRFV6QkZEVG1JWHBONEkzU0RSeG9hQkdpWWRjY1FkT1k2X3QwZUdBdllTb1dFSVB4NmJHNHJuOWRpRXk3Vk0?oc=5)
+
+2026-12-07
+
+Source: [Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnRMWW9FaWxnRXQ3cm8taUViS3FXQXU0ZGNjUTNfai10Mi1sYVBlYUZUUTdvV2h3NW1lSnFQaDNqUDJ6cGlWRFV6QkZEVG1JWHBONEkzU0RSeG9hQkdpWWRjY1FkT1k2X3QwZUdBdllTb1dFSVB4NmJHNHJuOWRpRXk3Vk0?oc=5)
+
+---
+
+### [STRONG II Trial Highlights Challenges in Standardizing SBRT for Perihilar Cholangiocarcinoma](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkT2ctYzJ1WW52NHllX0ZZN0o0MUhNOHRJcWk2aHFXUjFTQ2gzVU8xelRWTTRoODNtSFgyeEJxVmFVR0p1QjBYanY0bGtfUm5ERTNZOXpzY1lBRWxnck5R?oc=5)
+
+2026-12-05
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkT2ctYzJ1WW52NHllX0ZZN0o0MUhNOHRJcWk2aHFXUjFTQ2gzVU8xelRWTTRoODNtSFgyeEJxVmFVR0p1QjBYanY0bGtfUm5ERTNZOXpzY1lBRWxnck5R?oc=5)
+
+---
+
+### [New machine learning method could make cholangiocarcinoma molecular subtyping faster, more accessible - Mayo Clinic News Network](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZzlTUHRlMlljWF9sWS1YY3NQQlFuRE9HcTk3VGxVLVhpMG5sQjA1X2RDenEwUFpjd2hVOHVRajdFQ3lqX2sxZTVMNHltU2RwOWNnYk5mVWY3eXVlUXhaY0dVdmU0X29mSzBEZmUzeldOMUwyaTZINWQ1cC1ENHoxYUR0Ty1HWG9yZkZMVDRkR2FJdzRQVFlFUjB1V04xam85R3FnY0RlT2pDZnpHdFdtWHZzbnFnU1ZKbXBQQURyTWg0REl1YURtX0hPVUVGelF1ampvTXp4VUJrM2FucnY1ag?oc=5)
+
+2026-12-04
+
+Source: [Mayo Clinic News Network](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZzlTUHRlMlljWF9sWS1YY3NQQlFuRE9HcTk3VGxVLVhpMG5sQjA1X2RDenEwUFpjd2hVOHVRajdFQ3lqX2sxZTVMNHltU2RwOWNnYk5mVWY3eXVlUXhaY0dVdmU0X29mSzBEZmUzeldOMUwyaTZINWQ1cC1ENHoxYUR0Ty1HWG9yZkZMVDRkR2FJdzRQVFlFUjB1V04xam85R3FnY0RlT2pDZnpHdFdtWHZzbnFnU1ZKbXBQQURyTWg0REl1YURtX0hPVUVGelF1ampvTXp4VUJrM2FucnY1ag?oc=5)
+
+---
+
+### [Cholangiocarcinoma Clinical Trials Update 2026: Phase-Wise](https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTBuajgxYU5zRThFaTNCYU1NSlBmT2ZmcG1XRjctME1nNXdQNFBKYl91NnRYTkNLZ0tCaXZNTjltLUhGMFRvN2dzcnR0VnN6MXF4VlZaSlBNTllaRncySXQ4Q1ZTUXZvOS1tRDJLa2puWUdLRnpBUlUzdEJsS3JpclEwZnFZV0JUSG5kZjUxdlZvVmtwdnVDeg?oc=5)
+
+2026-12-03
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTBuajgxYU5zRThFaTNCYU1NSlBmT2ZmcG1XRjctME1nNXdQNFBKYl91NnRYTkNLZ0tCaXZNTjltLUhGMFRvN2dzcnR0VnN6MXF4VlZaSlBNTllaRncySXQ4Q1ZTUXZvOS1tRDJLa2puWUdLRnpBUlUzdEJsS3JpclEwZnFZV0JUSG5kZjUxdlZvVmtwdnVDeg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

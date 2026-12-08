@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>14 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>15 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li>congenital hypotrichosis milia</li>
 <li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li>diffuse alopecia areata</li>
-<li>congestive heart failure</li>
+<li class="indication-matched">congestive heart failure<span class="indication-tag">📰 congestive heart failure</span></li>
 <li>acute pulmonary heart disease</li>
 <li>respiratory failure</li>
 </ul></li>
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Wilt Chamberlain Cause of Death: Congestive Heart Failure and the Final Decline of the NBA's 100-Point Legend](https://news.google.com/rss/articles/CBMizgFBVV95cUxObnV6b1puczdjcmV6ZFlpcVdBbHVJRXI3bjkySE9tQjgzTnFRMndxejMzanZ1M2FjSG1oMVg0RkhOZElUelAzYUhqcWlhTHhjZ0I5dm1GQ1VQdEZpRTBKTEs3V0hvX2NPVVUzb2Rqd1VTRVRqUTE1ZUl6Y1ItZGdLYzh2Rk8yS2dPR09rSjRINVFTQVNIYWliS1prTUt5dGV0SndaS2VRMTZrbkRXZjZEVFp6emljN0VjRk5XLXpWVXRkOFk2enpwamx1UGh1dw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [mcgoo.com.au](https://news.google.com/rss/articles/CBMizgFBVV95cUxObnV6b1puczdjcmV6ZFlpcVdBbHVJRXI3bjkySE9tQjgzTnFRMndxejMzanZ1M2FjSG1oMVg0RkhOZElUelAzYUhqcWlhTHhjZ0I5dm1GQ1VQdEZpRTBKTEs3V0hvX2NPVVUzb2Rqd1VTRVRqUTE1ZUl6Y1ItZGdLYzh2Rk8yS2dPR09rSjRINVFTQVNIYWliS1prTUt5dGV0SndaS2VRMTZrbkRXZjZEVFp6emljN0VjRk5XLXpWVXRkOFk2enpwamx1UGh1dw?oc=5)
+
+---
 
 ### ['Would You Date A Bald Guy?': Man In His 20s Seeks Women's Honest Opinion On Early Hair Loss; Reddit Reacts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW1PaDlIemxObDlSa1h1ZUxRczhHWXVLZ05ydjF5ZW9YSnhGWmZFWTZ6Y3ItUnJPUlRhMFI3c0RCR2h5ZGp1ZTF6U3B2WVdlRGZOVjRlNk5SMUVFdk96N3ZYaGNPcXFDSTd1LWZ3UmhRTk5ydnM2MGtaSFFkeEt4MTh2TmN6SnBoaTNmOVBRUGRRSm9rbzVQUy1tY2JRTEVvZTZnVVkwejBPUkoxTFpnMTJvWW1iYWFFMWpuOHpwSThVVlp6UnVvcXhrTEw0MWUyamppRnExMEg1YUtJOTFBN2RIWdIB6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr?oc=5)
 
