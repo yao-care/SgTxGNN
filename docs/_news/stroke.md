@@ -3,7 +3,7 @@ layout: default
 title: "cerebrovascular (stroke) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cerebrovascular (stroke). 26 articles, 1 related drugs."
+description: "Health news about cerebrovascular (stroke). 34 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about cerebrovascular (stroke)?">
-<strong>cerebrovascular (stroke)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<strong>cerebrovascular (stroke)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “cerebrovascular” and
 </ul>
 </div>
 
-## Related News (26)
+## Related News (34)
+
+### [Migraine, smoking both associated with premature stroke - Medical Xpress](https://news.google.com/rss/articles/CBMib0FVX3lxTE95Sk16R2V4aDZQZUlpMFZTdS1mVlRMaTN5ck1EdTZ2eTJOT3FtOF9UUDMxUnhzVkg4OXc0aHFIWVdIeUFVZUtlUGdKTE5lYUhPcC1Hd0dzZ3FIb1V0WjhmZmNzOUJscXBqWGtRSFpYYw?oc=5)
+
+2026-12-08
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMib0FVX3lxTE95Sk16R2V4aDZQZUlpMFZTdS1mVlRMaTN5ck1EdTZ2eTJOT3FtOF9UUDMxUnhzVkg4OXc0aHFIWVdIeUFVZUtlUGdKTE5lYUhPcC1Hd0dzZ3FIb1V0WjhmZmNzOUJscXBqWGtRSFpYYw?oc=5)
+
+---
+
+### [Chris Murphy Shares Stroke Recovery Update and Leaves Rehab](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IVEtoWFVRS1lsODl4MHRydXJYR011b1Nfa0dKNTR6c1g5czFMUVE3MURsQXlyODZtaFFhT1kyVnVDcE13bmYzVkl4LTVuZzFhRWFUNG4tb3I5SWo1YTZHRzhOM2NlOVJw?oc=5)
+
+2026-12-07
+
+Source: [bsinews.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IVEtoWFVRS1lsODl4MHRydXJYR011b1Nfa0dKNTR6c1g5czFMUVE3MURsQXlyODZtaFFhT1kyVnVDcE13bmYzVkl4LTVuZzFhRWFUNG4tb3I5SWo1YTZHRzhOM2NlOVJw?oc=5)
+
+---
+
+### [Chris Murphy Leaves Stroke Rehabilitation and Plans Return Home](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xMV9qN2VSaURmaDNvdzNOSkFrWFNnSXF1OFJUUlAwd18zUXpMSklkcWNrajBIRHVZeUJuQ2VRRlVOUEttRmVydXdrQ1FYZmJVWnNEc2J4SUgzQ1VJVmVsSzRaMEEtdnh0VTVSZU5LRQ?oc=5)
+
+2026-12-07
+
+Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xMV9qN2VSaURmaDNvdzNOSkFrWFNnSXF1OFJUUlAwd18zUXpMSklkcWNrajBIRHVZeUJuQ2VRRlVOUEttRmVydXdrQ1FYZmJVWnNEc2J4SUgzQ1VJVmVsSzRaMEEtdnh0VTVSZU5LRQ?oc=5)
+
+---
+
+### [Sen. Chris Murphy shares first video update since stroke, will leave rehab this week - KOKI FOX 23](https://news.google.com/rss/articles/CBMimwJBVV95cUxNZnFMekpUUTNQSkxVMnQ4MzRiNEhmdHhfbjlSWEthZEtlMGhyMGhhYndvM2lJbmNyNGxIa3FreldCSGExYmZ4M1dXLVZBUzVnWnBCUWppaFpreHRIUFU5Y09QTEtYdmVVYmdnNTh1ZXNsVkhLb3Q1dGw4LVBneTZBR3BnX0VtbWpOVlh0UWthalJOOHBCWXNIR01IbmpXbzk2aXlxOFJTRFJnSlRJVzhCdmxrSXcxNU5jRmNaMW9mMWJ5SXVaWDBzWmdxNXJVcnRMX0lHa0VOUVF2N0x5SXdwOUFURnF4Q2FwNTlqeGtOOEZFRVRmM0w5LWJUMjJfZkdrUWJxM3NWellSWmtObFFZVHpibFItZHUzMnFv?oc=5)
+
+2026-12-07
+
+Source: [KOKI FOX 23](https://news.google.com/rss/articles/CBMimwJBVV95cUxNZnFMekpUUTNQSkxVMnQ4MzRiNEhmdHhfbjlSWEthZEtlMGhyMGhhYndvM2lJbmNyNGxIa3FreldCSGExYmZ4M1dXLVZBUzVnWnBCUWppaFpreHRIUFU5Y09QTEtYdmVVYmdnNTh1ZXNsVkhLb3Q1dGw4LVBneTZBR3BnX0VtbWpOVlh0UWthalJOOHBCWXNIR01IbmpXbzk2aXlxOFJTRFJnSlRJVzhCdmxrSXcxNU5jRmNaMW9mMWJ5SXVaWDBzWmdxNXJVcnRMX0lHa0VOUVF2N0x5SXdwOUFURnF4Q2FwNTlqeGtOOEZFRVRmM0w5LWJUMjJfZkdrUWJxM3NWellSWmtObFFZVHpibFItZHUzMnFv?oc=5) · [WSET](https://news.google.com/rss/articles/CBMimgJBVV95cUxNZWsyNFJUTEdrd2Y3X2ZIcjd4WndDaHZkQlFyRVpzUDNJQ3ZUbXRXOXNkT3ppWUJOZ3ZFRzZrb2gtVFJjcjR2UlpySC16aF9HZzc0WlAwZFlJdE40LXZnRUc5TnpXVW9KMlp5bWpGbzVKak16SFBfb1NoMXFLZ1FyXzlYZ3cyQTB4aDRnWFk5S2VWZlo3aGVxY0ZHWHEtTVJiT0I5V1BWMUpqRFo2QXFzVHRXdkdkb1k4ckFDaVQwSWdoZEktWXN6UmpGWElGSFByMm5mVGpQdXlOYy1MdVBrc29iYW51TXBuYmFFcmNrNS02RlFfeXVjelJ5ZU5WZHIxRzQwSlRsVzZqUjFSTUhtOGEwMXRWLXgtY2c?oc=5) · [National News Desk](https://news.google.com/rss/articles/CBMiugJBVV95cUxNWmlObEZmQl96RS1wOHhOYV94VHlmZm52ZnVJUEY1SjBLOURvXzVRTl9jTUZHSTM4N2Zoc2c0OXE1bmNjMFg1dW11MnFldUlhTmlkVm1uVVFzdWNEMEFTMHNwXy1uN05rUFdsczBHU0xLOEJ6dk1LRFhHNUY1SGI3by1MRF81TXFjWHNEeEdzc3RLMDh5MjBOX2hyOHNYVmF0a3dXd09GblhsaDhzZUktMi14eWlaMlVuQzF6ZXdwOW4xZ2taQ1gybzB3UEtDSldhU2JDYkh1WDdMWGpra0NLMlJVQTdVY3FOR1dPRDBQUklBcDNyQzMwUy13VmxYZU1VZ01HcWZXNGRZWHlybEJOODI0WDZwa3d3bmNSYzhvUi14V3RfRnNWQXRhTWg2SlZzNHRPVHdjbUw1QQ?oc=5)
+
+---
+
+### ['I'm going to be alright': Murphy speaks publicly for first time since suffering stroke](https://news.google.com/rss/articles/CBMihgFBVV95cUxPSlRxOFpyNkhOXzRuMTFmN2JjMHhmOElBdnplMG0zcE02bkxuWmo2SmJZZkVFR3VwZlh2d3RkbmlfdHpxY2xWNHBicnVLUXRlUW9qbGRPZDhGb0x4ZEtsdG42bVlQNDZrLWdWeFZsWTJmaXNITHVfZHVSd2t6alBIbklYS1pBUQ?oc=5)
+
+2026-12-07
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMihgFBVV95cUxPSlRxOFpyNkhOXzRuMTFmN2JjMHhmOElBdnplMG0zcE02bkxuWmo2SmJZZkVFR3VwZlh2d3RkbmlfdHpxY2xWNHBicnVLUXRlUW9qbGRPZDhGb0x4ZEtsdG42bVlQNDZrLWdWeFZsWTJmaXNITHVfZHVSd2t6alBIbklYS1pBUQ?oc=5)
+
+---
+
+### [Murphy announces he will be released from rehab following stroke - News 12 - Hudson Valley](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSVM5NWZmdkFmVk51Mm5CLW96MDRGZnZCcDhMRmhPZHdkYVFwWGYyYWFXeXJrVWJHV0pyeU5LeUN0cV96VTE5aVU3SVVBdktJamkxMWdfSGV2ekZ1WEtiMW1wVmVKMk52aGEtS01HaUJDZ2oweFZfUTZ5STVMNkhwZ3RSeUJqdVF1WExTZXQ1Ylc4bVpSN19QVkJSa1g?oc=5)
+
+2026-12-07
+
+Source: [News 12 - Hudson Valley](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSVM5NWZmdkFmVk51Mm5CLW96MDRGZnZCcDhMRmhPZHdkYVFwWGYyYWFXeXJrVWJHV0pyeU5LeUN0cV96VTE5aVU3SVVBdktJamkxMWdfSGV2ekZ1WEtiMW1wVmVKMk52aGEtS01HaUJDZ2oweFZfUTZ5STVMNkhwZ3RSeUJqdVF1WExTZXQ1Ylc4bVpSN19QVkJSa1g?oc=5)
+
+---
+
+### [Chris Murphy Health Update: Senator to Be Released From Rehab After Stroke](https://news.google.com/rss/articles/CBMifkFVX3lxTE1oZVhUVWJIWXdIZmhQdnBoZVBMaGo4VDQtTUp3RTRucS1MalNfUDlOVmpfYkVYMW5sRTNJdjBXa2R1Z2NQTHZmNlFVN05xWWtHcTZVb3NwZ3gtU0hVUHlHS2FXM3lzMklWUEhqNEFKYlp1MkpGdnNITkFocDNlZw?oc=5)
+
+2026-12-07
+
+Source: [Newsweek](https://news.google.com/rss/articles/CBMifkFVX3lxTE1oZVhUVWJIWXdIZmhQdnBoZVBMaGo4VDQtTUp3RTRucS1MalNfUDlOVmpfYkVYMW5sRTNJdjBXa2R1Z2NQTHZmNlFVN05xWWtHcTZVb3NwZ3gtU0hVUHlHS2FXM3lzMklWUEhqNEFKYlp1MkpGdnNITkFocDNlZw?oc=5)
+
+---
+
+### [Chris Murphy shares first video since stroke - The Hill](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRTY1OUNQTmtSLWNudmpjbDZSLWRUdzc3R00xZ3d1dlVQMElnUjlMdXVNX0tHbl9NV0JXbGlnVEJObXh1bUxGVTctYTMxM0JJcGNzSjNIREFDelhucjdwcWdqYWFCNFhmSzBNdEVsLVU2Zld0UnVSVld0V2FvQ3BCRdIBhgFBVV95cUxNbkowbFo3U1JKSV82TzlLSEJEandmMUt3NENEVVppenFkbm9OTUVrZS13NkpXSHZwQjd3UUMyTklYN2lXWlFra2JiRkNkNFNLdlVVajVab3diSWg3NUVhYUprNnUwZkJfcjBlT0NxYzdfbERHQkhTRkc5d2p1TzFEa2Iwbm1oUQ?oc=5)
+
+2026-12-07
+
+Source: [The Hill](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRTY1OUNQTmtSLWNudmpjbDZSLWRUdzc3R00xZ3d1dlVQMElnUjlMdXVNX0tHbl9NV0JXbGlnVEJObXh1bUxGVTctYTMxM0JJcGNzSjNIREFDelhucjdwcWdqYWFCNFhmSzBNdEVsLVU2Zld0UnVSVld0V2FvQ3BCRdIBhgFBVV95cUxNbkowbFo3U1JKSV82TzlLSEJEandmMUt3NENEVVppenFkbm9OTUVrZS13NkpXSHZwQjd3UUMyTklYN2lXWlFra2JiRkNkNFNLdlVVajVab3diSWg3NUVhYUprNnUwZkJfcjBlT0NxYzdfbERHQkhTRkc5d2p1TzFEa2Iwbm1oUQ?oc=5)
+
+---
 
 ### [Ischemic stroke leaves Visalia mom needing round-the-clock care](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWxYMmp5NnhvQjNsUFRkTDMydHFQdFNWSlpXQmo5cTB0U2tRVTJDQ3VrVEk5M3IzenJJU3NzaVhUem95WnN5VG5HMUttTk1DYThwVHZaVHdvaVRVTG05UEc1c3MyZ2w4bHg4RXdGZUlJc295ZVFOejc1SU53TG9zemFhZ1Rjd1FXTmdyMzEzR3NRaW11T0lVR3VsUXNjWGpt?oc=5)
 

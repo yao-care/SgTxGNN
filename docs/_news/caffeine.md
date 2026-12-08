@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Migraine, smoking both associated with premature stroke - Medical Xpress](https://news.google.com/rss/articles/CBMib0FVX3lxTE95Sk16R2V4aDZQZUlpMFZTdS1mVlRMaTN5ck1EdTZ2eTJOT3FtOF9UUDMxUnhzVkg4OXc0aHFIWVdIeUFVZUtlUGdKTE5lYUhPcC1Hd0dzZ3FIb1V0WjhmZmNzOUJscXBqWGtRSFpYYw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMib0FVX3lxTE95Sk16R2V4aDZQZUlpMFZTdS1mVlRMaTN5ck1EdTZ2eTJOT3FtOF9UUDMxUnhzVkg4OXc0aHFIWVdIeUFVZUtlUGdKTE5lYUhPcC1Hd0dzZ3FIb1V0WjhmZmNzOUJscXBqWGtRSFpYYw?oc=5)
+
+---
 
 ### [Alicia Wolf Uses Cooking to Raise Migraine Awareness](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWg1QVRsbERoQ01HT1hwMlBnZTBlNzZ2NEp2NnE2S2MwanRId0ItdjZNUVZZa2VpbExaQkNoOWZFZWtnMWJvZlFZTUdTWEdDSlU5WWIwOUlPZWlLNzZfSTdsay1tR2RIQXhDUUZHY05QWU1kX1NJMXByQmJaQXJKelltNWRnNGtv?oc=5)
 
