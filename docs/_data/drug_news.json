@@ -3,43 +3,58 @@
     {
       "url": "/news/abacavir/",
       "title": "Abacavir News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv/",
       "title": "AIDS (hiv) News",
-      "count": 8
+      "count": 10
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/acarbose/": [
     {
       "url": "/news/acarbose/",
       "title": "Acarbose News",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 9
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 11
     }
   ],
   "/drugs/acebutolol/": [
     {
       "url": "/news/acebutolol/",
       "title": "Acebutolol News",
-      "count": 5
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "hypertensive (hypertension) News",
-      "count": 5
+      "count": 14
     }
   ],
   "/drugs/acetazolamide/": [
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 4
+      "count": 6
+    },
+    {
+      "url": "/news/hypertrophic-cardiomyopathy/",
+      "title": "hypertrophic cardiomyopathy News",
+      "count": 2
+    },
+    {
+      "url": "/news/cardiomyopathy/",
+      "title": "cardiomyopathy News",
+      "count": 2
     },
     {
       "url": "/news/intestinal-obstruction/",
@@ -75,12 +90,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/alverine/": [
@@ -121,12 +136,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "Amiodarone News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/trichotillomania/",
@@ -198,36 +213,41 @@
     {
       "url": "/news/articaine/",
       "title": "Articaine News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/atazanavir/": [
     {
       "url": "/news/atazanavir/",
       "title": "Atazanavir News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv/",
       "title": "AIDS (hiv) News",
-      "count": 8
+      "count": 10
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/atenolol/": [
     {
       "url": "/news/atenolol/",
       "title": "Atenolol News",
-      "count": 5
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "hypertensive (hypertension) News",
-      "count": 5
+      "count": 14
     }
   ],
   "/drugs/atezolizumab/": [
@@ -235,6 +255,18 @@
       "url": "/news/atezolizumab/",
       "title": "Atezolizumab News",
       "count": 3
+    }
+  ],
+  "/drugs/atorvastatin/": [
+    {
+      "url": "/news/atorvastatin/",
+      "title": "Atorvastatin News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/atropine/": [
@@ -350,6 +382,11 @@
       "count": 50
     },
     {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "count": 1
+    },
+    {
       "url": "/news/relapsing-remitting-multiple-sclerosis/",
       "title": "relapsing-remitting multiple sclerosis News",
       "count": 1
@@ -400,31 +437,41 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Bicalutamide News",
-      "count": 12
+      "count": 19
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 12
+      "count": 19
     }
   ],
   "/drugs/bictegravir/": [
     {
       "url": "/news/bictegravir/",
       "title": "Bictegravir News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv/",
       "title": "AIDS (hiv) News",
-      "count": 8
+      "count": 10
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/bimatoprost/": [
     {
       "url": "/news/bimatoprost/",
       "title": "Bimatoprost News",
-      "count": 25
+      "count": 34
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "hypertensive (hypertension) News",
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
@@ -435,40 +482,35 @@
       "url": "/news/glaucoma/",
       "title": "intraocular pressure (glaucoma) News",
       "count": 7
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "hypertensive (hypertension) News",
-      "count": 5
     }
   ],
   "/drugs/biotin/": [
     {
       "url": "/news/biotin/",
       "title": "Biotin News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/bosentan/": [
     {
       "url": "/news/bosentan/",
       "title": "Bosentan News",
-      "count": 13
-    },
-    {
-      "url": "/news/gout/",
-      "title": "uric acid (gout) News",
-      "count": 8
+      "count": 23
     },
     {
       "url": "/news/hypertension/",
       "title": "hypertensive (hypertension) News",
-      "count": 5
+      "count": 14
+    },
+    {
+      "url": "/news/gout/",
+      "title": "uric acid (gout) News",
+      "count": 9
     }
   ],
   "/drugs/bromazepam/": [
@@ -528,24 +570,34 @@
     {
       "url": "/news/busulfan/",
       "title": "Busulfan News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
       "title": "myelodysplastic syndrome News",
       "count": 2
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/cabazitaxel/": [
     {
       "url": "/news/cabazitaxel/",
       "title": "Cabazitaxel News",
-      "count": 12
+      "count": 20
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 12
+      "count": 19
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/cabergoline/": [
@@ -564,12 +616,12 @@
     {
       "url": "/news/cabotegravir/",
       "title": "Cabotegravir News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv/",
       "title": "AIDS (hiv) News",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/cabozantinib/": [
@@ -627,12 +679,12 @@
     {
       "url": "/news/carbocisteine/",
       "title": "Carbocisteine News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/carfilzomib/": [
@@ -873,12 +925,12 @@
     {
       "url": "/news/colchicine/",
       "title": "Colchicine News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/copper/": [
@@ -945,12 +997,12 @@
     {
       "url": "/news/daptomycin/",
       "title": "Daptomycin News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/dasatinib/": [
@@ -980,6 +1032,23 @@
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "SCLC (small cell lung carcinoma) News",
       "count": 13
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "count": 1
+    }
+  ],
+  "/drugs/deferasirox/": [
+    {
+      "url": "/news/deferasirox/",
+      "title": "Deferasirox News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/desonide/": [
@@ -1082,12 +1151,17 @@
     {
       "url": "/news/dolutegravir/",
       "title": "Dolutegravir News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv/",
       "title": "AIDS (hiv) News",
-      "count": 8
+      "count": 10
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/dorzolamide/": [
@@ -1147,12 +1221,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Dronedarone News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/stroke/",
       "title": "cerebrovascular (stroke) News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cerebral-infarction/",
@@ -1197,36 +1271,75 @@
     {
       "url": "/news/efavirenz/",
       "title": "Efavirenz News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv/",
       "title": "AIDS (hiv) News",
-      "count": 8
+      "count": 10
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
+    }
+  ],
+  "/drugs/eltrombopag/": [
+    {
+      "url": "/news/eltrombopag/",
+      "title": "Eltrombopag News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/empagliflozin/": [
     {
       "url": "/news/empagliflozin/",
       "title": "Empagliflozin News",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 9
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 11
     }
   ],
   "/drugs/emtricitabine/": [
     {
       "url": "/news/emtricitabine/",
       "title": "Emtricitabine News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv/",
       "title": "AIDS (hiv) News",
-      "count": 8
+      "count": 10
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
+    }
+  ],
+  "/drugs/entecavir/": [
+    {
+      "url": "/news/entecavir/",
+      "title": "Entecavir News",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "hepatitis A (hepatitis a virus infection) News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/enzalutamide/": [
@@ -1300,12 +1413,17 @@
     {
       "url": "/news/etravirine/",
       "title": "Etravirine News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv/",
       "title": "AIDS (hiv) News",
-      "count": 8
+      "count": 10
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/everolimus/": [
@@ -1372,12 +1490,12 @@
     {
       "url": "/news/fimasartan/",
       "title": "Fimasartan News",
-      "count": 5
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "hypertensive (hypertension) News",
-      "count": 5
+      "count": 14
     }
   ],
   "/drugs/finasteride/": [
@@ -1474,6 +1592,18 @@
       "count": 6
     }
   ],
+  "/drugs/fulvestrant/": [
+    {
+      "url": "/news/fulvestrant/",
+      "title": "Fulvestrant News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
+    }
+  ],
   "/drugs/galantamine/": [
     {
       "url": "/news/galantamine/",
@@ -1486,10 +1616,32 @@
       "count": 1
     }
   ],
+  "/drugs/gemfibrozil/": [
+    {
+      "url": "/news/gemfibrozil/",
+      "title": "Gemfibrozil News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
+    }
+  ],
   "/drugs/glecaprevir/": [
     {
       "url": "/news/glecaprevir/",
       "title": "Glecaprevir News",
+      "count": 3
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "hepatitis A (hepatitis a virus infection) News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
       "count": 1
     },
     {
@@ -1502,12 +1654,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Glimepiride News",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 9
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 11
     }
   ],
   "/drugs/glycerin/": [
@@ -1577,12 +1729,12 @@
     {
       "url": "/news/hydroxyurea/",
       "title": "Hydroxyurea News",
-      "count": 25
+      "count": 32
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 12
+      "count": 19
     },
     {
       "url": "/news/ovarian-cancer/",
@@ -1599,12 +1751,12 @@
     {
       "url": "/news/ifosfamide/",
       "title": "Ifosfamide News",
-      "count": 14
+      "count": 21
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 12
+      "count": 19
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
@@ -1616,12 +1768,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Iloprost News",
-      "count": 5
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "hypertensive (hypertension) News",
-      "count": 5
+      "count": 14
     }
   ],
   "/drugs/imipenem/": [
@@ -1672,6 +1824,13 @@
       "count": 2
     }
   ],
+  "/drugs/iodine/": [
+    {
+      "url": "/news/iodine/",
+      "title": "Iodine News",
+      "count": 1
+    }
+  ],
   "/drugs/ioversol/": [
     {
       "url": "/news/ioversol/",
@@ -1712,29 +1871,29 @@
     {
       "url": "/news/irbesartan/",
       "title": "Irbesartan News",
-      "count": 14
-    },
-    {
-      "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 9
+      "count": 23
     },
     {
       "url": "/news/hypertension/",
       "title": "hypertensive (hypertension) News",
-      "count": 5
+      "count": 14
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 11
     }
   ],
   "/drugs/irinotecan/": [
     {
       "url": "/news/irinotecan/",
       "title": "Irinotecan News",
-      "count": 12
+      "count": 19
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 12
+      "count": 19
     }
   ],
   "/drugs/iron/": [
@@ -1801,18 +1960,33 @@
     {
       "url": "/news/lamivudine/",
       "title": "Lamivudine News",
-      "count": 2
+      "count": 11
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 2
+      "count": 10
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/ledipasvir/": [
     {
       "url": "/news/ledipasvir/",
       "title": "Ledipasvir News",
+      "count": 3
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "hepatitis A (hepatitis a virus infection) News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
       "count": 1
     },
     {
@@ -1866,12 +2040,12 @@
     {
       "url": "/news/levothyroxine/",
       "title": "Levothyroxine News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/thyroid-disease/",
       "title": "thyroid (thyroid disease) News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bilateral-renal-agenesis/",
@@ -1912,12 +2086,12 @@
     {
       "url": "/news/lomefloxacin/",
       "title": "Lomefloxacin News",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/heart-valve-disease/",
       "title": "heart valve disease News",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/heart-aneurysm/",
@@ -1929,24 +2103,34 @@
     {
       "url": "/news/lopinavir/",
       "title": "Lopinavir News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv/",
       "title": "AIDS (hiv) News",
-      "count": 8
+      "count": 10
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/lurbinectedin/": [
     {
       "url": "/news/lurbinectedin/",
       "title": "Lurbinectedin News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "motor neurone disease (amyotrophic lateral sclerosis) News",
       "count": 3
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/maraviroc/": [
@@ -1984,12 +2168,12 @@
     {
       "url": "/news/melphalan/",
       "title": "Melphalan News",
-      "count": 13
+      "count": 20
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 12
+      "count": 19
     }
   ],
   "/drugs/memantine/": [
@@ -2038,6 +2222,11 @@
       "count": 13
     },
     {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "count": 1
+    },
+    {
       "url": "/news/myeloid-leukemia/",
       "title": "myeloid leukemia News",
       "count": 1
@@ -2065,18 +2254,23 @@
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
       "count": 50
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "count": 1
     }
   ],
   "/drugs/metoprolol/": [
     {
       "url": "/news/metoprolol/",
       "title": "Metoprolol News",
-      "count": 6
+      "count": 15
     },
     {
       "url": "/news/hypertension/",
       "title": "hypertensive (hypertension) News",
-      "count": 5
+      "count": 14
     },
     {
       "url": "/news/trichotillomania/",
@@ -2141,17 +2335,17 @@
     {
       "url": "/news/minoxidil/",
       "title": "Minoxidil News",
-      "count": 19
+      "count": 28
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "hypertensive (hypertension) News",
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 14
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "hypertensive (hypertension) News",
-      "count": 5
     }
   ],
   "/drugs/mitoxantrone/": [
@@ -2296,12 +2490,12 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/methemoglobinemia/",
@@ -2337,12 +2531,12 @@
     {
       "url": "/news/ocrelizumab/",
       "title": "Ocrelizumab News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "neurological (multiple sclerosis) News",
-      "count": 29
+      "count": 30
     }
   ],
   "/drugs/ofatumumab/": [
@@ -2531,6 +2725,18 @@
       "count": 50
     }
   ],
+  "/drugs/pegaspargase/": [
+    {
+      "url": "/news/pegaspargase/",
+      "title": "Pegaspargase News",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "count": 1
+    }
+  ],
   "/drugs/pembrolizumab/": [
     {
       "url": "/news/pembrolizumab/",
@@ -2578,12 +2784,22 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Pibrentasvir News",
-      "count": 3
+      "count": 12
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 2
+      "count": 10
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "hepatitis A (hepatitis a virus infection) News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     },
     {
       "url": "/news/kyasanur-forest-disease/",
@@ -2611,6 +2827,18 @@
       "url": "/news/seborrheic-dermatitis/",
       "title": "seborrheic dermatitis News",
       "count": 2
+    }
+  ],
+  "/drugs/pitavastatin/": [
+    {
+      "url": "/news/pitavastatin/",
+      "title": "Pitavastatin News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/plerixafor/": [
@@ -2654,16 +2882,28 @@
       "count": 1
     }
   ],
+  "/drugs/pravastatin/": [
+    {
+      "url": "/news/pravastatin/",
+      "title": "Pravastatin News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
+    }
+  ],
   "/drugs/prednisone/": [
     {
       "url": "/news/prednisone/",
       "title": "Prednisone News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "neurological (multiple sclerosis) News",
-      "count": 29
+      "count": 30
     }
   ],
   "/drugs/pregabalin/": [
@@ -2704,12 +2944,12 @@
     {
       "url": "/news/probenecid/",
       "title": "Probenecid News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/procaine/": [
@@ -2738,12 +2978,12 @@
     {
       "url": "/news/propafenone/",
       "title": "Propafenone News",
-      "count": 21
+      "count": 26
     },
     {
       "url": "/news/heart-disease/",
-      "title": "myocardial (heart disease) News",
-      "count": 20
+      "title": "cardiovascular disease (heart disease) News",
+      "count": 25
     },
     {
       "url": "/news/trichotillomania/",
@@ -2768,6 +3008,18 @@
       "count": 4
     }
   ],
+  "/drugs/prucalopride/": [
+    {
+      "url": "/news/prucalopride/",
+      "title": "Prucalopride News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
+    }
+  ],
   "/drugs/quetiapine/": [
     {
       "url": "/news/quetiapine/",
@@ -2784,24 +3036,29 @@
     {
       "url": "/news/raltegravir/",
       "title": "Raltegravir News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv/",
       "title": "AIDS (hiv) News",
-      "count": 8
+      "count": 10
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/ramipril/": [
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
-      "count": 7
+      "count": 16
     },
     {
       "url": "/news/hypertension/",
       "title": "hypertensive (hypertension) News",
-      "count": 5
+      "count": 14
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -2813,12 +3070,12 @@
     {
       "url": "/news/ranibizumab/",
       "title": "Ranibizumab News",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 9
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 11
     }
   ],
   "/drugs/ranitidine/": [
@@ -2832,12 +3089,12 @@
     {
       "url": "/news/rasburicase/",
       "title": "Rasburicase News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/regorafenib/": [
@@ -2850,6 +3107,18 @@
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
       "count": 50
+    }
+  ],
+  "/drugs/remdesivir/": [
+    {
+      "url": "/news/remdesivir/",
+      "title": "Remdesivir News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/ribociclib/": [
@@ -2869,16 +3138,28 @@
       "count": 1
     }
   ],
+  "/drugs/rifampicin/": [
+    {
+      "url": "/news/rifampicin/",
+      "title": "Rifampicin News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
+    }
+  ],
   "/drugs/rifaximin/": [
     {
       "url": "/news/rifaximin/",
       "title": "Rifaximin News",
-      "count": 3
+      "count": 11
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 2
+      "count": 10
     },
     {
       "url": "/news/candidiasis/",
@@ -2890,12 +3171,17 @@
     {
       "url": "/news/rilpivirine/",
       "title": "Rilpivirine News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv/",
       "title": "AIDS (hiv) News",
-      "count": 8
+      "count": 10
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/risankizumab/": [
@@ -2933,12 +3219,17 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Rivaroxaban News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 8
+      "count": 9
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/rivastigmine/": [
@@ -2992,6 +3283,18 @@
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
       "count": 4
+    }
+  ],
+  "/drugs/rosuvastatin/": [
+    {
+      "url": "/news/rosuvastatin/",
+      "title": "Rosuvastatin News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     }
   ],
   "/drugs/salbutamol/": [
@@ -3112,10 +3415,32 @@
       "count": 16
     }
   ],
+  "/drugs/simvastatin/": [
+    {
+      "url": "/news/simvastatin/",
+      "title": "Simvastatin News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
+    }
+  ],
   "/drugs/sofosbuvir/": [
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir News",
+      "count": 3
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "hepatitis A (hepatitis a virus infection) News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
       "count": 1
     },
     {
@@ -3128,12 +3453,12 @@
     {
       "url": "/news/sorafenib/",
       "title": "Sorafenib News",
-      "count": 12
+      "count": 19
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 12
+      "count": 19
     }
   ],
   "/drugs/streptomycin/": [
@@ -3222,12 +3547,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 7
+      "count": 16
     },
     {
       "url": "/news/hypertension/",
       "title": "hypertensive (hypertension) News",
-      "count": 5
+      "count": 14
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -3311,12 +3636,12 @@
     {
       "url": "/news/trabectedin/",
       "title": "Trabectedin News",
-      "count": 12
+      "count": 19
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 12
+      "count": 19
     }
   ],
   "/drugs/trametinib/": [
@@ -3347,17 +3672,17 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 15
+      "count": 24
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "hypertensive (hypertension) News",
+      "count": 14
     },
     {
       "url": "/news/glaucoma/",
       "title": "intraocular pressure (glaucoma) News",
       "count": 7
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "hypertensive (hypertension) News",
-      "count": 5
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -3475,12 +3800,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Valsartan News",
-      "count": 5
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "hypertensive (hypertension) News",
-      "count": 5
+      "count": 14
     }
   ],
   "/drugs/vancomycin/": [
@@ -3507,16 +3832,33 @@
       "count": 4
     }
   ],
+  "/drugs/vedolizumab/": [
+    {
+      "url": "/news/vedolizumab/",
+      "title": "Vedolizumab News",
+      "count": 1
+    }
+  ],
   "/drugs/velpatasvir/": [
     {
       "url": "/news/velpatasvir/",
       "title": "Velpatasvir News",
-      "count": 3
+      "count": 12
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 2
+      "count": 10
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "hepatitis A (hepatitis a virus infection) News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     },
     {
       "url": "/news/kyasanur-forest-disease/",
@@ -3528,24 +3870,29 @@
     {
       "url": "/news/venetoclax/",
       "title": "Venetoclax News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "metastatic cancer (metastatic neoplasm) News",
       "count": 2
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "count": 1
     }
   ],
   "/drugs/vildagliptin/": [
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin News",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 9
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 11
     }
   ],
   "/drugs/vinorelbine/": [
@@ -3576,12 +3923,22 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Voxilaprevir News",
-      "count": 3
+      "count": 12
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 2
+      "count": 10
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "hepatitis A (hepatitis a virus infection) News",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV infection (hiv infectious disease) News",
+      "count": 1
     },
     {
       "url": "/news/kyasanur-forest-disease/",

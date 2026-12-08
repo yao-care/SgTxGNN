@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fimasartan. 3 predicted indications."
 permalink: /news/fimasartan/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Fimasartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Fimasartan?">
-<strong>Fimasartan</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
+<strong>Fimasartan</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,57 @@ This page combines the AI-predicted indications for Fimasartan with the latest h
 <p><a href="{{ '/drugs/fimasartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (14)
+
+### [Dietary Exposure To Common Food Contaminants Linked To Hypertension, Diabetes, And Cardiovascular Disease - Eurasia Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOUtaSEFYLVQ5Z3RoQUhsYlQxaDFjTkVWN1hBczJzVk85TUp6UWdjV3ZieHc1RzhIVE5KS3hHUzd4Q3V1dXpnTXV0WDllM3hDZS03ODM3dDZoVkY2a1ZmVzl3V0NkNkRmQkpXazc3MlBTLTdwWDFRcDdFaHJQNk01RjJ6X3dhQWY5YVZDR29iWTRobGNWTzNaWVdDTUpBb0h0dlNBVk9STlZ5eHQ3dVRsWXl1b2FzbWhXWHA0Nm5jaHZFVVpQd3FfTXBtM09LZmhfZXJsTzU2anV0TFk?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Eurasia Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOUtaSEFYLVQ5Z3RoQUhsYlQxaDFjTkVWN1hBczJzVk85TUp6UWdjV3ZieHc1RzhIVE5KS3hHUzd4Q3V1dXpnTXV0WDllM3hDZS03ODM3dDZoVkY2a1ZmVzl3V0NkNkRmQkpXazc3MlBTLTdwWDFRcDdFaHJQNk01RjJ6X3dhQWY5YVZDR29iWTRobGNWTzNaWVdDTUpBb0h0dlNBVk9STlZ5eHQ3dVRsWXl1b2FzbWhXWHA0Nm5jaHZFVVpQd3FfTXBtM09LZmhfZXJsTzU2anV0TFk?oc=5)
+
+---
+
+### [Dietary exposure to common food contaminants linked to hypertension, diabetes and cardiovascular disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDMtTmlrYTlIc2JiaXUwUE9mS1hLVi1JLUhreHA2VW5pMFFmTEZSMHVOUjVyY3o0WTlSWGdLbWJmSlpYa2NzT09veXF2d21SNkJ4S2pVdER3YmI1bTFsYVU0eUcxREZScWF0UXVBNVpnTlJyZzRxOXZlR1cxYmFud0tMMWxCSzdLak5WTVJR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDMtTmlrYTlIc2JiaXUwUE9mS1hLVi1JLUhreHA2VW5pMFFmTEZSMHVOUjVyY3o0WTlSWGdLbWJmSlpYa2NzT09veXF2d21SNkJ4S2pVdER3YmI1bTFsYVU0eUcxREZScWF0UXVBNVpnTlJyZzRxOXZlR1cxYmFud0tMMWxCSzdLak5WTVJR?oc=5)
+
+---
+
+### [Singapore study highlights role of potassium in managing hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
+
+---
+
+### [Hypertension Disparities Linked to Black Workers’ Time Unemployed - The Journal of Blacks in Higher Education](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZWZGd185ODdxNXJDX3ZXNXJRcUxQRnN3cTg2Z2tENGxjZmgxUTlfMThxMXFXT1ZGMXVnVFhYOFNjemNRRVdqUUk5YjNuaVhOSXJzbXp3ZklCcWJYZ2Nhbi0yMnNUUm02Yy0xZEk0NzlYMU5aZmtfUDhfQXFqRXJrSng0bjRjSEJVMDhEYnJEa1F2NEF1TmEtd1BCeGVqcXp5VUhEUkRGMmJGSGhSaHJkQTVrdmkzN3dVRFczVFpQbmg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Journal of Blacks in Higher Education](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZWZGd185ODdxNXJDX3ZXNXJRcUxQRnN3cTg2Z2tENGxjZmgxUTlfMThxMXFXT1ZGMXVnVFhYOFNjemNRRVdqUUk5YjNuaVhOSXJzbXp3ZklCcWJYZ2Nhbi0yMnNUUm02Yy0xZEk0NzlYMU5aZmtfUDhfQXFqRXJrSng0bjRjSEJVMDhEYnJEa1F2NEF1TmEtd1BCeGVqcXp5VUhEUkRGMmJGSGhSaHJkQTVrdmkzN3dVRFczVFpQbmg?oc=5)
+
+---
+
+### [Gut Fungal-Bacterial Interactions Drive the Development of Hypertension - American Heart Association Journals](https://news.google.com/rss/articles/CBMic0FVX3lxTE5HRGU1UVZUNzBVTjd2cUk4Snp3VG02RHcwVlJqdGhOSmdyR2Q1SnJ0eTY4WTRmdGt2cC0tb2tNUkZhbEZlSVJDNkxFZ0tWVmNIbURleFBTVDg0a1NTc2c2XzFFcVIxVjFPRW91YV9KTE5UT3M?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [American Heart Association Journals](https://news.google.com/rss/articles/CBMic0FVX3lxTE5HRGU1UVZUNzBVTjd2cUk4Snp3VG02RHcwVlJqdGhOSmdyR2Q1SnJ0eTY4WTRmdGt2cC0tb2tNUkZhbEZlSVJDNkxFZ0tWVmNIbURleFBTVDg0a1NTc2c2XzFFcVIxVjFPRW91YV9KTE5UT3M?oc=5)
+
+---
 
 ### [The woman suffered a heart attack after a hypertensive episode.](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlhETzQ2Z0hPQzVBSWczT0p5Y1dFbE1kZENmMDNac2sxTHVXakZqckZrS3lxUVZnS2t6MGtkYTZXSTN6OXFTdGVnSEJpY2FNQTdndEp4a01VMEFDX3cwc0dUaThuazhibThmN254T0dlc0tzQzNDaW5NNDRucU5NOXN3?oc=5)
 
@@ -47,6 +97,36 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlhETz
 
 ---
 
+### [Hypertensive pregnancy signals higher cardiovascular risk across ethnic groups, Perspective notes](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTBQcGNIQ1lVOUpoQVFrUXY1S2UyTjFKNTg5aHQ1Umt6d2g5U2pHSmV6aG9BNUFGdm0zRzV1U3ZUeHYycnFvVUM4NGliYndjbS15dGJJQXVaa3BGM3ZkcTV3RFdET2duYTRiTkFsYXRMLTlyTkxrcWJqOGRVaExndkZOejBXTmQ0OFBlSU03VjB1WDFLLU1vR3N5ak96YXVjY2NaR2ZKbk9iYlhaNVZTTmFqTGROWjlxSWl1Q3Jn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">hypertensive</span>
+
+<span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTBQcGNIQ1lVOUpoQVFrUXY1S2UyTjFKNTg5aHQ1Umt6d2g5U2pHSmV6aG9BNUFGdm0zRzV1U3ZUeHYycnFvVUM4NGliYndjbS15dGJJQXVaa3BGM3ZkcTV3RFdET2duYTRiTkFsYXRMLTlyTkxrcWJqOGRVaExndkZOejBXTmQ0OFBlSU03VjB1WDFLLU1vR3N5ak96YXVjY2NaR2ZKbk9iYlhaNVZTTmFqTGROWjlxSWl1Q3Jn?oc=5)
+
+---
+
+### [Cardiovascular risks after hypertensive pregnancy disorders differ by ethnicity in England](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUxSNEFGNFdnNFNERmx4THFHVmFoM252R1pmRi1sTTBhdDdGVGFOMVRvcjJCRFdvRWJlaFRfaHFKeWlKbnBTMHhsSFBUbHVIZTdzZVB3b3dxMTVWRENPRFR2THk4SVNVckpYRzZCMUxpWWtMV05VbTlUOFFFX2MxOW9aV0s0ZjNpRDNHeUMzbTdLRVI0WjRMdkR3VUVvNjBZUmZFSFhrTWRWOUJzLU9pM2ZwOXhiQQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">hypertensive</span>
+
+<span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUxSNEFGNFdnNFNERmx4THFHVmFoM252R1pmRi1sTTBhdDdGVGFOMVRvcjJCRFdvRWJlaFRfaHFKeWlKbnBTMHhsSFBUbHVIZTdzZVB3b3dxMTVWRENPRFR2THk4SVNVckpYRzZCMUxpWWtMV05VbTlUOFFFX2MxOW9aV0s0ZjNpRDNHeUMzbTdLRVI0WjRMdkR3VUVvNjBZUmZFSFhrTWRWOUJzLU9pM2ZwOXhiQQ?oc=5)
+
+---
+
+### [A study of nearly 3.7 million women found that high blood pressure during pregnancy nearly doubles the ri - The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cUxOb3JFQnY5UFRVMVl5TE9jZ05iWVNGd2ZySzhrWEdNLV81b3l2VURucE5VYXZQOFF4a0V6aWItdFB4YzFvcDg2Nk5CS1FIT1p1S1RtNGlzYkNpdnZEUnBYdEdNQ3RHYUt5YzFidDlBdXdsN0Fzd3NKUDBfV2xuaU5wcFdudHE2UFczZnhqN1VldWVKZnpPYmlwYlJ3OVliLTdweHpuQTRGaTFORlhpaWNGZldBRUxISHpyQUJDLTN3YzdmWnc2U2gtd0dtWnFWOERYb28wS2liUFFhR2FaSmVmVUZVUHZ3a0RoZkQ4VEV1X3FxSkhhcmF6N25DaW1Rci10MmhHbk5FNGdYSlBaZWZQZUxSYmdGbTZVME9YSTdkQk1HSF9lVkhMNGItSFk5aDd2Y01JcHdjU0c5TzZaNjQ5TGRIdkVpdzB0YmxmWDBjTS1iTF83RTFiQWJqZThQQ3I2ZnNpWV9LeWc0LXVSZlBvMmtMYm5WSFhONVBnVE9FTjZLUjF1akxOYTRhUW8yMlNEU3fSAZcDQVVfeXFMUFUtWjJfX1RzdzUtWUwweTJ6TDhZMVZ5MllmSVJPU0JpTjN5ekVzLURWNkRyLTdhbTJxNlg5cmd5ejNyay1vRG94QVNzWjZfUFBvelozX1VQbGVzVzZ6eG4tNmV6cDRNRTh6OVBxMEhUbXB2WklqUVEwUC1MRzhIU1J0TTlwVTZtMlRNZDd2RGstdXNKdmxRd2w4dzgwRWg3N29fUDhvMzFDSl9GNTdBSG9OaUVwRGFvZ3p6dllRcFpvMXQ2QV9wX1AtVy1CTnpvbjJ1Tm9FeldnRktOcElwVGdaUlJJRTYtYUtTaWt0c2xXTVYyT1NWSUd6VnYwcWxPWGR5MjYzRXEzMjNiMzVCUnBWenJHTjVYOHlySER0R2s5VkhvaHE5SnBKQTZPU1RRUm50a1hWb3JUQTdyNzVPeUdBU182dkxqdmMySTR2NWY1LXVlUUV1SUhqODdOZG9ST2tGTm9OVHZzMW91SkxrVF90U1lJUzJqOHpxdU9SOHZPMnJEUHZSd2JuRGpxZlpuSFdzZ2c2bTA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cUxOb3JFQnY5UFRVMVl5TE9jZ05iWVNGd2ZySzhrWEdNLV81b3l2VURucE5VYXZQOFF4a0V6aWItdFB4YzFvcDg2Nk5CS1FIT1p1S1RtNGlzYkNpdnZEUnBYdEdNQ3RHYUt5YzFidDlBdXdsN0Fzd3NKUDBfV2xuaU5wcFdudHE2UFczZnhqN1VldWVKZnpPYmlwYlJ3OVliLTdweHpuQTRGaTFORlhpaWNGZldBRUxISHpyQUJDLTN3YzdmWnc2U2gtd0dtWnFWOERYb28wS2liUFFhR2FaSmVmVUZVUHZ3a0RoZkQ4VEV1X3FxSkhhcmF6N25DaW1Rci10MmhHbk5FNGdYSlBaZWZQZUxSYmdGbTZVME9YSTdkQk1HSF9lVkhMNGItSFk5aDd2Y01JcHdjU0c5TzZaNjQ5TGRIdkVpdzB0YmxmWDBjTS1iTF83RTFiQWJqZThQQ3I2ZnNpWV9LeWc0LXVSZlBvMmtMYm5WSFhONVBnVE9FTjZLUjF1akxOYTRhUW8yMlNEU3fSAZcDQVVfeXFMUFUtWjJfX1RzdzUtWUwweTJ6TDhZMVZ5MllmSVJPU0JpTjN5ekVzLURWNkRyLTdhbTJxNlg5cmd5ejNyay1vRG94QVNzWjZfUFBvelozX1VQbGVzVzZ6eG4tNmV6cDRNRTh6OVBxMEhUbXB2WklqUVEwUC1MRzhIU1J0TTlwVTZtMlRNZDd2RGstdXNKdmxRd2w4dzgwRWg3N29fUDhvMzFDSl9GNTdBSG9OaUVwRGFvZ3p6dllRcFpvMXQ2QV9wX1AtVy1CTnpvbjJ1Tm9FeldnRktOcElwVGdaUlJJRTYtYUtTaWt0c2xXTVYyT1NWSUd6VnYwcWxPWGR5MjYzRXEzMjNiMzVCUnBWenJHTjVYOHlySER0R2s5VkhvaHE5SnBKQTZPU1RRUm50a1hWb3JUQTdyNzVPeUdBU182dkxqdmMySTR2NWY1LXVlUUV1SUhqODdOZG9ST2tGTm9OVHZzMW91SkxrVF90U1lJUzJqOHpxdU9SOHZPMnJEUHZSd2JuRGpxZlpuSFdzZ2c2bTA?oc=5)
+
+---
+
 ### [Pregnancy High Blood Pressure Was Linked to Nearly Double the Risk of Major Heart Events in English Mothers - Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxBN1hLOFdLQVRERFRwQnBhSnZUSF84YVdSVTZrTnNPMTl1d2Y4ZElQOW9KdV9JRHBuQXFKM21YeEFKd0sxNE5feDd1dzlLOUViMzg5YnpKVHJTQmpkMkhsVFI3WXBYQkxJdGlvaVNWZmUtUHozRzlYOUlnaDdpbkI0bW1DZlJKRVh6YkFLU3BVYlptVVNROEJR?oc=5)
 
 2026-12-03 <span class="news-indication-tag">high blood pressure</span>
@@ -54,6 +134,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlhETz
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxBN1hLOFdLQVRERFRwQnBhSnZUSF84YVdSVTZrTnNPMTl1d2Y4ZElQOW9KdV9JRHBuQXFKM21YeEFKd0sxNE5feDd1dzlLOUViMzg5YnpKVHJTQmpkMkhsVFI3WXBYQkxJdGlvaVNWZmUtUHozRzlYOUlnaDdpbkI0bW1DZlJKRVh6YkFLU3BVYlptVVNROEJR?oc=5)
+
+---
+
+### [Pregnancy Hypertension Raises Risk of Heart Disease and Stroke - Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Propafenone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Propafenone?">
-<strong>Propafenone</strong> currently has <strong>21 news articles</strong>, with 6 predicted indications.
+<strong>Propafenone</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (26)
+
+### [Dietary Exposure To Common Food Contaminants Linked To Hypertension, Diabetes, And Cardiovascular Disease - Eurasia Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOUtaSEFYLVQ5Z3RoQUhsYlQxaDFjTkVWN1hBczJzVk85TUp6UWdjV3ZieHc1RzhIVE5KS3hHUzd4Q3V1dXpnTXV0WDllM3hDZS03ODM3dDZoVkY2a1ZmVzl3V0NkNkRmQkpXazc3MlBTLTdwWDFRcDdFaHJQNk01RjJ6X3dhQWY5YVZDR29iWTRobGNWTzNaWVdDTUpBb0h0dlNBVk9STlZ5eHQ3dVRsWXl1b2FzbWhXWHA0Nm5jaHZFVVpQd3FfTXBtM09LZmhfZXJsTzU2anV0TFk?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Eurasia Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOUtaSEFYLVQ5Z3RoQUhsYlQxaDFjTkVWN1hBczJzVk85TUp6UWdjV3ZieHc1RzhIVE5KS3hHUzd4Q3V1dXpnTXV0WDllM3hDZS03ODM3dDZoVkY2a1ZmVzl3V0NkNkRmQkpXazc3MlBTLTdwWDFRcDdFaHJQNk01RjJ6X3dhQWY5YVZDR29iWTRobGNWTzNaWVdDTUpBb0h0dlNBVk9STlZ5eHQ3dVRsWXl1b2FzbWhXWHA0Nm5jaHZFVVpQd3FfTXBtM09LZmhfZXJsTzU2anV0TFk?oc=5)
+
+---
+
+### [Dietary exposure to common food contaminants linked to hypertension, diabetes and cardiovascular disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDMtTmlrYTlIc2JiaXUwUE9mS1hLVi1JLUhreHA2VW5pMFFmTEZSMHVOUjVyY3o0WTlSWGdLbWJmSlpYa2NzT09veXF2d21SNkJ4S2pVdER3YmI1bTFsYVU0eUcxREZScWF0UXVBNVpnTlJyZzRxOXZlR1cxYmFud0tMMWxCSzdLak5WTVJR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDMtTmlrYTlIc2JiaXUwUE9mS1hLVi1JLUhreHA2VW5pMFFmTEZSMHVOUjVyY3o0WTlSWGdLbWJmSlpYa2NzT09veXF2d21SNkJ4S2pVdER3YmI1bTFsYVU0eUcxREZScWF0UXVBNVpnTlJyZzRxOXZlR1cxYmFud0tMMWxCSzdLak5WTVJR?oc=5)
+
+---
 
 ### [Machine learning moderately predicts myocardial injury after on-pump bypass surgery](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDM0a2w4Q00tZkxlZFcyX2ZZU01lNWUtRlc0c05CR21QRkt6b3YwbmRqZkRpOWlsVU40MG9GMTVVUHBsdUdkTEZ1bURsZTVZa3dhSzdoUTZ3R3NzZFJmc3YwdjdpTU9jVWZFRU1zZmdKVEVfWXNwYnR5Z2VBb18xeGJSX1VPLTFOdFI4RzlZWUhvZmx3NU9yc1BqNGFOc0xQc2lrNXdqMlFZNTNV?oc=5)
 
@@ -57,6 +77,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxNU
 <span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVdTN0xGOTB1N1dITjhzSTIta2V2SzU2NW9tSFNMSUo3NUcxa3RrSGg5T2xhdk5nTlFORUhHXzNKNUpHWjBzQVZLak9hbDNRalJUNEhWZFM4U05HRnV5NEQyTVBJX0FuZlpsSXE4WWx1c3ZiRmFtRTk5blg3MWRpamszZDZsSF9ndEltWEZVRGFTWHBXaktQQlI1QzJhRWptaGh1RVRab1hjWGFP?oc=5)
+
+---
+
+### [Is Heart Disease Written in Their DNA? New Research Explores Mitral Valve Disease in Maltese Dogs - Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
+
+2026-12-05 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
+
+---
+
+### [3.7M Women Reveal Pregnancy Symptom That Doubles Risk Of Cardiac Event](https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGxsWFIyU1FwREJPVV9qOUd1V2dOM3B1X0ZfYUVSRWh6SGwtN3dtcjdYZ2tuTGYwSkZtRWI0N1VSS2RYTkItUG1VTW5EQ1FoS1NmRHc1Y3hRdEZhYkJUU0FQblFmdjR2bGpmVVVtRW4zQlRQZXg2djA3bDExWDRnU09MSWloVW8wMUxDWGVWRVVabGJTTHBPemt3elVKYmU1VGpGYVV0NTkwaFgyTUctbA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGxsWFIyU1FwREJPVV9qOUd1V2dOM3B1X0ZfYUVSRWh6SGwtN3dtcjdYZ2tuTGYwSkZtRWI0N1VSS2RYTkItUG1VTW5EQ1FoS1NmRHc1Y3hRdEZhYkJUU0FQblFmdjR2bGpmVVVtRW4zQlRQZXg2djA3bDExWDRnU09MSWloVW8wMUxDWGVWRVVabGJTTHBPemt3elVKYmU1VGpGYVV0NTkwaFgyTUctbA?oc=5)
 
 ---
 
@@ -187,6 +227,16 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1R
 <span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMitwFBVV95cUxObnRHcWNHRXRxTXVNc0R2bjd0a25paEJ1bVUzWDdSOVREb0d5X0pWVGVmWlpzOXZ2QzVrNXFkcm1QRnY0akUwLURzRzZ6M3VVSmxzWUxNaEJfU2poQlJBUjJGSUdDblVoRnBvOTU3QWgtZTRhZzFWMWo4YTBvSjBMdkUxYXd4WUxkeGk1YlBMTGE5QkV4RGcyYmpoekNoeGJWd1Y5TzNSRDkwOVVSY3c1VVBOcjViUWs?oc=5)
+
+---
+
+### [Pregnancy Hypertension Raises Risk of Heart Disease and Stroke - Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
 
 ---
 

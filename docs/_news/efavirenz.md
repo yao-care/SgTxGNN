@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Efavirenz. 3 predicted indications."
 permalink: /news/efavirenz/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Efavirenz News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Efavirenz?">
-<strong>Efavirenz</strong> currently has <strong>8 news articles</strong>, with 3 predicted indications.
+<strong>Efavirenz</strong> currently has <strong>10 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Efavirenz with the latest he
 <p><a href="{{ '/drugs/efavirenz/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Elixir Trust Foundation leads Integrated Medical Outreach on hepatitis, HIV, others](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE5xVEc5TGxjTzlOUURMUWFQMlY1dHFYLUIxeVRzRlFodWwtY3Z1YTJ0cVZfazdqU0FXdml6VHh5V1RCN3VLVU5mUkhIUG43Tk9PSlBkQ1B5T0N5OWFDZGtTMHBZSWQtYUZBRW9SLWxZeEstMUxVWmlqSDhNaFQwMXpyejlnRTJneDB1OXZvTlpLYVFBemhSN0wwZWFYaFBQM2w2QkdhbEFZWXNDUXZkd3NTS3hCYnEtb2xqcg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [https://www.thevoicenewspapers.com.ng/](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE5xVEc5TGxjTzlOUURMUWFQMlY1dHFYLUIxeVRzRlFodWwtY3Z1YTJ0cVZfazdqU0FXdml6VHh5V1RCN3VLVU5mUkhIUG43Tk9PSlBkQ1B5T0N5OWFDZGtTMHBZSWQtYUZBRW9SLWxZeEstMUxVWmlqSDhNaFQwMXpyejlnRTJneDB1OXZvTlpLYVFBemhSN0wwZWFYaFBQM2w2QkdhbEFZWXNDUXZkd3NTS3hCYnEtb2xqcg?oc=5)
+
+---
 
 ### [How has testing donated blood for HIV made blood transfusions safer?](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUtuOW9la2h3SEdfUXdtSER3dkFqWmlOZ0QycjktYXFQd1FNNVBXd1h3T24xeG91U1VLTGxkNzdzdkQtMmN5WjYwNDRYRVp4R1hlRHR2OHZnWklUR3NZemY5dzhWbG5hTHBodUpGbFd3ZW1IZzhIZzlBUEl4TXFtSHVHV3U4RlpsZTBVTDFTZ2ZDVG8xUWdYenFsLUdiSUVTSXVjTg?oc=5)
 
@@ -44,6 +54,16 @@ This page combines the AI-predicted indications for Efavirenz with the latest he
 <span class="news-basis">Link: “hiv” → original (approved) indication</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUtuOW9la2h3SEdfUXdtSER3dkFqWmlOZ0QycjktYXFQd1FNNVBXd1h3T24xeG91U1VLTGxkNzdzdkQtMmN5WjYwNDRYRVp4R1hlRHR2OHZnWklUR3NZemY5dzhWbG5hTHBodUpGbFd3ZW1IZzhIZzlBUEl4TXFtSHVHV3U4RlpsZTBVTDFTZ2ZDVG8xUWdYenFsLUdiSUVTSXVjTg?oc=5)
+
+---
+
+### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hiv</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication; “HIV infection” → original (approved) indication</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lurbinectedin. 10 predicted indications."
 permalink: /news/lurbinectedin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Lurbinectedin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Lurbinectedin?">
-<strong>Lurbinectedin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Lurbinectedin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Lurbinectedin with the lates
 <p><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Mustr Racing get behind Jai Arrow in his fight against motor neurone disease](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVJ5XzNUekpmUFpvWERLWjhMX2lLdXEtSWhZZFNwVWlETDItR3YwOTNQdjFoME5sWmQ5cnhNbmRZaHBrOWFFdmJhNnc1WTVpMzJsTG43UjdvRGZEWWFFTUIxbWN6NlJFREFOSDg0U3ZZVFN6Qk5GZ0F1LXRCTzMyRWNXZmh6bXc1LTBPSnNJYTRLWE5YeVVkSXBySlFJbzFwRWE3ZjNXYjRHVmFtUnB5eHVfYzQzbi1q?oc=5)
 
@@ -81,6 +81,16 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiyAFBVV95cUx
 <span class="news-basis">Link: “lurbinectedin” → the news mentions this drug</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
+
+---
+
+### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hiv</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 
 ---
 

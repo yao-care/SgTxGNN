@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,12 +28,12 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>exercise-induced malignant hyperthermia</li>
-<li>hypertrophic cardiomyopathy</li>
+<li class="indication-matched">hypertrophic cardiomyopathy<span class="indication-tag">📰 hypertrophic cardiomyopathy</span></li>
 <li>congenital myopathy with excess of thin filaments</li>
 <li>hypertrophic cardiomyopathy due to intensive athletic training</li>
 <li>distal myopathy, Tateyama type</li>
 <li>cirrhotic cardiomyopathy</li>
-<li>cardiomyopathy</li>
+<li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 cardiomyopathy</span></li>
 <li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 intestinal obstruction</span></li>
 <li class="indication-matched">glycogen storage disease due to acid maltase deficiency, late-onset<span class="indication-tag">📰 Pompe disease</span></li>
 <li>myopathic intestinal pseudoobstruction</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Growth of the Hypertrophic Cardiomyopathy Treatment Market Fueled by Shifts in Industry Demand](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjZGMVFBdmJoWFB1X0hNcHNubnNVaWE5eVA3alFtckE1YXdmYzlqcEpoTTBDczdtT29uUmo4YXNya2drTzVPRlhGZ3M3NWpvWWo2b05vbGRCLV9jRnJQSHYzOU5zemlEekZvSHJfOFZpdll0RmxkSEl1SllzUld5VUNhOHpEYm5OaWM5c3JuSVBLRGdPa1Q1MzlB?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjZGMVFBdmJoWFB1X0hNcHNubnNVaWE5eVA3alFtckE1YXdmYzlqcEpoTTBDczdtT29uUmo4YXNya2drTzVPRlhGZ3M3NWpvWWo2b05vbGRCLV9jRnJQSHYzOU5zemlEekZvSHJfOFZpdll0RmxkSEl1SllzUld5VUNhOHpEYm5OaWM5c3JuSVBLRGdPa1Q1MzlB?oc=5)
+
+---
+
+### [Lower Free Light Chain Ratio Associated With Hypertrophic Cardiomyopathy in Exploratory Study](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGI1OWVvYjViVkxMOE9QTEg5Q2NYT25IMWd3Tng4MGR5ZnJoVTdoNFN6dTRkTmZaand2dHhyTUF4ZVVNTW9ncHBuSWRCU1JjX1B4OEYtWjFmVEs2cGs1cVQ2MDZVOE5iOXloTjQ0bmxGTTFBSG9wOS1kX2tic1JWM0FkNWEzM0g0X256NU5TSG5ZWHltZ0JRRTFYWVBoY3E1a1JHeUZ6Z2JINTlOVXRIZ2o3X3lSSVdJR1E?oc=5)
+
+2026-12-06 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGI1OWVvYjViVkxMOE9QTEg5Q2NYT25IMWd3Tng4MGR5ZnJoVTdoNFN6dTRkTmZaand2dHhyTUF4ZVVNTW9ncHBuSWRCU1JjX1B4OEYtWjFmVEs2cGs1cVQ2MDZVOE5iOXloTjQ0bmxGTTFBSG9wOS1kX2tic1JWM0FkNWEzM0g0X256NU5TSG5ZWHltZ0JRRTFYWVBoY3E1a1JHeUZ6Z2JINTlOVXRIZ2o3X3lSSVdJR1E?oc=5)
+
+---
 
 ### [Bolsonaro leaves the hospital after 16 days admitted for intestinal obstruction and pneumonia](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1QwNDFuUXU0WTk4UGtHcUpJWDlfQnN3b2I0TWVCd1pzN1RvT19nQ1JGVE13a3Q5Z0tvWXFHVm80UmdDZ0ZGaUNkSkwzOWR2VEVqMjlZNS1KdGlUMU9FMkVlWnYtR3B6UGR5MWZ3R0xnWHJNbmpiTHAyVXotdHN3bHNKZEpLcmllR2FhUVhYbC1vUTlaSFpMMEZZalFCajRmM3BfRzhtVXVUOU5RY0tzT3QxazR0TlNkcklxMmI5ZHZ1ZlhoN3lFczluTzB6OEY3WGfSAdcBQVVfeXFMT0UxRE5rWnJZZng1QnhVYzZzbXgwMXVLSHNyeFkwOTJZNWEtN2cyOHU1OHV5QVpHRGV2cXhXV1RtTTdES1lZTGVhb3BFeVp4dGRjczBrdFNwVzdBT2dBcld3S0dHcF9aVEtPZHJqMThKMUFvNE1Qd29xVlVoT09OdkVSNmRhNDJPajhHWmFrQ05NNWl4VFJwUG0wTTFFRXFoTVpOa0xVNHBfejlKZWhyQ3Q5WG1yVjVHR1lTdU9xWlNBYTZSYXkzcUlUbTV6LThFV3Npdm9rdTA?oc=5)
 

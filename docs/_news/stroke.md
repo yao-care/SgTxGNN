@@ -3,9 +3,9 @@ layout: default
 title: "cerebrovascular (stroke) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cerebrovascular (stroke). 25 articles, 1 related drugs."
+description: "Health news about cerebrovascular (stroke). 26 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # cerebrovascular (stroke) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about cerebrovascular (stroke)?">
-<strong>cerebrovascular (stroke)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>cerebrovascular (stroke)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cerebrovascular” and
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [Ischemic stroke leaves Visalia mom needing round-the-clock care](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWxYMmp5NnhvQjNsUFRkTDMydHFQdFNWSlpXQmo5cTB0U2tRVTJDQ3VrVEk5M3IzenJJU3NzaVhUem95WnN5VG5HMUttTk1DYThwVHZaVHdvaVRVTG05UEc1c3MyZ2w4bHg4RXdGZUlJc295ZVFOejc1SU53TG9zemFhZ1Rjd1FXTmdyMzEzR3NRaW11T0lVR3VsUXNjWGpt?oc=5)
 
@@ -165,6 +165,14 @@ Source: [pharmaphorum](https://news.google.com/rss/articles/CBMijAFBVV95cUxQemRM
 2026-12-03
 
 Source: [NeuroNews International](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMHNlM2NNVWl4R2tORVpDMnRYY18tZ0JVVWlyTk1CMktad09xUVBTaEVqZWdSUDk4RUZvUzhoVDZaSUZoNTduTmJBbnBia2FVc0JKSEZmbVZneXJTVTRsR0QtQU9sTDAxZmRfak5OcnMzZnpLS2FsQUU3ZUN0ZGd4QmwzMXNaUmtqNlFTWGNOQVkyRGVQdnN4ZkI0aGlQVTNjelRtdjhaclRsTFhnYWdCaTdrVDdEbDF6TzRRbmFURVVMWWJTbGJCMw?oc=5)
+
+---
+
+### [Pregnancy Hypertension Raises Risk of Heart Disease and Stroke - Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
+
+2026-12-03
+
+Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
 
 ---
 

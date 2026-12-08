@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biotin. 2 predicted indications."
 permalink: /news/biotin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Biotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Biotin?">
-<strong>Biotin</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Biotin</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [“RHOP” Newbie Courtney Ajinça Was Told It Was Indigestion Before Heart Attacks Led to the Loss of Her Unborn Son - Baller Alert](https://news.google.com/rss/articles/CBMieEFVX3lxTE8zNjVZM01fdWVwYU55dWhLSi1SeW5MTUgwcUtKbngtdVNwd1R3cG5COGdNZFhuWmVZR0ZnXzVGUlQ0MEVXUTNteXdfR3N2X2ZxbHF3MU95MnlJSk1KZUpaODVIVm9GTUxhQU11ZGhtbUxhLXRXYTcwaA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Baller Alert](https://news.google.com/rss/articles/CBMieEFVX3lxTE8zNjVZM01fdWVwYU55dWhLSi1SeW5MTUgwcUtKbngtdVNwd1R3cG5COGdNZFhuWmVZR0ZnXzVGUlQ0MEVXUTNteXdfR3N2X2ZxbHF3MU95MnlJSk1KZUpaODVIVm9GTUxhQU11ZGhtbUxhLXRXYTcwaA?oc=5)
+
+---
 
 ### [Collagen, Biotin or Probiotics? Beauty Supplements Explained - Trend Hunter](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQl9NazFLZ0g1U1l1b0YxVmtzV2xfVGVJdDRVSHg1a0YteDd1eVBfUkUzZ0pWa2hTU1k4aEJGZlpFTGlod2VlM3RtWVlxT0s5cW1DTWt4NTZfUE4xZkNmUmMwY0xzWGhEZHdpdlU1Z2JCS3l1SEdvNjVBRmgtczhiZENHblY1Qnp3OHNYMHp2dmg5ZHdiSExLeThmSXR5TEUxbF9zV04wb3Z1bkVETjRUMGtmTHVTTHdaWTBpUXVOZ0l6NFlGbGxwSXBxWFR3UGtHMlE?oc=5)
 

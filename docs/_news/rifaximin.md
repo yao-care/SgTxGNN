@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifaximin. 6 predicted indications."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Rifaximin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Rifaximin?">
-<strong>Rifaximin</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Rifaximin</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,87 @@ This page combines the AI-predicted indications for Rifaximin with the latest he
 <p><a href="{{ '/drugs/rifaximin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (11)
+
+### [Elixir Trust Foundation leads Integrated Medical Outreach on hepatitis, HIV, others](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE5xVEc5TGxjTzlOUURMUWFQMlY1dHFYLUIxeVRzRlFodWwtY3Z1YTJ0cVZfazdqU0FXdml6VHh5V1RCN3VLVU5mUkhIUG43Tk9PSlBkQ1B5T0N5OWFDZGtTMHBZSWQtYUZBRW9SLWxZeEstMUxVWmlqSDhNaFQwMXpyejlnRTJneDB1OXZvTlpLYVFBemhSN0wwZWFYaFBQM2w2QkdhbEFZWXNDUXZkd3NTS3hCYnEtb2xqcg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [https://www.thevoicenewspapers.com.ng/](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE5xVEc5TGxjTzlOUURMUWFQMlY1dHFYLUIxeVRzRlFodWwtY3Z1YTJ0cVZfazdqU0FXdml6VHh5V1RCN3VLVU5mUkhIUG43Tk9PSlBkQ1B5T0N5OWFDZGtTMHBZSWQtYUZBRW9SLWxZeEstMUxVWmlqSDhNaFQwMXpyejlnRTJneDB1OXZvTlpLYVFBemhSN0wwZWFYaFBQM2w2QkdhbEFZWXNDUXZkd3NTS3hCYnEtb2xqcg?oc=5)
+
+---
+
+### [Record number of people diagnosed with hepatitis B last year - The Pharmacist](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3lsTUhJeG5sZ3RzLWczYnFrR0I1c1BwZ1F5ekZndVlSWUdfTXJLcGhoSWJsSlE4QW93VHhHdEtFWndiejh4UFRCeU5aS1ZYRlFuNGktR1Bjb0tLdnVjZkJTWVVUZlpMaUhtVVN3OWdiTi1pUk9xNXZCYzVFUWZqN2dPQmpKQkc3Ti0wV2lXbzdaQkJRcnY4SGJvbzZjMVI2TWMySWg0enlWMlY0TDRnekFSaDBfclE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [The Pharmacist](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3lsTUhJeG5sZ3RzLWczYnFrR0I1c1BwZ1F5ekZndVlSWUdfTXJLcGhoSWJsSlE4QW93VHhHdEtFWndiejh4UFRCeU5aS1ZYRlFuNGktR1Bjb0tLdnVjZkJTWVVUZlpMaUhtVVN3OWdiTi1pUk9xNXZCYzVFUWZqN2dPQmpKQkc3Ti0wV2lXbzdaQkJRcnY4SGJvbzZjMVI2TWMySWg0enlWMlY0TDRnekFSaDBfclE?oc=5)
+
+---
+
+### [Nairobi Water denies Hepatitis outbreak linked to piped supply - Mjengo Hub](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXNiRDVPdFBUdng1b1hLV015NG1WdzFNTVF3NnEwb25QVF9hMmoySkhRbHFocU40Mnp4N1FsT25pZjFLUnViTGwzUXhyVlJWQ1VuLTU0OHV6dVU1VWN1RTd1VHBfQlo2R0l0WXlUdlR1VGYxZGt2cXF1T3FVdHJzUFNDZk5pUkd1SjhKMVRMRWo4TFVWVkJOSlFWNlJYNk51MjhzbnhvRk4?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Mjengo Hub](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXNiRDVPdFBUdng1b1hLV015NG1WdzFNTVF3NnEwb25QVF9hMmoySkhRbHFocU40Mnp4N1FsT25pZjFLUnViTGwzUXhyVlJWQ1VuLTU0OHV6dVU1VWN1RTd1VHBfQlo2R0l0WXlUdlR1VGYxZGt2cXF1T3FVdHJzUFNDZk5pUkd1SjhKMVRMRWo4TFVWVkJOSlFWNlJYNk51MjhzbnhvRk4?oc=5)
+
+---
+
+### [Cases of hepatitis A more than double in Poland - TVP World](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFZBZW5VZHhBNm1rNXJ0NFdfZjFyQWxIRXlQR0JGbFVSVFFTdGFNU0xnZ21fUUd2dEp0TzNyeVRhOW85RS1nZ3lsaUoyTzF6TVJnUVd5VDZiT2Fodk1Zcm9YeG1BeFVFTVYyWUw5c0lFYVlJUW1sWi1LYmx3UGhTQWRxOG92LVNtOG9sd1NUcWQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">hepatitis A</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [TVP World](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFZBZW5VZHhBNm1rNXJ0NFdfZjFyQWxIRXlQR0JGbFVSVFFTdGFNU0xnZ21fUUd2dEp0TzNyeVRhOW85RS1nZ3lsaUoyTzF6TVJnUVd5VDZiT2Fodk1Zcm9YeG1BeFVFTVYyWUw5c0lFYVlJUW1sWi1LYmx3UGhTQWRxOG92LVNtOG9sd1NUcWQ?oc=5)
+
+---
+
+### [Hepatitis A cases in Poland rise to 2,131 — RMF24](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWTZ6dDVMdWpRZVVZUHBmN3dUaUpIOXNwYUhlSjRya1U3aEl6N2JXU0NoY1BMV0lmdDgzVzNjakhZZTFxeXRyU1Q5NkY5R3cwRkVtMDFlQmhyak1uRUVsZmxfdE9aNU9TdFN4VnZmd0t2WDltcWZMeFIwRkh1WjhTMl9jVFR0UlNTSjduaA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWTZ6dDVMdWpRZVVZUHBmN3dUaUpIOXNwYUhlSjRya1U3aEl6N2JXU0NoY1BMV0lmdDgzVzNjakhZZTFxeXRyU1Q5NkY5R3cwRkVtMDFlQmhyak1uRUVsZmxfdE9aNU9TdFN4VnZmd0t2WDltcWZMeFIwRkh1WjhTMl9jVFR0UlNTSjduaA?oc=5)
+
+---
+
+### [Nairobi Water Dismisses Hepatitis A Outbreak Claims - Parents Africa](https://news.google.com/rss/articles/CBMihAFBVV95cUxNY2JiOUlUcnFEeTFXdG1xSUJWMi15TjJtNXZGSmRwd0xGQW14M1N5MUdGUUNMWXZDWDdMTFNFZHl5MjZDWUdBOEg0TU9UTDl3Z0F3V0VhcERJNGVSUFFuVDQzaEtPZ3dRYk43OHNZTTFUXzEycmxRcU44SEdrVkJScmUwMjk?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Parents Africa](https://news.google.com/rss/articles/CBMihAFBVV95cUxNY2JiOUlUcnFEeTFXdG1xSUJWMi15TjJtNXZGSmRwd0xGQW14M1N5MUdGUUNMWXZDWDdMTFNFZHl5MjZDWUdBOEg0TU9UTDl3Z0F3V0VhcERJNGVSUFFuVDQzaEtPZ3dRYk43OHNZTTFUXzEycmxRcU44SEdrVkJScmUwMjk?oc=5)
+
+---
+
+### [Nairobi Hepatitis A claims: What WHO says about chlorine in drinking water - People Daily](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkRNTFdqS0Rsc0Q3dGNUUERuTHhvbVkxaDNHOWFlaFV3QlJJSFlRTm9JdGVHTFV0cDlnelE4NVR0UDRsa2hyQkJuT3FfWi10OGdnX1ZKV1RLUE1OcWJqZExWMmpMSjhpLUtMMzJsT19LQzlteHExNEtfblFPRll2Ym84UnFDZ2U0SWk2MEpjdnZ2VlJPdlBKUjJIRExxV1M5QnoybDc3bWdXdw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [People Daily](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkRNTFdqS0Rsc0Q3dGNUUERuTHhvbVkxaDNHOWFlaFV3QlJJSFlRTm9JdGVHTFV0cDlnelE4NVR0UDRsa2hyQkJuT3FfWi10OGdnX1ZKV1RLUE1OcWJqZExWMmpMSjhpLUtMMzJsT19LQzlteHExNEtfblFPRll2Ym84UnFDZ2U0SWk2MEpjdnZ2VlJPdlBKUjJIRExxV1M5QnoybDc3bWdXdw?oc=5)
+
+---
+
+### [Multi-center validation of a machine learning powered FIB-6 index for ruling out advanced fibrosis in autoimmune hepatitis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW8wOU9VZGlPbmgzODNtMUQyZVJyVFZSanBLRHJuR2VHd1VXOHB2YXZjbEk5WW1ablYwOXB0QlE4eW5VcmRCQ2VZaXhEejk3ZEtIMUdORS1n?oc=5)
+
+2026-12-06 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW8wOU9VZGlPbmgzODNtMUQyZVJyVFZSanBLRHJuR2VHd1VXOHB2YXZjbEk5WW1ablYwOXB0QlE4eW5VcmRCQ2VZaXhEejk3ZEtIMUdORS1n?oc=5)
+
+---
 
 ### [Autoimmune Hepatitis Clinical Trials: What You Need to Know - Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
 
