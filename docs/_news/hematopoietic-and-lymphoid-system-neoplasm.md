@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 4 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 6 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Q&A: Waters on its FDA-cleared OneFlow blood cancer tests and what comes next - R&D World](https://news.google.com/rss/articles/CBMic0FVX3lxTE5FWmV2SnZQNEZxWFRnc3BNZHl0Z2plcmVrUXFLekxVbnBxMXYyRWJzN3JNdjZad2lkZTZaRkx1cDZXZkFxUUhSRWRXeldsTzFodlFnc0FCb3RhdFFmQXJuUkNFbGNNVFVLVVFwMEZQZXR2X3M?oc=5)
+
+2026-12-08
+
+Source: [R&D World](https://news.google.com/rss/articles/CBMic0FVX3lxTE5FWmV2SnZQNEZxWFRnc3BNZHl0Z2plcmVrUXFLekxVbnBxMXYyRWJzN3JNdjZad2lkZTZaRkx1cDZXZkFxUUhSRWRXeldsTzFodlFnc0FCb3RhdFFmQXJuUkNFbGNNVFVLVVFwMEZQZXR2X3M?oc=5)
+
+---
 
 ### [Amin Firoozmand: Grateful to Be Part of the Blood Cancer United Community Improving Patient Lives](https://news.google.com/rss/articles/CBMickFVX3lxTE10djQxU3hjQWQyNnFWWGUxTmhES3VadV9sMkpPOWRNVHR4S2lzTEN4OUJ4NnlXZFdtTVB1b1BkREdGM0FDMnJCcmppQ3dWN3dtaGluN2VxaDN3dU02cDE0bHEycGVUaldJNDZCczFPN2t5dw?oc=5)
 
 2026-12-07
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE10djQxU3hjQWQyNnFWWGUxTmhES3VadV9sMkpPOWRNVHR4S2lzTEN4OUJ4NnlXZFdtTVB1b1BkREdGM0FDMnJCcmppQ3dWN3dtaGluN2VxaDN3dU02cDE0bHEycGVUaldJNDZCczFPN2t5dw?oc=5)
+
+---
+
+### [US Track Star Faces Blood Cancer Diagnosis at 24; Starts GoFundMe to Support Herself](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd0tDa0hUcGtYWUd4ME9LWTZZckI5VFNiTDRfUHl5cEhUUTh0cW5kTXl1elBpRk9RQXBMbTdGU011RU1aRVkyOXdLWm1wY3htVkdnM3pmOVd1aERlY3FMMDNJMkRWVHBGTDZQOGpuR1FNcUxKRy12eVdkcU1ZdE5Ia1dIX1dhMnplZl9MbUREZXphTlNYMEZBZnUyRVdOTVVCNW5KWGt6NWFnMGRhOW12bFM5eHIxbnJWYV9ydlNQRGhQN0V6YW1ydDNsbVRpWFd2aUMyVEZfUQ?oc=5)
+
+2026-12-04
+
+Source: [EssentiallySports](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd0tDa0hUcGtYWUd4ME9LWTZZckI5VFNiTDRfUHl5cEhUUTh0cW5kTXl1elBpRk9RQXBMbTdGU011RU1aRVkyOXdLWm1wY3htVkdnM3pmOVd1aERlY3FMMDNJMkRWVHBGTDZQOGpuR1FNcUxKRy12eVdkcU1ZdE5Ia1dIX1dhMnplZl9MbUREZXphTlNYMEZBZnUyRVdOTVVCNW5KWGt6NWFnMGRhOW12bFM5eHIxbnJWYV9ydlNQRGhQN0V6YW1ydDNsbVRpWFd2aUMyVEZfUQ?oc=5)
 
 ---
 

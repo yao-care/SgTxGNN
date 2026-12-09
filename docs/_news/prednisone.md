@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prednisone. 9 predicted indications."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Prednisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Prednisone?">
-<strong>Prednisone</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Prednisone</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 <p><a href="{{ '/drugs/prednisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [FDA grants first marketing authorization for neurofilament light chain blood test to Siemens Healthineers for use in multiple sclerosis](https://news.google.com/rss/articles/CBMikAJBVV95cUxOMGpzUnZPVWhZczd0NGl6ZHZjVkhDUGR0TXRGQVJPa3FUd0FyOEMwcVJjVDJiVnBfRkhxVHVWSGhqLV9LRUFhUjJKZWp4bno1S0dWbjV1bVRFdS0tWFBzOWxucEY0dTU4NzNXZDhhYXJoM19WZlhEcUNtZEVka3d6OFRNTkVtc3RSaWdPSWlkRjF4S0RPbmNUQTFORmtIM2JOUjYweHFMS0hqWnlGY1NyWXVoOU0yMDRXSHpWVkV6dkJ6bGdJc1NaMDFmTjJaa3EzZ3dhdFNQQ29ZZHhKbDMxRVRuWkFGQ0tFckw2MU9PMXlHLWlOVVlUOXBwOXZ6OVEtLW0ydW80YWFxaHJkNS1haQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMikAJBVV95cUxOMGpzUnZPVWhZczd0NGl6ZHZjVkhDUGR0TXRGQVJPa3FUd0FyOEMwcVJjVDJiVnBfRkhxVHVWSGhqLV9LRUFhUjJKZWp4bno1S0dWbjV1bVRFdS0tWFBzOWxucEY0dTU4NzNXZDhhYXJoM19WZlhEcUNtZEVka3d6OFRNTkVtc3RSaWdPSWlkRjF4S0RPbmNUQTFORmtIM2JOUjYweHFMS0hqWnlGY1NyWXVoOU0yMDRXSHpWVkV6dkJ6bGdJc1NaMDFmTjJaa3EzZ3dhdFNQQ29ZZHhKbDMxRVRuWkFGQ0tFckw2MU9PMXlHLWlOVVlUOXBwOXZ6OVEtLW0ydW80YWFxaHJkNS1haQ?oc=5)
+
+---
 
 ### [A Woman With Multiple Sclerosis Faces a Diagnostic Challenge](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUs5Zm81ZHdUcjlkXzh4eGxscEJMMHpNTlIxcTRnTnM0T2pocDh6REhtQ0FKLTI2VjhWWjd2ZXJLaUl0RkZESG1mVUo3czhVdzNtUUJCTC1kalpBbUtIV3lyU2RpUTFXRWdtelJfS3llZDJnM3BZWWdwSDlZNTZkQUtMNWw4QXpTNDUtM3RROTJtSVdGeVVVb1JyNGZ2aTBmMmhJ?oc=5)
 

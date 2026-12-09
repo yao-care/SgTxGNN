@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Hodgkin's lymphoma (hodgkins lymphoma) News"
+title: "Hodgkin lymphoma (hodgkins lymphoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Hodgkin's lymphoma (hodgkins lymphoma). 1 articles, 6 related drugs."
+description: "Health news about Hodgkin lymphoma (hodgkins lymphoma). 2 articles, 6 related drugs."
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
-# Hodgkin's lymphoma (hodgkins lymphoma) News
+# Hodgkin lymphoma (hodgkins lymphoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Hodgkin's lymphoma (hodgkins lymphoma)?">
-<strong>Hodgkin's lymphoma (hodgkins lymphoma)</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about Hodgkin lymphoma (hodgkins lymphoma)?">
+<strong>Hodgkin lymphoma (hodgkins lymphoma)</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Hodgkin's lymphoma” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Hodgkin lymphoma” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “Hodgkin's lymphoma” 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Neldaleucel Yields Durable Responses in Heavily Pretreated Non-Hodgkin Lymphoma](https://news.google.com/rss/articles/CBMirAFBVV95cUxPX0NBTXdQd2NVUFFaWnJySUlKOFEwTllZTEp4RGN4MmpwVThDeWhlMGNkUUQxRm0ybTdqakxKNGJsTi1Fb2VUYXR4TVJNNEN0YmJnc29qWGxONm1tS0tNdHZUcEZFQ1JqQWlSd25kbndXUXNxaHBTZ1V2T0g0STdyeWZlLU55MFBjaEFaeVBnOTA2bWFabHFJc0M1bW5BX2ZyMHFjbjVqN0FyYWtF?oc=5)
+
+2026-12-08
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirAFBVV95cUxPX0NBTXdQd2NVUFFaWnJySUlKOFEwTllZTEp4RGN4MmpwVThDeWhlMGNkUUQxRm0ybTdqakxKNGJsTi1Fb2VUYXR4TVJNNEN0YmJnc29qWGxONm1tS0tNdHZUcEZFQ1JqQWlSd25kbndXUXNxaHBTZ1V2T0g0STdyeWZlLU55MFBjaEFaeVBnOTA2bWFabHFJc0M1bW5BX2ZyMHFjbjVqN0FyYWtF?oc=5)
+
+---
 
 ### [Learn how to help a Detroit Lakes woman diagnosed with Hodgkin's lymphoma and other ways to Lend A Hand Up](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5)
 

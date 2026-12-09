@@ -3,9 +3,9 @@ layout: default
 title: "breast cancer (female breast carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer (female breast carcinoma). 21 articles, 8 related drugs."
+description: "Health news about breast cancer (female breast carcinoma). 22 articles, 8 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer (female breast carcinoma)?">
-<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>21 news articles</strong> and 8 related drugs.
+<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>22 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,11 +37,11 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
-2026-12-08
+2026-12-09
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
@@ -68,6 +68,14 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3N
 2026-12-07
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMingFBVV95cUxQX3hwWUozUFpvdm4wMGtzSVB1Z1REVkFCVXFiVE9vU2dnZFBpS2ZGV1JhZXQ0Ql9qTU42OWpsdTVCeXQ0TkhBMUxWOVlQQTFtUkkxdHdwenJoWUh5N29hRkJEUXM5bnZMSVNyMHNiTVlIZ2pEX2MwdXdWaEtiTDV6bGJwSEFqQnFtNHBnSkd0Qm8zZm5LdTNTcU51cDVGQQ?oc=5)
+
+---
+
+### [How to be your own advocate—from a breast cancer survivor - THIRTEEN - New York Public Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRGhXNjN2c0xRLUtER2tsSzRDYWZiQTN3X1FGaWlSc3VTa28tN0MzMFFMY0ppOU84UjY3Y1VIMlpVaklDZVhXbTZmcGN1OXh2SGxpNG1RVmhuUF96RHVHM2xzUHZYY0xnN1RTTHMteTBWNHV1a01YMlljVV9YNncyMFYzeVBfSkh4MlpMUDkyQWhSYXZpeFo1Sllydl9wNzFBOWVqc3drSTYxbUNrV2JLcWdaak5TZlRhN1Bmczd2bl9IWFZKUjZr?oc=5)
+
+2026-12-07
+
+Source: [THIRTEEN - New York Public Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRGhXNjN2c0xRLUtER2tsSzRDYWZiQTN3X1FGaWlSc3VTa28tN0MzMFFMY0ppOU84UjY3Y1VIMlpVaklDZVhXbTZmcGN1OXh2SGxpNG1RVmhuUF96RHVHM2xzUHZYY0xnN1RTTHMteTBWNHV1a01YMlljVV9YNncyMFYzeVBfSkh4MlpMUDkyQWhSYXZpeFo1Sllydl9wNzFBOWVqc3drSTYxbUNrV2JLcWdaak5TZlRhN1Bmczd2bl9IWFZKUjZr?oc=5)
 
 ---
 

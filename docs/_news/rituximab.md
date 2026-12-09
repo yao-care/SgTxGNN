@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rituximab. 0 predicted indications."
 permalink: /news/rituximab/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Rituximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Rituximab?">
-<strong>Rituximab</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Rituximab</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,27 @@ This page combines the AI-predicted indications for Rituximab with the latest he
 <p><a href="{{ '/drugs/rituximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Annual Rituximab Matches 6-Monthly Dosing in RRMS](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHc4cDE0MkpLLXdxYVp5eFRXdGZORUtOUms5a3N0T3pOWG1NQzFQZGQycUxEQkFiX0JRLS10STFFUUVSMWU1Z1hMYmI2ME9fQ2JCblpVYktQT1V2VVJYOTFHRGptVm04cERPdVFFRVJtSUVVa2RaU1BrckFhdm0wREVRMXBQdEI5LTViM05zWW9KOUlzS0xfdkUwNHF1dGp0alZzMWF3Nm5tX0MycjdN?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Rituximab</span> <span class="news-indication-tag">RRMS</span>
+
+<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHc4cDE0MkpLLXdxYVp5eFRXdGZORUtOUms5a3N0T3pOWG1NQzFQZGQycUxEQkFiX0JRLS10STFFUUVSMWU1Z1hMYmI2ME9fQ2JCblpVYktQT1V2VVJYOTFHRGptVm04cERPdVFFRVJtSUVVa2RaU1BrckFhdm0wREVRMXBQdEI5LTViM05zWW9KOUlzS0xfdkUwNHF1dGp0alZzMWF3Nm5tX0MycjdN?oc=5)
+
+---
+
+### [Rituximab and Silent Disability Progression in MS - Scientific Frontline](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBSEVTQWo2bzdDNk9nYUVpN1JqcmZPTk5Wa0VuWEdxZV9WV1JaQlA0VG9ZdjdFTm1YRW9hRmdzQmt4TEV0VWVraHlYMUczNUJpSFRNRHVKUXBEdkk?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Rituximab</span>
+
+<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
+
+Source: [Scientific Frontline](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBSEVTQWo2bzdDNk9nYUVpN1JqcmZPTk5Wa0VuWEdxZV9WV1JaQlA0VG9ZdjdFTm1YRW9hRmdzQmt4TEV0VWVraHlYMUczNUJpSFRNRHVKUXBEdkk?oc=5)
+
+---
 
 ### [Memory B cells linked to NMOSD relapse in low-dose rituximab study](https://news.google.com/rss/articles/CBMilgFBVV95cUxQREg1MUJmNWVxQ0haU3NpazhNZFdmQTRyNHZfWWFoX3RZYldqcmFfVkdvRFBPNkRTMDRwQVpwMW5yVDgzdnZsS09SSS1rdFRtWmhwZEhRYUdvRFI0emxxLW15Qkg5bGhlNVpHRFp0MnhaMXNiZnpSeHlfc1VhV2xWTGVzc2I3NXdfSi1pd1gwUXh4SDVweXc?oc=5)
 

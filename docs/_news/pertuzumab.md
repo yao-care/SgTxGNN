@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pertuzumab. 6 predicted indications."
 permalink: /news/pertuzumab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Pertuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Pertuzumab?">
-<strong>Pertuzumab</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Pertuzumab</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Pertuzumab with the latest h
 <p><a href="{{ '/drugs/pertuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [HIV-Associated Kaposi Sarcoma With Suspected Immune Reconstitution Inflammatory Syndrome and Supracondylar Amputation: A Case Report](https://news.google.com/rss/articles/CBMimAJBVV95cUxPMFc3TmtqN0dIX29PSzVhTW1KOC1fMGJrM1N5TzByWXFUYkxqblJrVEo0TmFrYVJ1VWlYN1ZhTzhDZnBoenp5MHJCNHNGUWNJZE11SzdwcjFIOV9qWWtmdXNWLVJzOWh1X3AyVi1kVHA4UUhJQjVrRWxkNE10NXdBZVdFRWF0STFiZGQ2ZE01WGlzdU43ZDZFZlZkLWNZOEFod0hOcUJpTmpxWHRJN0E0djlBbTBOd0VSUEpxWFJyT3dlWXI0NW1fZ3IxeTZUbzZhN1pObm54b1NESkxiVnRXb05GakdCb0xXcEhCanpKS0d5T0gwbzI1NHliX0g2V1drV1FvYklySEZ0SVRhdF82VTA0NTU0Undw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hiv</span> <span class="news-indication-tag">Kaposi sarcoma</span>
+
+<span class="news-basis">Link: “Kaposi sarcoma” → predicted indication “human herpesvirus 8-related tumor” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPMFc3TmtqN0dIX29PSzVhTW1KOC1fMGJrM1N5TzByWXFUYkxqblJrVEo0TmFrYVJ1VWlYN1ZhTzhDZnBoenp5MHJCNHNGUWNJZE11SzdwcjFIOV9qWWtmdXNWLVJzOWh1X3AyVi1kVHA4UUhJQjVrRWxkNE10NXdBZVdFRWF0STFiZGQ2ZE01WGlzdU43ZDZFZlZkLWNZOEFod0hOcUJpTmpxWHRJN0E0djlBbTBOd0VSUEpxWFJyT3dlWXI0NW1fZ3IxeTZUbzZhN1pObm54b1NESkxiVnRXb05GakdCb0xXcEhCanpKS0d5T0gwbzI1NHliX0g2V1drV1FvYklySEZ0SVRhdF82VTA0NTU0Undw?oc=5)
+
+---
 
 ### [T Cells Infiltrating Kaposi Sarcoma Tumors Target Lytic Viral Antigens](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHg2cXZTNjZKYms0U20yeGVUSzBEblI5dTBiYnkxSzNsdlJVMDJNaElMTjFieXlGWWFWc081VWZnUFlzZWxpcWNWR0VQcFBzckFBLUlzX0xqR0FxN1ZXOVZhb2doNFZIWmk1NXZQTnJJOUxCTjVhODg5enRUX3ByVnM2UVRUdlE0TE9kMHZUaThBbTRfUWNuNlVuRQ?oc=5)
 

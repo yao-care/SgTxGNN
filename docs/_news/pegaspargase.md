@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pegaspargase. 7 predicted indications."
 permalink: /news/pegaspargase/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Pegaspargase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Pegaspargase?">
-<strong>Pegaspargase</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Pegaspargase</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Pegaspargase with the latest
 <p><a href="{{ '/drugs/pegaspargase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Neldaleucel Yields Durable Responses in Heavily Pretreated Non-Hodgkin Lymphoma](https://news.google.com/rss/articles/CBMirAFBVV95cUxPX0NBTXdQd2NVUFFaWnJySUlKOFEwTllZTEp4RGN4MmpwVThDeWhlMGNkUUQxRm0ybTdqakxKNGJsTi1Fb2VUYXR4TVJNNEN0YmJnc29qWGxONm1tS0tNdHZUcEZFQ1JqQWlSd25kbndXUXNxaHBTZ1V2T0g0STdyeWZlLU55MFBjaEFaeVBnOTA2bWFabHFJc0M1bW5BX2ZyMHFjbjVqN0FyYWtF?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirAFBVV95cUxPX0NBTXdQd2NVUFFaWnJySUlKOFEwTllZTEp4RGN4MmpwVThDeWhlMGNkUUQxRm0ybTdqakxKNGJsTi1Fb2VUYXR4TVJNNEN0YmJnc29qWGxONm1tS0tNdHZUcEZFQ1JqQWlSd25kbndXUXNxaHBTZ1V2T0g0STdyeWZlLU55MFBjaEFaeVBnOTA2bWFabHFJc0M1bW5BX2ZyMHFjbjVqN0FyYWtF?oc=5)
+
+---
 
 ### [Learn how to help a Detroit Lakes woman diagnosed with Hodgkin's lymphoma and other ways to Lend A Hand Up](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5)
 

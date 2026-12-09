@@ -3,9 +3,9 @@ layout: default
 title: "Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset). 2 articles, 1 related drugs."
+description: "Health news about Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset). 3 articles, 1 related drugs."
 permalink: /news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset)?">
-<strong>Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “Pompe disease” and l
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [From Enzyme Replacement Therapy to Gene Therapy: A Cross-Sectional Registry Analysis of Interventional Clinical Trials in Pompe Disease](https://news.google.com/rss/articles/CBMigwJBVV95cUxPQnl5Z3BKZk1JMUpHaDdwWGVZN2tQM0pkVzhtT3BZRnBRN3FaMU9hVjVUVndZdGVhRlI4VXdzVmkxOUZIWmpWaVdrMWFlWXRlWnBQVXliSDZMVEdjdmR0QU1BaTRwdlh4TzVDcVY0dzRPOEYzYVJ0blNBMjZnMlprdXVVb1BhTlVPcDlRUkpKakNxdjl1SllBWlFBMWtlT1UwaWxJeTFOWW1pR0tYZ2hlTG56TlJGUXVEQnpXTzh1MFlfR0llYUotdWc3VHQ2cHdMS2VOdmlwenkxSjNjdDFKQTBDYjQ3UUktaTFNdUxfOHNXMDg3TzFiY1J5M05RQzd4dXZj?oc=5)
+
+2026-12-08
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxPQnl5Z3BKZk1JMUpHaDdwWGVZN2tQM0pkVzhtT3BZRnBRN3FaMU9hVjVUVndZdGVhRlI4VXdzVmkxOUZIWmpWaVdrMWFlWXRlWnBQVXliSDZMVEdjdmR0QU1BaTRwdlh4TzVDcVY0dzRPOEYzYVJ0blNBMjZnMlprdXVVb1BhTlVPcDlRUkpKakNxdjl1SllBWlFBMWtlT1UwaWxJeTFOWW1pR0tYZ2hlTG56TlJGUXVEQnpXTzh1MFlfR0llYUotdWc3VHQ2cHdMS2VOdmlwenkxSjNjdDFKQTBDYjQ3UUktaTFNdUxfOHNXMDg3TzFiY1J5M05RQzd4dXZj?oc=5)
+
+---
 
 ### [Tailored therapy helps girl with Pompe disease remain on ERT infusions - Pompe Disease News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdEc4M0pLYmlWMHRXMWdKeTdKenlfRTVPbEttZjdReGs1OVVDekNFbHVJUEwwZlRFaWhLTTI1al9WZ0pSMEtzYlRVT3NVMU9uNzFYOVBNdUJHbzl1VlFZeUY2cUJzeUNyWHVuaXBfa3RHYlNLYTBLSlRJdGY1S2s5SW1SeFc4eE1iMERvR0tXY2c?oc=5)
 

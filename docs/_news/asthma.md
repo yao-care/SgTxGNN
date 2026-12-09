@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about inhaler (asthma). 4 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # inhaler (asthma) News
@@ -35,7 +35,7 @@ This page brings together the latest health news about “inhaler” and lists t
 
 ### [She thought she was healthy – until asthma left her gasping; KTPH clinic tackles adult-onset asthma](https://www.straitstimes.com/singapore/health/she-thought-she-was-healthy-until-asthma-left-her-gasping-ktph-clinic-tackles-adult-onset-asthma)
 
-2026-12-08
+2026-12-09
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/she-thought-she-was-healthy-until-asthma-left-her-gasping-ktph-clinic-tackles-adult-onset-asthma)
 

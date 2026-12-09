@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lopinavir. 3 predicted indications."
 permalink: /news/lopinavir/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Lopinavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Lopinavir?">
-<strong>Lopinavir</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
+<strong>Lopinavir</strong> currently has <strong>15 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Lopinavir with the latest he
 <p><a href="{{ '/drugs/lopinavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
 
 ### [9 in 10 people living with HIV or hepatitis B report legal problems, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
 
@@ -74,6 +74,26 @@ Source: [https://www.thevoicenewspapers.com.ng/](https://news.google.com/rss/art
 <span class="news-basis">Link: “hiv” → original (approved) indication</span>
 
 Source: [OUTinPerth](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcjhCOHJQbnBfTkhnTmpQVmJwSGItd1Jodzd6bGg1VjB3TlI2RU1vXzM0RDlyWW9ZWnZhSWppZkFHUnhVcEVRXzdJYUVYdUUycTBVSVhmbHc0cGxsdmV3d2Foa3lFWEtWUDJocWpsU1Y4WHI5em1SV2Q3OU80dExDR0hLMFRNQzhhUHN1bE53NVBWc01leVZWZjRPbW8yX2Qx?oc=5)
+
+---
+
+### [HIV-Associated Kaposi Sarcoma With Suspected Immune Reconstitution Inflammatory Syndrome and Supracondylar Amputation: A Case Report](https://news.google.com/rss/articles/CBMimAJBVV95cUxPMFc3TmtqN0dIX29PSzVhTW1KOC1fMGJrM1N5TzByWXFUYkxqblJrVEo0TmFrYVJ1VWlYN1ZhTzhDZnBoenp5MHJCNHNGUWNJZE11SzdwcjFIOV9qWWtmdXNWLVJzOWh1X3AyVi1kVHA4UUhJQjVrRWxkNE10NXdBZVdFRWF0STFiZGQ2ZE01WGlzdU43ZDZFZlZkLWNZOEFod0hOcUJpTmpxWHRJN0E0djlBbTBOd0VSUEpxWFJyT3dlWXI0NW1fZ3IxeTZUbzZhN1pObm54b1NESkxiVnRXb05GakdCb0xXcEhCanpKS0d5T0gwbzI1NHliX0g2V1drV1FvYklySEZ0SVRhdF82VTA0NTU0Undw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hiv</span> <span class="news-indication-tag">Kaposi sarcoma</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPMFc3TmtqN0dIX29PSzVhTW1KOC1fMGJrM1N5TzByWXFUYkxqblJrVEo0TmFrYVJ1VWlYN1ZhTzhDZnBoenp5MHJCNHNGUWNJZE11SzdwcjFIOV9qWWtmdXNWLVJzOWh1X3AyVi1kVHA4UUhJQjVrRWxkNE10NXdBZVdFRWF0STFiZGQ2ZE01WGlzdU43ZDZFZlZkLWNZOEFod0hOcUJpTmpxWHRJN0E0djlBbTBOd0VSUEpxWFJyT3dlWXI0NW1fZ3IxeTZUbzZhN1pObm54b1NESkxiVnRXb05GakdCb0xXcEhCanpKS0d5T0gwbzI1NHliX0g2V1drV1FvYklySEZ0SVRhdF82VTA0NTU0Undw?oc=5)
+
+---
+
+### [Vivent Health + TPAN commemorates World AIDS Day with community gathering - Windy City Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9SU3JhdUxSUWtWX0lwbXN2MElST1FxZm1mV191cjVSbHVheUI0OXdQVUxDS1FDUWR5RmFzMjBRX285WkF1aTJGcWRqVlB6WHRJdUxhYWNTZXI4MFc2R1dQb3BRbkpKVEEtYWhxemczS3ZpXzA1bm9fVk9LYjQ4dWowVVpsYUxiMDZneUpQZUtuWkt4bVVPX01kd0FPakNwUXZDd2VjYUhhS2NKbE5V?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [Windy City Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9SU3JhdUxSUWtWX0lwbXN2MElST1FxZm1mV191cjVSbHVheUI0OXdQVUxDS1FDUWR5RmFzMjBRX285WkF1aTJGcWRqVlB6WHRJdUxhYWNTZXI4MFc2R1dQb3BRbkpKVEEtYWhxemczS3ZpXzA1bm9fVk9LYjQ4dWowVVpsYUxiMDZneUpQZUtuWkt4bVVPX01kd0FPakNwUXZDd2VjYUhhS2NKbE5V?oc=5)
 
 ---
 

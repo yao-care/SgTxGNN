@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 12 articles, 7 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 13 articles, 7 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>12 news articles</strong> and 7 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>13 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [Diabetes Complications: 3 Bathroom Items That Raise the Risks of Ear Infections, Burns and Foot Ulcers](https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5)
 
@@ -98,6 +98,14 @@ Source: [Vanuatu Daily Post](https://news.google.com/rss/articles/CBMiigJBVV95cU
 2026-12-04
 
 Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUhOY1E5d2RteGV4MWk2TDRJVXF3MnRSVU81Sy1GUUtaQjhxdHZibGxINldEdERlQnhXUU1MQWptaGRxR0EyMzZ2LXdsbnY4X05LRXJvRGd3bFJMc19xX0FYa2d1c0x0Zk93cEFzRGFybkg5a2FGWFVtQ2tUZEwwdw?oc=5)
+
+---
+
+### [Novo Nordisk Expands Diabetes Portfolio With Highest-Dose Ozempic Pill](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekhGNkRGOXFTN1VKWEkzeWtoSExscXhiNFAwQV9LUnJycFhiVlh5dHEwZzRKX1lJcnQ0Q1g3TTFSTDM0bTd2OVpGaktPTDhDWkIwbEJlMXVKZkdlMHd5TEp2YmJuM2FYamRsal9jS1dWVXlLd1NnV3Qxb1piRFdEeW5nVldhNlZEVk5KVUdBN095dlNnTmJSMDc5N05COE41aXI3N2RVbDhFaDhJalBsek56d18weVRPX1FR?oc=5)
+
+2026-12-03
+
+Source: [Benzinga](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekhGNkRGOXFTN1VKWEkzeWtoSExscXhiNFAwQV9LUnJycFhiVlh5dHEwZzRKX1lJcnQ0Q1g3TTFSTDM0bTd2OVpGaktPTDhDWkIwbEJlMXVKZkdlMHd5TEp2YmJuM2FYamRsal9jS1dWVXlLd1NnV3Qxb1piRFdEeW5nVldhNlZEVk5KVUdBN095dlNnTmJSMDc5N05COE41aXI3N2RVbDhFaDhJalBsek56d18weVRPX1FR?oc=5)
 
 ---
 

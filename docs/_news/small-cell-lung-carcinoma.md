@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "SCLC (small cell lung carcinoma) News"
+title: "small cell lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about SCLC (small cell lung carcinoma). 13 articles, 8 related drugs."
+description: "Health news about small cell lung cancer (small cell lung carcinoma). 17 articles, 8 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
-# SCLC (small cell lung carcinoma) News
+# small cell lung cancer (small cell lung carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about SCLC (small cell lung carcinoma)?">
-<strong>SCLC (small cell lung carcinoma)</strong> currently has <strong>13 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
+<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>17 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “SCLC” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “small cell lung cancer” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,39 @@ This page brings together the latest health news about “SCLC” and lists the 
 </ul>
 </div>
 
-## Related News (13)
+## Related News (17)
+
+### [Lung Cancer Research Foundation Announces Recipients of LCRF | AstraZeneca Research Awards focused on Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNHg3cVEzV3NJNU5aTlB2TkU4NXdpQWVlTzE0UzVYNlViZm8tU0ZNU2UzdDdIYUY5a3k0c09CNGlIU3JyU1NWazJTZGpEaVhtUm1Rbm5PbDB2bFVodnczU212dDN5bFFvSDE1Z1ZsdGxqX2lQa1BqMndjaklIS3JrSTRraTRhUzFhbWZHUk9ZelZJWFMzNEkyYjN4YlBSYkFMUUR3MUltQTI0S3FZMmRoeVNkTVpUNjIwQXlZakphbi1veng2LW93ZmFFbjJacERiX0U2VTZFTjVSNkJHLWNzQmFvS1lzNVVEWU95NHBiNGs0VFdz?oc=5)
+
+2026-12-09
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNHg3cVEzV3NJNU5aTlB2TkU4NXdpQWVlTzE0UzVYNlViZm8tU0ZNU2UzdDdIYUY5a3k0c09CNGlIU3JyU1NWazJTZGpEaVhtUm1Rbm5PbDB2bFVodnczU212dDN5bFFvSDE1Z1ZsdGxqX2lQa1BqMndjaklIS3JrSTRraTRhUzFhbWZHUk9ZelZJWFMzNEkyYjN4YlBSYkFMUUR3MUltQTI0S3FZMmRoeVNkTVpUNjIwQXlZakphbi1veng2LW93ZmFFbjJacERiX0U2VTZFTjVSNkJHLWNzQmFvS1lzNVVEWU95NHBiNGs0VFdz?oc=5)
+
+---
+
+### [Camrelizumab Combo Shows Meaningful Survival Advantages in LS-SCLC](https://news.google.com/rss/articles/CBMiowFBVV95cUxONjRveVpPZ05wM1Q3YkZwek9Nbm9TdXlFNW5ySWd6Wl9ZcmxkVUVONmRUUGpVQ0FHZ09VMndTVDd4TDFCWHphaHpCQmN6aGFuQ0Z2OEtUTGZKYWxJb1A4TFlWTldSMThRMWJPWFd0Zmk5aHFDTnVKRXMybXh1VFIwS1BUYkFwY0R5aHhqUlJjSUtYaDRpVXpMWk5XRXB3UUhBM0lJ?oc=5)
+
+2026-12-07
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiowFBVV95cUxONjRveVpPZ05wM1Q3YkZwek9Nbm9TdXlFNW5ySWd6Wl9ZcmxkVUVONmRUUGpVQ0FHZ09VMndTVDd4TDFCWHphaHpCQmN6aGFuQ0Z2OEtUTGZKYWxJb1A4TFlWTldSMThRMWJPWFd0Zmk5aHFDTnVKRXMybXh1VFIwS1BUYkFwY0R5aHhqUlJjSUtYaDRpVXpMWk5XRXB3UUhBM0lJ?oc=5)
+
+---
+
+### [Hemoglobin is falling on ES-SCLC maintenance. What can the reticulocyte count tell you?](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckl1SVlBZ3pvczRQSDJfaVVhZ19JZEhJQnFJbDB3eURWaHR5SjVRYlVIbFJmMW8zaUNPVUZBa21rTEtFZE5rMEVaWElCemtaMUNaNDR2c0xONVI3WXFjUHRLbDF6TGl0NC05TkFiemtldENmdEJtVjVRUGxPLWVYbWFmUExYS1ZJakJYZlljbWh0Qmp6d0pzcy1HY1RtVEhrLWtSN2pQRGFlamp5b3ZEMUY2X21kV3B6VVdDSkhUR3M4OVJfSlpxSk55ZzNuengxeUlndEx3?oc=5)
+
+2026-12-07
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckl1SVlBZ3pvczRQSDJfaVVhZ19JZEhJQnFJbDB3eURWaHR5SjVRYlVIbFJmMW8zaUNPVUZBa21rTEtFZE5rMEVaWElCemtaMUNaNDR2c0xONVI3WXFjUHRLbDF6TGl0NC05TkFiemtldENmdEJtVjVRUGxPLWVYbWFmUExYS1ZJakJYZlljbWh0Qmp6d0pzcy1HY1RtVEhrLWtSN2pQRGFlamp5b3ZEMUY2X21kV3B6VVdDSkhUR3M4OVJfSlpxSk55ZzNuengxeUlndEx3?oc=5)
+
+---
+
+### [DeLLphi-304 Establishes Tarlatamab as the Second-Line Standard in SCLC](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ2lhT0RKRVpTUlJTSUp2QmRkejRoSDUxcFRJcnVROGgwM0syQUtDWmZiS3E1VTFpTUFsMkRGY1Ffa2owa3pkVXFqZ0hQVHVCTGZCU3lzUlNCZEZadjlXYTdoWUFnOWg2Ykw4QXhsUVNGT05XcmJjT0VzNWYxaDgtSUYtejNZYVlITXYwbFBIYy1LRFJITXBYR0ZhbkR0dE93?oc=5)
+
+2026-12-07
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ2lhT0RKRVpTUlJTSUp2QmRkejRoSDUxcFRJcnVROGgwM0syQUtDWmZiS3E1VTFpTUFsMkRGY1Ffa2owa3pkVXFqZ0hQVHVCTGZCU3lzUlNCZEZadjlXYTdoWUFnOWg2Ykw4QXhsUVNGT05XcmJjT0VzNWYxaDgtSUYtejNZYVlITXYwbFBIYy1LRFJITXBYR0ZhbkR0dE93?oc=5)
+
+---
 
 ### [Benjamin Besse: LAGOON Results Raise Questions About Chemotherapy Outcomes in Second-Line SCLC](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uTldyeDZuTEVaMUhOUW1xWVRxemJjSGRvYmRwclEyRngxcmIydnF5VWJ2RlVGV2lkV0Y3TXhWazdvWFBzdGZMZVhMeVJFVlFxQnNnR1gyY3pPdWt6OUxYTjJKX0ZnNEk?oc=5)
 

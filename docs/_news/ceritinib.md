@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceritinib. 9 predicted indications."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Ceritinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ceritinib?">
-<strong>Ceritinib</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Ceritinib</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (17)
+
+### [Lung Cancer Research Foundation Announces Recipients of LCRF | AstraZeneca Research Awards focused on Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNHg3cVEzV3NJNU5aTlB2TkU4NXdpQWVlTzE0UzVYNlViZm8tU0ZNU2UzdDdIYUY5a3k0c09CNGlIU3JyU1NWazJTZGpEaVhtUm1Rbm5PbDB2bFVodnczU212dDN5bFFvSDE1Z1ZsdGxqX2lQa1BqMndjaklIS3JrSTRraTRhUzFhbWZHUk9ZelZJWFMzNEkyYjN4YlBSYkFMUUR3MUltQTI0S3FZMmRoeVNkTVpUNjIwQXlZakphbi1veng2LW93ZmFFbjJacERiX0U2VTZFTjVSNkJHLWNzQmFvS1lzNVVEWU95NHBiNGs0VFdz?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNHg3cVEzV3NJNU5aTlB2TkU4NXdpQWVlTzE0UzVYNlViZm8tU0ZNU2UzdDdIYUY5a3k0c09CNGlIU3JyU1NWazJTZGpEaVhtUm1Rbm5PbDB2bFVodnczU212dDN5bFFvSDE1Z1ZsdGxqX2lQa1BqMndjaklIS3JrSTRraTRhUzFhbWZHUk9ZelZJWFMzNEkyYjN4YlBSYkFMUUR3MUltQTI0S3FZMmRoeVNkTVpUNjIwQXlZakphbi1veng2LW93ZmFFbjJacERiX0U2VTZFTjVSNkJHLWNzQmFvS1lzNVVEWU95NHBiNGs0VFdz?oc=5)
+
+---
+
+### [Camrelizumab Combo Shows Meaningful Survival Advantages in LS-SCLC](https://news.google.com/rss/articles/CBMiowFBVV95cUxONjRveVpPZ05wM1Q3YkZwek9Nbm9TdXlFNW5ySWd6Wl9ZcmxkVUVONmRUUGpVQ0FHZ09VMndTVDd4TDFCWHphaHpCQmN6aGFuQ0Z2OEtUTGZKYWxJb1A4TFlWTldSMThRMWJPWFd0Zmk5aHFDTnVKRXMybXh1VFIwS1BUYkFwY0R5aHhqUlJjSUtYaDRpVXpMWk5XRXB3UUhBM0lJ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiowFBVV95cUxONjRveVpPZ05wM1Q3YkZwek9Nbm9TdXlFNW5ySWd6Wl9ZcmxkVUVONmRUUGpVQ0FHZ09VMndTVDd4TDFCWHphaHpCQmN6aGFuQ0Z2OEtUTGZKYWxJb1A4TFlWTldSMThRMWJPWFd0Zmk5aHFDTnVKRXMybXh1VFIwS1BUYkFwY0R5aHhqUlJjSUtYaDRpVXpMWk5XRXB3UUhBM0lJ?oc=5)
+
+---
+
+### [Hemoglobin is falling on ES-SCLC maintenance. What can the reticulocyte count tell you?](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckl1SVlBZ3pvczRQSDJfaVVhZ19JZEhJQnFJbDB3eURWaHR5SjVRYlVIbFJmMW8zaUNPVUZBa21rTEtFZE5rMEVaWElCemtaMUNaNDR2c0xONVI3WXFjUHRLbDF6TGl0NC05TkFiemtldENmdEJtVjVRUGxPLWVYbWFmUExYS1ZJakJYZlljbWh0Qmp6d0pzcy1HY1RtVEhrLWtSN2pQRGFlamp5b3ZEMUY2X21kV3B6VVdDSkhUR3M4OVJfSlpxSk55ZzNuengxeUlndEx3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckl1SVlBZ3pvczRQSDJfaVVhZ19JZEhJQnFJbDB3eURWaHR5SjVRYlVIbFJmMW8zaUNPVUZBa21rTEtFZE5rMEVaWElCemtaMUNaNDR2c0xONVI3WXFjUHRLbDF6TGl0NC05TkFiemtldENmdEJtVjVRUGxPLWVYbWFmUExYS1ZJakJYZlljbWh0Qmp6d0pzcy1HY1RtVEhrLWtSN2pQRGFlamp5b3ZEMUY2X21kV3B6VVdDSkhUR3M4OVJfSlpxSk55ZzNuengxeUlndEx3?oc=5)
+
+---
+
+### [DeLLphi-304 Establishes Tarlatamab as the Second-Line Standard in SCLC](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ2lhT0RKRVpTUlJTSUp2QmRkejRoSDUxcFRJcnVROGgwM0syQUtDWmZiS3E1VTFpTUFsMkRGY1Ffa2owa3pkVXFqZ0hQVHVCTGZCU3lzUlNCZEZadjlXYTdoWUFnOWg2Ykw4QXhsUVNGT05XcmJjT0VzNWYxaDgtSUYtejNZYVlITXYwbFBIYy1LRFJITXBYR0ZhbkR0dE93?oc=5)
+
+2026-12-07 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ2lhT0RKRVpTUlJTSUp2QmRkejRoSDUxcFRJcnVROGgwM0syQUtDWmZiS3E1VTFpTUFsMkRGY1Ffa2owa3pkVXFqZ0hQVHVCTGZCU3lzUlNCZEZadjlXYTdoWUFnOWg2Ykw4QXhsUVNGT05XcmJjT0VzNWYxaDgtSUYtejNZYVlITXYwbFBIYy1LRFJITXBYR0ZhbkR0dE93?oc=5)
+
+---
 
 ### [Benjamin Besse: LAGOON Results Raise Questions About Chemotherapy Outcomes in Second-Line SCLC](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uTldyeDZuTEVaMUhOUW1xWVRxemJjSGRvYmRwclEyRngxcmIydnF5VWJ2RlVGV2lkV0Y3TXhWazdvWFBzdGZMZVhMeVJFVlFxQnNnR1gyY3pPdWt6OUxYTjJKX0ZnNEk?oc=5)
 

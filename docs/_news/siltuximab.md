@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Siltuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>16 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,77 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (23)
+
+### [Bigger Isn’t Always Cheaper. 6 Unit-Price Traps at the Grocery Store - Money Talks News](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTNFTEJqeGM1SjVmU09naFpxUlhBNHVTUlI3Qy1LNGlkRXZWdnlmTlFtb1U2clZYbHhXOVV6WWozSGZlSzExUVhGMGlyRWRmODI3RkM3TnQ0NW82cVZXOVFFTnl5OUlCOUw2NmRqTUF5RjI5MXR3TThweVlGV2NwYkRmdUJaTFdvTVBmTkhuRHEtY3BveUhNdDNoRzE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Money Talks News](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTNFTEJqeGM1SjVmU09naFpxUlhBNHVTUlI3Qy1LNGlkRXZWdnlmTlFtb1U2clZYbHhXOVV6WWozSGZlSzExUVhGMGlyRWRmODI3RkM3TnQ0NW82cVZXOVFFTnl5OUlCOUw2NmRqTUF5RjI5MXR3TThweVlGV2NwYkRmdUJaTFdvTVBmTkhuRHEtY3BveUhNdDNoRzE?oc=5)
+
+---
+
+### [Tiger pugmarks found along Brahmani river in Odisha; 30 camera traps installed to track animal](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTFM0VUpvdm13ekdneGlKSGQtdElGM1ZiaXBPRE1UN09jMzRqbGU5UmxjaDk2TTBDa3J0dTMzQjMzb2tUSjRxYWR5dk1NTmJUbUVOY0N2OTFURGZ1QWFQdGJGUmhXVkpSbmlrU3VRb2J2M19fNENuS3hYcTA4ay1DTXltRGotTmdGUEdTUFliWDNqUFJFT0dXemw3Wko5MW0xaUdybEZzeUxidHV5MEtBV1BPaUhncXRINllvUHg5Y09WRlF0Ulo4M3g3Qk5tZmdaT2pieFk4UlVxVWF4b1NpSHAxU0lrZlnSAewBQVVfeXFMUG4xNWFaeWVLY2JnWFpUbUtqRDVTOXQxcEhfQWFEcWhzbFBvcHBySTVOM1dWU0RUQ1BHeFl6d1NBbGZFTlktMDlueFhseTh1VEVNZGZSV1IwUEwxYlVTU0VTSlhYekxmam9pYkpQbFN5SzlSR00xcnFUc1VNbUx6R05TM0w4T05IUy1UbFBNenk4bnlyOXRZYzV1clZzbjNVMGdFQ184dlFMeTZpM2owWndEUjE1R25tMUhzbjB1TGNXUjNWTHBjUHpFcGpqWHd0cnprcU9lbkQ5alhzaWpSMVhsX2RRMWt2azd2V28?oc=5)
+
+2026-12-09 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTFM0VUpvdm13ekdneGlKSGQtdElGM1ZiaXBPRE1UN09jMzRqbGU5UmxjaDk2TTBDa3J0dTMzQjMzb2tUSjRxYWR5dk1NTmJUbUVOY0N2OTFURGZ1QWFQdGJGUmhXVkpSbmlrU3VRb2J2M19fNENuS3hYcTA4ay1DTXltRGotTmdGUEdTUFliWDNqUFJFT0dXemw3Wko5MW0xaUdybEZzeUxidHV5MEtBV1BPaUhncXRINllvUHg5Y09WRlF0Ulo4M3g3Qk5tZmdaT2pieFk4UlVxVWF4b1NpSHAxU0lrZlnSAewBQVVfeXFMUG4xNWFaeWVLY2JnWFpUbUtqRDVTOXQxcEhfQWFEcWhzbFBvcHBySTVOM1dWU0RUQ1BHeFl6d1NBbGZFTlktMDlueFhseTh1VEVNZGZSV1IwUEwxYlVTU0VTSlhYekxmam9pYkpQbFN5SzlSR00xcnFUc1VNbUx6R05TM0w4T05IUy1UbFBNenk4bnlyOXRZYzV1clZzbjNVMGdFQ184dlFMeTZpM2owWndEUjE1R25tMUhzbjB1TGNXUjNWTHBjUHpFcGpqWHd0cnprcU9lbkQ5alhzaWpSMVhsX2RRMWt2azd2V28?oc=5)
+
+---
+
+### [CBI traps textiles official in Kolkata over trade fair bribe | The Pioneer Bhubaneswar - newspaper](https://news.google.com/rss/articles/CBMixAFBVV95cUxQbk0tZlp0UlotMGs2dGtzamx4Q2N5a29Fa0RvVWZFVnZmRzZpQlJWYUN3TUhRQ2dVQUl4Um1zZVZmTzFiYUFna1RsQ2QxNGNnNll0Z01iWE1kRFpCNGg5aXBFU3ZyQ3BlS1BzZ2k4dWpsLVBpa2FOdzJROW41eWFxMUliNmJWbXM3QVJwSE1XVkdfZnhTaUg3aWZ0dXpqWU1BZmdwbEk4RnZEY0M4Y2Z2MUloZ2lqZVBRQjMwRXAzOHQ5a283?oc=5)
+
+2026-12-09 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMixAFBVV95cUxQbk0tZlp0UlotMGs2dGtzamx4Q2N5a29Fa0RvVWZFVnZmRzZpQlJWYUN3TUhRQ2dVQUl4Um1zZVZmTzFiYUFna1RsQ2QxNGNnNll0Z01iWE1kRFpCNGg5aXBFU3ZyQ3BlS1BzZ2k4dWpsLVBpa2FOdzJROW41eWFxMUliNmJWbXM3QVJwSE1XVkdfZnhTaUg3aWZ0dXpqWU1BZmdwbEk4RnZEY0M4Y2Z2MUloZ2lqZVBRQjMwRXAzOHQ5a283?oc=5)
+
+---
+
+### [Human trafficking traps in the digital age.](https://news.google.com/rss/articles/CBMic0FVX3lxTFB3cjJXWUFiVnFjM285b05Yb1gwY1RudEZoT3RhN1kxTG9lc29ia24wTUNaR2I4bTA1VVNLT3hJRnhKOGliQmlseGxtdnR3d0tuNHQxSnV3eVJ6Ym1fMkU4WjNXZHpfOVU4d2JxM1Q0cFZkY0E?oc=5)
+
+2026-12-09 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFB3cjJXWUFiVnFjM285b05Yb1gwY1RudEZoT3RhN1kxTG9lc29ia24wTUNaR2I4bTA1VVNLT3hJRnhKOGliQmlseGxtdnR3d0tuNHQxSnV3eVJ6Ym1fMkU4WjNXZHpfOVU4d2JxM1Q0cFZkY0E?oc=5)
+
+---
+
+### [$2,000 dream jobs or scam traps? 11 Filipinos barred from flying out](https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0lTRUtWM0xlUVBSQVFOS2JubzNDY3ZEZU5td3c1azlNZ3hxZ2QtbTNqM3NaSzJ3c1JmS1VzZG1ISG1PN1VqMGc3UDhjUW1MZm9iekJLWE9pbHR3N0E3d1FaYi1sOVQwaUl0Tnh4M0ZjLURSN1lqNDAzekR6eXROeTVocWNHOFQ2dlJmMkh3UTdnVmcw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Politiko.com.ph](https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0lTRUtWM0xlUVBSQVFOS2JubzNDY3ZEZU5td3c1azlNZ3hxZ2QtbTNqM3NaSzJ3c1JmS1VzZG1ISG1PN1VqMGc3UDhjUW1MZm9iekJLWE9pbHR3N0E3d1FaYi1sOVQwaUl0Tnh4M0ZjLURSN1lqNDAzekR6eXROeTVocWNHOFQ2dlJmMkh3UTdnVmcw?oc=5)
+
+---
+
+### [Toppled tree traps couple, destroys Mosses home - Lowndes Signal](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMWF3S3lEeXprU3J6V1owdkNHZmNMbmR3TV96VUdJS1V4Q3E2Z0IyRHBFeVZwamVYa2R1Z285YjVad2lFWmNhWjdXMHFxNlMyTWpvdjBCUG9TemF0UkNiQ0tBb1pjeGJPVkpHaUhqTkoyWHlBMUV6STI2N0t5dXJDdWxaMUZYZmJoWkNoUlh4UkkwMTds?oc=5)
+
+2026-12-09 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Lowndes Signal](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMWF3S3lEeXprU3J6V1owdkNHZmNMbmR3TV96VUdJS1V4Q3E2Z0IyRHBFeVZwamVYa2R1Z285YjVad2lFWmNhWjdXMHFxNlMyTWpvdjBCUG9TemF0UkNiQ0tBb1pjeGJPVkpHaUhqTkoyWHlBMUV6STI2N0t5dXJDdWxaMUZYZmJoWkNoUlh4UkkwMTds?oc=5)
+
+---
+
+### [Ahn Jae-hong Shines as Jo Woo-jin Traps Bae Geum-ju in 'The Second Signal'](https://news.google.com/rss/articles/CBMifkFVX3lxTE1KbUt1VU91dk10M0k0TjA4aDdBTDVIeTlGZllSandodUZ0cUdjNWFvTTRJS1c4RWtDVHp4T1pXa2tsWVhsTjY3R2FFR2FCalVrTjJxUDJYM3ZuUGNKNmVLaThxTU1jdGdvbDY4dEhzWVYyZWpEM1lNRkQ0dHZIUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMifkFVX3lxTE1KbUt1VU91dk10M0k0TjA4aDdBTDVIeTlGZllSandodUZ0cUdjNWFvTTRJS1c4RWtDVHp4T1pXa2tsWVhsTjY3R2FFR2FCalVrTjJxUDJYM3ZuUGNKNmVLaThxTU1jdGdvbDY4dEhzWVYyZWpEM1lNRkQ0dHZIUQ?oc=5)
+
+---
 
 ### [GCC organises drive to clean waste traps along streets in San Thome zone - MYLAPORE TIMES -](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSEU4UDJCbVR4ZXh5YnBfZ0x2ajlIYUlCcHdXM0hPN1VVMUpjNm5UakRJNWduR0tKZm5iSWpMdUgzWjZCSTI0UTNVZUI5Zk5kU3g3VUZWcWx2d3ZPVzByQWJrUEhLclNjcm4yZ1J4R0I2MVEwRDZYTTFpQXlyaWZXS0pEYndPRFRzS1EtTk0wV28tV1VmTDc0cU1OYlYxcEc3SjJMNlNmSGdzRnhxYXBCSw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mitoxantrone. 7 predicted indications."
 permalink: /news/mitoxantrone/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Mitoxantrone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Mitoxantrone?">
-<strong>Mitoxantrone</strong> currently has <strong>14 news articles</strong>, with 7 predicted indications.
+<strong>Mitoxantrone</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 <p><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (18)
+
+### [Lung Cancer Research Foundation Announces Recipients of LCRF | AstraZeneca Research Awards focused on Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNHg3cVEzV3NJNU5aTlB2TkU4NXdpQWVlTzE0UzVYNlViZm8tU0ZNU2UzdDdIYUY5a3k0c09CNGlIU3JyU1NWazJTZGpEaVhtUm1Rbm5PbDB2bFVodnczU212dDN5bFFvSDE1Z1ZsdGxqX2lQa1BqMndjaklIS3JrSTRraTRhUzFhbWZHUk9ZelZJWFMzNEkyYjN4YlBSYkFMUUR3MUltQTI0S3FZMmRoeVNkTVpUNjIwQXlZakphbi1veng2LW93ZmFFbjJacERiX0U2VTZFTjVSNkJHLWNzQmFvS1lzNVVEWU95NHBiNGs0VFdz?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNHg3cVEzV3NJNU5aTlB2TkU4NXdpQWVlTzE0UzVYNlViZm8tU0ZNU2UzdDdIYUY5a3k0c09CNGlIU3JyU1NWazJTZGpEaVhtUm1Rbm5PbDB2bFVodnczU212dDN5bFFvSDE1Z1ZsdGxqX2lQa1BqMndjaklIS3JrSTRraTRhUzFhbWZHUk9ZelZJWFMzNEkyYjN4YlBSYkFMUUR3MUltQTI0S3FZMmRoeVNkTVpUNjIwQXlZakphbi1veng2LW93ZmFFbjJacERiX0U2VTZFTjVSNkJHLWNzQmFvS1lzNVVEWU95NHBiNGs0VFdz?oc=5)
+
+---
+
+### [Camrelizumab Combo Shows Meaningful Survival Advantages in LS-SCLC](https://news.google.com/rss/articles/CBMiowFBVV95cUxONjRveVpPZ05wM1Q3YkZwek9Nbm9TdXlFNW5ySWd6Wl9ZcmxkVUVONmRUUGpVQ0FHZ09VMndTVDd4TDFCWHphaHpCQmN6aGFuQ0Z2OEtUTGZKYWxJb1A4TFlWTldSMThRMWJPWFd0Zmk5aHFDTnVKRXMybXh1VFIwS1BUYkFwY0R5aHhqUlJjSUtYaDRpVXpMWk5XRXB3UUhBM0lJ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiowFBVV95cUxONjRveVpPZ05wM1Q3YkZwek9Nbm9TdXlFNW5ySWd6Wl9ZcmxkVUVONmRUUGpVQ0FHZ09VMndTVDd4TDFCWHphaHpCQmN6aGFuQ0Z2OEtUTGZKYWxJb1A4TFlWTldSMThRMWJPWFd0Zmk5aHFDTnVKRXMybXh1VFIwS1BUYkFwY0R5aHhqUlJjSUtYaDRpVXpMWk5XRXB3UUhBM0lJ?oc=5)
+
+---
+
+### [Hemoglobin is falling on ES-SCLC maintenance. What can the reticulocyte count tell you?](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckl1SVlBZ3pvczRQSDJfaVVhZ19JZEhJQnFJbDB3eURWaHR5SjVRYlVIbFJmMW8zaUNPVUZBa21rTEtFZE5rMEVaWElCemtaMUNaNDR2c0xONVI3WXFjUHRLbDF6TGl0NC05TkFiemtldENmdEJtVjVRUGxPLWVYbWFmUExYS1ZJakJYZlljbWh0Qmp6d0pzcy1HY1RtVEhrLWtSN2pQRGFlamp5b3ZEMUY2X21kV3B6VVdDSkhUR3M4OVJfSlpxSk55ZzNuengxeUlndEx3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckl1SVlBZ3pvczRQSDJfaVVhZ19JZEhJQnFJbDB3eURWaHR5SjVRYlVIbFJmMW8zaUNPVUZBa21rTEtFZE5rMEVaWElCemtaMUNaNDR2c0xONVI3WXFjUHRLbDF6TGl0NC05TkFiemtldENmdEJtVjVRUGxPLWVYbWFmUExYS1ZJakJYZlljbWh0Qmp6d0pzcy1HY1RtVEhrLWtSN2pQRGFlamp5b3ZEMUY2X21kV3B6VVdDSkhUR3M4OVJfSlpxSk55ZzNuengxeUlndEx3?oc=5)
+
+---
+
+### [DeLLphi-304 Establishes Tarlatamab as the Second-Line Standard in SCLC](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ2lhT0RKRVpTUlJTSUp2QmRkejRoSDUxcFRJcnVROGgwM0syQUtDWmZiS3E1VTFpTUFsMkRGY1Ffa2owa3pkVXFqZ0hQVHVCTGZCU3lzUlNCZEZadjlXYTdoWUFnOWg2Ykw4QXhsUVNGT05XcmJjT0VzNWYxaDgtSUYtejNZYVlITXYwbFBIYy1LRFJITXBYR0ZhbkR0dE93?oc=5)
+
+2026-12-07 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ2lhT0RKRVpTUlJTSUp2QmRkejRoSDUxcFRJcnVROGgwM0syQUtDWmZiS3E1VTFpTUFsMkRGY1Ffa2owa3pkVXFqZ0hQVHVCTGZCU3lzUlNCZEZadjlXYTdoWUFnOWg2Ykw4QXhsUVNGT05XcmJjT0VzNWYxaDgtSUYtejNZYVlITXYwbFBIYy1LRFJITXBYR0ZhbkR0dE93?oc=5)
+
+---
 
 ### [Why treatment sequencing deserves greater attention in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGtFOXpsVHpxbFZVdVB5QWZPanpkWk55SkJhcVJLT1lCd3Q0QVByM3VZQll1VTQ2NDJsb3BIU2ZoWXFlbmwybG1wUXR3QThOM3piMkVEQ3c1YzJHUGRZcWNOSGswRlY3a1dxZ1BvSXQ3b3VqcUFUMktMYXB1eU9pQmp2Rk1sNHREZHA4NjNQcWs1UU95b3ZLUGtMX0ItV1ItZVZ5dlNkYw?oc=5)
 
