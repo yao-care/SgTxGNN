@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenoterol. 8 predicted indications."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Fenoterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Fenoterol?">
-<strong>Fenoterol</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
+<strong>Fenoterol</strong> currently has <strong>29 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Fenoterol with the latest he
 <li class="indication-matched">multiple system atrophy<span class="indication-tag">📰 multiple system atrophy</span></li>
 <li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>variably protease-sensitive prionopathy</li>
-<li>open-angle glaucoma</li>
+<li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
 <li>Raynaud disease</li>
 <li>primary hereditary glaucoma</li>
 <li>sinoatrial block</li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Fenoterol with the latest he
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (29)
+
+### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+---
 
 ### [Three million pension pots with at least £18.7bn in assets remain lost - Pensions Age](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGpGWXY3TzctVGdlOGo0LWp2anlSUnNCbWJCNldsQTBTMXM0SlRKdmFQd2d3RVoyR3FFbXJYdDExMlcyeWFsZ0lZV0VlcWdyTzYxTVBVLW5YRGFuNm8xTHhqU0lBYmxfWU55bjZvbEdZVDl2RFJFNVlxN0JRMnFRblpDQUNlazY3dURXWEF2STlfTEs2bzRFYg?oc=5)
 
@@ -59,6 +69,26 @@ Source: [Pensions Age](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGpG
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [CBS Sports](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcS05VG9oSUEtN0hjQzlZWk9xMGNlVEFPeXgwSWo4OTRKenhlcGNvclQtMFBsTlVMajU2SkVkajlMQ0hzeVBSMjRvN3A4clB0akh5WV9rZXYyYXBoTExsUHVSMTVIZzE4czFFVGZMQ0hkVGJyTjJjaVZoRDFJeWFRV1VNZ1JMU0NlVWcteVYwZ0JDNGhFSzgyaw?oc=5)
+
+---
+
+### [Efficacy of gonioscopy-assisted transluminal trabeculotomy (GATT) in advanced open-angle glaucoma: a prospective non-comparative study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFN6Z1NLRHpJSWdKSkJxX3RZVFlWaHV6VVFORDdiMlJDbmFpS1dYczNhZVlLaTVyS21ocTdNTmNyZ0NULWFKSmFuOHljVWtlcTdET0h2dWI3NFVxVmhlSkdxcHZpY1ZpOFlRbE1xcml4Ukloa29iX1FVWnk1d1dVRlQzY3lQNUNhYm91WFVvanJMLWpZVjB3Y0habFJHX1Z4MkNIR2NCQTEwUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFN6Z1NLRHpJSWdKSkJxX3RZVFlWaHV6VVFORDdiMlJDbmFpS1dYczNhZVlLaTVyS21ocTdNTmNyZ0NULWFKSmFuOHljVWtlcTdET0h2dWI3NFVxVmhlSkdxcHZpY1ZpOFlRbE1xcml4Ukloa29iX1FVWnk1d1dVRlQzY3lQNUNhYm91WFVvanJMLWpZVjB3Y0habFJHX1Z4MkNIR2NCQTEwUQ?oc=5)
+
+---
+
+### [Overview of the Open-Angle Glaucoma (OAG) Market Highlights Emerging Trends and Growth Opportunities](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcGxOenRFcUV1R2NSQ2lPaXhqdzNGS1RPNGlnRWJJcUt4Mkp6TVM4TTNrM2JBNGYxRGxVd3NzUkxxMU1ER2pBLXl2X2FRYkx3NVJjRXZUNHF1MVdyeU0yY3Z0THBibzRDdHB2YVZIWFhQUVBOSWFDcUNkUk9zR1NpS2hsWVl3QUxCd21OeGdFSDNJNmw4RA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcGxOenRFcUV1R2NSQ2lPaXhqdzNGS1RPNGlnRWJJcUt4Mkp6TVM4TTNrM2JBNGYxRGxVd3NzUkxxMU1ER2pBLXl2X2FRYkx3NVJjRXZUNHF1MVdyeU0yY3Z0THBibzRDdHB2YVZIWFhQUVBOSWFDcUNkUk9zR1NpS2hsWVl3QUxCd21OeGdFSDNJNmw4RA?oc=5)
 
 ---
 

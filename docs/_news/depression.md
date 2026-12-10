@@ -3,7 +3,7 @@ layout: default
 title: "mental health (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mental health (depression). 7 articles, 2 related drugs."
+description: "Health news about mental health (depression). 8 articles, 2 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about mental health (depression)?">
-<strong>mental health (depression)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>mental health (depression)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “mental health” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Montreal hospital leads Quebec efforts to improve mental health care for moms - CTV News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVBqMDNCVWdpTXFaN2RuTENCNmVwbkFwUHlTWjJaajhqU3IzUU1rdTJBSWdxdEtPYnd0ZWsyNk04Y3g2Xzlac1JLSWJGcUhEbkl4RFZVbERsRGllNzBHU2trLXNtekhrTGdjMjJsVWdLUEZURi1TYklCVENCUnF0LUZMZzcwQlBSTlA4cGgzYmdqdUF3d05Oc3MxY0dST2NETzV6UmNmdEhaQ092Q1Blc3ctWGFaWlVuS2VaVzlsUWc?oc=5)
+
+2026-12-10
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVBqMDNCVWdpTXFaN2RuTENCNmVwbkFwUHlTWjJaajhqU3IzUU1rdTJBSWdxdEtPYnd0ZWsyNk04Y3g2Xzlac1JLSWJGcUhEbkl4RFZVbERsRGllNzBHU2trLXNtekhrTGdjMjJsVWdLUEZURi1TYklCVENCUnF0LUZMZzcwQlBSTlA4cGgzYmdqdUF3d05Oc3MxY0dST2NETzV6UmNmdEhaQ092Q1Blc3ctWGFaWlVuS2VaVzlsUWc?oc=5)
+
+---
 
 ### [Overland Recovery Outlines Mental Health Treatment for Adults During the Holiday Season - EIN Presswire](https://news.google.com/rss/articles/CBMizwFBVV95cUxPTnFJdEZWaXdISksyaDhDS2trcFU4cDNJNzItUm5LNy1HMFdnSWpqSGNVeW4xOE03eXhUb29sWG42QjNRLUxkNjE4ZlgtN2NSbjFVbjVCdHdQREppWXJBUkFmNGRZdnoxcGhqZ2JYczVNdWlneTdOcGVUXzl6aXd0Z2NLUXN0bkw1MFRDRW9UdTk0bFYxNm1ITEVBUkdxZEhoeGlwUVRIbF9TVXF0eWJLWHdrZjd4WnRvSjdYODhUVjFpS05nTklUc1BaOUpGZHc?oc=5)
 

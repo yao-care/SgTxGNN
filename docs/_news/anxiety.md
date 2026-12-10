@@ -3,7 +3,7 @@ layout: default
 title: "anxious (anxiety) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxious (anxiety). 13 articles, 2 related drugs."
+description: "Health news about anxious (anxiety). 14 articles, 2 related drugs."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about anxious (anxiety)?">
-<strong>anxious (anxiety)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
+<strong>anxious (anxiety)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “anxious” and lists t
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Gene-Level Study Links Schizophrenia Methylation Signals to OCD and Anxiety, Prioritising Three Genes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWdqZlpzVnI3dkFBQm9BTkZ1Ty1WWWNibE55S0Q4cmJSb1dWVDlZTUJMLUlaYkJaSGRob0lGZ2lvWU5XZkdvQ2tNRmhsdE42TmdidTRZRFNmZWp3VFdFZ0xDa0FjeVRiVHpMbzE1T0h1dFMyZVNodXFTazJudm9NUzVVTy03SHRZYk40?oc=5)
+
+2026-12-10
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWdqZlpzVnI3dkFBQm9BTkZ1Ty1WWWNibE55S0Q4cmJSb1dWVDlZTUJMLUlaYkJaSGRob0lGZ2lvWU5XZkdvQ2tNRmhsdE42TmdidTRZRFNmZWp3VFdFZ0xDa0FjeVRiVHpMbzE1T0h1dFMyZVNodXFTazJudm9NUzVVTy03SHRZYk40?oc=5)
+
+---
 
 ### [How old is your brain? For anxious young people, it’s slightly older than their age would suggest](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTlJaVVEOVpid2VYOWd2STJjdkRYREVGNXRPV3dkR1FvSDRfb1lVNWlneDhyWERtTlVRbDdHdVh6R3JRTkZ2NzhxWTdqWHVkY09tUk5jdVV5dWwxejFCUEN0ZHJYLVhOdVI5NkFrU3VtTEU2T0F4LWF0Smx4TWdPaFIxTlVaS0dkempKZGNFWXRLaG9laHo5VnhFb3lxZ0FyNGJRLU95NkU5em1aQXhpRm9neGZSelNzRjYwaWwxLU0?oc=5)
 

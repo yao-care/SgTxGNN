@@ -1,0 +1,78 @@
+---
+layout: default
+title: "nicotine addiction (nicotine dependence) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about nicotine addiction (nicotine dependence). 5 articles, 1 related drugs."
+permalink: /news/nicotine-dependence/
+last_modified_at: 2026-12-10
+---
+
+# nicotine addiction (nicotine dependence) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about nicotine addiction (nicotine dependence)?">
+<strong>nicotine addiction (nicotine dependence)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “nicotine addiction” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/baclofen/' | relative_url }}">Baclofen</a></li>
+</ul>
+</div>
+
+## Related News (5)
+
+### [Delanie Crump: Youth nicotine addiction hitting eastern Kentucky hard - The Daily Independent](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOUtCQjllOEoteDIxc2p1QWlwbDl0LVhjbEZ3bkhLYVAwZWY5a0x2cEJJY0Z3dXBVTldlYUc5YmJEQzIxSUt2QVRxZlV0R1ZZcVBSRER0cFlfRHZWcnc0c05lUDBpSUYyeGI0aEpzUWRvdzRvbzdTaUk5S1JoblNqYkM1b1drTDFtZlBoYkN4Nkd1XzIzQ2swODdIOGJUcHl6c3ZVRTFiVlh1UTFtN21NTEVDT0Q2T2hRQUhWamZjV3RiNG1sSWtvc25VbXlzQ0dndmFKYXRwZUpubVBwVnJzQXc2V01QRHRfMHlMVWk0a0k?oc=5)
+
+2026-12-09
+
+Source: [The Daily Independent](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOUtCQjllOEoteDIxc2p1QWlwbDl0LVhjbEZ3bkhLYVAwZWY5a0x2cEJJY0Z3dXBVTldlYUc5YmJEQzIxSUt2QVRxZlV0R1ZZcVBSRER0cFlfRHZWcnc0c05lUDBpSUYyeGI0aEpzUWRvdzRvbzdTaUk5S1JoblNqYkM1b1drTDFtZlBoYkN4Nkd1XzIzQ2swODdIOGJUcHl6c3ZVRTFiVlh1UTFtN21NTEVDT0Q2T2hRQUhWamZjV3RiNG1sSWtvc25VbXlzQ0dndmFKYXRwZUpubVBwVnJzQXc2V01QRHRfMHlMVWk0a0k?oc=5)
+
+---
+
+### [Selena Gomez stands by her decision to speak openly about nicotine addiction and vaping](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzB2QmhlSkxvQkR2dzJjNEJUamJsd1J0VFc4aWRuTUphS216Nm9DZFFXRXI3Q1JScUdkVXpMbmt0cFdKNnNQZkNmNkFfZjFEX1NSUG5DbGFUVGlGTUlmaEJoTUFzdzNaVno5ZkZVc3FRWUp4bDFHd0dLTlUwWHNBNW9ZVXpoTlAyZ2xTbGo2YXJTdjg1Q1RjVTI2UlpjUk9lU09aODllZ1lhMmRHbkVwTEdyeWFON2llX09fOHJ1ak5EaU9xLW40aQ?oc=5)
+
+2026-12-09
+
+Source: [hungamaexpress.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzB2QmhlSkxvQkR2dzJjNEJUamJsd1J0VFc4aWRuTUphS216Nm9DZFFXRXI3Q1JScUdkVXpMbmt0cFdKNnNQZkNmNkFfZjFEX1NSUG5DbGFUVGlGTUlmaEJoTUFzdzNaVno5ZkZVc3FRWUp4bDFHd0dLTlUwWHNBNW9ZVXpoTlAyZ2xTbGo2YXJTdjg1Q1RjVTI2UlpjUk9lU09aODllZ1lhMmRHbkVwTEdyeWFON2llX09fOHJ1ak5EaU9xLW40aQ?oc=5)
+
+---
+
+### [Parliament Urged to Shield Youth From Nicotine Addiction](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUhlVXlVa21zNHdqOF9lbHpNOTBEWXc5N3U3ZExMd0dFM0Vld2FvdEVWQUVGYXNXQUloNWlOcWg2aE5sRHh4R2pYOUdMYWdXelFUamcwWVdrTFhuZm9OOFh4R3Z3ZUlPSzQ1aURhV2s4WlFaZDhaUXQ4RWhIQ1ljM2tuYmRJaXdqOE5B?oc=5)
+
+2026-12-09
+
+Source: [ghettoradio.co.ke](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUhlVXlVa21zNHdqOF9lbHpNOTBEWXc5N3U3ZExMd0dFM0Vld2FvdEVWQUVGYXNXQUloNWlOcWg2aE5sRHh4R2pYOUdMYWdXelFUamcwWVdrTFhuZm9OOFh4R3Z3ZUlPSzQ1aURhV2s4WlFaZDhaUXQ4RWhIQ1ljM2tuYmRJaXdqOE5B?oc=5)
+
+---
+
+### [The Most Definitive and Unnecessarily Extensive Exposé of Robert Pattinson’s Nicotine Addiction - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjY4VHZaaENYd1FYRFM5enJCTEtCUWpuSGNjUmQ2NU9YN3d2dGd1Q29FY1hpZVM4RXFhZi02NlduOG5MSDgteDJjbXptMmJpRWtGYWxBak96WENHckZld21DMVBScmg1WUU4Y3lvcHBtRTFLTGRwd1J5bURFRE5ERlZ4Ny1iT0JCTmtTN1k4RHVGR3BoTU01a1ptMUVwc004Qy1OcnVDQllrdVBSLWpwalVWQ2Zpc0xwUzZEQWtrY3lCOG9MV1NjT1c3cVBYOUFlaFNIczg5ZWxVbFptaWtVT2ZjVDJLY1pDZC1zNzVNUFU5UQ?oc=5)
+
+2026-12-07
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjY4VHZaaENYd1FYRFM5enJCTEtCUWpuSGNjUmQ2NU9YN3d2dGd1Q29FY1hpZVM4RXFhZi02NlduOG5MSDgteDJjbXptMmJpRWtGYWxBak96WENHckZld21DMVBScmg1WUU4Y3lvcHBtRTFLTGRwd1J5bURFRE5ERlZ4Ny1iT0JCTmtTN1k4RHVGR3BoTU01a1ptMUVwc004Qy1OcnVDQllrdVBSLWpwalVWQ2Zpc0xwUzZEQWtrY3lCOG9MV1NjT1c3cVBYOUFlaFNIczg5ZWxVbFptaWtVT2ZjVDJLY1pDZC1zNzVNUFU5UQ?oc=5)
+
+---
+
+### [John Dicey Launches ‘That Quit Smoking Guy’ to Help People Break Free From Nicotine Addiction - Wisconsin Farmer](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbFR6NFBpbUM0eXJMbVVKMS0taFZhNFRocmlJUVZtQV93bFEtTTdYc1dLNHkzZ1piWVNWUUR5ak5FbzN2dGxTckVCdjYyeFo0Tko2MTZpWndHUkd2XzJnbDh3VVUtWnRRQk9ZMXkzMW1CMHAxTlJmdE5CcHBfRUhGWGVraVE2N0tocTh0R01FcndSRi10dkxPd0R6bjk3NHo5SkhJYnQxY3RDZFhCNk5qNkZ2MUNsUGRUdFRPWEFnQVZPdVlQdExQUjcxdWUzeVMxYXI0ZW9wLURlYWd6MGc?oc=5)
+
+2026-12-05
+
+Source: [Wisconsin Farmer](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbFR6NFBpbUM0eXJMbVVKMS0taFZhNFRocmlJUVZtQV93bFEtTTdYc1dLNHkzZ1piWVNWUUR5ak5FbzN2dGxTckVCdjYyeFo0Tko2MTZpWndHUkd2XzJnbDh3VVUtWnRRQk9ZMXkzMW1CMHAxTlJmdE5CcHBfRUhGWGVraVE2N0tocTh0R01FcndSRi10dkxPd0R6bjk3NHo5SkhJYnQxY3RDZFhCNk5qNkZ2MUNsUGRUdFRPWEFnQVZPdVlQdExQUjcxdWUzeVMxYXI0ZW9wLURlYWd6MGc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

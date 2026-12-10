@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Hydroxyurea?">
-<strong>Hydroxyurea</strong> currently has <strong>35 news articles</strong>, with 6 predicted indications.
+<strong>Hydroxyurea</strong> currently has <strong>41 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <p><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (41)
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
@@ -47,6 +47,66 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
+
+---
+
+### [Mayor Sarno receives heartwarming visit from Ms. Laurie Gibson, 25-year Ovarian Cancer Survivor](https://news.google.com/rss/articles/CBMihwJBVV95cUxNSExqTWtBTjZtTTIwc0JxUEhteml0Z0Q2NjczUHJNRVcyQXNLWkFwN3hMam0yRENfUHgtSzM2bEZMWmRGek9NQUtQd1RSZWIteTkweG01VGlJTGM2NjVTSU9HVXhaOUNUbjhlS0pQMDN3MlAyaURWVk94Tl9hcGs2aDRRcWpUblFUaGl3clN6ZHdkQ2Rhb1NrdG9LZmhBWmZwSm5STW80cTJ5Mmg2am1HUzh6M3VCZ2s5RFNsTlBmRlBpcTlmQ29jUERjcEtSY21QR2dENWxoTC01SWpOYlVFb21WVzhSUEpwdnVINjduLVBfZVlHZ3Nqcll1SmJjY2gwSTBvZTQ4dw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Springfield-MA.gov](https://news.google.com/rss/articles/CBMihwJBVV95cUxNSExqTWtBTjZtTTIwc0JxUEhteml0Z0Q2NjczUHJNRVcyQXNLWkFwN3hMam0yRENfUHgtSzM2bEZMWmRGek9NQUtQd1RSZWIteTkweG01VGlJTGM2NjVTSU9HVXhaOUNUbjhlS0pQMDN3MlAyaURWVk94Tl9hcGs2aDRRcWpUblFUaGl3clN6ZHdkQ2Rhb1NrdG9LZmhBWmZwSm5STW80cTJ5Mmg2am1HUzh6M3VCZ2s5RFNsTlBmRlBpcTlmQ29jUERjcEtSY21QR2dENWxoTC01SWpOYlVFb21WVzhSUEpwdnVINjduLVBfZVlHZ3Nqcll1SmJjY2gwSTBvZTQ4dw?oc=5)
+
+---
+
+### [Giredestrant's Breast Cancer Approvals: What Nurses Should Know - Oncology Nursing News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2RaWktkOUYxYXVhbWo3d19PSEhDZ2otd0piZkpvMEVlbW5MejlGb1FFTHNMa05UbDBhM3hXMmdQUjdrRVlfamN3VG15SGVMTWlxUnc0UHJvU1pRTmxDUnhjTUpubW5ZcDhnZzJITFo5R0h1aWQ4ejV6T1VkUFpnMTl0enVqWE1ldTI5cVEyb0NlWXVTOHpweVZGQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2RaWktkOUYxYXVhbWo3d19PSEhDZ2otd0piZkpvMEVlbW5MejlGb1FFTHNMa05UbDBhM3hXMmdQUjdrRVlfamN3VG15SGVMTWlxUnc0UHJvU1pRTmxDUnhjTUpubW5ZcDhnZzJITFo5R0h1aWQ4ejV6T1VkUFpnMTl0enVqWE1ldTI5cVEyb0NlWXVTOHpweVZGQQ?oc=5)
+
+---
+
+### [AOA Dx Completes Enrollment in Ovarian Cancer Blood Test Trial - Clinical Lab Products](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUURPcTFEYkpNVHltSy1DR01oUjNaZVZpV3l4RjlDTFJ0QTNpd19vVUM5aUxoUW9GN2M5NGpiRWMyem5pM0lZR0xoenNjd0VDQVl2MHNaTlRyalNNUG1nWnByRUdXNXpZaWRuZ0g2SG90bWkxamtKQ004Y2FWZndQV1RhYXE4RXNNOWdQZk0xbmc3ZS1jVE9TMFh1ekRCQzJIb0g4?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUURPcTFEYkpNVHltSy1DR01oUjNaZVZpV3l4RjlDTFJ0QTNpd19vVUM5aUxoUW9GN2M5NGpiRWMyem5pM0lZR0xoenNjd0VDQVl2MHNaTlRyalNNUG1nWnByRUdXNXpZaWRuZ0g2SG90bWkxamtKQ004Y2FWZndQV1RhYXE4RXNNOWdQZk0xbmc3ZS1jVE9TMFh1ekRCQzJIb0g4?oc=5)
+
+---
+
+### [Langley Hospital Joins Study Removing Fallopian Tubes During Gallbladder Surgery to Prevent Ovarian Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxQalJBcUxrNTliQzV4SVRtWmdoa2NYVjBVSW9sZXdScnJhNzY5RWU1c01rcmFpdDZwOE1IU1NFNTNyQ2xWVlBqamlQczI4U2ZoNUhIcnFRc2V1VnZUZDV6LUtsRjRyVHZiNVNnVnBYQ0lnOC1INU15WUt3Tks5VEFCckhlTHp3RXl2R1FEbzItemJjS09JUDJic1RXTWFuZnJjcWJnckZxUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMipwFBVV95cUxQalJBcUxrNTliQzV4SVRtWmdoa2NYVjBVSW9sZXdScnJhNzY5RWU1c01rcmFpdDZwOE1IU1NFNTNyQ2xWVlBqamlQczI4U2ZoNUhIcnFRc2V1VnZUZDV6LUtsRjRyVHZiNVNnVnBYQ0lnOC1INU15WUt3Tks5VEFCckhlTHp3RXl2R1FEbzItemJjS09JUDJic1RXTWFuZnJjcWJnckZxUQ?oc=5)
+
+---
+
+### [Genmab candidate could reshape ovarian cancer market as Bloomberg Intelligence sees it doubling by 2032](https://news.google.com/rss/articles/CBMib0FVX3lxTE90V3BHVjFpa244dDVJZ3BTdFBsay1ZNWhuamVfVUR6RXdKS0NXM09ZRlJYYXlqSEtBaWdLNnp1S3FwamlVcVgtdGctQjBXakFienAzRjBHdVJJMWJkVEJ2dkpQTHNoVXRvanFQUG5STQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE90V3BHVjFpa244dDVJZ3BTdFBsay1ZNWhuamVfVUR6RXdKS0NXM09ZRlJYYXlqSEtBaWdLNnp1S3FwamlVcVgtdGctQjBXakFienAzRjBHdVJJMWJkVEJ2dkpQTHNoVXRvanFQUG5STQ?oc=5)
+
+---
+
+### [TUXEDO-2: Datopotamab Deruxtecan Shows Intracranial Activity in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KUUUxbG93NTVTTWlwemwwTUJfc3ctYklualVUVEJMWXZfRDJmalFJeVVxOThUMEVsRmpQXy1FOU5oMGg0VzRJVXphaFVUdlVSeExGWlZzcTUzZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KUUUxbG93NTVTTWlwemwwTUJfc3ctYklualVUVEJMWXZfRDJmalFJeVVxOThUMEVsRmpQXy1FOU5oMGg0VzRJVXphaFVUdlVSeExGWlZzcTUzZw?oc=5)
 
 ---
 

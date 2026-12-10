@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "joint pain (arthritis) News"
+title: "osteoarthritis (arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about joint pain (arthritis). 14 articles, 4 related drugs."
+description: "Health news about osteoarthritis (arthritis). 21 articles, 4 related drugs."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
-# joint pain (arthritis) News
+# osteoarthritis (arthritis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about joint pain (arthritis)?">
-<strong>joint pain (arthritis)</strong> currently has <strong>14 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about osteoarthritis (arthritis)?">
+<strong>osteoarthritis (arthritis)</strong> currently has <strong>21 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “joint pain” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “osteoarthritis” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,63 @@ This page brings together the latest health news about “joint pain” and list
 </ul>
 </div>
 
-## Related News (14)
+## Related News (21)
+
+### [MemorialCare First in South LA County to Offer Non-Surgical Minimally Invasive Treatment GAE for Knee Osteoarthritis - PR Newswire](https://news.google.com/rss/articles/CBMiggJBVV95cUxOQWhQcDM0R0lJZzRvSUVuMTFBckFHZlIteDBrNEFBVl9XS05XdmZNRmU4blNjQWlHLUwtYWc2WGRtWi1JZWNvSFZOeTZmQUVHempGX0lHdG1sOS1MTGdpb2JKWjdxOUo0blN4T1hSOFlHUjczVDBFQUo4Mi1HVUs0d1RuM0RvaUdJZTNoUUpxRG1DOTlTZXJ0T1IwdmY2cnM1bWUwRHprcjJXclN2VzEwZUxIclQ4aGtOVElWWFZSdkRpdl9ZOGlnckNoV3Z6NVhVZGZKN2xnOXd3YUp3TjJBZEJDNTlzeWd2R0dzLWVKMkJYdTMzLUxPLTRDaUNkcllmaGc?oc=5)
+
+2026-12-10
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMiggJBVV95cUxOQWhQcDM0R0lJZzRvSUVuMTFBckFHZlIteDBrNEFBVl9XS05XdmZNRmU4blNjQWlHLUwtYWc2WGRtWi1JZWNvSFZOeTZmQUVHempGX0lHdG1sOS1MTGdpb2JKWjdxOUo0blN4T1hSOFlHUjczVDBFQUo4Mi1HVUs0d1RuM0RvaUdJZTNoUUpxRG1DOTlTZXJ0T1IwdmY2cnM1bWUwRHprcjJXclN2VzEwZUxIclQ4aGtOVElWWFZSdkRpdl9ZOGlnckNoV3Z6NVhVZGZKN2xnOXd3YUp3TjJBZEJDNTlzeWd2R0dzLWVKMkJYdTMzLUxPLTRDaUNkcllmaGc?oc=5)
+
+---
+
+### [Jeff Deminski's Cold Weather Reminder: You Don't Have to Live with Arthritis Pain. OrthoNJ Can Help. - New Jersey 101.5](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hZVdweGk2MW40NlNUbVRORm9idE5jUllDQ0FOUWJiZXRLdlVyaWZOR1JKbW44ekxZd3pVSWdqTEx0Q0cxR0FmMnBmdmVfaFNXN2R2bktINkd2LW1UTXFabWd0cEc4Tko4amZr?oc=5)
+
+2026-12-10
+
+Source: [New Jersey 101.5](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hZVdweGk2MW40NlNUbVRORm9idE5jUllDQ0FOUWJiZXRLdlVyaWZOR1JKbW44ekxZd3pVSWdqTEx0Q0cxR0FmMnBmdmVfaFNXN2R2bktINkd2LW1UTXFabWd0cEc4Tko4amZr?oc=5)
+
+---
+
+### [Osteoarthritis doesn’t have to mean a steady decline in mobility](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2ZqY0VDQmJ3bW9nN0ZaaEpDOEFUcUdqMkU4QUNCRUItRVN6amxCOHBRZjdlaFZYTldnc3YwSi00Zk5zeXRreGpuMm1HdW02ZG9RYWJwOUpPNk03U256UnJSS0hhQkhKWEN4WWRCdUZMZ3ZzSnkzejg1a21GM05MUnNhZ1I5RXRnSENrWHd2NkNSanljZnJGZTRFSkZFNUVjZ19ONk42S05CY0Znc3BvbEJBcXJvMzFC?oc=5)
+
+2026-12-10
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2ZqY0VDQmJ3bW9nN0ZaaEpDOEFUcUdqMkU4QUNCRUItRVN6amxCOHBRZjdlaFZYTldnc3YwSi00Zk5zeXRreGpuMm1HdW02ZG9RYWJwOUpPNk03U256UnJSS0hhQkhKWEN4WWRCdUZMZ3ZzSnkzejg1a21GM05MUnNhZ1I5RXRnSENrWHd2NkNSanljZnJGZTRFSkZFNUVjZ19ONk42S05CY0Znc3BvbEJBcXJvMzFC?oc=5)
+
+---
+
+### [Decline of chaperone-mediated autophagy with aging contributes to the pathogenesis of osteoarthritis](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBQUtZS3lyeVpzeVFpRy1IRUxRWFZfelhGa0tfNEgySHhqZHZPNExvb25tVl9PTGxPNGdSLTBvLW16VS1iWjQ0UmpQWE9SWjZUek1sTjlqMGkxOGJVc01J?oc=5)
+
+2026-12-09
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBQUtZS3lyeVpzeVFpRy1IRUxRWFZfelhGa0tfNEgySHhqZHZPNExvb25tVl9PTGxPNGdSLTBvLW16VS1iWjQ0UmpQWE9SWjZUek1sTjlqMGkxOGJVc01J?oc=5)
+
+---
+
+### [Osteoarthritis Therapeutics Market Analysis Reveals Major Growth Prospects](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWE5EZFhiV19fVWNYLTljUnUtRHFNTDRQSVY5LTVQQ092ZHdqOEdLcHQ4Sk5jQ08tamoxeUo4M3JBRU1KLWEtR18ybUY0VWlkUnlob1ZjRzU2V2NzcGNWN0xud1F1WmIxZmZ3VV9VTnpHYTNiLUxvTktVZDR1aHd6UHNTU3dpWnpjRDgtMFA0TG4xMnlwa2o1UQ?oc=5)
+
+2026-12-09
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWE5EZFhiV19fVWNYLTljUnUtRHFNTDRQSVY5LTVQQ092ZHdqOEdLcHQ4Sk5jQ08tamoxeUo4M3JBRU1KLWEtR18ybUY0VWlkUnlob1ZjRzU2V2NzcGNWN0xud1F1WmIxZmZ3VV9VTnpHYTNiLUxvTktVZDR1aHd6UHNTU3dpWnpjRDgtMFA0TG4xMnlwa2o1UQ?oc=5)
+
+---
+
+### [Taiwan Bio and Terumo Blood and Cell Technologies expand collaboration to late-stage MSC manufacturing for knee osteoarthritis - BioSpectrum Asia](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNUDVMWVZSSWRQSTRDMU9DaTd1UjBHV1V1ZG1JUGhmVkthdzY2Rk1EU2dCSHhkTjM3Rk05RHpPdzExdzVkdFdqakd3WVBLOWluNlJUUmpUZkpRZmhFTFJPNC1ZSjZOaWJXTGx3NmZvekR4Q2VxZkJ6VWI2T3ZsUFh1WnI1SUhMNzhDekd4VWI4bWZjbFRETFAxUDV4T1RLVUxEN3JKMXZPZ2p5Yzd4WG9wTlk5REdfYzl5N0xURkdjSWNrTklpcTlqNk5uSkJwRlhTaU1QQWpMWklSTnVPVEpqbzZCX2h5US14aVdOb3I1N3BibXEwV2xaM01IclcxVVpzZTZwT1puY3c?oc=5)
+
+2026-12-09
+
+Source: [BioSpectrum Asia](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNUDVMWVZSSWRQSTRDMU9DaTd1UjBHV1V1ZG1JUGhmVkthdzY2Rk1EU2dCSHhkTjM3Rk05RHpPdzExdzVkdFdqakd3WVBLOWluNlJUUmpUZkpRZmhFTFJPNC1ZSjZOaWJXTGx3NmZvekR4Q2VxZkJ6VWI2T3ZsUFh1WnI1SUhMNzhDekd4VWI4bWZjbFRETFAxUDV4T1RLVUxEN3JKMXZPZ2p5Yzd4WG9wTlk5REdfYzl5N0xURkdjSWNrTklpcTlqNk5uSkJwRlhTaU1QQWpMWklSTnVPVEpqbzZCX2h5US14aVdOb3I1N3BibXEwV2xaM01IclcxVVpzZTZwT1puY3c?oc=5)
+
+---
+
+### [Kolon TissueGene seeks US trial comeback for osteoarthritis treatment after two setbacks - The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sU3lsQXlIcjcyaDFzSXFzTkFoUmtsR241MGFQbHZkeVVwakNjLXNMbndYWFEyRzgtOXM4TGJDSjNoTmlROWxmUklQVXQzOWlkajNjeXNsZw?oc=5)
+
+2026-12-09
+
+Source: [The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sU3lsQXlIcjcyaDFzSXFzTkFoUmtsR241MGFQbHZkeVVwakNjLXNMbndYWFEyRzgtOXM4TGJDSjNoTmlROWxmUklQVXQzOWlkajNjeXNsZw?oc=5)
+
+---
 
 ### [The inspiring teenager helping young arthritis patients through a tough winter](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09wSUxXQzhZeUpVVkFNbnloSkZhV3hXcWR2S1d3NVo0S294djlQNFg3TXlEVzZhMGJBQkh3azFGUjJJRnFQS0haMTd4Znd2UTM4T3BacUx2LUZUbC1kOGV4TnVTSzB0WlRxUEVhb2R5bldkTDE0UjZVV1BGb3VRQklwUEQtYXlQMWQxV2dlTlVCVGJ5bGVpdXlmeEZDNTRiakdZV3ZCMDQzU3ZrbElwVFJ3?oc=5)
 

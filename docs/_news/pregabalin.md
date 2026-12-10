@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pregabalin. 6 predicted indications."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Pregabalin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Pregabalin?">
-<strong>Pregabalin</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
+<strong>Pregabalin</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Pregabalin Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GdW9pbnBXeXo3V3dYck5hR2M5ckRoQWNuUi1CeEM0R3pTZ1dvcTZJZ2VZSC1RLUhySEFBa2I3MzV6TmttSFh2RzZveWFxNVcyTHBDZGxNSFZuMVk?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Pregabalin</span>
+
+<span class="news-basis">Link: “pregabalin” → the news mentions this drug</span>
+
+Source: [Fact.MR](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GdW9pbnBXeXo3V3dYck5hR2M5ckRoQWNuUi1CeEM0R3pTZ1dvcTZJZ2VZSC1RLUhySEFBa2I3MzV6TmttSFh2RzZveWFxNVcyTHBDZGxNSFZuMVk?oc=5) · [Fact.MR](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfRS1XTjFFdDBCVDV1ZDh6MW56V3ZSbmpBQWZhOEZKQUVQV3RabVJEMWxYTmZFZVU5OXhnSjR3SDNzNUhnRTlSU3pDaGZhS1JiaEFHa1ZHWEtJM2JzX0E?oc=5)
+
+---
 
 ### [Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo - PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
 

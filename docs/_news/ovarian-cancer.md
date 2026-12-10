@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 7 articles, 2 related drugs."
+description: "Health news about ovarian cancer. 11 articles, 2 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (11)
+
+### [Mayor Sarno receives heartwarming visit from Ms. Laurie Gibson, 25-year Ovarian Cancer Survivor](https://news.google.com/rss/articles/CBMihwJBVV95cUxNSExqTWtBTjZtTTIwc0JxUEhteml0Z0Q2NjczUHJNRVcyQXNLWkFwN3hMam0yRENfUHgtSzM2bEZMWmRGek9NQUtQd1RSZWIteTkweG01VGlJTGM2NjVTSU9HVXhaOUNUbjhlS0pQMDN3MlAyaURWVk94Tl9hcGs2aDRRcWpUblFUaGl3clN6ZHdkQ2Rhb1NrdG9LZmhBWmZwSm5STW80cTJ5Mmg2am1HUzh6M3VCZ2s5RFNsTlBmRlBpcTlmQ29jUERjcEtSY21QR2dENWxoTC01SWpOYlVFb21WVzhSUEpwdnVINjduLVBfZVlHZ3Nqcll1SmJjY2gwSTBvZTQ4dw?oc=5)
+
+2026-12-10
+
+Source: [Springfield-MA.gov](https://news.google.com/rss/articles/CBMihwJBVV95cUxNSExqTWtBTjZtTTIwc0JxUEhteml0Z0Q2NjczUHJNRVcyQXNLWkFwN3hMam0yRENfUHgtSzM2bEZMWmRGek9NQUtQd1RSZWIteTkweG01VGlJTGM2NjVTSU9HVXhaOUNUbjhlS0pQMDN3MlAyaURWVk94Tl9hcGs2aDRRcWpUblFUaGl3clN6ZHdkQ2Rhb1NrdG9LZmhBWmZwSm5STW80cTJ5Mmg2am1HUzh6M3VCZ2s5RFNsTlBmRlBpcTlmQ29jUERjcEtSY21QR2dENWxoTC01SWpOYlVFb21WVzhSUEpwdnVINjduLVBfZVlHZ3Nqcll1SmJjY2gwSTBvZTQ4dw?oc=5)
+
+---
+
+### [AOA Dx Completes Enrollment in Ovarian Cancer Blood Test Trial - Clinical Lab Products](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUURPcTFEYkpNVHltSy1DR01oUjNaZVZpV3l4RjlDTFJ0QTNpd19vVUM5aUxoUW9GN2M5NGpiRWMyem5pM0lZR0xoenNjd0VDQVl2MHNaTlRyalNNUG1nWnByRUdXNXpZaWRuZ0g2SG90bWkxamtKQ004Y2FWZndQV1RhYXE4RXNNOWdQZk0xbmc3ZS1jVE9TMFh1ekRCQzJIb0g4?oc=5)
+
+2026-12-10
+
+Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUURPcTFEYkpNVHltSy1DR01oUjNaZVZpV3l4RjlDTFJ0QTNpd19vVUM5aUxoUW9GN2M5NGpiRWMyem5pM0lZR0xoenNjd0VDQVl2MHNaTlRyalNNUG1nWnByRUdXNXpZaWRuZ0g2SG90bWkxamtKQ004Y2FWZndQV1RhYXE4RXNNOWdQZk0xbmc3ZS1jVE9TMFh1ekRCQzJIb0g4?oc=5)
+
+---
+
+### [Langley Hospital Joins Study Removing Fallopian Tubes During Gallbladder Surgery to Prevent Ovarian Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxQalJBcUxrNTliQzV4SVRtWmdoa2NYVjBVSW9sZXdScnJhNzY5RWU1c01rcmFpdDZwOE1IU1NFNTNyQ2xWVlBqamlQczI4U2ZoNUhIcnFRc2V1VnZUZDV6LUtsRjRyVHZiNVNnVnBYQ0lnOC1INU15WUt3Tks5VEFCckhlTHp3RXl2R1FEbzItemJjS09JUDJic1RXTWFuZnJjcWJnckZxUQ?oc=5)
+
+2026-12-10
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMipwFBVV95cUxQalJBcUxrNTliQzV4SVRtWmdoa2NYVjBVSW9sZXdScnJhNzY5RWU1c01rcmFpdDZwOE1IU1NFNTNyQ2xWVlBqamlQczI4U2ZoNUhIcnFRc2V1VnZUZDV6LUtsRjRyVHZiNVNnVnBYQ0lnOC1INU15WUt3Tks5VEFCckhlTHp3RXl2R1FEbzItemJjS09JUDJic1RXTWFuZnJjcWJnckZxUQ?oc=5)
+
+---
+
+### [Genmab candidate could reshape ovarian cancer market as Bloomberg Intelligence sees it doubling by 2032](https://news.google.com/rss/articles/CBMib0FVX3lxTE90V3BHVjFpa244dDVJZ3BTdFBsay1ZNWhuamVfVUR6RXdKS0NXM09ZRlJYYXlqSEtBaWdLNnp1S3FwamlVcVgtdGctQjBXakFienAzRjBHdVJJMWJkVEJ2dkpQTHNoVXRvanFQUG5STQ?oc=5)
+
+2026-12-10
+
+Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE90V3BHVjFpa244dDVJZ3BTdFBsay1ZNWhuamVfVUR6RXdKS0NXM09ZRlJYYXlqSEtBaWdLNnp1S3FwamlVcVgtdGctQjBXakFienAzRjBHdVJJMWJkVEJ2dkpQTHNoVXRvanFQUG5STQ?oc=5)
+
+---
 
 ### [Nancy DeMoss Wolgemuth Reflects on Losing Her Husband and Her Hair as She Undergoes Treatment for Ovarian Cancer](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYnp5MWZfb2ZmRll3WW9KNHJqQ0ZONHhfZGpZNkpZbDFsbmlRcnVpUGxQTXVycXhuU3BSWWNHT2cwcmw0Q0VXb3dOS0J0QlM5UXJXUnVlM25WNFVKYW5nUWlDT1JKRFVPbXRFdG1TSW1sRFdOTm1pQjAtSEt5X1hDb09nUHFSeVdYSEMtTFduMDRMZ01vRGFLSHREYV9WZ1ZMMWZBclh1aURfRTgtWHE4azJJb1N1eXhCQ3FuVXhqRVRqdnh2ZXlqanpRV3U5cDdkSHl2VmY4VzNfeUUyb19sUVVZMDF2c0R6anFFdzlWNDRqMjV6bVE0dmtxTDQ?oc=5)
 

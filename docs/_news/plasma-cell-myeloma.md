@@ -3,7 +3,7 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 11 articles, 1 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 13 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [FDA Approves Talquetamab Combinations for Myeloma After 1 Prior Line - Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxPalNrdVNEMHNGdlBGVVdjWjFfd3dab19nLVNlVEFLSjZ5WDBwRE5OTWZIajgyRldWTV9LVlFGRWVDOENnZVNaMDVmNVUwS05FRzlncTZiWGRXREU2RVhBNHYwRjFUSElmMnIzdjkza2dVX2lmbTlWUW85N0RydThsZ0R0OGxSRVkyNnhKYjBZTUJkNGZyX0FiRTk5OUt1SW5vb1ctQnhRMA?oc=5)
+
+2026-12-10
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxPalNrdVNEMHNGdlBGVVdjWjFfd3dab19nLVNlVEFLSjZ5WDBwRE5OTWZIajgyRldWTV9LVlFGRWVDOENnZVNaMDVmNVUwS05FRzlncTZiWGRXREU2RVhBNHYwRjFUSElmMnIzdjkza2dVX2lmbTlWUW85N0RydThsZ0R0OGxSRVkyNnhKYjBZTUJkNGZyX0FiRTk5OUt1SW5vb1ctQnhRMA?oc=5)
+
+---
+
+### [FDA Approves Teclistamab Monotherapy for Myeloma as Early as First Relapse - Oncology Nursing News](https://news.google.com/rss/articles/CBMirwFBVV95cUxOY2F2MC1HYTQ5NjJ2SmhubXBrZWpaYkg0aUJHMmttMkpNMTloZng3aVFpMXJWTWNNZ0UtSlhBSzlxd3FIZ2k3UTdYcWY5ZENpTWxWaUhlNjVSV3NLRHUwdnNkb0dJaU1ZOEdfcUF4SUZwUnNkRGk2SXp0eGtuWmNzVEE3SUNqZ1NReUJ2WEluckFkV0pMOFN0M1RvenVDa1BCQjV6Wmh2OHFwcEQ1bHdN?oc=5)
+
+2026-12-10
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMirwFBVV95cUxOY2F2MC1HYTQ5NjJ2SmhubXBrZWpaYkg0aUJHMmttMkpNMTloZng3aVFpMXJWTWNNZ0UtSlhBSzlxd3FIZ2k3UTdYcWY5ZENpTWxWaUhlNjVSV3NLRHUwdnNkb0dJaU1ZOEdfcUF4SUZwUnNkRGk2SXp0eGtuWmNzVEE3SUNqZ1NReUJ2WEluckFkV0pMOFN0M1RvenVDa1BCQjV6Wmh2OHFwcEQ1bHdN?oc=5)
+
+---
 
 ### [Chemo, T-Cell Redirection Yield Best Responses After Talquetamab in Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGJUQm14OVBaNFF0ZEVKVlZaaHhQdW5ySGhSR3RtNDFQNkVfNGlEeFU0dUxsa2FueTExbEdUX3ZwWU0xRjF4U2NpRWVjY2lMU2JDa1kyTTBhRWtieG1Yc3pBUUZZRHRySTF4N1hoRUdJaENtd3dmZTA0MWdFRmNvM0paZkR2ZEZIYWk5SWllblV1UlRxam9OY1IwRUliZVh4VGZhc25HbndVdnIweUE?oc=5)
 
