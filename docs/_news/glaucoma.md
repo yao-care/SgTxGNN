@@ -3,7 +3,7 @@ layout: default
 title: "intraocular pressure (glaucoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about intraocular pressure (glaucoma). 15 articles, 4 related drugs."
+description: "Health news about intraocular pressure (glaucoma). 17 articles, 4 related drugs."
 permalink: /news/glaucoma/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about intraocular pressure (glaucoma)?">
-<strong>intraocular pressure (glaucoma)</strong> currently has <strong>15 news articles</strong> and 4 related drugs.
+<strong>intraocular pressure (glaucoma)</strong> currently has <strong>17 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about â€œintraocular pressureâ€
 </ul>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXF5RzlBOG5wWENXX1NsUFdibE5sT2ZVQjU2NEY3TVI5WGdhWFcweXNkWjV3QXVQVXB4ZnViQWVoLUtQME5OU1pqUVQxRG9uUzFiU1Z5WS1lQ0NiMi1QOThNbEVaZWpMZzBtcHNCTld1MjhOUkZXUlB4Z3pTV2hZTVB2SWJNZEh4czJXZmEweThlc0I1SlpuYlFfUllyUzkyZ252cWREbkstaVh3cU95ZVFNWkY4MXlNSjdFcEJaUFpFeS05dDZ5ODlLeWloMVR0MEE1aE5nTkJwVnFnYWhDT0Vn?oc=5)
+
+2026-12-10
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXF5RzlBOG5wWENXX1NsUFdibE5sT2ZVQjU2NEY3TVI5WGdhWFcweXNkWjV3QXVQVXB4ZnViQWVoLUtQME5OU1pqUVQxRG9uUzFiU1Z5WS1lQ0NiMi1QOThNbEVaZWpMZzBtcHNCTld1MjhOUkZXUlB4Z3pTV2hZTVB2SWJNZEh4czJXZmEweThlc0I1SlpuYlFfUllyUzkyZ252cWREbkstaVh3cU95ZVFNWkY4MXlNSjdFcEJaUFpFeS05dDZ5ODlLeWloMVR0MEE1aE5nTkJwVnFnYWhDT0Vn?oc=5)
+
+---
 
 ### [Two Pillows May Raise Eye Pressure in People With Glaucoma, Study Finds](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXVsZ2cxLTJLMWpOcnYwQXl1MkJqY25USWU1a2VGTTBfWnRrOUdMWjlaVXMySnJkaHU0OGNqTzRVRTdtQjNWSk1mYThpODdYdkhXNDQ4bGxnTXpYbDNEY3ZXWnRoYkJXWkM2SkhxQnMyV1hhTVM4cUxxUXNXb2dZcHlLVHc?oc=5)
 
@@ -79,6 +87,14 @@ Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95
 2026-12-09
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcGxOenRFcUV1R2NSQ2lPaXhqdzNGS1RPNGlnRWJJcUt4Mkp6TVM4TTNrM2JBNGYxRGxVd3NzUkxxMU1ER2pBLXl2X2FRYkx3NVJjRXZUNHF1MVdyeU0yY3Z0THBibzRDdHB2YVZIWFhQUVBOSWFDcUNkUk9zR1NpS2hsWVl3QUxCd21OeGdFSDNJNmw4RA?oc=5)
+
+---
+
+### [ViaLase Announces Positive Five-Year Results From First-in-Human Trial of Novel FLIGHT Procedure in Glaucoma](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVXY2d2lvNEpROENTWVZrSEpWTFhVZVB4SDRzaFZubmh5UmI4eTBrMU9EU0dYTl9HNHZ5UjBiU2I0aG9QaHZHV2tUTW5lbEd5dkQyaW5TYTFFck9sZDRJXzlOQWtWc0pBQkxEZndzTUtZN3F1dVUtRGRmd0Ftc3B0N1cyaE9aOUJ4ODBqb1JFbGtFY3RLSWFDVndjSWFWdkFJbWgzTzg1ai1xTTdsR3ozV1BvQmZ0RU02N2d5YUdIblVJVHhLd2I3WlVWeVZSZXhIbVp0ZkcwdEZuaHI5R3lsY0Jn?oc=5)
+
+2026-12-08
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVXY2d2lvNEpROENTWVZrSEpWTFhVZVB4SDRzaFZubmh5UmI4eTBrMU9EU0dYTl9HNHZ5UjBiU2I0aG9QaHZHV2tUTW5lbEd5dkQyaW5TYTFFck9sZDRJXzlOQWtWc0pBQkxEZndzTUtZN3F1dVUtRGRmd0Ftc3B0N1cyaE9aOUJ4ODBqb1JFbGtFY3RLSWFDVndjSWFWdkFJbWgzTzg1ai1xTTdsR3ozV1BvQmZ0RU02N2d5YUdIblVJVHhLd2I3WlVWeVZSZXhIbVp0ZkcwdEZuaHI5R3lsY0Jn?oc=5)
 
 ---
 

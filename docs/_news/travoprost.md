@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (35)
+
+### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXF5RzlBOG5wWENXX1NsUFdibE5sT2ZVQjU2NEY3TVI5WGdhWFcweXNkWjV3QXVQVXB4ZnViQWVoLUtQME5OU1pqUVQxRG9uUzFiU1Z5WS1lQ0NiMi1QOThNbEVaZWpMZzBtcHNCTld1MjhOUkZXUlB4Z3pTV2hZTVB2SWJNZEh4czJXZmEweThlc0I1SlpuYlFfUllyUzkyZ252cWREbkstaVh3cU95ZVFNWkY4MXlNSjdFcEJaUFpFeS05dDZ5ODlLeWloMVR0MEE1aE5nTkJwVnFnYWhDT0Vn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXF5RzlBOG5wWENXX1NsUFdibE5sT2ZVQjU2NEY3TVI5WGdhWFcweXNkWjV3QXVQVXB4ZnViQWVoLUtQME5OU1pqUVQxRG9uUzFiU1Z5WS1lQ0NiMi1QOThNbEVaZWpMZzBtcHNCTld1MjhOUkZXUlB4Z3pTV2hZTVB2SWJNZEh4czJXZmEweThlc0I1SlpuYlFfUllyUzkyZ252cWREbkstaVh3cU95ZVFNWkY4MXlNSjdFcEJaUFpFeS05dDZ5ODlLeWloMVR0MEE1aE5nTkJwVnFnYWhDT0Vn?oc=5)
+
+---
 
 ### [Two Pillows May Raise Eye Pressure in People With Glaucoma, Study Finds](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXVsZ2cxLTJLMWpOcnYwQXl1MkJqY25USWU1a2VGTTBfWnRrOUdMWjlaVXMySnJkaHU0OGNqTzRVRTdtQjNWSk1mYThpODdYdkhXNDQ4bGxnTXpYbDNEY3ZXWnRoYkJXWkM2SkhxQnMyV1hhTVM4cUxxUXNXb2dZcHlLVHc?oc=5)
 
@@ -101,6 +111,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcG
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The Pharmaceutical Journal](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQakFfOUxId2pHaHpSUEp2MkdxN2lnM0lhZXRTeEtRdWpGbXhlQ1NFVzNBazE4bE83a2lmMmxtMDM4ZGpPRnZ4WFJ6OEFOVGtsVThRd1kxMEFPY3J0Y3RJZGstdkp0aXZOOU85V19DZmhSSzhHNXZJTkJHU2x0UEZiRUxNbWxGNjJVNWZLXzdWMFJ2d2hRb2hUdWhrdHk1YW1PWVAwb3A5eDZZOWdBd3hPeU9lOTJNWWIzMTJZNHBLMm8ydjhmd0E3Xw?oc=5)
+
+---
+
+### [ViaLase Announces Positive Five-Year Results From First-in-Human Trial of Novel FLIGHT Procedure in Glaucoma](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVXY2d2lvNEpROENTWVZrSEpWTFhVZVB4SDRzaFZubmh5UmI4eTBrMU9EU0dYTl9HNHZ5UjBiU2I0aG9QaHZHV2tUTW5lbEd5dkQyaW5TYTFFck9sZDRJXzlOQWtWc0pBQkxEZndzTUtZN3F1dVUtRGRmd0Ftc3B0N1cyaE9aOUJ4ODBqb1JFbGtFY3RLSWFDVndjSWFWdkFJbWgzTzg1ai1xTTdsR3ozV1BvQmZ0RU02N2d5YUdIblVJVHhLd2I3WlVWeVZSZXhIbVp0ZkcwdEZuaHI5R3lsY0Jn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVXY2d2lvNEpROENTWVZrSEpWTFhVZVB4SDRzaFZubmh5UmI4eTBrMU9EU0dYTl9HNHZ5UjBiU2I0aG9QaHZHV2tUTW5lbEd5dkQyaW5TYTFFck9sZDRJXzlOQWtWc0pBQkxEZndzTUtZN3F1dVUtRGRmd0Ftc3B0N1cyaE9aOUJ4ODBqb1JFbGtFY3RLSWFDVndjSWFWdkFJbWgzTzg1ai1xTTdsR3ozV1BvQmZ0RU02N2d5YUdIblVJVHhLd2I3WlVWeVZSZXhIbVp0ZkcwdEZuaHI5R3lsY0Jn?oc=5)
 
 ---
 

@@ -204,6 +204,16 @@ Source: [Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMiwwFB
 
 ---
 
+### [SPER 2026: Bringing Clinical Leadership, Innovation and Evidence Together to Shape the Future of Oncology](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TcnByTkJHX19MYmpPdTdMdGNOdDNxQVJGcWN5S0dJdGFWemsycjI2Q1FJdllMeHlmRVk3b185bUU5ekpJaTdydUhBeXQ3eW9YOVE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TcnByTkJHX19MYmpPdTdMdGNOdDNxQVJGcWN5S0dJdGFWemsycjI2Q1FJdllMeHlmRVk3b185bUU5ekpJaTdydUhBeXQ3eW9YOVE?oc=5)
+
+---
+
 ### [Imperial Study Analyses Supermarket and Pharmacy Loyalty Data to Detect 10 Cancer Types](https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2o2NEpJZjIxcTJXWTAxenR4QWpvSENGMlljWm9RWnByd1JiUXdaeS04Y3haY0g5R1B0SDJIRTZmYkNVU3g5WGZIenpqai10VVpTQUx5TXBsV3AwSnBkai1Pd3BycXNud2tuaXpuc3Nac2Y2RUpXOEd4V0FlSkZtR0YweWhwU3k1aTVHdA?oc=5)
 
 2026-12-10 <span class="news-indication-tag">cancer</span>
@@ -531,16 +541,6 @@ Source: [Wigan Today](https://news.google.com/rss/articles/CBMif0FVX3lxTE0tTDlZV
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUmwxdG1ZZjZyV0N3OGNvSkZVQ2NmT2Vsd0dLbFh0WDBMSE1mZjRsUlE0MVlUUnRQMDFrbUVQYjkxX1BLb3MwZFpPT1E4cXZZM1M1eXRzTnk2VmhUb2d4VXdfTVhtY1ZibjBKcnI2dGh4NFl4WWozX1RoZ200dmhpWGxPOHNDc0J6TWhPSFJzclpuM2FlbE5NT3JCanFERzdRTEpuR282Y1JHQXp1aThRbkpqckMw?oc=5)
-
----
-
-### [Adherence and Endocrine Therapy for Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMingFBVV95cUxQX3hwWUozUFpvdm4wMGtzSVB1Z1REVkFCVXFiVE9vU2dnZFBpS2ZGV1JhZXQ0Ql9qTU42OWpsdTVCeXQ0TkhBMUxWOVlQQTFtUkkxdHdwenJoWUh5N29hRkJEUXM5bnZMSVNyMHNiTVlIZ2pEX2MwdXdWaEtiTDV6bGJwSEFqQnFtNHBnSkd0Qm8zZm5LdTNTcU51cDVGQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMingFBVV95cUxQX3hwWUozUFpvdm4wMGtzSVB1Z1REVkFCVXFiVE9vU2dnZFBpS2ZGV1JhZXQ0Ql9qTU42OWpsdTVCeXQ0TkhBMUxWOVlQQTFtUkkxdHdwenJoWUh5N29hRkJEUXM5bnZMSVNyMHNiTVlIZ2pEX2MwdXdWaEtiTDV6bGJwSEFqQnFtNHBnSkd0Qm8zZm5LdTNTcU51cDVGQQ?oc=5)
 
 ---
 

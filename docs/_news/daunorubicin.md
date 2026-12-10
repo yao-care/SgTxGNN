@@ -204,6 +204,16 @@ Source: [Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMiwwFB
 
 ---
 
+### [SPER 2026: Bringing Clinical Leadership, Innovation and Evidence Together to Shape the Future of Oncology](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TcnByTkJHX19MYmpPdTdMdGNOdDNxQVJGcWN5S0dJdGFWemsycjI2Q1FJdllMeHlmRVk3b185bUU5ekpJaTdydUhBeXQ3eW9YOVE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “Hodgkins lymphoma” (L3)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TcnByTkJHX19MYmpPdTdMdGNOdDNxQVJGcWN5S0dJdGFWemsycjI2Q1FJdllMeHlmRVk3b185bUU5ekpJaTdydUhBeXQ3eW9YOVE?oc=5)
+
+---
+
 ### [Imperial Study Analyses Supermarket and Pharmacy Loyalty Data to Detect 10 Cancer Types](https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2o2NEpJZjIxcTJXWTAxenR4QWpvSENGMlljWm9RWnByd1JiUXdaeS04Y3haY0g5R1B0SDJIRTZmYkNVU3g5WGZIenpqai10VVpTQUx5TXBsV3AwSnBkai1Pd3BycXNud2tuaXpuc3Nac2Y2RUpXOEd4V0FlSkZtR0YweWhwU3k1aTVHdA?oc=5)
 
 2026-12-10 <span class="news-indication-tag">cancer</span>
@@ -531,16 +541,6 @@ Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUm
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMingFBVV95cUxQX3hwWUozUFpvdm4wMGtzSVB1Z1REVkFCVXFiVE9vU2dnZFBpS2ZGV1JhZXQ0Ql9qTU42OWpsdTVCeXQ0TkhBMUxWOVlQQTFtUkkxdHdwenJoWUh5N29hRkJEUXM5bnZMSVNyMHNiTVlIZ2pEX2MwdXdWaEtiTDV6bGJwSEFqQnFtNHBnSkd0Qm8zZm5LdTNTcU51cDVGQQ?oc=5)
-
----
-
-### [New cancer studies strengthen hope for predicting which patients are most at risk - Medical Xpress](https://news.google.com/rss/articles/CBMia0FVX3lxTFA5LUdsb2Z4QTRNd213c0pwWTZ1cml0YTJaN1drTENvdlp2ZEJJd0x4c0kwU2xJVkdDS21ERUpiRE55YU5xVjgyWWh4S2JyRWl2WVFIVWs4NEhydUc2Vk8yU19mZ1pRVTB2VFI0?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMia0FVX3lxTFA5LUdsb2Z4QTRNd213c0pwWTZ1cml0YTJaN1drTENvdlp2ZEJJd0x4c0kwU2xJVkdDS21ERUpiRE55YU5xVjgyWWh4S2JyRWl2WVFIVWs4NEhydUc2Vk8yU19mZ1pRVTB2VFI0?oc=5)
 
 ---
 
