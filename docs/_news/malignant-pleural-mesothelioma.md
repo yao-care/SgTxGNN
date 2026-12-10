@@ -3,9 +3,9 @@ layout: default
 title: "malignant pleural mesothelioma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malignant pleural mesothelioma. 2 articles, 1 related drugs."
+description: "Health news about malignant pleural mesothelioma. 3 articles, 1 related drugs."
 permalink: /news/malignant-pleural-mesothelioma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # malignant pleural mesothelioma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about malignant pleural mesothelioma?">
-<strong>malignant pleural mesothelioma</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>malignant pleural mesothelioma</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “malignant pleural meso
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Duration of First-Line Chemotherapy as a Critical Independent Prognostic Factor in Malignant Pleural Mesothelioma: Insights from a Resource-Challenged Setting](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
+
+2026-12-08
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
+
+---
 
 ### [Malignant Pleural Mesothelioma Market Outlook 2036: Growth](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVklraHJ3ZXlVcll0djVyZ0VoRkluVkRNUUkxNWUxV0QtQzFnY0ZsXzlqcTJ1T2VfTTRmdFNZSTJhelVWdFpOOFlwSnRkTjR2ZXhiUG5BaEE3aUlOaUlPRXd2LUtDbHNYNkJleGNzclBMZDFXU2J5OVVkUEpPZmhpSGZNWF9TVENZdGJSejVpZGxqeWpMT3R1Zg?oc=5)
 

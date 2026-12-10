@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Secukinumab. 0 predicted indications."
 permalink: /news/secukinumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Secukinumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Secukinumab?">
-<strong>Secukinumab</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Secukinumab</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Secukinumab with the latest 
 <p><a href="{{ '/drugs/secukinumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Paradoxical Eczema Mimicking Recalcitrant Psoriasis of the Feet and Legs During Secukinumab Therapy: A Case Report and Focused Literature Review](https://news.google.com/rss/articles/CBMijwJBVV95cUxQLV9yZVFlTFNuRGdPMWFTWGtTYWRVczFsSGc5R2NyZ05OcUlTNUVaOW1qUGNvTTRXTFFmQ2VaV1FIMHQtYkw3VUlkYjVRVFMtUDB0SlhaZVRCV1dBU2hRaUtwMHhLbWZXbFZ1ejNGWm00RUwtMGc2SUNRclphN2FpNW5meU1ReEt6TllYcFRNanBkNlpXcUZRNkctWDJhS2lkTFNVVkJiQUY1WWYyVjZEa0VGYTZTcndVRjZyRzhjQVJUcnI5MEdnZF8zZzhabzQ1Smo0akZEd2VERW9Gcy1SaDBEWklxRjlTZG9mdWdvZDZLRXpjNlVBZGpVcHlVRFh4eHNDNmlGcnN4aDZwLW1z?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Secukinumab</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “secukinumab” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijwJBVV95cUxQLV9yZVFlTFNuRGdPMWFTWGtTYWRVczFsSGc5R2NyZ05OcUlTNUVaOW1qUGNvTTRXTFFmQ2VaV1FIMHQtYkw3VUlkYjVRVFMtUDB0SlhaZVRCV1dBU2hRaUtwMHhLbWZXbFZ1ejNGWm00RUwtMGc2SUNRclphN2FpNW5meU1ReEt6TllYcFRNanBkNlpXcUZRNkctWDJhS2lkTFNVVkJiQUY1WWYyVjZEa0VGYTZTcndVRjZyRzhjQVJUcnI5MEdnZF8zZzhabzQ1Smo0akZEd2VERW9Gcy1SaDBEWklxRjlTZG9mdWdvZDZLRXpjNlVBZGpVcHlVRFh4eHNDNmlGcnN4aDZwLW1z?oc=5)
+
+---
 
 ### [Mabpharm’s CMAB015 Secukinumab NDA Accepted by China’s NMPA](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkthR2h4aGdfOXpBY1hJNEFrY0JUdVNyczdHSU14X0wyNEZpalhMTXNuczVPMU0wRE16eXBocE5rbVlBSlJTQ2tNMk9hR0lZdXFZVDJvTm1QZGY2UTFKSmdYaDZ1RjVXRFhlTURIeWtHbzFZRHp5UVhvNGQzRkk1MWpqcXN4UmVMcHpTUWJOVTNpa1hpZ1VyZDlCRkRBTDBtUzY2dEtRRDgzR3lGckE?oc=5)
 

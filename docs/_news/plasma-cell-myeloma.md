@@ -3,9 +3,9 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 10 articles, 1 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 11 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Chemo, T-Cell Redirection Yield Best Responses After Talquetamab in Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGJUQm14OVBaNFF0ZEVKVlZaaHhQdW5ySGhSR3RtNDFQNkVfNGlEeFU0dUxsa2FueTExbEdUX3ZwWU0xRjF4U2NpRWVjY2lMU2JDa1kyTTBhRWtieG1Yc3pBUUZZRHRySTF4N1hoRUdJaENtd3dmZTA0MWdFRmNvM0paZkR2ZEZIYWk5SWllblV1UlRxam9OY1IwRUliZVh4VGZhc25HbndVdnIweUE?oc=5)
 
@@ -101,6 +101,14 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBNZTlyUVp
 2026-12-05
 
 Source: [SelectScience](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTUycDVOeFVrZDNUcFhTem1vc1FWSXFTMmNFeXlyS1BOb2xYdjhVNjEtcy1ZRERpeVB0R3lwRm90SFVTb2J3WVhJV29jLVNhcXN1Zl8yUDVmVHRCTGluOWNKRnhXSEMtUGlpMlZJWmF0U2tGTFl5SmowLU52c0xJZ2JUUV9OaVdya25jNFVudkh5QVhBTFlCM3VBYjNVZDZUMlhiLXdkak5PZ0NQMTd0WXJLZWprYzZn?oc=5)
+
+---
+
+### [FISH versus genome sequencing for classification and risk stratification of multiple myeloma in clinical practice](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
+
+2026-12-05
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
 
 ---
 

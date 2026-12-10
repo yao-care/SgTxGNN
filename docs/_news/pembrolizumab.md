@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Pakistan Sends Prices of 52 New Medicines, Including Nivolumab, Pembrolizumab, to Cabinet - NAVLIN DAILY](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVGFjcUpZQnBvNlVNM0UtRUpwM3hvcWVfblkwZlBZck5uc1hfZVYxeHlIZ1pBSkIyZGNkWlZWVy0wYTI0cU9RWmRBaHJkQmFLSkRVMHVlU2dJUUtRTlpIbU9VVlJkOWhNN3dWb0NCZk5oaHBtV091MDVIV2dzNnZ3WUxTcHRUSDNVZjBoSGJBdVR4UHRLYWNUMk1jczlJczRHTnJwUnlCYm9QcW56bnA3LVVGQnROZUp2QkFnQi1MYy1rdFJJSHFn?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Nivolumab</span> <span class="news-drug-tag">Pembrolizumab</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVGFjcUpZQnBvNlVNM0UtRUpwM3hvcWVfblkwZlBZck5uc1hfZVYxeHlIZ1pBSkIyZGNkWlZWVy0wYTI0cU9RWmRBaHJkQmFLSkRVMHVlU2dJUUtRTlpIbU9VVlJkOWhNN3dWb0NCZk5oaHBtV091MDVIV2dzNnZ3WUxTcHRUSDNVZjBoSGJBdVR4UHRLYWNUMk1jczlJczRHTnJwUnlCYm9QcW56bnA3LVVGQnROZUp2QkFnQi1MYy1rdFJJSHFn?oc=5)
+
+---
 
 ### [Case report finds complete pleural mesothelioma response after pembrolizumab and lenvatinib](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5)
 

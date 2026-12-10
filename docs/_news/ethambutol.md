@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # Ethambutol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>10 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,14 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <li>epiglottitis</li>
 <li>laryngitis</li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
-<li>peritonitis</li>
+<li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
 <li>infectious otitis media</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Ca Mau: 10-year-old boy diagnosed with meningococcal disease; over 300 people given prophylactic antibiotics.](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSFg0dE1BQm9pa3hfbWNWWjdFNWxNYV9NcGJjTExYaUZCQUpmNHNLYm5ZdFB5QS1vTHZhOFNJSlRUMkU5TW9DZTJ2MnV4bE1LQnV6bzg0bFdWcVVralNPUWJfd1Zxb1RCNEJCMTJRTnJQU1JacGRlQmdpTFJJTjJQMUlRZTJtNG1ud0hSRWNoUHhITUhOdVNzQXpvQXdlZG9TaXBPWlppQ2hCQlRNN2I1eDc2TQ?oc=5)
 
@@ -56,6 +56,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSFg0dE
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Mustang News](https://news.google.com/rss/articles/CBMid0FVX3lxTE02T0x1M0lMalZNcUFhb0hmcGVFZm8tOWxoeHFhLVhuTGJfRHZFeHlSenQ1ZkxYcERuVTVJbHFuaE1rYUg4WEJISEhxMGJQdlVYZS1DaFRFNlpKRmxpVGx6Rkx0THQ5MUw5amdLUHpJcEdnWkdmZWFZ?oc=5)
+
+---
+
+### [Multidrug-Resistant Organisms in Cirrhotic Peritonitis: Prevalence, Risk Factors, and Outcomes](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcXVmSWdYMkhmbS0zeVRBN3QxbGpoWFhnWHdYRGM0MVdzeUFTa0x6MVppT3VqSkdnVTN1bnF5WUwyUkdnZWlYMzNTQ2FvSDRPdkJWUWplaU1EOE13UFFhaEFvaVJJR1MwWmdYV2xaVlJjb0RsOVdBOEtUQVNBVGxHajc3SW1MVzlDQUtOOUxvRnpKa19vSzExTG5CSDNmelBETDRqc25ULWtGTGlkU212bmxLenEwVGYyWkFFWjZiWDFURUVreW9xV2ZpR2I2T2ttLThzRzRBM2ltQlVfRV95eUxKdlZaUnNtMTBkSk5uTjdyZnZCZ1NZTkdkMA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcXVmSWdYMkhmbS0zeVRBN3QxbGpoWFhnWHdYRGM0MVdzeUFTa0x6MVppT3VqSkdnVTN1bnF5WUwyUkdnZWlYMzNTQ2FvSDRPdkJWUWplaU1EOE13UFFhaEFvaVJJR1MwWmdYV2xaVlJjb0RsOVdBOEtUQVNBVGxHajc3SW1MVzlDQUtOOUxvRnpKa19vSzExTG5CSDNmelBETDRqc25ULWtGTGlkU212bmxLenEwVGYyWkFFWjZiWDFURUVreW9xV2ZpR2I2T2ttLThzRzRBM2ltQlVfRV95eUxKdlZaUnNtMTBkSk5uTjdyZnZCZ1NZTkdkMA?oc=5)
 
 ---
 

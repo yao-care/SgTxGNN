@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ranibizumab. 9 predicted indications."
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Ranibizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Ranibizumab?">
-<strong>Ranibizumab</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Ranibizumab</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ranibizumab with the latest 
 <p><a href="{{ '/drugs/ranibizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Half of pregnant women at one Abuja hospital accepted universal gestational diabetes screening](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPblNMSzFhWDZweTlwQk5xYlgtX3dDOTRYZEp6a0NHdHFSZldDMDhfOU9Ic3NQMU9XTkJfMm1JVm5XZFpHaC00VFR1YWRPVVZWNl8tUEJwbXpPYkVQM2ktSmpVZTdnUnU1SXV1b1FjV01ORW11OTlSV09FMTVqRUFDUHA4NU9nSWZySjU2SmJuaUdpeTh0UEFMT1NWd0tSMDRLVjVaazkzOHZBdTBYVG5DZkVZZjBFQUpCeGdj?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPblNMSzFhWDZweTlwQk5xYlgtX3dDOTRYZEp6a0NHdHFSZldDMDhfOU9Ic3NQMU9XTkJfMm1JVm5XZFpHaC00VFR1YWRPVVZWNl8tUEJwbXpPYkVQM2ktSmpVZTdnUnU1SXV1b1FjV01ORW11OTlSV09FMTVqRUFDUHA4NU9nSWZySjU2SmJuaUdpeTh0UEFMT1NWd0tSMDRLVjVaazkzOHZBdTBYVG5DZkVZZjBFQUpCeGdj?oc=5)
+
+---
 
 ### [Diabetes Complications: 3 Bathroom Items That Raise the Risks of Ear Infections, Burns and Foot Ulcers](https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5)
 
@@ -70,6 +80,16 @@ Source: [Eurasia Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOU
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDMtTmlrYTlIc2JiaXUwUE9mS1hLVi1JLUhreHA2VW5pMFFmTEZSMHVOUjVyY3o0WTlSWGdLbWJmSlpYa2NzT09veXF2d21SNkJ4S2pVdER3YmI1bTFsYVU0eUcxREZScWF0UXVBNVpnTlJyZzRxOXZlR1cxYmFud0tMMWxCSzdLak5WTVJR?oc=5)
+
+---
+
+### [Traction meets degeneration: unusual retinal detachment in MacTel type 2 - NZ Optics](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUNKRURpd3BRLTd5VUo2Vm42Sy01OWVWYTBQdEZPZTNBVWZrUDVNQVFzZXlEQnNmX0FVb001cV83VHp4NlRSWEVEQjE3UGdCTTRCWlpMbGdmXy1OTzg1MzNqaUt2ZEFvdVNLd3FvcmtKOXl6TWlTVkYzQUpUeURNT25ZUjQwSnZRdVJpUDFLN09xeUNhdjFzM1BEU045NGRyQTRhZHZXRzVMdzNXUFE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">retinal detachment</span>
+
+<span class="news-basis">Link: “retinal detachment” → original (approved) indication</span>
+
+Source: [NZ Optics](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUNKRURpd3BRLTd5VUo2Vm42Sy01OWVWYTBQdEZPZTNBVWZrUDVNQVFzZXlEQnNmX0FVb001cV83VHp4NlRSWEVEQjE3UGdCTTRCWlpMbGdmXy1OTzg1MzNqaUt2ZEFvdVNLd3FvcmtKOXl6TWlTVkYzQUpUeURNT25ZUjQwSnZRdVJpUDFLN09xeUNhdjFzM1BEU045NGRyQTRhZHZXRzVMdzNXUFE?oc=5)
 
 ---
 

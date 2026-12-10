@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 14 articles, 1 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 22 articles, 1 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,69 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (14)
+## Related News (22)
+
+### [Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
+
+2026-12-09
+
+Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
+
+---
+
+### [Vivace secures $140m for Phase III sTEADfast mesothelioma study - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMikgFBVV95cUxOYlRxVXNkTTFYWkd2R0FVYnFtSlp5Smg3cDVUQ3NfSXpJbG9zQkhlOGtCQkx6bGVsSzBkT3lISGo5dDFOR0ExUTZLa3NwLXZSLWNyelpQM29JS1o1T2ZaM0lDVFA3MlBnb3U3WHlnTjVMeHBmbnhUM0g4RFM2Qkp4UTl2Nl9RcURlUVREUE5TZm1hZw?oc=5)
+
+2026-12-09
+
+Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMikgFBVV95cUxOYlRxVXNkTTFYWkd2R0FVYnFtSlp5Smg3cDVUQ3NfSXpJbG9zQkhlOGtCQkx6bGVsSzBkT3lISGo5dDFOR0ExUTZLa3NwLXZSLWNyelpQM29JS1o1T2ZaM0lDVFA3MlBnb3U3WHlnTjVMeHBmbnhUM0g4RFM2Qkp4UTl2Nl9RcURlUVREUE5TZm1hZw?oc=5)
+
+---
+
+### [Bibliometric analysis of global research hotspots in pleural mesothelioma immunotherapy from 2015 to 2025](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkNfOFZUb2JIb1p1bjhMVnRQMlQyaUwwU19wUWxpeWx1T181QUlaSUxhYlhqX0wtUVlBMU4wS2QyRVZycEFQWjloZ29wWGxiX3d0N1dha1M0TVkyOTVqTDBNa2JLd1VHZ0t0Y0hpZmJMQTUxMlpqMy1TczBmcDB1SlZ4c013bFZ3NDluSUpXTmFEZ1RiYmpMYm5XTjJQTzhwWWpEZzYta0RBdw?oc=5)
+
+2026-12-09
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkNfOFZUb2JIb1p1bjhMVnRQMlQyaUwwU19wUWxpeWx1T181QUlaSUxhYlhqX0wtUVlBMU4wS2QyRVZycEFQWjloZ29wWGxiX3d0N1dha1M0TVkyOTVqTDBNa2JLd1VHZ0t0Y0hpZmJMQTUxMlpqMy1TczBmcDB1SlZ4c013bFZ3NDluSUpXTmFEZ1RiYmpMYm5XTjJQTzhwWWpEZzYta0RBdw?oc=5)
+
+---
+
+### [Vivace Therapeutics Raises $140 Million In Series E To Advance Mesothelioma Drug Into Phase 3 - Pulse 2.0](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQlVuN0h6cUZLOVc5ek1NQk5PODQwTE4wMS1FVEtsWUgtSmZSLUNiQ0VxMXNvdUxaMFBGc0R0ZlV4SE0tcURjMVpqcUJCVFBLZnR0VUNURElDZ0hpeTNjNExQb2FqX1c1UXA1bTJrcFNoVlBFeHVCRHJNOVduX3Q2cl9kbENsc19GLXZXOHJYY2FOeUM3dkx3NVluQ05HYjd3aHdxVFZjQk5wbUFfTjQ4REZR?oc=5)
+
+2026-12-08
+
+Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQlVuN0h6cUZLOVc5ek1NQk5PODQwTE4wMS1FVEtsWUgtSmZSLUNiQ0VxMXNvdUxaMFBGc0R0ZlV4SE0tcURjMVpqcUJCVFBLZnR0VUNURElDZ0hpeTNjNExQb2FqX1c1UXA1bTJrcFNoVlBFeHVCRHJNOVduX3Q2cl9kbENsc19GLXZXOHJYY2FOeUM3dkx3NVluQ05HYjd3aHdxVFZjQk5wbUFfTjQ4REZR?oc=5)
+
+---
+
+### [Vivace Therapeutics Closes $140 Million Series E to Advance Mesothelioma Treatment](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTWJMa2dFbV9YOWM3aFlSSG0tSGtqX05oSHM3LTZWaGpBdk1MMFVmc2prTFl0eU5CYU1rbU1Gd2ZmeW1aYTZsWnQyUVctX3c4M3hsdFRNMXJKay1CR0t3Zmp2Vzh3dmQyaUZMNmhsQjZ1OW8tVlNobzBFbkt5SjRQdGs4SkdRQ0ZUelgyUElsTVhVU2JLN0VtNDNGeWpBRmhWRVE4aF9BTGtDb2ItVkdnLWxXTTVyTXBwSjNVOA?oc=5)
+
+2026-12-08
+
+Source: [citybiz](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTWJMa2dFbV9YOWM3aFlSSG0tSGtqX05oSHM3LTZWaGpBdk1MMFVmc2prTFl0eU5CYU1rbU1Gd2ZmeW1aYTZsWnQyUVctX3c4M3hsdFRNMXJKay1CR0t3Zmp2Vzh3dmQyaUZMNmhsQjZ1OW8tVlNobzBFbkt5SjRQdGs4SkdRQ0ZUelgyUElsTVhVU2JLN0VtNDNGeWpBRmhWRVE4aF9BTGtDb2ItVkdnLWxXTTVyTXBwSjNVOA?oc=5)
+
+---
 
 ### [Study Shows Chemotherapy Duration Shapes Mesothelioma Survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG5CVGVnTEN6TVRLWmtYZnljNnA1ZVJBYV91MVhNZWR1b3hqU0QtdVBIbENpUHlud0R4NUdqVHJyLThYemlOakxGVUI5VEM3ZlRUZEpDNzFsTEYxV1JDcC1GUWh6emZFMlFQb2xEM2p5MFMzWHN5czJkang3ai1mRHRFT2ZYNmdqZXdJRVQwYlduUnNpbGZRY2RBRnotNDhyakQ3S2JrWmlGUQ?oc=5)
 
 2026-12-08
 
 Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG5CVGVnTEN6TVRLWmtYZnljNnA1ZVJBYV91MVhNZWR1b3hqU0QtdVBIbENpUHlud0R4NUdqVHJyLThYemlOakxGVUI5VEM3ZlRUZEpDNzFsTEYxV1JDcC1GUWh6emZFMlFQb2xEM2p5MFMzWHN5czJkang3ai1mRHRFT2ZYNmdqZXdJRVQwYlduUnNpbGZRY2RBRnotNDhyakQ3S2JrWmlGUQ?oc=5)
+
+---
+
+### [Duration of First-Line Chemotherapy as a Critical Independent Prognostic Factor in Malignant Pleural Mesothelioma: Insights from a Resource-Challenged Setting](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
+
+2026-12-08
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
+
+---
+
+### [Alternative CAR Therapies Emerging for Mesothelioma - Mesothelioma Guide](https://news.google.com/rss/articles/CBMie0FVX3lxTE5uUHQ4NUdIM0F3cnFDa3VTc19rem9Jb1o4QTk5VUo4UHg3RENKTEJIOWsybmJtNGJJQlpCeEpBTENycF9YNWdqMC04RlNFTlhWYkQ5djVBSE1LbVROenpUQ25kV0NIZjRCcW54bnllTkNFemtqQ0VLU2ZyVQ?oc=5)
+
+2026-12-04
+
+Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMie0FVX3lxTE5uUHQ4NUdIM0F3cnFDa3VTc19rem9Jb1o4QTk5VUo4UHg3RENKTEJIOWsybmJtNGJJQlpCeEpBTENycF9YNWdqMC04RlNFTlhWYkQ5djVBSE1LbVROenpUQ25kV0NIZjRCcW54bnllTkNFemtqQ0VLU2ZyVQ?oc=5)
 
 ---
 
@@ -61,6 +117,14 @@ Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBl
 2026-12-03
 
 Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0lEaGxBS1lUbnZqLXpNY0ViOHd5d2tVU0NLc3daV2dvTGpDaXlfYXhPQnJpQnQ5bENobGtPaVNidGhzVUZXd09tdkhlWW1JZzM4ZTFBZWVxZVdYMC1TaGZrNjUzZVlzRGtXcEo5N3BEdVd1WjJtYVVMVGkzVDdIZmtYOU40UEcxeGFncXZ0UVZsRXRfRFFkVlFCdlluZ0RycDRlZUZObUR1eUk?oc=5)
+
+---
+
+### [Chemotherapy Statistics](https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdzJ0ckV2LVdnWVFGY19NODN3MFRtYm0wTEJ4cUFhenRQZ2l3c1Q2QXRzdFNtSUNPVUxnVXFuLTFIa3ZTdV9tYWpwa2RwSG5Gb1NIRERjWmN3MFlvSmVTMXprV2Y0MEFtSTQteURqSE8?oc=5)
+
+2026-12-03
+
+Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdzJ0ckV2LVdnWVFGY19NODN3MFRtYm0wTEJ4cUFhenRQZ2l3c1Q2QXRzdFNtSUNPVUxnVXFuLTFIa3ZTdV9tYWpwa2RwSG5Gb1NIRERjWmN3MFlvSmVTMXprV2Y0MEFtSTQteURqSE8?oc=5)
 
 ---
 

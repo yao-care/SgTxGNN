@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about breast cancer (female breast carcinoma). 22 articles, 8 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -41,7 +41,7 @@ This page brings together the latest health news about “breast cancer” and l
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
-2026-12-09
+2026-12-10
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 

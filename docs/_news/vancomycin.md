@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <li>polyclonal hyperviscosity syndrome</li>
 <li>typhoid fever</li>
 <li>blood group incompatibility</li>
-<li>streptococcal pneumonia</li>
+<li class="indication-matched">streptococcal pneumonia<span class="indication-tag">📰 pneumococcal disease</span></li>
 <li>premalignant hematological system disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Pneumococcal Disease Surveillance: FTIR, MALDI-TOF, and Serotype Tracking - Infection Control Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEpzZjNtRUgzRUVHTFBMRVNjcXZHQlczcjhxMk9Qd29zc2NnSi1kN01HajFlaXA4bGNZMEt4Z3hqV1FoNC1RRkY2cC1ZQVJ1MGpwZWltY3VBSlVidWlCYWp3MjdLNUlGQTJqdVBPYUthMlpvNXYyVnNMZTJPU2RaaDBRU3FsQzR0TjNub1ZydDktdjFtREh5NkF6dU1jRlpzNXVuTVZKTDN3RElTOXc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">pneumococcal disease</span>
+
+<span class="news-basis">Link: “pneumococcal disease” → predicted indication “streptococcal pneumonia” (L5)</span>
+
+Source: [Infection Control Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEpzZjNtRUgzRUVHTFBMRVNjcXZHQlczcjhxMk9Qd29zc2NnSi1kN01HajFlaXA4bGNZMEt4Z3hqV1FoNC1RRkY2cC1ZQVJ1MGpwZWltY3VBSlVidWlCYWp3MjdLNUlGQTJqdVBPYUthMlpvNXYyVnNMZTJPU2RaaDBRU3FsQzR0TjNub1ZydDktdjFtREh5NkF6dU1jRlpzNXVuTVZKTDN3RElTOXc?oc=5)
+
+---
 
 ### [Narrative Review Maps How Imipenem/Cilastatin May Counter Vancomycin Kidney Injury](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGtJdjYzWGxiVFFGcFZXRGY0emV3bmJid25LeWFOWE1IQWZyS1h0TXJ2eFZPSWdnemZ1ODhhVExtVk05Z2t1Y054Y0lhZC1BSWk0Q204czZEMWJoN2lUcVZCN1U3dDFaVTV2cE9HOFVmQlljc3pHZ0RQNkFZSWo3RC1JVkpJLWN6THc3Uy00TmJ1OFFlWWtOaEdiOU1jbU5LckVBcnhXSFBhQnM?oc=5)
 

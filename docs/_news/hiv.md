@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (hiv) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv). 15 articles, 12 related drugs."
+description: "Health news about AIDS (hiv). 17 articles, 12 related drugs."
 permalink: /news/hiv/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # AIDS (hiv) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (hiv)?">
-<strong>AIDS (hiv)</strong> currently has <strong>15 news articles</strong> and 12 related drugs.
+<strong>AIDS (hiv)</strong> currently has <strong>17 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,21 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (15)
+## Related News (17)
 
 ### [9 in 10 people living with HIV or hepatitis B report legal problems, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
 
 2026-12-08
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
+
+---
+
+### [Stigma, red tape delay HIV care in Korea, prompting call for same-day treatment - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE5zR1JnWHlWYWQzQXlwcW82OC1GSVhPb0p5TXZLRmh4SkN3SUxEdlUySmRwUDRmTXN5MHB0dHljVHlrR3VCOW5QWDkyZ2o4dmhIa3RrbjdjOS1RNjZHcGFwMHJCaDJlcTJQTlh6dG1B0gFyQVVfeXFMTkVHOXUzZjM1NFhaSFVqem45UTQxS2FTb2xRempYS3BXOWJhcHFyN0diQk0xRTFHaElGSWNMY05xckl0eFBySVViS1JQclk4OWxtSnZWWWtFZmlWdlVXSWVlenNnMjVNemZpMlJSQU1lRFJn?oc=5)
+
+2026-12-08
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE5zR1JnWHlWYWQzQXlwcW82OC1GSVhPb0p5TXZLRmh4SkN3SUxEdlUySmRwUDRmTXN5MHB0dHljVHlrR3VCOW5QWDkyZ2o4dmhIa3RrbjdjOS1RNjZHcGFwMHJCaDJlcTJQTlh6dG1B0gFyQVVfeXFMTkVHOXUzZjM1NFhaSFVqem45UTQxS2FTb2xRempYS3BXOWJhcHFyN0diQk0xRTFHaElGSWNMY05xckl0eFBySVViS1JQclk4OWxtSnZWWWtFZmlWdlVXSWVlenNnMjVNemZpMlJSQU1lRFJn?oc=5)
 
 ---
 
@@ -95,6 +103,14 @@ Source: [Windy City Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxO
 2026-12-05
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUtuOW9la2h3SEdfUXdtSER3dkFqWmlOZ0QycjktYXFQd1FNNVBXd1h3T24xeG91U1VLTGxkNzdzdkQtMmN5WjYwNDRYRVp4R1hlRHR2OHZnWklUR3NZemY5dzhWbG5hTHBodUpGbFd3ZW1IZzhIZzlBUEl4TXFtSHVHV3U4RlpsZTBVTDFTZ2ZDVG8xUWdYenFsLUdiSUVTSXVjTg?oc=5)
+
+---
+
+### [Putin Faces HIV Epidemic in Russia Alongside Record War Deaths](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWVlT1BHN2EySlZQdTc1ODNWTUlPbDROR25ZWGUza21zWTJvOTNfYm52NnFYNmVrYU1MZGJxQndLV3dCOW9CSDhuTjlicGRnelRFdVJpM25maEQ3QkFzTk10Z1U3dko2cEhEbTlweUxmek1VSkVRclJfbi1xTmc0QVRrWGVIRmFWcGpqVHFfZ3hsX1VEeTNNVFBzdWs?oc=5)
+
+2026-12-03
+
+Source: [Newsweek](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWVlT1BHN2EySlZQdTc1ODNWTUlPbDROR25ZWGUza21zWTJvOTNfYm52NnFYNmVrYU1MZGJxQndLV3dCOW9CSDhuTjlicGRnelRFdVJpM25maEQ3QkFzTk10Z1U3dko2cEhEbTlweUxmek1VSkVRclJfbi1xTmc0QVRrWGVIRmFWcGpqVHFfZ3hsX1VEeTNNVFBzdWs?oc=5)
 
 ---
 

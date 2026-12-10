@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cisatracurium. 10 predicted indications."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Cisatracurium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Cisatracurium?">
-<strong>Cisatracurium</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Cisatracurium</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Cisatracurium with the lates
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Better blood glucose control in pregnancy may reduce pre-eclampsia risk - Nursing Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZHkwaVBXbmxna21qTUpNZEhTTjk0MGRxVUJwNmxrcm5ZQ0ZQTzFCdVlsTFM5OWtDdjFEOHozSHVKMnVtTWF0UWE2Mkd6TWxXQVJGemFtT1lpdEpKNWpHQXJDNFpldkFwUVNpcEhIV3ZWbGhMLWtIWVZxXzRiNWoyRjhzdlZ1cE44YUUzR3A3QlFOcHVyU2ZhQU9ncTVEZHlQQUFxeElUUkFTTFUyeHI0X1ZVc1d2aTZiUk5RYzk3c3cxQmstd1FZdnhPb3FKYTZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">pre-eclampsia</span>
+
+<span class="news-basis">Link: “pre-eclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Nursing Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZHkwaVBXbmxna21qTUpNZEhTTjk0MGRxVUJwNmxrcm5ZQ0ZQTzFCdVlsTFM5OWtDdjFEOHozSHVKMnVtTWF0UWE2Mkd6TWxXQVJGemFtT1lpdEpKNWpHQXJDNFpldkFwUVNpcEhIV3ZWbGhMLWtIWVZxXzRiNWoyRjhzdlZ1cE44YUUzR3A3QlFOcHVyU2ZhQU9ncTVEZHlQQUFxeElUUkFTTFUyeHI0X1ZVc1d2aTZiUk5RYzk3c3cxQmstd1FZdnhPb3FKYTZw?oc=5)
+
+---
+
+### [Medical Watch: How managing high blood glucose can help pregnant mothers avoid Pre-Eclampsia](https://news.google.com/rss/articles/CBMipgFBVV95cUxNMWxFc0xHSEdoVmUtVzZhQzJ5d2FDeVBzMElwYXU1Um4yRE04eHd4bUJvd3dzcWdUS0RQWVA2WjN5dTNqbFZFWlNoM3FXWGtTc2dNVUtjVDZtWG5yZWlUOHRWdHhQcGR2b21ZWk45WWw5OXNKOVYxMTQ3bGRucWxpYnNJQ0ZXVFNtRWtsRzNwbDRGRVVnY0E3UjNBR1hNM3B0SlFHV1J30gGrAUFVX3lxTE9TSHVwSzloaHMxSVlOaVpydzlKanVZaWltYTk5MmhsczR4ekpZNlBNTXpwS0s5WkFFNzlfT2FvWlpiMkNwNU5tcnRwSjNONTRETW0wMXZTQ1BCTHhZQ0JXVlV6V3NIM29GaDlrdTJTS1JxQW0tWUNLZDl5aUxQdVhQVnlISW56U1NyTTBCWmxNeUhXYm5YR0ZnaDFEeGdnS1Jia3VmaXVkdUxMZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">pre-eclampsia</span>
+
+<span class="news-basis">Link: “pre-eclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [WGN-TV](https://news.google.com/rss/articles/CBMipgFBVV95cUxNMWxFc0xHSEdoVmUtVzZhQzJ5d2FDeVBzMElwYXU1Um4yRE04eHd4bUJvd3dzcWdUS0RQWVA2WjN5dTNqbFZFWlNoM3FXWGtTc2dNVUtjVDZtWG5yZWlUOHRWdHhQcGR2b21ZWk45WWw5OXNKOVYxMTQ3bGRucWxpYnNJQ0ZXVFNtRWtsRzNwbDRGRVVnY0E3UjNBR1hNM3B0SlFHV1J30gGrAUFVX3lxTE9TSHVwSzloaHMxSVlOaVpydzlKanVZaWltYTk5MmhsczR4ekpZNlBNTXpwS0s5WkFFNzlfT2FvWlpiMkNwNU5tcnRwSjNONTRETW0wMXZTQ1BCTHhZQ0JXVlV6V3NIM29GaDlrdTJTS1JxQW0tWUNLZDl5aUxQdVhQVnlISW56U1NyTTBCWmxNeUhXYm5YR0ZnaDFEeGdnS1Jia3VmaXVkdUxMZw?oc=5)
+
+---
+
+### [Medical Watch: Preventing Pre-Eclampsia, muscle matters and heart attack symptoms](https://news.google.com/rss/articles/CBMikAFBVV95cUxObTA4LUJsOFJld3BEU0diVFJkaFF6YktiSW54ZHEzNzQ5ZFpqV1FsSnMxQ3FraEYtaVN6QzRFYXhHWlVFcnpnN3BWd1BfT2h5VXJoVkg5eV9PanhDTzJMUzhLS1NEbDZxWWhtUTRYMEZ0cG9rMUdNQlpmS01zd0RyakpiSGJYYVkzaWszWF84OU0?oc=5)
+
+2026-12-08 <span class="news-indication-tag">pre-eclampsia</span>
+
+<span class="news-basis">Link: “pre-eclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxObTA4LUJsOFJld3BEU0diVFJkaFF6YktiSW54ZHEzNzQ5ZFpqV1FsSnMxQ3FraEYtaVN6QzRFYXhHWlVFcnpnN3BWd1BfT2h5VXJoVkg5eV9PanhDTzJMUzhLS1NEbDZxWWhtUTRYMEZ0cG9rMUdNQlpmS01zd0RyakpiSGJYYVkzaWszWF84OU0?oc=5) · [WGN-TV](https://news.google.com/rss/articles/CBMiswFBVV95cUxQQWFSQ3B0SlZoSnliTWlfbldoRThidnVZc2RzdU1QcjB3TFhVMkhuWGVFRHUwUi1NZ08wRldTaFJtVy1MYUZsLXhJaEhvMkx3MVUtSkJYQXpPRTFDdUgydWZXWnB2cmQ1MGhsU2diOE1ZY3VfdkFkTHR4bFctenUxM0owMWQtTUZlYzFQSlZjM05vNjFaUk9EMWw0NjIwNkIyMFFKRktoZFd4NUZTUWpsQzlXOA?oc=5)
+
+---
 
 ### [Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo - PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
 
