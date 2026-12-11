@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Carbocisteine?">
-<strong>Carbocisteine</strong> currently has <strong>26 news articles</strong>, with 1 predicted indications.
+<strong>Carbocisteine</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Doctors warn: Man suffers joint deformity from self-medication for gout.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5)
 
@@ -132,6 +132,16 @@ Source: [Termedia](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNbi11Zk1Y
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
+
+---
+
+### [LA28's ultimate races: Noah Lyles, Julien Alfred, Gout Gout, Melissa Jefferson-Wooden, Letsile Tebogo and Sha'Carri Richardson set for epic sprint showdowns](https://news.google.com/rss/articles/CBMifEFVX3lxTE03bzZQRzBtUGg1bmM5VldOajZZYllfSkRtNWFfbFJhMlFuWVZLWWNkejktTEU0Tm1iTlBoN29UbUlDdDhRYmY2ZVNOWDQ0QS1JRkhMZDZTaElXOTFYbHZ2a1hXcmpOY1lpNG5Nei1JcnB5ZnlCWXlWMkFJNjM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Olympics](https://news.google.com/rss/articles/CBMifEFVX3lxTE03bzZQRzBtUGg1bmM5VldOajZZYllfSkRtNWFfbFJhMlFuWVZLWWNkejktTEU0Tm1iTlBoN29UbUlDdDhRYmY2ZVNOWDQ0QS1JRkhMZDZTaElXOTFYbHZ2a1hXcmpOY1lpNG5Nei1JcnB5ZnlCWXlWMkFJNjM?oc=5)
 
 ---
 

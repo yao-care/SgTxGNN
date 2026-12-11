@@ -3,7 +3,7 @@ layout: default
 title: "heart failure (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (heart disease). 41 articles, 1 related drugs."
+description: "Health news about heart failure (heart disease). 42 articles, 1 related drugs."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-11
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
-<strong>heart failure (heart disease)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
+<strong>heart failure (heart disease)</strong> currently has <strong>42 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [Closing the research gaps in pediatric heart failure: from the 2025 ISHLT guideline to an actionable research roadmap](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rZFJzU0tjOVlEa2w2UVNFM2xyLXktNjBPb09xaUNCSnFaMVN6TF84SGs2TVlmeHN4SUJHdG9mSzZQR1o5MGRpR2JiQVlhb0lTbTVaTktBMHBtbDd1MGFF?oc=5)
 
@@ -101,6 +101,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRG
 2026-12-11
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNa20zajhUSDZJdGVwS3FOb1cxWUoteTRwR0pKTWh5OTFwR0xyU0hoMGxhdlhFd3ozT1U4d011UXRqelBXQXJrS0hZTjY2WUt5d3laWWZVc1pvczlnTWQ2Z1IxNXhPQUhCYkd6N1ZHMjJCcXozRThENWJ6NmNLMWFFRlJKNmFVUVM5a3hrc3VfcldrcGU2Yy1TZkx3?oc=5)
+
+---
+
+### [2026 Heart Failure Guidelines: What Changes in Practice?](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEhiV2VjV2FpX1UwWUh0VFd1RVhvSWVqOVdJV0V3ekxIV01pcDZCWGpzT3F3NXpYa2RmUGR0RnBMcVRHeGdHUE5sbUd6czZidXMxM0JNSFQyYmx6VkwxOXFyTHhXMHl0MUw2ck5zc0RjN0lGTEx4RmJsYTIxQ1lWNTRVNzhvUWVWajlGRlVETFlPa1J3bHVZV2dsU1Z2a3RRa1FB?oc=5)
+
+2026-12-11
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEhiV2VjV2FpX1UwWUh0VFd1RVhvSWVqOVdJV0V3ekxIV01pcDZCWGpzT3F3NXpYa2RmUGR0RnBMcVRHeGdHUE5sbUd6czZidXMxM0JNSFQyYmx6VkwxOXFyTHhXMHl0MUw2ck5zc0RjN0lGTEx4RmJsYTIxQ1lWNTRVNzhvUWVWajlGRlVETFlPa1J3bHVZV2dsU1Z2a3RRa1FB?oc=5)
 
 ---
 

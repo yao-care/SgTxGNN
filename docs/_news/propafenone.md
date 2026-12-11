@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Propafenone?">
-<strong>Propafenone</strong> currently has <strong>42 news articles</strong>, with 6 predicted indications.
+<strong>Propafenone</strong> currently has <strong>43 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (43)
 
 ### [Closing the research gaps in pediatric heart failure: from the 2025 ISHLT guideline to an actionable research roadmap](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rZFJzU0tjOVlEa2w2UVNFM2xyLXktNjBPb09xaUNCSnFaMVN6TF84SGs2TVlmeHN4SUJHdG9mSzZQR1o5MGRpR2JiQVlhb0lTbTVaTktBMHBtbDd1MGFF?oc=5)
 
@@ -127,6 +127,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRG
 <span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNa20zajhUSDZJdGVwS3FOb1cxWUoteTRwR0pKTWh5OTFwR0xyU0hoMGxhdlhFd3ozT1U4d011UXRqelBXQXJrS0hZTjY2WUt5d3laWWZVc1pvczlnTWQ2Z1IxNXhPQUhCYkd6N1ZHMjJCcXozRThENWJ6NmNLMWFFRlJKNmFVUVM5a3hrc3VfcldrcGU2Yy1TZkx3?oc=5)
+
+---
+
+### [2026 Heart Failure Guidelines: What Changes in Practice?](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEhiV2VjV2FpX1UwWUh0VFd1RVhvSWVqOVdJV0V3ekxIV01pcDZCWGpzT3F3NXpYa2RmUGR0RnBMcVRHeGdHUE5sbUd6czZidXMxM0JNSFQyYmx6VkwxOXFyTHhXMHl0MUw2ck5zc0RjN0lGTEx4RmJsYTIxQ1lWNTRVNzhvUWVWajlGRlVETFlPa1J3bHVZV2dsU1Z2a3RRa1FB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEhiV2VjV2FpX1UwWUh0VFd1RVhvSWVqOVdJV0V3ekxIV01pcDZCWGpzT3F3NXpYa2RmUGR0RnBMcVRHeGdHUE5sbUd6czZidXMxM0JNSFQyYmx6VkwxOXFyTHhXMHl0MUw2ck5zc0RjN0lGTEx4RmJsYTIxQ1lWNTRVNzhvUWVWajlGRlVETFlPa1J3bHVZV2dsU1Z2a3RRa1FB?oc=5)
 
 ---
 
