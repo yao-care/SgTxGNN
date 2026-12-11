@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Hydroxyurea News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Hydroxyurea?">
-<strong>Hydroxyurea</strong> currently has <strong>41 news articles</strong>, with 6 predicted indications.
+<strong>Hydroxyurea</strong> currently has <strong>42 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,15 +38,25 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <p><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
+
+---
+
+### [The Hereditary Breast and Ovarian Cancer Syndrome Treatment Market Is Projected to Grow at a 6.7% CAGR, - EIN Presswire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTE9oTHN2NXhmZDgwWlRTNTljMDhScXMwUW9aMEp4Z2FjYzNob0QyNXdNOTFHUEJ2TEwzaDh2MEdSQy1vRDBLN2JVNURDdjQ5Vm9KVVJEbVhHUEh2SWVpbTd5SllVTl9RdlNmZHpxb2RBU3FMRWUxVjdMS3V6U2lTWFVJYzRFYzNyOEFSLTEwX0QxekN6aXdlRDluZVBreTE4UWVOTTRmeGhISjlUWlBzdHVFQ0VUODl6MWxoU3VVbmtyeGdOMDIydG5Mczk3YXZRaVZod0lZbnFWLXZ1QW1PSFVn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTE9oTHN2NXhmZDgwWlRTNTljMDhScXMwUW9aMEp4Z2FjYzNob0QyNXdNOTFHUEJ2TEwzaDh2MEdSQy1vRDBLN2JVNURDdjQ5Vm9KVVJEbVhHUEh2SWVpbTd5SllVTl9RdlNmZHpxb2RBU3FMRWUxVjdMS3V6U2lTWFVJYzRFYzNyOEFSLTEwX0QxekN6aXdlRDluZVBreTE4UWVOTTRmeGhISjlUWlBzdHVFQ0VUODl6MWxoU3VVbmtyeGdOMDIydG5Mczk3YXZRaVZod0lZbnFWLXZ1QW1PSFVn?oc=5)
 
 ---
 

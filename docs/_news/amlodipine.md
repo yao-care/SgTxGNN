@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Narrative Review Finds No Validated Anticoagulation Window After Intracerebral Hemorrhage Surgery](https://news.google.com/rss/articles/CBMivwFBVV95cUxQenRMdmdLcTZQOXI5SVdoSDFJemVubWotdVVCRmE5NXR0RnlBcE01V2ZlZG5DUEh5WHZMSGhWNjhObThIczFlcVRVZEEzM25pU2NVcTlPSlFpcXNYdFlpRVBiQ3VxaVR6aFRfSFlQWFF5bjRPNThFLWE4Y1hSVENIay1PVEdkNFJlX2VDdmR3elR4RkpwM1VVX2xnOU5jSktucjdyRGhWUXcxZkkyeXYwRVNCV1hDZUFkWnNSREpZVQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxQenRMdmdLcTZQOXI5SVdoSDFJemVubWotdVVCRmE5NXR0RnlBcE01V2ZlZG5DUEh5WHZMSGhWNjhObThIczFlcVRVZEEzM25pU2NVcTlPSlFpcXNYdFlpRVBiQ3VxaVR6aFRfSFlQWFF5bjRPNThFLWE4Y1hSVENIay1PVEdkNFJlX2VDdmR3elR4RkpwM1VVX2xnOU5jSktucjdyRGhWUXcxZkkyeXYwRVNCV1hDZUFkWnNSREpZVQ?oc=5)
+
+---
 
 ### [Clinical and Radiological Factors Associated With Hematoma Expansion in Spontaneous Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3dRQjk4c3prVUJFMThBYlpadW9GZkVoY2g3TTY5RGN5NVQzRER1NXFYdU5YVFFxdEJ3cmNKUHVWMU54RDBzZDFpQUptaTYxejJadHgxc2Q2MmVtRTdEUUJCT29RenlsU3U5R01pMU5EY01CbWdJYXBBQzJTNVZNdldJbzkxZmJ3UDItZ0VyWlZISHNjVUJMdzRsWHdrTnAzd0FqczRHT0Q3NGVOaGwzMElFT0QtajZITjNZdEZ2RHlZNXlZSnF0YVo0cG4tRTlDM3pxeXRiZXJITA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Ramipril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ramipril?">
-<strong>Ramipril</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Ramipril</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Narrative Review Finds No Validated Anticoagulation Window After Intracerebral Hemorrhage Surgery](https://news.google.com/rss/articles/CBMivwFBVV95cUxQenRMdmdLcTZQOXI5SVdoSDFJemVubWotdVVCRmE5NXR0RnlBcE01V2ZlZG5DUEh5WHZMSGhWNjhObThIczFlcVRVZEEzM25pU2NVcTlPSlFpcXNYdFlpRVBiQ3VxaVR6aFRfSFlQWFF5bjRPNThFLWE4Y1hSVENIay1PVEdkNFJlX2VDdmR3elR4RkpwM1VVX2xnOU5jSktucjdyRGhWUXcxZkkyeXYwRVNCV1hDZUFkWnNSREpZVQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxQenRMdmdLcTZQOXI5SVdoSDFJemVubWotdVVCRmE5NXR0RnlBcE01V2ZlZG5DUEh5WHZMSGhWNjhObThIczFlcVRVZEEzM25pU2NVcTlPSlFpcXNYdFlpRVBiQ3VxaVR6aFRfSFlQWFF5bjRPNThFLWE4Y1hSVENIay1PVEdkNFJlX2VDdmR3elR4RkpwM1VVX2xnOU5jSktucjdyRGhWUXcxZkkyeXYwRVNCV1hDZUFkWnNSREpZVQ?oc=5)
+
+---
 
 ### [Hypertension in pregnancy linked to greater risk of CVD later in life, study finds - The Pharmaceutical Journal](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQakFfOUxId2pHaHpSUEp2MkdxN2lnM0lhZXRTeEtRdWpGbXhlQ1NFVzNBazE4bE83a2lmMmxtMDM4ZGpPRnZ4WFJ6OEFOVGtsVThRd1kxMEFPY3J0Y3RJZGstdkp0aXZOOU85V19DZmhSSzhHNXZJTkJHU2x0UEZiRUxNbWxGNjJVNWZLXzdWMFJ2d2hRb2hUdWhrdHk1YW1PWVAwb3A5eDZZOWdBd3hPeU9lOTJNWWIzMTJZNHBLMm8ydjhmd0E3Xw?oc=5)
 

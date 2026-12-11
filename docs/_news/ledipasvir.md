@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ledipasvir. 10 predicted indications."
 permalink: /news/ledipasvir/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Ledipasvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Ledipasvir?">
-<strong>Ledipasvir</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Ledipasvir</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ledipasvir with the latest h
 <p><a href="{{ '/drugs/ledipasvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Doctor Speak: Who should get new hepatitis E vaccine - The Tribune](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRlJNWTc2a2hvMFBUODdxX3RRc1d1RjRXcmdOWHA2RXdDcFc1UkY3cE5uM1FyRVR6VHZTbU5YV000MUlDWDZSVHdGWWNHLUtPelprNUZ5WW5aN3Q1RHd3QW1zQmg3UkI1Ymg2ZUxjbU52V2N1WnJ3RW9QTXdMUFdEZ0NmSHAxUkM0ZUxLa3prMFpiOGZndWRKYtIBnAFBVV95cUxQcTFiWEFIX2NIZ0cyZ1I0M3hBTF93dFN6czhfSWotejRoN0hGZFZFaTRlQUNSSkU1dFpyUHhxVE0xVDBmM0lzWHFacUppVTBiQ2RINEVOaHdKZ1dKWE9oOWNib3JDS2VfMlJXWkU0LU1WcC1uUTJfWjRia3BEY1BRaUlGeDgwQWVFSjFtYkdwM1Vjelo5ampwV0x6NUI?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">hepatitis E</span>
+
+<span class="news-basis">Link: “hepatitis E” → predicted indication “hepatitis E virus infection” (L5)</span>
+
+Source: [The Tribune](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRlJNWTc2a2hvMFBUODdxX3RRc1d1RjRXcmdOWHA2RXdDcFc1UkY3cE5uM1FyRVR6VHZTbU5YV000MUlDWDZSVHdGWWNHLUtPelprNUZ5WW5aN3Q1RHd3QW1zQmg3UkI1Ymg2ZUxjbU52V2N1WnJ3RW9QTXdMUFdEZ0NmSHAxUkM0ZUxLa3prMFpiOGZndWRKYtIBnAFBVV95cUxQcTFiWEFIX2NIZ0cyZ1I0M3hBTF93dFN6czhfSWotejRoN0hGZFZFaTRlQUNSSkU1dFpyUHhxVE0xVDBmM0lzWHFacUppVTBiQ2RINEVOaHdKZ1dKWE9oOWNib3JDS2VfMlJXWkU0LU1WcC1uUTJfWjRia3BEY1BRaUlGeDgwQWVFSjFtYkdwM1Vjelo5ampwV0x6NUI?oc=5)
+
+---
 
 ### [NYC sees first decline in chronic hepatitis B cases in five years: report](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVdIcEwtdWU5aWtHOVFFR1c2cFBOWEtiMWxLUkY2cTI2bVN4dnVTOVBGc1p5X2p3OGpHenB2eWRMR2JVRE5kZjBjbC14cnlPd2paYXp4aUE2NHdla1BfbW9fOEF2QVdDdmVtLWJYNDJyRlhEZWxkTUlQQXdQRzlxNTNHc0RjOXBqUENZU0Zmc1dFSjB6ZGR1ZkNHQldaM2lPUi10UjZEVXlIMkHSAbABQVVfeXFMTXNwNGw0Y2dOcTQ1aXJFd0RZdWNja3R2SnNSNXk2ajhfQXBOTlJCYWFqUzI0Q1Jlb2x6SGJ6QnlKY05xUDloTmR0Nk05cjFJSGRRQUJ3RzRjaGpNQ2tlcVBBYkRfeWYxc1g2SFh4WjVCbE1WdUJyckp6RHJiZUdlVFNMLWh5REVVbFZIQWNvUEdjblBFUWd4LVhGZzVjWGVIaEREc2I1cXFObENWbmhLTFQ?oc=5)
 

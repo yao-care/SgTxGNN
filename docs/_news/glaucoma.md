@@ -3,9 +3,9 @@ layout: default
 title: "intraocular pressure (glaucoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about intraocular pressure (glaucoma). 17 articles, 4 related drugs."
+description: "Health news about intraocular pressure (glaucoma). 22 articles, 4 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # intraocular pressure (glaucoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about intraocular pressure (glaucoma)?">
-<strong>intraocular pressure (glaucoma)</strong> currently has <strong>17 news articles</strong> and 4 related drugs.
+<strong>intraocular pressure (glaucoma)</strong> currently has <strong>22 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page brings together the latest health news about â€œintraocular pressureâ€
 </ul>
 </div>
 
-## Related News (17)
+## Related News (22)
+
+### [New hope for babies suffering from glaucoma - Hyderabad Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYl9jbFg0Rl9zZEI2RWw1YXRNRUFlaVlJYk9SZ1ZTUXpVRl8wdUdpVEhsdkJPQ01DcExDdEprOGo0NEREQ05LbnVuUWM0dzF5SWo0WUxPTmk3bjYxRm9paXFtSS1NSUxlZkpkM0FsdEo3eTlQN2FOMW9hV29COExLdmwzMXdnMktGRFNWTjdwRndCMzA?oc=5)
+
+2026-12-11
+
+Source: [Hyderabad Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYl9jbFg0Rl9zZEI2RWw1YXRNRUFlaVlJYk9SZ1ZTUXpVRl8wdUdpVEhsdkJPQ01DcExDdEprOGo0NEREQ05LbnVuUWM0dzF5SWo0WUxPTmk3bjYxRm9paXFtSS1NSUxlZkpkM0FsdEo3eTlQN2FOMW9hV29COExLdmwzMXdnMktGRFNWTjdwRndCMzA?oc=5)
+
+---
+
+### [Growth in the Smart Contact Lenses Market Fueled by Expected Increase in Glaucoma Cases](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMEcwOVMycEpuZVI3dVlnWHhSd04xR2NqclJ1bGVyUVpoMUdIZUNRbC15MmpMNDdaX0tJWnZ2dFVEVnhjbXVBQlYwSldJNHByMGNIdG5Uc25xSFBfajRFNnBRNmg3VEgwaV93dDV3eTAxaXFwZEVlQW5nX3FWVzhpaHdIZlJkXzZTd09ZMlVaN3ZsNmJCV08tU2w0aEw?oc=5)
+
+2026-12-11
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMEcwOVMycEpuZVI3dVlnWHhSd04xR2NqclJ1bGVyUVpoMUdIZUNRbC15MmpMNDdaX0tJWnZ2dFVEVnhjbXVBQlYwSldJNHByMGNIdG5Uc25xSFBfajRFNnBRNmg3VEgwaV93dDV3eTAxaXFwZEVlQW5nX3FWVzhpaHdIZlJkXzZTd09ZMlVaN3ZsNmJCV08tU2w0aEw?oc=5)
+
+---
+
+### [Glaukos' iDose TR Glaucoma Implant Gains Medicare Coverage From Five of Seven Contractors](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTUlNSW1FOWIzSC0tTThUMW5FQTNLNUdwQzZvdzFzYWZOWUI1ejlXaGlwMkcyM0dnV2pHeVBtamFQM0I3TVFrYzhLR1VyVjFCNUZEbzNNV3JpLTZLZzhSdVZyRFlOeHphZWd3cDNBeVFqV0lJT3Jqa1B4UEVyZjRadVFWNVA0UVBkS1JoLVc5OG05eUFodEE?oc=5)
+
+2026-12-10
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTUlNSW1FOWIzSC0tTThUMW5FQTNLNUdwQzZvdzFzYWZOWUI1ejlXaGlwMkcyM0dnV2pHeVBtamFQM0I3TVFrYzhLR1VyVjFCNUZEbzNNV3JpLTZLZzhSdVZyRFlOeHphZWd3cDNBeVFqV0lJT3Jqa1B4UEVyZjRadVFWNVA0UVBkS1JoLVc5OG05eUFodEE?oc=5)
+
+---
+
+### [AI models outperform human graders for predicting glaucoma status - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTRyUkc0dHhURXdvSnBvNEpDcmpfUzg2czF6UkxvMEpnb0RORDZGZUVaeW4xbzNpbHFHRFJuNEJObzRGRklGU2VSYno1cllPR213SlBSUXd0THJpNlRyN2ZXRzdvejAxcDdGVkNUWmlYbHZlSl85U0hVTzVqem9ncDc3ZE9HN00?oc=5)
+
+2026-12-10
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTRyUkc0dHhURXdvSnBvNEpDcmpfUzg2czF6UkxvMEpnb0RORDZGZUVaeW4xbzNpbHFHRFJuNEJObzRGRklGU2VSYno1cllPR213SlBSUXd0THJpNlRyN2ZXRzdvejAxcDdGVkNUWmlYbHZlSl85U0hVTzVqem9ncDc3ZE9HN00?oc=5)
+
+---
+
+### [Five Medicare contractors approve coverage for Glaukos iDose TR glaucoma implant](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFdwdHc1RmdRRTNJQ1E5alZzNnBJYTJHLWR0RzgzTEdtY05mOW1oaFdHQXNURDVKekE5RW1PQUNSM3JUWVJ6ZzNPTnBQVU1YZ1g3SEZCcmNpRThieTlCMERyejR4VFVhT1U3UmJud19oTjdSYWozck9sREZWNS1XaXZVUTBIUlY0M1JuSDU4UnZfcUxIZHVldzg0VERTQzVUUFJzTnVURHRhZFZTeGlNZU5RNmh6Nm5jdkZVd250M2N2OXdBSzJHc2lXRkwyeFBZcF94MEVB?oc=5)
+
+2026-12-10
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFdwdHc1RmdRRTNJQ1E5alZzNnBJYTJHLWR0RzgzTEdtY05mOW1oaFdHQXNURDVKekE5RW1PQUNSM3JUWVJ6ZzNPTnBQVU1YZ1g3SEZCcmNpRThieTlCMERyejR4VFVhT1U3UmJud19oTjdSYWozck9sREZWNS1XaXZVUTBIUlY0M1JuSDU4UnZfcUxIZHVldzg0VERTQzVUUFJzTnVURHRhZFZTeGlNZU5RNmh6Nm5jdkZVd250M2N2OXdBSzJHc2lXRkwyeFBZcF94MEVB?oc=5)
+
+---
 
 ### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXF5RzlBOG5wWENXX1NsUFdibE5sT2ZVQjU2NEY3TVI5WGdhWFcweXNkWjV3QXVQVXB4ZnViQWVoLUtQME5OU1pqUVQxRG9uUzFiU1Z5WS1lQ0NiMi1QOThNbEVaZWpMZzBtcHNCTld1MjhOUkZXUlB4Z3pTV2hZTVB2SWJNZEh4czJXZmEweThlc0I1SlpuYlFfUllyUzkyZ252cWREbkstaVh3cU95ZVFNWkY4MXlNSjdFcEJaUFpFeS05dDZ5ODlLeWloMVR0MEE1aE5nTkJwVnFnYWhDT0Vn?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 14 articles, 7 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 17 articles, 7 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>14 news articles</strong> and 7 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>17 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,23 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (17)
+
+### [Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug - Endpoints News](https://news.google.com/rss/articles/CBMingFBVV95cUxPbF8yUkhJZC1GOTM0UlFkZndZanlET0pHRHRkRk8wUFREbmNWMGcyeF9nMkNaMktFZVlHSG5kOFNhUEM4RG9zcjYyOGN6REVISmJIZ3p5aTNmQzQ4WUlIQ2dFZjA5R0thU0VEaDRQXy1RZWZqRXJ4aWFSNmhtM2twVTg5Ml9vQlBVY3BLM1pjMEJlWnhNV1NLSVFzS3Rkdw?oc=5)
+
+2026-12-11
+
+Source: [Endpoints News](https://news.google.com/rss/articles/CBMingFBVV95cUxPbF8yUkhJZC1GOTM0UlFkZndZanlET0pHRHRkRk8wUFREbmNWMGcyeF9nMkNaMktFZVlHSG5kOFNhUEM4RG9zcjYyOGN6REVISmJIZ3p5aTNmQzQ4WUlIQ2dFZjA5R0thU0VEaDRQXy1RZWZqRXJ4aWFSNmhtM2twVTg5Ml9vQlBVY3BLM1pjMEJlWnhNV1NLSVFzS3Rkdw?oc=5)
+
+---
+
+### [Stroke awareness and prevention - Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
+
+2026-12-10
+
+Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
+
+---
 
 ### [Half of pregnant women at one Abuja hospital accepted universal gestational diabetes screening](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPblNMSzFhWDZweTlwQk5xYlgtX3dDOTRYZEp6a0NHdHFSZldDMDhfOU9Ic3NQMU9XTkJfMm1JVm5XZFpHaC00VFR1YWRPVVZWNl8tUEJwbXpPYkVQM2ktSmpVZTdnUnU1SXV1b1FjV01ORW11OTlSV09FMTVqRUFDUHA4NU9nSWZySjU2SmJuaUdpeTh0UEFMT1NWd0tSMDRLVjVaazkzOHZBdTBYVG5DZkVZZjBFQUpCeGdj?oc=5)
 
@@ -82,6 +98,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQU
 2026-12-06
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSV9JRVhfTGQ3bTJ2bFVQUzN2TUN0b2NGN1dBcVlzazhkZmxyUUV6MGNPOG9LZ25PSjM4dGpQV3lkbkcwRXdHaExPZUtXX05LdkhpU3lCLUZMNkRldWxwUnJ1U0NPREpocDl0cGlMMnVKY3c4cU52di02NWVmekhiMmRfMU0xa1ZkV2RQQThWMzBTLThTUmhFby1ZbjVLa011ZzI5WFRB?oc=5)
+
+---
+
+### [Diabetes-Related Vision Difficulty in US Adults Stalls After 2006 - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
+
+2026-12-05
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
 
 ---
 

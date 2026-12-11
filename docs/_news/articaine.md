@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Articaine. 4 predicted indications."
 permalink: /news/articaine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Articaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Articaine?">
-<strong>Articaine</strong> currently has <strong>9 news articles</strong>, with 4 predicted indications.
+<strong>Articaine</strong> currently has <strong>21 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,117 @@ This page combines the AI-predicted indications for Articaine with the latest he
 <p><a href="{{ '/drugs/articaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (21)
+
+### [Doctors warn: Man suffers joint deformity from self-medication for gout.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5)
+
+---
+
+### [McAvaney’s shock Ch.9 defection to call Gout’s Olympic debut - The Australian](https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUt5ckluUGtqUEZERXZDelpOQkxIbWlqSzlhektGMVE5SVBQejhRbS1oQWIwSk1mTEctQi1qQVphV1VjU1FqOFpwVXBtTFN1MVFtSHY1WWlJdVJLdkFlNnQzSW82aWVrQkt5SWo4SF83MmI4TXJLRmpSdEVUNWZHVVFUR3gwbEtoUTItZ1pVMEs4OS16N09qNDJBOEVLS25XRnVSaWZGQ0RsTWw4a0NsOTZ2OXVMTWFEZDk3R204anVTZWF1anA1ekJyTF9vUFJJcVkxZjJQQjI3SHYwZnMxakN3WGFFVnpjbVl4dGROMXlJTEJqZ0xsMGh4TVl4TFJzcEtWNg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [The Australian](https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUt5ckluUGtqUEZERXZDelpOQkxIbWlqSzlhektGMVE5SVBQejhRbS1oQWIwSk1mTEctQi1qQVphV1VjU1FqOFpwVXBtTFN1MVFtSHY1WWlJdVJLdkFlNnQzSW82aWVrQkt5SWo4SF83MmI4TXJLRmpSdEVUNWZHVVFUR3gwbEtoUTItZ1pVMEs4OS16N09qNDJBOEVLS25XRnVSaWZGQ0RsTWw4a0NsOTZ2OXVMTWFEZDk3R204anVTZWF1anA1ekJyTF9vUFJJcVkxZjJQQjI3SHYwZnMxakN3WGFFVnpjbVl4dGROMXlJTEJqZ0xsMGh4TVl4TFJzcEtWNg?oc=5)
+
+---
+
+### [Hands and feet deformed after 10 years of taking traditional gout medicine bought online.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
+
+---
+
+### [Cold weather, what to eat for people with gout to avoid joint pain?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
+
+2026-12-10 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
+
+---
+
+### [Monte Rosa Therapeutics (GLUE) Stock Is Soaring 15.4% Today: Gout Trial Begins Enrolling](https://news.google.com/rss/articles/CBMivwFBVV95cUxORVBoc3FuSm1ONjN0RjI0T1pPX3YwUXdTUDBUaGoyUlRDSjFvUE5XUkM2Q0YxVjRzUzF0Y0VPNzZEc3g4QThubkE5SnJBWGx2TDNvLWlkalVTd0Y0MzR2ZGVFMlJfbXI5cE5SbTZxNlNBMVU0RzlfWlhvSXByYm9uMXRnSm1RYklsZ1lJSkZybVJQMHVIc2F0dW9RWlFSam9zQm5feHgxbmVuN09SNU5URkcwLV9YblpWMnlrUkNKMA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMivwFBVV95cUxORVBoc3FuSm1ONjN0RjI0T1pPX3YwUXdTUDBUaGoyUlRDSjFvUE5XUkM2Q0YxVjRzUzF0Y0VPNzZEc3g4QThubkE5SnJBWGx2TDNvLWlkalVTd0Y0MzR2ZGVFMlJfbXI5cE5SbTZxNlNBMVU0RzlfWlhvSXByYm9uMXRnSm1RYklsZ1lJSkZybVJQMHVIc2F0dW9RWlFSam9zQm5feHgxbmVuN09SNU5URkcwLV9YblpWMnlrUkNKMA?oc=5)
+
+---
+
+### [Monte Rosa Therapeutics (GLUE) Jumps 17% as GEMINI-1 Gout Trial Enrolls First Patients](https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDliLTBpbWhoN3V1WTg0UnBNY0NMcEZzSFJOS3FMZ1haYnRxNTFDcWRDZzY5UklxY1ROSzZzTDdyTzNUWlVkR1pCdGJBSGhQRlpkckh3UU1GRDMwOE9ISkxQeVRMalY2NHIta2N5MDRTcDl2T000UkZweW5JNWVDQUl2eEpYU183eUtCbGc3dmJJSGhodF9FbXFLaVV6WU5rVjV3UFo3SExZUno2cVlXS0FSbmVmR2gtT09jNFln?oc=5)
+
+2026-12-10 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDliLTBpbWhoN3V1WTg0UnBNY0NMcEZzSFJOS3FMZ1haYnRxNTFDcWRDZzY5UklxY1ROSzZzTDdyTzNUWlVkR1pCdGJBSGhQRlpkckh3UU1GRDMwOE9ISkxQeVRMalY2NHIta2N5MDRTcDl2T000UkZweW5JNWVDQUl2eEpYU183eUtCbGc3dmJJSGhodF9FbXFLaVV6WU5rVjV3UFo3SExZUno2cVlXS0FSbmVmR2gtT09jNFln?oc=5)
+
+---
+
+### [Allopurinol Dose Escalation Safe Despite Mild Liver Enzyme Elevation in Gout: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFBsVmlnS2ZrRUNaX1A0Z3BWNnp5UEE4U1M3UWtHd3gyRkdacXplX0VXZ2h3Tk11VlhoTEtZMlA3YnFBaVcteU0xcktfWkxVY0FQNTFSUkRiMW1RbWRCSjZGZVNIYUhrSnpaYkIzU3o0TnpRRDE2QXgzN0E5alR2QmNHajdlZWNBLVBtcTA4TjJuRXBGc2dRTjdGTDFQcVUtYTA1N19Fd3hBZnFjdi1CT3ZFejhGOVNyRkw1T2hlWnV6dHFmczVrTWE3R252aW5F0gHWAUFVX3lxTE5MN1ZhYnMwVzhGei1Xb0JMSGtPaVI4VEJ2RGY3ZE5SZXJ4bHdQSmloYlgxOWd3eENwYkd5Z004SkZIdm04bjRndDlRd0Z3LUFPNkROZU1FYUp1MUNXVlpKSzI4RU50SkMxMkVoWUdVdXZ2LWdKb3RYRGZSLVJIWWpfT19MbjNzeEFPRjdvSDJ1MGpjWnpEZlZwSHFzWHNFbmI5azgtZ1dpN3RfdXJxSVJiUWMwT3NRbWNkbG1adlZNb0I0NmZnNEVEUWlkdnlkLUxxZWpqNlE?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFBsVmlnS2ZrRUNaX1A0Z3BWNnp5UEE4U1M3UWtHd3gyRkdacXplX0VXZ2h3Tk11VlhoTEtZMlA3YnFBaVcteU0xcktfWkxVY0FQNTFSUkRiMW1RbWRCSjZGZVNIYUhrSnpaYkIzU3o0TnpRRDE2QXgzN0E5alR2QmNHajdlZWNBLVBtcTA4TjJuRXBGc2dRTjdGTDFQcVUtYTA1N19Fd3hBZnFjdi1CT3ZFejhGOVNyRkw1T2hlWnV6dHFmczVrTWE3R252aW5F0gHWAUFVX3lxTE5MN1ZhYnMwVzhGei1Xb0JMSGtPaVI4VEJ2RGY3ZE5SZXJ4bHdQSmloYlgxOWd3eENwYkd5Z004SkZIdm04bjRndDlRd0Z3LUFPNkROZU1FYUp1MUNXVlpKSzI4RU50SkMxMkVoWUdVdXZ2LWdKb3RYRGZSLVJIWWpfT19MbjNzeEFPRjdvSDJ1MGpjWnpEZlZwSHFzWHNFbmI5azgtZ1dpN3RfdXJxSVJiUWMwT3NRbWNkbG1adlZNb0I0NmZnNEVEUWlkdnlkLUxxZWpqNlE?oc=5)
+
+---
+
+### [Data Support Genetic Variant Screening Before Starting Allopurinol for Gout - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
+
+---
+
+### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
+
+<span class="news-basis">Link: “gouty arthritis” → predicted indication “gout” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
+
+---
+
+### [Monte Rosa Therapeutics Announces First Patients Enrolled in GEMINI-1, a Phase 2 Study of MRT-8102 in Patients with Gout - The Manila Times](https://news.google.com/rss/articles/CBMingJBVV95cUxNVTZETXRBckp1LTBPR0lGOEt2RzJENWs4X19wWUFsR21kY09RejBSTXUyQnVyYkxQVHR1dDg3UW5TRW85djBZdG1WUWNhSFFoY2x0WVVGeFBBNTdibHc2V3Q5cUdUT2pzcmdMTHJwNGdLWVMzLVcyRkswSldnWWRYRHpVX0d0S0pUeF9rTlJpcmx3Mk55SVBsUXR2cE40M29oYjVNcmJ1NE1iSDBWN0hFZkhHRnVCNHBXWGZlYnJpbTFKYmZLWmhtNWdoX3FXZ3dXalJJM0N0MXBCaGxfdi1XVDU0RGR4VDFlbTVPV2lfNHM3NjBlWGJTRkJQcWtFejNBcVB3TWc3VXIxYWRZYVVzQk5oOHRuQmFLdkp5VXl30gGjAkFVX3lxTE1vVW5OWGVVbkZyM3BnMFpkUk5QUE92N0EwZ0xBX29na3dEamNSRlNBYnQyTkVxWWJjNGZjOXVJNm5ScV9hWFlLMDZPRDlmclFRZllmUUxXaEh1MTl5YjB4Z3ZKbFRLaVBCSnIwZW9DM1dvQmtMeTVmM255cWpjQ0dqdjh4Ry1NWk11RkFoVEItWTE3eEtQSU5hUFNrZ3FXUXZWQ2doQjF0cGxEZE96eWlVUldBX0tmMDRxZ3hRdndBcDJIMjA3NGpKcjFQbEhuNkFIUmlpa21HbjQ4OTh3T1NHaGxaMXBielQ1ZDhxODNiU0xteXp4ODZHT2szS1Q3cXlNeTdENUdtQTJiUEltUmxBY2puV3g3T18tb2UzMVNyMUFMYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMingJBVV95cUxNVTZETXRBckp1LTBPR0lGOEt2RzJENWs4X19wWUFsR21kY09RejBSTXUyQnVyYkxQVHR1dDg3UW5TRW85djBZdG1WUWNhSFFoY2x0WVVGeFBBNTdibHc2V3Q5cUdUT2pzcmdMTHJwNGdLWVMzLVcyRkswSldnWWRYRHpVX0d0S0pUeF9rTlJpcmx3Mk55SVBsUXR2cE40M29oYjVNcmJ1NE1iSDBWN0hFZkhHRnVCNHBXWGZlYnJpbTFKYmZLWmhtNWdoX3FXZ3dXalJJM0N0MXBCaGxfdi1XVDU0RGR4VDFlbTVPV2lfNHM3NjBlWGJTRkJQcWtFejNBcVB3TWc3VXIxYWRZYVVzQk5oOHRuQmFLdkp5VXl30gGjAkFVX3lxTE1vVW5OWGVVbkZyM3BnMFpkUk5QUE92N0EwZ0xBX29na3dEamNSRlNBYnQyTkVxWWJjNGZjOXVJNm5ScV9hWFlLMDZPRDlmclFRZllmUUxXaEh1MTl5YjB4Z3ZKbFRLaVBCSnIwZW9DM1dvQmtMeTVmM255cWpjQ0dqdjh4Ry1NWk11RkFoVEItWTE3eEtQSU5hUFNrZ3FXUXZWQ2doQjF0cGxEZE96eWlVUldBX0tmMDRxZ3hRdndBcDJIMjA3NGpKcjFQbEhuNkFIUmlpa21HbjQ4OTh3T1NHaGxaMXBielQ1ZDhxODNiU0xteXp4ODZHT2szS1Q3cXlNeTdENUdtQTJiUEltUmxBY2puV3g3T18tb2UzMVNyMUFMYw?oc=5)
+
+---
+
+### [Monte Rosa enrolls first patients in gout Phase 2 trial of MRT-8102](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVFIYlNSYU5nRlBVUEdNVDBqQ203Y3NTZ1F3V3NlT0YzdEZBMGRTSE82ODVoS2hNSjVzZ2UzYzVsU21TbWxPZnY5RTJXci1OOElkV2hyaEwxckhSbURSTk55U3dDWWlCOWV4c1VCZGg0cnU1YTZRZVRpNnJxNno0eV95bm1ZajlCdGFENXFVc3psUlpiMVZmTWZXQlUyR2lHTHNnODUwbm94ZHlaNGYyQWU2MHRmdXJnRmdPOTB2eFc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVFIYlNSYU5nRlBVUEdNVDBqQ203Y3NTZ1F3V3NlT0YzdEZBMGRTSE82ODVoS2hNSjVzZ2UzYzVsU21TbWxPZnY5RTJXci1OOElkV2hyaEwxckhSbURSTk55U3dDWWlCOWV4c1VCZGg0cnU1YTZRZVRpNnJxNno0eV95bm1ZajlCdGFENXFVc3psUlpiMVZmTWZXQlUyR2lHTHNnODUwbm94ZHlaNGYyQWU2MHRmdXJnRmdPOTB2eFc?oc=5)
+
+---
 
 ### [Drinks that help lower uric acid and reduce kidney pressure](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDJfcklrRHFXdTJsZzZSZEtjb3BxcF9PZG5nNU1LRUNYc2UwNHhka0txOUZKd2xFWGNJUkljWHNXd1RJVHZJclNCTmdTS3FleGI1YUJRNi1FYnkyd0liekZrYkFvWWVRS3U3QzJNZjdqOHY0Y1VCNVNWckh2aFRPZkFRM0piZ1NBeUZ4SVlERmlEQkwwaWZFTjI4dGJrNFp0NWJPYk05ekJBMmFM?oc=5)
 
@@ -45,6 +155,16 @@ This page combines the AI-predicted indications for Articaine with the latest he
 <span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDJfcklrRHFXdTJsZzZSZEtjb3BxcF9PZG5nNU1LRUNYc2UwNHhka0txOUZKd2xFWGNJUkljWHNXd1RJVHZJclNCTmdTS3FleGI1YUJRNi1FYnkyd0liekZrYkFvWWVRS3U3QzJNZjdqOHY0Y1VCNVNWckh2aFRPZkFRM0piZ1NBeUZ4SVlERmlEQkwwaWZFTjI4dGJrNFp0NWJPYk05ekJBMmFM?oc=5)
+
+---
+
+### [New consensus establishes perioperative standards for gouty arthritis surgery](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
+
+<span class="news-basis">Link: “gouty arthritis” → predicted indication “gout” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
 
 ---
 

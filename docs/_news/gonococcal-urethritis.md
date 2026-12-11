@@ -3,9 +3,9 @@ layout: default
 title: "gonorrhea (gonococcal urethritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gonorrhea (gonococcal urethritis). 6 articles, 9 related drugs."
+description: "Health news about gonorrhea (gonococcal urethritis). 9 articles, 9 related drugs."
 permalink: /news/gonococcal-urethritis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 ---
 
 # gonorrhea (gonococcal urethritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about gonorrhea (gonococcal urethritis)?">
-<strong>gonorrhea (gonococcal urethritis)</strong> currently has <strong>6 news articles</strong> and 9 related drugs.
+<strong>gonorrhea (gonococcal urethritis)</strong> currently has <strong>9 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ This page brings together the latest health news about “gonorrhea” and lists
 </ul>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [Post-Pandemic Gonorrhea Positivity Rates More Than Double, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hZRXVabGVHWHJXakV4VEs1NjlaTFAzcUNTeUJhdkJhVlY5RVExQ1Q4dWZ6Tk5NMzFjSW9Ga05YMWh3LWNRRlNKdUV1MHFGV2hIZGhPY1JPb3hyblk3bkJfM0FHUXdtQ2I2Q3ExMHNLSEI4eDNzelA2Q1IzaHIyUmdqM2l4cUROQjduTXd6YnFYMWtyTWU0ZjMyTllVYWlkTFdnUHFKREc5bnUybUhQZUZHS2dzZWY0d21tcHVn0gHDAUFVX3lxTE1tTC1LWkczTkltMjk2dUJvMzA3cDVEUi0tNW1TaEVBcUNDV1QwbFlpVHMta3BHYnBXQU1halNGNE1qUmM4WU5QUVZZOURGR1lqb2lVTUFXakhWNkdVdlZHSEdGeTJMaXZ6S2tRWnNpbm9zWE5oeGc0WkVTSkNYZmJtcVV0VEx6emswTHphSkpST1Z2VEtPVVN3WEJLYmhxNmRmSnAzMWVZV1R0YUc1aG9aaVltU1I5WTd5LUtqNmVQRkR5bw?oc=5)
+
+2026-12-11
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hZRXVabGVHWHJXakV4VEs1NjlaTFAzcUNTeUJhdkJhVlY5RVExQ1Q4dWZ6Tk5NMzFjSW9Ga05YMWh3LWNRRlNKdUV1MHFGV2hIZGhPY1JPb3hyblk3bkJfM0FHUXdtQ2I2Q3ExMHNLSEI4eDNzelA2Q1IzaHIyUmdqM2l4cUROQjduTXd6YnFYMWtyTWU0ZjMyTllVYWlkTFdnUHFKREc5bnUybUhQZUZHS2dzZWY0d21tcHVn0gHDAUFVX3lxTE1tTC1LWkczTkltMjk2dUJvMzA3cDVEUi0tNW1TaEVBcUNDV1QwbFlpVHMta3BHYnBXQU1halNGNE1qUmM4WU5QUVZZOURGR1lqb2lVTUFXakhWNkdVdlZHSEdGeTJMaXZ6S2tRWnNpbm9zWE5oeGc0WkVTSkNYZmJtcVV0VEx6emswTHphSkpST1Z2VEtPVVN3WEJLYmhxNmRmSnAzMWVZV1R0YUc1aG9aaVltU1I5WTd5LUtqNmVQRkR5bw?oc=5)
+
+---
+
+### [Uncomplicated Gonorrhea Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVR6V19zSE8zM0VyWEtHemdjaVFZM3BLcDhTT2hiQlhLcTh6cllaWHBwQVpNZUJuX3Bzb29lX3g2b2o2bFBqLVRiUUstWmlfd3ZNb190ZC16RFAtY1lGWWliQUdCRVJzblpjbjdJb240MFZ4WUY4aVNKWVVwUWlXSEhtUEZYRERCV2pwQ3VNeDNIUHUtQlJNMg?oc=5)
+
+2026-12-10
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVR6V19zSE8zM0VyWEtHemdjaVFZM3BLcDhTT2hiQlhLcTh6cllaWHBwQVpNZUJuX3Bzb29lX3g2b2o2bFBqLVRiUUstWmlfd3ZNb190ZC16RFAtY1lGWWliQUdCRVJzblpjbjdJb240MFZ4WUY4aVNKWVVwUWlXSEhtUEZYRERCV2pwQ3VNeDNIUHUtQlJNMg?oc=5)
+
+---
+
+### [New oral drug approved as gonorrhoea resistance threatens existing treatments - Daily Nation](https://news.google.com/rss/articles/CBMivgFBVV95cUxQajV5VjJqaWdmaHdqYUNLeFd1OXpyUzF4bGdCRnhJRTZkOThkMVFTb0hPV3BFSzFORk1fbmNnM1VVdXlPNkxNZHhvckN1Q2owSTBvbEFXM2NmcUZfVEJnUlY4Mk5EbkluUW5EMWR6YVd0ZDAwSHNPRk5QQllzTkQzU0JUMWpyR3FmMFpQUlpMTERwdzNNSFdHTnQxT0dFRTQwVXhnMmFDM0dqbjY2WHBqWUVweGtLRWM3LTRFSVBn?oc=5)
+
+2026-12-06
+
+Source: [Daily Nation](https://news.google.com/rss/articles/CBMivgFBVV95cUxQajV5VjJqaWdmaHdqYUNLeFd1OXpyUzF4bGdCRnhJRTZkOThkMVFTb0hPV3BFSzFORk1fbmNnM1VVdXlPNkxNZHhvckN1Q2owSTBvbEFXM2NmcUZfVEJnUlY4Mk5EbkluUW5EMWR6YVd0ZDAwSHNPRk5QQllzTkQzU0JUMWpyR3FmMFpQUlpMTERwdzNNSFdHTnQxT0dFRTQwVXhnMmFDM0dqbjY2WHBqWUVweGtLRWM3LTRFSVBn?oc=5)
+
+---
 
 ### [EMA accepts Innoviva's zoliflodacin application for gonorrhea as WHO issues conditional recommendation](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dc2ZaRjMwaENnSG5ra0FYUHNxaEw1VWczbXlTYjZEZ1U2Z01Zb0ZweXVKcThCVU1ZSU9DQUozRE8zdXI3MUQxNEZmcm95TWZLSEhSazVYbmJaS1NvdGdYQlhxRzhiZV9ZNUNnMTdCTXItR3ZZTGhQZw?oc=5)
 

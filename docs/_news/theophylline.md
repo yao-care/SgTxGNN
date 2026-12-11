@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Theophylline News
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 
 ### [She thought she was healthy – until asthma left her gasping; KTPH clinic tackles adult-onset asthma](https://www.straitstimes.com/singapore/health/she-thought-she-was-healthy-until-asthma-left-her-gasping-ktph-clinic-tackles-adult-onset-asthma)
 
-2026-12-10 <span class="news-indication-tag">asthma</span>
+2026-12-11 <span class="news-indication-tag">asthma</span>
 
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 

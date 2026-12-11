@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 11 articles, 2 related drugs."
+description: "Health news about ovarian cancer. 12 articles, 2 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [The Hereditary Breast and Ovarian Cancer Syndrome Treatment Market Is Projected to Grow at a 6.7% CAGR, - EIN Presswire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTE9oTHN2NXhmZDgwWlRTNTljMDhScXMwUW9aMEp4Z2FjYzNob0QyNXdNOTFHUEJ2TEwzaDh2MEdSQy1vRDBLN2JVNURDdjQ5Vm9KVVJEbVhHUEh2SWVpbTd5SllVTl9RdlNmZHpxb2RBU3FMRWUxVjdMS3V6U2lTWFVJYzRFYzNyOEFSLTEwX0QxekN6aXdlRDluZVBreTE4UWVOTTRmeGhISjlUWlBzdHVFQ0VUODl6MWxoU3VVbmtyeGdOMDIydG5Mczk3YXZRaVZod0lZbnFWLXZ1QW1PSFVn?oc=5)
+
+2026-12-11
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTE9oTHN2NXhmZDgwWlRTNTljMDhScXMwUW9aMEp4Z2FjYzNob0QyNXdNOTFHUEJ2TEwzaDh2MEdSQy1vRDBLN2JVNURDdjQ5Vm9KVVJEbVhHUEh2SWVpbTd5SllVTl9RdlNmZHpxb2RBU3FMRWUxVjdMS3V6U2lTWFVJYzRFYzNyOEFSLTEwX0QxekN6aXdlRDluZVBreTE4UWVOTTRmeGhISjlUWlBzdHVFQ0VUODl6MWxoU3VVbmtyeGdOMDIydG5Mczk3YXZRaVZod0lZbnFWLXZ1QW1PSFVn?oc=5)
+
+---
 
 ### [Mayor Sarno receives heartwarming visit from Ms. Laurie Gibson, 25-year Ovarian Cancer Survivor](https://news.google.com/rss/articles/CBMihwJBVV95cUxNSExqTWtBTjZtTTIwc0JxUEhteml0Z0Q2NjczUHJNRVcyQXNLWkFwN3hMam0yRENfUHgtSzM2bEZMWmRGek9NQUtQd1RSZWIteTkweG01VGlJTGM2NjVTSU9HVXhaOUNUbjhlS0pQMDN3MlAyaURWVk94Tl9hcGs2aDRRcWpUblFUaGl3clN6ZHdkQ2Rhb1NrdG9LZmhBWmZwSm5STW80cTJ5Mmg2am1HUzh6M3VCZ2s5RFNsTlBmRlBpcTlmQ29jUERjcEtSY21QR2dENWxoTC01SWpOYlVFb21WVzhSUEpwdnVINjduLVBfZVlHZ3Nqcll1SmJjY2gwSTBvZTQ4dw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ioversol. 9 predicted indications."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Ioversol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ioversol?">
-<strong>Ioversol</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
+<strong>Ioversol</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ This page combines the AI-predicted indications for Ioversol with the latest hea
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (24)
+
+### [Layers Clinics Highlights Modern Hair Transplant Techniques for Individuals Experiencing Hair Loss - ANI News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ01HUkJ4SUMtb1FSdjQwRWVIZ2hFNzZMNVlFYjdRV2lQVzQ2Z3NYLTAxOHpSOVoxbk55NjBIamxfMXd5ejV4eWNSdk9yVmN6Y1JTUTVWZFo3T0tkOExPdkozSjU2aWFVb1FVbVNaTDBUdGx3YVpSbmFqV3JDaW8yTnhvT1dFZ2kxVXpid3c3UlQtU2tlcURVMjlCSlhaMVA1X2N0NnF1bHFhV25nMnNRNmtuTkZDMGVvUEpiY0dkZlBsTjJLdWJ2c2VLb1I4WUNubjE1NFJEX0ZkbEpxUGc4cnBmek8?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [ANI News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ01HUkJ4SUMtb1FSdjQwRWVIZ2hFNzZMNVlFYjdRV2lQVzQ2Z3NYLTAxOHpSOVoxbk55NjBIamxfMXd5ejV4eWNSdk9yVmN6Y1JTUTVWZFo3T0tkOExPdkozSjU2aWFVb1FVbVNaTDBUdGx3YVpSbmFqV3JDaW8yTnhvT1dFZ2kxVXpid3c3UlQtU2tlcURVMjlCSlhaMVA1X2N0NnF1bHFhV25nMnNRNmtuTkZDMGVvUEpiY0dkZlBsTjJLdWJ2c2VLb1I4WUNubjE1NFJEX0ZkbEpxUGc4cnBmek8?oc=5)
+
+---
+
+### [Comedian Lee Yun-seok Shows Hair Loss While Serving Lee Gyeong-kyu for 30 Years](https://news.google.com/rss/articles/CBMijgFBVV95cUxQQUxRcGZTOVF5OHI3OERpYlQ3eFlMRUZ0bDZzYlpGSDRleFJMSnpoM0xOQW9tUlUwMlA4aU1SUklTeXUwVklmYkxpMmdGNmdwSkVLUGNVT0NRRDh6cU43Q25VNDVRdTAwNVJDQk9oN01RMHFzWUpTclZQTFBfWGFFNU5ndFh2bkVvUzNiV0d3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQQUxRcGZTOVF5OHI3OERpYlQ3eFlMRUZ0bDZzYlpGSDRleFJMSnpoM0xOQW9tUlUwMlA4aU1SUklTeXUwVklmYkxpMmdGNmdwSkVLUGNVT0NRRDh6cU43Q25VNDVRdTAwNVJDQk9oN01RMHFzWUpTclZQTFBfWGFFNU5ndFh2bkVvUzNiV0d3?oc=5)
+
+---
+
+### [Comedian Lee Yoon-seok, without his wig, reveals shocking hair loss condition… "My mother was crying"](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4Q0VMaHhEM2RwVmlMQU5PbG9qaGxtanNLc0NkUkp5dTVSanRRUzdOR3RHUDdTcGkzQVhuSDFuVDhRT013RUZ4bDhjSGZWQWlYaldKTm93TzNYQlhlV1RmTEZJNXNJVnhBVk1VTlVQbmNjMlBlLWZF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [머니투데이](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4Q0VMaHhEM2RwVmlMQU5PbG9qaGxtanNLc0NkUkp5dTVSanRRUzdOR3RHUDdTcGkzQVhuSDFuVDhRT013RUZ4bDhjSGZWQWlYaldKTm93TzNYQlhlV1RmTEZJNXNJVnhBVk1VTlVQbmNjMlBlLWZF?oc=5)
+
+---
+
+### [Lee Yoon-seok Reveals Hair Loss Struggle: Mother Weeps at Wigless Visit](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sdU5PVVlWVGpieVcyOHVyX2Z4SFlhVXZGTXMtdk1TOFpQa3pCcEVYdzJTSnRiSUlzaktQdG8zajJhWG1MZnRsRkVYR3dNcmY0clo5LTM3QnI?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sdU5PVVlWVGpieVcyOHVyX2Z4SFlhVXZGTXMtdk1TOFpQa3pCcEVYdzJTSnRiSUlzaktQdG8zajJhWG1MZnRsRkVYR3dNcmY0clo5LTM3QnI?oc=5)
+
+---
+
+### [Live Chat: Minoxidil for Hair Loss: Top Doctors Explain Who Needs It, What to Expect and the Side Effects - Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5)
+
+---
+
+### [Comedian Lee Yoon-suk, 54, Reveals Hair Loss Hidden Under Wigs - Seoul Economic Daily](https://news.google.com/rss/articles/CBMipAFBVV95cUxOLXZDbzlXbEtBWWxia2lDaDVoM2JEaTgySGU0aE5BMWt5dHdZaWFHb1VHUXZ3REY2T0d1Zk91UG1sVGNGdVl5Njc3RUY5QnhKelhVTzZKZGV5R3NaRDI1YXlnVFhtc1hXQ2o2cU9fOVNQZVFCQWIxbVpCUGd1QTg3TGNlVmFIWlhqMlZWZk13VWlvMmVxNmVlUGJhUzVQQURVYkc2dw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMipAFBVV95cUxOLXZDbzlXbEtBWWxia2lDaDVoM2JEaTgySGU0aE5BMWt5dHdZaWFHb1VHUXZ3REY2T0d1Zk91UG1sVGNGdVl5Njc3RUY5QnhKelhVTzZKZGV5R3NaRDI1YXlnVFhtc1hXQ2o2cU9fOVNQZVFCQWIxbVpCUGd1QTg3TGNlVmFIWlhqMlZWZk13VWlvMmVxNmVlUGJhUzVQQURVYkc2dw?oc=5)
+
+---
+
+### [GLP-1 hair loss: Causes, treatment, and how to prevent it - Black Hills Pioneer](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNanF6UXAzVFhTOG9sNTV6OUZsb2hUYlZyV2tUZjlNZHhwY3hiWVhaVmdDOXZQYTFobFVrZzV4QVhoWkdSRnppWXRobDJQc2ZQT3pMdHFnWGhwSl9yUlFNQi1EcC1jclNteGV5aEFtMTU2Ykg4N3pnUjBwU2hqUEw5blhtRktETTllMG5pZndPSThpYlRCWXVJbDRNT0NPdUxXekVmYkFXYUxOYjlVbzd0Nm9nRm5MUHFmdUhyeFB5X29weHRlbjllXzR1TllYZHJ4NDk5X2tJYk1CaXpsN2hmQkRB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNanF6UXAzVFhTOG9sNTV6OUZsb2hUYlZyV2tUZjlNZHhwY3hiWVhaVmdDOXZQYTFobFVrZzV4QVhoWkdSRnppWXRobDJQc2ZQT3pMdHFnWGhwSl9yUlFNQi1EcC1jclNteGV5aEFtMTU2Ykg4N3pnUjBwU2hqUEw5blhtRktETTllMG5pZndPSThpYlRCWXVJbDRNT0NPdUxXekVmYkFXYUxOYjlVbzd0Nm9nRm5MUHFmdUhyeFB5X29weHRlbjllXzR1TllYZHJ4NDk5X2tJYk1CaXpsN2hmQkRB?oc=5) · [themercury.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5) · [Shelby News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSEpJbHdLU3EzbEpzSWVBSHk0UDV3MnJDSVdSQ1FJcnRFdS1OVWZMXzBtNFFQWmRmQlZHODQzazJnM29ZZ2d0LVZmeFliWUxpcDNtRWJFNUhfRzI4RjY0RjNUZFMxa0JYUmVwc3ZpRkFwcVFqV01CdExPWHgzUlZFbWQ2VHREc01HMEUwOTlidEp3QVNCZ0Z3MTZHb0ljazhWZ2JIY0FTX0xpNUdDSVlxQTdOd3o5OEt2UHFiRGhMVnBtYnVWZ2g4TkRiU1VZazRNWUktVnhSVTF4ZGlQTTQxS0ZnZw?oc=5)
+
+---
+
+### [GLP-1 hair loss: Causes, treatment, and how to prevent it - Santa Fe New Mexican](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRXdUQUZ4eXZzb0k1YVdjMUVGQUxBMFlWdDh2d19OWjl3V3VZQjRSUjBMRGxWVU9KdzJqQVZ1NTZpRVhDX0FFUVFKV2tla21iTHdCdDVGYTd4MHgxcWE1TWsyajZVaC1MOGgwQ3NSSllGeDFXdWY3RWM0QlZxY29teUxDVGFmcTBsT1ktZEN3SkJ2YUk1QUJWU3g0YkdHYzBibGZucmlfQ3l6V1ZvSGl2dDQ0cEhCam8tWkxmSW9ldnhPVTFleUQxSVF3R0tJTVlqTS1UTTZsbndfNktaMmNZTkVhaHdrbGc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Santa Fe New Mexican](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRXdUQUZ4eXZzb0k1YVdjMUVGQUxBMFlWdDh2d19OWjl3V3VZQjRSUjBMRGxWVU9KdzJqQVZ1NTZpRVhDX0FFUVFKV2tla21iTHdCdDVGYTd4MHgxcWE1TWsyajZVaC1MOGgwQ3NSSllGeDFXdWY3RWM0QlZxY29teUxDVGFmcTBsT1ktZEN3SkJ2YUk1QUJWU3g0YkdHYzBibGZucmlfQ3l6V1ZvSGl2dDQ0cEhCam8tWkxmSW9ldnhPVTFleUQxSVF3R0tJTVlqTS1UTTZsbndfNktaMmNZTkVhaHdrbGc?oc=5)
+
+---
 
 ### [Dermatologist explains hair loss in men can be early sign of hormonal imbalance and nutritional deficiency | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5)
 
@@ -50,6 +130,16 @@ This page combines the AI-predicted indications for Ioversol with the latest hea
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5)
+
+---
+
+### [Alopecia Treatment Market Gains Momentum with Advanced Therapies and Growing Demand for Hair Restoration](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTV3T3dhNDVJVjJHSEktYXh5YndsS3FoSjRqMDVobnZleXdrVGRzdkNrdjR2cGVwOFFCb25XcjhPQ2xhYktfMWpubnJkSnlEOWdLNGNBcnhXZjUwSE5vVUQzWkZRSEJkbk1ZVVp0NVNDM0tPNHRnVFB6WUVYRlQ5UWprTUluMXB4cFlGYkUxdFk5dWZP?oc=5)
+
+2026-12-09 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTV3T3dhNDVJVjJHSEktYXh5YndsS3FoSjRqMDVobnZleXdrVGRzdkNrdjR2cGVwOFFCb25XcjhPQ2xhYktfMWpubnJkSnlEOWdLNGNBcnhXZjUwSE5vVUQzWkZRSEJkbk1ZVVp0NVNDM0tPNHRnVFB6WUVYRlQ5UWprTUluMXB4cFlGYkUxdFk5dWZP?oc=5)
 
 ---
 

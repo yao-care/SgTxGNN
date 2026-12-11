@@ -3,9 +3,9 @@ layout: default
 title: "cirrhosis (hepatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cirrhosis (hepatitis). 23 articles, 7 related drugs."
+description: "Health news about cirrhosis (hepatitis). 28 articles, 7 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # cirrhosis (hepatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about cirrhosis (hepatitis)?">
-<strong>cirrhosis (hepatitis)</strong> currently has <strong>23 news articles</strong> and 7 related drugs.
+<strong>cirrhosis (hepatitis)</strong> currently has <strong>28 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ This page brings together the latest health news about “cirrhosis” and lists
 </ul>
 </div>
 
-## Related News (23)
+## Related News (28)
+
+### [Hepatitis in Africa: Epidemic, Pandemic or Silent Emergency? - Modern Ghana](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcTRVN3FwbGR0UmVjYUpyNE54MUpxQk03dWNfSl9fbVdvMmVhQ3F2YVNQa1E4dVRuVXpVUGNaeU9zRkxSMWtnd04tdlppcml6d1NNVWJMMkI1YkdrcldPRmI3YUx4MjM3YVlpRk82eEczZWFsOGxlOGpUczlDMGxzcHNlUjVFRThFSk91ZVBQRmxEOWR3cmdwMdIBlwFBVV95cUxQcnlXaWJ3eHYzVE10VUtxc29MVmdsYlU1YV9hc01PMy11VFNQOVhXMFB4b0xhZDdpV01kLVhhV1FyZnd6c1dfbldqeklWb3pnbkRFSzFTWjZQTkZGcllPTHdEZS13TmlhMEFTRVVXRDdiWENwZ3hzMDRja2JkbEg3amlzU0x1TUdUNEg5Sl85Yk10ZV9CX0RF?oc=5)
+
+2026-12-11
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcTRVN3FwbGR0UmVjYUpyNE54MUpxQk03dWNfSl9fbVdvMmVhQ3F2YVNQa1E4dVRuVXpVUGNaeU9zRkxSMWtnd04tdlppcml6d1NNVWJMMkI1YkdrcldPRmI3YUx4MjM3YVlpRk82eEczZWFsOGxlOGpUczlDMGxzcHNlUjVFRThFSk91ZVBQRmxEOWR3cmdwMdIBlwFBVV95cUxQcnlXaWJ3eHYzVE10VUtxc29MVmdsYlU1YV9hc01PMy11VFNQOVhXMFB4b0xhZDdpV01kLVhhV1FyZnd6c1dfbldqeklWb3pnbkRFSzFTWjZQTkZGcllPTHdEZS13TmlhMEFTRVVXRDdiWENwZ3hzMDRja2JkbEg3amlzU0x1TUdUNEg5Sl85Yk10ZV9CX0RF?oc=5)
+
+---
+
+### [British scientist aims to develop first vaccine for hepatitis C in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdktjeVFZUjhRMjQyQmgtazJSMkhhUEdoZUVEQ0V6cVFRa3hGdGNNY3BBQXJWTzNndncxN2VJWVhjWXNtNS1DN3ZZY0M1bGtmS01Pd21KNG52LThacHdGMXVJUWFsOVRsVWplakRoT2dySjhzMWd5enRhcThCTVFsc3NBR0RZNHUwbjljWlV3UVlWbURUS2tOOE5OcWdJSXM4UERMWG1WejhZaTY4QTRWb011U2tVeUozaXkzSjFDaUs1QQ?oc=5)
+
+2026-12-10
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdktjeVFZUjhRMjQyQmgtazJSMkhhUEdoZUVEQ0V6cVFRa3hGdGNNY3BBQXJWTzNndncxN2VJWVhjWXNtNS1DN3ZZY0M1bGtmS01Pd21KNG52LThacHdGMXVJUWFsOVRsVWplakRoT2dySjhzMWd5enRhcThCTVFsc3NBR0RZNHUwbjljWlV3UVlWbURUS2tOOE5OcWdJSXM4UERMWG1WejhZaTY4QTRWb011U2tVeUozaXkzSjFDaUs1QQ?oc=5)
+
+---
+
+### [British Nobel winner launches hepatitis C vaccine research in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5)
+
+2026-12-10
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5)
+
+---
+
+### [Doctor Speak: Who should get new hepatitis E vaccine - The Tribune](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRlJNWTc2a2hvMFBUODdxX3RRc1d1RjRXcmdOWHA2RXdDcFc1UkY3cE5uM1FyRVR6VHZTbU5YV000MUlDWDZSVHdGWWNHLUtPelprNUZ5WW5aN3Q1RHd3QW1zQmg3UkI1Ymg2ZUxjbU52V2N1WnJ3RW9QTXdMUFdEZ0NmSHAxUkM0ZUxLa3prMFpiOGZndWRKYtIBnAFBVV95cUxQcTFiWEFIX2NIZ0cyZ1I0M3hBTF93dFN6czhfSWotejRoN0hGZFZFaTRlQUNSSkU1dFpyUHhxVE0xVDBmM0lzWHFacUppVTBiQ2RINEVOaHdKZ1dKWE9oOWNib3JDS2VfMlJXWkU0LU1WcC1uUTJfWjRia3BEY1BRaUlGeDgwQWVFSjFtYkdwM1Vjelo5ampwV0x6NUI?oc=5)
+
+2026-12-09
+
+Source: [The Tribune](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRlJNWTc2a2hvMFBUODdxX3RRc1d1RjRXcmdOWHA2RXdDcFc1UkY3cE5uM1FyRVR6VHZTbU5YV000MUlDWDZSVHdGWWNHLUtPelprNUZ5WW5aN3Q1RHd3QW1zQmg3UkI1Ymg2ZUxjbU52V2N1WnJ3RW9QTXdMUFdEZ0NmSHAxUkM0ZUxLa3prMFpiOGZndWRKYtIBnAFBVV95cUxQcTFiWEFIX2NIZ0cyZ1I0M3hBTF93dFN6czhfSWotejRoN0hGZFZFaTRlQUNSSkU1dFpyUHhxVE0xVDBmM0lzWHFacUppVTBiQ2RINEVOaHdKZ1dKWE9oOWNib3JDS2VfMlJXWkU0LU1WcC1uUTJfWjRia3BEY1BRaUlGeDgwQWVFSjFtYkdwM1Vjelo5ampwV0x6NUI?oc=5)
+
+---
+
+### [What’s New in Viral Hepatitis – December 2026](https://news.google.com/rss/articles/CBMif0FVX3lxTE1EV1lxREZVZ3ZoQXNsWnhpeUhOU3JaZkJ3aDdOMlYtdFBPUmZOV2tLUS03bmxDakp3R043ME5USXcxSVRhb2pTZGpjdGxlOXN1a3lSUkRmVE5lX0pSZGFJQnBQRU1sSUtkU2VZRGdlVjY1WFNxSWhnTkpOQ01lbE0?oc=5)
+
+2026-12-08
+
+Source: [HepVu](https://news.google.com/rss/articles/CBMif0FVX3lxTE1EV1lxREZVZ3ZoQXNsWnhpeUhOU3JaZkJ3aDdOMlYtdFBPUmZOV2tLUS03bmxDakp3R043ME5USXcxSVRhb2pTZGpjdGxlOXN1a3lSUkRmVE5lX0pSZGFJQnBQRU1sSUtkU2VZRGdlVjY1WFNxSWhnTkpOQ01lbE0?oc=5)
+
+---
 
 ### [NYC Hepatitis B Cases Fall 16% in 2025](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk9iWG51RmdBWFJqb0RTRUJsdGxMbzhTVGNiX0JFUk9zbzZHazlFOUxiRjVXWHczODUxNS15SkdKOU03S0hGcXVfbnl2c1ZnVENWX3VEb252LTFlbHl6LW9Nd2lONjVySlpUd21mQkhxNk5nMmJydXZDeXd0R21NWXRJYWkxSGxteEZGcUtKc0dNbXVj?oc=5)
 

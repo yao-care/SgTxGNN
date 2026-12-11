@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moclobemide. 2 predicted indications."
 permalink: /news/moclobemide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Moclobemide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Moclobemide?">
-<strong>Moclobemide</strong> currently has <strong>14 news articles</strong>, with 2 predicted indications.
+<strong>Moclobemide</strong> currently has <strong>16 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 <p><a href="{{ '/drugs/moclobemide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (16)
 
 ### [Gene-Level Study Links Schizophrenia Methylation Signals to OCD and Anxiety, Prioritising Three Genes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWdqZlpzVnI3dkFBQm9BTkZ1Ty1WWWNibE55S0Q4cmJSb1dWVDlZTUJMLUlaYkJaSGRob0lGZ2lvWU5XZkdvQ2tNRmhsdE42TmdidTRZRFNmZWp3VFdFZ0xDa0FjeVRiVHpMbzE1T0h1dFMyZVNodXFTazJudm9NUzVVTy03SHRZYk40?oc=5)
 
@@ -46,6 +46,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWdqZlp
 
 ---
 
+### [Jaundice cases reported in Budgam; CMO says cases sporadic, no need to panic - Kashmir News Observer](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUkN3LXBWV001ZHl2amRPeWxmVVFUZEM5NENnbmw1X2c2VkFQOU1PaW4ySGF5amlqbk5YSkI1d3dweVlJcXRrTGRnUmVhdGR0Y2paTlhPcnhkZEE1c0YwOEtTY2F6bGJBbUxXSFZkY253elFJWldUV2tacEhDbEp6M0pMS3RKNklldGIzU0RzcEV0Qnh5VXFjRW9wcHkzdGVsWjU1OS1zSndUc1YtTUhnbmRCSUVWcGRrMTNmTjR3Mzg1ZG91NjViNW9ZMjJwQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">panic</span>
+
+<span class="news-basis">Link: “panic” → original (approved) indication</span>
+
+Source: [Kashmir News Observer](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUkN3LXBWV001ZHl2amRPeWxmVVFUZEM5NENnbmw1X2c2VkFQOU1PaW4ySGF5amlqbk5YSkI1d3dweVlJcXRrTGRnUmVhdGR0Y2paTlhPcnhkZEE1c0YwOEtTY2F6bGJBbUxXSFZkY253elFJWldUV2tacEhDbEp6M0pMS3RKNklldGIzU0RzcEV0Qnh5VXFjRW9wcHkzdGVsWjU1OS1zSndUc1YtTUhnbmRCSUVWcGRrMTNmTjR3Mzg1ZG91NjViNW9ZMjJwQQ?oc=5)
+
+---
+
 ### [How old is your brain? For anxious young people, it’s slightly older than their age would suggest](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTlJaVVEOVpid2VYOWd2STJjdkRYREVGNXRPV3dkR1FvSDRfb1lVNWlneDhyWERtTlVRbDdHdVh6R3JRTkZ2NzhxWTdqWHVkY09tUk5jdVV5dWwxejFCUEN0ZHJYLVhOdVI5NkFrU3VtTEU2T0F4LWF0Smx4TWdPaFIxTlVaS0dkempKZGNFWXRLaG9laHo5VnhFb3lxZ0FyNGJRLU95NkU5em1aQXhpRm9neGZSelNzRjYwaWwxLU0?oc=5)
 
 2026-12-07 <span class="news-indication-tag">anxious</span>
@@ -53,6 +63,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWdqZlp
 <span class="news-basis">Link: “anxious” → original (approved) indication</span>
 
 Source: [EducationHQ](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTlJaVVEOVpid2VYOWd2STJjdkRYREVGNXRPV3dkR1FvSDRfb1lVNWlneDhyWERtTlVRbDdHdVh6R3JRTkZ2NzhxWTdqWHVkY09tUk5jdVV5dWwxejFCUEN0ZHJYLVhOdVI5NkFrU3VtTEU2T0F4LWF0Smx4TWdPaFIxTlVaS0dkempKZGNFWXRLaG9laHo5VnhFb3lxZ0FyNGJRLU95NkU5em1aQXhpRm9neGZSelNzRjYwaWwxLU0?oc=5) · [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWWRCY0ZQQjRUdlFkVTlrdWpneU1TYW9idXRXMmxtUHpTdFd1SGIzOEk0bDhGbUdNRWZHTlNkLXBzS3JvdTJQUjh5YWZTRXBFR0FCTWZoR3YxemFRTU9mM2dMQ2l6ZGRaMTVOQmQ3OW1GX2FIaFQyRTIyVTBZVWx1OGk4NVF4dw?oc=5)
+
+---
+
+### [Thinning hair? Don’t panic — here’s how to treat it at home - NBC News](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkpwTjJ0a0ZNX045di1XNnN2dnhBcE5ZcGxDd19UaVBnQ0poMW9lajQ3czFETXluV0tXMVI4MGhWV2VOM1FRb0pQdUNnd1laUmFLSjRhaFJGY2cwamJjQkRoaGE4SGdGQWdXcl9qVUg2czBseEVRZnJQZ2I4Z1NyTEJMVU0?oc=5)
+
+2026-12-07 <span class="news-indication-tag">panic</span>
+
+<span class="news-basis">Link: “panic” → original (approved) indication</span>
+
+Source: [NBC News](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkpwTjJ0a0ZNX045di1XNnN2dnhBcE5ZcGxDd19UaVBnQ0poMW9lajQ3czFETXluV0tXMVI4MGhWV2VOM1FRb0pQdUNnd1laUmFLSjRhaFJGY2cwamJjQkRoaGE4SGdGQWdXcl9qVUg2czBseEVRZnJQZ2I4Z1NyTEJMVU0?oc=5)
 
 ---
 

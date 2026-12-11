@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>34 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (34)
+
+### [Caffeine's effect on gum health and periodontitis](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRldMMUowaGJrMFJKOC12Z0hEb0ktc3RMOHhhcndxb1JpOFg2dFFDRHVLb2o4UmZhSjNnR2xySllmNzRwQThZX2Zac2xhaW9kMGYwNFl6bXVHNHpMa1k3cDBFN0hxdTVCVFVsbTJJWmJCUVdseEE2cG55MGFMaHh6UnR4X3lKYVlEcTl3?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Caffeine</span>
+
+<span class="news-basis">Link: “caffeine” → the news mentions this drug</span>
+
+Source: [Arzuw.news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRldMMUowaGJrMFJKOC12Z0hEb0ktc3RMOHhhcndxb1JpOFg2dFFDRHVLb2o4UmZhSjNnR2xySllmNzRwQThZX2Zac2xhaW9kMGYwNFl6bXVHNHpMa1k3cDBFN0hxdTVCVFVsbTJJWmJCUVdseEE2cG55MGFMaHh6UnR4X3lKYVlEcTl3?oc=5)
+
+---
+
+### [Recent Headache Disorders Market Analysis by The Business Researc - The National Law Review](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWIxS3U0RUpJM3kwOGZzZUc2bERuN1pLTTZFY1RnMVQwMG5XZmVRS3VONEZLWVRmNDRPZTFKQlVIYnBuTW5Rc3NtVXh5MnhhX3ZCRi1VTDluenkyNHVFX3E0VnFUa0hOZ2FMVFQwdE8yUW83bDdLZVdMMFdIOTBGMnVuSzdxUFFWY1JKS0FvZ2JuZ3p0clBCVm95MURlQUtjcEFLa2ZJUUp3c3M?oc=5)
+
+2026-12-09 <span class="news-indication-tag">headache</span>
+
+<span class="news-basis">Link: “headache” → original (approved) indication</span>
+
+Source: [The National Law Review](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWIxS3U0RUpJM3kwOGZzZUc2bERuN1pLTTZFY1RnMVQwMG5XZmVRS3VONEZLWVRmNDRPZTFKQlVIYnBuTW5Rc3NtVXh5MnhhX3ZCRi1VTDluenkyNHVFX3E0VnFUa0hOZ2FMVFQwdE8yUW83bDdLZVdMMFdIOTBGMnVuSzdxUFFWY1JKS0FvZ2JuZ3p0clBCVm95MURlQUtjcEFLa2ZJUUp3c3M?oc=5)
+
+---
+
+### [Migraine: Contributing Factors; Healing Factors - Trial Site News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Trial Site News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
+
+---
+
+### [Study: Migraine and Smoking Triple Stroke Risk in Young Women - Daily Beirut](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGpzczNBM1NOOGpMZmU3Yko1VmtZU1ZiUWJnYVJydXdUZ3l4c1FJSzZjWTZEaHRFdHJuaDAtTzdaVzBMWl96QW5MdmZLa2h2NG8wemtOcFZncFlGY0RPNTJDcmpKQ0I0akpTZms0RENHSUdRazI1QjBDSzFXVGdSS3VQTWYzd1AxZXZzSDFjbW5CbEwwS2RZT0Q1Yw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Daily Beirut](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGpzczNBM1NOOGpMZmU3Yko1VmtZU1ZiUWJnYVJydXdUZ3l4c1FJSzZjWTZEaHRFdHJuaDAtTzdaVzBMWl96QW5MdmZLa2h2NG8wemtOcFZncFlGY0RPNTJDcmpKQ0I0akpTZms0RENHSUdRazI1QjBDSzFXVGdSS3VQTWYzd1AxZXZzSDFjbW5CbEwwS2RZT0Q1Yw?oc=5)
+
+---
+
+### [Migraine, Smoking Both Associated With Premature Stroke - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVBwU3FKbkFIZkhSX19XcGlCeWtpVzVQanZ2SjNFc3J2LS1EdU8tbXVsX29OYmZiZXhjUjJYT2ozMEtFYmZITGZXd2dlMHViZ2owTk0wa0lqQ1JCcU1ZZzF2RTg0MEpLZVBmWU1fMjlCMGwwSzkwSHFWMGh3UHA1cGp1OEExa3pEd1R5TWlpU3FXRU1KN2NYT0ItLWZOTlJocUpN?oc=5)
+
+2026-12-09 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVBwU3FKbkFIZkhSX19XcGlCeWtpVzVQanZ2SjNFc3J2LS1EdU8tbXVsX29OYmZiZXhjUjJYT2ozMEtFYmZITGZXd2dlMHViZ2owTk0wa0lqQ1JCcU1ZZzF2RTg0MEpLZVBmWU1fMjlCMGwwSzkwSHFWMGh3UHA1cGp1OEExa3pEd1R5TWlpU3FXRU1KN2NYT0ItLWZOTlJocUpN?oc=5)
+
+---
 
 ### [Migraine, smoking both associated with premature stroke - Medical Xpress](https://news.google.com/rss/articles/CBMib0FVX3lxTE95Sk16R2V4aDZQZUlpMFZTdS1mVlRMaTN5ck1EdTZ2eTJOT3FtOF9UUDMxUnhzVkg4OXc0aHFIWVdIeUFVZUtlUGdKTE5lYUhPcC1Hd0dzZ3FIb1V0WjhmZmNzOUJscXBqWGtRSFpYYw?oc=5)
 
@@ -159,6 +209,16 @@ Source: [Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR
 <span class="news-basis">Link: “migraine” → original (approved) indication</span>
 
 Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
+
+---
+
+### [American Headache Society Launches “Just Ask” Campaign to Empower Clinicians to Start the Conversation About Migraine - Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
+
+2026-12-04 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
 
 ---
 

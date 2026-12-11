@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiovascular disease (heart disease) News"
+title: "heart failure (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 28 articles, 1 related drugs."
+description: "Health news about heart failure (heart disease). 41 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
-# cardiovascular disease (heart disease) News
+# heart failure (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
+<strong>heart failure (heart disease)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiovascular disease” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “heart failure” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,95 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (28)
+## Related News (41)
+
+### [Closing the research gaps in pediatric heart failure: from the 2025 ISHLT guideline to an actionable research roadmap](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rZFJzU0tjOVlEa2w2UVNFM2xyLXktNjBPb09xaUNCSnFaMVN6TF84SGs2TVlmeHN4SUJHdG9mSzZQR1o5MGRpR2JiQVlhb0lTbTVaTktBMHBtbDd1MGFF?oc=5)
+
+2026-12-11
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rZFJzU0tjOVlEa2w2UVNFM2xyLXktNjBPb09xaUNCSnFaMVN6TF84SGs2TVlmeHN4SUJHdG9mSzZQR1o5MGRpR2JiQVlhb0lTbTVaTktBMHBtbDd1MGFF?oc=5)
+
+---
+
+### [Exercise as medicine: Cardiac rehab as a core treatment for heart disease - VCU Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWJMWjh3V0FuOGhoa3F1MkdZZkdEdWdpQjFfVFFINXdnWWdoUzBhSTVWalNqVjQ2Y1RMeG9OVDQ2cFl4UElRQThkOWM1U3NDM0NqNFpnNzViQ3NleDc4Q3hQTzNsaEhBakFLeTN6c3VlR195SVpIZHRSX2RnTlE4OXd5b3BtWXF6M3BKazUyeFRqLW1HZUNfU1Myck5kTTFIN1BfZHpmOA?oc=5)
+
+2026-12-11
+
+Source: [VCU Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWJMWjh3V0FuOGhoa3F1MkdZZkdEdWdpQjFfVFFINXdnWWdoUzBhSTVWalNqVjQ2Y1RMeG9OVDQ2cFl4UElRQThkOWM1U3NDM0NqNFpnNzViQ3NleDc4Q3hQTzNsaEhBakFLeTN6c3VlR195SVpIZHRSX2RnTlE4OXd5b3BtWXF6M3BKazUyeFRqLW1HZUNfU1Myck5kTTFIN1BfZHpmOA?oc=5)
+
+---
+
+### [Oura’s Smart Ring Gets a Role in a Federal Heart Failure AI Push - Medical Product Outsourcing](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWN5VVV5N29YVXdlR2tpa1VzNjhZa29XN2hTYV9KbTc5cFprbngyb09hc1EtajYxUG1yWVdNMmlsVlJSR2toRVBENTJfMU43ajdzaGpFN19JRUR6RnFkdkNXM3ZSMnB6M3JmV1ZYYmIwRndqTlIwdko1ZWwwY25yLW9oOGljLVNVc1VCbzV4WmJWVVB0Z1ptYUNNMHV3eE1kZ3ZRMw?oc=5)
+
+2026-12-11
+
+Source: [Medical Product Outsourcing](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWN5VVV5N29YVXdlR2tpa1VzNjhZa29XN2hTYV9KbTc5cFprbngyb09hc1EtajYxUG1yWVdNMmlsVlJSR2toRVBENTJfMU43ajdzaGpFN19JRUR6RnFkdkNXM3ZSMnB6M3JmV1ZYYmIwRndqTlIwdko1ZWwwY25yLW9oOGljLVNVc1VCbzV4WmJWVVB0Z1ptYUNNMHV3eE1kZ3ZRMw?oc=5)
+
+---
+
+### [Wilt Chamberlain Cause of Death: Congestive Heart Failure at 63 - The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5)
+
+2026-12-11
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5)
+
+---
+
+### [What to know about new guidelines to prevent heart disease](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWpiQjhjYnJKSkxIenpTRTVDdUVBaGFHU3JlRXQtZW8wUFhwaTQ4RjQ0ZFhaVnVLUUEzeWtidE04T3RvV015NVo1NU5lZlMtd2NCbDFaM1FFRGpoNml0bTVuRnppWGZuRDd4cGJaZDl4NEFWY25xTEI4eVFMTEVOZ1VjNm1jWUdYS0NOZVVmcw?oc=5)
+
+2026-12-11
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWpiQjhjYnJKSkxIenpTRTVDdUVBaGFHU3JlRXQtZW8wUFhwaTQ4RjQ0ZFhaVnVLUUEzeWtidE04T3RvV015NVo1NU5lZlMtd2NCbDFaM1FFRGpoNml0bTVuRnppWGZuRDd4cGJaZDl4NEFWY25xTEI4eVFMTEVOZ1VjNm1jWUdYS0NOZVVmcw?oc=5) · [CBS News](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWctODdrSnBya0JpYkMyV1psRTJjUnRWSkVsTEhMcWFTTThEZ2FVU1JjMHg3U2RKOHk3QWxrMWtWdG40a1VCSTRGVGxKS1ZlbHFKLWRuWXVDdWMwNXBWLTVMWjkxZXY3TUNaZVFOazhPYmpRRUpjY0xVT0dBdkRWT2tEdjRVU0hyMjFLZ3JoQUhaNFk?oc=5)
+
+---
+
+### [Gene Hackman Cause of Death: Heart Disease at 95 — The Alzheimer’s Factor](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWnlvNDlqd0xXSUd3S2ZDY1lwVHJRc1ZWbVV3U3FNeTdxenRKd1ZySlhGb0ZEMVp6RUYtUmFBQ0htQzZndjFNY0lIMzRkMi1oeXdBZDMycWhETkI5ZkdUaGlBNTN4MC1GTk4xN08yQ1BGam1GUklNOHpBMXNDdzVxdm9jSGVjV25TVGpvQzhsREpmcXdJbXVoYjExZw?oc=5)
+
+2026-12-11
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWnlvNDlqd0xXSUd3S2ZDY1lwVHJRc1ZWbVV3U3FNeTdxenRKd1ZySlhGb0ZEMVp6RUYtUmFBQ0htQzZndjFNY0lIMzRkMi1oeXdBZDMycWhETkI5ZkdUaGlBNTN4MC1GTk4xN08yQ1BGam1GUklNOHpBMXNDdzVxdm9jSGVjV25TVGpvQzhsREpmcXdJbXVoYjExZw?oc=5)
+
+---
+
+### [Karen Carpenter Cause of Death: The Heart Failure Linked to Anorexia](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdTFBR3lFbVk4clM5aFFnNXl6TjFDLS1NbHhrM09xM0poUWlIbFFDZHZnU2NxVVo0Qm5DT2poSVN5YXdJS2JtXzZPQXljWlhWelQwMDJXVE11U3FuWG1RU0JRYkNHc0RCZXRZS2xjR21aOVUxcHNmcnhhcXpnLVVVT0R1N0puY204emRSbllMU2IzLU1yNTZoVg?oc=5)
+
+2026-12-11
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdTFBR3lFbVk4clM5aFFnNXl6TjFDLS1NbHhrM09xM0poUWlIbFFDZHZnU2NxVVo0Qm5DT2poSVN5YXdJS2JtXzZPQXljWlhWelQwMDJXVE11U3FuWG1RU0JRYkNHc0RCZXRZS2xjR21aOVUxcHNmcnhhcXpnLVVVT0R1N0puY204emRSbllMU2IzLU1yNTZoVg?oc=5)
+
+---
+
+### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
+
+2026-12-11
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
+
+---
+
+### [Congestive Heart Failure Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimgFBVV95cUxNa20zajhUSDZJdGVwS3FOb1cxWUoteTRwR0pKTWh5OTFwR0xyU0hoMGxhdlhFd3ozT1U4d011UXRqelBXQXJrS0hZTjY2WUt5d3laWWZVc1pvczlnTWQ2Z1IxNXhPQUhCYkd6N1ZHMjJCcXozRThENWJ6NmNLMWFFRlJKNmFVUVM5a3hrc3VfcldrcGU2Yy1TZkx3?oc=5)
+
+2026-12-11
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNa20zajhUSDZJdGVwS3FOb1cxWUoteTRwR0pKTWh5OTFwR0xyU0hoMGxhdlhFd3ozT1U4d011UXRqelBXQXJrS0hZTjY2WUt5d3laWWZVc1pvczlnTWQ2Z1IxNXhPQUhCYkd6N1ZHMjJCcXozRThENWJ6NmNLMWFFRlJKNmFVUVM5a3hrc3VfcldrcGU2Yy1TZkx3?oc=5)
+
+---
+
+### [The Connection Between Biological Aging, Inflammation & Heart Disease Risk - Yahoo Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMVI0WElHNEV6TTBFMzdpOGVCLWNZUi1iSHNZUFFZNlRSUkh3NFctNGF6YlY1dlpPVWtaaEZ4SnlPSEVIQTFEUGpPWnVWUHhWbGpkN3FSazZOX2pJaGhrX1Zzd2FTbzBCX0N1YnZmQnlQZ0dxOFNXX0N3M0dWbEVodjZKQi0wQWlTV0JHZm1zWnRKTWhldVhIQjJERGNmeDRNWTlET1RZRGJpMEhzcHZLejN6VjNUN2dQSEpfNnpJa2E?oc=5)
+
+2026-12-11
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMVI0WElHNEV6TTBFMzdpOGVCLWNZUi1iSHNZUFFZNlRSUkh3NFctNGF6YlY1dlpPVWtaaEZ4SnlPSEVIQTFEUGpPWnVWUHhWbGpkN3FSazZOX2pJaGhrX1Zzd2FTbzBCX0N1YnZmQnlQZ0dxOFNXX0N3M0dWbEVodjZKQi0wQWlTV0JHZm1zWnRKTWhldVhIQjJERGNmeDRNWTlET1RZRGJpMEhzcHZLejN6VjNUN2dQSEpfNnpJa2E?oc=5)
+
+---
+
+### [Infertility, endometriosis may signal heart disease and stroke risk - experts - The Eastleigh Voice](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWRQN0NJTWFtaGdmUHZYbEE4WUlFQWFUNXJZaUNON1JpNU83OTdXczRBeXd1cER3SjAwUi1rQmsxWkNUTGpzTFQyX3BhajdSdkExUEdTVm8wNDlnYUFpTnNhTXpyU1VfdUNMTUE0YThnZDBiaHRfZWR2d3U3WjVWNjI3Nm9TRFZuaXQyY214bUZ4aXVfWVYwUVg5bEVqcnlaaDJqalBCMXhta1Q2eXFnYV83ODFRLU8y?oc=5)
+
+2026-12-11
+
+Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWRQN0NJTWFtaGdmUHZYbEE4WUlFQWFUNXJZaUNON1JpNU83OTdXczRBeXd1cER3SjAwUi1rQmsxWkNUTGpzTFQyX3BhajdSdkExUEdTVm8wNDlnYUFpTnNhTXpyU1VfdUNMTUE0YThnZDBiaHRfZWR2d3U3WjVWNjI3Nm9TRFZuaXQyY214bUZ4aXVfWVYwUVg5bEVqcnlaaDJqalBCMXhta1Q2eXFnYV83ODFRLU8y?oc=5)
+
+---
 
 ### [Dietary Exposure To Common Food Contaminants Linked To Hypertension, Diabetes, And Cardiovascular Disease - Eurasia Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOUtaSEFYLVQ5Z3RoQUhsYlQxaDFjTkVWN1hBczJzVk85TUp6UWdjV3ZieHc1RzhIVE5KS3hHUzd4Q3V1dXpnTXV0WDllM3hDZS03ODM3dDZoVkY2a1ZmVzl3V0NkNkRmQkpXazc3MlBTLTdwWDFRcDdFaHJQNk01RjJ6X3dhQWY5YVZDR29iWTRobGNWTzNaWVdDTUpBb0h0dlNBVk9STlZ5eHQ3dVRsWXl1b2FzbWhXWHA0Nm5jaHZFVVpQd3FfTXBtM09LZmhfZXJsTzU2anV0TFk?oc=5)
 
@@ -72,6 +160,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNc
 
 ---
 
+### [Bleeding Gums and Heart Disease: New Research Strengthens a Connection, but Questions Remain - Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
+
+2026-12-06
+
+Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
+
+---
+
 ### [Review Finds Uneven Evidence for Copper-Driven Cell Death in Cardiovascular Disease](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVdTN0xGOTB1N1dITjhzSTIta2V2SzU2NW9tSFNMSUo3NUcxa3RrSGg5T2xhdk5nTlFORUhHXzNKNUpHWjBzQVZLak9hbDNRalJUNEhWZFM4U05HRnV5NEQyTVBJX0FuZlpsSXE4WWx1c3ZiRmFtRTk5blg3MWRpamszZDZsSF9ndEltWEZVRGFTWHBXaktQQlI1QzJhRWptaGh1RVRab1hjWGFP?oc=5)
 
 2026-12-06
@@ -93,6 +189,14 @@ Source: [mcgoo.com.au](https://news.google.com/rss/articles/CBMizgFBVV95cUxObnV6
 2026-12-05
 
 Source: [Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
+
+---
+
+### [Can kidney disease trigger cardiac arrest? Doctors explain after Madan Mitra's death - Mathrubhumi English](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWFIWlNaeHZUX2dRLVhaMjFXX0JUbnpDSXRxZFFiZDUzRjNhblpHanZUaWU2T2NZMXNLYXJ3TlJmZmVhNkxDRDBpN0U1UjExdWFIYnBzNFBmZWRVMXowNG8yWDVxZ2ROSDZ5MFFXV1JXYmJKX3B6QTRkdUNTZktCWDBGLV9NOGt6MEZnNUVVTEg4OXFvMnBOQ3Zqb3JOVjQ2bmlUNkYxXzBNVDJE0gGyAUFVX3lxTE9CVTdXSlJ5Z3dmbzNxZTdZUDdzUndTNzQ0MWdDdHFqVmNhZnY0X1RvQzJFZmd3aTBGa3BmcGJhOURidGRUZWZSVkxBa1EtSzJzNlFrcEJsZk9KVEVQeGpyUDhaaWp4blg4VXd4SlVwWEdNRjdKb05LRU4zeXVTeElVdVUwcmNxS3NQVkxSZDROemlkamVFV3FELWRzUTY4MnZYQTNfWmgtZmdvS1pUMjI5Wmc?oc=5)
+
+2026-12-04
+
+Source: [Mathrubhumi English](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWFIWlNaeHZUX2dRLVhaMjFXX0JUbnpDSXRxZFFiZDUzRjNhblpHanZUaWU2T2NZMXNLYXJ3TlJmZmVhNkxDRDBpN0U1UjExdWFIYnBzNFBmZWRVMXowNG8yWDVxZ2ROSDZ5MFFXV1JXYmJKX3B6QTRkdUNTZktCWDBGLV9NOGt6MEZnNUVVTEg4OXFvMnBOQ3Zqb3JOVjQ2bmlUNkYxXzBNVDJE0gGyAUFVX3lxTE9CVTdXSlJ5Z3dmbzNxZTdZUDdzUndTNzQ0MWdDdHFqVmNhZnY0X1RvQzJFZmd3aTBGa3BmcGJhOURidGRUZWZSVkxBa1EtSzJzNlFrcEJsZk9KVEVQeGpyUDhaaWp4blg4VXd4SlVwWEdNRjdKb05LRU4zeXVTeElVdVUwcmNxS3NQVkxSZDROemlkamVFV3FELWRzUTY4MnZYQTNfWmgtZmdvS1pUMjI5Wmc?oc=5)
 
 ---
 

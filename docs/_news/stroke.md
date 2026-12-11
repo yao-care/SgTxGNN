@@ -3,9 +3,9 @@ layout: default
 title: "cerebrovascular (stroke) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cerebrovascular (stroke). 34 articles, 1 related drugs."
+description: "Health news about cerebrovascular (stroke). 46 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # cerebrovascular (stroke) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about cerebrovascular (stroke)?">
-<strong>cerebrovascular (stroke)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
+<strong>cerebrovascular (stroke)</strong> currently has <strong>46 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,95 @@ This page brings together the latest health news about “cerebrovascular” and
 </ul>
 </div>
 
-## Related News (34)
+## Related News (46)
+
+### [Infertility, endometriosis may signal heart disease and stroke risk - experts - The Eastleigh Voice](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWRQN0NJTWFtaGdmUHZYbEE4WUlFQWFUNXJZaUNON1JpNU83OTdXczRBeXd1cER3SjAwUi1rQmsxWkNUTGpzTFQyX3BhajdSdkExUEdTVm8wNDlnYUFpTnNhTXpyU1VfdUNMTUE0YThnZDBiaHRfZWR2d3U3WjVWNjI3Nm9TRFZuaXQyY214bUZ4aXVfWVYwUVg5bEVqcnlaaDJqalBCMXhta1Q2eXFnYV83ODFRLU8y?oc=5)
+
+2026-12-11
+
+Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWRQN0NJTWFtaGdmUHZYbEE4WUlFQWFUNXJZaUNON1JpNU83OTdXczRBeXd1cER3SjAwUi1rQmsxWkNUTGpzTFQyX3BhajdSdkExUEdTVm8wNDlnYUFpTnNhTXpyU1VfdUNMTUE0YThnZDBiaHRfZWR2d3U3WjVWNjI3Nm9TRFZuaXQyY214bUZ4aXVfWVYwUVg5bEVqcnlaaDJqalBCMXhta1Q2eXFnYV83ODFRLU8y?oc=5)
+
+---
+
+### [Eamonn Holmes death - doctor's stroke symptom warning to over-35s - Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
+
+2026-12-10
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
+
+---
+
+### [Stroke awareness and prevention - Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
+
+2026-12-10
+
+Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
+
+---
+
+### [Pediatric Stroke: What Makes Early Diagnosis so Difficult?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUhmNUpwMDRkYmxuRTRiS1lCSjdtdFNCZWRYUndGU2o5dG5hakYtRm91U3AzZWt1R1FYcXN5UU5YRzd1YWh4MkptdkYxbXZhbkc5QWRWX0IwRkFWZFQyS1JIaXc1NDFCUGswVXljM1BKcTNOVUFmOGdHMWhaMndaRGxubWl4akpuTFp3MWNydm5wR2NlYm5senFVSXVMMy1tX0JIb29aVEZKUQ?oc=5)
+
+2026-12-10
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUhmNUpwMDRkYmxuRTRiS1lCSjdtdFNCZWRYUndGU2o5dG5hakYtRm91U3AzZWt1R1FYcXN5UU5YRzd1YWh4MkptdkYxbXZhbkc5QWRWX0IwRkFWZFQyS1JIaXc1NDFCUGswVXljM1BKcTNOVUFmOGdHMWhaMndaRGxubWl4akpuTFp3MWNydm5wR2NlYm5senFVSXVMMy1tX0JIb29aVEZKUQ?oc=5)
+
+---
+
+### [Stroke explained: warning signs, risk factors and prevention (WHO) - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
+
+2026-12-10
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
+
+---
+
+### [‘I’m going to be alright’: Murphy speaks publicly for first time since suffering stroke](https://news.google.com/rss/articles/CBMivAFBVV95cUxOek8wcEhvS0l4bUpvTVVGcEd1WUsyMFdUZFhDMmRIdUQza1hjdnpIUS1fRkxreEJidlZzTVlPU0JBUFhiWFk0VkNBbHV4U3cwNWxrdll6SlJyTGgzam5HXzE1aFZQTEh3VFAtLUg1MTIySVZ0bWk3LXFwWndlZ3BXSFZTOFJqX0lMNVNWT2o5RElUX05YZnBUa1BuSzJkTndoLXMwRGFVdUtfTmpxX0NROFlMU3Q2bkoybHllTQ?oc=5)
+
+2026-12-09
+
+Source: [WTNH.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOek8wcEhvS0l4bUpvTVVGcEd1WUsyMFdUZFhDMmRIdUQza1hjdnpIUS1fRkxreEJidlZzTVlPU0JBUFhiWFk0VkNBbHV4U3cwNWxrdll6SlJyTGgzam5HXzE1aFZQTEh3VFAtLUg1MTIySVZ0bWk3LXFwWndlZ3BXSFZTOFJqX0lMNVNWT2o5RElUX05YZnBUa1BuSzJkTndoLXMwRGFVdUtfTmpxX0NROFlMU3Q2bkoybHllTQ?oc=5)
+
+---
+
+### [Study: Migraine and Smoking Triple Stroke Risk in Young Women - Daily Beirut](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGpzczNBM1NOOGpMZmU3Yko1VmtZU1ZiUWJnYVJydXdUZ3l4c1FJSzZjWTZEaHRFdHJuaDAtTzdaVzBMWl96QW5MdmZLa2h2NG8wemtOcFZncFlGY0RPNTJDcmpKQ0I0akpTZms0RENHSUdRazI1QjBDSzFXVGdSS3VQTWYzd1AxZXZzSDFjbW5CbEwwS2RZT0Q1Yw?oc=5)
+
+2026-12-09
+
+Source: [Daily Beirut](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGpzczNBM1NOOGpMZmU3Yko1VmtZU1ZiUWJnYVJydXdUZ3l4c1FJSzZjWTZEaHRFdHJuaDAtTzdaVzBMWl96QW5MdmZLa2h2NG8wemtOcFZncFlGY0RPNTJDcmpKQ0I0akpTZms0RENHSUdRazI1QjBDSzFXVGdSS3VQTWYzd1AxZXZzSDFjbW5CbEwwS2RZT0Q1Yw?oc=5)
+
+---
+
+### [Migraine, Smoking Both Associated With Premature Stroke - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVBwU3FKbkFIZkhSX19XcGlCeWtpVzVQanZ2SjNFc3J2LS1EdU8tbXVsX29OYmZiZXhjUjJYT2ozMEtFYmZITGZXd2dlMHViZ2owTk0wa0lqQ1JCcU1ZZzF2RTg0MEpLZVBmWU1fMjlCMGwwSzkwSHFWMGh3UHA1cGp1OEExa3pEd1R5TWlpU3FXRU1KN2NYT0ItLWZOTlJocUpN?oc=5)
+
+2026-12-09
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVBwU3FKbkFIZkhSX19XcGlCeWtpVzVQanZ2SjNFc3J2LS1EdU8tbXVsX29OYmZiZXhjUjJYT2ozMEtFYmZITGZXd2dlMHViZ2owTk0wa0lqQ1JCcU1ZZzF2RTg0MEpLZVBmWU1fMjlCMGwwSzkwSHFWMGh3UHA1cGp1OEExa3pEd1R5TWlpU3FXRU1KN2NYT0ItLWZOTlJocUpN?oc=5)
+
+---
+
+### [Sen. Chris Murphy says he is leaving rehabilitation facility amid hemorrhagic stroke recovery - Fox News](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQk5XaDFmMV95aURuVHFjQmx1al9oRm9XRloyYnlxYXMzVFlnX1prUjhUYnVJdGVmM3RCYWNoa3pIeEZZSHJBYUxaRFNpSllFZG5SUDB2dHNsLWVOLXY1WGt1dV96ZTBPazhJNEpSTEN3cHZldC1iNU9hRkF6U2pNOEw5MFo5c2dUVW1NM0R5WXlPQdIBlwFBVV95cUxPVDhjWXhTSUNBVTJMU2dtX3lJNE55dnVHZTdETGJ0WVQyVkIwUWdXcGhJVUpaVzhrOFpZUDRjY3ZtZHFJNmV3ZU9OSTBRY0JQMVdmamlYV0lVMHpiak9YejZiWkVxOVpIN2pUaWJiRkFFeHFOVnRHRVN0LXQ1VVQ4MlVfQzZ0V0J2TmlXd0R6aU5ZX0FLUnFN?oc=5)
+
+2026-12-08
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQk5XaDFmMV95aURuVHFjQmx1al9oRm9XRloyYnlxYXMzVFlnX1prUjhUYnVJdGVmM3RCYWNoa3pIeEZZSHJBYUxaRFNpSllFZG5SUDB2dHNsLWVOLXY1WGt1dV96ZTBPazhJNEpSTEN3cHZldC1iNU9hRkF6U2pNOEw5MFo5c2dUVW1NM0R5WXlPQdIBlwFBVV95cUxPVDhjWXhTSUNBVTJMU2dtX3lJNE55dnVHZTdETGJ0WVQyVkIwUWdXcGhJVUpaVzhrOFpZUDRjY3ZtZHFJNmV3ZU9OSTBRY0JQMVdmamlYV0lVMHpiak9YejZiWkVxOVpIN2pUaWJiRkFFeHFOVnRHRVN0LXQ1VVQ4MlVfQzZ0V0J2TmlXd0R6aU5ZX0FLUnFN?oc=5)
+
+---
+
+### [Sen. Chris Murphy shares first video update since stroke, will leave rehab this week](https://news.google.com/rss/articles/CBMimgJBVV95cUxOWl9McGwyczhlYWxxWTNDalc2d285ZjladjhTTW5acG1qT1ExcXJ6TFdsMXdnSlBURFhwcmpuTW5FUlNGaDJaSVBrTFdDcDVJalI5UVlyZWhaQ2EzRE1ZTWFfNS1rOWlObnFTUzRYM0pnYUVHdlJ0YWNOSGVnci16anVFVE9QQUxTRHljSTBWT2tScnBzY0d6NklJZ2JuS0trSG1tdkJZU2hZenBlcGZ2aFptb3otY0pRa0pQUHhrYlhPR3BaeFRMWENrbk1nWS1YSm5HbU1EZkN1VG9lMWhFTTRieVBEQmpYazhHRlZDanNaS1lJRGZJckx5SHZJUGtfQlN4azVvQUlHRmpLZHBBeEoyMFpXR2paN1E?oc=5)
+
+2026-12-08
+
+Source: [WLOS](https://news.google.com/rss/articles/CBMimgJBVV95cUxOWl9McGwyczhlYWxxWTNDalc2d285ZjladjhTTW5acG1qT1ExcXJ6TFdsMXdnSlBURFhwcmpuTW5FUlNGaDJaSVBrTFdDcDVJalI5UVlyZWhaQ2EzRE1ZTWFfNS1rOWlObnFTUzRYM0pnYUVHdlJ0YWNOSGVnci16anVFVE9QQUxTRHljSTBWT2tScnBzY0d6NklJZ2JuS0trSG1tdkJZU2hZenBlcGZ2aFptb3otY0pRa0pQUHhrYlhPR3BaeFRMWENrbk1nWS1YSm5HbU1EZkN1VG9lMWhFTTRieVBEQmpYazhHRlZDanNaS1lJRGZJckx5SHZJUGtfQlN4azVvQUlHRmpLZHBBeEoyMFpXR2paN1E?oc=5) · [WXLV](https://news.google.com/rss/articles/CBMisAJBVV95cUxOTFg3TUVwQUJvM0w4aHRzMm90Vm5SWEU0dHdGbFBQVGp1VkxreU1uRTY4Y0ZaWmtiN0pjeUlUcnJPX1BmZlUyV0hRajlINWhYSXZNOTZCNWZtYVlfWXk0MWpJbWRPYTlOZVEzVzg3X283MXV3VEtJQTlXRzM5c3VMelJoVWFQQTN4dWFXU0lqMlY4Q0prTHVWTXlNM3BZZkxrdUpKXzV3Si1jV1pLY1Q1Rms2V29wajg4YnNYM2RyY0t2UzJWWGxZczVKaEVoZkR3WFVFUjB0YUpyVTdZQ2xYYlpLR1VRRlA0OGFUS2NLa2d6c0QtLUIwZHZ5MDRsRkdVSDdIWm05dk4wUGIzaExDWjduMi16TGJuTWd3T1VnUGpzcHZ1bDdobWlJemVQa1ho?oc=5)
+
+---
+
+### [Murphy announces he will be released from rehab following stroke - News12 | Connecticut](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOajE0bm43RlFyTmJVc01OSTZlWnNXWWstbkd0VVRBcmFJVUxEUzF3clJkUEU1OHpYX0czMTVSZGxod3ZBQm1Sb2VkV0g5NUpraUZLbHRNaEZnZjNfV09VTXN0allXamdXUFVObWZBNlpSSXNLZ25YRzFNaHh2d01jTEtpQmNSQTlBdWI4bkh0N1lueE5HRndnV0Y0WmVUc2w0bW5GYkUzbVNmbTI0NmlQNmJqWlJLNGNFcnRvcjNqVjNISlpRT050Wg?oc=5)
+
+2026-12-08
+
+Source: [News12 | Connecticut](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOajE0bm43RlFyTmJVc01OSTZlWnNXWWstbkd0VVRBcmFJVUxEUzF3clJkUEU1OHpYX0czMTVSZGxod3ZBQm1Sb2VkV0g5NUpraUZLbHRNaEZnZjNfV09VTXN0allXamdXUFVObWZBNlpSSXNLZ25YRzFNaHh2d01jTEtpQmNSQTlBdWI4bkh0N1lueE5HRndnV0Y0WmVUc2w0bW5GYkUzbVNmbTI0NmlQNmJqWlJLNGNFcnRvcjNqVjNISlpRT050Wg?oc=5)
+
+---
 
 ### [Migraine, smoking both associated with premature stroke - Medical Xpress](https://news.google.com/rss/articles/CBMib0FVX3lxTE95Sk16R2V4aDZQZUlpMFZTdS1mVlRMaTN5ck1EdTZ2eTJOT3FtOF9UUDMxUnhzVkg4OXc0aHFIWVdIeUFVZUtlUGdKTE5lYUhPcC1Hd0dzZ3FIb1V0WjhmZmNzOUJscXBqWGtRSFpYYw?oc=5)
 
@@ -93,6 +181,14 @@ Source: [Newsweek](https://news.google.com/rss/articles/CBMifkFVX3lxTE1oZVhUVWJI
 2026-12-07
 
 Source: [The Hill](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRTY1OUNQTmtSLWNudmpjbDZSLWRUdzc3R00xZ3d1dlVQMElnUjlMdXVNX0tHbl9NV0JXbGlnVEJObXh1bUxGVTctYTMxM0JJcGNzSjNIREFDelhucjdwcWdqYWFCNFhmSzBNdEVsLVU2Zld0UnVSVld0V2FvQ3BCRdIBhgFBVV95cUxNbkowbFo3U1JKSV82TzlLSEJEandmMUt3NENEVVppenFkbm9OTUVrZS13NkpXSHZwQjd3UUMyTklYN2lXWlFra2JiRkNkNFNLdlVVajVab3diSWg3NUVhYUprNnUwZkJfcjBlT0NxYzdfbERHQkhTRkc5d2p1TzFEa2Iwbm1oUQ?oc=5)
+
+---
+
+### [Non-invasive brain stimulation therapy attempting to ‘break the stroke recovery plateau’ lands US$125,000 SVINnovation prize - NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
+
+2026-12-07
+
+Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
 
 ---
 
