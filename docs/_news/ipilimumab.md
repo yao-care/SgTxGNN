@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ipilimumab. 1 predicted indications."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # Ipilimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Ipilimumab?">
-<strong>Ipilimumab</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
+<strong>Ipilimumab</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [First-Line Ipilimumab Plus Nivolumab in Metastatic RCC: Findings From the Phase III PDIGREE Trial - The ASCO Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVDgxUlR2dUpEcG5ETnZxRnNKeURDV0ZuN1RwOVFrUkM4bHdCdG50UnNuN0szaW1PTGViM0djdzBURFh4VmRNLURfa3BVa054V0loa0E2d3BmdVBRQWdBMlpOY1Z0Z2k3eW52VnFTODU1ZGc2TThYaDdhNjJ4aFFrTC03eXp5QXdOSDY4MmhRXzcySDEtb1dsVWRYc0pXNks5cDhIUWw4dGVnUlhOMXpnYnF1UjN0QW9DVTdNZFF2RDJkOEhHY2l3am1DVlhPYlVBRkdCNW51T3NMZHIt?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Ipilimumab</span> <span class="news-drug-tag">Nivolumab</span> <span class="news-indication-tag">metastatic</span>
+
+<span class="news-basis">Link: “ipilimumab” → the news mentions this drug</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVDgxUlR2dUpEcG5ETnZxRnNKeURDV0ZuN1RwOVFrUkM4bHdCdG50UnNuN0szaW1PTGViM0djdzBURFh4VmRNLURfa3BVa054V0loa0E2d3BmdVBRQWdBMlpOY1Z0Z2k3eW52VnFTODU1ZGc2TThYaDdhNjJ4aFFrTC03eXp5QXdOSDY4MmhRXzcySDEtb1dsVWRYc0pXNks5cDhIUWw4dGVnUlhOMXpnYnF1UjN0QW9DVTdNZFF2RDJkOEhHY2l3am1DVlhPYlVBRkdCNW51T3NMZHIt?oc=5)
+
+---
 
 ### [OncLive Weekly News Quiz (12/4/2026): Did You Miss Crucial CNS Lymphoma, Endometrial, Uveal Melanoma, and Lung Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
 

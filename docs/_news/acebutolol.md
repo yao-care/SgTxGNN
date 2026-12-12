@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acebutolol. 1 predicted indications."
 permalink: /news/acebutolol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Acebutolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Acebutolol?">
-<strong>Acebutolol</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
+<strong>Acebutolol</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Acebutolol with the latest h
 <p><a href="{{ '/drugs/acebutolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Study: Food colouring linked to high blood pressure, heart disease - TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
+
+---
 
 ### [Hypertension in pregnancy linked to greater risk of CVD later in life, study finds - The Pharmaceutical Journal](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQakFfOUxId2pHaHpSUEp2MkdxN2lnM0lhZXRTeEtRdWpGbXhlQ1NFVzNBazE4bE83a2lmMmxtMDM4ZGpPRnZ4WFJ6OEFOVGtsVThRd1kxMEFPY3J0Y3RJZGstdkp0aXZOOU85V19DZmhSSzhHNXZJTkJHU2x0UEZiRUxNbWxGNjJVNWZLXzdWMFJ2d2hRb2hUdWhrdHk1YW1PWVAwb3A5eDZZOWdBd3hPeU9lOTJNWWIzMTJZNHBLMm8ydjhmd0E3Xw?oc=5)
 

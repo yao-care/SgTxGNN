@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # Clopidogrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Clopidogrel?">
-<strong>Clopidogrel</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
+<strong>Clopidogrel</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [After PCI, Rivaroxaban Plus Clopidogrel Met Bleeding Noninferiority vs Aspirin Plus Clopidogrel](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0lhOEIxSXp5MURFamtnSDFVYnNkbllwdk1lZ0xucWVfMXVQSkJ0QVRTLVZYaHJDczNZV0tzZ0tHbGRNVVlHam83WGlsY3JzM2pTQ3RiRUpHR3dldm9YTjduZnVPUVpuQ0lfRzRYT3ZOdFNWb19id1Y2Z2c5ajRWWFZvV3hwajViVW1sYVlsaXp2TDhTUGw1Si1FVVVRSkdZR1VTdl9BMkZ3S3lEM1Y3aXdqQ2hhOGFJeEFz?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Clopidogrel</span> <span class="news-drug-tag">Rivaroxaban</span>
+
+<span class="news-basis">Link: “clopidogrel” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0lhOEIxSXp5MURFamtnSDFVYnNkbllwdk1lZ0xucWVfMXVQSkJ0QVRTLVZYaHJDczNZV0tzZ0tHbGRNVVlHam83WGlsY3JzM2pTQ3RiRUpHR3dldm9YTjduZnVPUVpuQ0lfRzRYT3ZOdFNWb19id1Y2Z2c5ajRWWFZvV3hwajViVW1sYVlsaXp2TDhTUGw1Si1FVVVRSkdZR1VTdl9BMkZ3S3lEM1Y3aXdqQ2hhOGFJeEFz?oc=5)
+
+---
 
 ### [Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo - PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dolutegravir. 3 predicted indications."
 permalink: /news/dolutegravir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Dolutegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Dolutegravir?">
-<strong>Dolutegravir</strong> currently has <strong>17 news articles</strong>, with 3 predicted indications.
+<strong>Dolutegravir</strong> currently has <strong>19 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Dolutegravir with the latest
 <p><a href="{{ '/drugs/dolutegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [Doctor says number of HIV-related deaths in Davao City may be higher than reported](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2s0VzhqVFhVMVBxMDg2M2E4dVJWdkpzLXowYnFHRnVNbjdjcW8yNDlkLTRuX2hxWUJUOUdUSlU1TnZQaUtxYmRNZ3lBNk1oWXZNaTNjWHhFZ2h6Q3VKbkZ0U2V2aTAwa0Y0cm03VmxtOEpRQXJFNXFIZGpSTXpJM2JjaGw3OEFTYlJTQUxXc0VuUGpHdF90ZlNsaVhjc3JqSWFMWU9iZlpsR2tUVTdHdkZCUTdFbjk5QWxfclh5aWVKbVk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [MindaNews](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2s0VzhqVFhVMVBxMDg2M2E4dVJWdkpzLXowYnFHRnVNbjdjcW8yNDlkLTRuX2hxWUJUOUdUSlU1TnZQaUtxYmRNZ3lBNk1oWXZNaTNjWHhFZ2h6Q3VKbkZ0U2V2aTAwa0Y0cm03VmxtOEpRQXJFNXFIZGpSTXpJM2JjaGw3OEFTYlJTQUxXc0VuUGpHdF90ZlNsaVhjc3JqSWFMWU9iZlpsR2tUVTdHdkZCUTdFbjk5QWxfclh5aWVKbVk?oc=5)
+
+---
 
 ### [9 in 10 people living with HIV or hepatitis B report legal problems, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
 
@@ -44,6 +54,16 @@ This page combines the AI-predicted indications for Dolutegravir with the latest
 <span class="news-basis">Link: “hiv” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
+
+---
+
+### [Craig Mack Cause of Death: Bad Boy Rapper Died of HIV/AIDS at 47, Death Certificate Revealed - The Union Star](https://news.google.com/rss/articles/CBMivAFBVV95cUxPNGJDVXJmMGxPZE1WcGJmMDBVZ1BicWhCLWg5aGFYbmstcUt6VEUzbExjbXZodE1oM2diVFZWOUtva1JQVWhIYnBHQ3k4cTF2QnJxaTBxYTAwZzhUM1NiNXM5RFNIWWZ6THQ4Vm8xUVEzbFQ5MVhPbFpYOGFZQ25XaV8yWEk2MU5aSlVrNW1aTXBqSlEyaHh0MGwzbDBpaWFCc3RaMDl2WGJTQXJJRjdEZnZFN3dpcDJid1Nweg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMivAFBVV95cUxPNGJDVXJmMGxPZE1WcGJmMDBVZ1BicWhCLWg5aGFYbmstcUt6VEUzbExjbXZodE1oM2diVFZWOUtva1JQVWhIYnBHQ3k4cTF2QnJxaTBxYTAwZzhUM1NiNXM5RFNIWWZ6THQ4Vm8xUVEzbFQ5MVhPbFpYOGFZQ25XaV8yWEk2MU5aSlVrNW1aTXBqSlEyaHh0MGwzbDBpaWFCc3RaMDl2WGJTQXJJRjdEZnZFN3dpcDJid1Nweg?oc=5)
 
 ---
 

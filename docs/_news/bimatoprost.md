@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Bimatoprost News
@@ -181,6 +181,16 @@ Source: [StreetInsider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFd
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [TipRanks](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXF5RzlBOG5wWENXX1NsUFdibE5sT2ZVQjU2NEY3TVI5WGdhWFcweXNkWjV3QXVQVXB4ZnViQWVoLUtQME5OU1pqUVQxRG9uUzFiU1Z5WS1lQ0NiMi1QOThNbEVaZWpMZzBtcHNCTld1MjhOUkZXUlB4Z3pTV2hZTVB2SWJNZEh4czJXZmEweThlc0I1SlpuYlFfUllyUzkyZ252cWREbkstaVh3cU95ZVFNWkY4MXlNSjdFcEJaUFpFeS05dDZ5ODlLeWloMVR0MEE1aE5nTkJwVnFnYWhDT0Vn?oc=5)
+
+---
+
+### [Study: Food colouring linked to high blood pressure, heart disease - TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMi9wFBVV95cU
 <span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
 
 Source: [Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
----
-
-### [Ten-Year Retrospective Study Finds Sustained Glaucoma Pressure Control After Hydrus Microstent](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHdTd2g4Rnd2M1ZUeDk2WFlUNmhrdThxNlhMQm53Y3o2bm41b3JqZGxJU2pYUjZ1Zzl4X0h1T29uS0ZzLWszTGZBLTNVMGlQWnZGSmtyNW5Fc09LeW5zNmlxd1dIamF3VDU2VHNRWE5NQmlIVmpJWlI2cFpETU9ON2FXV0QtdnJQWUJHNjlUcHo1X09pU1FJSXNsSnZ5eDZSQ3I4TlNMWXZxd3dFcnJyX24yMFJhSlVJZkVF?oc=5)
-
-2026-12-02 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHdTd2g4Rnd2M1ZUeDk2WFlUNmhrdThxNlhMQm53Y3o2bm41b3JqZGxJU2pYUjZ1Zzl4X0h1T29uS0ZzLWszTGZBLTNVMGlQWnZGSmtyNW5Fc09LeW5zNmlxd1dIamF3VDU2VHNRWE5NQmlIVmpJWlI2cFpETU9ON2FXV0QtdnJQWUJHNjlUcHo1X09pU1FJSXNsSnZ5eDZSQ3I4TlNMWXZxd3dFcnJyX24yMFJhSlVJZkVF?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "congestive heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about congestive heart failure. 3 articles, 1 related drugs."
+description: "Health news about congestive heart failure. 4 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # congestive heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about congestive heart failure?">
-<strong>congestive heart failure</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>congestive heart failure</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “congestive heart failu
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Wilt Chamberlain Cause of Death: Congestive Heart Failure at 63 - The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5)
 
@@ -45,6 +45,14 @@ Source: [The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS
 2026-12-11
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNa20zajhUSDZJdGVwS3FOb1cxWUoteTRwR0pKTWh5OTFwR0xyU0hoMGxhdlhFd3ozT1U4d011UXRqelBXQXJrS0hZTjY2WUt5d3laWWZVc1pvczlnTWQ2Z1IxNXhPQUhCYkd6N1ZHMjJCcXozRThENWJ6NmNLMWFFRlJKNmFVUVM5a3hrc3VfcldrcGU2Yy1TZkx3?oc=5)
+
+---
+
+### [The Whale 2022 ‧ Drama⧸Melodrama ‧ 1h 57m 📜 Storyline Confined to his modest apartment and living with severe congestive heart failure, reclusive En [Dfgh B5DcCb] - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdUdVanRFVW5TNXoyWmhJY09NSnpwLVNjM2J2UnhEZjlxNVNIRnhZaHlxTHUzc1VoSnNaUGZjLVJDVjFCU0FRdlhXaHlQR3FMRkpMS0M4NERvVnhSQUtrLU1hWDlhSzh3RE0xTXFJY3ktUW5tVE9Hclc2SzdYcDBhTExTQXdNVUszOWl1eER0ZXNuYVdMU0QtOVR2NWxsSVRaVEIxeWliS3NWMUUzWjFyb29tdUd3bEd6MDVLMDBMSlZQNnJXSnR0TndFeVVMajZPeGd5aldTTThwcnl5QkhDbjlCX3h5OEQwSmh2RWx6RXpidnZZdm9jVzNYRWI5eGpSY1lTdzFIcGZaNUV3Qm1IVWNncE1UcUFnZ1dPZWJHLTNuYjg0OU9pdTJWeWxxNU5ZWWpoTXN6SVF2TUE?oc=5)
+
+2026-12-09
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdUdVanRFVW5TNXoyWmhJY09NSnpwLVNjM2J2UnhEZjlxNVNIRnhZaHlxTHUzc1VoSnNaUGZjLVJDVjFCU0FRdlhXaHlQR3FMRkpMS0M4NERvVnhSQUtrLU1hWDlhSzh3RE0xTXFJY3ktUW5tVE9Hclc2SzdYcDBhTExTQXdNVUszOWl1eER0ZXNuYVdMU0QtOVR2NWxsSVRaVEIxeWliS3NWMUUzWjFyb29tdUd3bEd6MDVLMDBMSlZQNnJXSnR0TndFeVVMajZPeGd5aldTTThwcnl5QkhDbjlCX3h5OEQwSmh2RWx6RXpidnZZdm9jVzNYRWI5eGpSY1lTdzFIcGZaNUV3Qm1IVWNncE1UcUFnZ1dPZWJHLTNuYjg0OU9pdTJWeWxxNU5ZWWpoTXN6SVF2TUE?oc=5)
 
 ---
 

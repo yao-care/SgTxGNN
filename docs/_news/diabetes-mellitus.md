@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 17 articles, 7 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 18 articles, 7 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>17 news articles</strong> and 7 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>18 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Ten Genetic Clusters Span Type 2 Diabetes and Coronary Artery Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkJRNVBiU0IxRXNxYWswU01XME9VWmxmbXNYZVI0SE53aHU4bnpDcWl5WDhYalE4dG40THVsX3Z4ZlFrcGFiaXo0Wi1Nd2dQbldERTlNVm5HeDZ2Mm51TTBFZGNOOHpCc3V3UHN5UkVDSXlGRTUxVmdJYVg4NkdJaHc4RXdRc1E1eG5WRkY2WnNMdXdjLXRRODd3?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkJRNVBiU0IxRXNxYWswU01XME9VWmxmbXNYZVI0SE53aHU4bnpDcWl5WDhYalE4dG40THVsX3Z4ZlFrcGFiaXo0Wi1Nd2dQbldERTlNVm5HeDZ2Mm51TTBFZGNOOHpCc3V3UHN5UkVDSXlGRTUxVmdJYVg4NkdJaHc4RXdRc1E1eG5WRkY2WnNMdXdjLXRRODd3?oc=5)
+
+---
 
 ### [Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug - Endpoints News](https://news.google.com/rss/articles/CBMingFBVV95cUxPbF8yUkhJZC1GOTM0UlFkZndZanlET0pHRHRkRk8wUFREbmNWMGcyeF9nMkNaMktFZVlHSG5kOFNhUEM4RG9zcjYyOGN6REVISmJIZ3p5aTNmQzQ4WUlIQ2dFZjA5R0thU0VEaDRQXy1RZWZqRXJ4aWFSNmhtM2twVTg5Ml9vQlBVY3BLM1pjMEJlWnhNV1NLSVFzS3Rkdw?oc=5)
 

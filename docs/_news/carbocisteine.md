@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbocisteine. 1 predicted indications."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Carbocisteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Carbocisteine?">
-<strong>Carbocisteine</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
+<strong>Carbocisteine</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (31)
+
+### [A specialist advises consulting before a respiratory infection gets worse](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMkdFZF81VE1ZSjFqUFVOcDIwRmtneE1NSzVBOWVsbkJnZ3cxaS0tSHJFWUxuQmVsdmY5VXBmTTNSYk9vWDFENEtuR09rVXd6YzN0cWQ2ZWI1ZWFsX284cXRyYm1EUGNPbUxzVjVKMDRGWi1vaEkzLUp0cTQ5YlR5b2Fnd0NWWmhmZjRDdi03RWpSdGNoZ2VkM0FNMlFKV1R3cUxBOXlWc043ekRRdmfSAbMBQVVfeXFMTi0zMmJoLWk2YW5EcUYzcEhRVk5oUmtDdW1lYkZGcm50Y2RDd2x4TllTZmVYV2RNSEd5b202S3ZoRGp1VC1WODlxVHFnQk9XRDI0bk5XeHMyTmd2NHc5QjdCblE0Z1pZQ1pWeG0xR3ZFeG9LWXEydTQ0cndLZmI5VXVqVC1TaUxwSFoxTjFiZVNRV1J1NFU5QzM1VVV6bmRhNGEzTGstQXA3eFltd285U0dxbHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMkdFZF81VE1ZSjFqUFVOcDIwRmtneE1NSzVBOWVsbkJnZ3cxaS0tSHJFWUxuQmVsdmY5VXBmTTNSYk9vWDFENEtuR09rVXd6YzN0cWQ2ZWI1ZWFsX284cXRyYm1EUGNPbUxzVjVKMDRGWi1vaEkzLUp0cTQ5YlR5b2Fnd0NWWmhmZjRDdi03RWpSdGNoZ2VkM0FNMlFKV1R3cUxBOXlWc043ekRRdmfSAbMBQVVfeXFMTi0zMmJoLWk2YW5EcUYzcEhRVk5oUmtDdW1lYkZGcm50Y2RDd2x4TllTZmVYV2RNSEd5b202S3ZoRGp1VC1WODlxVHFnQk9XRDI0bk5XeHMyTmd2NHc5QjdCblE0Z1pZQ1pWeG0xR3ZFeG9LWXEydTQ0cndLZmI5VXVqVC1TaUxwSFoxTjFiZVNRV1J1NFU5QzM1VVV6bmRhNGEzTGstQXA3eFltd285U0dxbHc?oc=5)
+
+---
+
+### [Flu and respiratory illnesses: What to know this holiday season - Cville Right Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWRFYjdpM0FCRUVlUUlWNmNzLWlmRG1yanZVSURKRERDUDhTY3YwT1phUkFxc1JaemEzU1lOUTBkeER5SGFJZ3RJNmxPN2oyWUhnUlFRRnlyQXhjTlBuSmJUY21LQzlFNlppcERzX2VVLXpjczRvR2RXOEZKQzNmWUV4aXd4cVVhcXNGbVVfbVRIOGphWXNqam5VWHVxRTBqaVZwUg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Cville Right Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWRFYjdpM0FCRUVlUUlWNmNzLWlmRG1yanZVSURKRERDUDhTY3YwT1phUkFxc1JaemEzU1lOUTBkeER5SGFJZ3RJNmxPN2oyWUhnUlFRRnlyQXhjTlBuSmJUY21LQzlFNlppcERzX2VVLXpjczRvR2RXOEZKQzNmWUV4aXd4cVVhcXNGbVVfbVRIOGphWXNqam5VWHVxRTBqaVZwUg?oc=5)
+
+---
+
+### [Flu: Respiratory Infections on the Rise. Perijove, the New COVID Variant, Is Spreading in Italy - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUF9CQUJNcm9NS25Pc0NNMlNNNi1tVy14d25ZMDJXTENOMmpNcFBZTnBjSFduZzQycjh2aXZSSFo5ZjJ3cDZVSlAzVTF5cDhsbURuY3FURnQxTUNOeGFHbFE5T0hWVzhXOXQ4XzdLRTdsR0hRN05JVFdaY1pyTDB6WEd0NmQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUF9CQUJNcm9NS25Pc0NNMlNNNi1tVy14d25ZMDJXTENOMmpNcFBZTnBjSFduZzQycjh2aXZSSFo5ZjJ3cDZVSlAzVTF5cDhsbURuY3FURnQxTUNOeGFHbFE5T0hWVzhXOXQ4XzdLRTdsR0hRN05JVFdaY1pyTDB6WEd0NmQ?oc=5)
+
+---
 
 ### [Doctors warn: Man suffers joint deformity from self-medication for gout.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5)
 
@@ -142,6 +172,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlR
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Olympics](https://news.google.com/rss/articles/CBMifEFVX3lxTE03bzZQRzBtUGg1bmM5VldOajZZYllfSkRtNWFfbFJhMlFuWVZLWWNkejktTEU0Tm1iTlBoN29UbUlDdDhRYmY2ZVNOWDQ0QS1JRkhMZDZTaElXOTFYbHZ2a1hXcmpOY1lpNG5Nei1JcnB5ZnlCWXlWMkFJNjM?oc=5)
+
+---
+
+### [Elevated cardiac troponin in acute respiratory distress syndrome: Myocardial dysfunction marker or integrated signal of critical illness severity? - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xSmVhTFZiZmdGeEcwY2FDa1BjUjBFUmJaOHlGZF80S21EVHhxLUV2SjQ2bEVuS3R6M0R3Z0ExX1p6c1h2Y0JHb1hDQ1BKNS00eTF1aVhXSFRoVjE1Z1p4QVhjWUxFVm9DUlE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cardiac</span> <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xSmVhTFZiZmdGeEcwY2FDa1BjUjBFUmJaOHlGZF80S21EVHhxLUV2SjQ2bEVuS3R6M0R3Z0ExX1p6c1h2Y0JHb1hDQ1BKNS00eTF1aVhXSFRoVjE1Z1p4QVhjWUxFVm9DUlE?oc=5)
 
 ---
 

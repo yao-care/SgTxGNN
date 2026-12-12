@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Michigan fires football coach Kyle Whittingham after one season](https://news.google.com/rss/articles/CBMingFBVV95cUxNMUlrNFoxdWJ0WWctV2gxWnE1VWhwb3RGNWlLU3JOa0FxUEZac0h4bmlCTGR6UEZTOHFtY2VKWlpfdFRuZExXeXJSWnRYVmdadVViQUJ0WjdrenBFVzlUdHVHdW9xOFFTYXA2RGxGaExLNVUtdFk4ZG9HQnJ3Y296WDE0T2NfRVNnREcyMGgzUjFKbG5sVDNDWXhhQmJHZw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [WTVG](https://news.google.com/rss/articles/CBMingFBVV95cUxNMUlrNFoxdWJ0WWctV2gxWnE1VWhwb3RGNWlLU3JOa0FxUEZac0h4bmlCTGR6UEZTOHFtY2VKWlpfdFRuZExXeXJSWnRYVmdadVViQUJ0WjdrenBFVzlUdHVHdW9xOFFTYXA2RGxGaExLNVUtdFk4ZG9HQnJ3Y296WDE0T2NfRVNnREcyMGgzUjFKbG5sVDNDWXhhQmJHZw?oc=5)
+
+---
 
 ### [Trump Fires Back at James Carville - Political Wire](https://news.google.com/rss/articles/CBMifEFVX3lxTFBuWjc3VkhyQjBtR2MxYjV5WFlGV19yQmsxREhCUXkzNHdsUE9LUnNKQ3JKY0RCMS0zRERJRzZlRUs3OFJjN2duYVBRdXZ5bnJhQ01Ha2FDRlg1VWhJVEdCbTl1b0ZBdjlyRlNHQzQxbzNBUVpIejFvRThlSnE?oc=5)
 

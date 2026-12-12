@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dupilumab. 9 predicted indications."
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Dupilumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Dupilumab?">
-<strong>Dupilumab</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Dupilumab</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dupilumab with the latest he
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [CIndU Treatment Selection: Omalizumab, Dupilumab, and BTK Inhibitor Options - Dermatology Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU5Ob215ampVWmNobjBpd0hjRnk2MWtwRlU4cGV6UjhtUFowOE5sRU5UU3lQdmtoU0NpZHBLN1FkM0RzQ1lhR2ZtQkxxLXY5LThFcmFDUXNfRURiS1pXZ09vX1hSMXRiVkhkRmI4dE5NWS1hQWdlLTlqZ19sWkNKSElrOGVLWS1sai1pMG10TW1ZZXh5NkRnTTlkbzhQeEtXZEF2dVNGLXZ1ZG1IRXFN?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Dupilumab</span> <span class="news-drug-tag">Omalizumab</span>
+
+<span class="news-basis">Link: “dupilumab” → the news mentions this drug</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU5Ob215ampVWmNobjBpd0hjRnk2MWtwRlU4cGV6UjhtUFowOE5sRU5UU3lQdmtoU0NpZHBLN1FkM0RzQ1lhR2ZtQkxxLXY5LThFcmFDUXNfRURiS1pXZ09vX1hSMXRiVkhkRmI4dE5NWS1hQWdlLTlqZ19sWkNKSElrOGVLWS1sai1pMG10TW1ZZXh5NkRnTTlkbzhQeEtXZEF2dVNGLXZ1ZG1IRXFN?oc=5)
+
+---
 
 ### [Dupilumab Effective and Safe for Pediatric Atopic Dermatitis: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQlA1d0M1S0c4YkdzQ2F4WUpEUnBiVjV6bWdNVEpMWWdGaFhBQnc3UUs3cERDSW9ZODFRNmNZTkkyU1RRVU8xUDUzZEUzXzVHT0c1cUZRN0k1b2x4QUZIR3daUk5HcnNMeUpSN3BUU2RjYmxVc2ZvOUs2U0VSVGpNTGlUZEZGTnl4QkpFU1hlWjgyTDRsMW51WTJJOUFPcHRmTERUck5uOWFCbnNRN2NndHFwbVM3TkZmZjBhLWQ4YTM2aUZhWUstWmVfOUvSAcwBQVVfeXFMUEJQNXdDNUtHOGJHc0NheFlKRFJwYlY1em1nTVRKTFlnRmhYQUJ3N1FLN3BEQ0lvWTgxUTZjWU5JMlNUUVVPMVA1M2RFM181R09HNXFGUTdJNW9seEFGSEd3WlJOR3JzTHlKUjdwVFNkY2JsVXNmbzlLNlNFUlRqTUxpVGRGRk55eEJKRVNYZVo4Mkw0bDFudVkySTlBT3B0ZkxEVHJObjlhQm5zUTdjZ3RxcG1TN05GZmYwYS1kOGEzNmlGYVlLLVplXzlL?oc=5)
 

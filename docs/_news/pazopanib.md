@@ -180,6 +180,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtm
 
 ---
 
+### [Imdatifan showed durable tumor responses in pretreated kidney cancer—but its kidney cancer trials have been terminated - Medical Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5sSUUybUFha3JEYlRLVWJzZTF1dXhoUWdZSGtWM1JKNlVOckhDdXpocURlRDFwTHRkNDJRVkZDdE81Y0F5czkyOHVVem1aT3o3cTNHUVNVOHYtMkZ3b19nbzRMaDNYZ2haeG80czg5QnRiSm1mZWNFUWI2cFptZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5sSUUybUFha3JEYlRLVWJzZTF1dXhoUWdZSGtWM1JKNlVOckhDdXpocURlRDFwTHRkNDJRVkZDdE81Y0F5czkyOHVVem1aT3o3cTNHUVNVOHYtMkZ3b19nbzRMaDNYZ2haeG80czg5QnRiSm1mZWNFUWI2cFptZw?oc=5)
+
+---
+
 ### [Metastasis timing linked to survival in two urothelial cancer treatment groups](https://news.google.com/rss/articles/CBMipgFBVV95cUxPYm50ZzR0TVJhUmRFWW4yR0h4d2NERjRrSkZEQWdIR01sTXQ4anhUYVd4dzI2cjBIRGZaQm9EN25kVzZYNkN2bHNRTmd6QmV4OFJwN2VlWm1lSEg2MEtYQUVCY2t3T0NsSlNfSzF4d29YTUh4Y2NZU1RLUVVqeER1d1VNSTJ5clY0T05TanYyclNsblU1VVYwTVQyUjBEN2RUdzFSNjlB?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">urothelial cancer</span>
@@ -527,16 +537,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE91Yl9raXh
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUxlWTdWbEtVSEdkVUgybTlPWE9JLXdjcUhUcGprcndzZWV0X3lyemFYTFRQN05VNE14Y1VnZFY5aDI1UzZoOTBZWGRpc2NISU45VFI5OHpjaGoxT1dkMGJDSFFQTE5pRUlveS10T0hIQmR4TFFWeWxlMjVPeHBnVEE2dDEwdVFlYUNuazgxeDZFNUVNVWhpWW9hY2pnbkxCeTdtS2Jtd0pIeFNXRHdKMzllVzE2eDhTalRhMGhhcw?oc=5)
-
----
-
-### [TroFuse-005: Sacituzumab Tirumotecan Improves Overall Survival in Previously Treated Endometrial Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWTlkY2EzSHBad1MzeFVOcnVoMGZrMHRjQndhVXpfV1BPZ1NvQVhURHA4TjZ0RHczZ1MybkZwZV9ZR0sxeTdnb0syRGlnSHp1bWFPSFRpZEI3MS15Sml3QW1mUEU2RlI5SjVVZE1SREptcWp0SFB6VEJSN05lYU1OWGtDZUFlUEF4NElIXzRiaVBmdHRvTXhtbGwwLWNZSmdmS1oyakdDQ1dQZXYxdW85ZWZFbWVBeDJHZ3VqcW5Tc0xMRHdxRlBPQTRSWFRWdW0zcmV2SVlLM0s2ZDNHX3lIcHpianQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWTlkY2EzSHBad1MzeFVOcnVoMGZrMHRjQndhVXpfV1BPZ1NvQVhURHA4TjZ0RHczZ1MybkZwZV9ZR0sxeTdnb0syRGlnSHp1bWFPSFRpZEI3MS15Sml3QW1mUEU2RlI5SjVVZE1SREptcWp0SFB6VEJSN05lYU1OWGtDZUFlUEF4NElIXzRiaVBmdHRvTXhtbGwwLWNZSmdmS1oyakdDQ1dQZXYxdW85ZWZFbWVBeDJHZ3VqcW5Tc0xMRHdxRlBPQTRSWFRWdW0zcmV2SVlLM0s2ZDNHX3lIcHpianQ?oc=5)
 
 ---
 

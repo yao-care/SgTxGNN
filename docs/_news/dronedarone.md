@@ -113,6 +113,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPO
 
 ---
 
+### [Man possibly having stroke at Hampton Inn near FM 102 Road, Wharton TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWE3bmowbThBNlJqdXM3bmdudUtfSnJOLTRaSUY3S2JUdl9LU3dXSkFNM0U4YU0wSXdCdEZSWDJGc2tmQzhXMjR6VVQtY2wtb1Ztem5hV2lORzdxMGd6Si1VT2FFQjJfZWRSX1NJT1BCMjZhQy1RdEF5LUxLRnczV2hOWW5kaXFrVHFOeGk0NEkyQWVhMzNMWjZfVFFMSGM5eW1UVGlCZHZjYW84YzVHSExCTmFGY0xXUE54TU1MRlM1Z1hobks1OVo2cw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWE3bmowbThBNlJqdXM3bmdudUtfSnJOLTRaSUY3S2JUdl9LU3dXSkFNM0U4YU0wSXdCdEZSWDJGc2tmQzhXMjR6VVQtY2wtb1Ztem5hV2lORzdxMGd6Si1VT2FFQjJfZWRSX1NJT1BCMjZhQy1RdEF5LUxLRnczV2hOWW5kaXFrVHFOeGk0NEkyQWVhMzNMWjZfVFFMSGM5eW1UVGlCZHZjYW84YzVHSExCTmFGY0xXUE54TU1MRlM1Z1hobks1OVo2cw?oc=5)
+
+---
+
 ### [Infertility, endometriosis may signal heart disease and stroke risk - experts - The Eastleigh Voice](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWRQN0NJTWFtaGdmUHZYbEE4WUlFQWFUNXJZaUNON1JpNU83OTdXczRBeXd1cER3SjAwUi1rQmsxWkNUTGpzTFQyX3BhajdSdkExUEdTVm8wNDlnYUFpTnNhTXpyU1VfdUNMTUE0YThnZDBiaHRfZWR2d3U3WjVWNjI3Nm9TRFZuaXQyY214bUZ4aXVfWVYwUVg5bEVqcnlaaDJqalBCMXhta1Q2eXFnYV83ODFRLU8y?oc=5)
 
 2026-12-11 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
@@ -130,6 +140,16 @@ Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMiuAFBVV95c
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5)
+
+---
+
+### [Vanquish vices to prevent heart disease and stroke](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeURtcHl4U1ZsRGgweUU5Y21TQnZEYmVYZ1kwc3R1dGg3WE5FUzhxMTRBUzlTWHNVSWlLX0JpY2lIX21kTnc2YXdqSlhxZUhuLVBmUkxRUUtZdzhPbHdiREYtUFdxaWR5UHhSbUZUbGFJel9vMEh1SW9uZkQ1TzVtRFVJbVZrem9hdFE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeURtcHl4U1ZsRGgweUU5Y21TQnZEYmVYZ1kwc3R1dGg3WE5FUzhxMTRBUzlTWHNVSWlLX0JpY2lIX21kTnc2YXdqSlhxZUhuLVBmUkxRUUtZdzhPbHdiREYtUFdxaWR5UHhSbUZUbGFJel9vMEh1SW9uZkQ1TzVtRFVJbVZrem9hdFE?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [NeuroNews International](https://news.google.com/rss/articles/CBMiyAFBV
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
-
----
-
-### [Bleeding Gums Linked to Higher Stroke, Aortic Disease Risk - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjNNeWJZME1fcE81WUZUMm9PVi1IajZ1NG94RlJsbndEMk54REFDWk5jRzdyUlJTdl9LSTlSYWctWmljakJfTzlzcXZWbzZtd1M2STVZWDlULVR6Y2hPVm01bHJfeUt0dDQzSjQwYVpvbEZTRmhWNjYtWEJFdXNsUUtuNjIweW43V1cyMTVBMmhVSFMyZzZLSE5TYUJmTTR3a1E?oc=5)
-
-2026-12-02 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjNNeWJZME1fcE81WUZUMm9PVi1IajZ1NG94RlJsbndEMk54REFDWk5jRzdyUlJTdl9LSTlSYWctWmljakJfTzlzcXZWbzZtd1M2STVZWDlULVR6Y2hPVm01bHJfeUt0dDQzSjQwYVpvbEZTRmhWNjYtWEJFdXNsUUtuNjIweW43V1cyMTVBMmhVSFMyZzZLSE5TYUJmTTR3a1E?oc=5)
-
----
-
-### [Thrombectomy Use Rises in Stroke, but Mortality Stays Stable](https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2FlNDFTZ283STNMbkpuVzR4bHdreUdhV1FRVVVZa1ZlTkZ0dV9qYmZxeEExcll0SFY4OVJuell4WjRjVmw2aFVLVnRMN2lhdkd3alpvdTRnUmVMTTdZS1diQWg5U2RxSlNNMlduaU10eUo0WnFlSVJLVXhKaGRtbEVxSlRIa1RuME5Ed1Q4MVduVUJNY1BISGV5LTZOWjNFaEQ0MEtzWQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2FlNDFTZ283STNMbkpuVzR4bHdreUdhV1FRVVVZa1ZlTkZ0dV9qYmZxeEExcll0SFY4OVJuell4WjRjVmw2aFVLVnRMN2lhdkd3alpvdTRnUmVMTTdZS1diQWg5U2RxSlNNMlduaU10eUo0WnFlSVJLVXhKaGRtbEVxSlRIa1RuME5Ed1Q4MVduVUJNY1BISGV5LTZOWjNFaEQ0MEtzWQ?oc=5)
 
 ---
 

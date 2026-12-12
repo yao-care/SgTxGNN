@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Nivolumab?">
-<strong>Nivolumab</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Nivolumab</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Nivolumab with the latest he
 <p><a href="{{ '/drugs/nivolumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Proton Pump Inhibitors Associated With Shorter Survival in Nivolumab-Treated Kidney Cancer](https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUdYNW1MUENHb1RRaDlkc0dxSG5YWjE2cXZRSnozeWhVSklxQUJRWWJlakJFZFhwUWRFS0M4R3FHNjRaTnZadFlkUHJuRDZTOWw1alRlX1BnNDhwOXNKTDQ0S3VpOEJMaXlndFhtWkdTT21KSk9Vd3lvczN4ZjhPaGg1QUlqeklYcWtZb3ZoaHU4c1ZoelI0QXgtMUhvWE9WeE1TT1lhTTZSN0lJNFpReGtwaHRqUQ?oc=5)
 
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Nivolumab with the latest he
 <span class="news-basis">Link: “nivolumab” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUdYNW1MUENHb1RRaDlkc0dxSG5YWjE2cXZRSnozeWhVSklxQUJRWWJlakJFZFhwUWRFS0M4R3FHNjRaTnZadFlkUHJuRDZTOWw1alRlX1BnNDhwOXNKTDQ0S3VpOEJMaXlndFhtWkdTT21KSk9Vd3lvczN4ZjhPaGg1QUlqeklYcWtZb3ZoaHU4c1ZoelI0QXgtMUhvWE9WeE1TT1lhTTZSN0lJNFpReGtwaHRqUQ?oc=5)
+
+---
+
+### [First-Line Ipilimumab Plus Nivolumab in Metastatic RCC: Findings From the Phase III PDIGREE Trial - The ASCO Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVDgxUlR2dUpEcG5ETnZxRnNKeURDV0ZuN1RwOVFrUkM4bHdCdG50UnNuN0szaW1PTGViM0djdzBURFh4VmRNLURfa3BVa054V0loa0E2d3BmdVBRQWdBMlpOY1Z0Z2k3eW52VnFTODU1ZGc2TThYaDdhNjJ4aFFrTC03eXp5QXdOSDY4MmhRXzcySDEtb1dsVWRYc0pXNks5cDhIUWw4dGVnUlhOMXpnYnF1UjN0QW9DVTdNZFF2RDJkOEhHY2l3am1DVlhPYlVBRkdCNW51T3NMZHIt?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Ipilimumab</span> <span class="news-drug-tag">Nivolumab</span> <span class="news-indication-tag">metastatic</span>
+
+<span class="news-basis">Link: “nivolumab” → the news mentions this drug</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVDgxUlR2dUpEcG5ETnZxRnNKeURDV0ZuN1RwOVFrUkM4bHdCdG50UnNuN0szaW1PTGViM0djdzBURFh4VmRNLURfa3BVa054V0loa0E2d3BmdVBRQWdBMlpOY1Z0Z2k3eW52VnFTODU1ZGc2TThYaDdhNjJ4aFFrTC03eXp5QXdOSDY4MmhRXzcySDEtb1dsVWRYc0pXNks5cDhIUWw4dGVnUlhOMXpnYnF1UjN0QW9DVTdNZFF2RDJkOEhHY2l3am1DVlhPYlVBRkdCNW51T3NMZHIt?oc=5)
 
 ---
 
