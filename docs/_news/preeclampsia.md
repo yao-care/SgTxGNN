@@ -3,9 +3,9 @@ layout: default
 title: "pre-eclampsia (preeclampsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pre-eclampsia (preeclampsia). 4 articles, 2 related drugs."
+description: "Health news about pre-eclampsia (preeclampsia). 5 articles, 2 related drugs."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # pre-eclampsia (preeclampsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about pre-eclampsia (preeclampsia)?">
-<strong>pre-eclampsia (preeclampsia)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>pre-eclampsia (preeclampsia)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “pre-eclampsia” and l
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [2026 Heart Guidelines: Preeclampsia, PCOS and Women's Heart Risk - EEW Magazine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOUNmUk50dU9CeXNyb19XZEFJZk1WckVodloxMVdJUGtnWWtuTkVPaVlqZE1CS2VZMEc4Q1hEbnJQQWozNjVHZS14azhkaTlzRnZhbm9CTWY5RkRpR3VxdnV4bEFnd2taVDhPWGRyTWpVRnlXODI0THI2SmlFSGJjT20yMlBJUUtUNlBvdlpTZllCNHBGUk9CM193UVhNMGtoNXhjNlNuWkx5dGhTenlybzIyWjJjak1HaUt0Ng?oc=5)
+
+2026-12-11
+
+Source: [EEW Magazine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOUNmUk50dU9CeXNyb19XZEFJZk1WckVodloxMVdJUGtnWWtuTkVPaVlqZE1CS2VZMEc4Q1hEbnJQQWozNjVHZS14azhkaTlzRnZhbm9CTWY5RkRpR3VxdnV4bEFnd2taVDhPWGRyTWpVRnlXODI0THI2SmlFSGJjT20yMlBJUUtUNlBvdlpTZllCNHBGUk9CM193UVhNMGtoNXhjNlNuWkx5dGhTenlybzIyWjJjak1HaUt0Ng?oc=5)
+
+---
 
 ### [Better blood glucose control in pregnancy may reduce pre-eclampsia risk - Nursing Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZHkwaVBXbmxna21qTUpNZEhTTjk0MGRxVUJwNmxrcm5ZQ0ZQTzFCdVlsTFM5OWtDdjFEOHozSHVKMnVtTWF0UWE2Mkd6TWxXQVJGemFtT1lpdEpKNWpHQXJDNFpldkFwUVNpcEhIV3ZWbGhMLWtIWVZxXzRiNWoyRjhzdlZ1cE44YUUzR3A3QlFOcHVyU2ZhQU9ncTVEZHlQQUFxeElUUkFTTFUyeHI0X1ZVc1d2aTZiUk5RYzk3c3cxQmstd1FZdnhPb3FKYTZw?oc=5)
 

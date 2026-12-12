@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Study Finds 25.8% Mortality Among Women With Peripartum Cardiomyopathy in Louisiana Registry](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFc4VXNSR29mYWt1Z3BhVDhWS2RncXh0UDVGZU8wRlp6YU92clM2Zi1iU1VjM0o3ZDZRcGd6QmFWbmlrQWdrajJpOFBzNk9CNkV6TjhsaXdrN1l5UFJqRmQzMmtDekl0VTNfTGNYWlpCSVJjT3hDRjR0c2VJTDZudGZoWWQ0T0dkYXFNb29zYnhXdjRaTTBhZXVibGZnOW8?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFc4VXNSR29mYWt1Z3BhVDhWS2RncXh0UDVGZU8wRlp6YU92clM2Zi1iU1VjM0o3ZDZRcGd6QmFWbmlrQWdrajJpOFBzNk9CNkV6TjhsaXdrN1l5UFJqRmQzMmtDekl0VTNfTGNYWlpCSVJjT3hDRjR0c2VJTDZudGZoWWQ0T0dkYXFNb29zYnhXdjRaTTBhZXVibGZnOW8?oc=5)
+
+---
+
+### [Peripartum Cardiomyopathy Cohort Shows High Mortality, Late Relapse - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWExGZ2V5NVc2NU5LRUdDSm5aZ3NvdlZaRmh2N2VuWjNWSnZNaDkwSEl0dHRDSkx1TDZNSG9jWFhGYnZaSlpCMThtS2V3dnNVUkx2bmdfZDYxeUxaWFZKVXBJd2xOTHJxazVJb1dTOUJqUF8wMlF5SVVSMUdVQUlQMlNObngxUmVKdVMtMWdBN0o5OUlmQXJv?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWExGZ2V5NVc2NU5LRUdDSm5aZ3NvdlZaRmh2N2VuWjNWSnZNaDkwSEl0dHRDSkx1TDZNSG9jWFhGYnZaSlpCMThtS2V3dnNVUkx2bmdfZDYxeUxaWFZKVXBJd2xOTHJxazVJb1dTOUJqUF8wMlF5SVVSMUdVQUlQMlNObngxUmVKdVMtMWdBN0o5OUlmQXJv?oc=5)
+
+---
 
 ### [From Enzyme Replacement Therapy to Gene Therapy: A Cross-Sectional Registry Analysis of Interventional Clinical Trials in Pompe Disease](https://news.google.com/rss/articles/CBMigwJBVV95cUxPQnl5Z3BKZk1JMUpHaDdwWGVZN2tQM0pkVzhtT3BZRnBRN3FaMU9hVjVUVndZdGVhRlI4VXdzVmkxOUZIWmpWaVdrMWFlWXRlWnBQVXliSDZMVEdjdmR0QU1BaTRwdlh4TzVDcVY0dzRPOEYzYVJ0blNBMjZnMlprdXVVb1BhTlVPcDlRUkpKakNxdjl1SllBWlFBMWtlT1UwaWxJeTFOWW1pR0tYZ2hlTG56TlJGUXVEQnpXTzh1MFlfR0llYUotdWc3VHQ2cHdMS2VOdmlwenkxSjNjdDFKQTBDYjQ3UUktaTFNdUxfOHNXMDg3TzFiY1J5M05RQzd4dXZj?oc=5)
 

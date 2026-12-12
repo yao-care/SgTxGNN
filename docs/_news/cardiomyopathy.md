@@ -3,9 +3,9 @@ layout: default
 title: "cardiomyopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiomyopathy. 2 articles, 1 related drugs."
+description: "Health news about cardiomyopathy. 4 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # cardiomyopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about cardiomyopathy?">
-<strong>cardiomyopathy</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>cardiomyopathy</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “cardiomyopathy” and 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Study Finds 25.8% Mortality Among Women With Peripartum Cardiomyopathy in Louisiana Registry](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFc4VXNSR29mYWt1Z3BhVDhWS2RncXh0UDVGZU8wRlp6YU92clM2Zi1iU1VjM0o3ZDZRcGd6QmFWbmlrQWdrajJpOFBzNk9CNkV6TjhsaXdrN1l5UFJqRmQzMmtDekl0VTNfTGNYWlpCSVJjT3hDRjR0c2VJTDZudGZoWWQ0T0dkYXFNb29zYnhXdjRaTTBhZXVibGZnOW8?oc=5)
+
+2026-12-11
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFc4VXNSR29mYWt1Z3BhVDhWS2RncXh0UDVGZU8wRlp6YU92clM2Zi1iU1VjM0o3ZDZRcGd6QmFWbmlrQWdrajJpOFBzNk9CNkV6TjhsaXdrN1l5UFJqRmQzMmtDekl0VTNfTGNYWlpCSVJjT3hDRjR0c2VJTDZudGZoWWQ0T0dkYXFNb29zYnhXdjRaTTBhZXVibGZnOW8?oc=5)
+
+---
+
+### [Peripartum Cardiomyopathy Cohort Shows High Mortality, Late Relapse - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWExGZ2V5NVc2NU5LRUdDSm5aZ3NvdlZaRmh2N2VuWjNWSnZNaDkwSEl0dHRDSkx1TDZNSG9jWFhGYnZaSlpCMThtS2V3dnNVUkx2bmdfZDYxeUxaWFZKVXBJd2xOTHJxazVJb1dTOUJqUF8wMlF5SVVSMUdVQUlQMlNObngxUmVKdVMtMWdBN0o5OUlmQXJv?oc=5)
+
+2026-12-10
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWExGZ2V5NVc2NU5LRUdDSm5aZ3NvdlZaRmh2N2VuWjNWSnZNaDkwSEl0dHRDSkx1TDZNSG9jWFhGYnZaSlpCMThtS2V3dnNVUkx2bmdfZDYxeUxaWFZKVXBJd2xOTHJxazVJb1dTOUJqUF8wMlF5SVVSMUdVQUlQMlNObngxUmVKdVMtMWdBN0o5OUlmQXJv?oc=5)
+
+---
 
 ### [Growth of the Hypertrophic Cardiomyopathy Treatment Market Fueled by Shifts in Industry Demand](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjZGMVFBdmJoWFB1X0hNcHNubnNVaWE5eVA3alFtckE1YXdmYzlqcEpoTTBDczdtT29uUmo4YXNya2drTzVPRlhGZ3M3NWpvWWo2b05vbGRCLV9jRnJQSHYzOU5zemlEekZvSHJfOFZpdll0RmxkSEl1SllzUld5VUNhOHpEYm5OaWM5c3JuSVBLRGdPa1Q1MzlB?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amphotericin B. 0 predicted indications."
 permalink: /news/amphotericin-b/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Amphotericin B News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Amphotericin B?">
-<strong>Amphotericin B</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Amphotericin B</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Amphotericin B with the late
 
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Successful rapid desensitization in IgE-mediated anaphylaxis to liposomal amphotericin B](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRKcDhWdDQtOFhyZk0xQ2VyQW1nSlZpQWN5U0tvMTZSZzFEMWVZUUJFa2RCMVhySVhiV1dNVms3dW1oeWxhSlNzVTVZcU9henJTMnZFWVM1bE5Hb3hodVAxMFR4LTlaSnl3a0J4NEoybXRuVEg3eG1WNTVsZXVNV0ZCNUdtakpaZkROaVMyTXNldngzYUFlV1ZlVGNRUzBxZFNCRmE4OGdkVzNLbkNDeUttMFdYX25OWm1YajZmQ1A3SFI2S190bjljWQ?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Amphotericin B</span> <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “amphotericin b” → the news mentions this drug</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRKcDhWdDQtOFhyZk0xQ2VyQW1nSlZpQWN5U0tvMTZSZzFEMWVZUUJFa2RCMVhySVhiV1dNVms3dW1oeWxhSlNzVTVZcU9henJTMnZFWVM1bE5Hb3hodVAxMFR4LTlaSnl3a0J4NEoybXRuVEg3eG1WNTVsZXVNV0ZCNUdtakpaZkROaVMyTXNldngzYUFlV1ZlVGNRUzBxZFNCRmE4OGdkVzNLbkNDeUttMFdYX25OWm1YajZmQ1A3SFI2S190bjljWQ?oc=5)
+
+---
 
 ### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 

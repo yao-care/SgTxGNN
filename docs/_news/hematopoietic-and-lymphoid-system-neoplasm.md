@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 6 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 7 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [MD Anderson showcases advances in targeted and chemotherapy-free blood cancer treatments](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEM4dEh1UFBpNVpZdTJVNFd0VEM1WG4xX1Btci1qQ2dDd2IwMXJ6WXlqTUU3RlZ1Nzc0R0pkam84NFpiTUlyeThKYWt3UENlOWFOTlFkZWstQ0tMQTRxQmhHNGlYQk50dFNXa0dVNGlpY2h6alVpZ2hhT0ZwWjQxQl9rUDhyb1dqdUNVVlhtbGdtMTlMNGhXNElqSEluTjIyOWpkdFpjbUVLd1BvZFZTNEpscjk4SW9vdURnMDN2STVKN3VPMjkwRlhCUFBQZUcyLXc?oc=5)
+
+2026-12-12
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEM4dEh1UFBpNVpZdTJVNFd0VEM1WG4xX1Btci1qQ2dDd2IwMXJ6WXlqTUU3RlZ1Nzc0R0pkam84NFpiTUlyeThKYWt3UENlOWFOTlFkZWstQ0tMQTRxQmhHNGlYQk50dFNXa0dVNGlpY2h6alVpZ2hhT0ZwWjQxQl9rUDhyb1dqdUNVVlhtbGdtMTlMNGhXNElqSEluTjIyOWpkdFpjbUVLd1BvZFZTNEpscjk4SW9vdURnMDN2STVKN3VPMjkwRlhCUFBQZUcyLXc?oc=5)
+
+---
 
 ### [Q&A: Waters on its FDA-cleared OneFlow blood cancer tests and what comes next - R&D World](https://news.google.com/rss/articles/CBMic0FVX3lxTE5FWmV2SnZQNEZxWFRnc3BNZHl0Z2plcmVrUXFLekxVbnBxMXYyRWJzN3JNdjZad2lkZTZaRkx1cDZXZkFxUUhSRWRXeldsTzFodlFnc0FCb3RhdFFmQXJuUkNFbGNNVFVLVVFwMEZQZXR2X3M?oc=5)
 

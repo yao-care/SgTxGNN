@@ -3,9 +3,9 @@ layout: default
 title: "intracranial aneurysm (brain aneurysm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about intracranial aneurysm (brain aneurysm). 5 articles, 1 related drugs."
+description: "Health news about intracranial aneurysm (brain aneurysm). 6 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # intracranial aneurysm (brain aneurysm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about intracranial aneurysm (brain aneurysm)?">
-<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about â€œintracranial aneurysmâ
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Donation expands critical access to advanced brain aneurysm care - Quinte News](https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnh4UjdNU0ptNnM4WEVpaFAzTTZnbHo5bUIwa0dXV0JpQnl5WFBGcW9SMkY4SXI0RkNRcFp1Z1p3Z19QSmNlQkc4NmRQa0g0eHM4X2h5OVYyc1hWU3ROYmVyOFNfLUdRamc2dWI1Z2VRdEF0b2psT3FPS0s1MU43eFNIRjNEZE8tWWI5N2VkMXVHQTNXNGs2d0t0SWlya0Q0R3BnX1d3?oc=5)
+
+2026-12-11
+
+Source: [Quinte News](https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnh4UjdNU0ptNnM4WEVpaFAzTTZnbHo5bUIwa0dXV0JpQnl5WFBGcW9SMkY4SXI0RkNRcFp1Z1p3Z19QSmNlQkc4NmRQa0g0eHM4X2h5OVYyc1hWU3ROYmVyOFNfLUdRamc2dWI1Z2VRdEF0b2psT3FPS0s1MU43eFNIRjNEZE8tWWI5N2VkMXVHQTNXNGs2d0t0SWlya0Q0R3BnX1d3?oc=5)
+
+---
 
 ### [Smoking Linked to Higher Risk of Brain Aneurysm](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGpsVDhsRFN2TkpZY3VJMzJZNGh3Qk9XWWRXLU9nYld2NTNGVTdNNTVxUFZDZ0RHOEZicnBySkhNakstN242WG1vQm5uQTFPSjFWV1Zja1VOcXlpMFVueXFEcFl1eE91YjFXb0toNVQzTVFldzhvSzBSS2NCc1hwMWNtVFhTM1U?oc=5)
 

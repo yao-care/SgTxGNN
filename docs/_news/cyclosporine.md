@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Donation expands critical access to advanced brain aneurysm care - Quinte News](https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnh4UjdNU0ptNnM4WEVpaFAzTTZnbHo5bUIwa0dXV0JpQnl5WFBGcW9SMkY4SXI0RkNRcFp1Z1p3Z19QSmNlQkc4NmRQa0g0eHM4X2h5OVYyc1hWU3ROYmVyOFNfLUdRamc2dWI1Z2VRdEF0b2psT3FPS0s1MU43eFNIRjNEZE8tWWI5N2VkMXVHQTNXNGs2d0t0SWlya0Q0R3BnX1d3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Quinte News](https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnh4UjdNU0ptNnM4WEVpaFAzTTZnbHo5bUIwa0dXV0JpQnl5WFBGcW9SMkY4SXI0RkNRcFp1Z1p3Z19QSmNlQkc4NmRQa0g0eHM4X2h5OVYyc1hWU3ROYmVyOFNfLUdRamc2dWI1Z2VRdEF0b2psT3FPS0s1MU43eFNIRjNEZE8tWWI5N2VkMXVHQTNXNGs2d0t0SWlya0Q0R3BnX1d3?oc=5)
+
+---
 
 ### [Smoking Linked to Higher Risk of Brain Aneurysm](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGpsVDhsRFN2TkpZY3VJMzJZNGh3Qk9XWWRXLU9nYld2NTNGVTdNNTVxUFZDZ0RHOEZicnBySkhNakstN242WG1vQm5uQTFPSjFWV1Zja1VOcXlpMFVueXFEcFl1eE91YjFXb0toNVQzTVFldzhvSzBSS2NCc1hwMWNtVFhTM1U?oc=5)
 

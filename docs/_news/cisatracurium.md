@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cisatracurium. 10 predicted indications."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Cisatracurium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Cisatracurium?">
-<strong>Cisatracurium</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Cisatracurium</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cisatracurium with the lates
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [2026 Heart Guidelines: Preeclampsia, PCOS and Women's Heart Risk - EEW Magazine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOUNmUk50dU9CeXNyb19XZEFJZk1WckVodloxMVdJUGtnWWtuTkVPaVlqZE1CS2VZMEc4Q1hEbnJQQWozNjVHZS14azhkaTlzRnZhbm9CTWY5RkRpR3VxdnV4bEFnd2taVDhPWGRyTWpVRnlXODI0THI2SmlFSGJjT20yMlBJUUtUNlBvdlpTZllCNHBGUk9CM193UVhNMGtoNXhjNlNuWkx5dGhTenlybzIyWjJjak1HaUt0Ng?oc=5)
+
+2026-12-11 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [EEW Magazine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOUNmUk50dU9CeXNyb19XZEFJZk1WckVodloxMVdJUGtnWWtuTkVPaVlqZE1CS2VZMEc4Q1hEbnJQQWozNjVHZS14azhkaTlzRnZhbm9CTWY5RkRpR3VxdnV4bEFnd2taVDhPWGRyTWpVRnlXODI0THI2SmlFSGJjT20yMlBJUUtUNlBvdlpTZllCNHBGUk9CM193UVhNMGtoNXhjNlNuWkx5dGhTenlybzIyWjJjak1HaUt0Ng?oc=5)
+
+---
 
 ### [Better blood glucose control in pregnancy may reduce pre-eclampsia risk - Nursing Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZHkwaVBXbmxna21qTUpNZEhTTjk0MGRxVUJwNmxrcm5ZQ0ZQTzFCdVlsTFM5OWtDdjFEOHozSHVKMnVtTWF0UWE2Mkd6TWxXQVJGemFtT1lpdEpKNWpHQXJDNFpldkFwUVNpcEhIV3ZWbGhMLWtIWVZxXzRiNWoyRjhzdlZ1cE44YUUzR3A3QlFOcHVyU2ZhQU9ncTVEZHlQQUFxeElUUkFTTFUyeHI0X1ZVc1d2aTZiUk5RYzk3c3cxQmstd1FZdnhPb3FKYTZw?oc=5)
 

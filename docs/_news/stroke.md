@@ -3,9 +3,9 @@ layout: default
 title: "cerebrovascular (stroke) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cerebrovascular (stroke). 46 articles, 1 related drugs."
+description: "Health news about cerebrovascular (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # cerebrovascular (stroke) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about cerebrovascular (stroke)?">
-<strong>cerebrovascular (stroke)</strong> currently has <strong>46 news articles</strong> and 1 related drugs.
+<strong>cerebrovascular (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,77 @@ This page brings together the latest health news about “cerebrovascular” and
 </ul>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [Exploratory Study Finds Altered Cerebrovascular Responses in Older Fallers](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdmVFZXFObTZpaGQtLWdwU1VlQnFJenRBWVVhamRjSzRfb3IwTEFnVS1jX1hGdVJ4VS1PSFBSdXI0UlpnMnNGYy1JQmFaR3JaYVhOdFRyTGs3YmhWT1JSRmtwVFR1elJ3QUJsZEFOWXhjNmFaRW5icnVUX1VaSjVNbGt3RTVyNXhVenoza0xLRG9LN3huMnRuMWlGamhvVGNM?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdmVFZXFObTZpaGQtLWdwU1VlQnFJenRBWVVhamRjSzRfb3IwTEFnVS1jX1hGdVJ4VS1PSFBSdXI0UlpnMnNGYy1JQmFaR3JaYVhOdFRyTGs3YmhWT1JSRmtwVFR1elJ3QUJsZEFOWXhjNmFaRW5icnVUX1VaSjVNbGt3RTVyNXhVenoza0xLRG9LN3huMnRuMWlGamhvVGNM?oc=5)
+
+---
+
+### [Regular, moderate tea consumption lowers risk of stroke and heart disease: Study - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
+
+2026-12-12
+
+Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
+
+---
+
+### [Eight-Patient Series Examines Temporary Stent Retriever Treatment After Stroke Thrombectomy](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDljZEpISmMwM3dIempGTnE4cklnUllHTEpqbGRUcXFycFAxUWRNdVpuVld5bUJiRlQ5RzNGMTc1UjU5VVFqYUZkS2JtT2ZTdWxuLVJmY0JuRmYyemQxdEREN3dXd0VPMUVwckFFSGNwQXo3NHJRR2pWa2RKZ3BfaFF0SHlpdklURHVjdnYzSVVORXZDMEFNSFFsNzdmZG5sZEV4WjBxVm5NOGRuWlRlMEdyZ1VESUU?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDljZEpISmMwM3dIempGTnE4cklnUllHTEpqbGRUcXFycFAxUWRNdVpuVld5bUJiRlQ5RzNGMTc1UjU5VVFqYUZkS2JtT2ZTdWxuLVJmY0JuRmYyemQxdEREN3dXd0VPMUVwckFFSGNwQXo3NHJRR2pWa2RKZ3BfaFF0SHlpdklURHVjdnYzSVVORXZDMEFNSFFsNzdmZG5sZEV4WjBxVm5NOGRuWlRlMEdyZ1VESUU?oc=5)
+
+---
+
+### [Stroke Review Finds Uneven Evidence for Three Mitochondrial Death Pathways](https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3VQeGNTa3BlSlU5Y0NLRmtCTTdsMnRHYm5GdWpZNnhKeEN2VFFUVmdKcVR3ekd3RFhNaS03Qkgwa3NwOTBjWkt0RFNoZ1FzeHZnYkU2NVFoY0JEZ3dXMkRaWFF0a3liSUVSWjg1ZnhrOXNfZnpUclZ3YnFPYnNodXJqUTFjWjM1Q29Hb2x0THREMEYtVnJIYm02b1Z6aXJJ?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3VQeGNTa3BlSlU5Y0NLRmtCTTdsMnRHYm5GdWpZNnhKeEN2VFFUVmdKcVR3ekd3RFhNaS03Qkgwa3NwOTBjWkt0RFNoZ1FzeHZnYkU2NVFoY0JEZ3dXMkRaWFF0a3liSUVSWjg1ZnhrOXNfZnpUclZ3YnFPYnNodXJqUTFjWjM1Q29Hb2x0THREMEYtVnJIYm02b1Z6aXJJ?oc=5)
+
+---
+
+### [A Hit and a Miss for Targeted Brain Cooling With Stroke Thrombectomy - MedPage Today](https://news.google.com/rss/articles/CBMie0FVX3lxTFAtTVVKMGZ0SThHWWRHYVYwX2dWbWFiU1VXdkFtREpEQmI0cU1ZRUdNWFdqeTBIaFJ6akUxZVFBNWNBaXRvdGZfNWM4Tk1LX1N5WDRtc0pkXzcyWlFCRHp0eUN5eU1hem9waDJhN05KSmtDRDVjVmlYUS1VRQ?oc=5)
+
+2026-12-11
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMie0FVX3lxTFAtTVVKMGZ0SThHWWRHYVYwX2dWbWFiU1VXdkFtREpEQmI0cU1ZRUdNWFdqeTBIaFJ6akUxZVFBNWNBaXRvdGZfNWM4Tk1LX1N5WDRtc0pkXzcyWlFCRHp0eUN5eU1hem9waDJhN05KSmtDRDVjVmlYUS1VRQ?oc=5)
+
+---
+
+### [Review Maps Possible Mitophagy–STING Links in Ischemic Stroke](https://news.google.com/rss/articles/CBMijwFBVV95cUxPT3pJTEpuV0piaGdrZlE5UjBwb0JEUTVBSmhLTTRIMnhqbE9WckY5dFdXbzFPSW5QS1lZOENOcWRmSGdkRkUyMm9RR3BuSWRvb010a2RxN2FzdDZCeGotbWNnVDNqVGJYTjBnaWxtVmJDelN6MjNwVHVSd0ZaMkZkcFlrSnF2am8zcGV0Y1F0RQ?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPT3pJTEpuV0piaGdrZlE5UjBwb0JEUTVBSmhLTTRIMnhqbE9WckY5dFdXbzFPSW5QS1lZOENOcWRmSGdkRkUyMm9RR3BuSWRvb010a2RxN2FzdDZCeGotbWNnVDNqVGJYTjBnaWxtVmJDelN6MjNwVHVSd0ZaMkZkcFlrSnF2am8zcGV0Y1F0RQ?oc=5)
+
+---
+
+### [Review Finds Most Proposed Scorpion-Related Stroke Mechanisms Unproven](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHlpdUFfcUVWZnVtQUJ3LTJMN1ZRTi1URVYtZkQxdGxrRmwzelphdE96aUhfaWtuMV84Vm1Ndk5Va3VhRVY1a0VYZHU4eGJzU1RCVkdvLVlYRHFnSjNvZFRtWW9QSnNEUmV2by04a3J4b1hoaWNiY2t1SkFrT216UWdzcm5DNklPLVJoU1JvNnpUNEhCUjR6VFdBTQ?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHlpdUFfcUVWZnVtQUJ3LTJMN1ZRTi1URVYtZkQxdGxrRmwzelphdE96aUhfaWtuMV84Vm1Ndk5Va3VhRVY1a0VYZHU4eGJzU1RCVkdvLVlYRHFnSjNvZFRtWW9QSnNEUmV2by04a3J4b1hoaWNiY2t1SkFrT216UWdzcm5DNklPLVJoU1JvNnpUNEhCUjR6VFdBTQ?oc=5)
+
+---
 
 ### [Infertility, endometriosis may signal heart disease and stroke risk - experts - The Eastleigh Voice](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWRQN0NJTWFtaGdmUHZYbEE4WUlFQWFUNXJZaUNON1JpNU83OTdXczRBeXd1cER3SjAwUi1rQmsxWkNUTGpzTFQyX3BhajdSdkExUEdTVm8wNDlnYUFpTnNhTXpyU1VfdUNMTUE0YThnZDBiaHRfZWR2d3U3WjVWNjI3Nm9TRFZuaXQyY214bUZ4aXVfWVYwUVg5bEVqcnlaaDJqalBCMXhta1Q2eXFnYV83ODFRLU8y?oc=5)
 
 2026-12-11
 
 Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWRQN0NJTWFtaGdmUHZYbEE4WUlFQWFUNXJZaUNON1JpNU83OTdXczRBeXd1cER3SjAwUi1rQmsxWkNUTGpzTFQyX3BhajdSdkExUEdTVm8wNDlnYUFpTnNhTXpyU1VfdUNMTUE0YThnZDBiaHRfZWR2d3U3WjVWNjI3Nm9TRFZuaXQyY214bUZ4aXVfWVYwUVg5bEVqcnlaaDJqalBCMXhta1Q2eXFnYV83ODFRLU8y?oc=5)
+
+---
+
+### [Review Finds Electroacupuncture Evidence for Post-Stroke Insomnia Remains Fragmented](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5)
 
 ---
 
@@ -64,6 +128,14 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUhmNUpw
 
 ---
 
+### [Doctors warn of stroke risk after elections - Taipei Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE1wTWZESGhWSW9DOHhnamZGeEtFVzdrTnhZU1hPR0w4bFlJcEtXMldLbTVJenl5X2RiczNsWFhmb2hrSVRlcmM5UzlhVzRSZFVhOHIzZlJ3b2xlUWl1bzQ0MVNkU1dBRnYySnpoY1VQR2VKd1p6OXVXRmln?oc=5)
+
+2026-12-10
+
+Source: [Taipei Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE1wTWZESGhWSW9DOHhnamZGeEtFVzdrTnhZU1hPR0w4bFlJcEtXMldLbTVJenl5X2RiczNsWFhmb2hrSVRlcmM5UzlhVzRSZFVhOHIzZlJ3b2xlUWl1bzQ0MVNkU1dBRnYySnpoY1VQR2VKd1p6OXVXRmln?oc=5)
+
+---
+
 ### [Stroke explained: warning signs, risk factors and prevention (WHO) - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
 
 2026-12-10
@@ -85,6 +157,14 @@ Source: [WTNH.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOek8wcEhv
 2026-12-09
 
 Source: [Daily Beirut](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGpzczNBM1NOOGpMZmU3Yko1VmtZU1ZiUWJnYVJydXdUZ3l4c1FJSzZjWTZEaHRFdHJuaDAtTzdaVzBMWl96QW5MdmZLa2h2NG8wemtOcFZncFlGY0RPNTJDcmpKQ0I0akpTZms0RENHSUdRazI1QjBDSzFXVGdSS3VQTWYzd1AxZXZzSDFjbW5CbEwwS2RZT0Q1Yw?oc=5)
+
+---
+
+### [Dementia Risk Elevated After Stroke, With Time-Varying Hazard Ratios - Neurology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUczVWg0Rjc3am5DdnhDdFJ0U3VHMU5veXdDUnJZZXBPeDdhUHRKNmFUbkZzaHY3XzVCZDNkNVRZMC1Tc3FNRTdVZWZ3aVV0Z0FsbnJNUGl0REdXQnlGOWpHdTdncVNtZ280Tkw0aWxoSF8xVi1oU2c4a1lsWkxtM0pVb2dQM29YSVRUekFYSDNxdTlONHZ2c2FqM3BheXEwMzQ0Q2ktSEV3Zw?oc=5)
+
+2026-12-09
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUczVWg0Rjc3am5DdnhDdFJ0U3VHMU5veXdDUnJZZXBPeDdhUHRKNmFUbkZzaHY3XzVCZDNkNVRZMC1Tc3FNRTdVZWZ3aVV0Z0FsbnJNUGl0REdXQnlGOWpHdTdncVNtZ280Tkw0aWxoSF8xVi1oU2c4a1lsWkxtM0pVb2dQM29YSVRUekFYSDNxdTlONHZ2c2FqM3BheXEwMzQ0Q2ktSEV3Zw?oc=5)
 
 ---
 
@@ -349,54 +429,6 @@ Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95
 2026-12-02
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2FlNDFTZ283STNMbkpuVzR4bHdreUdhV1FRVVVZa1ZlTkZ0dV9qYmZxeEExcll0SFY4OVJuell4WjRjVmw2aFVLVnRMN2lhdkd3alpvdTRnUmVMTTdZS1diQWg5U2RxSlNNMlduaU10eUo0WnFlSVJLVXhKaGRtbEVxSlRIa1RuME5Ed1Q4MVduVUJNY1BISGV5LTZOWjNFaEQ0MEtzWQ?oc=5)
-
----
-
-### [FDA grants fast track status to Basking’s stroke therapy BB-031](https://news.google.com/rss/articles/CBMikAFBVV95cUxPN3c3Ykx1NzNvZ2NrTVRvMG5yaWoxR0w1Z0tJc0VNTjV5OVBvYXFSV0wwWXI5YmQ2NXI4b3JDX0dIMVdPaUhENXh3OV81TGp5dDMtTS1CYmpJbS0tWktZbWF1SFRqQkF1UnBLRWFuQjRhZ1pDNHRVTkFKNV9pYzRrUzc3dGpPSkl5TUVlQUV6Slc?oc=5)
-
-2026-12-02
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxPN3c3Ykx1NzNvZ2NrTVRvMG5yaWoxR0w1Z0tJc0VNTjV5OVBvYXFSV0wwWXI5YmQ2NXI4b3JDX0dIMVdPaUhENXh3OV81TGp5dDMtTS1CYmpJbS0tWktZbWF1SFRqQkF1UnBLRWFuQjRhZ1pDNHRVTkFKNV9pYzRrUzc3dGpPSkl5TUVlQUV6Slc?oc=5)
-
----
-
-### [Stroke Survivors Still Face Elevated Dementia Risk](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
-
-2026-12-02
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
-
----
-
-### [CatBoost Tops External Evaluation for MAKE30 in Hemorrhagic Stroke ICU Patients](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1dsQ1A4QThOaGh2VTJ1dzZjTTNNMzg2Zkw4RVRpbDZXQVZhYnp6OFZvdDROdXBJTm5qUG5Lb0pmdXNFNkNhS3ZUM1IyZ2F4UEVWdjhjY1FGb2diNktwT1l1NTRfV2NOUWl4WWJnSWRRcW4zemRrWFhzVDRQaVZyQ2NFV2pQTU1JdHdDcXM4cTh6aGJhelAtTHctQjhsTTRFMWJ2dmZQVQ?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1dsQ1A4QThOaGh2VTJ1dzZjTTNNMzg2Zkw4RVRpbDZXQVZhYnp6OFZvdDROdXBJTm5qUG5Lb0pmdXNFNkNhS3ZUM1IyZ2F4UEVWdjhjY1FGb2diNktwT1l1NTRfV2NOUWl4WWJnSWRRcW4zemRrWFhzVDRQaVZyQ2NFV2pQTU1JdHdDcXM4cTh6aGJhelAtTHctQjhsTTRFMWJ2dmZQVQ?oc=5)
-
----
-
-### [Adults under 50 represent over one-fifth of Cameroon hospital stroke cases](https://news.google.com/rss/articles/CBMioAFBVV95cUxQU1dWRmwxOHlGb25nd3NFOVZvQ0JhT05KOWVHMHVmMndtQUxFNDA5Tk4wNWFaUWhCUkRuRHQ1REZqeFZjeXBEVlN0ZF96XzNUNXFjSmRnZGRnTU9US2NpODRvem5NeHNBSW1kNmpBZ0V5VlhvUFRUWlJybEl6V1RMMUtZR3VFSmlLWjAxSm1XWkpRVlozLVhIUHM0SEhEZ0Vn?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQU1dWRmwxOHlGb25nd3NFOVZvQ0JhT05KOWVHMHVmMndtQUxFNDA5Tk4wNWFaUWhCUkRuRHQ1REZqeFZjeXBEVlN0ZF96XzNUNXFjSmRnZGRnTU9US2NpODRvem5NeHNBSW1kNmpBZ0V5VlhvUFRUWlJybEl6V1RMMUtZR3VFSmlLWjAxSm1XWkpRVlozLVhIUHM0SEhEZ0Vn?oc=5)
-
----
-
-### [Case report details simultaneous cerebral infarction and hemorrhage in polycythemia vera](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczlZaVliTjhwU0lqc19mWkQxX0VoU0RxaHVhLXZmbER5MlJpd3hFTk1aMVRLSWktbkwydHNMZTFYUzN3OFZ4VmtkM0V3ZFRsY1prUjB0MjVkVFJOMjczR0JMVjV5Q3JvVWNrNmFTWmxTckFPU2o2UGMzeEM5TGhSam9mdFk2X214V3hhZVg1ZmEtYmxrT2RMbV83dzJDdlNQeUlzT2pCYVAzeDlkQnBqcjVpYw?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczlZaVliTjhwU0lqc19mWkQxX0VoU0RxaHVhLXZmbER5MlJpd3hFTk1aMVRLSWktbkwydHNMZTFYUzN3OFZ4VmtkM0V3ZFRsY1prUjB0MjVkVFJOMjczR0JMVjV5Q3JvVWNrNmFTWmxTckFPU2o2UGMzeEM5TGhSam9mdFk2X214V3hhZVg1ZmEtYmxrT2RMbV83dzJDdlNQeUlzT2pCYVAzeDlkQnBqcjVpYw?oc=5)
-
----
-
-### [Stroke Survivor Terence Ang Calls for Aphasia Mental Health Recognition](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQUlqeXd0NnFodzBsd3Zqc2pwUWp5WjlKSFNBbHktRDl6dDJJajF6UWdDVnlmdldMbkJTVjFoT05ISkJmdXZsdU8xZjJNcU1HUi12VVhlNFlmRXBfb216UkUwNHVvb1JVOV9TcEUtTXNEcFV4WHhXWFpTS1pESE0xVy13ZF8zZEZzTFlRYTJxa2oyUGlsYlcxbUs1NnM4Zl9jd1BuNzh3aFVfbzZKbUpXZlJzX25aYWNKUWhtMWZ5anNkbW9KX3dIWk9R?oc=5)
-
-2026-12-01
-
-Source: [Delawareonline.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQUlqeXd0NnFodzBsd3Zqc2pwUWp5WjlKSFNBbHktRDl6dDJJajF6UWdDVnlmdldMbkJTVjFoT05ISkJmdXZsdU8xZjJNcU1HUi12VVhlNFlmRXBfb216UkUwNHVvb1JVOV9TcEUtTXNEcFV4WHhXWFpTS1pESE0xVy13ZF8zZEZzTFlRYTJxa2oyUGlsYlcxbUs1NnM4Zl9jd1BuNzh3aFVfbzZKbUpXZlJzX25aYWNKUWhtMWZ5anNkbW9KX3dIWk9R?oc=5)
 
 ---
 

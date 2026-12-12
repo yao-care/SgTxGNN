@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Thymoma Shows Higher Pembrolizumab Response, but Greater Severe Toxicity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzl6Y084RVlUaGdGUzgyQUlGVHI2VklmTl8za1hyc3JBVTBZZGZnOVdVdzlidl9qclhIVzk4am1yNXZwVVVFQUxtOHFicFJhb0VLTkJXWTg1OUt5aklHdDl2aWpoTTU2aEpZQldNNTJ1VkVsa0RzMXJWX2ZYc2JiQUFUclYwYVh2c0NYUFNIMjV4MTUxMFdxOGVGekQ?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Pembrolizumab</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzl6Y084RVlUaGdGUzgyQUlGVHI2VklmTl8za1hyc3JBVTBZZGZnOVdVdzlidl9qclhIVzk4am1yNXZwVVVFQUxtOHFicFJhb0VLTkJXWTg1OUt5aklHdDl2aWpoTTU2aEpZQldNNTJ1VkVsa0RzMXJWX2ZYc2JiQUFUclYwYVh2c0NYUFNIMjV4MTUxMFdxOGVGekQ?oc=5)
+
+---
+
+### [Adjuvant Pembrolizumab Fails to Improve Survival in Residual TNBC - Oncology News Central](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTDNadFlfeWNCT0FiZGxiM19lZ1NiTnFTN2dfWlpXNGJDRUdQbDZWa0g3eS1iWHR3ZTRra0NPc0ZidEhjeFJyR01SN2h2VXhIeTVsc0hSTUtZaVVIazV4bk5ianZfdlh0RHFkdTZOSmY1eHFJVDI2bDZYMFM3R1NnQ3BoNzhaR2t4bEVqYTViY1RaOGd5VjVmaWpnMmdyYS1TZjFMRThKaExYTVBDaUs5SGVIamdHVkdFdlpGMUNTVzlOa291ZEYzR2NFMGVWVUJ3Skw0LUd5OA?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Oncology News Central](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTDNadFlfeWNCT0FiZGxiM19lZ1NiTnFTN2dfWlpXNGJDRUdQbDZWa0g3eS1iWHR3ZTRra0NPc0ZidEhjeFJyR01SN2h2VXhIeTVsc0hSTUtZaVVIazV4bk5ianZfdlh0RHFkdTZOSmY1eHFJVDI2bDZYMFM3R1NnQ3BoNzhaR2t4bEVqYTViY1RaOGd5VjVmaWpnMmdyYS1TZjFMRThKaExYTVBDaUs5SGVIamdHVkdFdlpGMUNTVzlOa291ZEYzR2NFMGVWVUJ3Skw0LUd5OA?oc=5)
+
+---
 
 ### [Pakistan Sends Prices of 52 New Medicines, Including Nivolumab, Pembrolizumab, to Cabinet - NAVLIN DAILY](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVGFjcUpZQnBvNlVNM0UtRUpwM3hvcWVfblkwZlBZck5uc1hfZVYxeHlIZ1pBSkIyZGNkWlZWVy0wYTI0cU9RWmRBaHJkQmFLSkRVMHVlU2dJUUtRTlpIbU9VVlJkOWhNN3dWb0NCZk5oaHBtV091MDVIV2dzNnZ3WUxTcHRUSDNVZjBoSGJBdVR4UHRLYWNUMk1jczlJczRHTnJwUnlCYm9QcW56bnA3LVVGQnROZUp2QkFnQi1MYy1rdFJJSHFn?oc=5)
 
