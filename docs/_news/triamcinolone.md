@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Triamcinolone. 8 predicted indications."
 permalink: /news/triamcinolone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Triamcinolone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Triamcinolone?">
-<strong>Triamcinolone</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Triamcinolone</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Triamcinolone with the lates
 <p><a href="{{ '/drugs/triamcinolone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Safety of Triamcinolone Acetonide Injectable Suspension for Suprachoro | OPTH - Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxPa2duMUNEc3YxY2VLejVvUmVRY2ZwdF9EMnk0R2JkUnI5QWdacUgtWG9LeUdkRWtFdjd5dkZ3WVFfNzlPR2JwTGtRYTdpU1hRa29pOEEyaGtlUDQ1VEJBVEFDT1JDRlh5TjNqLTkwUnpCZURRZU40R3hvRm8yVF9jVG8xVTRCMGhQbHNCQzBQRXRRcldEWlRqeDBCV1J5cEF1eEIwZklhQWx0Yld0Y3BqZnF5TW9qQmtMMkFmdXNPY1p1N3pzUDV2MDZzR1M?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Triamcinolone</span>
+
+<span class="news-basis">Link: “triamcinolone” → the news mentions this drug</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxPa2duMUNEc3YxY2VLejVvUmVRY2ZwdF9EMnk0R2JkUnI5QWdacUgtWG9LeUdkRWtFdjd5dkZ3WVFfNzlPR2JwTGtRYTdpU1hRa29pOEEyaGtlUDQ1VEJBVEFDT1JDRlh5TjNqLTkwUnpCZURRZU40R3hvRm8yVF9jVG8xVTRCMGhQbHNCQzBQRXRRcldEWlRqeDBCV1J5cEF1eEIwZklhQWx0Yld0Y3BqZnF5TW9qQmtMMkFmdXNPY1p1N3pzUDV2MDZzR1M?oc=5)
+
+---
 
 ### [Woman in 50s 'stops hair shedding' with £40 off hairdresser recommended shampoo set - Daily Express](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUdiV0w2ZE1WTjVOeFhFTUpfWGk2QWJFQlN6ZTF2RXlsaF8wNE1lNjhDcHRsamdnVjJSS2lLYk95RXNxVGNWMHZiWWd6cHhSMUpfX2VKWXd4ejR5OXhnRXBmNU5icnJXQy1SUWVhY3V2Y3lBT2JOMzREMDNGNFJhWEVJb2RBRGNqWk9V0gGQAUFVX3lxTFB3dDY0SkNmYjk0NjVFZW9KQmhQa3NCX19uTG5HTUJwQnFHd1NLSjFlX01UcUdrWEE5VGdFaHVCR2xCTkE4MGV1aUFURGl3Mmh1WVlua0MzN1dWSHlieW5UeXdhdjc5ZnI3OVVkdHJxUXhOS2ZNVXNkZTNBak05dkRkeC05TUg2WnNqTlpmdTlFcA?oc=5)
 

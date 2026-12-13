@@ -3,9 +3,9 @@ layout: default
 title: "breast cancer (female breast carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer (female breast carcinoma). 36 articles, 8 related drugs."
+description: "Health news about breast cancer (female breast carcinoma). 37 articles, 8 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer (female breast carcinoma)?">
-<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>36 news articles</strong> and 8 related drugs.
+<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>37 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [Selected breast cancer patients may safely discontinue long-term HER2-targeted treatment](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0U5RmJOTWhnTE5XSXcwV1l2YTRza1pMSFhMbzZ0S3R3UFNYTWpOV2EwWjFNT1MzZ0V3VDMxNUQzZ19FbDFueHdUcU84X05mazNaNkNNT1RPc1JNYUhObFZZaktHV2gzaEtQX0FDb0NnRTJiQl9vVTBEZVZoT3gteVdyZ1AzSUwtSTZld1U1N0hLSmN4MUlEdVJqSk5sX2NWLXQ0Y2lpNTFTQ3lFU01RR1pJNi1fTExsZWFLT0JhZG1ySEVheVRCb1IydmNidzh1aFE?oc=5)
 
@@ -156,6 +156,14 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimwFBVV9
 2026-12-09
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KUUUxbG93NTVTTWlwemwwTUJfc3ctYklualVUVEJMWXZfRDJmalFJeVVxOThUMEVsRmpQXy1FOU5oMGg0VzRJVXphaFVUdlVSeExGWlZzcTUzZw?oc=5)
+
+---
+
+### [Biodesix Gains New York Approval for ESR1 Breast Cancer Test - Clinical Lab Products](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHkwcTJfMGNVWXRhS1ZTSWRacDZfR0lpak1WbDA3UW4zWDZpdWYzOVdWMEtGUUp3SXF3RkRMVjZwbnNpUDQ3ZC02amlvOUczcVRUQ3JSQjE0TEI1ZnMwcVZzSjZFcF9WY1NhUzBlOFQ2WFEyZ0s2NWVWM3JvOXhmbzI0SU5rbUptOHdrMXBqeFRGY2xCUUE?oc=5)
+
+2026-12-09
+
+Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHkwcTJfMGNVWXRhS1ZTSWRacDZfR0lpak1WbDA3UW4zWDZpdWYzOVdWMEtGUUp3SXF3RkRMVjZwbnNpUDQ3ZC02amlvOUczcVRUQ3JSQjE0TEI1ZnMwcVZzSjZFcF9WY1NhUzBlOFQ2WFEyZ0s2NWVWM3JvOXhmbzI0SU5rbUptOHdrMXBqeFRGY2xCUUE?oc=5)
 
 ---
 

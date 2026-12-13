@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Hydroxyurea News
@@ -240,6 +240,16 @@ Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE90V3BHVjFp
 
 ---
 
+### [Exploratory Study Finds No Birdshot Uveitis IgG Signature Against Selected Melanoma Peptides](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0RSV29Gc2pTNjZJdTVMbEQ2dzEtUldPaHRXRUI1R0o2VENWS190N0JrQ2NZQk1JeWRyWVdyb0lkX2RZLUoxOV9JOGJUdjhyRkpVVUt1ZC1feTBkT0g4ZVFMLUM5ZEtSQXl4WU9GWHgzblVHb0hxMU5UakNDcmZ2MVBuQ0VFNThuYU1mU1pyb2NaX2pubzNGWkJSazhwWmtWN0U2YzU1SGdiTEhabGg0ZnB2dmRUXzJl?oc=5)
+
+2026-12-09 <span class="news-indication-tag">uveitis</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0RSV29Gc2pTNjZJdTVMbEQ2dzEtUldPaHRXRUI1R0o2VENWS190N0JrQ2NZQk1JeWRyWVdyb0lkX2RZLUoxOV9JOGJUdjhyRkpVVUt1ZC1feTBkT0g4ZVFMLUM5ZEtSQXl4WU9GWHgzblVHb0hxMU5UakNDcmZ2MVBuQ0VFNThuYU1mU1pyb2NaX2pubzNGWkJSazhwWmtWN0U2YzU1SGdiTEhabGg0ZnB2dmRUXzJl?oc=5)
+
+---
+
 ### [TUXEDO-2: Datopotamab Deruxtecan Shows Intracranial Activity in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KUUUxbG93NTVTTWlwemwwTUJfc3ctYklualVUVEJMWXZfRDJmalFJeVVxOThUMEVsRmpQXy1FOU5oMGg0VzRJVXphaFVUdlVSeExGWlZzcTUzZw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -247,6 +257,16 @@ Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE90V3BHVjFp
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KUUUxbG93NTVTTWlwemwwTUJfc3ctYklualVUVEJMWXZfRDJmalFJeVVxOThUMEVsRmpQXy1FOU5oMGg0VzRJVXphaFVUdlVSeExGWlZzcTUzZw?oc=5)
+
+---
+
+### [Biodesix Gains New York Approval for ESR1 Breast Cancer Test - Clinical Lab Products](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHkwcTJfMGNVWXRhS1ZTSWRacDZfR0lpak1WbDA3UW4zWDZpdWYzOVdWMEtGUUp3SXF3RkRMVjZwbnNpUDQ3ZC02amlvOUczcVRUQ3JSQjE0TEI1ZnMwcVZzSjZFcF9WY1NhUzBlOFQ2WFEyZ0s2NWVWM3JvOXhmbzI0SU5rbUptOHdrMXBqeFRGY2xCUUE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHkwcTJfMGNVWXRhS1ZTSWRacDZfR0lpak1WbDA3UW4zWDZpdWYzOVdWMEtGUUp3SXF3RkRMVjZwbnNpUDQ3ZC02amlvOUczcVRUQ3JSQjE0TEI1ZnMwcVZzSjZFcF9WY1NhUzBlOFQ2WFEyZ0s2NWVWM3JvOXhmbzI0SU5rbUptOHdrMXBqeFRGY2xCUUE?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3libE9ST
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [The Journal](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSG9HV01JQkpkNldSLWQ1eFNYNlAwWEY3NmhBQjIxT04xaXRMUGJwZk0yWjJTb0k3LTluOGxCeEdXSVlkUlFuRy1kUk9xX2kxUUhoeFVkdHpZcERFbVRKTHkyb1FPUkc1VXpieEVWdkNZa0h1X0EzWjE3bV9CNHA4a3VNQ3oxRnZoaXBCdzNrdFNYSi1pNmtJSXdFR3hPdF9OWG5DRUtrTE9HSUNfOV80bTdKX2pOMVY3UUE?oc=5)
-
----
-
-### [Breast Cancer Research Highlights from ASCO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5VnllQTBxSVdKbGxYekZIMGdNdnFPLTQ5eUhmZ0VnS09MOWZTZlQ1NFp6eEFjeFNKOHNQcTFNSGNWTGNIYl84dS02b091eXBpZ0lNNmFRMGRVMTloekJsdTRoX0NiNW1q?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5VnllQTBxSVdKbGxYekZIMGdNdnFPLTQ5eUhmZ0VnS09MOWZTZlQ1NFp6eEFjeFNKOHNQcTFNSGNWTGNIYl84dS02b091eXBpZ0lNNmFRMGRVMTloekJsdTRoX0NiNW1q?oc=5)
-
----
-
-### [Updates to the Regulatory Framework for Preventing Melanoma Recurrence Prompt a Sharp Rise in Moderna’s Stock Price](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMzdyOTJWVXVYU1l3M0ZSZ2NobEdILXBfVUp4Y05NRUVVUXg5V0tHQ2tFa1EwYXRSSWZfd0YxbTFQWlV4RzdrejIyLXFpenFKZUU3NTRHRWpxWmJnNHVTd1RWdzRZODJTNllHMUh2WGx1V1lhWHZxSkVIYVlZa01UUjhXT3dQTVVVa0NzU0R3NTdnTmtDSl83MVl6Y2o2WVBqOUk3N2ZNdmFweU5KVm1rS3lpSWdBS0NIbzU2RF95bmJHdkNLd0lnOGoxcjhpcFBubm96RXhtbVM1SkUzZWhjVw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [NAI500](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMzdyOTJWVXVYU1l3M0ZSZ2NobEdILXBfVUp4Y05NRUVVUXg5V0tHQ2tFa1EwYXRSSWZfd0YxbTFQWlV4RzdrejIyLXFpenFKZUU3NTRHRWpxWmJnNHVTd1RWdzRZODJTNllHMUh2WGx1V1lhWHZxSkVIYVlZa01UUjhXT3dQTVVVa0NzU0R3NTdnTmtDSl83MVl6Y2o2WVBqOUk3N2ZNdmFweU5KVm1rS3lpSWdBS0NIbzU2RF95bmJHdkNLd0lnOGoxcjhpcFBubm96RXhtbVM1SkUzZWhjVw?oc=5)
 
 ---
 

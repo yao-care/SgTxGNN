@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vitamin D. 0 predicted indications."
 permalink: /news/vitamin-d/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Vitamin D News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Vitamin D?">
-<strong>Vitamin D</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Vitamin D</strong> currently has <strong>13 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,127 @@ This page combines the AI-predicted indications for Vitamin D with the latest he
 
 </div>
 
-## Related News (1)
+## Related News (13)
+
+### [Adequate vitamin D levels may reduce cancer mortality](https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2Q3a0V1LW0wdG43TjQxbDhqel9iaGRKNEV4aHVhMV9vS3RvblBLaWF0QzJ6am8zZUlYbjRwV0s0bk1kTUh0UENiU0FpTUhOcnhkWkJYQm10MVlNckt0Z2lhTU9nSUhPZG1HTFVHdUhqeUxjdU40Tk9WOG9uZDhybE5QNFQ5Z2gwZVE?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Vitamin D</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [BGNES](https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2Q3a0V1LW0wdG43TjQxbDhqel9iaGRKNEV4aHVhMV9vS3RvblBLaWF0QzJ6am8zZUlYbjRwV0s0bk1kTUh0UENiU0FpTUhOcnhkWkJYQm10MVlNckt0Z2lhTU9nSUhPZG1HTFVHdUhqeUxjdU40Tk9WOG9uZDhybE5QNFQ5Z2gwZVE?oc=5)
+
+---
+
+### [What nobody tells you before taking vitamin D supplements in winter, according to experts - BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaFVPbmxQSVZEbHdGcXVGMERlYThfSEctbzd1ODVDZTBVTkZ6MlhCQWE0aTM1QnBYZnM4OGNRVmhJcTZsQ1k4YnZSTnQxTFUyUlg3dG51Qk80ZzhJQ1Z1QlNsXzRmOFpJZkVhOTEyUlVnMW10cGJUOEJLWXZhQ29MM25kMFdLWGc?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Vitamin D</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaFVPbmxQSVZEbHdGcXVGMERlYThfSEctbzd1ODVDZTBVTkZ6MlhCQWE0aTM1QnBYZnM4OGNRVmhJcTZsQ1k4YnZSTnQxTFUyUlg3dG51Qk80ZzhJQ1Z1QlNsXzRmOFpJZkVhOTEyUlVnMW10cGJUOEJLWXZhQ29MM25kMFdLWGc?oc=5)
+
+---
+
+### [Vitamin D Levels Track Cognitive Scores in Heart Failure Study](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Vitamin D</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+---
+
+### [Low Vitamin D Linked to Poor Sleep and Night Waking](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GalpkMGNuZFJYR3IySnV4dDhTeWhlTW9UT0hLUy1BRmxxWXdUanFJaXBYNGJ5MDR1REFkQXE2UDkxU2pITFQxbjJtTmtuNEU2OTZiNnJmMmdTd1p1LTJ0OVYxTDAzajV1Uk9lLXNR?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Vitamin D</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GalpkMGNuZFJYR3IySnV4dDhTeWhlTW9UT0hLUy1BRmxxWXdUanFJaXBYNGJ5MDR1REFkQXE2UDkxU2pITFQxbjJtTmtuNEU2OTZiNnJmMmdTd1p1LTJ0OVYxTDAzajV1Uk9lLXNR?oc=5)
+
+---
+
+### [Can’t Sleep? Vitamin D Supplement May Help, New Study Finds](https://news.google.com/rss/articles/CBMieEFVX3lxTE11b0RnYnVNSmNOU1BxLU9OcFNoSTZpc3FkNXdobm1GUGdERzk5aU9sNlh4M01BLVhaMDFJdzJHcW1JVFhkZmhhVUlKNmJFcUZwZTNKWmlrQno1SVljTFExbjlhZWplMWJCMEVYSmlqREdNS2pXTWpQQg?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Vitamin D</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [EatingWell](https://news.google.com/rss/articles/CBMieEFVX3lxTE11b0RnYnVNSmNOU1BxLU9OcFNoSTZpc3FkNXdobm1GUGdERzk5aU9sNlh4M01BLVhaMDFJdzJHcW1JVFhkZmhhVUlKNmJFcUZwZTNKWmlrQno1SVljTFExbjlhZWplMWJCMEVYSmlqREdNS2pXTWpQQg?oc=5)
+
+---
+
+### [Assessment of Vitamin D Levels in Adult Sudanese Patients With Chronic Liver Disease at Kosti Teaching Hospital](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnJ5VEhFUlljUzMwcTRlbjJjcGxYMUR3a0NIX2d2XzRyWC1Qd2lXY2FMQzVqelV4VnlwZmhvYUZqZzJubGlUaDlCRkZtYTYzRWpHQW0xU3pLcTlnWEk2emQzM19UMzlka3lnZXhlWEdCNkxuZ3ZnT2x4aFB0LXZjRzZwYkxaNmN6YmQwTEp3Mkh4alU4M1hsMW1lWXhOLU9SZm45aTd0R3ZtSEEtN21QZklyYndtQm1UcEdVRm5kU3NSYklRLTduZ0VGRGo3eXhBLWhEVEpjZHVRM1hqenc0RVMyMXQ?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Vitamin D</span> <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnJ5VEhFUlljUzMwcTRlbjJjcGxYMUR3a0NIX2d2XzRyWC1Qd2lXY2FMQzVqelV4VnlwZmhvYUZqZzJubGlUaDlCRkZtYTYzRWpHQW0xU3pLcTlnWEk2emQzM19UMzlka3lnZXhlWEdCNkxuZ3ZnT2x4aFB0LXZjRzZwYkxaNmN6YmQwTEp3Mkh4alU4M1hsMW1lWXhOLU9SZm45aTd0R3ZtSEEtN21QZklyYndtQm1UcEdVRm5kU3NSYklRLTduZ0VGRGo3eXhBLWhEVEpjZHVRM1hqenc0RVMyMXQ?oc=5)
+
+---
+
+### [Vitamin D deficiency: who needs a supplement, when to test - Pharmacy Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxPU29PR3hxMlU1NEtDdXVLQXh0Y1N2bHlwd25IcEVsYUlyTGp0bXk0QnI5Y0dFbENtZkdqeTkxSGktcDcxY2E4aUtNbmlQNnp6TWZGOG9pdFJEUFh6bVhwaHBTZnI3cW5FQTBWLTREM2hGOGhqSS1ORTkwMV9wWXQzc3VLTEFhUmNuRC16eHM4Tllpc04yZ0lIVExEdjNKTjAtaGc?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Vitamin D</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxPU29PR3hxMlU1NEtDdXVLQXh0Y1N2bHlwd25IcEVsYUlyTGp0bXk0QnI5Y0dFbENtZkdqeTkxSGktcDcxY2E4aUtNbmlQNnp6TWZGOG9pdFJEUFh6bVhwaHBTZnI3cW5FQTBWLTREM2hGOGhqSS1ORTkwMV9wWXQzc3VLTEFhUmNuRC16eHM4Tllpc04yZ0lIVExEdjNKTjAtaGc?oc=5)
+
+---
+
+### [Cancer and vitamin D: Better survival odds with adequate levels - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTFB0dzBoZFl4OXJqM01oM25VOXRORFFjQ3pIRUJCYUhxcV85dEVCeTgtS3MzODB5OFF6MHJGS2tFUlJtNUtWTzRVSUxPaWtYNWxjVzQtal9jVzFVcVhyd1J4MnRPTEc3c3VUTDdyTzNuWFpaNDdHdmt2OEtOd2s4WG8?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Vitamin D</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTFB0dzBoZFl4OXJqM01oM25VOXRORFFjQ3pIRUJCYUhxcV85dEVCeTgtS3MzODB5OFF6MHJGS2tFUlJtNUtWTzRVSUxPaWtYNWxjVzQtal9jVzFVcVhyd1J4MnRPTEc3c3VUTDdyTzNuWFpaNDdHdmt2OEtOd2s4WG8?oc=5)
+
+---
+
+### [5 Unexpected Ways A Vitamin D Deficiency Impacts Men’s Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNmxnSjJ1VkVfbnU0MXYyeTJSVjQ3WWVKMjdwN2VRVU80d3JlYUFqTFY2TWFBTnpoaEd4MkdmVEtldXNmd0ljcmhkQkxtM1gxV1Z1c2FTLVdBRnEwd182Zy1FWldwV3dhTVFCdWk0WGhzM0l6WUp5bmZlTVdobGZnODBGWG9DbE9falR2WHFzLXRyYjFrX1pOSkxsTVRTZDZaOGFJYTBnNlBOWjhlR2c?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Vitamin D</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNmxnSjJ1VkVfbnU0MXYyeTJSVjQ3WWVKMjdwN2VRVU80d3JlYUFqTFY2TWFBTnpoaEd4MkdmVEtldXNmd0ljcmhkQkxtM1gxV1Z1c2FTLVdBRnEwd182Zy1FWldwV3dhTVFCdWk0WGhzM0l6WUp5bmZlTVdobGZnODBGWG9DbE9falR2WHFzLXRyYjFrX1pOSkxsTVRTZDZaOGFJYTBnNlBOWjhlR2c?oc=5)
+
+---
+
+### [Fresh herring is healthier than sardines: Scientists have identified the fish that is best at addressing vitamin D deficiency](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkl6ZDd1cGVJbi1KR3NyZDdSMzhzU254UjZtVUhSaFB5NXRNTElRUHRlV015dmpDTUFhWV90MHNFRnNwWG1SZVZ3cFZwSzFnTW96aFBhaThBeHNid2NKSjNrMG5NaEZ2QzhGc2hIR3ZJZmEzSHlpbUV5bTBmWGNZWG5jbWFDU2pKSUpmcG1MQV9vbnBkdTNhVXBMSktQVWc?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Vitamin D</span> <span class="news-indication-tag">vitamin D deficiency</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkl6ZDd1cGVJbi1KR3NyZDdSMzhzU254UjZtVUhSaFB5NXRNTElRUHRlV015dmpDTUFhWV90MHNFRnNwWG1SZVZ3cFZwSzFnTW96aFBhaThBeHNid2NKSjNrMG5NaEZ2QzhGc2hIR3ZJZmEzSHlpbUV5bTBmWGNZWG5jbWFDU2pKSUpmcG1MQV9vbnBkdTNhVXBMSktQVWc?oc=5)
+
+---
+
+### [Key signs that you are overdosing on Vitamin D following warning](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY090VHAxSGhwQVF1UnhtaUhoa3hZNnlqVDhGeHNGYTJUYVFWVzk5ZFRJNW00b1dJX3pId1hPY244T01aSlN4Qkl6S1dCWEQxV3cwOTNWZXFjS05aQ3l1eGJLODdranZJUWdMUTNsWXJUMWd0ejZ6cm9GQ2owZ0t4bVpTWXk1cGItNXROcEdrd1NaYTVqd2lCZTQ0S2kzVVp0LXhmUndVcXVicy1ERkVkd05nb3JtZ08w?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Vitamin D</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY090VHAxSGhwQVF1UnhtaUhoa3hZNnlqVDhGeHNGYTJUYVFWVzk5ZFRJNW00b1dJX3pId1hPY244T01aSlN4Qkl6S1dCWEQxV3cwOTNWZXFjS05aQ3l1eGJLODdranZJUWdMUTNsWXJUMWd0ejZ6cm9GQ2owZ0t4bVpTWXk1cGItNXROcEdrd1NaYTVqd2lCZTQ0S2kzVVp0LXhmUndVcXVicy1ERkVkd05nb3JtZ08w?oc=5)
+
+---
+
+### [Meta-Analysis Links Lower Vitamin D Levels to Pediatric Vernal Keratoconjunctivitis](https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3kxMlQ0QlprTEdhVXRZazJRb0V3bExua1JnWWFWU2phbEwwc0NCWkxFNzVIeE1HSUVNVnhlWjBMNjNkMmNPMVR5TWUzZDY3bEY2a3dPUGV1d1V3ZnJyMkx6NG9VNS1mUlF5c1A3b3ZWbGFfSDJycWFEd3EzYzkwZWlKbVVwZ0x0MUltcGp2MGM3ZU94bm15b3preXphczRVZzR2el9wUW03YnhO?oc=5)
+
+2026-12-06 <span class="news-drug-tag">Vitamin D</span> <span class="news-indication-tag">vernal keratoconjunctivitis</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3kxMlQ0QlprTEdhVXRZazJRb0V3bExua1JnWWFWU2phbEwwc0NCWkxFNzVIeE1HSUVNVnhlWjBMNjNkMmNPMVR5TWUzZDY3bEY2a3dPUGV1d1V3ZnJyMkx6NG9VNS1mUlF5c1A3b3ZWbGFfSDJycWFEd3EzYzkwZWlKbVVwZ0x0MUltcGp2MGM3ZU94bm15b3preXphczRVZzR2el9wUW03YnhO?oc=5)
+
+---
 
 ### [Association of Antenatal Vitamin D Levels With Maternal, Obstetric, and Neonatal Outcomes: A Retrospective Observational Study](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVnp6NEQxNmdFd25NMWg1Nm9NbTU0c1NpZG1GZENYUU5WeEVsYkpwSy0zV29IT1RFU0Q3bGZxSDJ1bE40cGlGSmE1c21FMXh3MXNCZUpZTGNxbVNxbzlZVF9Zb3p3bXNGNTlQYkdla0VyejA5Y19iYzJIRWlvOVFfcUtxVTlwdnRVSXhNTnFtR3cwLUZWTHBwNkNDanJjV0lkY095MkRrX29wdHZzZG42cjNLUlRZbFg0UXVnVDdkYjkxT2xkTWxMVUhKU3d2ZzJRb2U4SHh2NkFPMU5jaXJvTXhBSW14bkpsdkZqaDZVMG9pMWFf?oc=5)
 

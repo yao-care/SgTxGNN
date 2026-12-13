@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivaroxaban. 4 predicted indications."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Rivaroxaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Rivaroxaban?">
-<strong>Rivaroxaban</strong> currently has <strong>24 news articles</strong>, with 4 predicted indications.
+<strong>Rivaroxaban</strong> currently has <strong>27 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (27)
+
+### [Uric Acid Measurement Assay Kits Market Forecast to 2035, Driven by Gout and Metabolic Syndrome Prevalence](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0UjJpbHQwak1mcFl6YWtUNWZFbmRWOTI0UHlWVUVPdExPYVE5ZXRkYTJMR1FGQXpPTlJTclNpbWw1RVRHaGZkalZGNU1aMnA4WDN5eURmR2FaUUFzbnY4amptN1A0YUt1dm9WdFF2VUdKdXh5ZHdxVjJFbG9ZNUFCMUdHQldybkNSRU9pemlJeUJ6eVZ2dG9rWWlISmswb3dfWkt6UjF0ZDg4TXd1eVU5Sm5qVXVjWVNRdXJkaEtYMFpibWZMNmY1SDFH?oc=5)
+
+2026-12-12 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0UjJpbHQwak1mcFl6YWtUNWZFbmRWOTI0UHlWVUVPdExPYVE5ZXRkYTJMR1FGQXpPTlJTclNpbWw1RVRHaGZkalZGNU1aMnA4WDN5eURmR2FaUUFzbnY4amptN1A0YUt1dm9WdFF2VUdKdXh5ZHdxVjJFbG9ZNUFCMUdHQldybkNSRU9pemlJeUJ6eVZ2dG9rWWlISmswb3dfWkt6UjF0ZDg4TXd1eVU5Sm5qVXVjWVNRdXJkaEtYMFpibWZMNmY1SDFH?oc=5)
+
+---
 
 ### [After PCI, Rivaroxaban Plus Clopidogrel Met Bleeding Noninferiority vs Aspirin Plus Clopidogrel](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0lhOEIxSXp5MURFamtnSDFVYnNkbllwdk1lZ0xucWVfMXVQSkJ0QVRTLVZYaHJDczNZV0tzZ0tHbGRNVVlHam83WGlsY3JzM2pTQ3RiRUpHR3dldm9YTjduZnVPUVpuQ0lfRzRYT3ZOdFNWb19id1Y2Z2c5ajRWWFZvV3hwajViVW1sYVlsaXp2TDhTUGw1Si1FVVVRSkdZR1VTdl9BMkZ3S3lEM1Y3aXdqQ2hhOGFJeEFz?oc=5)
 
@@ -45,6 +55,16 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <span class="news-basis">Link: “rivaroxaban” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0lhOEIxSXp5MURFamtnSDFVYnNkbllwdk1lZ0xucWVfMXVQSkJ0QVRTLVZYaHJDczNZV0tzZ0tHbGRNVVlHam83WGlsY3JzM2pTQ3RiRUpHR3dldm9YTjduZnVPUVpuQ0lfRzRYT3ZOdFNWb19id1Y2Z2c5ajRWWFZvV3hwajViVW1sYVlsaXp2TDhTUGw1Si1FVVVRSkdZR1VTdl9BMkZ3S3lEM1Y3aXdqQ2hhOGFJeEFz?oc=5)
+
+---
+
+### [Higher Uric Acid Linked to Dyslipidemia in Chinese Health-Exam Adults](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGlpTndzaFJ6dzFaMEltMUN2bDdaLVdxOE83QWxQQkVIRTB1a3BlWm0xZm1ET0pZd1Vud1RWQ1MzLTRwcThVVUFCNW43YUFfQWthQkx2YlF2eWFtZ20ycXIzRmd0UE5mLUFzVnktbXJFbmpJUXBBeV9xcVd0ZWdHRF85ck0xWmstc0dlbENLamQ1bENaYklCN3Zn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGlpTndzaFJ6dzFaMEltMUN2bDdaLVdxOE83QWxQQkVIRTB1a3BlWm0xZm1ET0pZd1Vud1RWQ1MzLTRwcThVVUFCNW43YUFfQWthQkx2YlF2eWFtZ20ycXIzRmd0UE5mLUFzVnktbXJFbmpJUXBBeV9xcVd0ZWdHRF85ck0xWmstc0dlbENLamQ1bENaYklCN3Zn?oc=5)
 
 ---
 
@@ -175,6 +195,16 @@ Source: [Investing.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVF
 <span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDJfcklrRHFXdTJsZzZSZEtjb3BxcF9PZG5nNU1LRUNYc2UwNHhka0txOUZKd2xFWGNJUkljWHNXd1RJVHZJclNCTmdTS3FleGI1YUJRNi1FYnkyd0liekZrYkFvWWVRS3U3QzJNZjdqOHY0Y1VCNVNWckh2aFRPZkFRM0piZ1NBeUZ4SVlERmlEQkwwaWZFTjI4dGJrNFp0NWJPYk05ekJBMmFM?oc=5)
+
+---
+
+### [Maintain stable uric acid control by eating eggs, avoid these 3 types of meat](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NPVDAyQVlXb1ptLTlrZGVpRHhIRk1VYm1iN1N5TXR2WmpPMy12T3R2eVNLQTZKTm9Md296cldZMG9aMWJmQk13UVQ3LWVoeHQ1Mmc1RXF5WU9ZUDVRUkNqUDUxQjktUERQYXE2UGlHTUQ3VGNFRGg5MnVBT1luWm9zb2VGM3J0T0JZMVJGOGJTemo4SEE4dXAwR1ZFYV9RSnVJX2toZzgwNkQy?oc=5)
+
+2026-12-06 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NPVDAyQVlXb1ptLTlrZGVpRHhIRk1VYm1iN1N5TXR2WmpPMy12T3R2eVNLQTZKTm9Md296cldZMG9aMWJmQk13UVQ3LWVoeHQ1Mmc1RXF5WU9ZUDVRUkNqUDUxQjktUERQYXE2UGlHTUQ3VGNFRGg5MnVBT1luWm9zb2VGM3J0T0JZMVJGOGJTemo4SEE4dXAwR1ZFYV9RSnVJX2toZzgwNkQy?oc=5)
 
 ---
 

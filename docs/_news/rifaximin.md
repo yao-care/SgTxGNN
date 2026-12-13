@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifaximin. 6 predicted indications."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Rifaximin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Rifaximin?">
-<strong>Rifaximin</strong> currently has <strong>40 news articles</strong>, with 6 predicted indications.
+<strong>Rifaximin</strong> currently has <strong>41 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Rifaximin with the latest he
 <p><a href="{{ '/drugs/rifaximin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [Small Study Tests Cytokine Profiles for Hepatitis B Fibrosis Stratification](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG1LV285aFR2dmZEN2RCbDYzcHJjelhrazJUQXc3TTRDYTVvaXQtUlZNaE44MUFHaW9nZWdIWEFzU1RsRDV6VzlwNmxVSm9ma1JyOEp3cGt1cFhsWTRuVnBuMkVXTjNHUHpXX1NzS25tS05aNEN4X2ZSbHQxLWdWX1ZtYjlRY0JCQkM5YzdrcDNaaDRycXRMeDhxRG43eHBaUFE?oc=5)
 
@@ -97,6 +97,16 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwgFB
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5)
+
+---
+
+### [Assessment of Vitamin D Levels in Adult Sudanese Patients With Chronic Liver Disease at Kosti Teaching Hospital](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnJ5VEhFUlljUzMwcTRlbjJjcGxYMUR3a0NIX2d2XzRyWC1Qd2lXY2FMQzVqelV4VnlwZmhvYUZqZzJubGlUaDlCRkZtYTYzRWpHQW0xU3pLcTlnWEk2emQzM19UMzlka3lnZXhlWEdCNkxuZ3ZnT2x4aFB0LXZjRzZwYkxaNmN6YmQwTEp3Mkh4alU4M1hsMW1lWXhOLU9SZm45aTd0R3ZtSEEtN21QZklyYndtQm1UcEdVRm5kU3NSYklRLTduZ0VGRGo3eXhBLWhEVEpjZHVRM1hqenc0RVMyMXQ?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Vitamin D</span> <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnJ5VEhFUlljUzMwcTRlbjJjcGxYMUR3a0NIX2d2XzRyWC1Qd2lXY2FMQzVqelV4VnlwZmhvYUZqZzJubGlUaDlCRkZtYTYzRWpHQW0xU3pLcTlnWEk2emQzM19UMzlka3lnZXhlWEdCNkxuZ3ZnT2x4aFB0LXZjRzZwYkxaNmN6YmQwTEp3Mkh4alU4M1hsMW1lWXhOLU9SZm45aTd0R3ZtSEEtN21QZklyYndtQm1UcEdVRm5kU3NSYklRLTduZ0VGRGo3eXhBLWhEVEpjZHVRM1hqenc0RVMyMXQ?oc=5)
 
 ---
 

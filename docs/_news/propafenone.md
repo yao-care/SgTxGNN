@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Propafenone News
@@ -32,13 +32,23 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <li>Prinzmetal angina</li>
 <li>arrhythmogenic right ventricular cardiomyopathy</li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
-<li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
+<li>trichotillomania</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Vitamin D Levels Track Cognitive Scores in Heart Failure Study](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Vitamin D</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+---
 
 ### [Intravascular Imaging-Guided Versus Angiography-Guided Percutaneous Coronary Intervention in Left Main Coronary Artery Disease: A Narrative Review](https://news.google.com/rss/articles/CBMikgJBVV95cUxPemlyRmJOcWw1clVEZmVWQUJvTFJlbk0tNEE5U1NGbGJZZnVERHdRVFQ3R3V4TFFybVI5YkI3aGsxeTctZFBrRXFWWHJjSW1vSVkxckhGRDlyWjd6LUxzOFU5dkxXNVRzWmZHUFUxSE1nSXczLXBXUWJEaVRnU3JZZHpCTzBubzgtbmpsX2FaN29La0ZzRVpzWGFoTGJ5YUZHY05qYVpnNjJzbnhBNzEzMFAybXplaHBHbi14SDVCME5xeERIUGtucXFYWkNJemViSDVvTlY5eERSUWc4dVRlSzhBZmFtMjdkNlpudkJKdDMzVF9pSjlJTS1xZVJvYjBIRzdyVHJCaUYxNTltUVpObE9B?oc=5)
 
@@ -310,6 +320,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndw
 
 ---
 
+### [Cardiac Arrest/Heart Disease - Don McLean - Experts Available | Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
+
+2026-12-11 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
+
+---
+
 ### [George Wendt Dead at 76: The Cardiac Arrest That Took Cheers’ Norm - The Union Star](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUQ3eWw2U211MS1hQ1g3a1ZCeldNYk9TMzN3YmZTWXRDeUxfdFZmZkNhSlVzNFNUdlNndzhoUkFMNFZxN0hiZUlTN2U5YWMtS1JQbExTUVJDZktXRG40WmpOMVJYcHphRHhYa0tRdFdnSHlOZ2tHUVM2dFc4NFlscm5NMC1GaldsaGRmTXhVcU9Ya21ENEVwNWR3?oc=5)
 
 2026-12-11 <span class="news-indication-tag">cardiac</span>
@@ -390,6 +410,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [MUSC Health tests new treatment for ventricular tachycardia - The Times and Democrat](https://news.google.com/rss/articles/CBMijgFBVV95cUxPemw2aFlYT0kzMFNqVzZWdlRWTk14Y2NTSC1lVktZeUkxeGxURG50ZWhqOGc4a1NkU3NGSXJIVzBKT1UyTFlHMExZbjdNN2ZZS3h1ZHBZTzhNQjY5NWhFS0NsX2ZKYUk5bnB2SXdWZ0pESWNnVS1jWF9zNi1rQUdSUGJmSEFfTnphTWNMRDZB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ventricular tachycardia</span>
+
+<span class="news-basis">Link: “ventricular tachycardia” → original (approved) indication</span>
+
+Source: [The Times and Democrat](https://news.google.com/rss/articles/CBMijgFBVV95cUxPemw2aFlYT0kzMFNqVzZWdlRWTk14Y2NTSC1lVktZeUkxeGxURG50ZWhqOGc4a1NkU3NGSXJIVzBKT1UyTFlHMExZbjdNN2ZZS3h1ZHBZTzhNQjY5NWhFS0NsX2ZKYUk5bnB2SXdWZ0pESWNnVS1jWF9zNi1rQUdSUGJmSEFfTnphTWNMRDZB?oc=5)
+
+---
+
 ### [Dietary Exposure To Common Food Contaminants Linked To Hypertension, Diabetes, And Cardiovascular Disease - Eurasia Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOUtaSEFYLVQ5Z3RoQUhsYlQxaDFjTkVWN1hBczJzVk85TUp6UWdjV3ZieHc1RzhIVE5KS3hHUzd4Q3V1dXpnTXV0WDllM3hDZS03ODM3dDZoVkY2a1ZmVzl3V0NkNkRmQkpXazc3MlBTLTdwWDFRcDdFaHJQNk01RjJ6X3dhQWY5YVZDR29iWTRobGNWTzNaWVdDTUpBb0h0dlNBVk9STlZ5eHQ3dVRsWXl1b2FzbWhXWHA0Nm5jaHZFVVpQd3FfTXBtM09LZmhfZXJsTzU2anV0TFk?oc=5)
 
 2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
@@ -430,6 +460,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxNU
 
 ---
 
+### [How Ryanozole Selectively Inhibits Cardiac RyR2 Channels - Scientific Frontline](https://news.google.com/rss/articles/CBMiW0FVX3lxTFByUVNlbFpJZll0LTRXTElVT1l3NFBmRFpDczRJTzcwYUNXU0FsQS1jMG1ibnJ1ZWNtY2tjZ3R3MUljT1ZrREhKY1djaUFUQ3h0NHZrS21FMmlWdlk?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Scientific Frontline](https://news.google.com/rss/articles/CBMiW0FVX3lxTFByUVNlbFpJZll0LTRXTElVT1l3NFBmRFpDczRJTzcwYUNXU0FsQS1jMG1ibnJ1ZWNtY2tjZ3R3MUljT1ZrREhKY1djaUFUQ3h0NHZrS21FMmlWdlk?oc=5)
+
+---
+
 ### [Arslon develops AI tool to detect coronary artery disease from ECG data](https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEl2T3g5ZUVNTE9HejZrU3FwUXpzaXY0bkRnUkw4OFZLTnYzWXZnMl9naTlaYkE4ZzFMNkFQR083Tzdzb0tWZzdoampTS0ZNdUhzWHh3RzhuSkZpTS1SUGhrbnctWlo1SDlQSDVnUnJXQ3EzdTltbjN4bHhDSFBYcEp30gGWAUFVX3lxTFBCX2JJalYwR0UzVzl1LU1PY2dmLU95cmJPWVg2MnZTTXFFSmZqQndfX2NrMWs1Sy11MzR1OW1tTjhJS2hiVDF0Y0YtYzNjcXBFV0xpdElCR2hZM2NlYm9DazVvZUhfV1c5bFdOVHBZSDY0Vm5yQkZoaUJfNXF3SkYtcEszVHd2bnJSYzd5VkJfaEpPLWdrUQ?oc=5)
 
 2026-12-06 <span class="news-indication-tag">coronary artery disease</span>
@@ -460,6 +500,16 @@ Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2
 
 ---
 
+### [Three Inflammatory Blood Biomarkers Linked to Prevalent Cardiovascular Disease in LMM-AO](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc085ak5QZFJlSnphZ0pqYnlGZnh0VV9PYXdUUWUzVjk5djdOX011cmp2d3hrMm4xd2hzbHB3LXFBdDJhU1dyNmxSTUtJOWV2alI1MnZpR0FuUlFueV9OVjZ2Y2w2QXFkeDVUQzdYMDJENXE5c3ZleVpBWXdZU01lRHJLYXc2bjF0ZUhORWFEaGpKTEU3c2tsWmcxYWRWcVVjVUpkb0drcXY2UzJieV9fNjF2OA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc085ak5QZFJlSnphZ0pqYnlGZnh0VV9PYXdUUWUzVjk5djdOX011cmp2d3hrMm4xd2hzbHB3LXFBdDJhU1dyNmxSTUtJOWV2alI1MnZpR0FuUlFueV9OVjZ2Y2w2QXFkeDVUQzdYMDJENXE5c3ZleVpBWXdZU01lRHJLYXc2bjF0ZUhORWFEaGpKTEU3c2tsWmcxYWRWcVVjVUpkb0drcXY2UzJieV9fNjF2OA?oc=5)
+
+---
+
 ### [Review Finds Uneven Evidence for Copper-Driven Cell Death in Cardiovascular Disease](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVdTN0xGOTB1N1dITjhzSTIta2V2SzU2NW9tSFNMSUo3NUcxa3RrSGg5T2xhdk5nTlFORUhHXzNKNUpHWjBzQVZLak9hbDNRalJUNEhWZFM4U05HRnV5NEQyTVBJX0FuZlpsSXE4WWx1c3ZiRmFtRTk5blg3MWRpamszZDZsSF9ndEltWEZVRGFTWHBXaktQQlI1QzJhRWptaGh1RVRab1hjWGFP?oc=5)
 
 2026-12-06 <span class="news-drug-tag">Copper</span> <span class="news-indication-tag">cardiovascular disease</span>
@@ -487,56 +537,6 @@ Source: [mcgoo.com.au](https://news.google.com/rss/articles/CBMizgFBVV95cUxObnV6
 <span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
-
----
-
-### [Can kidney disease trigger cardiac arrest? Doctors explain after Madan Mitra's death - Mathrubhumi English](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWFIWlNaeHZUX2dRLVhaMjFXX0JUbnpDSXRxZFFiZDUzRjNhblpHanZUaWU2T2NZMXNLYXJ3TlJmZmVhNkxDRDBpN0U1UjExdWFIYnBzNFBmZWRVMXowNG8yWDVxZ2ROSDZ5MFFXV1JXYmJKX3B6QTRkdUNTZktCWDBGLV9NOGt6MEZnNUVVTEg4OXFvMnBOQ3Zqb3JOVjQ2bmlUNkYxXzBNVDJE0gGyAUFVX3lxTE9CVTdXSlJ5Z3dmbzNxZTdZUDdzUndTNzQ0MWdDdHFqVmNhZnY0X1RvQzJFZmd3aTBGa3BmcGJhOURidGRUZWZSVkxBa1EtSzJzNlFrcEJsZk9KVEVQeGpyUDhaaWp4blg4VXd4SlVwWEdNRjdKb05LRU4zeXVTeElVdVUwcmNxS3NQVkxSZDROemlkamVFV3FELWRzUTY4MnZYQTNfWmgtZmdvS1pUMjI5Wmc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cardiac</span>
-
-<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Mathrubhumi English](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWFIWlNaeHZUX2dRLVhaMjFXX0JUbnpDSXRxZFFiZDUzRjNhblpHanZUaWU2T2NZMXNLYXJ3TlJmZmVhNkxDRDBpN0U1UjExdWFIYnBzNFBmZWRVMXowNG8yWDVxZ2ROSDZ5MFFXV1JXYmJKX3B6QTRkdUNTZktCWDBGLV9NOGt6MEZnNUVVTEg4OXFvMnBOQ3Zqb3JOVjQ2bmlUNkYxXzBNVDJE0gGyAUFVX3lxTE9CVTdXSlJ5Z3dmbzNxZTdZUDdzUndTNzQ0MWdDdHFqVmNhZnY0X1RvQzJFZmd3aTBGa3BmcGJhOURidGRUZWZSVkxBa1EtSzJzNlFrcEJsZk9KVEVQeGpyUDhaaWp4blg4VXd4SlVwWEdNRjdKb05LRU4zeXVTeElVdVUwcmNxS3NQVkxSZDROemlkamVFV3FELWRzUTY4MnZYQTNfWmgtZmdvS1pUMjI5Wmc?oc=5)
-
----
-
-### [3.7M Women Reveal Pregnancy Symptom That Doubles Risk Of Cardiac Event](https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGxsWFIyU1FwREJPVV9qOUd1V2dOM3B1X0ZfYUVSRWh6SGwtN3dtcjdYZ2tuTGYwSkZtRWI0N1VSS2RYTkItUG1VTW5EQ1FoS1NmRHc1Y3hRdEZhYkJUU0FQblFmdjR2bGpmVVVtRW4zQlRQZXg2djA3bDExWDRnU09MSWloVW8wMUxDWGVWRVVabGJTTHBPemt3elVKYmU1VGpGYVV0NTkwaFgyTUctbA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cardiac</span>
-
-<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGxsWFIyU1FwREJPVV9qOUd1V2dOM3B1X0ZfYUVSRWh6SGwtN3dtcjdYZ2tuTGYwSkZtRWI0N1VSS2RYTkItUG1VTW5EQ1FoS1NmRHc1Y3hRdEZhYkJUU0FQblFmdjR2bGpmVVVtRW4zQlRQZXg2djA3bDExWDRnU09MSWloVW8wMUxDWGVWRVVabGJTTHBPemt3elVKYmU1VGpGYVV0NTkwaFgyTUctbA?oc=5)
-
----
-
-### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
-
----
-
-### [A Double-Edged Picture: Stroke and Cardiac Care in Caserta Hospitals - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPby1jY0taZ01pRGZFZEN6Z3dNTXJXbXpIRWV1Yzd2ZU9HNGpXMjA1WWJtaENzWGJYMGZ2bnpkcEo1UTRuLW94MS1uSGstRVlTTTJuT2dER3VCZVhsTlVaekR2YlNiWlkyQTFGSEJOTkpVWjFzc0Z4cmJHNDJ2YWE3LUpjdGtEOThCT0sxM0hVcTRoOVVIYlZUTUtIRGNzbjdmcU1wSlZJVmhiTXcy0gGyAUFVX3lxTE8yRUpRU3JLOHVIZWs4emFjdndxZ25oRzE2bGhuZFhCbENJSnZpY1JXUW05Qm00WEowTkttNzJ0TXdPRzc2aUZrQ1FrcExQT2t2Y2U3c2VyZEJMeHVfLXlweUJrV19XVFRRRHhkWk9DUTBvSVZlUlFFNzB0b2s2em5PUE9haEdGeGpJMERUcEJCZjZGMU1YM3I0Z2VWMTl0cWRmRHJpZjZQZHZPVWNCSUgzdUE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cardiac</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPby1jY0taZ01pRGZFZEN6Z3dNTXJXbXpIRWV1Yzd2ZU9HNGpXMjA1WWJtaENzWGJYMGZ2bnpkcEo1UTRuLW94MS1uSGstRVlTTTJuT2dER3VCZVhsTlVaekR2YlNiWlkyQTFGSEJOTkpVWjFzc0Z4cmJHNDJ2YWE3LUpjdGtEOThCT0sxM0hVcTRoOVVIYlZUTUtIRGNzbjdmcU1wSlZJVmhiTXcy0gGyAUFVX3lxTE8yRUpRU3JLOHVIZWs4emFjdndxZ25oRzE2bGhuZFhCbENJSnZpY1JXUW05Qm00WEowTkttNzJ0TXdPRzc2aUZrQ1FrcExQT2t2Y2U3c2VyZEJMeHVfLXlweUJrV19XVFRRRHhkWk9DUTBvSVZlUlFFNzB0b2s2em5PUE9haEdGeGpJMERUcEJCZjZGMU1YM3I0Z2VWMTl0cWRmRHJpZjZQZHZPVWNCSUgzdUE?oc=5)
-
----
-
-### [Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
-2026-12-03 <span class="news-indication-tag">trichotillomania</span>
-
-<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
-
-Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
 
 ---
 

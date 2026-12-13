@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "coronary artery disease (heart disease) News"
+title: "heart failure (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about coronary artery disease (heart disease). 50 articles, 1 related drugs."
+description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
-# coronary artery disease (heart disease) News
+# heart failure (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about coronary artery disease (heart disease)?">
-<strong>coronary artery disease (heart disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
+<strong>heart failure (heart disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “coronary artery disease” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “heart failure” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “coronary artery diseas
 </div>
 
 ## Related News (50)
+
+### [Vitamin D Levels Track Cognitive Scores in Heart Failure Study](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+---
 
 ### [Intravascular Imaging-Guided Versus Angiography-Guided Percutaneous Coronary Intervention in Left Main Coronary Artery Disease: A Narrative Review](https://news.google.com/rss/articles/CBMikgJBVV95cUxPemlyRmJOcWw1clVEZmVWQUJvTFJlbk0tNEE5U1NGbGJZZnVERHdRVFQ3R3V4TFFybVI5YkI3aGsxeTctZFBrRXFWWHJjSW1vSVkxckhGRDlyWjd6LUxzOFU5dkxXNVRzWmZHUFUxSE1nSXczLXBXUWJEaVRnU3JZZHpCTzBubzgtbmpsX2FaN29La0ZzRVpzWGFoTGJ5YUZHY05qYVpnNjJzbnhBNzEzMFAybXplaHBHbi14SDVCME5xeERIUGtucXFYWkNJemViSDVvTlY5eERSUWc4dVRlSzhBZmFtMjdkNlpudkJKdDMzVF9pSjlJTS1xZVJvYjBIRzdyVHJCaUYxNTltUVpObE9B?oc=5)
 
@@ -248,6 +256,14 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndw
 
 ---
 
+### [Cardiac Arrest/Heart Disease - Don McLean - Experts Available | Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
+
+2026-12-11
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
+
+---
+
 ### [George Wendt Dead at 76: The Cardiac Arrest That Took Cheers’ Norm - The Union Star](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUQ3eWw2U211MS1hQ1g3a1ZCeldNYk9TMzN3YmZTWXRDeUxfdFZmZkNhSlVzNFNUdlNndzhoUkFMNFZxN0hiZUlTN2U5YWMtS1JQbExTUVJDZktXRG40WmpOMVJYcHphRHhYa0tRdFdnSHlOZ2tHUVM2dFc4NFlscm5NMC1GaldsaGRmTXhVcU9Ya21ENEVwNWR3?oc=5)
 
 2026-12-11
@@ -344,6 +360,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxNU
 
 ---
 
+### [How Ryanozole Selectively Inhibits Cardiac RyR2 Channels - Scientific Frontline](https://news.google.com/rss/articles/CBMiW0FVX3lxTFByUVNlbFpJZll0LTRXTElVT1l3NFBmRFpDczRJTzcwYUNXU0FsQS1jMG1ibnJ1ZWNtY2tjZ3R3MUljT1ZrREhKY1djaUFUQ3h0NHZrS21FMmlWdlk?oc=5)
+
+2026-12-06
+
+Source: [Scientific Frontline](https://news.google.com/rss/articles/CBMiW0FVX3lxTFByUVNlbFpJZll0LTRXTElVT1l3NFBmRFpDczRJTzcwYUNXU0FsQS1jMG1ibnJ1ZWNtY2tjZ3R3MUljT1ZrREhKY1djaUFUQ3h0NHZrS21FMmlWdlk?oc=5)
+
+---
+
 ### [Arslon develops AI tool to detect coronary artery disease from ECG data](https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEl2T3g5ZUVNTE9HejZrU3FwUXpzaXY0bkRnUkw4OFZLTnYzWXZnMl9naTlaYkE4ZzFMNkFQR083Tzdzb0tWZzdoampTS0ZNdUhzWHh3RzhuSkZpTS1SUGhrbnctWlo1SDlQSDVnUnJXQ3EzdTltbjN4bHhDSFBYcEp30gGWAUFVX3lxTFBCX2JJalYwR0UzVzl1LU1PY2dmLU95cmJPWVg2MnZTTXFFSmZqQndfX2NrMWs1Sy11MzR1OW1tTjhJS2hiVDF0Y0YtYzNjcXBFV0xpdElCR2hZM2NlYm9DazVvZUhfV1c5bFdOVHBZSDY0Vm5yQkZoaUJfNXF3SkYtcEszVHd2bnJSYzd5VkJfaEpPLWdrUQ?oc=5)
 
 2026-12-06
@@ -365,6 +389,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNc
 2026-12-06
 
 Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
+
+---
+
+### [Three Inflammatory Blood Biomarkers Linked to Prevalent Cardiovascular Disease in LMM-AO](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc085ak5QZFJlSnphZ0pqYnlGZnh0VV9PYXdUUWUzVjk5djdOX011cmp2d3hrMm4xd2hzbHB3LXFBdDJhU1dyNmxSTUtJOWV2alI1MnZpR0FuUlFueV9OVjZ2Y2w2QXFkeDVUQzdYMDJENXE5c3ZleVpBWXdZU01lRHJLYXc2bjF0ZUhORWFEaGpKTEU3c2tsWmcxYWRWcVVjVUpkb0drcXY2UzJieV9fNjF2OA?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc085ak5QZFJlSnphZ0pqYnlGZnh0VV9PYXdUUWUzVjk5djdOX011cmp2d3hrMm4xd2hzbHB3LXFBdDJhU1dyNmxSTUtJOWV2alI1MnZpR0FuUlFueV9OVjZ2Y2w2QXFkeDVUQzdYMDJENXE5c3ZleVpBWXdZU01lRHJLYXc2bjF0ZUhORWFEaGpKTEU3c2tsWmcxYWRWcVVjVUpkb0drcXY2UzJieV9fNjF2OA?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzV
 2026-12-04
 
 Source: [Mathrubhumi English](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWFIWlNaeHZUX2dRLVhaMjFXX0JUbnpDSXRxZFFiZDUzRjNhblpHanZUaWU2T2NZMXNLYXJ3TlJmZmVhNkxDRDBpN0U1UjExdWFIYnBzNFBmZWRVMXowNG8yWDVxZ2ROSDZ5MFFXV1JXYmJKX3B6QTRkdUNTZktCWDBGLV9NOGt6MEZnNUVVTEg4OXFvMnBOQ3Zqb3JOVjQ2bmlUNkYxXzBNVDJE0gGyAUFVX3lxTE9CVTdXSlJ5Z3dmbzNxZTdZUDdzUndTNzQ0MWdDdHFqVmNhZnY0X1RvQzJFZmd3aTBGa3BmcGJhOURidGRUZWZSVkxBa1EtSzJzNlFrcEJsZk9KVEVQeGpyUDhaaWp4blg4VXd4SlVwWEdNRjdKb05LRU4zeXVTeElVdVUwcmNxS3NQVkxSZDROemlkamVFV3FELWRzUTY4MnZYQTNfWmgtZmdvS1pUMjI5Wmc?oc=5)
-
----
-
-### [3.7M Women Reveal Pregnancy Symptom That Doubles Risk Of Cardiac Event](https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGxsWFIyU1FwREJPVV9qOUd1V2dOM3B1X0ZfYUVSRWh6SGwtN3dtcjdYZ2tuTGYwSkZtRWI0N1VSS2RYTkItUG1VTW5EQ1FoS1NmRHc1Y3hRdEZhYkJUU0FQblFmdjR2bGpmVVVtRW4zQlRQZXg2djA3bDExWDRnU09MSWloVW8wMUxDWGVWRVVabGJTTHBPemt3elVKYmU1VGpGYVV0NTkwaFgyTUctbA?oc=5)
-
-2026-12-04
-
-Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGxsWFIyU1FwREJPVV9qOUd1V2dOM3B1X0ZfYUVSRWh6SGwtN3dtcjdYZ2tuTGYwSkZtRWI0N1VSS2RYTkItUG1VTW5EQ1FoS1NmRHc1Y3hRdEZhYkJUU0FQblFmdjR2bGpmVVVtRW4zQlRQZXg2djA3bDExWDRnU09MSWloVW8wMUxDWGVWRVVabGJTTHBPemt3elVKYmU1VGpGYVV0NTkwaFgyTUctbA?oc=5)
-
----
-
-### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
-
-2026-12-04
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
-
----
-
-### [A Double-Edged Picture: Stroke and Cardiac Care in Caserta Hospitals - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPby1jY0taZ01pRGZFZEN6Z3dNTXJXbXpIRWV1Yzd2ZU9HNGpXMjA1WWJtaENzWGJYMGZ2bnpkcEo1UTRuLW94MS1uSGstRVlTTTJuT2dER3VCZVhsTlVaekR2YlNiWlkyQTFGSEJOTkpVWjFzc0Z4cmJHNDJ2YWE3LUpjdGtEOThCT0sxM0hVcTRoOVVIYlZUTUtIRGNzbjdmcU1wSlZJVmhiTXcy0gGyAUFVX3lxTE8yRUpRU3JLOHVIZWs4emFjdndxZ25oRzE2bGhuZFhCbENJSnZpY1JXUW05Qm00WEowTkttNzJ0TXdPRzc2aUZrQ1FrcExQT2t2Y2U3c2VyZEJMeHVfLXlweUJrV19XVFRRRHhkWk9DUTBvSVZlUlFFNzB0b2s2em5PUE9haEdGeGpJMERUcEJCZjZGMU1YM3I0Z2VWMTl0cWRmRHJpZjZQZHZPVWNCSUgzdUE?oc=5)
-
-2026-12-04
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPby1jY0taZ01pRGZFZEN6Z3dNTXJXbXpIRWV1Yzd2ZU9HNGpXMjA1WWJtaENzWGJYMGZ2bnpkcEo1UTRuLW94MS1uSGstRVlTTTJuT2dER3VCZVhsTlVaekR2YlNiWlkyQTFGSEJOTkpVWjFzc0Z4cmJHNDJ2YWE3LUpjdGtEOThCT0sxM0hVcTRoOVVIYlZUTUtIRGNzbjdmcU1wSlZJVmhiTXcy0gGyAUFVX3lxTE8yRUpRU3JLOHVIZWs4emFjdndxZ25oRzE2bGhuZFhCbENJSnZpY1JXUW05Qm00WEowTkttNzJ0TXdPRzc2aUZrQ1FrcExQT2t2Y2U3c2VyZEJMeHVfLXlweUJrV19XVFRRRHhkWk9DUTBvSVZlUlFFNzB0b2s2em5PUE9haEdGeGpJMERUcEJCZjZGMU1YM3I0Z2VWMTl0cWRmRHJpZjZQZHZPVWNCSUgzdUE?oc=5)
-
----
-
-### [Studies on Navajo Nation link uranium waste to kidney and heart disease, cleanup sees little progress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9TTk90RFZXcTR1eFJrTjU0RjU0aEJwcW1RUjRsWlp5RXkzUEYyd3ZlSkF4UWloX2l5NUwyNjFTSXhGNGZzaWhyZnZlQmIzallVNXM0V0s3c19teE9MaFRYNmo0akxCZWhnUjFRN1dNbHBKbFBiWXpUM1pfNkdJQXU2UWFWS2JudHhrY2FQZjlMUkk?oc=5)
-
-2026-12-03
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9TTk90RFZXcTR1eFJrTjU0RjU0aEJwcW1RUjRsWlp5RXkzUEYyd3ZlSkF4UWloX2l5NUwyNjFTSXhGNGZzaWhyZnZlQmIzallVNXM0V0s3c19teE9MaFRYNmo0akxCZWhnUjFRN1dNbHBKbFBiWXpUM1pfNkdJQXU2UWFWS2JudHhrY2FQZjlMUkk?oc=5)
 
 ---
 

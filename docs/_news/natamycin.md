@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natamycin. 6 predicted indications."
 permalink: /news/natamycin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Natamycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Natamycin?">
-<strong>Natamycin</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Natamycin</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Natamycin with the latest he
 <p><a href="{{ '/drugs/natamycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
 
 ### [Persistent Vulvar Sore Diagnosed as Vulvar Cancer, Later Linked to Anal Cancer in Woman in Her 30s](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkpxNm1MRlNzT29WWjQ5RGF2ZXlRMjl4VlVROURmX0xwSm4wMFdJQ2VqVXdzd01fQUQyaERsdkMtakR3d3h4QjVhNE9Ha3hsVElGeElaYU1tWG1mV20xcGQtZ1VmTmhPRXdIZ1pnWjRoM0czTWFMZzVPY2R2eGVZT0E4YlpTR2VsRmc?oc=5)
 
@@ -47,6 +47,26 @@ This page combines the AI-predicted indications for Natamycin with the latest he
 <span class="news-basis">Link: “vulvar cancer” → predicted indication “vulvar neoplasm” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkpxNm1MRlNzT29WWjQ5RGF2ZXlRMjl4VlVROURmX0xwSm4wMFdJQ2VqVXdzd01fQUQyaERsdkMtakR3d3h4QjVhNE9Ha3hsVElGeElaYU1tWG1mV20xcGQtZ1VmTmhPRXdIZ1pnWjRoM0czTWFMZzVPY2R2eGVZT0E4YlpTR2VsRmc?oc=5)
+
+---
+
+### [Inflammation in the body may signal the spread of vulvar cancer](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OYVpOOHhRb0Q5Qk4xVnM1SURydWlhU2Z5dkthOTRxTmdoU1ZXbEZCM2pDRHNpM2dsTTlfMnpaOWkwTW1BZ09ablVob2lMV2tvQ0pCczZxQVRSOGdI?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">vulvar cancer</span>
+
+<span class="news-basis">Link: “vulvar cancer” → predicted indication “vulvar neoplasm” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OYVpOOHhRb0Q5Qk4xVnM1SURydWlhU2Z5dkthOTRxTmdoU1ZXbEZCM2pDRHNpM2dsTTlfMnpaOWkwTW1BZ09ablVob2lMV2tvQ0pCczZxQVRSOGdI?oc=5) · [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3eE4xYUNiZm5XZWxUVnF5NFJsNzVySDZHV202LU9JVjJQbUFGam9zZkV1dlZ5UzZGQXhMMmdtMXBVS3pQR2ZYd1ptazBfSkpsaElNQlJqX0I?oc=5)
+
+---
+
+### [Routine blood tests may help assess vulvar cancer spread (VIDEO)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtSC1jYU5nek5oMlRuTWotcTRuMVd6aE1GZ0VrN1JSM0d4ZEx3Q2RfY28zV0lZSGZhX21XNlpYeWJVREc2RURtV1dnMThNZlBCWmpEcG5hWWs?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">vulvar cancer</span>
+
+<span class="news-basis">Link: “vulvar cancer” → predicted indication “vulvar neoplasm” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtSC1jYU5nek5oMlRuTWotcTRuMVd6aE1GZ0VrN1JSM0d4ZEx3Q2RfY28zV0lZSGZhX21XNlpYeWJVREc2RURtV1dnMThNZlBCWmpEcG5hWWs?oc=5)
 
 ---
 
