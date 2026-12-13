@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tamsulosin. 10 predicted indications."
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Tamsulosin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Tamsulosin?">
-<strong>Tamsulosin</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Tamsulosin</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Tamsulosin with the latest h
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (29)
+
+### [New Oral Pill for Hair Loss From Veradermics](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
+
+---
+
+### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [RamaOnHealthcare](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5) · [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
+
+---
 
 ### [Layers Clinics Highlights Modern Hair Transplant Techniques for Individuals Experiencing Hair Loss - ANI News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ01HUkJ4SUMtb1FSdjQwRWVIZ2hFNzZMNVlFYjdRV2lQVzQ2Z3NYLTAxOHpSOVoxbk55NjBIamxfMXd5ejV4eWNSdk9yVmN6Y1JTUTVWZFo3T0tkOExPdkozSjU2aWFVb1FVbVNaTDBUdGx3YVpSbmFqV3JDaW8yTnhvT1dFZ2kxVXpid3c3UlQtU2tlcURVMjlCSlhaMVA1X2N0NnF1bHFhV25nMnNRNmtuTkZDMGVvUEpiY0dkZlBsTjJLdWJ2c2VLb1I4WUNubjE1NFJEX0ZkbEpxUGc4cnBmek8?oc=5)
 
@@ -121,6 +141,16 @@ Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMi4gFBVV95c
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Santa Fe New Mexican](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRXdUQUZ4eXZzb0k1YVdjMUVGQUxBMFlWdDh2d19OWjl3V3VZQjRSUjBMRGxWVU9KdzJqQVZ1NTZpRVhDX0FFUVFKV2tla21iTHdCdDVGYTd4MHgxcWE1TWsyajZVaC1MOGgwQ3NSSllGeDFXdWY3RWM0QlZxY29teUxDVGFmcTBsT1ktZEN3SkJ2YUk1QUJWU3g0YkdHYzBibGZucmlfQ3l6V1ZvSGl2dDQ0cEhCam8tWkxmSW9ldnhPVTFleUQxSVF3R0tJTVlqTS1UTTZsbndfNktaMmNZTkVhaHdrbGc?oc=5)
+
+---
+
+### [Top 10 Hair Transplant Clinics in Turkey 2027 for Advanced Hair Loss - The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Irbesartan?">
-<strong>Irbesartan</strong> currently has <strong>34 news articles</strong>, with 3 predicted indications.
+<strong>Irbesartan</strong> currently has <strong>35 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Irbesartan with the latest h
 <p><a href="{{ '/drugs/irbesartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
 
 ### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
@@ -64,6 +64,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOW
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Endpoints News](https://news.google.com/rss/articles/CBMingFBVV95cUxPbF8yUkhJZC1GOTM0UlFkZndZanlET0pHRHRkRk8wUFREbmNWMGcyeF9nMkNaMktFZVlHSG5kOFNhUEM4RG9zcjYyOGN6REVISmJIZ3p5aTNmQzQ4WUlIQ2dFZjA5R0thU0VEaDRQXy1RZWZqRXJ4aWFSNmhtM2twVTg5Ml9vQlBVY3BLM1pjMEJlWnhNV1NLSVFzS3Rkdw?oc=5)
+
+---
+
+### [In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yd2xoS2d4aGxXeUZXV0swQWxaWi0yYThpUDUwaFVLMHFVcW0zaDJvdFd1eEgxRjdfUWwwVVNocHRoTW9WZ3RLYWROZWNTRDZMVWZ5Y0ZvV0F5Q3psUnJF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">autoimmune</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yd2xoS2d4aGxXeUZXV0swQWxaWi0yYThpUDUwaFVLMHFVcW0zaDJvdFd1eEgxRjdfUWwwVVNocHRoTW9WZ3RLYWROZWNTRDZMVWZ5Y0ZvV0F5Q3psUnJF?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Vinpocetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [A seemingly obvious way to reverse cognitive decline just failed a major test - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA1bFF6U3pzaVdHOENLeWdCV2JWUlU2REtSNFYwRlluaWhxaGg3ek5CYkxFWm5vMzlkVHJad1RTbjZSTVppTkRkZ0dTS3VtanhZTXBjMzE1S0I1WjZ1TWRFTEU0NzNzX3FuZktBRlQ3NA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cognitive decline</span>
+
+<span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA1bFF6U3pzaVdHOENLeWdCV2JWUlU2REtSNFYwRlluaWhxaGg3ek5CYkxFWm5vMzlkVHJad1RTbjZSTVppTkRkZ0dTS3VtanhZTXBjMzE1S0I1WjZ1TWRFTEU0NzNzX3FuZktBRlQ3NA?oc=5)
+
+---
+
+### [This simple weekly habit is linked to up to 67% lower dementia risk - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfNmpyTkloaUx3eXUyOTVVc0tiSWZNNjIycWdMMU5Xc0JGOTV5RDNtRC1ZUmpxdV9RRGx5cFRWZ2FrcVJmS3htaWdocW9teUtYallaMXFTalZBQ1Rud3lPY2E1R2JoYjNjRzhkZUdIUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfNmpyTkloaUx3eXUyOTVVc0tiSWZNNjIycWdMMU5Xc0JGOTV5RDNtRC1ZUmpxdV9RRGx5cFRWZ2FrcVJmS3htaWdocW9teUtYallaMXFTalZBQ1Rud3lPY2E1R2JoYjNjRzhkZUdIUQ?oc=5)
+
+---
 
 ### [Dementia Risk Elevated After Stroke, With Time-Varying Hazard Ratios - Neurology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUczVWg0Rjc3am5DdnhDdFJ0U3VHMU5veXdDUnJZZXBPeDdhUHRKNmFUbkZzaHY3XzVCZDNkNVRZMC1Tc3FNRTdVZWZ3aVV0Z0FsbnJNUGl0REdXQnlGOWpHdTdncVNtZ280Tkw0aWxoSF8xVi1oU2c4a1lsWkxtM0pVb2dQM29YSVRUekFYSDNxdTlONHZ2c2FqM3BheXEwMzQ0Q2ktSEV3Zw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "brain bleed (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 3 articles, 3 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 6 articles, 3 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # brain bleed (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Devon building firm fined £32k after carpenter suffered brain bleed in roof fall - Devon Live](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnFpNC1MdGRXUXRhb1p5TDVsVWRZVDVIeVZ1RThvbUJWVVNkQ3lNckpOZjVJVUswcDlYWnQyS1ZqbnViVzFXXzZMVDlPZDZHV1lwVnBsblRESG5NTGNOZTd1U29adHVYeTh3YS1VRk1YemlOYlBKV1paY1g0Qk5oTG5ITVExVFHSAYwBQVVfeXFMTW5xUHlFZjFPTGRrbE9mc0JNTW9fWjlUc1hLOHdPNWZxVzBPbHBxVkFwU1NNNGlNUVFQU0ZZOU05dGNqVnUxeTBkTHFTaHV3SnE0dnZsLWtndm5sS0pEbVVVOE5mbUlPdFdBd2JGUlBvdTZpdnRhZVhnbVRNU3l6MmtyRkdKTTdnUDhscTI?oc=5)
+
+2026-12-11
+
+Source: [Devon Live](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnFpNC1MdGRXUXRhb1p5TDVsVWRZVDVIeVZ1RThvbUJWVVNkQ3lNckpOZjVJVUswcDlYWnQyS1ZqbnViVzFXXzZMVDlPZDZHV1lwVnBsblRESG5NTGNOZTd1U29adHVYeTh3YS1VRk1YemlOYlBKV1paY1g0Qk5oTG5ITVExVFHSAYwBQVVfeXFMTW5xUHlFZjFPTGRrbE9mc0JNTW9fWjlUc1hLOHdPNWZxVzBPbHBxVkFwU1NNNGlNUVFQU0ZZOU05dGNqVnUxeTBkTHFTaHV3SnE0dnZsLWtndm5sS0pEbVVVOE5mbUlPdFdBd2JGUlBvdTZpdnRhZVhnbVRNU3l6MmtyRkdKTTdnUDhscTI?oc=5)
+
+---
+
+### [England fan left in coma with brain bleed after Madrid hotel fall - Yorkshire Live](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWhVNmVfcVJqUTZaemVzcW5VQ3NTcVc0a1o0YVN0RnhNbEp6OGxJTXByQXU5VkJuVTE3dVR5eUNscDh5dmpaMVVLTGhIdmZNVFdnU0hrbVFYODZEMld5RzhSd3hvTXdGeFpLVlV6Um1jQ01DV0ZLSkR1Y1RmZ2RXQV9aNURES3ZXdWJv0gGQAUFVX3lxTE9yQUVuYnFDRW1OWi1GTGY0Vm1QYXNoNU1rVUV3RGxLUTJlVThhTlV3djBUWHFDaE8wSGM1SHlVLXNGUVJPTUx4R0YzZlAtTGJvUWx5XzBNNFZIN0dlWG03RkhhOV9NeURMVllvenpMZURJcUc5QlpzWVRBNlNzTllRN0lSR0FRak5aeE1Jb3hQVA?oc=5)
+
+2026-12-11
+
+Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWhVNmVfcVJqUTZaemVzcW5VQ3NTcVc0a1o0YVN0RnhNbEp6OGxJTXByQXU5VkJuVTE3dVR5eUNscDh5dmpaMVVLTGhIdmZNVFdnU0hrbVFYODZEMld5RzhSd3hvTXdGeFpLVlV6Um1jQ01DV0ZLSkR1Y1RmZ2RXQV9aNURES3ZXdWJv0gGQAUFVX3lxTE9yQUVuYnFDRW1OWi1GTGY0Vm1QYXNoNU1rVUV3RGxLUTJlVThhTlV3djBUWHFDaE8wSGM1SHlVLXNGUVJPTUx4R0YzZlAtTGJvUWx5XzBNNFZIN0dlWG03RkhhOV9NeURMVllvenpMZURJcUc5QlpzWVRBNlNzTllRN0lSR0FRak5aeE1Jb3hQVA?oc=5)
+
+---
+
+### [England fan 63 in coma with brain bleed after fall abroad](https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTM1N0xRS0k4eEc5eUl5NDM4OWlhc3htbG9XY1k1R1RKMUV4ZUNfTE1hZEtRamVoQllkcVJYc1U4cFZvdE9uOFVJdU1EZTk1VVptek9QLVUyOWNNeDN5ZGJpVmg1WVlXbzdPWFJRanFXNUJvZlpkZTNmMkhvbjY4UFl3?oc=5)
+
+2026-12-10
+
+Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTM1N0xRS0k4eEc5eUl5NDM4OWlhc3htbG9XY1k1R1RKMUV4ZUNfTE1hZEtRamVoQllkcVJYc1U4cFZvdE9uOFVJdU1EZTk1VVptek9QLVUyOWNNeDN5ZGJpVmg1WVlXbzdPWFJRanFXNUJvZlpkZTNmMkhvbjY4UFl3?oc=5)
+
+---
 
 ### [Narrative Review Finds No Validated Anticoagulation Window After Intracerebral Hemorrhage Surgery](https://news.google.com/rss/articles/CBMivwFBVV95cUxQenRMdmdLcTZQOXI5SVdoSDFJemVubWotdVVCRmE5NXR0RnlBcE01V2ZlZG5DUEh5WHZMSGhWNjhObThIczFlcVRVZEEzM25pU2NVcTlPSlFpcXNYdFlpRVBiQ3VxaVR6aFRfSFlQWFF5bjRPNThFLWE4Y1hSVENIay1PVEdkNFJlX2VDdmR3elR4RkpwM1VVX2xnOU5jSktucjdyRGhWUXcxZkkyeXYwRVNCV1hDZUFkWnNSREpZVQ?oc=5)
 

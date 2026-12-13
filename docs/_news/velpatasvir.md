@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Velpatasvir?">
-<strong>Velpatasvir</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
+<strong>Velpatasvir</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Velpatasvir with the latest 
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (43)
 
 ### [Small Study Tests Cytokine Profiles for Hepatitis B Fibrosis Stratification](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG1LV285aFR2dmZEN2RCbDYzcHJjelhrazJUQXc3TTRDYTVvaXQtUlZNaE44MUFHaW9nZWdIWEFzU1RsRDV6VzlwNmxVSm9ma1JyOEp3cGt1cFhsWTRuVnBuMkVXTjNHUHpXX1NzS25tS05aNEN4X2ZSbHQxLWdWX1ZtYjlRY0JCQkM5YzdrcDNaaDRycXRMeDhxRG43eHBaUFE?oc=5)
 
@@ -91,6 +91,16 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMizwFB
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdktjeVFZUjhRMjQyQmgtazJSMkhhUEdoZUVEQ0V6cVFRa3hGdGNNY3BBQXJWTzNndncxN2VJWVhjWXNtNS1DN3ZZY0M1bGtmS01Pd21KNG52LThacHdGMXVJUWFsOVRsVWplakRoT2dySjhzMWd5enRhcThCTVFsc3NBR0RZNHUwbjljWlV3UVlWbURUS2tOOE5OcWdJSXM4UERMWG1WejhZaTY4QTRWb011U2tVeUozaXkzSjFDaUs1QQ?oc=5)
+
+---
+
+### [An Expert Explains: Recognizing the Signs and Symptoms of Autoimmune Hepatitis - Black Doctor](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVBidzFLRUtuQnRIUk40MUV0SUhxbS1iazlPay1FNGFSZzZXTHRRRFF2RGtJN1dKRmpCbS1YM1BxSnoxd0tKaXM0Yld1Mk5SVEp1RlFCT05qYnlhUE84aFdCTjVKR1RQOHZhNUNqU1Z0SVZnT0NmVUg1SzEzVU1sM1FNemRQYW8tUF9QYVphUGJMRXlNOUtuWktIWFRTdEVYYlVaeg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVBidzFLRUtuQnRIUk40MUV0SUhxbS1iazlPay1FNGFSZzZXTHRRRFF2RGtJN1dKRmpCbS1YM1BxSnoxd0tKaXM0Yld1Mk5SVEp1RlFCT05qYnlhUE84aFdCTjVKR1RQOHZhNUNqU1Z0SVZnT0NmVUg1SzEzVU1sM1FNemRQYW8tUF9QYVphUGJMRXlNOUtuWktIWFRTdEVYYlVaeg?oc=5)
 
 ---
 

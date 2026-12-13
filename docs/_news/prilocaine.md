@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>papillary conjunctivitis</li>
-<li>manic bipolar affective disorder</li>
+<li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 <li>bronchitis</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>neuralgia</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (17)
 
 ### [Is It Okay to Use Self-Tanners if You Have Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5)
+
+---
+
+### [North Immunology’s NOR-101 enters clinic for atopic dermatitis - BioWorld News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVE41VjVHcWVXSFRkSDVOTE0yYVhNdlFpVWZHNDFvbk5ULWQxYmtkaUtZeXdjekVydncyTmprY0RaTW1qUDMwdVZMV1FlRFQ4SjZuXzd1THBqNU5rYzVQallGQWVuN1BycHF1YkdvZ0pVOEptQmxNR0tPQnJ2MlFkQ1BmT0hLTWFGTGZnZWVueUJaUk1uOGpiaDJVcHJ0a3lmTGVjeA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVE41VjVHcWVXSFRkSDVOTE0yYVhNdlFpVWZHNDFvbk5ULWQxYmtkaUtZeXdjekVydncyTmprY0RaTW1qUDMwdVZMV1FlRFQ4SjZuXzd1THBqNU5rYzVQallGQWVuN1BycHF1YkdvZ0pVOEptQmxNR0tPQnJ2MlFkQ1BmT0hLTWFGTGZnZWVueUJaUk1uOGpiaDJVcHJ0a3lmTGVjeA?oc=5)
 
 ---
 
@@ -64,6 +74,26 @@ Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hw
 
 ---
 
+### [Atopic Dermatitis Market to Reach US$33.86 Billion by 2033 as](https://news.google.com/rss/articles/CBMingFBVV95cUxOOHBnVlk2MWFPSldxUVpaT016OTBxLWhNTEVOdGU1MDB4ZzMtdmN5cWJJanB1REVwNkJQUDNRUkZkRmMtMDZ0RXpnMHZEaFhBdHBxbFR5NXozR0s1U0JSbEtWSmg1TWZGNFl5dnBNR0JGNjJOWTBrdjNENHpLdnBoMFFjTGZZMFB3QW5GeWdVaVMwNDIxUk9xbXVISkVGdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxOOHBnVlk2MWFPSldxUVpaT016OTBxLWhNTEVOdGU1MDB4ZzMtdmN5cWJJanB1REVwNkJQUDNRUkZkRmMtMDZ0RXpnMHZEaFhBdHBxbFR5NXozR0s1U0JSbEtWSmg1TWZGNFl5dnBNR0JGNjJOWTBrdjNENHpLdnBoMFFjTGZZMFB3QW5GeWdVaVMwNDIxUk9xbXVISkVGdw?oc=5)
+
+---
+
+### [Accessing solutions to support the management of atopic dermatitis in children.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHlmZkszM243Z3N5dEZmS1Z6UnJyamZWWmhXZUxOOF9Hc1NuZTNRbWZURmFpeHBEVXZURzFudFVyMFhsZkx2SGQyRktSc29NRC1IR2NzVWxIZ2lwWnVBWEdQMmM5bXoyeHhDTGZDN0NoYXdPeFh2dlplSFhYNDNkZjExV2RVNDBzZ0lhT3Z1ZWFxVUE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHlmZkszM243Z3N5dEZmS1Z6UnJyamZWWmhXZUxOOF9Hc1NuZTNRbWZURmFpeHBEVXZURzFudFVyMFhsZkx2SGQyRktSc29NRC1IR2NzVWxIZ2lwWnVBWEdQMmM5bXoyeHhDTGZDN0NoYXdPeFh2dlplSFhYNDNkZjExV2RVNDBzZ0lhT3Z1ZWFxVUE?oc=5)
+
+---
+
 ### [Refractory Adult Atopic Dermatitis: Diagnostic Workup Guidelines | Derm Immuno Today](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5)
 
 2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
@@ -71,6 +101,16 @@ Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hw
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5)
+
+---
+
+### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bipolar mania</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
 
 ---
 

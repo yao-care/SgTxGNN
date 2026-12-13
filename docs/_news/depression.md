@@ -3,9 +3,9 @@ layout: default
 title: "mental health (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mental health (depression). 8 articles, 2 related drugs."
+description: "Health news about mental health (depression). 14 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # mental health (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about mental health (depression)?">
-<strong>mental health (depression)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>mental health (depression)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,55 @@ This page brings together the latest health news about “mental health” and l
 </ul>
 </div>
 
-## Related News (8)
+## Related News (14)
+
+### [Mental health in emergencies: distress, support and when to seek help (WHO) - Head Topics](https://news.google.com/rss/articles/CBMingFBVV95cUxNTHB6d3NkWXhZZFllX1dCTnBFY253WHE2a3Y3N3ZwaVZncld2UnBGa29hSHFoYnhNaGFyNUJyTVNjZFIxUlpoZ3VLTVZUTEc2WWpnTUJrZ0s0aU1zSXFiRlJVdmJjMDlybWRSTzBYTk1JM3BDMTNjaDNzMjZiQzRueFJYeFJhalljTTNYdWxaYzdFV1JWSWJwaWtLRm5MQQ?oc=5)
+
+2026-12-13
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMingFBVV95cUxNTHB6d3NkWXhZZFllX1dCTnBFY253WHE2a3Y3N3ZwaVZncld2UnBGa29hSHFoYnhNaGFyNUJyTVNjZFIxUlpoZ3VLTVZUTEc2WWpnTUJrZ0s0aU1zSXFiRlJVdmJjMDlybWRSTzBYTk1JM3BDMTNjaDNzMjZiQzRueFJYeFJhalljTTNYdWxaYzdFV1JWSWJwaWtLRm5MQQ?oc=5)
+
+---
+
+### [Tyson Fury Loses to Anthony Joshua as Fury Discusses Mental Health in Netflix Documentary](https://news.google.com/rss/articles/CBMiekFVX3lxTE9jcmw5NHdITTVyV1FqYVItcUpQM0Q4UW1mQzluck9oSHoyejJrdGlxTFlZUlBMdDgxLWhOcUdvMmpaVWYwcFdWQTdJaVdmdHdBS1FqeWticFZhYUxYNkpKR0k2T1FXS1REUGxEdkNMM1lUU2ZBRkxieEp3?oc=5)
+
+2026-12-12
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiekFVX3lxTE9jcmw5NHdITTVyV1FqYVItcUpQM0Q4UW1mQzluck9oSHoyejJrdGlxTFlZUlBMdDgxLWhOcUdvMmpaVWYwcFdWQTdJaVdmdHdBS1FqeWticFZhYUxYNkpKR0k2T1FXS1REUGxEdkNMM1lUU2ZBRkxieEp3?oc=5)
+
+---
+
+### [What getting rid of stuff can do for your mental health | Op-Ed - The Seattle Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFBLc3N2N0U2R0lKYlBValMxeV9wYlhtWVpvQUQyR1FhSUo1WDJQRW4wY1Bna3JEQkFCVlU3TG00WWRGdjRYRm1xUWVxMEdjSVpJeE1YazhfbnJZTlR3QVA3eVBiLVZiWXpIb0dHWjJqZW5TUUhYTG5jWl9iSnI?oc=5)
+
+2026-12-12
+
+Source: [The Seattle Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFBLc3N2N0U2R0lKYlBValMxeV9wYlhtWVpvQUQyR1FhSUo1WDJQRW4wY1Bna3JEQkFCVlU3TG00WWRGdjRYRm1xUWVxMEdjSVpJeE1YazhfbnJZTlR3QVA3eVBiLVZiWXpIb0dHWjJqZW5TUUhYTG5jWl9iSnI?oc=5)
+
+---
+
+### [Paris Fury admits Tyson's mental health struggles pushed marriage to breaking point - Geo News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZodXhWM1dfeWNDbXpuQV9raFNrSFhJc2lSLWttVzNHc3VsNjdnZ29SdGxRbnpqVkh3bXppaXZLYmJwLVptRmlOX1hYUS1xT1ZjTE1mQmc4bUVyaU5XVjlCeTlqZEM3ZFhGek9BV25GNjhKQms1MVFxNUtuR213cnpLVGVFVHUzbUVGWnFiRmxsd0dfOWtoSEI5TlFCYW1jNk5HSzJQUllqNTdMeGtjbl9uZw?oc=5)
+
+2026-12-12
+
+Source: [Geo News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZodXhWM1dfeWNDbXpuQV9raFNrSFhJc2lSLWttVzNHc3VsNjdnZ29SdGxRbnpqVkh3bXppaXZLYmJwLVptRmlOX1hYUS1xT1ZjTE1mQmc4bUVyaU5XVjlCeTlqZEM3ZFhGek9BV25GNjhKQms1MVFxNUtuR213cnpLVGVFVHUzbUVGWnFiRmxsd0dfOWtoSEI5TlFCYW1jNk5HSzJQUllqNTdMeGtjbl9uZw?oc=5)
+
+---
+
+### [Maternal Perinatal Depression Tied to Higher Childhood Allergy Risk - Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLVFvV2FMV1RwZTFfZjJ6MnhQaEpLYTU2aDVpYVBzMUhrTkpLUFFZOFR0bTU3cGZwei1CQ1d5QnlhRVNzbjRyX2lPUUcycFF2c2dqU00tc2tuMk5RYW5FS1E3NUlPQWg4a3ZCOC1jYm9GNmFyOXhBekJpZTRSa2JETWpxTTBMZy1TdVFqY0lCWTE5VmtycjVhZ05NOFBXRV9XbjFlWlFnazU?oc=5)
+
+2026-12-11
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLVFvV2FMV1RwZTFfZjJ6MnhQaEpLYTU2aDVpYVBzMUhrTkpLUFFZOFR0bTU3cGZwei1CQ1d5QnlhRVNzbjRyX2lPUUcycFF2c2dqU00tc2tuMk5RYW5FS1E3NUlPQWg4a3ZCOC1jYm9GNmFyOXhBekJpZTRSa2JETWpxTTBMZy1TdVFqY0lCWTE5VmtycjVhZ05NOFBXRV9XbjFlWlFnazU?oc=5)
+
+---
+
+### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+2026-12-10
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+---
 
 ### [Montreal hospital leads Quebec efforts to improve mental health care for moms - CTV News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVBqMDNCVWdpTXFaN2RuTENCNmVwbkFwUHlTWjJaajhqU3IzUU1rdTJBSWdxdEtPYnd0ZWsyNk04Y3g2Xzlac1JLSWJGcUhEbkl4RFZVbERsRGllNzBHU2trLXNtekhrTGdjMjJsVWdLUEZURi1TYklCVENCUnF0LUZMZzcwQlBSTlA4cGgzYmdqdUF3d05Oc3MxY0dST2NETzV6UmNmdEhaQ092Q1Blc3ctWGFaWlVuS2VaVzlsUWc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenobarbital. 3 predicted indications."
 permalink: /news/phenobarbital/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Phenobarbital News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Phenobarbital?">
-<strong>Phenobarbital</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
+<strong>Phenobarbital</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Phenobarbital with the lates
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Greg Dickerson’s Health: About the Late Celtics Reporter’s Epilepsy & Medical History - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVk2bjhxdjQtQ3FHQl9kMTdvMHYzQ2Ewak43VXh6TDRoNkZUZEw5bzEwSjE4Y01OMnQzZUUxOUhUNUQ2UkRta1lYclZWTjJ0Q3BtbGJvZnMwWWJJeGZuZGk0X2F1TGFXUXpqR0NlSzNWSWhOM1g2bzdjS2lmUEdmRnA1QnZaSm1oZklXSFFPTkNaMlVaTkZIdDdPeVFzNUt0d0pERTBTLXoyeFN5a3Z1TFNXMlNVUHRmbTRaY1c0REdxd0s4RHpWNlBVcHFZWlg0ay13WGpVZGJMSnM?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Phenobarbital with the lates
 <span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVk2bjhxdjQtQ3FHQl9kMTdvMHYzQ2Ewak43VXh6TDRoNkZUZEw5bzEwSjE4Y01OMnQzZUUxOUhUNUQ2UkRta1lYclZWTjJ0Q3BtbGJvZnMwWWJJeGZuZGk0X2F1TGFXUXpqR0NlSzNWSWhOM1g2bzdjS2lmUEdmRnA1QnZaSm1oZklXSFFPTkNaMlVaTkZIdDdPeVFzNUt0d0pERTBTLXoyeFN5a3Z1TFNXMlNVUHRmbTRaY1c0REdxd0s4RHpWNlBVcHFZWlg0ay13WGpVZGJMSnM?oc=5)
+
+---
+
+### [Rapport Therapeutics (NDQ:RAPP): The Market Is Waiting For Phase 3, But RAP-219 Is Already Much Bigger Than An Epilepsy Drug - Stocks Down Under](https://news.google.com/rss/articles/CBMib0FVX3lxTE1XMk1rMGVZSTY0MXRNTGVvVV9GTmhydEFxVmYwZDNTT0p3MVhmWFNsemljVmh2WENwMEtSZ1k4TTA3X3VvTmNtZGNGcW51SGVKV1dWdnlHWmtaSld2OXBlbFBHbG9Tdll5OTdjaHc4bw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Stocks Down Under](https://news.google.com/rss/articles/CBMib0FVX3lxTE1XMk1rMGVZSTY0MXRNTGVvVV9GTmhydEFxVmYwZDNTT0p3MVhmWFNsemljVmh2WENwMEtSZ1k4TTA3X3VvTmNtZGNGcW51SGVKV1dWdnlHWmtaSld2OXBlbFBHbG9Tdll5OTdjaHc4bw?oc=5)
 
 ---
 

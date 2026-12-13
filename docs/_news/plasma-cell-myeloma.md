@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "myeloma (plasma cell myeloma) News"
+title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 14 articles, 1 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 15 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-13
 ---
 
-# myeloma (plasma cell myeloma) News
+# multiple myeloma (plasma cell myeloma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “myeloma” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “multiple myeloma” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yd2xoS2d4aGxXeUZXV0swQWxaWi0yYThpUDUwaFVLMHFVcW0zaDJvdFd1eEgxRjdfUWwwVVNocHRoTW9WZ3RLYWROZWNTRDZMVWZ5Y0ZvV0F5Q3psUnJF?oc=5)
+
+2026-12-11
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yd2xoS2d4aGxXeUZXV0swQWxaWi0yYThpUDUwaFVLMHFVcW0zaDJvdFd1eEgxRjdfUWwwVVNocHRoTW9WZ3RLYWROZWNTRDZMVWZ5Y0ZvV0F5Q3psUnJF?oc=5)
+
+---
 
 ### [FDA Approves Talquetamab Combinations for Myeloma After 1 Prior Line - Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxPalNrdVNEMHNGdlBGVVdjWjFfd3dab19nLVNlVEFLSjZ5WDBwRE5OTWZIajgyRldWTV9LVlFGRWVDOENnZVNaMDVmNVUwS05FRzlncTZiWGRXREU2RVhBNHYwRjFUSElmMnIzdjkza2dVX2lmbTlWUW85N0RydThsZ0R0OGxSRVkyNnhKYjBZTUJkNGZyX0FiRTk5OUt1SW5vb1ctQnhRMA?oc=5)
 

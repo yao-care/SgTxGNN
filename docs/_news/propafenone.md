@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
-<li>manic bipolar affective disorder</li>
+<li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 <li>periodic paralysis with transient compartment-like syndrome</li>
 <li>Prinzmetal angina</li>
 <li>arrhythmogenic right ventricular cardiomyopathy</li>
@@ -350,6 +350,16 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxOb
 
 ---
 
+### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bipolar mania</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+---
+
 ### [Vanquish vices to prevent heart disease and stroke](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeURtcHl4U1ZsRGgweUU5Y21TQnZEYmVYZ1kwc3R1dGg3WE5FUzhxMTRBUzlTWHNVSWlLX0JpY2lIX21kTnc2YXdqSlhxZUhuLVBmUkxRUUtZdzhPbHdiREYtUFdxaWR5UHhSbUZUbGFJel9vMEh1SW9uZkQ1TzVtRFVJbVZrem9hdFE?oc=5)
 
 2026-12-10 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
@@ -377,6 +387,16 @@ Source: [TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cU
 <span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [NeoTeo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5)
+
+---
+
+### [From conventional procedures to newer techniques: How technology is changing the future of heart disease treatment](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZjdhYmc5eVBkSlppV2xkYmtrdzFuZE01VTV3RUc4SmxjMTJsV2NhV0NiYS1ERDdpa0ZiWHJPeFdGdURZTU1YcmFvN0piYXg0cEVUcW03T2xJN1M5WDlnSEtTSjR0TDJuQmo2SXk0WldvRGRyM1pGVzNlZ0NhZFdLYjhRcWJQVXRkWGtUbWRSS2g4YlA5WWhLV19SUVF2MmhlX2wyRXVxWDFRem02Q3JhRUNXMXNBRjZUMDRnVmxTYVZsZ3FmX1RHTkxha3IwcFQ4aVlSUDBEVE11Wk1NbUNiZTNCc1BzeVhtSFFyVDI1QlrSAfYBQVVfeXFMT0JReTBYM0lBQXlycFYzR2JxX3ZMVkVJVTVZZW5GR3BvbnZPUDdzbkVNekhVNlRQZmd3bzZPYkFrWlo3ZmlsczdzaVNaS0Zjai1mNzJmX2tZQXhqai1jakdKODlGcmRuaDBSU1NDUGFXeThiRzhkeVBMWnBPVkxGRW9HTF9ZR3p5X0loNjZGaFdmWXFsOU0yMWhxZGF1bU14Vm9nNFBjV0FIV1NqX1NIbW5NT0F3NXNuWjEwWVJMbkVuSnhGamxpazdxQzhoX3lkTG9YVWN1NXJhY2dBOWVmYzNVQWdJRC1EclNtamhva0E4OHVnRHFR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [WION](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZjdhYmc5eVBkSlppV2xkYmtrdzFuZE01VTV3RUc4SmxjMTJsV2NhV0NiYS1ERDdpa0ZiWHJPeFdGdURZTU1YcmFvN0piYXg0cEVUcW03T2xJN1M5WDlnSEtTSjR0TDJuQmo2SXk0WldvRGRyM1pGVzNlZ0NhZFdLYjhRcWJQVXRkWGtUbWRSS2g4YlA5WWhLV19SUVF2MmhlX2wyRXVxWDFRem02Q3JhRUNXMXNBRjZUMDRnVmxTYVZsZ3FmX1RHTkxha3IwcFQ4aVlSUDBEVE11Wk1NbUNiZTNCc1BzeVhtSFFyVDI1QlrSAfYBQVVfeXFMT0JReTBYM0lBQXlycFYzR2JxX3ZMVkVJVTVZZW5GR3BvbnZPUDdzbkVNekhVNlRQZmd3bzZPYkFrWlo3ZmlsczdzaVNaS0Zjai1mNzJmX2tZQXhqai1jakdKODlGcmRuaDBSU1NDUGFXeThiRzhkeVBMWnBPVkxGRW9HTF9ZR3p5X0loNjZGaFdmWXFsOU0yMWhxZGF1bU14Vm9nNFBjV0FIV1NqX1NIbW5NT0F3NXNuWjEwWVJMbkVuSnhGamxpazdxQzhoX3lkTG9YVWN1NXJhY2dBOWVmYzNVQWdJRC1EclNtamhva0E4OHVnRHFR?oc=5)
 
 ---
 
@@ -417,6 +437,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “ventricular tachycardia” → original (approved) indication</span>
 
 Source: [The Times and Democrat](https://news.google.com/rss/articles/CBMijgFBVV95cUxPemw2aFlYT0kzMFNqVzZWdlRWTk14Y2NTSC1lVktZeUkxeGxURG50ZWhqOGc4a1NkU3NGSXJIVzBKT1UyTFlHMExZbjdNN2ZZS3h1ZHBZTzhNQjY5NWhFS0NsX2ZKYUk5bnB2SXdWZ0pESWNnVS1jWF9zNi1rQUdSUGJmSEFfTnphTWNMRDZB?oc=5)
+
+---
+
+### [Heart disease can be reversed. "It isn't rocket science," says the Australian engineer who did it - Get the Word Out](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc0VORUNyTEtCWVA3aWJIUHdYdGdwMEg0a21ic3h0eTEwbzBVcndfb1dHenZqZG4tU2RzX0NESVRwc3JTRVRaNDA1TnNGdWoyVWxDVGxaN2JTZ1RDS2R1UVlvMHBKMjNtRjdpX1p0SVRmQ1ZUVjEzeVR6RzBXSmZBd1RzcVBnQzB3WGRuMjZqSkZ4NWhPMGRsbGdUWDhYUDhjZ0EzS1VZQ1I2SE5IRFFJdUZEYllzZUNlZmN2M21CSk9Nb3hPdjU5YWRPcnhmcWJwWXc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Get the Word Out](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc0VORUNyTEtCWVA3aWJIUHdYdGdwMEg0a21ic3h0eTEwbzBVcndfb1dHenZqZG4tU2RzX0NESVRwc3JTRVRaNDA1TnNGdWoyVWxDVGxaN2JTZ1RDS2R1UVlvMHBKMjNtRjdpX1p0SVRmQ1ZUVjEzeVR6RzBXSmZBd1RzcVBnQzB3WGRuMjZqSkZ4NWhPMGRsbGdUWDhYUDhjZ0EzS1VZQ1I2SE5IRFFJdUZEYllzZUNlZmN2M21CSk9Nb3hPdjU5YWRPcnhmcWJwWXc?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2
 <span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc085ak5QZFJlSnphZ0pqYnlGZnh0VV9PYXdUUWUzVjk5djdOX011cmp2d3hrMm4xd2hzbHB3LXFBdDJhU1dyNmxSTUtJOWV2alI1MnZpR0FuUlFueV9OVjZ2Y2w2QXFkeDVUQzdYMDJENXE5c3ZleVpBWXdZU01lRHJLYXc2bjF0ZUhORWFEaGpKTEU3c2tsWmcxYWRWcVVjVUpkb0drcXY2UzJieV9fNjF2OA?oc=5)
-
----
-
-### [Review Finds Uneven Evidence for Copper-Driven Cell Death in Cardiovascular Disease](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVdTN0xGOTB1N1dITjhzSTIta2V2SzU2NW9tSFNMSUo3NUcxa3RrSGg5T2xhdk5nTlFORUhHXzNKNUpHWjBzQVZLak9hbDNRalJUNEhWZFM4U05HRnV5NEQyTVBJX0FuZlpsSXE4WWx1c3ZiRmFtRTk5blg3MWRpamszZDZsSF9ndEltWEZVRGFTWHBXaktQQlI1QzJhRWptaGh1RVRab1hjWGFP?oc=5)
-
-2026-12-06 <span class="news-drug-tag">Copper</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVdTN0xGOTB1N1dITjhzSTIta2V2SzU2NW9tSFNMSUo3NUcxa3RrSGg5T2xhdk5nTlFORUhHXzNKNUpHWjBzQVZLak9hbDNRalJUNEhWZFM4U05HRnV5NEQyTVBJX0FuZlpsSXE4WWx1c3ZiRmFtRTk5blg3MWRpamszZDZsSF9ndEltWEZVRGFTWHBXaktQQlI1QzJhRWptaGh1RVRab1hjWGFP?oc=5)
-
----
-
-### [Wilt Chamberlain Cause of Death: Congestive Heart Failure and the Final Decline of the NBA's 100-Point Legend](https://news.google.com/rss/articles/CBMizgFBVV95cUxObnV6b1puczdjcmV6ZFlpcVdBbHVJRXI3bjkySE9tQjgzTnFRMndxejMzanZ1M2FjSG1oMVg0RkhOZElUelAzYUhqcWlhTHhjZ0I5dm1GQ1VQdEZpRTBKTEs3V0hvX2NPVVUzb2Rqd1VTRVRqUTE1ZUl6Y1ItZGdLYzh2Rk8yS2dPR09rSjRINVFTQVNIYWliS1prTUt5dGV0SndaS2VRMTZrbkRXZjZEVFp6emljN0VjRk5XLXpWVXRkOFk2enpwamx1UGh1dw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [mcgoo.com.au](https://news.google.com/rss/articles/CBMizgFBVV95cUxObnV6b1puczdjcmV6ZFlpcVdBbHVJRXI3bjkySE9tQjgzTnFRMndxejMzanZ1M2FjSG1oMVg0RkhOZElUelAzYUhqcWlhTHhjZ0I5dm1GQ1VQdEZpRTBKTEs3V0hvX2NPVVUzb2Rqd1VTRVRqUTE1ZUl6Y1ItZGdLYzh2Rk8yS2dPR09rSjRINVFTQVNIYWliS1prTUt5dGV0SndaS2VRMTZrbkRXZjZEVFp6emljN0VjRk5XLXpWVXRkOFk2enpwamx1UGh1dw?oc=5)
-
----
-
-### [Is Heart Disease Written in Their DNA? New Research Explores Mitral Valve Disease in Maltese Dogs - Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
-
-2026-12-05 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
 
 ---
 

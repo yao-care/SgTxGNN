@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 7 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 14 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (7)
+## Related News (14)
+
+### [Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPckE0VWRTakdTa21CMjBfYk5ISmlULVNlTkpFa2tHb3BQcE4yWlZwVk1qb0tTRWFic0FVMDU0NTlfZVVYM2FIenBFenJCSkNFTzFDajJWZm5yck9zOExWOGtRcE1TakRGZTA3Wm45OXhwT2RNeXkzc3RCVHM3cUNWYUpMMFBqQQ?oc=5)
+
+2026-12-12
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPckE0VWRTakdTa21CMjBfYk5ISmlULVNlTkpFa2tHb3BQcE4yWlZwVk1qb0tTRWFic0FVMDU0NTlfZVVYM2FIenBFenJCSkNFTzFDajJWZm5yck9zOExWOGtRcE1TakRGZTA3Wm45OXhwT2RNeXkzc3RCVHM3cUNWYUpMMFBqQQ?oc=5)
+
+---
+
+### [Optical Genome Mapping Finds Cryptic Variants in Blood Cancer Cohort](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEZnUk1uNUpFb3FNTlh5UDJUdGM1dzYtMW9LUHNITWFaQUVKR1FWQ0YzUmFvRkl3UFFoclNXekEya1RudlQxTVg4R2Z0eXdBYS1mSGgyREtaZnNNMDdXOGJ4dXRRSk9ISF9mVy03YUx0bnJiZjU2a0NScUFQclphU3RvM043c0xIWVBLS0l0Q3dyMm5tSW1sWg?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEZnUk1uNUpFb3FNTlh5UDJUdGM1dzYtMW9LUHNITWFaQUVKR1FWQ0YzUmFvRkl3UFFoclNXekEya1RudlQxTVg4R2Z0eXdBYS1mSGgyREtaZnNNMDdXOGJ4dXRRSk9ISF9mVy03YUx0bnJiZjU2a0NScUFQclphU3RvM043c0xIWVBLS0l0Q3dyMm5tSW1sWg?oc=5)
+
+---
+
+### [Ramantamig: Blood cancer drug combo shrank cancer in all patients](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHhaV2NfaXV2ZU9xUmw4bmpDeVNxMDFDUDJuU09rWjRra1dNQzdoR01uZGFnUFo1ODI0SFl3WDUwUnhRQXg5T0U4M1kxNjBUUXlUSVFPb1JPb3RDelcyaGVERHNaaVQ1Njd3UWFRTkVISEtDRTBmNEtWUEN1Z05FMWoyak5ZU1V3Q2tZ?oc=5)
+
+2026-12-12
+
+Source: [ARYnews.tv](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHhaV2NfaXV2ZU9xUmw4bmpDeVNxMDFDUDJuU09rWjRra1dNQzdoR01uZGFnUFo1ODI0SFl3WDUwUnhRQXg5T0U4M1kxNjBUUXlUSVFPb1JPb3RDelcyaGVERHNaaVQ1Njd3UWFRTkVISEtDRTBmNEtWUEN1Z05FMWoyak5ZU1V3Q2tZ?oc=5)
+
+---
+
+### [CURE Celebrates 2026 Extraordinary Honors in Blood Cancer Honorees - Cure Today](https://news.google.com/rss/articles/CBMingFBVV95cUxOTEpqVS1YQkg5ZlU0UVYwalR5bTZFdjFPYlROT040blV3REIwRjdtVHA4RG4wdTRwRHcyamJxYnR0eGRMdERsanhmVTJGaFd2cEpKaEUwYy1vTEVYc3pXUHg5Rl9OWHpIcTFDQlBMdUFWNnhSM1BTQUtpbm1vWGtKYXUzSFV3NHRoZ2lJa09lWDFPcXFhbFlMZzJEOVFUQQ?oc=5)
+
+2026-12-12
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMingFBVV95cUxOTEpqVS1YQkg5ZlU0UVYwalR5bTZFdjFPYlROT040blV3REIwRjdtVHA4RG4wdTRwRHcyamJxYnR0eGRMdERsanhmVTJGaFd2cEpKaEUwYy1vTEVYc3pXUHg5Rl9OWHpIcTFDQlBMdUFWNnhSM1BTQUtpbm1vWGtKYXUzSFV3NHRoZ2lJa09lWDFPcXFhbFlMZzJEOVFUQQ?oc=5)
+
+---
+
+### [J&J blood cancer drug combo shrank cancer in all patients in small study](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5)
+
+2026-12-12
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5)
+
+---
+
+### [Four papers published in the scientific journal Blood to harmonize blood cancer classification — News-Medical](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN2pGWUFUa0hHbGg0dEM1VmFYUHNrNUFTRUdRUjNScHozakRUajBfRWxySVphWTY1T2ppdE5mOWI0SnVtZFNVQm5YdHZaZklJUERDVVltZVNERzVKZUlRMU8tNkJYRU9rT29PeHZ5TmVRQ1dXR1llbjBoV3puNm5JVUdlWFBmb2taRkVickRnSGowdk5qV2JxbG44ZXdrYkxoSHFWTVJVRFlTRV9kcG1ZQzJlMXVGb0lGeklLY3ZJLXFmNjJsdVFWUGNlSFdyN2hpSDRrTzhQOFVRRXNB?oc=5)
+
+2026-12-12
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN2pGWUFUa0hHbGg0dEM1VmFYUHNrNUFTRUdRUjNScHozakRUajBfRWxySVphWTY1T2ppdE5mOWI0SnVtZFNVQm5YdHZaZklJUERDVVltZVNERzVKZUlRMU8tNkJYRU9rT29PeHZ5TmVRQ1dXR1llbjBoV3puNm5JVUdlWFBmb2taRkVickRnSGowdk5qV2JxbG44ZXdrYkxoSHFWTVJVRFlTRV9kcG1ZQzJlMXVGb0lGeklLY3ZJLXFmNjJsdVFWUGNlSFdyN2hpSDRrTzhQOFVRRXNB?oc=5)
+
+---
+
+### [Four papers advance consensus on blood cancer classification](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
+
+2026-12-12
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
+
+---
 
 ### [MD Anderson showcases advances in targeted and chemotherapy-free blood cancer treatments](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEM4dEh1UFBpNVpZdTJVNFd0VEM1WG4xX1Btci1qQ2dDd2IwMXJ6WXlqTUU3RlZ1Nzc0R0pkam84NFpiTUlyeThKYWt3UENlOWFOTlFkZWstQ0tMQTRxQmhHNGlYQk50dFNXa0dVNGlpY2h6alVpZ2hhT0ZwWjQxQl9rUDhyb1dqdUNVVlhtbGdtMTlMNGhXNElqSEluTjIyOWpkdFpjbUVLd1BvZFZTNEpscjk4SW9vdURnMDN2STVKN3VPMjkwRlhCUFBQZUcyLXc?oc=5)
 

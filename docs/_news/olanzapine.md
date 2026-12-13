@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Olanzapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>21 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,107 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (21)
+
+### [Mental health in emergencies: distress, support and when to seek help (WHO) - Head Topics](https://news.google.com/rss/articles/CBMingFBVV95cUxNTHB6d3NkWXhZZFllX1dCTnBFY253WHE2a3Y3N3ZwaVZncld2UnBGa29hSHFoYnhNaGFyNUJyTVNjZFIxUlpoZ3VLTVZUTEc2WWpnTUJrZ0s0aU1zSXFiRlJVdmJjMDlybWRSTzBYTk1JM3BDMTNjaDNzMjZiQzRueFJYeFJhalljTTNYdWxaYzdFV1JWSWJwaWtLRm5MQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMingFBVV95cUxNTHB6d3NkWXhZZFllX1dCTnBFY253WHE2a3Y3N3ZwaVZncld2UnBGa29hSHFoYnhNaGFyNUJyTVNjZFIxUlpoZ3VLTVZUTEc2WWpnTUJrZ0s0aU1zSXFiRlJVdmJjMDlybWRSTzBYTk1JM3BDMTNjaDNzMjZiQzRueFJYeFJhalljTTNYdWxaYzdFV1JWSWJwaWtLRm5MQQ?oc=5)
+
+---
+
+### [Tyson Fury Loses to Anthony Joshua as Fury Discusses Mental Health in Netflix Documentary](https://news.google.com/rss/articles/CBMiekFVX3lxTE9jcmw5NHdITTVyV1FqYVItcUpQM0Q4UW1mQzluck9oSHoyejJrdGlxTFlZUlBMdDgxLWhOcUdvMmpaVWYwcFdWQTdJaVdmdHdBS1FqeWticFZhYUxYNkpKR0k2T1FXS1REUGxEdkNMM1lUU2ZBRkxieEp3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiekFVX3lxTE9jcmw5NHdITTVyV1FqYVItcUpQM0Q4UW1mQzluck9oSHoyejJrdGlxTFlZUlBMdDgxLWhOcUdvMmpaVWYwcFdWQTdJaVdmdHdBS1FqeWticFZhYUxYNkpKR0k2T1FXS1REUGxEdkNMM1lUU2ZBRkxieEp3?oc=5)
+
+---
+
+### [What getting rid of stuff can do for your mental health | Op-Ed - The Seattle Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFBLc3N2N0U2R0lKYlBValMxeV9wYlhtWVpvQUQyR1FhSUo1WDJQRW4wY1Bna3JEQkFCVlU3TG00WWRGdjRYRm1xUWVxMEdjSVpJeE1YazhfbnJZTlR3QVA3eVBiLVZiWXpIb0dHWjJqZW5TUUhYTG5jWl9iSnI?oc=5)
+
+2026-12-12 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [The Seattle Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFBLc3N2N0U2R0lKYlBValMxeV9wYlhtWVpvQUQyR1FhSUo1WDJQRW4wY1Bna3JEQkFCVlU3TG00WWRGdjRYRm1xUWVxMEdjSVpJeE1YazhfbnJZTlR3QVA3eVBiLVZiWXpIb0dHWjJqZW5TUUhYTG5jWl9iSnI?oc=5)
+
+---
+
+### [TNI WhatsApp Group Poll: Bipolar Political System in India - The News Insight](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTllWRmR2NWZDMWJlUGJIdURlRGVFay1jb1Y4SkUyajNVSHRSMl91RWk0THZpaHlzRTl4bmRheFJXOUNPMUJkUG9ENkJMY0Q3SDFHZVFhWE1sNnNlWGE5ZWdxUmRVVWt4M0Z5SW9YVVpiX29SQURLUHdLREtmUkhITFRGMVBDNWhDalJr?oc=5)
+
+2026-12-12 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [The News Insight](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTllWRmR2NWZDMWJlUGJIdURlRGVFay1jb1Y4SkUyajNVSHRSMl91RWk0THZpaHlzRTl4bmRheFJXOUNPMUJkUG9ENkJMY0Q3SDFHZVFhWE1sNnNlWGE5ZWdxUmRVVWt4M0Z5SW9YVVpiX29SQURLUHdLREtmUkhITFRGMVBDNWhDalJr?oc=5)
+
+---
+
+### [Paris Fury admits Tyson's mental health struggles pushed marriage to breaking point - Geo News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZodXhWM1dfeWNDbXpuQV9raFNrSFhJc2lSLWttVzNHc3VsNjdnZ29SdGxRbnpqVkh3bXppaXZLYmJwLVptRmlOX1hYUS1xT1ZjTE1mQmc4bUVyaU5XVjlCeTlqZEM3ZFhGek9BV25GNjhKQms1MVFxNUtuR213cnpLVGVFVHUzbUVGWnFiRmxsd0dfOWtoSEI5TlFCYW1jNk5HSzJQUllqNTdMeGtjbl9uZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Geo News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZodXhWM1dfeWNDbXpuQV9raFNrSFhJc2lSLWttVzNHc3VsNjdnZ29SdGxRbnpqVkh3bXppaXZLYmJwLVptRmlOX1hYUS1xT1ZjTE1mQmc4bUVyaU5XVjlCeTlqZEM3ZFhGek9BV25GNjhKQms1MVFxNUtuR213cnpLVGVFVHUzbUVGWnFiRmxsd0dfOWtoSEI5TlFCYW1jNk5HSzJQUllqNTdMeGtjbl9uZw?oc=5)
+
+---
+
+### [female with bipolar disorder in crisis at apartment, Jersey City NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDByMjZuNlRTcGlzazZjQlo2bDdON3hZZ0hYREN5d1lwWXc4WUgtTThHTkxtOWpEUW16QWNyelhfaE9reElhc1EzMDNCT0xpa3lEVXZmblF1UUdpQVFUeUY2QjZvQlowbk5aQktWX01SdGJyaXlTdmZlWkozY3c4N3M0NXNfQ29qUGpLX3A3SmVqVjgtSTA1bDYxTWdFLTdwSl9YYTFfdzl1bWNHbEtrZEpvQXc0MTlrYlFRZ19aLU1TZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDByMjZuNlRTcGlzazZjQlo2bDdON3hZZ0hYREN5d1lwWXc4WUgtTThHTkxtOWpEUW16QWNyelhfaE9reElhc1EzMDNCT0xpa3lEVXZmblF1UUdpQVFUeUY2QjZvQlowbk5aQktWX01SdGJyaXlTdmZlWkozY3c4N3M0NXNfQ29qUGpLX3A3SmVqVjgtSTA1bDYxTWdFLTdwSl9YYTFfdzl1bWNHbEtrZEpvQXc0MTlrYlFRZ19aLU1TZw?oc=5)
+
+---
+
+### [Person with bipolar disorder may have bleeding at residence, Griffin GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhRVUhYeWpHX1pZVlNsTTF4ekZEM0JrZE5DSXBnZkpMOE1hTU9oYzM2dHdSUkdWYlhaRlFzSjhNMll5Y2sxanRuSWZ0dWd2dTA3cnZNMklQZTdsTG05aXNGRlZjUnA2bUIzV0RQeFAwUkFqcDQ0LUM3aHcxYUc5VUFtS0V3WXM1UlZTbmFnQ3JOcjQ1aFh2cVo0eDlIVXNIcEI1ajJrWEZwR3VnamZOY0w3RFFYXzMyVk4wY3hzRkVYMkI5dlNF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhRVUhYeWpHX1pZVlNsTTF4ekZEM0JrZE5DSXBnZkpMOE1hTU9oYzM2dHdSUkdWYlhaRlFzSjhNMll5Y2sxanRuSWZ0dWd2dTA3cnZNMklQZTdsTG05aXNGRlZjUnA2bUIzV0RQeFAwUkFqcDQ0LUM3aHcxYUc5VUFtS0V3WXM1UlZTbmFnQ3JOcjQ1aFh2cVo0eDlIVXNIcEI1ajJrWEZwR3VnamZOY0w3RFFYXzMyVk4wY3hzRkVYMkI5dlNF?oc=5)
+
+---
+
+### [Maternal Perinatal Depression Tied to Higher Childhood Allergy Risk - Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLVFvV2FMV1RwZTFfZjJ6MnhQaEpLYTU2aDVpYVBzMUhrTkpLUFFZOFR0bTU3cGZwei1CQ1d5QnlhRVNzbjRyX2lPUUcycFF2c2dqU00tc2tuMk5RYW5FS1E3NUlPQWg4a3ZCOC1jYm9GNmFyOXhBekJpZTRSa2JETWpxTTBMZy1TdVFqY0lCWTE5VmtycjVhZ05NOFBXRV9XbjFlWlFnazU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLVFvV2FMV1RwZTFfZjJ6MnhQaEpLYTU2aDVpYVBzMUhrTkpLUFFZOFR0bTU3cGZwei1CQ1d5QnlhRVNzbjRyX2lPUUcycFF2c2dqU00tc2tuMk5RYW5FS1E3NUlPQWg4a3ZCOC1jYm9GNmFyOXhBekJpZTRSa2JETWpxTTBMZy1TdVFqY0lCWTE5VmtycjVhZ05NOFBXRV9XbjFlWlFnazU?oc=5)
+
+---
+
+### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bipolar mania</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+---
+
+### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “bipolar” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+---
 
 ### [Gene-Level Study Links Schizophrenia Methylation Signals to OCD and Anxiety, Prioritising Three Genes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWdqZlpzVnI3dkFBQm9BTkZ1Ty1WWWNibE55S0Q4cmJSb1dWVDlZTUJMLUlaYkJaSGRob0lGZ2lvWU5XZkdvQ2tNRmhsdE42TmdidTRZRFNmZWp3VFdFZ0xDa0FjeVRiVHpMbzE1T0h1dFMyZVNodXFTazJudm9NUzVVTy03SHRZYk40?oc=5)
 

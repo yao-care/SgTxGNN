@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (hiv) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv). 19 articles, 12 related drugs."
+description: "Health news about AIDS (hiv). 20 articles, 12 related drugs."
 permalink: /news/hiv/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # AIDS (hiv) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (hiv)?">
-<strong>AIDS (hiv)</strong> currently has <strong>19 news articles</strong> and 12 related drugs.
+<strong>AIDS (hiv)</strong> currently has <strong>20 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [Doctor says number of HIV-related deaths in Davao City may be higher than reported](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2s0VzhqVFhVMVBxMDg2M2E4dVJWdkpzLXowYnFHRnVNbjdjcW8yNDlkLTRuX2hxWUJUOUdUSlU1TnZQaUtxYmRNZ3lBNk1oWXZNaTNjWHhFZ2h6Q3VKbkZ0U2V2aTAwa0Y0cm03VmxtOEpRQXJFNXFIZGpSTXpJM2JjaGw3OEFTYlJTQUxXc0VuUGpHdF90ZlNsaVhjc3JqSWFMWU9iZlpsR2tUVTdHdkZCUTdFbjk5QWxfclh5aWVKbVk?oc=5)
 
@@ -95,6 +95,14 @@ Source: [https://www.thevoicenewspapers.com.ng/](https://news.google.com/rss/art
 2026-12-07
 
 Source: [OUTinPerth](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcjhCOHJQbnBfTkhnTmpQVmJwSGItd1Jodzd6bGg1VjB3TlI2RU1vXzM0RDlyWW9ZWnZhSWppZkFHUnhVcEVRXzdJYUVYdUUycTBVSVhmbHc0cGxsdmV3d2Foa3lFWEtWUDJocWpsU1Y4WHI5em1SV2Q3OU80dExDR0hLMFRNQzhhUHN1bE53NVBWc01leVZWZjRPbW8yX2Qx?oc=5)
+
+---
+
+### ["Soon after I was born, I had very bad jaundice..": Ibrahim Ali Khan on using hearing aids; all...](https://news.google.com/rss/articles/CBMimAJBVV95cUxORllINnZnZUhMekg0SmRUTGl6blR4UzgwYmc2UGtFTDh0cXdSSWhPRFRQMXRVZzNpUWF2d0d2Mm1SUXJTa1ktaE5XNWdvVFVGaDZpVGNoM3V4T1FrcHU4dThqWm5sSV8yTFhrTTRibHlkUjRrd3M2MlhOSGgwTm1wNUdJTFVGQ3pPcDNBLVFaOUktWFFzZjczY1hUQkJNRW9PZ0twcWZzdXVyMWdaV2JqNmxNM29PWHlzTkpBZEFDTmx1TzNDUnRKekdRZWFPQjhZTTZCMzZBX3Y2TF9SNnF3c0xMNXd3NWJaeWstYjIwczlSZU1HeVlHOVFlY2hNR1ZidzBUQVpOQ3FoWFNocHYtbTlNODNfOUxz0gGeAkFVX3lxTE11LWlnejFMTnBGWHVuajVEbzJFdTM0WGxuSTZ6bGZYVzU1bFpodnNSQkxfNHVMclgyZDRaaUQyQkdZdjJYdVRiN0VGbXZYNEtVWTlQNGEwZzJGX2Nkb21Gay05V2pJTXRaaTdOLS1yQlJkdVJzSGx0cFpCaHJibHFGeVV2TWhkcjdoQ0pGSDN2RHVjUjF2ZVFtX1JwNlFsaW9acXpvcm1sbF9HYjE3RlJnMFJ6V1ZQX0ZEMEwtZUZYWmhWaF8yWVdld3QzSmpTVEhicEx2OXFjQWJvdHFGbVkzUE1XWjhJeENtczNPRUNxc3g1RncxOU9YOFNHM1B3d0duVU5DSzZsN2pNMDBsc2NOQkdfYmZBdURDeVFmamc?oc=5)
+
+2026-12-07
+
+Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxORllINnZnZUhMekg0SmRUTGl6blR4UzgwYmc2UGtFTDh0cXdSSWhPRFRQMXRVZzNpUWF2d0d2Mm1SUXJTa1ktaE5XNWdvVFVGaDZpVGNoM3V4T1FrcHU4dThqWm5sSV8yTFhrTTRibHlkUjRrd3M2MlhOSGgwTm1wNUdJTFVGQ3pPcDNBLVFaOUktWFFzZjczY1hUQkJNRW9PZ0twcWZzdXVyMWdaV2JqNmxNM29PWHlzTkpBZEFDTmx1TzNDUnRKekdRZWFPQjhZTTZCMzZBX3Y2TF9SNnF3c0xMNXd3NWJaeWstYjIwczlSZU1HeVlHOVFlY2hNR1ZidzBUQVpOQ3FoWFNocHYtbTlNODNfOUxz0gGeAkFVX3lxTE11LWlnejFMTnBGWHVuajVEbzJFdTM0WGxuSTZ6bGZYVzU1bFpodnNSQkxfNHVMclgyZDRaaUQyQkdZdjJYdVRiN0VGbXZYNEtVWTlQNGEwZzJGX2Nkb21Gay05V2pJTXRaaTdOLS1yQlJkdVJzSGx0cFpCaHJibHFGeVV2TWhkcjdoQ0pGSDN2RHVjUjF2ZVFtX1JwNlFsaW9acXpvcm1sbF9HYjE3RlJnMFJ6V1ZQX0ZEMEwtZUZYWmhWaF8yWVdld3QzSmpTVEhicEx2OXFjQWJvdHFGbVkzUE1XWjhJeENtczNPRUNxc3g1RncxOU9YOFNHM1B3d0duVU5DSzZsN2pNMDBsc2NOQkdfYmZBdURDeVFmamc?oc=5)
 
 ---
 

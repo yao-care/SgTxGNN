@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>40 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,97 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (40)
+
+### [Women with autoimmune diseases face higher misdiagnosis rates - Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnVuLTRBdmVhSmhyNDhuT0F1TlZRYm9RT2xNTTllRWlJX0U1dEZEQVdYRWx3eUYtTFBvakdma00wRzlhR1hGSHNJM1UzZVRqa3VHbEZqeFF2eFllWFJTNENmWUt2N3J6a2o3VDVEeUEtNzZvR3h2X0FWMU4tZVIwX3JfbEJVRGpyazRkaXcyZGZ2cXVFdjczLVBnMG83MXl0U3lVS1Y0TQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnVuLTRBdmVhSmhyNDhuT0F1TlZRYm9RT2xNTTllRWlJX0U1dEZEQVdYRWx3eUYtTFBvakdma00wRzlhR1hGSHNJM1UzZVRqa3VHbEZqeFF2eFllWFJTNENmWUt2N3J6a2o3VDVEeUEtNzZvR3h2X0FWMU4tZVIwX3JfbEJVRGpyazRkaXcyZGZ2cXVFdjczLVBnMG83MXl0U3lVS1Y0TQ?oc=5)
+
+---
+
+### [Review surveys early in vivo CAR-T evidence for autoimmune disease](https://news.google.com/rss/articles/CBMilgFBVV95cUxQS2NsQUtMcGcyTTFvcGhMdENxQk1PVnhPT0tTYkxkb2lxM3kzcE1za3dEVEVPZHhQel9Hc05jTjk0RkNLTlB4aFFxaDd6Y1RQZDhTeDcxcFI5OGdKNkpGdkg1VUFoNTlSUVgtUk9KNHdjMUdsT1ZJQ2x5a2ZxYWg4MFl4Zlg1RzY0R2wySjlaalNQYWdUbEE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQS2NsQUtMcGcyTTFvcGhMdENxQk1PVnhPT0tTYkxkb2lxM3kzcE1za3dEVEVPZHhQel9Hc05jTjk0RkNLTlB4aFFxaDd6Y1RQZDhTeDcxcFI5OGdKNkpGdkg1VUFoNTlSUVgtUk9KNHdjMUdsT1ZJQ2x5a2ZxYWg4MFl4Zlg1RzY0R2wySjlaalNQYWdUbEE?oc=5)
+
+---
+
+### [Novartis Now Suspects Immunosuppressant Interactions, Not Its Manufacturing Process, in Three Deaths From Autoimmune CAR-T Trials - Medical Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGM2Z0M1eTJaQWFyUW80OEw2ZDIwLWVsWjVHY0JjYXp4dFBMU1A1UkdoU1BNMkRhZlpreGVoMXR0MGpRSDlqUVdZOGhTUEdGajUtbDVOZEdWOWRPb21GQ3dlcDd3RVhhQ0NRalJxeXAzUlVnWWozVzNTYmwzNHQtWF9NNEFxRTJRTlJveWRzMkNQUHFTbVJ1dnFFLUJCUm56?oc=5)
+
+2026-12-11 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGM2Z0M1eTJaQWFyUW80OEw2ZDIwLWVsWjVHY0JjYXp4dFBMU1A1UkdoU1BNMkRhZlpreGVoMXR0MGpRSDlqUVdZOGhTUEdGajUtbDVOZEdWOWRPb21GQ3dlcDd3RVhhQ0NRalJxeXAzUlVnWWozVzNTYmwzNHQtWF9NNEFxRTJRTlJveWRzMkNQUHFTbVJ1dnFFLUJCUm56?oc=5)
+
+---
+
+### ['The time is now': Startup raises $118 million to tackle autoimmune diseases - San Francisco Business Times - The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxONzJZQzI1REhSVnQ0QWxaY2l4cFpKLTFDc3hjdmxoYTRfX2ZCd2wySWt3ZFp0d01XVC02MHFybnVnWXU5dFZTMm9WZndGLWtOVDdpRDhHVHJ1R1pNdGhLNGpiNkJRdGYwdl9IR1VZdHBKMzN3QTgzdG5OYkFrT0ZBNUNpclBKVmx1RnlIUWVydjQyU2o3U2lMQXFpYmlrYnhZSGVid19Cdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxONzJZQzI1REhSVnQ0QWxaY2l4cFpKLTFDc3hjdmxoYTRfX2ZCd2wySWt3ZFp0d01XVC02MHFybnVnWXU5dFZTMm9WZndGLWtOVDdpRDhHVHJ1R1pNdGhLNGpiNkJRdGYwdl9IR1VZdHBKMzN3QTgzdG5OYkFrT0ZBNUNpclBKVmx1RnlIUWVydjQyU2o3U2lMQXFpYmlrYnhZSGVid19Cdw?oc=5)
+
+---
+
+### [In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yd2xoS2d4aGxXeUZXV0swQWxaWi0yYThpUDUwaFVLMHFVcW0zaDJvdFd1eEgxRjdfUWwwVVNocHRoTW9WZ3RLYWROZWNTRDZMVWZ5Y0ZvV0F5Q3psUnJF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">autoimmune</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yd2xoS2d4aGxXeUZXV0swQWxaWi0yYThpUDUwaFVLMHFVcW0zaDJvdFd1eEgxRjdfUWwwVVNocHRoTW9WZ3RLYWROZWNTRDZMVWZ5Y0ZvV0F5Q3psUnJF?oc=5)
+
+---
+
+### [Study highlights autoimmune diagnosis concerns for women - Oz Arab Media](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOUxQVXJNV0NoU1IzSl9JTW1EVDNVYTlQZUh4c2tzYlRWOTZMQXZ3Z3FOdW82bV9IZy1vZW5MaThwdzQ5RHZKQjJIQjNrcFpwel85TW9kNHVyN0ZSOEJaeTBwUHlxQVNSLW1BLWdRcWJxZHFMR2Q4MmdRblpZMzBVVjU3SXY?oc=5)
+
+2026-12-11 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Oz Arab Media](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOUxQVXJNV0NoU1IzSl9JTW1EVDNVYTlQZUh4c2tzYlRWOTZMQXZ3Z3FOdW82bV9IZy1vZW5MaThwdzQ5RHZKQjJIQjNrcFpwel85TW9kNHVyN0ZSOEJaeTBwUHlxQVNSLW1BLWdRcWJxZHFMR2Q4MmdRblpZMzBVVjU3SXY?oc=5)
+
+---
+
+### [An Expert Explains: Recognizing the Signs and Symptoms of Autoimmune Hepatitis - Black Doctor](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVBidzFLRUtuQnRIUk40MUV0SUhxbS1iazlPay1FNGFSZzZXTHRRRFF2RGtJN1dKRmpCbS1YM1BxSnoxd0tKaXM0Yld1Mk5SVEp1RlFCT05qYnlhUE84aFdCTjVKR1RQOHZhNUNqU1Z0SVZnT0NmVUg1SzEzVU1sM1FNemRQYW8tUF9QYVphUGJMRXlNOUtuWktIWFRTdEVYYlVaeg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVBidzFLRUtuQnRIUk40MUV0SUhxbS1iazlPay1FNGFSZzZXTHRRRFF2RGtJN1dKRmpCbS1YM1BxSnoxd0tKaXM0Yld1Mk5SVEp1RlFCT05qYnlhUE84aFdCTjVKR1RQOHZhNUNqU1Z0SVZnT0NmVUg1SzEzVU1sM1FNemRQYW8tUF9QYVphUGJMRXlNOUtuWktIWFRTdEVYYlVaeg?oc=5)
+
+---
+
+### [Epana launches with $118 million funding to develop precision medicines for autoimmune diseases - Indian Pharma Post](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUGdTX2pVYWU3VXpDQk5XZ3g2RDRfcUZGV2JDMDk4aFFxTnhORVc5SERoYjgwSjR1SHp4TVkwUVUtamxoX3Z4cFB6NzN4dm5BU21ndXlMOFVsZXFCdmRaVlJzN2diN0VuMVhuUkZhelBlRTVaaGRqOUhtYnlTaGw5bUdyRzJ6d3VrS3BFM3lVSnlUemRRYTUxdmZKeF90Mzk4QlNjS1JfNUR0b2h6UzhaejVKRkk0QjdMekZYQjE3WVFVMjZCMGd6emd5ZXFtMjZTX2wtWHMtVE3SAd8BQVVfeXFMTl9PeHpPd1JKcXZjalBLMTl6Q3VnQWxhcW5rWVdKejF6QmladzVtUnQ4aU5yclpTX2VNbWxXZWozMlVIRVRCT3h1LWw5WFRaVDFUcWR0TG0zTTM5TUxrSTdPTDlNVl9wQ3A3MGFFZmsySlpOeGduSF8wTjJtaXU3dTVrY0xHTVQzZlJybXd0SFFUZ3o0eHYxZnlTdkdGdml3Vkw2YTR4VHZNZzZNTjVEYnZibEJWQTB6VFEwbnYxTktZQVdWQkIwaTJMaWNKZXRaR3FveWRqX1poeTYyU1FEZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUGdTX2pVYWU3VXpDQk5XZ3g2RDRfcUZGV2JDMDk4aFFxTnhORVc5SERoYjgwSjR1SHp4TVkwUVUtamxoX3Z4cFB6NzN4dm5BU21ndXlMOFVsZXFCdmRaVlJzN2diN0VuMVhuUkZhelBlRTVaaGRqOUhtYnlTaGw5bUdyRzJ6d3VrS3BFM3lVSnlUemRRYTUxdmZKeF90Mzk4QlNjS1JfNUR0b2h6UzhaejVKRkk0QjdMekZYQjE3WVFVMjZCMGd6emd5ZXFtMjZTX2wtWHMtVE3SAd8BQVVfeXFMTl9PeHpPd1JKcXZjalBLMTl6Q3VnQWxhcW5rWVdKejF6QmladzVtUnQ4aU5yclpTX2VNbWxXZWozMlVIRVRCT3h1LWw5WFRaVDFUcWR0TG0zTTM5TUxrSTdPTDlNVl9wQ3A3MGFFZmsySlpOeGduSF8wTjJtaXU3dTVrY0xHTVQzZlJybXd0SFFUZ3o0eHYxZnlTdkdGdml3Vkw2YTR4VHZNZzZNTjVEYnZibEJWQTB6VFEwbnYxTktZQVdWQkIwaTJMaWNKZXRaR3FveWRqX1poeTYyU1FEZw?oc=5)
+
+---
+
+### [Lakefront Biotherapeutics (NDQ:LKFT): The Company Trying To Do For Autoimmune Disease What CAR-T Did For Cancer - Stocks Down Under](https://news.google.com/rss/articles/CBMib0FVX3lxTE12WGo3RVZWMHBpek9rLWVzcWd6WkN2NW44QzZ4enJjOU9Kb19oVkJQR243cU9OQjlKemliUzRqTzZxZVJfYXNpaFJKQ3ppNDVmMnBROUg3TlptUHZ5WnVvLWo3LW94T2g0SUh3eFVGUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Stocks Down Under](https://news.google.com/rss/articles/CBMib0FVX3lxTE12WGo3RVZWMHBpek9rLWVzcWd6WkN2NW44QzZ4enJjOU9Kb19oVkJQR243cU9OQjlKemliUzRqTzZxZVJfYXNpaFJKQ3ppNDVmMnBROUg3TlptUHZ5WnVvLWo3LW94T2g0SUh3eFVGUQ?oc=5)
+
+---
 
 ### [FDA grants first marketing authorization for neurofilament light chain blood test to Siemens Healthineers for use in multiple sclerosis](https://news.google.com/rss/articles/CBMikAJBVV95cUxOMGpzUnZPVWhZczd0NGl6ZHZjVkhDUGR0TXRGQVJPa3FUd0FyOEMwcVJjVDJiVnBfRkhxVHVWSGhqLV9LRUFhUjJKZWp4bno1S0dWbjV1bVRFdS0tWFBzOWxucEY0dTU4NzNXZDhhYXJoM19WZlhEcUNtZEVka3d6OFRNTkVtc3RSaWdPSWlkRjF4S0RPbmNUQTFORmtIM2JOUjYweHFMS0hqWnlGY1NyWXVoOU0yMDRXSHpWVkV6dkJ6bGdJc1NaMDFmTjJaa3EzZ3dhdFNQQ29ZZHhKbDMxRVRuWkFGQ0tFckw2MU9PMXlHLWlOVVlUOXBwOXZ6OVEtLW0ydW80YWFxaHJkNS1haQ?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "liver disease (hepatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about liver disease (hepatitis). 40 articles, 7 related drugs."
+description: "Health news about liver disease (hepatitis). 41 articles, 7 related drugs."
 permalink: /news/hepatitis/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about liver disease (hepatitis)?">
-<strong>liver disease (hepatitis)</strong> currently has <strong>40 news articles</strong> and 7 related drugs.
+<strong>liver disease (hepatitis)</strong> currently has <strong>41 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about “liver disease” and l
 </ul>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [Small Study Tests Cytokine Profiles for Hepatitis B Fibrosis Stratification](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG1LV285aFR2dmZEN2RCbDYzcHJjelhrazJUQXc3TTRDYTVvaXQtUlZNaE44MUFHaW9nZWdIWEFzU1RsRDV6VzlwNmxVSm9ma1JyOEp3cGt1cFhsWTRuVnBuMkVXTjNHUHpXX1NzS25tS05aNEN4X2ZSbHQxLWdWX1ZtYjlRY0JCQkM5YzdrcDNaaDRycXRMeDhxRG43eHBaUFE?oc=5)
 
@@ -73,6 +73,14 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMizwFB
 2026-12-10
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdktjeVFZUjhRMjQyQmgtazJSMkhhUEdoZUVEQ0V6cVFRa3hGdGNNY3BBQXJWTzNndncxN2VJWVhjWXNtNS1DN3ZZY0M1bGtmS01Pd21KNG52LThacHdGMXVJUWFsOVRsVWplakRoT2dySjhzMWd5enRhcThCTVFsc3NBR0RZNHUwbjljWlV3UVlWbURUS2tOOE5OcWdJSXM4UERMWG1WejhZaTY4QTRWb011U2tVeUozaXkzSjFDaUs1QQ?oc=5)
+
+---
+
+### [An Expert Explains: Recognizing the Signs and Symptoms of Autoimmune Hepatitis - Black Doctor](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVBidzFLRUtuQnRIUk40MUV0SUhxbS1iazlPay1FNGFSZzZXTHRRRFF2RGtJN1dKRmpCbS1YM1BxSnoxd0tKaXM0Yld1Mk5SVEp1RlFCT05qYnlhUE84aFdCTjVKR1RQOHZhNUNqU1Z0SVZnT0NmVUg1SzEzVU1sM1FNemRQYW8tUF9QYVphUGJMRXlNOUtuWktIWFRTdEVYYlVaeg?oc=5)
+
+2026-12-10
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVBidzFLRUtuQnRIUk40MUV0SUhxbS1iazlPay1FNGFSZzZXTHRRRFF2RGtJN1dKRmpCbS1YM1BxSnoxd0tKaXM0Yld1Mk5SVEp1RlFCT05qYnlhUE84aFdCTjVKR1RQOHZhNUNqU1Z0SVZnT0NmVUg1SzEzVU1sM1FNemRQYW8tUF9QYVphUGJMRXlNOUtuWktIWFRTdEVYYlVaeg?oc=5)
 
 ---
 

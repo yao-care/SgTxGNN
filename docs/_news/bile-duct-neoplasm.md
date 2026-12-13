@@ -3,9 +3,9 @@ layout: default
 title: "bile duct cancer (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bile duct cancer (bile duct neoplasm). 11 articles, 1 related drugs."
+description: "Health news about bile duct cancer (bile duct neoplasm). 13 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # bile duct cancer (bile duct neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about bile duct cancer (bile duct neoplasm)?">
-<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “bile duct cancer” an
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
 
 ### [One Patient’s Bile Duct Cancer Was Confirmed After Surgery](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
 
@@ -45,6 +45,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY
 2026-12-11
 
 Source: [SNS Insider](https://news.google.com/rss/articles/CBMickFVX3lxTE9WYUQtMjM5NTZIZWlnQUpPNHJJSEZEci00ckJRQjdubm9Ib2JhMm11Mkp0ZWQ4SUpRbkE4dWg4M1pRZXBaWGFlVjNuaDlMa1B5ZjNOM3NqNVFvVnZyMkRNYUc4SUQ2ZlczczM1Q3N3RGl2Zw?oc=5)
+
+---
+
+### [KKU Joins Forces with Udon Thani Network to Upgrade Liver Fluke-Free Fermented Fish Production, Aiming to Cut Bile Duct Cancer Risk and Build Sustainable Community Well-Being - มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
+
+2026-12-11
+
+Source: [มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
 
 ---
 
@@ -93,6 +101,14 @@ Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUm
 2026-12-07
 
 Source: [Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnRMWW9FaWxnRXQ3cm8taUViS3FXQXU0ZGNjUTNfai10Mi1sYVBlYUZUUTdvV2h3NW1lSnFQaDNqUDJ6cGlWRFV6QkZEVG1JWHBONEkzU0RSeG9hQkdpWWRjY1FkT1k2X3QwZUdBdllTb1dFSVB4NmJHNHJuOWRpRXk3Vk0?oc=5)
+
+---
+
+### [Machine Learning Simplifies Classification of Cholangiocarcinoma Subtypes - Technology Networks](https://news.google.com/rss/articles/CBMizAFBVV95cUxPckc5UEhlSjRkMzJyNFp4UURxQ1MtM0N3ZmY2QWlqMzNQQ1o3V1NIZm1PeEtuM21CLXpjRTZGeW5yWWJ2bnRHeWlIY25tY1REdFZ1Um5nZ3pld1lHdmR6bzdtUjR4VjNvM3NTMGJXNF9xVy05THBpV3ZZUl9FYklBeU05UFptMGxMaUMweHBMR0ltTmlPRkU1amV2Tm5hVUhybTU0N3FEUi14bHpwbkM2YUlfY2x2aW1fY2tzSWxQR2s4dUpKOWp5RXlWRGw?oc=5)
+
+2026-12-07
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMizAFBVV95cUxPckc5UEhlSjRkMzJyNFp4UURxQ1MtM0N3ZmY2QWlqMzNQQ1o3V1NIZm1PeEtuM21CLXpjRTZGeW5yWWJ2bnRHeWlIY25tY1REdFZ1Um5nZ3pld1lHdmR6bzdtUjR4VjNvM3NTMGJXNF9xVy05THBpV3ZZUl9FYklBeU05UFptMGxMaUMweHBMR0ltTmlPRkU1amV2Tm5hVUhybTU0N3FEUi14bHpwbkM2YUlfY2x2aW1fY2tzSWxQR2s4dUpKOWp5RXlWRGw?oc=5)
 
 ---
 
