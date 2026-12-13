@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Tulane University researchers assist in development of vaccine that may help dogs combat Chagas disease](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaUxnYnFhMHdCbjNfYTVfaUJWeHZKdVBaNFBFV0pPdjdQNUx6UTBRemwwRlMwSDl3MjhqUVY1aU9VQy1fUjFjYlFpRHJjeTMybUpmMVc2blU2Mk1Cd0RjNQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Chagas disease</span>
+
+<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
+
+Source: [louisianaradionetwork.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaUxnYnFhMHdCbjNfYTVfaUJWeHZKdVBaNFBFV0pPdjdQNUx6UTBRemwwRlMwSDl3MjhqUVY1aU9VQy1fUjFjYlFpRHJjeTMybUpmMVc2blU2Mk1Cd0RjNQ?oc=5)
+
+---
 
 ### [UK cohort: self-reported gum disease associated with 5.3% higher cardiovascular risk](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbktTaEJ4MFBJaHo3T0FKeHlXYzhXTzB0VUM3WHFhc0hsRWpEdmZ4amdvX2stejhuRUp4TkNmUFlTRlNoTU42R1dQMDRCTHlfd2d2b05nSE1wZ19RR2xwOFphNjFua0o3NmhZQVhuRlBYQllNMTBIanVwdlJrNmwtQmJ6ZWZONDM1NG9fVEhDVzlZcWpPeE54SWxmeFFhMnVoMlJVSTRnV1BGWHc?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <span class="news-basis">Link: “gum disease” → predicted indication “chronic gingivitis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbktTaEJ4MFBJaHo3T0FKeHlXYzhXTzB0VUM3WHFhc0hsRWpEdmZ4amdvX2stejhuRUp4TkNmUFlTRlNoTU42R1dQMDRCTHlfd2d2b05nSE1wZ19RR2xwOFphNjFua0o3NmhZQVhuRlBYQllNMTBIanVwdlJrNmwtQmJ6ZWZONDM1NG9fVEhDVzlZcWpPeE54SWxmeFFhMnVoMlJVSTRnV1BGWHc?oc=5)
+
+---
+
+### [Scientists create breakthrough vaccine to fight canine Chagas disease](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXhyTXM0aWFsSnBuUzMwMEFFYmFiaUhWc3k3am9odXJMam9yUlRHZDhPcnROQk05aklXaU1Ba3AzLUhKSEV1X1BjVWxuSTJSOV85Z1JIb0pBbW5uMUxhYWt4SlhwLTZXMTVGQXZDZU4wRFdTTHB4SVRVWGlMSU1LNEI1M0lKeldzZDI5UzRxd3liSEw1RHE3WkRrVi1ObnVBZzJqbkhhX1RTLWRLNDYxeVVwdWp1NW5x?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Chagas disease</span>
+
+<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXhyTXM0aWFsSnBuUzMwMEFFYmFiaUhWc3k3am9odXJMam9yUlRHZDhPcnROQk05aklXaU1Ba3AzLUhKSEV1X1BjVWxuSTJSOV85Z1JIb0pBbW5uMUxhYWt4SlhwLTZXMTVGQXZDZU4wRFdTTHB4SVRVWGlMSU1LNEI1M0lKeldzZDI5UzRxd3liSEw1RHE3WkRrVi1ObnVBZzJqbkhhX1RTLWRLNDYxeVVwdWp1NW5x?oc=5)
 
 ---
 

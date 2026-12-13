@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Zanubrutinib?">
-<strong>Zanubrutinib</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
+<strong>Zanubrutinib</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Lyell Immunopharma Presents Updated Second-Line Ronde-Cel Clinical Data at ASH 2026 Demonstrating High Rates of Durable Complete Responses in Large B-Cell Lymphoma - The Manila Times](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNbkh2WHIzaE1fNTlVMG03UGNRUlQ3UkRZMC1xeEpBYmp2WXQzcDcyTWY2YTlsZUhxazZKenFfYXJhVGdtQzQxYjVMdXcwSkJ4RHNJSFFSNFcwc3Y4aDRINktGVUxOS2dVYXZTVUF0aGROeXYyRTFCc3RjS2Zzc1ZIT3hBSnAwZm02MlJRZTBiS3lWbHdnemo5R1NQd2FJamViYTNRYVpQNm45a0JmaE1uMmVKNmF1ZjdKQmV2elVIZUtsYUtROUg0WERfTkxUVTlpeXFsNzFsb3RvV25NcVBEdEJwekIyd29lWEtITEFuRVM3NFNUbDQ5Q3ZOWHhGXy1CTkVSaFJSQ2lDR2dfN3RZNTB5d2lEWHFZd21jeHBMYUdRQzItSDhvUXB0eC1MMXMtaU1oenlleXpkMFR1NmZkWWV4MGc5SF9qT0x4bTc3MHZjRnQ5czJZadIB3gJBVV95cUxOcDNISlE5QmxrcXFJTmIxQjU3c0w5WXFhalJFb24xVkU3UkRLTzdBQzlXQXhzMDJ3OFR3NWNNeTQ0TlpzTWo5VjFiM3p0Z1ZZVHFVWUpObldqY0t1OTlJT1QtZ0VOS2o3eDRrcnNmNnNIbld5Q1hQSHN6N3RLRTlYeDNtdmRZb3g5cjdVb0JmSUNZUHUxSVF0NUFfaWVyUF9lZXJvRUo1el9uVmJwd0tBVmh4cVFqMkktWkI2enkyRHFQYVNsLUpZeGdERmdZYm5pRlYtVTY5a0ZxQTBHVFV3SGNsRW4wM2F1VWVWQ1NILUNNX2h5MmpyUVh3QjkyakJkX1RFVEFfZkg4dlhXVWJFOWlfR0VZc0ZnTXRkLWFtM0tXUVRGcEFMdTNtMm9PdDYzSmRLaFEtQlZXQkFUR2FlaENmeDNTSW90bmxvMUZrcm50N2dVTWFTc0FwMktZZw?oc=5)
 
@@ -107,6 +107,16 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeVl
 <span class="news-basis">Link: “b-cell lymphoma” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWctemhTZTNLT0JUc0gzSTQybVhKTUtRRG02eUlZclJ6RU0yeWZ1czUtRTl0dEdZV01aOTdNWnBZNkM4V0FPa3ozZkllblBDdl9WdHd1dTZsanE4eFZNcHNJdXBHSzNKMjJjMGtMd29ZVm0tYTlScE5IS0NZaDRpd0RvcEFWSjFuc3FXODBXenFrWkxmZmczb2ktSGEyQnhUSVJCUExlT0cwTUliLWdlblRGS3dNVlpQWXFEd2I2cXlhR2gzQk5XTnA0ZTcwemktcXp6UlZ3?oc=5)
+
+---
+
+### [Small Study Finds Short-Term Responses After All-Site Ewing Sarcoma Radiation](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
 
 ---
 

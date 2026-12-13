@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 3 articles, 3 related drugs."
+description: "Health news about COPD (obstructive lung disease). 11 articles, 3 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,71 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (11)
+
+### [COPD Pain’s Mortality Link Fades After Accounting for Disease Burden](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
+
+2026-12-13
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
+
+---
+
+### [77-year-old man with dementia and COPD very weak at home, Prospect KY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
+
+2026-12-13
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
+
+---
+
+### [Person with COPD experiencing breathing difficulty, Columbia City IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVh1WEZBaE9McGhKUGtwLUw2dl9WS0IxQWFPeEw4ZEZhb3lFMm5FbzRZOGc3allYSE9sUlk2QVlkMkE2dWpPVHlzdFRVVTlsSkFFVXJPaDRkZVlENmtIT0JPcnBGWWQ4MlFubXhZSXduMjY1Mmo4N1kyR2M2aHhMYmNRRHBGazV4M09uckVmdUw2TGJmSWR0dXNMMTRBR2tNVm1CaXdRaTRKV2F1azZxNmFhR1N3U2FoeW9xczRnaEcxV2dqcjZUbENn?oc=5)
+
+2026-12-12
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVh1WEZBaE9McGhKUGtwLUw2dl9WS0IxQWFPeEw4ZEZhb3lFMm5FbzRZOGc3allYSE9sUlk2QVlkMkE2dWpPVHlzdFRVVTlsSkFFVXJPaDRkZVlENmtIT0JPcnBGWWQ4MlFubXhZSXduMjY1Mmo4N1kyR2M2aHhMYmNRRHBGazV4M09uckVmdUw2TGJmSWR0dXNMMTRBR2tNVm1CaXdRaTRKV2F1azZxNmFhR1N3U2FoeW9xczRnaEcxV2dqcjZUbENn?oc=5)
+
+---
+
+### [Elderly woman with COPD struggles to breathe at home, Dansville NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0xGNW8zVmJjd0gxenJPcHNFMGNUWXRaZ1pYOERSRTZtNFNCQWNkV2pBcTB0NE9SNl83dnBWbUc4ZUFpcTFSeDNYR1pmcmxreHIxd1c1SUNZNFZBMnJkVDdFVkRuVV90eW9SMmRFYzZ3OVJ5Q2dJdU54S1lMQzNIMWoxaGhya01sd01HT2FtcHdvYTNlek84UzdkR1dVUEFneEQtYzB2YkJsdVJSVzZjTGJlYVVReTh3RkF1TXRGMjA?oc=5)
+
+2026-12-12
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0xGNW8zVmJjd0gxenJPcHNFMGNUWXRaZ1pYOERSRTZtNFNCQWNkV2pBcTB0NE9SNl83dnBWbUc4ZUFpcTFSeDNYR1pmcmxreHIxd1c1SUNZNFZBMnJkVDdFVkRuVV90eW9SMmRFYzZ3OVJ5Q2dJdU54S1lMQzNIMWoxaGhya01sd01HT2FtcHdvYTNlek84UzdkR1dVUEFneEQtYzB2YkJsdVJSVzZjTGJlYVVReTh3RkF1TXRGMjA?oc=5)
+
+---
+
+### [RTE exam practice question ⚡ COPD exacerbation oxygen target (SpO2 88 to 92%)A patient with COPD is having an exacerbation. The pulse oximeter reads 82% on room air.What SpO2 target do you titrate oxygen to? Comment your answer.Send this to your - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgNBVV95cUxQMFNYQ3RrRy1FLWNGeExqdG5WUjV6MkVveTZ3djZQQV9FWUlxb3pwNjdfQ0FPb2dUOEFrYTZwWU5KU2JWbVBCa24xWlFRWDREMUtTY2VYWEtydjNweW5DR2NKcVh4M1drNmFEa2hfTU53M2x2SlZPMWZiVDhFTU1mWDE0bzg1amkwTFJvZVZnbHZyRVdPQ2tBWGd1TkRpVkVlWWJJYmdZOTR6LUNaR05zWWxLcV9XS1c4VU9sTFJ1MlZIOE5WMWFpdFpGdlFjUlctZ1hCckoxV242bS1KQ0ZkS2F6V2lwM2RiWnpEc18wamh0YlhsdlJydTFsU3RPVmVOVVJEOUpyQkdrakFBSkRBcW5JWjNBVkp6bGR0TjN5NjQ3Zlhua09LX0t6ejVmYmVCR0xub2lqWDJYVUU4M3I1dFRqWWJ0TzBjYzlyVmlrY2ZaelZrVG51NmtFOW8tOTdTdzd4NndUUVpvMElDM3dKZUdGWlRKcTZGQnloeTdnSGdXVHRoNW1xS3NHaHpETkJ4WmZ0OW51ZVE1QlozYjdmZjVnWmNpMUllS1c4U0JTbUcwM3UyY25LUTdmS0lhVV8zVmF3TTFR?oc=5)
+
+2026-12-12
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgNBVV95cUxQMFNYQ3RrRy1FLWNGeExqdG5WUjV6MkVveTZ3djZQQV9FWUlxb3pwNjdfQ0FPb2dUOEFrYTZwWU5KU2JWbVBCa24xWlFRWDREMUtTY2VYWEtydjNweW5DR2NKcVh4M1drNmFEa2hfTU53M2x2SlZPMWZiVDhFTU1mWDE0bzg1amkwTFJvZVZnbHZyRVdPQ2tBWGd1TkRpVkVlWWJJYmdZOTR6LUNaR05zWWxLcV9XS1c4VU9sTFJ1MlZIOE5WMWFpdFpGdlFjUlctZ1hCckoxV242bS1KQ0ZkS2F6V2lwM2RiWnpEc18wamh0YlhsdlJydTFsU3RPVmVOVVJEOUpyQkdrakFBSkRBcW5JWjNBVkp6bGR0TjN5NjQ3Zlhua09LX0t6ejVmYmVCR0xub2lqWDJYVUU4M3I1dFRqWWJ0TzBjYzlyVmlrY2ZaelZrVG51NmtFOW8tOTdTdzd4NndUUVpvMElDM3dKZUdGWlRKcTZGQnloeTdnSGdXVHRoNW1xS3NHaHpETkJ4WmZ0OW51ZVE1QlozYjdmZjVnWmNpMUllS1c4U0JTbUcwM3UyY25LUTdmS0lhVV8zVmF3TTFR?oc=5)
+
+---
+
+### [Vietnam has 2.2 million COPD patients, but only 25% are diagnosed early - Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
+
+2026-12-12
+
+Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
+
+---
+
+### [Patient with COPD has shortness of breath en route to hospital, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmU1Z2lWRVg2RFFfVm45Rm56T0laVkkwN2NqUkhoeHBFRVlLdzBtZ0x1T2tlcU1FWFYxNG5BQ3ZiTEY2LWRFcm0xWWNYaUdqMnk3dWV5UzhvSG4tOG1NTDZqN1UtenNabENDN3Rfc3pyTlV1Vkh4bUttUUZrWTRJRkVJc0dnRkFjZmlzME0zZ0RKUWozM1hHZ1NySWE0MWVISl95MVFaQlZ5M3picHZfYmhvQTlzOTg5NWtMdFRGLVk2V0MtV1Y3ZlpHeUhSNU1hYloxSVVldXhoLTQ?oc=5)
+
+2026-12-12
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmU1Z2lWRVg2RFFfVm45Rm56T0laVkkwN2NqUkhoeHBFRVlLdzBtZ0x1T2tlcU1FWFYxNG5BQ3ZiTEY2LWRFcm0xWWNYaUdqMnk3dWV5UzhvSG4tOG1NTDZqN1UtenNabENDN3Rfc3pyTlV1Vkh4bUttUUZrWTRJRkVJc0dnRkFjZmlzME0zZ0RKUWozM1hHZ1NySWE0MWVISl95MVFaQlZ5M3picHZfYmhvQTlzOTg5NWtMdFRGLVk2V0MtV1Y3ZlpHeUhSNU1hYloxSVVldXhoLTQ?oc=5)
+
+---
+
+### [Is AI the Cure for COPD Misdiagnosis? - Patient Care Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ01CQWl0VENMVnF4UldJSWJDaV9aSVZoN3pQSTFka01jckNyWllhN0xienpUVC1TNkZQVWFVV1JfMG12T29nMlktcnZfVzBIZHhzMlBXQllrakFzejhaTmtva2dxeEhramVPWmVQbkIzWjVDekFoaVZIckpPekxBcXNLeko?oc=5)
+
+2026-12-11
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ01CQWl0VENMVnF4UldJSWJDaV9aSVZoN3pQSTFka01jckNyWllhN0xienpUVC1TNkZQVWFVV1JfMG12T29nMlktcnZfVzBIZHhzMlBXQllrakFzejhaTmtva2dxeEhramVPWmVQbkIzWjVDekFoaVZIckpPekxBcXNLeko?oc=5)
+
+---
 
 ### [Declining Smoking Prevalence Among Patients With Chronic Obstructive Pulmonary Disease (COPD) During the COVID-19 Pandemic: A Nationwide Analysis of State-Level Disparities and Temporal Trends, 2019-2021](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPZnVmaXdfbU9TZTVEci15QjI1Tlg1c0FQTFlyVVNSU0d1bUdlNFRsM1VrNnUwQjAxd3g0Mm90VmpURlBMNUlnYk9KQnYzUVJJTHNvdFdGbUUteF9hal9mQW9WaVc4ekZxLUY1OVJnR0VxejBaWGRKai1lQXZVZFNwV0J6TDhKSTR4WGhsX1ozeXJ1Z2VwX0ZMWDdVQjF3U2J6b1VySTRtRmFZRmdEX2VuSlpDbU9QQ2trbk9ZWUx5RnItM2dOQm9tOTRwemptNE5fb1BwTzlvcEpEdTRCb0c2X2lEQS00Mm0wY0pXNjZURWVlXzdXbDk5R2taeGFjVmtfb2NuOVY5SFUtSEJ6OEdZNTl4cEFBWkhHT1c0SFVDeVVOWndkUHNxRDk0QmhLbWhmUHNid01sZXZ1NnVVeWl2VEhZMzhZNnNNZTNPUTNsQ2RmZ1ltOTFHaV9n?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cognitive decline (alzheimer disease) News"
+title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cognitive decline (alzheimer disease). 7 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 8 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-13
 ---
 
-# cognitive decline (alzheimer disease) News
+# dementia (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cognitive decline (alzheimer disease)?">
-<strong>cognitive decline (alzheimer disease)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
+<strong>dementia (alzheimer disease)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cognitive decline” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dementia” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “cognitive decline” a
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [77-year-old man with dementia and COPD very weak at home, Prospect KY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
+
+2026-12-13
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
+
+---
 
 ### [A seemingly obvious way to reverse cognitive decline just failed a major test - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA1bFF6U3pzaVdHOENLeWdCV2JWUlU2REtSNFYwRlluaWhxaGg3ek5CYkxFWm5vMzlkVHJad1RTbjZSTVppTkRkZ0dTS3VtanhZTXBjMzE1S0I1WjZ1TWRFTEU0NzNzX3FuZktBRlQ3NA?oc=5)
 

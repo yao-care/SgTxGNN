@@ -3,9 +3,9 @@ layout: default
 title: "panic (anxiety) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about panic (anxiety). 16 articles, 2 related drugs."
+description: "Health news about panic (anxiety). 18 articles, 2 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # panic (anxiety) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about panic (anxiety)?">
-<strong>panic (anxiety)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
+<strong>panic (anxiety)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “panic” and lists the
 </ul>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Claims are for anxiety, depression, bad backs and ADHD are out of control - The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
+
+2026-12-13
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
+
+---
+
+### [ADHD In Women Can Be Mistaken For Anxiety, But There's More To The Story - Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSFlJMnhzQmw1UzhiVG1OaFg2a0pSekRhbERkSWI4T291RW43SWlicnZjNHJPYm1aTFlubi14bWRaSUVINEFPdzZBMlNWRUM3R1VrTUpFZjNKbzRtalpvR05JNXV1emhyZWREZmJfY1JkMWItaENyenpwTE5hOGZ4VDVFbUdyZGRpZXZWdDhoRVFVUWF6QWkwWnhiajlLQVJMWkVveEk5OGpFOE1ISjlsOGh3dw?oc=5)
+
+2026-12-12
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSFlJMnhzQmw1UzhiVG1OaFg2a0pSekRhbERkSWI4T291RW43SWlicnZjNHJPYm1aTFlubi14bWRaSUVINEFPdzZBMlNWRUM3R1VrTUpFZjNKbzRtalpvR05JNXV1emhyZWREZmJfY1JkMWItaENyenpwTE5hOGZ4VDVFbUdyZGRpZXZWdDhoRVFVUWF6QWkwWnhiajlLQVJMWkVveEk5OGpFOE1ISjlsOGh3dw?oc=5)
+
+---
 
 ### [Gene-Level Study Links Schizophrenia Methylation Signals to OCD and Anxiety, Prioritising Three Genes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWdqZlpzVnI3dkFBQm9BTkZ1Ty1WWWNibE55S0Q4cmJSb1dWVDlZTUJMLUlaYkJaSGRob0lGZ2lvWU5XZkdvQ2tNRmhsdE42TmdidTRZRFNmZWp3VFdFZ0xDa0FjeVRiVHpMbzE1T0h1dFMyZVNodXFTazJudm9NUzVVTy03SHRZYk40?oc=5)
 

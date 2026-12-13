@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Carbocisteine?">
-<strong>Carbocisteine</strong> currently has <strong>34 news articles</strong>, with 1 predicted indications.
+<strong>Carbocisteine</strong> currently has <strong>44 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,67 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (44)
+
+### [COPD Pain’s Mortality Link Fades After Accounting for Disease Burden](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
+
+2026-12-13 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
+
+---
+
+### [77-year-old man with dementia and COPD very weak at home, Prospect KY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
+
+2026-12-13 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
+
+---
+
+### [Person with COPD experiencing breathing difficulty, Columbia City IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVh1WEZBaE9McGhKUGtwLUw2dl9WS0IxQWFPeEw4ZEZhb3lFMm5FbzRZOGc3allYSE9sUlk2QVlkMkE2dWpPVHlzdFRVVTlsSkFFVXJPaDRkZVlENmtIT0JPcnBGWWQ4MlFubXhZSXduMjY1Mmo4N1kyR2M2aHhMYmNRRHBGazV4M09uckVmdUw2TGJmSWR0dXNMMTRBR2tNVm1CaXdRaTRKV2F1azZxNmFhR1N3U2FoeW9xczRnaEcxV2dqcjZUbENn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVh1WEZBaE9McGhKUGtwLUw2dl9WS0IxQWFPeEw4ZEZhb3lFMm5FbzRZOGc3allYSE9sUlk2QVlkMkE2dWpPVHlzdFRVVTlsSkFFVXJPaDRkZVlENmtIT0JPcnBGWWQ4MlFubXhZSXduMjY1Mmo4N1kyR2M2aHhMYmNRRHBGazV4M09uckVmdUw2TGJmSWR0dXNMMTRBR2tNVm1CaXdRaTRKV2F1azZxNmFhR1N3U2FoeW9xczRnaEcxV2dqcjZUbENn?oc=5)
+
+---
+
+### [Elderly woman with COPD struggles to breathe at home, Dansville NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0xGNW8zVmJjd0gxenJPcHNFMGNUWXRaZ1pYOERSRTZtNFNCQWNkV2pBcTB0NE9SNl83dnBWbUc4ZUFpcTFSeDNYR1pmcmxreHIxd1c1SUNZNFZBMnJkVDdFVkRuVV90eW9SMmRFYzZ3OVJ5Q2dJdU54S1lMQzNIMWoxaGhya01sd01HT2FtcHdvYTNlek84UzdkR1dVUEFneEQtYzB2YkJsdVJSVzZjTGJlYVVReTh3RkF1TXRGMjA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0xGNW8zVmJjd0gxenJPcHNFMGNUWXRaZ1pYOERSRTZtNFNCQWNkV2pBcTB0NE9SNl83dnBWbUc4ZUFpcTFSeDNYR1pmcmxreHIxd1c1SUNZNFZBMnJkVDdFVkRuVV90eW9SMmRFYzZ3OVJ5Q2dJdU54S1lMQzNIMWoxaGhya01sd01HT2FtcHdvYTNlek84UzdkR1dVUEFneEQtYzB2YkJsdVJSVzZjTGJlYVVReTh3RkF1TXRGMjA?oc=5)
+
+---
+
+### [RTE exam practice question ⚡ COPD exacerbation oxygen target (SpO2 88 to 92%)A patient with COPD is having an exacerbation. The pulse oximeter reads 82% on room air.What SpO2 target do you titrate oxygen to? Comment your answer.Send this to your - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgNBVV95cUxQMFNYQ3RrRy1FLWNGeExqdG5WUjV6MkVveTZ3djZQQV9FWUlxb3pwNjdfQ0FPb2dUOEFrYTZwWU5KU2JWbVBCa24xWlFRWDREMUtTY2VYWEtydjNweW5DR2NKcVh4M1drNmFEa2hfTU53M2x2SlZPMWZiVDhFTU1mWDE0bzg1amkwTFJvZVZnbHZyRVdPQ2tBWGd1TkRpVkVlWWJJYmdZOTR6LUNaR05zWWxLcV9XS1c4VU9sTFJ1MlZIOE5WMWFpdFpGdlFjUlctZ1hCckoxV242bS1KQ0ZkS2F6V2lwM2RiWnpEc18wamh0YlhsdlJydTFsU3RPVmVOVVJEOUpyQkdrakFBSkRBcW5JWjNBVkp6bGR0TjN5NjQ3Zlhua09LX0t6ejVmYmVCR0xub2lqWDJYVUU4M3I1dFRqWWJ0TzBjYzlyVmlrY2ZaelZrVG51NmtFOW8tOTdTdzd4NndUUVpvMElDM3dKZUdGWlRKcTZGQnloeTdnSGdXVHRoNW1xS3NHaHpETkJ4WmZ0OW51ZVE1QlozYjdmZjVnWmNpMUllS1c4U0JTbUcwM3UyY25LUTdmS0lhVV8zVmF3TTFR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgNBVV95cUxQMFNYQ3RrRy1FLWNGeExqdG5WUjV6MkVveTZ3djZQQV9FWUlxb3pwNjdfQ0FPb2dUOEFrYTZwWU5KU2JWbVBCa24xWlFRWDREMUtTY2VYWEtydjNweW5DR2NKcVh4M1drNmFEa2hfTU53M2x2SlZPMWZiVDhFTU1mWDE0bzg1amkwTFJvZVZnbHZyRVdPQ2tBWGd1TkRpVkVlWWJJYmdZOTR6LUNaR05zWWxLcV9XS1c4VU9sTFJ1MlZIOE5WMWFpdFpGdlFjUlctZ1hCckoxV242bS1KQ0ZkS2F6V2lwM2RiWnpEc18wamh0YlhsdlJydTFsU3RPVmVOVVJEOUpyQkdrakFBSkRBcW5JWjNBVkp6bGR0TjN5NjQ3Zlhua09LX0t6ejVmYmVCR0xub2lqWDJYVUU4M3I1dFRqWWJ0TzBjYzlyVmlrY2ZaelZrVG51NmtFOW8tOTdTdzd4NndUUVpvMElDM3dKZUdGWlRKcTZGQnloeTdnSGdXVHRoNW1xS3NHaHpETkJ4WmZ0OW51ZVE1QlozYjdmZjVnWmNpMUllS1c4U0JTbUcwM3UyY25LUTdmS0lhVV8zVmF3TTFR?oc=5)
+
+---
+
+### [Vietnam has 2.2 million COPD patients, but only 25% are diagnosed early - Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
+
+2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
+
+---
 
 ### [Uric Acid Measurement Assay Kits Market Forecast to 2035, Driven by Gout and Metabolic Syndrome Prevalence](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0UjJpbHQwak1mcFl6YWtUNWZFbmRWOTI0UHlWVUVPdExPYVE5ZXRkYTJMR1FGQXpPTlJTclNpbWw1RVRHaGZkalZGNU1aMnA4WDN5eURmR2FaUUFzbnY4amptN1A0YUt1dm9WdFF2VUdKdXh5ZHdxVjJFbG9ZNUFCMUdHQldybkNSRU9pemlJeUJ6eVZ2dG9rWWlISmswb3dfWkt6UjF0ZDg4TXd1eVU5Sm5qVXVjWVNRdXJkaEtYMFpibWZMNmY1SDFH?oc=5)
 
@@ -45,6 +105,16 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0
 
 ---
 
+### [Patient with COPD has shortness of breath en route to hospital, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmU1Z2lWRVg2RFFfVm45Rm56T0laVkkwN2NqUkhoeHBFRVlLdzBtZ0x1T2tlcU1FWFYxNG5BQ3ZiTEY2LWRFcm0xWWNYaUdqMnk3dWV5UzhvSG4tOG1NTDZqN1UtenNabENDN3Rfc3pyTlV1Vkh4bUttUUZrWTRJRkVJc0dnRkFjZmlzME0zZ0RKUWozM1hHZ1NySWE0MWVISl95MVFaQlZ5M3picHZfYmhvQTlzOTg5NWtMdFRGLVk2V0MtV1Y3ZlpHeUhSNU1hYloxSVVldXhoLTQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmU1Z2lWRVg2RFFfVm45Rm56T0laVkkwN2NqUkhoeHBFRVlLdzBtZ0x1T2tlcU1FWFYxNG5BQ3ZiTEY2LWRFcm0xWWNYaUdqMnk3dWV5UzhvSG4tOG1NTDZqN1UtenNabENDN3Rfc3pyTlV1Vkh4bUttUUZrWTRJRkVJc0dnRkFjZmlzME0zZ0RKUWozM1hHZ1NySWE0MWVISl95MVFaQlZ5M3picHZfYmhvQTlzOTg5NWtMdFRGLVk2V0MtV1Y3ZlpHeUhSNU1hYloxSVVldXhoLTQ?oc=5)
+
+---
+
 ### [Higher Uric Acid Linked to Dyslipidemia in Chinese Health-Exam Adults](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGlpTndzaFJ6dzFaMEltMUN2bDdaLVdxOE83QWxQQkVIRTB1a3BlWm0xZm1ET0pZd1Vud1RWQ1MzLTRwcThVVUFCNW43YUFfQWthQkx2YlF2eWFtZ20ycXIzRmd0UE5mLUFzVnktbXJFbmpJUXBBeV9xcVd0ZWdHRF85ck0xWmstc0dlbENLamQ1bENaYklCN3Zn?oc=5)
 
 2026-12-12 <span class="news-indication-tag">uric acid</span>
@@ -52,6 +122,36 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0
 <span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGlpTndzaFJ6dzFaMEltMUN2bDdaLVdxOE83QWxQQkVIRTB1a3BlWm0xZm1ET0pZd1Vud1RWQ1MzLTRwcThVVUFCNW43YUFfQWthQkx2YlF2eWFtZ20ycXIzRmd0UE5mLUFzVnktbXJFbmpJUXBBeV9xcVd0ZWdHRF85ck0xWmstc0dlbENLamQ1bENaYklCN3Zn?oc=5)
+
+---
+
+### [Pneumococcal Vaccine Linked to Fewer Hospitalizations in Chronic Respiratory Disease, Review Finds](https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pObU1PUUhoY0FjR0Q3ZnZ5ZEhpdlhpMEFoQTlGcm04VGJ1eElFalZyQThFWVJvQTRmOFp2emE1VVMway1lQVNMZDN6V1lRcGE1eHdzTjRmQldhV1FxMWZtMG1uRU9DZmNvSFpVdHEyQjN2QWRQMHNxc000YWI1c3RPWUxub1poVGxXQ2V4OEJNdkczcGczNUp3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pObU1PUUhoY0FjR0Q3ZnZ5ZEhpdlhpMEFoQTlGcm04VGJ1eElFalZyQThFWVJvQTRmOFp2emE1VVMway1lQVNMZDN6V1lRcGE1eHdzTjRmQldhV1FxMWZtMG1uRU9DZmNvSFpVdHEyQjN2QWRQMHNxc000YWI1c3RPWUxub1poVGxXQ2V4OEJNdkczcGczNUp3?oc=5)
+
+---
+
+### [Is AI the Cure for COPD Misdiagnosis? - Patient Care Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ01CQWl0VENMVnF4UldJSWJDaV9aSVZoN3pQSTFka01jckNyWllhN0xienpUVC1TNkZQVWFVV1JfMG12T29nMlktcnZfVzBIZHhzMlBXQllrakFzejhaTmtva2dxeEhramVPWmVQbkIzWjVDekFoaVZIckpPekxBcXNLeko?oc=5)
+
+2026-12-11 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ01CQWl0VENMVnF4UldJSWJDaV9aSVZoN3pQSTFka01jckNyWllhN0xienpUVC1TNkZQVWFVV1JfMG12T29nMlktcnZfVzBIZHhzMlBXQllrakFzejhaTmtva2dxeEhramVPWmVQbkIzWjVDekFoaVZIckpPekxBcXNLeko?oc=5)
+
+---
+
+### [Systematic Review Finds Limited Evidence for Pneumococcal Vaccination in Chronic Respiratory Diseases - Pharmacy Times](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHlNemtoQ0lqdTlnRTFOcDRCTnZnN0lKV09kQ1BqcmkzZmxibWcwazhGVEkzaFl4Slp3bU90OGNLSFg5RldabmNET3pNVm80U28waFJXLVl4c1ZsZmlTYXo4dGg1RTM3Z2lFRFRhMU9nS1pFNGxrZWdXd0x6SGp1UjhlNmpsRUdVSTFVdXJqcGstUE5RQ2hyQjNMOUVqTU9WOVJoZjVKT0M0ZVNxa1hLWmJTdFVmVmVaWm8zeF9WT3RqZHkyTlRkLWNOakhEb1owcEE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHlNemtoQ0lqdTlnRTFOcDRCTnZnN0lKV09kQ1BqcmkzZmxibWcwazhGVEkzaFl4Slp3bU90OGNLSFg5RldabmNET3pNVm80U28waFJXLVl4c1ZsZmlTYXo4dGg1RTM3Z2lFRFRhMU9nS1pFNGxrZWdXd0x6SGp1UjhlNmpsRUdVSTFVdXJqcGstUE5RQ2hyQjNMOUVqTU9WOVJoZjVKT0M0ZVNxa1hLWmJTdFVmVmVaWm8zeF9WT3RqZHkyTlRkLWNOakhEb1owcEE?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 15 articles, 1 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 18 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [DVRd Improves PFS in Transplant-Ineligible Multiple Myeloma - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
+
+2026-12-12
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 11th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE15MGM4T2RULTZ4WDUtWUJSWnpmRWZLb0Q0MkVQNEx2N0xRSXJSejZXdUZkNjlBMWdNejdsMnhSSFpBQVZub1NjZDF1dzJwMGRRX2xmUVRHMnJNQUVIUHI2XzNPdUN6aHBianQ4d1d3?oc=5)
+
+2026-12-11
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE15MGM4T2RULTZ4WDUtWUJSWnpmRWZLb0Q0MkVQNEx2N0xRSXJSejZXdUZkNjlBMWdNejdsMnhSSFpBQVZub1NjZDF1dzJwMGRRX2xmUVRHMnJNQUVIUHI2XzNPdUN6aHBianQ4d1d3?oc=5)
+
+---
 
 ### [In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yd2xoS2d4aGxXeUZXV0swQWxaWi0yYThpUDUwaFVLMHFVcW0zaDJvdFd1eEgxRjdfUWwwVVNocHRoTW9WZ3RLYWROZWNTRDZMVWZ5Y0ZvV0F5Q3psUnJF?oc=5)
 
@@ -69,6 +85,14 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUx
 2026-12-08
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGJUQm14OVBaNFF0ZEVKVlZaaHhQdW5ySGhSR3RtNDFQNkVfNGlEeFU0dUxsa2FueTExbEdUX3ZwWU0xRjF4U2NpRWVjY2lMU2JDa1kyTTBhRWtieG1Yc3pBUUZZRHRySTF4N1hoRUdJaENtd3dmZTA0MWdFRmNvM0paZkR2ZEZIYWk5SWllblV1UlRxam9OY1IwRUliZVh4VGZhc25HbndVdnIweUE?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 7th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ISldQOVZRTEtIbkdKQkotUV9qcFJrZ0JPUS1KS0dNWXlfX2YzLUpSV3U2UmpMaWZwdVRNY1lEV0VmLU1rWlo1VmJuQzlSSGljcUFTZWxCMzNDNzd3TWhJMU10WHlzWDRQRkU3bzZR?oc=5)
+
+2026-12-07
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ISldQOVZRTEtIbkdKQkotUV9qcFJrZ0JPUS1KS0dNWXlfX2YzLUpSV3U2UmpMaWZwdVRNY1lEV0VmLU1rWlo1VmJuQzlSSGljcUFTZWxCMzNDNzd3TWhJMU10WHlzWDRQRkU3bzZR?oc=5)
 
 ---
 

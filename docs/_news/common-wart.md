@@ -3,7 +3,7 @@ layout: default
 title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wart (common wart). 8 articles, 2 related drugs."
+description: "Health news about wart (common wart). 9 articles, 2 related drugs."
 permalink: /news/common-wart/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about wart (common wart)?">
-<strong>wart (common wart)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>wart (common wart)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “wart” and lists the 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Small Case Series Links Sinecatechins Regimens With Wart Clearance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjJKdGx3RnM1VzVDSk4yZ2Y0SnBpX1FHZjdiVWI1ckxGZS1tNzN4TWlZOUgyekZqMUdvZUJodm9hSGJuSkxyWDAyVlRPUllNM3REZHc4UWJ3c3pkdkw3NVk5eDM2Vi0xdmJFd201RV9EalFlV3lBYWd3WklxN0FQalRYNzU3ZnpQSnZOUkpoelpBeGNEWnc?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNY
 2026-12-11
 
 Source: [Farms.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWNsQVA1V3ZVeGgweTlCbzNKQkgtSUhpYzFIVHZWT05FZEZfRzhSb2FQZEpxS2NfWlNYellxbHVfS0xOaUlNaXJSQnoyMUNoUWs0LW9oYzhSb3EzN0N2VTQ4WFRMYzBtQTktWlpFbEZGWUplbTI2TktmaDMya1ZZZnRVX3prUFlhNWFuaG9TYWhHOGo1RlY5TE51eEFVaU9qVFlF?oc=5)
+
+---
+
+### [Tiny Soil Microbes Offer Hope for Potato Wart Control](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlZLSElIdkJfVm92clVNN2t2NnFfUVFIRU9mZFkyVVJQZ016dk5lTnFMaEtUYjJxczNPWUlsLTRiTHZ0Q2tqeGk4SEl5LWZTVFpVQlFWSHN1WlQ3blI5bEF0ZVVqYTRVdmZaOENHRFR4cTZJWi0yOXpYMGI0dWxVaDdpUHI3bFdZSHNERl9lRlhER0ZoaXlaUDgxeXp5YzBL?oc=5)
+
+2026-12-11
+
+Source: [Farms.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlZLSElIdkJfVm92clVNN2t2NnFfUVFIRU9mZFkyVVJQZ016dk5lTnFMaEtUYjJxczNPWUlsLTRiTHZ0Q2tqeGk4SEl5LWZTVFpVQlFWSHN1WlQ3blI5bEF0ZVVqYTRVdmZaOENHRFR4cTZJWi0yOXpYMGI0dWxVaDdpUHI3bFdZSHNERl9lRlhER0ZoaXlaUDgxeXp5YzBL?oc=5)
 
 ---
 

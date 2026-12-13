@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moclobemide. 2 predicted indications."
 permalink: /news/moclobemide/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Moclobemide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Moclobemide?">
-<strong>Moclobemide</strong> currently has <strong>16 news articles</strong>, with 2 predicted indications.
+<strong>Moclobemide</strong> currently has <strong>18 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 <p><a href="{{ '/drugs/moclobemide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Claims are for anxiety, depression, bad backs and ADHD are out of control - The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
+
+---
+
+### [ADHD In Women Can Be Mistaken For Anxiety, But There's More To The Story - Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSFlJMnhzQmw1UzhiVG1OaFg2a0pSekRhbERkSWI4T291RW43SWlicnZjNHJPYm1aTFlubi14bWRaSUVINEFPdzZBMlNWRUM3R1VrTUpFZjNKbzRtalpvR05JNXV1emhyZWREZmJfY1JkMWItaENyenpwTE5hOGZ4VDVFbUdyZGRpZXZWdDhoRVFVUWF6QWkwWnhiajlLQVJMWkVveEk5OGpFOE1ISjlsOGh3dw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSFlJMnhzQmw1UzhiVG1OaFg2a0pSekRhbERkSWI4T291RW43SWlicnZjNHJPYm1aTFlubi14bWRaSUVINEFPdzZBMlNWRUM3R1VrTUpFZjNKbzRtalpvR05JNXV1emhyZWREZmJfY1JkMWItaENyenpwTE5hOGZ4VDVFbUdyZGRpZXZWdDhoRVFVUWF6QWkwWnhiajlLQVJMWkVveEk5OGpFOE1ISjlsOGh3dw?oc=5)
+
+---
 
 ### [Gene-Level Study Links Schizophrenia Methylation Signals to OCD and Anxiety, Prioritising Three Genes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWdqZlpzVnI3dkFBQm9BTkZ1Ty1WWWNibE55S0Q4cmJSb1dWVDlZTUJMLUlaYkJaSGRob0lGZ2lvWU5XZkdvQ2tNRmhsdE42TmdidTRZRFNmZWp3VFdFZ0xDa0FjeVRiVHpMbzE1T0h1dFMyZVNodXFTazJudm9NUzVVTy03SHRZYk40?oc=5)
 

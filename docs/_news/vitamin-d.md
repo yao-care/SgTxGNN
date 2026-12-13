@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Vitamin D?">
-<strong>Vitamin D</strong> currently has <strong>13 news articles</strong>, with 0 predicted indications.
+<strong>Vitamin D</strong> currently has <strong>16 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,37 @@ This page combines the AI-predicted indications for Vitamin D with the latest he
 
 </div>
 
-## Related News (13)
+## Related News (16)
+
+### [Vitamin D, Explained Simply: What Your Number Means and How Much You Really Need](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYTlvMUZQbDhxZ1ExNGxoTGp5c2t2RHdtOGRVdGRaOE1hVHp4b1hUWVplSzFXZVcyNjVmR2RWcnctaXgzS3JMaHU1RzZTdGE2bUdXa0xMOGZVdVk5LWFkZ3NrQ1V3c2hfVU1Pb0l5MDdRdEtxZ3V3WUQzemRxNHJEMlVVSU9rWWdseXlCM0s1UDFBQ2FwcmN4TlVWYmk3SlZSR0h0V1FJRFZpS29X?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Vitamin D</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [Vocal](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYTlvMUZQbDhxZ1ExNGxoTGp5c2t2RHdtOGRVdGRaOE1hVHp4b1hUWVplSzFXZVcyNjVmR2RWcnctaXgzS3JMaHU1RzZTdGE2bUdXa0xMOGZVdVk5LWFkZ3NrQ1V3c2hfVU1Pb0l5MDdRdEtxZ3V3WUQzemRxNHJEMlVVSU9rWWdseXlCM0s1UDFBQ2FwcmN4TlVWYmk3SlZSR0h0V1FJRFZpS29X?oc=5)
+
+---
+
+### [I’m a vitamin D specialist. This is the dose you really need at 50 - The Telegraph](https://news.google.com/rss/articles/CBMikwFBVV95cUxQOWNMWXM5LXpxVXk0QVd0cEh6VmkxNlR6SlpJUm1aWExfNTBhbWQydDEyekI2UUp4N1NXcG15M0RGSlZXa0w4XzJkdU1VV3VITFc0ZXpSNGhGUHQ0Uk00M2JfY2ZyTU8wYzFHWURSVDZhQW1aSDZNWTBCSDY1MGQyYTdXczNFLUItRXNlLVhTU2wwYUE?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Vitamin D</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMikwFBVV95cUxQOWNMWXM5LXpxVXk0QVd0cEh6VmkxNlR6SlpJUm1aWExfNTBhbWQydDEyekI2UUp4N1NXcG15M0RGSlZXa0w4XzJkdU1VV3VITFc0ZXpSNGhGUHQ0Uk00M2JfY2ZyTU8wYzFHWURSVDZhQW1aSDZNWTBCSDY1MGQyYTdXczNFLUItRXNlLVhTU2wwYUE?oc=5)
+
+---
+
+### [Adequate vitamin D levels may reduce cancer mortality](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSldRZldvaHY2LU5wcERGWnlMWS1XWG16Y25peXpJcUxnejJ6dVVmbno2X3VKTmM2T3B5cVAxSklUYUNQdlpqWjJ1NDRJd1puQUR6RWR0blpmbkdja2llZ2pLQWNsZVhxVU41b3lkZVZreUxsVEJUbGp6TGczaXFBYmMxYkhkNWZu?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Vitamin D</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [BGNES](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSldRZldvaHY2LU5wcERGWnlMWS1XWG16Y25peXpJcUxnejJ6dVVmbno2X3VKTmM2T3B5cVAxSklUYUNQdlpqWjJ1NDRJd1puQUR6RWR0blpmbkdja2llZ2pLQWNsZVhxVU41b3lkZVZreUxsVEJUbGp6TGczaXFBYmMxYkhkNWZu?oc=5)
+
+---
 
 ### [Adequate vitamin D levels may reduce cancer mortality](https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2Q3a0V1LW0wdG43TjQxbDhqel9iaGRKNEV4aHVhMV9vS3RvblBLaWF0QzJ6am8zZUlYbjRwV0s0bk1kTUh0UENiU0FpTUhOcnhkWkJYQm10MVlNckt0Z2lhTU9nSUhPZG1HTFVHdUhqeUxjdU40Tk9WOG9uZDhybE5QNFQ5Z2gwZVE?oc=5)
 
@@ -72,7 +102,7 @@ Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Galp
 
 ---
 
-### [Can’t Sleep? Vitamin D Supplement May Help, New Study Finds](https://news.google.com/rss/articles/CBMieEFVX3lxTE11b0RnYnVNSmNOU1BxLU9OcFNoSTZpc3FkNXdobm1GUGdERzk5aU9sNlh4M01BLVhaMDFJdzJHcW1JVFhkZmhhVUlKNmJFcUZwZTNKWmlrQno1SVljTFExbjlhZWplMWJCMEVYSmlqREdNS2pXTWpQQg?oc=5)
+### [Can’t Sleep? Vitamin D Supplements May Help, New Study Finds](https://news.google.com/rss/articles/CBMieEFVX3lxTE11b0RnYnVNSmNOU1BxLU9OcFNoSTZpc3FkNXdobm1GUGdERzk5aU9sNlh4M01BLVhaMDFJdzJHcW1JVFhkZmhhVUlKNmJFcUZwZTNKWmlrQno1SVljTFExbjlhZWplMWJCMEVYSmlqREdNS2pXTWpQQg?oc=5)
 
 2026-12-10 <span class="news-drug-tag">Vitamin D</span>
 
