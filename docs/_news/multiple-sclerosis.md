@@ -3,9 +3,9 @@ layout: default
 title: "autoimmune (multiple sclerosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about autoimmune (multiple sclerosis). 40 articles, 4 related drugs."
+description: "Health news about autoimmune (multiple sclerosis). 41 articles, 4 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # autoimmune (multiple sclerosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about autoimmune (multiple sclerosis)?">
-<strong>autoimmune (multiple sclerosis)</strong> currently has <strong>40 news articles</strong> and 4 related drugs.
+<strong>autoimmune (multiple sclerosis)</strong> currently has <strong>41 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “autoimmune” and list
 </ul>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [Women with autoimmune diseases face higher misdiagnosis rates - Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnVuLTRBdmVhSmhyNDhuT0F1TlZRYm9RT2xNTTllRWlJX0U1dEZEQVdYRWx3eUYtTFBvakdma00wRzlhR1hGSHNJM1UzZVRqa3VHbEZqeFF2eFllWFJTNENmWUt2N3J6a2o3VDVEeUEtNzZvR3h2X0FWMU4tZVIwX3JfbEJVRGpyazRkaXcyZGZ2cXVFdjczLVBnMG83MXl0U3lVS1Y0TQ?oc=5)
 
@@ -46,6 +46,14 @@ Source: [Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnVuL
 2026-12-12
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQS2NsQUtMcGcyTTFvcGhMdENxQk1PVnhPT0tTYkxkb2lxM3kzcE1za3dEVEVPZHhQel9Hc05jTjk0RkNLTlB4aFFxaDd6Y1RQZDhTeDcxcFI5OGdKNkpGdkg1VUFoNTlSUVgtUk9KNHdjMUdsT1ZJQ2x5a2ZxYWg4MFl4Zlg1RzY0R2wySjlaalNQYWdUbEE?oc=5)
+
+---
+
+### [Non-cerebral Malaria: A Case of Severe Anaemia and Acute Neurological Symptoms in Pregnancy](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNODBzeC1aZVVqRGUzdlBFU0ZuNHIxdDM3V1hqWGFUZWhTcnlJbWl4WDdFNzNpRHZGUG04NUZQVkZUTDUxLUFqUi10UjhnYkJxNnRveWpzUmJlTzNMZk9taWJtcmktLWNkckx4VFRfWGs4UFBlRmRHNFBBQVRndEJicm1oaXZsMzczR2plZUNXMW5hNHNsSldpTkRaR2tYNWY2NExmbjhIRElGTmdqWUFDLU15SGJ1al9xV1FMVFotOWhkZ2tYcXcwOXFvb0c2QU9IR3NJSFozS0liaEZNMWVscGZ3?oc=5)
+
+2026-12-12
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNODBzeC1aZVVqRGUzdlBFU0ZuNHIxdDM3V1hqWGFUZWhTcnlJbWl4WDdFNzNpRHZGUG04NUZQVkZUTDUxLUFqUi10UjhnYkJxNnRveWpzUmJlTzNMZk9taWJtcmktLWNkckx4VFRfWGs4UFBlRmRHNFBBQVRndEJicm1oaXZsMzczR2plZUNXMW5hNHNsSldpTkRaR2tYNWY2NExmbjhIRElGTmdqWUFDLU15SGJ1al9xV1FMVFotOWhkZ2tYcXcwOXFvb0c2QU9IR3NJSFozS0liaEZNMWVscGZ3?oc=5)
 
 ---
 

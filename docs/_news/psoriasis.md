@@ -3,9 +3,9 @@ layout: default
 title: "psoriatic (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about psoriatic (psoriasis). 10 articles, 2 related drugs."
+description: "Health news about psoriatic (psoriasis). 16 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # psoriatic (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about psoriatic (psoriasis)?">
-<strong>psoriatic (psoriasis)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>psoriatic (psoriasis)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,55 @@ This page brings together the latest health news about “psoriatic” and lists
 </ul>
 </div>
 
-## Related News (10)
+## Related News (16)
+
+### [ORKA-001 Supports Once-Yearly Psoriasis Dosing as 89% Retain PASI 100](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXhrb2pmaHJyOHkwaVBQbWUteTkyX2JVVC1aWVF1MzhGdEFwTWdVS25KVm1aNkd0S000NmV1WUU2RVJBakJSVmZIRGo0VHBjU2k5eHRIdlk2T0hSMUN2YTlrQnhvVEtaMVdfMnc2ZXlacWhmM0dPUEFmQTdvcUV3OFd5a2ZTM2lKRjROLTF2VDJJczNYaUpuX0hB?oc=5)
+
+2026-12-14
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXhrb2pmaHJyOHkwaVBQbWUteTkyX2JVVC1aWVF1MzhGdEFwTWdVS25KVm1aNkd0S000NmV1WUU2RVJBakJSVmZIRGo0VHBjU2k5eHRIdlk2T0hSMUN2YTlrQnhvVEtaMVdfMnc2ZXlacWhmM0dPUEFmQTdvcUV3OFd5a2ZTM2lKRjROLTF2VDJJczNYaUpuX0hB?oc=5)
+
+---
+
+### [ORKA-001 retained high psoriasis response rates at Week 52, and Oruka expects Phase 3 trials to begin in Q1 2027.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3lmbmdaekVHc28ydTdOcGFMV1drdWlKQVR4Q0ZxYkxxTjJzR2E3ZWJNeW9OS09nNnd2dTdJemc2OUR4Zi1FalBockNnek9aMVJpTi1GSF9MMWppYXJBYjZrSHlHSVhndmFZRl8wOWFDUXIxdWg4Y0tQOER5NjlXd0R6Nk1QM2x4V2NWajBBb1c?oc=5)
+
+2026-12-14
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3lmbmdaekVHc28ydTdOcGFMV1drdWlKQVR4Q0ZxYkxxTjJzR2E3ZWJNeW9OS09nNnd2dTdJemc2OUR4Zi1FalBockNnek9aMVJpTi1GSF9MMWppYXJBYjZrSHlHSVhndmFZRl8wOWFDUXIxdWg4Y0tQOER5NjlXd0R6Nk1QM2x4V2NWajBBb1c?oc=5)
+
+---
+
+### [Plaque Psoriasis Treatment Market Set to Reach US$32.02 billion](https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3QyV3UxUFJ3T1djUkptUGQtUVNkbU5kQWUzY0dUdFdqYmdhWmtkaS1jNEpvWnd3emlVWDlheGNUeXlzamlOaEhJRURRdUVFWDk2MU9QcWpjUkdyTDdoRHVJd2ZtZXVpaTVhOFQzRU9qdjZ4bWIweFBNaFI5Q21hQjRRZXVGdjQxOXJhV1UtalVrOXNfRXZqalRoUHRkeVo1?oc=5)
+
+2026-12-14
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3QyV3UxUFJ3T1djUkptUGQtUVNkbU5kQWUzY0dUdFdqYmdhWmtkaS1jNEpvWnd3emlVWDlheGNUeXlzamlOaEhJRURRdUVFWDk2MU9QcWpjUkdyTDdoRHVJd2ZtZXVpaTVhOFQzRU9qdjZ4bWIweFBNaFI5Q21hQjRRZXVGdjQxOXJhV1UtalVrOXNfRXZqalRoUHRkeVo1?oc=5)
+
+---
+
+### [Envudeucitinib for Psoriasis: What ONWARD1 and ONWARD2 Showed - Dermatology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW5KOWc4enhfY0J0aEhRNThqaVlYVk5Ec1lLNkM1amdIOVhGV29uZWJMVkNnNlBiTzJ6eTc5cU1Ub1FSVEExbk0yV3pabXlkMmlMSG9xWXNZZHNHeElCUUtpSW9jRDJsU0M4Zy1wSXBRNG1PUndmZTVIY1M3YTQ5bjZZamdGczluMWJnWEVIcG9yNS1H?oc=5)
+
+2026-12-12
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW5KOWc4enhfY0J0aEhRNThqaVlYVk5Ec1lLNkM1amdIOVhGV29uZWJMVkNnNlBiTzJ6eTc5cU1Ub1FSVEExbk0yV3pabXlkMmlMSG9xWXNZZHNHeElCUUtpSW9jRDJsU0M4Zy1wSXBRNG1PUndmZTVIY1M3YTQ5bjZZamdGczluMWJnWEVIcG9yNS1H?oc=5)
+
+---
+
+### [Zydus sets sights on J&J's psoriasis stronghold with Tremfya biosimilar](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMmU5U1NvMzEzNjI4MnI5TFVkNUJyUURmRUUyUERpODE3WHdlNW9vVV9WV2tqN1d1dmtWcU9hU3pMNFg1WEZzTmQtdDQxTXR1aF9nS0JNbG1tcE1vbndYQkZGYzZBejF6c3FFdHdtd0gyeUUwTjBfVlR2QmVyN0VuYVNMX2E4em8zdGFnbVd3ZkswQ1ZDZWs0Rm1NMURVOFV5bkVUSGROTkpkWVIwSWdVQl9XT3UwQ3Y0WXRrT1lOVUx1WklHNFJkWWs2cElqMHJTVmlPT1RldTJHTzND0gHiAUFVX3lxTE03dEZkSTN4YnUzTUZSWXFjTk5tb2w5WHRHcDQyaEx1Q0lraFZhZDgyRHVqcVp6dUoycFZER0g0REVicF9ReGxsUjVqdVN5V1VaMVZSNGFUZ01kcUZxdzFxSW5mS1RrSjdta2ZoSldtNklBWWtXSnhrYUY4NHhQNmtiSnBLWUZpUkxQUlBpa05GWjF2VE1vZ2tjUXB5TWlQS3BhaV9BbFhNbGNxYlNFTldhVzFUZ1RvMVpmdU10ZG1OUk5GenVVNUpQSjhVR0JzOHBMZXJVdGpPNkhaSzFkbGVObkE?oc=5)
+
+2026-12-12
+
+Source: [ETPharma](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMmU5U1NvMzEzNjI4MnI5TFVkNUJyUURmRUUyUERpODE3WHdlNW9vVV9WV2tqN1d1dmtWcU9hU3pMNFg1WEZzTmQtdDQxTXR1aF9nS0JNbG1tcE1vbndYQkZGYzZBejF6c3FFdHdtd0gyeUUwTjBfVlR2QmVyN0VuYVNMX2E4em8zdGFnbVd3ZkswQ1ZDZWs0Rm1NMURVOFV5bkVUSGROTkpkWVIwSWdVQl9XT3UwQ3Y0WXRrT1lOVUx1WklHNFJkWWs2cElqMHJTVmlPT1RldTJHTzND0gHiAUFVX3lxTE03dEZkSTN4YnUzTUZSWXFjTk5tb2w5WHRHcDQyaEx1Q0lraFZhZDgyRHVqcVp6dUoycFZER0g0REVicF9ReGxsUjVqdVN5V1VaMVZSNGFUZ01kcUZxdzFxSW5mS1RrSjdta2ZoSldtNklBWWtXSnhrYUY4NHhQNmtiSnBLWUZpUkxQUlBpa05GWjF2VE1vZ2tjUXB5TWlQS3BhaV9BbFhNbGNxYlNFTldhVzFUZ1RvMVpmdU10ZG1OUk5GenVVNUpQSjhVR0JzOHBMZXJVdGpPNkhaSzFkbGVObkE?oc=5)
+
+---
+
+### [Oruka Therapeutics to Report Week 52 EVERLAST-A Phase 2a Data for ORKA-001 in Moderate-to-Severe Plaque Psoriasis on December 14, 2026 - Quiver Quantitative](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQM0hyTHd1aHNjcTJkS2dtRE93Ti1qdzlXcXFwaXg2NVF3NmFnMGpDWmpIcjJ4ZDVHT0JYQTlGbzNfZkZkXzVMY2FsZ0tHMFR4cFQxandScm5DOXI0ZE1qY3dPRkNKdEVaeG92M1R1WnBwN1dSUmtITE0zQXdTc1FNWGNZZWFMdXV1eW92VlExVTlzYzdOX3BISlktbU5zNTdBeXAybVpRSkcxLWpDVm1OTFk4OG12ZlZQc0RsSy1tODU0elpaZkJtb2hYcUVxc3hEcGZnQ3g3emZ2WDcyeE90aXlMWU5IWVNOQzlRRllCOHBhdm9jTy1ySHBweUF4Zw?oc=5)
+
+2026-12-11
+
+Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQM0hyTHd1aHNjcTJkS2dtRE93Ti1qdzlXcXFwaXg2NVF3NmFnMGpDWmpIcjJ4ZDVHT0JYQTlGbzNfZkZkXzVMY2FsZ0tHMFR4cFQxandScm5DOXI0ZE1qY3dPRkNKdEVaeG92M1R1WnBwN1dSUmtITE0zQXdTc1FNWGNZZWFMdXV1eW92VlExVTlzYzdOX3BISlktbU5zNTdBeXAybVpRSkcxLWpDVm1OTFk4OG12ZlZQc0RsSy1tODU0elpaZkJtb2hYcUVxc3hEcGZnQ3g3emZ2WDcyeE90aXlMWU5IWVNOQzlRRllCOHBhdm9jTy1ySHBweUF4Zw?oc=5)
+
+---
 
 ### [Alumis Submits Envudeucitinib Psoriasis Drug Application to FDA as It Cuts Workforce by One-Third](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWNqeFZRZGxDZGZFYk1FdnRkUm1tUjBlU0luNGtYZ2ozczhzTi1hakM1RGcyajZaSHBBN3FGcnRRYzIxU0tiWUZ2RFFISUl1ejBPTjY4M1Q5Z2ZwV1VjOE5OSUVuVkd1VlloQUVjcGQ3dnB6X0ZoVkRRaTRjaTNndzVwUnRDV05FMTNJd3paRDExYnhoejIzanFB?oc=5)
 

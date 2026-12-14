@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rituximab. 0 predicted indications."
 permalink: /news/rituximab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # Rituximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Rituximab?">
-<strong>Rituximab</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
+<strong>Rituximab</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Rituximab with the latest he
 <p><a href="{{ '/drugs/rituximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Small MOGAD Study Links Ofatumumab to Fewer Relapses Than Rituximab](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNjFNOUtxS251U0xJVDBnSXNpeGhBdDNTOU9fODJEVFFWQ0ZTajRVTlhwa1J2UER3SlA5NUJEVzVoZ0F3cEV4RU5NSXlIU0VxaTJQM0xlcGpWQUJqbXVIel9Xc0lVX1NMM1pjNTFWYlRmYmliczN0a0RwMEdLb1cyUk10MkdCLVFIOTFFVTBjbTJmcXdrMGhz?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Ofatumumab</span> <span class="news-drug-tag">Rituximab</span>
+
+<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNjFNOUtxS251U0xJVDBnSXNpeGhBdDNTOU9fODJEVFFWQ0ZTajRVTlhwa1J2UER3SlA5NUJEVzVoZ0F3cEV4RU5NSXlIU0VxaTJQM0xlcGpWQUJqbXVIel9Xc0lVX1NMM1pjNTFWYlRmYmliczN0a0RwMEdLb1cyUk10MkdCLVFIOTFFVTBjbTJmcXdrMGhz?oc=5)
+
+---
 
 ### [Annual Rituximab Matches 6-Monthly Dosing in RRMS](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHc4cDE0MkpLLXdxYVp5eFRXdGZORUtOUms5a3N0T3pOWG1NQzFQZGQycUxEQkFiX0JRLS10STFFUUVSMWU1Z1hMYmI2ME9fQ2JCblpVYktQT1V2VVJYOTFHRGptVm04cERPdVFFRVJtSUVVa2RaU1BrckFhdm0wREVRMXBQdEI5LTViM05zWW9KOUlzS0xfdkUwNHF1dGp0alZzMWF3Nm5tX0MycjdN?oc=5)
 

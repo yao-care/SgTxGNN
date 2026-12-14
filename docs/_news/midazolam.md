@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midazolam. 1 predicted indications."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Midazolam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>18 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>19 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Claims are for anxiety, depression, bad backs and ADHD are out of control - The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
+
+---
+
+### [Fear of needles? You’re not alone. Here’s how therapists can help with shot anxiety.](https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3BXbTR2enpZaHFDSjFlc1EwRWxQYU5kNXpkbVVVaW9qXy1SeU94U3ctUnNaUm5OS0hTb0VtX3QycU1hQjdmWHQ2Wjd0aUxBVUpCaExkNzdHMjF3dDBQOG1uVlpLbXBzckdXT2YyQ1ZlSklyU2pLclVoUkdnQ2hkenlzM2d6QjRWRUx6OVcxR1VVYW9KQ2MwOEg1TDZVbE5tQXZ0WFp3dVZVbFZld1JqS2Z30gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NOLA.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3BXbTR2enpZaHFDSjFlc1EwRWxQYU5kNXpkbVVVaW9qXy1SeU94U3ctUnNaUm5OS0hTb0VtX3QycU1hQjdmWHQ2Wjd0aUxBVUpCaExkNzdHMjF3dDBQOG1uVlpLbXBzckdXT2YyQ1ZlSklyU2pLclVoUkdnQ2hkenlzM2d6QjRWRUx6OVcxR1VVYW9KQ2MwOEg1TDZVbE5tQXZ0WFp3dVZVbFZld1JqS2Z30gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
 
 ---
 

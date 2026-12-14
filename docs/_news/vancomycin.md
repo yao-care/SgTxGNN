@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">pneumococcal pneumonia</span>
+
+<span class="news-basis">Link: “pneumococcal pneumonia” → predicted indication “streptococcal pneumonia” (L5)</span>
+
+Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
+
+---
 
 ### [Pneumococcal Disease Surveillance: FTIR, MALDI-TOF, and Serotype Tracking - Infection Control Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEpzZjNtRUgzRUVHTFBMRVNjcXZHQlczcjhxMk9Qd29zc2NnSi1kN01HajFlaXA4bGNZMEt4Z3hqV1FoNC1RRkY2cC1ZQVJ1MGpwZWltY3VBSlVidWlCYWp3MjdLNUlGQTJqdVBPYUthMlpvNXYyVnNMZTJPU2RaaDBRU3FsQzR0TjNub1ZydDktdjFtREh5NkF6dU1jRlpzNXVuTVZKTDN3RElTOXc?oc=5)
 

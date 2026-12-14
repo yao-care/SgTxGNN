@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (10)
+
+### [A phobia toward common sense - The Spectator Australia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5)
+
+2026-12-13 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [The Spectator Australia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5)
+
+---
+
+### [Home of Phobia (2004)](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlkOHNiLXJwcHBoNEs1aTg5YXlvNHhtd3hPUTJZRmh0bVM3X1Etd1lfUjVrLVBWRkpPNUhsOWl0WmdFMHpFRzNYV09IalZGQ0xsb3BIdUxxck1FOGoyVEpwVFZ4N3JwREhxX1RLVmVpVk9TQjBYT0FWLWg2emtpbXpLbHc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlkOHNiLXJwcHBoNEs1aTg5YXlvNHhtd3hPUTJZRmh0bVM3X1Etd1lfUjVrLVBWRkpPNUhsOWl0WmdFMHpFRzNYV09IalZGQ0xsb3BIdUxxck1FOGoyVEpwVFZ4N3JwREhxX1RLVmVpVk9TQjBYT0FWLWg2emtpbXpLbHc?oc=5)
+
+---
+
+### [Kim Woo-bin Confesses Attention Phobia During Filming](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
+
+---
 
 ### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
 

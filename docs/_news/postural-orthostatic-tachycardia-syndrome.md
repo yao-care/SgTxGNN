@@ -3,9 +3,9 @@ layout: default
 title: "POTS (postural orthostatic tachycardia syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about POTS (postural orthostatic tachycardia syndrome). 24 articles, 3 related drugs."
+description: "Health news about POTS (postural orthostatic tachycardia syndrome). 25 articles, 3 related drugs."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # POTS (postural orthostatic tachycardia syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>24 news articles</strong> and 3 related drugs.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>25 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “POTS” and lists the 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [POTS Abdominal Pain Study Finds No Biochemical Evidence of AHP](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHFJbmJDZ3VXOUpKVEp6RTZkR3BZSFpwclc4c25RUGZMOG1oQ1VGVVBmRGxKWFBuay1EbnhqN0w5RlJWSTBTNUtKU1IxU1lDQUg5NHZDYTNIcE5hMFJyZXliN1U3MC1OM0R6MXNkSGkxS210bFdMQTBHVUJpbnhvZ2hLMWEwbWVWNURMeXFPYWk?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHFJbmJDZ3VXOUpKVEp6RTZkR3BZSFpwclc4c25RUGZMOG1oQ1VGVVBmRGxKWFBuay1EbnhqN0w5RlJWSTBTNUtKU1IxU1lDQUg5NHZDYTNIcE5hMFJyZXliN1U3MC1OM0R6MXNkSGkxS210bFdMQTBHVUJpbnhvZ2hLMWEwbWVWNURMeXFPYWk?oc=5)
+
+---
 
 ### [Three million pension pots with at least £18.7bn in assets remain lost - Pensions Age](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGpGWXY3TzctVGdlOGo0LWp2anlSUnNCbWJCNldsQTBTMXM0SlRKdmFQd2d3RVoyR3FFbXJYdDExMlcyeWFsZ0lZV0VlcWdyTzYxTVBVLW5YRGFuNm8xTHhqU0lBYmxfWU55bjZvbEdZVDl2RFJFNVlxN0JRMnFRblpDQUNlazY3dURXWEF2STlfTEs2bzRFYg?oc=5)
 

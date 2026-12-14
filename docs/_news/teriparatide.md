@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Teriparatide. 9 predicted indications."
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Teriparatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Teriparatide?">
-<strong>Teriparatide</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Teriparatide</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Teriparatide with the latest
 <p><a href="{{ '/drugs/teriparatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Single-cell study links macrophage complement signals with postmenopausal osteoporosis](https://news.google.com/rss/articles/CBMisAFBVV95cUxNczdzdFNPaXNheDVfZTBsVDZHa29Tb0l4UktDZzFJbmNyVEIycUQ5TW8wSzJkTF9zOHVMVXRPNllkTUM1dGN1R2E1cDhpYjNSeXU0Nm9VZUg0U3pORXRYMVFydXdxd3ppckx2M1h1UE03M01UYUtqMjFQTVNLS2hTa204Z3VtUnBnR09peE9NZDRickJ0N3NtTE5WSDUteEFJdGZMWkhCdVlqbUNJMHhoUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">postmenopausal osteoporosis</span>
+
+<span class="news-basis">Link: “postmenopausal osteoporosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNczdzdFNPaXNheDVfZTBsVDZHa29Tb0l4UktDZzFJbmNyVEIycUQ5TW8wSzJkTF9zOHVMVXRPNllkTUM1dGN1R2E1cDhpYjNSeXU0Nm9VZUg0U3pORXRYMVFydXdxd3ppckx2M1h1UE03M01UYUtqMjFQTVNLS2hTa204Z3VtUnBnR09peE9NZDRickJ0N3NtTE5WSDUteEFJdGZMWkhCdVlqbUNJMHhoUQ?oc=5)
+
+---
 
 ### [Growth of the Postmenopausal Osteoporosis Treatment Market](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
 

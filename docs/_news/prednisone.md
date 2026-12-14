@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prednisone. 9 predicted indications."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Prednisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Prednisone?">
-<strong>Prednisone</strong> currently has <strong>41 news articles</strong>, with 9 predicted indications.
+<strong>Prednisone</strong> currently has <strong>42 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 <p><a href="{{ '/drugs/prednisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [Women with autoimmune diseases face higher misdiagnosis rates - Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnVuLTRBdmVhSmhyNDhuT0F1TlZRYm9RT2xNTTllRWlJX0U1dEZEQVdYRWx3eUYtTFBvakdma00wRzlhR1hGSHNJM1UzZVRqa3VHbEZqeFF2eFllWFJTNENmWUt2N3J6a2o3VDVEeUEtNzZvR3h2X0FWMU4tZVIwX3JfbEJVRGpyazRkaXcyZGZ2cXVFdjczLVBnMG83MXl0U3lVS1Y0TQ?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnVuL
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQS2NsQUtMcGcyTTFvcGhMdENxQk1PVnhPT0tTYkxkb2lxM3kzcE1za3dEVEVPZHhQel9Hc05jTjk0RkNLTlB4aFFxaDd6Y1RQZDhTeDcxcFI5OGdKNkpGdkg1VUFoNTlSUVgtUk9KNHdjMUdsT1ZJQ2x5a2ZxYWg4MFl4Zlg1RzY0R2wySjlaalNQYWdUbEE?oc=5)
+
+---
+
+### [Non-cerebral Malaria: A Case of Severe Anaemia and Acute Neurological Symptoms in Pregnancy](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNODBzeC1aZVVqRGUzdlBFU0ZuNHIxdDM3V1hqWGFUZWhTcnlJbWl4WDdFNzNpRHZGUG04NUZQVkZUTDUxLUFqUi10UjhnYkJxNnRveWpzUmJlTzNMZk9taWJtcmktLWNkckx4VFRfWGs4UFBlRmRHNFBBQVRndEJicm1oaXZsMzczR2plZUNXMW5hNHNsSldpTkRaR2tYNWY2NExmbjhIRElGTmdqWUFDLU15SGJ1al9xV1FMVFotOWhkZ2tYcXcwOXFvb0c2QU9IR3NJSFozS0liaEZNMWVscGZ3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNODBzeC1aZVVqRGUzdlBFU0ZuNHIxdDM3V1hqWGFUZWhTcnlJbWl4WDdFNzNpRHZGUG04NUZQVkZUTDUxLUFqUi10UjhnYkJxNnRveWpzUmJlTzNMZk9taWJtcmktLWNkckx4VFRfWGs4UFBlRmRHNFBBQVRndEJicm1oaXZsMzczR2plZUNXMW5hNHNsSldpTkRaR2tYNWY2NExmbjhIRElGTmdqWUFDLU15SGJ1al9xV1FMVFotOWhkZ2tYcXcwOXFvb0c2QU9IR3NJSFozS0liaEZNMWVscGZ3?oc=5)
 
 ---
 

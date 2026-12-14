@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Trazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (25)
 
 ### [Claims are for anxiety, depression, bad backs and ADHD are out of control - The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
 
@@ -60,6 +60,16 @@ Source: [The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0t
 <span class="news-basis">Link: “mental health” → original (approved) indication</span>
 
 Source: [The Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXM1MzBFTDB0MXBMNjRxRkdKajVuSWVmQVJTNWJ4QW16TTB4MnlLMzV2dzNkTFFvMWNBcF8wOUJVRldfZVQ0RHBDN0p0SFhDeWIzbUtsSDFZU1gxSnJIWkowak9rcjZmY1c4MnpZc05ROG1YX1Z0b0RiVlVVRmJseTZwNFVuWThKWnRyQTdOZFBiTDZ5dzNnWElBdmJuc2xsQjFr?oc=5)
+
+---
+
+### [A phobia toward common sense - The Spectator Australia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5)
+
+2026-12-13 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [The Spectator Australia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5)
 
 ---
 
@@ -100,6 +110,26 @@ Source: [The Seattle Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFB
 <span class="news-basis">Link: “mental health” → original (approved) indication</span>
 
 Source: [Geo News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZodXhWM1dfeWNDbXpuQV9raFNrSFhJc2lSLWttVzNHc3VsNjdnZ29SdGxRbnpqVkh3bXppaXZLYmJwLVptRmlOX1hYUS1xT1ZjTE1mQmc4bUVyaU5XVjlCeTlqZEM3ZFhGek9BV25GNjhKQms1MVFxNUtuR213cnpLVGVFVHUzbUVGWnFiRmxsd0dfOWtoSEI5TlFCYW1jNk5HSzJQUllqNTdMeGtjbl9uZw?oc=5)
+
+---
+
+### [Home of Phobia (2004)](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlkOHNiLXJwcHBoNEs1aTg5YXlvNHhtd3hPUTJZRmh0bVM3X1Etd1lfUjVrLVBWRkpPNUhsOWl0WmdFMHpFRzNYV09IalZGQ0xsb3BIdUxxck1FOGoyVEpwVFZ4N3JwREhxX1RLVmVpVk9TQjBYT0FWLWg2emtpbXpLbHc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlkOHNiLXJwcHBoNEs1aTg5YXlvNHhtd3hPUTJZRmh0bVM3X1Etd1lfUjVrLVBWRkpPNUhsOWl0WmdFMHpFRzNYV09IalZGQ0xsb3BIdUxxck1FOGoyVEpwVFZ4N3JwREhxX1RLVmVpVk9TQjBYT0FWLWg2emtpbXpLbHc?oc=5)
+
+---
+
+### [Kim Woo-bin Confesses Attention Phobia During Filming](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
 
 ---
 

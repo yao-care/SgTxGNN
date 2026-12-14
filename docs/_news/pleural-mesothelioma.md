@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 22 articles, 1 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 25 articles, 1 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (22)
+## Related News (25)
+
+### [$140 Million in Series E Financing to Advance Mesothelioma Treatment Development - Vivace Therapeutics](https://news.google.com/rss/articles/CBMiekFVX3lxTFBNYWtFR0JubnZNc3JGY20wZlVsT1l3ZS13VmJmMXp2RUFzT3ZTTHl4aUpldmNkTG45eTdOYWl3Z2lEdWNGd1ZybDBCWnZsVW93VkZjNjNjWXRCeG5RaUtoMXJlZUV4M3hpWVhfcWpTWXZNT3FieDQ4enBn?oc=5)
+
+2026-12-09
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTFBNYWtFR0JubnZNc3JGY20wZlVsT1l3ZS13VmJmMXp2RUFzT3ZTTHl4aUpldmNkTG45eTdOYWl3Z2lEdWNGd1ZybDBCWnZsVW93VkZjNjNjWXRCeG5RaUtoMXJlZUV4M3hpWVhfcWpTWXZNT3FieDQ4enBn?oc=5)
+
+---
 
 ### [Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
 
@@ -64,6 +72,14 @@ Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQlVuN0h
 
 ---
 
+### [Vivace lands $140M as Phase III mesothelioma study set to start - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sRGp0Y1FPRUFrVTdReDZkaDlFWTAyWlVPTVd4LVlmZ0tHVEh5bFFhUkE3d3dCMDRmbHFOUFVDbWRidFh4VmRVRzZOQ3VnZWg5WlRn?oc=5)
+
+2026-12-08
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sRGp0Y1FPRUFrVTdReDZkaDlFWTAyWlVPTVd4LVlmZ0tHVEh5bFFhUkE3d3dCMDRmbHFOUFVDbWRidFh4VmRVRzZOQ3VnZWg5WlRn?oc=5)
+
+---
+
 ### [Vivace Therapeutics Closes $140 Million Series E to Advance Mesothelioma Treatment](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTWJMa2dFbV9YOWM3aFlSSG0tSGtqX05oSHM3LTZWaGpBdk1MMFVmc2prTFl0eU5CYU1rbU1Gd2ZmeW1aYTZsWnQyUVctX3c4M3hsdFRNMXJKay1CR0t3Zmp2Vzh3dmQyaUZMNmhsQjZ1OW8tVlNobzBFbkt5SjRQdGs4SkdRQ0ZUelgyUElsTVhVU2JLN0VtNDNGeWpBRmhWRVE4aF9BTGtDb2ItVkdnLWxXTTVyTXBwSjNVOA?oc=5)
 
 2026-12-08
@@ -77,6 +93,14 @@ Source: [citybiz](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTWJMa2dFb
 2026-12-08
 
 Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG5CVGVnTEN6TVRLWmtYZnljNnA1ZVJBYV91MVhNZWR1b3hqU0QtdVBIbENpUHlud0R4NUdqVHJyLThYemlOakxGVUI5VEM3ZlRUZEpDNzFsTEYxV1JDcC1GUWh6emZFMlFQb2xEM2p5MFMzWHN5czJkang3ai1mRHRFT2ZYNmdqZXdJRVQwYlduUnNpbGZRY2RBRnotNDhyakQ3S2JrWmlGUQ?oc=5)
+
+---
+
+### [Vivace raises $140M to fund late-stage trials of mesothelioma drug - Endpoints News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1NXM25RcjZXQWlFelo3b0FRQjA2N0VHR01YUlNuNV9yQnljWThGZnpmOU11MHNxT1M1YXNuOG5SNTBpRDZ6dWpxbVFGZ1UxbTVwT0ZCREhSdzZMZ1dDN19ZMzEzMUJ3akc1amZhTGtPSGUxZEFtNEZfUDZnNUU0TTRpZ28yY29RZDg3YlRhazdFdk0?oc=5)
+
+2026-12-08
+
+Source: [Endpoints News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1NXM25RcjZXQWlFelo3b0FRQjA2N0VHR01YUlNuNV9yQnljWThGZnpmOU11MHNxT1M1YXNuOG5SNTBpRDZ6dWpxbVFGZ1UxbTVwT0ZCREhSdzZMZ1dDN19ZMzEzMUJ3akc1amZhTGtPSGUxZEFtNEZfUDZnNUU0TTRpZ28yY29RZDg3YlRhazdFdk0?oc=5)
 
 ---
 

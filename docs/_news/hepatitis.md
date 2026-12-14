@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "liver disease (hepatitis) News"
+title: "cirrhosis (hepatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about liver disease (hepatitis). 41 articles, 7 related drugs."
+description: "Health news about cirrhosis (hepatitis). 42 articles, 7 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
-# liver disease (hepatitis) News
+# cirrhosis (hepatitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about liver disease (hepatitis)?">
-<strong>liver disease (hepatitis)</strong> currently has <strong>41 news articles</strong> and 7 related drugs.
+<p class="key-answer" data-question="What news is there about cirrhosis (hepatitis)?">
+<strong>cirrhosis (hepatitis)</strong> currently has <strong>42 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “liver disease” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cirrhosis” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “liver disease” and l
 </ul>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQS0E0VWpZajU3amFaYnFoTWhLa0VYd2xhXzJsWWN3dVpFTC04R2xDRlRzNld5bDhvMnNSamVqaUFmVDB1TDZoYjJTNnJMR2R5ZXRYU0p5NnBkZGpKd3Z6aEQwZGNLcmltRE9QNkxYcWN6dXVhcFRVaWtYWTJWcnpEVkFWTnkwbkkwa3pNaGROMDh3U0d5NEQyMkdjU0M2NU8zeXRva09VdFQ3MXFJdmcyNzlOR2VTQjE3MnVOeWY1TW5FUFJSYi1xWUJhMFJpeUpXcjZGTHJXeEljd3V6SjNJdExfNUZtTm41M1g5U3NDY1VuXzhuYkN0dGtFUEdkTEhtd0FGT2M0emhNTTg?oc=5)
+
+2026-12-14
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQS0E0VWpZajU3amFaYnFoTWhLa0VYd2xhXzJsWWN3dVpFTC04R2xDRlRzNld5bDhvMnNSamVqaUFmVDB1TDZoYjJTNnJMR2R5ZXRYU0p5NnBkZGpKd3Z6aEQwZGNLcmltRE9QNkxYcWN6dXVhcFRVaWtYWTJWcnpEVkFWTnkwbkkwa3pNaGROMDh3U0d5NEQyMkdjU0M2NU8zeXRva09VdFQ3MXFJdmcyNzlOR2VTQjE3MnVOeWY1TW5FUFJSYi1xWUJhMFJpeUpXcjZGTHJXeEljd3V6SjNJdExfNUZtTm41M1g5U3NDY1VuXzhuYkN0dGtFUEdkTEhtd0FGT2M0emhNTTg?oc=5)
+
+---
 
 ### [Small Study Tests Cytokine Profiles for Hepatitis B Fibrosis Stratification](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG1LV285aFR2dmZEN2RCbDYzcHJjelhrazJUQXc3TTRDYTVvaXQtUlZNaE44MUFHaW9nZWdIWEFzU1RsRDV6VzlwNmxVSm9ma1JyOEp3cGt1cFhsWTRuVnBuMkVXTjNHUHpXX1NzS25tS05aNEN4X2ZSbHQxLWdWX1ZtYjlRY0JCQkM5YzdrcDNaaDRycXRMeDhxRG43eHBaUFE?oc=5)
 

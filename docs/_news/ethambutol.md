@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Ethambutol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>10 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQS0E0VWpZajU3amFaYnFoTWhLa0VYd2xhXzJsWWN3dVpFTC04R2xDRlRzNld5bDhvMnNSamVqaUFmVDB1TDZoYjJTNnJMR2R5ZXRYU0p5NnBkZGpKd3Z6aEQwZGNLcmltRE9QNkxYcWN6dXVhcFRVaWtYWTJWcnpEVkFWTnkwbkkwa3pNaGROMDh3U0d5NEQyMkdjU0M2NU8zeXRva09VdFQ3MXFJdmcyNzlOR2VTQjE3MnVOeWY1TW5FUFJSYi1xWUJhMFJpeUpXcjZGTHJXeEljd3V6SjNJdExfNUZtTm41M1g5U3NDY1VuXzhuYkN0dGtFUEdkTEhtd0FGT2M0emhNTTg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cirrhosis</span> <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQS0E0VWpZajU3amFaYnFoTWhLa0VYd2xhXzJsWWN3dVpFTC04R2xDRlRzNld5bDhvMnNSamVqaUFmVDB1TDZoYjJTNnJMR2R5ZXRYU0p5NnBkZGpKd3Z6aEQwZGNLcmltRE9QNkxYcWN6dXVhcFRVaWtYWTJWcnpEVkFWTnkwbkkwa3pNaGROMDh3U0d5NEQyMkdjU0M2NU8zeXRva09VdFQ3MXFJdmcyNzlOR2VTQjE3MnVOeWY1TW5FUFJSYi1xWUJhMFJpeUpXcjZGTHJXeEljd3V6SjNJdExfNUZtTm41M1g5U3NDY1VuXzhuYkN0dGtFUEdkTEhtd0FGT2M0emhNTTg?oc=5)
+
+---
+
+### [Lower Kt/V Linked to Peritonitis in a Cross-Sectional Dialysis Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTE4aHFoZ0dnTHlRaUN5UnpwVi04MVhoM29SVmRETGdBMjVIaEpNUVhabDFqTTFJNWFuZVpPQnNHenoxUzZGQ0s1YVpreTcyUXJydWlUUHZUdmlpOVVQRTNsa3Q5Y0FXUWlIeHRZcEt4RUNJM2JoUEwwS0ozZ1I3aWlTRDhldHVIa1M5ek1IdnJQOWMzem92Mw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTE4aHFoZ0dnTHlRaUN5UnpwVi04MVhoM29SVmRETGdBMjVIaEpNUVhabDFqTTFJNWFuZVpPQnNHenoxUzZGQ0s1YVpreTcyUXJydWlUUHZUdmlpOVVQRTNsa3Q5Y0FXUWlIeHRZcEt4RUNJM2JoUEwwS0ozZ1I3aWlTRDhldHVIa1M5ek1IdnJQOWMzem92Mw?oc=5)
+
+---
+
+### [A child with abdominal pain was found to have a string of magnets that had perforated the small intestine and caused peritonitis.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHRQSFNNQzNJRWQxUEowN2lrenB3MXZZR252OURhTm4tVGdjdFc1cEtsbl9TWEdrTWtrclExUXlMU051emJmLTZySFFTY21hZ2x3WXZoaWxPU3RlcWpIaG54RlhtWEhad0RoOTNyajFtNlhTeHVRTF8yUDIyemZBelhBM29VS0ZmUE1KNU1LU0RhcEY0RW5mTjZsOEc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHRQSFNNQzNJRWQxUEowN2lrenB3MXZZR252OURhTm4tVGdjdFc1cEtsbl9TWEdrTWtrclExUXlMU051emJmLTZySFFTY21hZ2x3WXZoaWxPU3RlcWpIaG54RlhtWEhad0RoOTNyajFtNlhTeHVRTF8yUDIyemZBelhBM29VS0ZmUE1KNU1LU0RhcEY0RW5mTjZsOEc?oc=5)
+
+---
 
 ### [Ca Mau: 10-year-old boy diagnosed with meningococcal disease; over 300 people given prophylactic antibiotics.](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSFg0dE1BQm9pa3hfbWNWWjdFNWxNYV9NcGJjTExYaUZCQUpmNHNLYm5ZdFB5QS1vTHZhOFNJSlRUMkU5TW9DZTJ2MnV4bE1LQnV6bzg0bFdWcVVralNPUWJfd1Zxb1RCNEJCMTJRTnJQU1JacGRlQmdpTFJJTjJQMUlRZTJtNG1ud0hSRWNoUHhITUhOdVNzQXpvQXdlZG9TaXBPWlppQ2hCQlRNN2I1eDc2TQ?oc=5)
 

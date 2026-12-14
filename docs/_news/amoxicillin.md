@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amoxicillin. 8 predicted indications."
 permalink: /news/amoxicillin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # Amoxicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Amoxicillin?">
-<strong>Amoxicillin</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
+<strong>Amoxicillin</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Amoxicillin with the latest 
 <p><a href="{{ '/drugs/amoxicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Pharmacists Hold the Key in Getting Pediatric Amoxicillin Doses Right | ASHP Midyear 2026 - Drug Topics](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnlxLS14eFo4dm5DVllJVEpPUUhSdk9PV3VROGlBb0NMY0kwS1c0aFBuc1Y3dTNyMjRYUHFEakdIM1FKaE0zLTAxTlR6UFZMSEZtRG5jdjRHbVBoMkdsSktjLXBTRVlvUWtlcjFFX3VCMk5KUlFHa0dnWE54Q2QxLXVLUjR6ZWdhd0hWT25hbnEzUHpxQ2E3ZWU5Y1B3NHFlQVY4?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Amoxicillin</span>
+
+<span class="news-basis">Link: “amoxicillin” → the news mentions this drug</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnlxLS14eFo4dm5DVllJVEpPUUhSdk9PV3VROGlBb0NMY0kwS1c0aFBuc1Y3dTNyMjRYUHFEakdIM1FKaE0zLTAxTlR6UFZMSEZtRG5jdjRHbVBoMkdsSktjLXBTRVlvUWtlcjFFX3VCMk5KUlFHa0dnWE54Q2QxLXVLUjR6ZWdhd0hWT25hbnEzUHpxQ2E3ZWU5Y1B3NHFlQVY4?oc=5)
+
+---
 
 ### [Veterans With Agent Orange-Linked MGUS Not at Greater Risk for Subsequent Cancers - U.S. Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5)
 

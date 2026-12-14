@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludrocortisone. 8 predicted indications."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Fludrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>9 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [DWP confirms 46 eye conditions that could qualify for up to £778 - Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5xM1RhWktKYndYTmRMWng5RE9sTnpwLThhT2x3ZkpGOEp6akdROWFLRjVJUmVxaUF6Wk1jX3JTMUdlVjdhQmVuRHZEQnJrME0ycDkyQWZINm5udGMxTXJLZ19sQkktTDVQSlhmRFVzejBORVFWcEJ1X3JYZ3JjcWlSeUVPVWZmTXdoS2N30gGTAUFVX3lxTE9WUnYxVnUyYzU4TkliV0VkMmp4ZXlkR2g3VUNCdXhSYVdUSkNxUEhvajhtUzV2cFhheUtUN1lVbWVVUlUySC1QWlBCTGduMW9PcG5xT2tuZG15N0RXbGJkMWtTSlFoeUswTmt0NTMxbDBSTks0b0JCRFRUM2dqdmtfTFNJV0ZMN0ZVWVBtT21TOXZ6SQ?oc=5)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5xM1RhWktKYndYTmRMWng5RE9sTnpwLThhT2x3ZkpGOEp6akdROWFLRjVJUmVxaUF6Wk1jX3JTMUdlVjdhQmVuRHZEQnJrME0ycDkyQWZINm5udGMxTXJLZ19sQkktTDVQSlhmRFVzejBORVFWcEJ1X3JYZ3JjcWlSeUVPVWZmTXdoS2N30gGTAUFVX3lxTE9WUnYxVnUyYzU4TkliV0VkMmp4ZXlkR2g3VUNCdXhSYVdUSkNxUEhvajhtUzV2cFhheUtUN1lVbWVVUlUySC1QWlBCTGduMW9PcG5xT2tuZG15N0RXbGJkMWtTSlFoeUswTmt0NTMxbDBSTks0b0JCRFRUM2dqdmtfTFNJV0ZMN0ZVWVBtT21TOXZ6SQ?oc=5)
+
+---
+
+### [DWP lists 46 eye conditions that have led to successful PIP claims - Nottingham Post](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEh5V0p2ZC10UWtUR0piZUkzUWVIeTQyR0Q3emFveUZFWW5GV2hYNFJRYmtqenY0UGtiR3RGNHpWN0FQM1hFMWJSU05yYUlNSEtDbXd0UUpIUDRwMkpabVZJb3VkcXUwOTBSLWttSmprNHFicE5fMzhGVDM2R0RPUTBhVjJZcGd2akZ2NFFPRdIBlAFBVV95cUxOS0dYYXFaTVB3elB6c21ldXRSODJVdFZ5bHVCeEdGRENvUVBjdzROTlE5VFFfdnpvZnBwdWZETGx5OGM3U2JKaFRJM3QyS3FRWVE2eVNMU0c3SUtJR1hCb2Zhb3pyUkZjNUZKTUI3bUE0UzBpMU9mbUp3cjRELUE5NWdXcVZYbnBZQXpGc0xURUw1MDM2?oc=5)
+
+2026-12-10 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
+
+Source: [Nottingham Post](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEh5V0p2ZC10UWtUR0piZUkzUWVIeTQyR0Q3emFveUZFWW5GV2hYNFJRYmtqenY0UGtiR3RGNHpWN0FQM1hFMWJSU05yYUlNSEtDbXd0UUpIUDRwMkpabVZJb3VkcXUwOTBSLWttSmprNHFicE5fMzhGVDM2R0RPUTBhVjJZcGd2akZ2NFFPRdIBlAFBVV95cUxOS0dYYXFaTVB3elB6c21ldXRSODJVdFZ5bHVCeEdGRENvUVBjdzROTlE5VFFfdnpvZnBwdWZETGx5OGM3U2JKaFRJM3QyS3FRWVE2eVNMU0c3SUtJR1hCb2Zhb3pyUkZjNUZKTUI3bUE0UzBpMU9mbUp3cjRELUE5NWdXcVZYbnBZQXpGc0xURUw1MDM2?oc=5)
 
 ---
 
