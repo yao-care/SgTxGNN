@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Upadacitinib. 2 predicted indications."
 permalink: /news/upadacitinib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-15
 ---
 
 # Upadacitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Upadacitinib?">
-<strong>Upadacitinib</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Upadacitinib</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Upadacitinib with the latest
 <p><a href="{{ '/drugs/upadacitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [AbbVie’s Upadacitinib hits week 16 endpoint in Phase 3 Hidradenitis Suppurativa trial - Indian Pharma Post](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSV9Bamc1Zy1SMEFESHhQWmRDcE9uUkg1aVR4eFZ0WjdNb0RJTEVmeEFNRi1WYkZ1REswaDV5LVdkVUpqQ3diOWpwQktRSGNJeWF1SC00bW13QUhxeEhQajBUUU1NUWkwYlZoclhtTWpwRWtaUWZmTThET1drU1E1TEdyUmFsaGNVSkVJY0NHRF94eUZ6U0p5TG5JckEzd0YtNkxnS2pwOWxKMFpFUDZneF9pM09tajktd0ZmRmtJQUVtYW5Xc1R4RDU3RTNFc0lRUFJxb1hB0gHcAUFVX3lxTE1Odk5VT1hMVTJaazBEUWJ4TG5VWU1RT3pqa012ZFZqX0FZQXozS0pqdmU0ZENrVWVLY1NHS1VkOGg1NU8zRXYwWm4wNUYxaTBlMHMxdVlmdXhqVWhzbGwzQnNqU29YeGJoMnFQenplS1JrYzlKa2NIV25HUmdIc1Jza21lb0ZWX3BSenpadlROYVRmbnR1U0N4VE91Mzk0OW0xaXFSMmN0azVFb1NwV1hQVGJKVG0wOFB1akZQaGFuT3d2UU14RGh0b1F0UGdSX1lZdTZIZVptN1RPcEM?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Upadacitinib</span>
+
+<span class="news-basis">Link: “upadacitinib” → the news mentions this drug</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSV9Bamc1Zy1SMEFESHhQWmRDcE9uUkg1aVR4eFZ0WjdNb0RJTEVmeEFNRi1WYkZ1REswaDV5LVdkVUpqQ3diOWpwQktRSGNJeWF1SC00bW13QUhxeEhQajBUUU1NUWkwYlZoclhtTWpwRWtaUWZmTThET1drU1E1TEdyUmFsaGNVSkVJY0NHRF94eUZ6U0p5TG5JckEzd0YtNkxnS2pwOWxKMFpFUDZneF9pM09tajktd0ZmRmtJQUVtYW5Xc1R4RDU3RTNFc0lRUFJxb1hB0gHcAUFVX3lxTE1Odk5VT1hMVTJaazBEUWJ4TG5VWU1RT3pqa012ZFZqX0FZQXozS0pqdmU0ZENrVWVLY1NHS1VkOGg1NU8zRXYwWm4wNUYxaTBlMHMxdVlmdXhqVWhzbGwzQnNqU29YeGJoMnFQenplS1JrYzlKa2NIV25HUmdIc1Jza21lb0ZWX3BSenpadlROYVRmbnR1U0N4VE91Mzk0OW0xaXFSMmN0azVFb1NwV1hQVGJKVG0wOFB1akZQaGFuT3d2UU14RGh0b1F0UGdSX1lZdTZIZVptN1RPcEM?oc=5)
+
+---
 
 ### [Single Axial Spondylitis Patient Reaches Remission After Switching From Tofacitinib to Upadacitinib](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGNHMHJTWnV5ZXlCTzJBdkZUbjhVNF9ENjNaQldGN1BQMkgzb3BuSUtsdE1BOThkeWo5M1BDWE9GejJzeU1RM3dSdTVfbFFaUU1pcmFmUGZBYkZSUGtNSEx2djFRSjZpa3BXRHNoaGZGLVBNcmgxbU5sUXdRbXA1c25HTHgtZ3pHM0NTaGdxTnJnYUtLZ08wWVlhT2F6RTl1N3FqSXZ0RDF1M0lqVDFoQ25FUng2b2JheG93QmhtWTl2UQ?oc=5)
 

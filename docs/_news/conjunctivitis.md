@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "conjunctivitis News"
+title: "sore eyes (conjunctivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about conjunctivitis. 2 articles, 7 related drugs."
+description: "Health news about sore eyes (conjunctivitis). 4 articles, 7 related drugs."
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
-# conjunctivitis News
+# sore eyes (conjunctivitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about conjunctivitis?">
-<strong>conjunctivitis</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
+<p class="key-answer" data-question="What news is there about sore eyes (conjunctivitis)?">
+<strong>sore eyes (conjunctivitis)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “conjunctivitis” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “sore eyes” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,13 +35,29 @@ This page brings together the latest health news about “conjunctivitis” and 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
 
 ### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
 
 2026-12-11
 
 Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+---
+
+### [Fun in Japan: 3D cat, iconic Godzilla landmarks a sight for sore eyes - Stripes Japan](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtdE9ZaWVTVjZBM0Z1WXQzdTZnTlptZ3gwT1VjUjl4VlFLZnRvaWdfZHJybm5JLTF6dzh2b05raDh1cGJnY3FRZjFVemhhUVUwQmJNSmZEWWRlX203bzdnTmVQZnRwT2hfcHM5R21qSQ?oc=5)
+
+2026-12-11
+
+Source: [Stripes Japan](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtdE9ZaWVTVjZBM0Z1WXQzdTZnTlptZ3gwT1VjUjl4VlFLZnRvaWdfZHJybm5JLTF6dzh2b05raDh1cGJnY3FRZjFVemhhUVUwQmJNSmZEWWRlX203bzdnTmVQZnRwT2hfcHM5R21qSQ?oc=5)
+
+---
+
+### [Hudson Westbrook’s Secret 17th Track “Sore Eyes” Gets Its Moment in the Spotlight - That Eric Alper](https://news.google.com/rss/articles/CBMivAFBVV95cUxObEFmWnhvTkdmM0JmVFFCNFRmbTQ3c3RkVjFhREozUHRnYnBseERmdENNRjZfUUxQUFpfUGxEWkpSNU9zYmxoc3RrSlBaQ2dQWW5GWTNvQk1rRlR1X25ZX3dKalEzYmV1b2FQWHJFbWhXT2hqZkItUDI1STJlQTlVYmlMZXAtYkRTZXp1ZERmRkZhZlVLaGYwN1p6QUl2NmZNQ1NFajFGRE16eDM5ZkRjWnBCNnhUYWI4TFZxRA?oc=5)
+
+2026-12-09
+
+Source: [That Eric Alper](https://news.google.com/rss/articles/CBMivAFBVV95cUxObEFmWnhvTkdmM0JmVFFCNFRmbTQ3c3RkVjFhREozUHRnYnBseERmdENNRjZfUUxQUFpfUGxEWkpSNU9zYmxoc3RrSlBaQ2dQWW5GWTNvQk1rRlR1X25ZX3dKalEzYmV1b2FQWHJFbWhXT2hqZkItUDI1STJlQTlVYmlMZXAtYkRTZXp1ZERmRkZhZlVLaGYwN1p6QUl2NmZNQ1NFajFGRE16eDM5ZkRjWnBCNnhUYWI4TFZxRA?oc=5)
 
 ---
 

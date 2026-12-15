@@ -3,9 +3,9 @@ layout: default
 title: "SCAD (idiopathic spontaneous coronary artery dissection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 2 articles, 2 related drugs."
+description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 3 articles, 2 related drugs."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-15
 ---
 
 # SCAD (idiopathic spontaneous coronary artery dissection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “SCAD” and lists the 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Breakthrough Women in Science & Medicine Series Spotlights Sex-Specific Cardiovascular Risks, Updated Clinical Guidelines, and SCAD Research Led by Mayo Clinic's Sharonne N. Hayes MD - Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkVab0dWNnRkWUlqVUZGRGJLYkFodHNMNUJ0VjY3c18tTHQ2THcyd0xrdklHNU53Y2ptS3JvengyYVJTelZQYXpmUW1OV083WWVZM1pYVnB1dFNJbndyMml2WWREazdKc3ViQ20xMFd6Q2gxN21YN3hmR3dqeXB0LVNWLTNJMW52elREcUU4ZGc2T1lfU0JRTS14R3h5YlF6RHNtekdB?oc=5)
+
+2026-12-10
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkVab0dWNnRkWUlqVUZGRGJLYkFodHNMNUJ0VjY3c18tTHQ2THcyd0xrdklHNU53Y2ptS3JvengyYVJTelZQYXpmUW1OV083WWVZM1pYVnB1dFNJbndyMml2WWREazdKc3ViQ20xMFd6Q2gxN21YN3hmR3dqeXB0LVNWLTNJMW52elREcUU4ZGc2T1lfU0JRTS14R3h5YlF6RHNtekdB?oc=5)
+
+---
 
 ### [SCAD opens ‘Common Threads’ at Atlanta History Center Dec. 18 - Rough Draft Atlanta](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWljdGxVbWlybHFKZERrVmwzYm5hN1lZQ2VVM2FoNkl6U1N1NjhaLUJ1SUVDYm9XQ0tqdEo5MkxpOFZzeVZJbXpHTVBVOEl2T1ktTkt6cXBEblFjTXlZTGNLMGNSVTlIZkhpQXhQdHhiTUp6eDk2Z3owNE1hVVROajZxM1ZHbkVNaFlUTVY0YzI4MWh4dl92UUVYRDEyVExhdnc?oc=5)
 

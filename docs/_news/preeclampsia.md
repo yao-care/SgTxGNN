@@ -3,9 +3,9 @@ layout: default
 title: "pre-eclampsia (preeclampsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pre-eclampsia (preeclampsia). 5 articles, 2 related drugs."
+description: "Health news about pre-eclampsia (preeclampsia). 6 articles, 2 related drugs."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # pre-eclampsia (preeclampsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about pre-eclampsia (preeclampsia)?">
-<strong>pre-eclampsia (preeclampsia)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>pre-eclampsia (preeclampsia)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “pre-eclampsia” and l
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Higher Dietary Inflammatory Scores Linked to Severe Preeclampsia Risk](https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0k5cUlQT01jS1lNY2kzaEFjTzF4Z00zSlhBclY1TDg5WllmR29nRzllSVVSMW9FdXFtRVFQa2RoYVZXRUptZldYODJIc2J1OUx6RnpFQzB0dEZLUFpRU2pXVnVTeWJiZExBOS0xQjZZRHVPbmk4TTg3R0JZQkpyTlU4clBoR1RhNHpnY2NScW56bml4akR6R1NR?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0k5cUlQT01jS1lNY2kzaEFjTzF4Z00zSlhBclY1TDg5WllmR29nRzllSVVSMW9FdXFtRVFQa2RoYVZXRUptZldYODJIc2J1OUx6RnpFQzB0dEZLUFpRU2pXVnVTeWJiZExBOS0xQjZZRHVPbmk4TTg3R0JZQkpyTlU4clBoR1RhNHpnY2NScW56bml4akR6R1NR?oc=5)
+
+---
 
 ### [2026 Heart Guidelines: Preeclampsia, PCOS and Women's Heart Risk - EEW Magazine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOUNmUk50dU9CeXNyb19XZEFJZk1WckVodloxMVdJUGtnWWtuTkVPaVlqZE1CS2VZMEc4Q1hEbnJQQWozNjVHZS14azhkaTlzRnZhbm9CTWY5RkRpR3VxdnV4bEFnd2taVDhPWGRyTWpVRnlXODI0THI2SmlFSGJjT20yMlBJUUtUNlBvdlpTZllCNHBGUk9CM193UVhNMGtoNXhjNlNuWkx5dGhTenlybzIyWjJjak1HaUt0Ng?oc=5)
 

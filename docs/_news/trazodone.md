@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Trazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [It’s time to rethink mental health labels](https://news.google.com/rss/articles/CBMieEFVX3lxTFBIdWJCYXBLRk9mdkRyUl8xdDhoWTIwbmpWNkRtT005WDNnOVR2MVhZbTFPT19oWjNfbFhXWl9XVjMweF8tb2FlLVlJc3VQZGRjQUM0RFJlTEMzMXpHV3hjMWhURkZnS3l6ZFR1UWpUVjJOMmR5TU1zbg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [UnHerd](https://news.google.com/rss/articles/CBMieEFVX3lxTFBIdWJCYXBLRk9mdkRyUl8xdDhoWTIwbmpWNkRtT005WDNnOVR2MVhZbTFPT19oWjNfbFhXWl9XVjMweF8tb2FlLVlJc3VQZGRjQUM0RFJlTEMzMXpHV3hjMWhURkZnS3l6ZFR1UWpUVjJOMmR5TU1zbg?oc=5)
+
+---
 
 ### [Claims are for anxiety, depression, bad backs and ADHD are out of control - The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "respiratory (copd) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory (copd). 19 articles, 3 related drugs."
+description: "Health news about respiratory (copd). 20 articles, 3 related drugs."
 permalink: /news/copd/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # respiratory (copd) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory (copd)?">
-<strong>respiratory (copd)</strong> currently has <strong>19 news articles</strong> and 3 related drugs.
+<strong>respiratory (copd)</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “respiratory” and lis
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Lung Cancer Drug Candidate May Shrink Tumors - Respiratory Therapy](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFNqMzEyYjNsVkhrYWxXTmNveVdmUm85MFZZMmxkcngzMjMweUlXaUJMTkQ3b1ZraTNXTGxxZGlKNEYtLTI2Z0RDdEZqNDlxNDNUMkJkQVVrdnZfdHlGU0JfZDA5cGhjcmZoUlU2OGxLSW5kZlNaeG5OQ2s2S29wSnQwM21zVURJdmFibmxFSUFDLVJsUURWWFZLeXpjd2l6RjdqWG42OXdtdWpSSkdOMzBsa1FpMXdBVFRaak40T0FzOHR2NUlWdmdUbw?oc=5)
+
+2026-12-14
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFNqMzEyYjNsVkhrYWxXTmNveVdmUm85MFZZMmxkcngzMjMweUlXaUJMTkQ3b1ZraTNXTGxxZGlKNEYtLTI2Z0RDdEZqNDlxNDNUMkJkQVVrdnZfdHlGU0JfZDA5cGhjcmZoUlU2OGxLSW5kZlNaeG5OQ2s2S29wSnQwM21zVURJdmFibmxFSUFDLVJsUURWWFZLeXpjd2l6RjdqWG42OXdtdWpSSkdOMzBsa1FpMXdBVFRaak40T0FzOHR2NUlWdmdUbw?oc=5)
+
+---
 
 ### [COPD Pain’s Mortality Link Fades After Accounting for Disease Burden](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
 

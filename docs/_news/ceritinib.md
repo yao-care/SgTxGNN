@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceritinib. 9 predicted indications."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Ceritinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Ceritinib?">
-<strong>Ceritinib</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Ceritinib</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (20)
+
+### [Caris Life Sciences Receives FDA Approval for RNA-based ALK Fusion Companion Diagnostic Indication in Non-Small Cell Lung Cancer - PR Newswire](https://news.google.com/rss/articles/CBMikgJBVV95cUxNWUVET2tWZERvaWIxSDNSTWh3emNibHBYTVJaTjlLSzJvV0NuQWkzcnpCVkpRZ0RJaVdaU3ZWVGdCOUx2V1hJWGpHSVpERmZxaTBZZ2JSV0VRSGtUcDhPdXhvMDJjWDNuSU5lSWdWUHh1MGVkTml0NFYwSkstSU5sY29HMi1mNkZLYi1xVjhmWjlJWlJjTmRLSS16LTZzQk4ya1BTcTg1Y3ZTU3Nac1g2b1g3Z3dhU0tjeUpzX2lDckxpY3FoRlk2NllTU2pQT1FBbHowdWpEUHA4V0JSREV6WkkyN3ZLREg1a282clRVTjktLXpBdXJPLWZiekVzaFRkaC1BdkQyOXhLR2llMFlQMnNn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMikgJBVV95cUxNWUVET2tWZERvaWIxSDNSTWh3emNibHBYTVJaTjlLSzJvV0NuQWkzcnpCVkpRZ0RJaVdaU3ZWVGdCOUx2V1hJWGpHSVpERmZxaTBZZ2JSV0VRSGtUcDhPdXhvMDJjWDNuSU5lSWdWUHh1MGVkTml0NFYwSkstSU5sY29HMi1mNkZLYi1xVjhmWjlJWlJjTmRLSS16LTZzQk4ya1BTcTg1Y3ZTU3Nac1g2b1g3Z3dhU0tjeUpzX2lDckxpY3FoRlk2NllTU2pQT1FBbHowdWpEUHA4V0JSREV6WkkyN3ZLREg1a282clRVTjktLXpBdXJPLWZiekVzaFRkaC1BdkQyOXhLR2llMFlQMnNn?oc=5)
+
+---
+
+### [Non-Small Cell Lung Cancer Market Outlook 2036: Growth Trends,](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNEVobEx3UzRmVTRlRTlTbkc5d1k1ejJOcldsYXJmM1QyMWNtc1dkZTQzRmduSmZBVHN5bkR6WU13UVY0SUxBaHVaMHJZb3F4aUUzbU81SW1OdW5SRWRxY1ZRVERDNDdPUFhzWUNKNkg3bU5SNmZIWGx2TFZ2ekZZWTJRZ094bWhPSnN1bDc3RXJ5cjNWRy1Xa3MyRVo?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNEVobEx3UzRmVTRlRTlTbkc5d1k1ejJOcldsYXJmM1QyMWNtc1dkZTQzRmduSmZBVHN5bkR6WU13UVY0SUxBaHVaMHJZb3F4aUUzbU81SW1OdW5SRWRxY1ZRVERDNDdPUFhzWUNKNkg3bU5SNmZIWGx2TFZ2ekZZWTJRZ094bWhPSnN1bDc3RXJ5cjNWRy1Xa3MyRVo?oc=5)
+
+---
+
+### [FoundationOne CDx Gets FDA OK for Use With Nuvation’s Ibtrozi in Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcUZKNUpzX0QycldZVThyckpETzZNd2hwSmNQNUxuVU53Q0w0U29yaFI3TVRNZ0puZTJ3SVRDTjM5SFFDUGVwOE5HbWZOYkpEM0IxRmFHVERudm5NVUdtTk9rTE1Pa1RtV1IxcjJGMnp1UHV6TjVmR2lyc2ZxY1RNSENZb1EwN1AtZ3pPVWhSWEZZWlUzRGxuMmFRQ1ZZTFN3MzhXbkU4bERjM1M3RmVwYU9R?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcUZKNUpzX0QycldZVThyckpETzZNd2hwSmNQNUxuVU53Q0w0U29yaFI3TVRNZ0puZTJ3SVRDTjM5SFFDUGVwOE5HbWZOYkpEM0IxRmFHVERudm5NVUdtTk9rTE1Pa1RtV1IxcjJGMnp1UHV6TjVmR2lyc2ZxY1RNSENZb1EwN1AtZ3pPVWhSWEZZWlUzRGxuMmFRQ1ZZTFN3MzhXbkU4bERjM1M3RmVwYU9R?oc=5)
+
+---
 
 ### [Lung Cancer Research Foundation Announces Recipients of LCRF | AstraZeneca Research Awards focused on Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNHg3cVEzV3NJNU5aTlB2TkU4NXdpQWVlTzE0UzVYNlViZm8tU0ZNU2UzdDdIYUY5a3k0c09CNGlIU3JyU1NWazJTZGpEaVhtUm1Rbm5PbDB2bFVodnczU212dDN5bFFvSDE1Z1ZsdGxqX2lQa1BqMndjaklIS3JrSTRraTRhUzFhbWZHUk9ZelZJWFMzNEkyYjN4YlBSYkFMUUR3MUltQTI0S3FZMmRoeVNkTVpUNjIwQXlZakphbi1veng2LW93ZmFFbjJacERiX0U2VTZFTjVSNkJHLWNzQmFvS1lzNVVEWU95NHBiNGs0VFdz?oc=5)
 

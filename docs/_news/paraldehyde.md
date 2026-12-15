@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paraldehyde. 6 predicted indications."
 permalink: /news/paraldehyde/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Paraldehyde News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Paraldehyde?">
-<strong>Paraldehyde</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
+<strong>Paraldehyde</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Paraldehyde with the latest 
 <li>irritable bowel syndrome</li>
 <li>cauda equina syndrome</li>
 <li>obsolete neurogenic bladder (disease)</li>
-<li>neurocirculatory asthenia</li>
+<li class="indication-matched">neurocirculatory asthenia<span class="indication-tag">📰 soldier's heart</span></li>
 <li class="indication-matched">rhinitis<span class="indication-tag">📰 rhinitis</span></li>
 <li>insomnia (disease)</li>
 </ul></li>
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Paraldehyde with the latest 
 <p><a href="{{ '/drugs/paraldehyde/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [The soldier's heart resonates with the language of dance.](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">soldier's heart</span>
+
+<span class="news-basis">Link: “soldier's heart” → predicted indication “neurocirculatory asthenia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5)
+
+---
 
 ### [Vasomotor rhinitis](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5)
 

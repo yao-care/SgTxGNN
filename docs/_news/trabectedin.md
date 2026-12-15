@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trabectedin. 1 predicted indications."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Trabectedin News
@@ -112,6 +112,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2hYMG5kN
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Onco'Zine](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUVSTUJnTFVud2ljWmtnUllubUsyUGxuRFdkWGlBSnBWVWNWQnBTd1ZzQXdVTFZ6UlV6ZWtxdkdaaHRlSVlIUVBDV2d4WG5wemFkeVVLTDNqa0xFQ2NJYjhyd01sZVoxaUZDUTlIR2k4MmIybU9FVElIa21vbnU1bG5FaDlYOE1HeGNQMGZUV24xQ3JBZkU4eS1qZGVHclhMRHN4QzBzRjFid194Y0tIZmdHdUN5SThIdmxVUw?oc=5)
+
+---
+
+### [Giredestrant Plus Everolimus Doubles Complete ctDNA Clearance in ESR1-Mutated Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Everolimus</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGItMGxNcC1nRDFmUGs5amdrWmx1Wmw1cnZzWnByci1LYUNFTFVxYW1LcUZra1NZZjJYWmE4Um14ZklHWmNRelVwU1RPczVZV09fN3lPT09OYVlNM2cwM2ctM0NNZlYtbUo3bXVpQkdhZDVLTkFMYWdiMXVOX2dmMnE2T1FYVENWVjN4YVAwRUNtVXljbGU3dlhmWGc?oc=5)
-
----
-
-### [GLP-1 drugs show potential benefits beyond weight loss for breast cancer survivors](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5)
 
 ---
 

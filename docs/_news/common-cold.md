@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 2 articles, 2 related drugs."
+description: "Health news about common cold. 3 articles, 2 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>common cold</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [How to tell if you have Covid, the flu or a common cold according to experts - News & Star](https://news.google.com/rss/articles/CBMie0FVX3lxTE9GMG5LSjZ4bVViUkJQb0QzRDNQdV9mbi1zaXJCRl9CQk5lSTRmTjM1azJ1OWgxNWs5SkRPMTFOcDhjemw3WFMzbEYyQzZFeWp4dy1aWXB1TEhGQU5GWnBKRW44bWtQMGhPSWNuV2ZsUHYtVlZJRldleURWQQ?oc=5)
+
+2026-12-15
+
+Source: [News & Star](https://news.google.com/rss/articles/CBMie0FVX3lxTE9GMG5LSjZ4bVViUkJQb0QzRDNQdV9mbi1zaXJCRl9CQk5lSTRmTjM1azJ1OWgxNWs5SkRPMTFOcDhjemw3WFMzbEYyQzZFeWp4dy1aWXB1TEhGQU5GWnBKRW44bWtQMGhPSWNuV2ZsUHYtVlZJRldleURWQQ?oc=5)
+
+---
 
 ### [Rhinovirus causes the common cold: Even healthy children are not immune to the risk of getting sick.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0ljWl9sUnlmYWc5LWdjTFhvUXM2cnpqekhETEZLOERsamtETFlUa3U1U0JOME1tbF91VzAwQS1kYUVZbXF3MHhCMjdEZ2FpRk5RRDduSk5jUG4zTjRHdFhCS1NVRExKTWxFVVYxeUVRaHNwd3FrV1VCdFRBaUFmZzM0LUM0Y1ZUNXdPLXhycFhJdTNwVUlzMllmMVRYMjFFMk1tUA?oc=5)
 

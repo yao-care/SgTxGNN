@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Codeine. 3 predicted indications."
 permalink: /news/codeine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Codeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Codeine?">
-<strong>Codeine</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
+<strong>Codeine</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Codeine with the latest heal
 <p><a href="{{ '/drugs/codeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Woman's sore throat was rare incurable cancer](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVRyemtCYnE0djFmQmJVUXJCOF9SVnpWLTFPSmdNc1NzX3NQcmlWeHJjMkMxNU9rRlQ5QVA2WGlBYmtkV0xBSW5kZHl6TDljVFZVUGZET0ZyankteFFSSmpEYWppOE9GMk52UkNYb1M5Y3drbVBPVXdPYk9rbHJfbWJBYjBfT3lKY2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVRyemtCYnE0djFmQmJVUXJCOF9SVnpWLTFPSmdNc1NzX3NQcmlWeHJjMkMxNU9rRlQ5QVA2WGlBYmtkV0xBSW5kZHl6TDljVFZVUGZET0ZyankteFFSSmpEYWppOE9GMk52UkNYb1M5Y3drbVBPVXdPYk9rbHJfbWJBYjBfT3lKY2c?oc=5)
+
+---
+
+### [A sore throat, as if swallowing razor blades: a new COVID-19 variant has been detected in Ukraine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLTdMZmpQQzNycldfeENsS0RWUnc2TUM0b1ZSdXJUTW45ZnFjRktMNGo1cS0wMXlWdVRvMmJHamRpTDZrWU5XTXlwS0pvLVhpQ0RTVVF3d1ZsckdNb1RlZVdwNV9hZ1U5Z3NGa2pHSVQ1YzJaY2F6eEtOa05zbUw4YXE1YnlJTTVONHBpRzNVendxbDJJWGcwenVUaTFTVlVJeGhYMVA1S3N3bVVqSElKZWtWUnBQY3NFMUVaQWFaWTJqMFFXbG54bXY1LVFYanNyc09z?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [Корабелов.ІНФО](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLTdMZmpQQzNycldfeENsS0RWUnc2TUM0b1ZSdXJUTW45ZnFjRktMNGo1cS0wMXlWdVRvMmJHamRpTDZrWU5XTXlwS0pvLVhpQ0RTVVF3d1ZsckdNb1RlZVdwNV9hZ1U5Z3NGa2pHSVQ1YzJaY2F6eEtOa05zbUw4YXE1YnlJTTVONHBpRzNVendxbDJJWGcwenVUaTFTVlVJeGhYMVA1S3N3bVVqSElKZWtWUnBQY3NFMUVaQWFaWTJqMFFXbG54bXY1LVFYanNyc09z?oc=5)
+
+---
 
 ### [Vasomotor rhinitis](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5)
 

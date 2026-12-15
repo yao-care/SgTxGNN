@@ -3,9 +3,9 @@ layout: default
 title: "mental health (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mental health (depression). 16 articles, 2 related drugs."
+description: "Health news about mental health (depression). 17 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # mental health (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about mental health (depression)?">
-<strong>mental health (depression)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
+<strong>mental health (depression)</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “mental health” and l
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [It’s time to rethink mental health labels](https://news.google.com/rss/articles/CBMieEFVX3lxTFBIdWJCYXBLRk9mdkRyUl8xdDhoWTIwbmpWNkRtT005WDNnOVR2MVhZbTFPT19oWjNfbFhXWl9XVjMweF8tb2FlLVlJc3VQZGRjQUM0RFJlTEMzMXpHV3hjMWhURkZnS3l6ZFR1UWpUVjJOMmR5TU1zbg?oc=5)
+
+2026-12-14
+
+Source: [UnHerd](https://news.google.com/rss/articles/CBMieEFVX3lxTFBIdWJCYXBLRk9mdkRyUl8xdDhoWTIwbmpWNkRtT005WDNnOVR2MVhZbTFPT19oWjNfbFhXWl9XVjMweF8tb2FlLVlJc3VQZGRjQUM0RFJlTEMzMXpHV3hjMWhURkZnS3l6ZFR1UWpUVjJOMmR5TU1zbg?oc=5)
+
+---
 
 ### [Claims are for anxiety, depression, bad backs and ADHD are out of control - The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
 

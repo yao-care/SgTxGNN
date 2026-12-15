@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Vinpocetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <li>coronary artery disease</li>
 <li>myocardial ischemia</li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
-<li>lissencephaly</li>
+<li class="indication-matched">lissencephaly<span class="indication-tag">📰 smooth brain</span></li>
 <li>alexia</li>
 <li>respiratory malformation</li>
 <li>Rienhoff syndrome</li>
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [77-year-old man with dementia and COPD very weak at home, Prospect KY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
 
@@ -68,6 +68,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA1bFF
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfNmpyTkloaUx3eXUyOTVVc0tiSWZNNjIycWdMMU5Xc0JGOTV5RDNtRC1ZUmpxdV9RRGx5cFRWZ2FrcVJmS3htaWdocW9teUtYallaMXFTalZBQ1Rud3lPY2E1R2JoYjNjRzhkZUdIUQ?oc=5)
+
+---
+
+### [Smooth Brain Capital (SMOOTH) - $0.00008732](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYUQ4YVlQX3BWMzdKWmN0VUo3eVJ3WEs3N3JFTU0yUC1Ha2psendzcUlqQWVkdUZ2dHlmNF9EYzZ3RU9TZ3ljZm9oT0dhRkdxNjAzeGdsSlZwLXRLRlVIdg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">smooth brain</span>
+
+<span class="news-basis">Link: “smooth brain” → predicted indication “lissencephaly” (L5)</span>
+
+Source: [Bleap](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYUQ4YVlQX3BWMzdKWmN0VUo3eVJ3WEs3N3JFTU0yUC1Ha2psendzcUlqQWVkdUZ2dHlmNF9EYzZ3RU9TZ3ljZm9oT0dhRkdxNjAzeGdsSlZwLXRLRlVIdg?oc=5)
 
 ---
 

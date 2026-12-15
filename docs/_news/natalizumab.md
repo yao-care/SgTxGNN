@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>16 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>20 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (20)
+
+### [Eric Omondi explains how Samuel’s rare skin condition started - K24 Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzhtNW1nWllXNFZNNklMNG1WRlhpNmxKWUdIbng5Y1JHRzZYVXVaMDA2UXdZN2tlRjIydEdpM1BwbGMwZFVxMW16QUI0N0I5enhlSjB5NUZIbjBRTWhBNWd4NGY5Vmt6UE9xdnUtVW9VRFNlTUlEU1BuazVHUkYtRjZXb2xBTk1EOFVJR2NhYlQwaGpPbHdZWEJIOXZLM0lmaHg2WGJTTQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L4)</span>
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzhtNW1nWllXNFZNNklMNG1WRlhpNmxKWUdIbng5Y1JHRzZYVXVaMDA2UXdZN2tlRjIydEdpM1BwbGMwZFVxMW16QUI0N0I5enhlSjB5NUZIbjBRTWhBNWd4NGY5Vmt6UE9xdnUtVW9VRFNlTUlEU1BuazVHUkYtRjZXb2xBTk1EOFVJR2NhYlQwaGpPbHdZWEJIOXZLM0lmaHg2WGJTTQ?oc=5)
+
+---
+
+### [Eric Omondi turns attention to another man with severe skin condition after Bryson’s remarkable recovery - K24 Digital](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVG8wYk8yS2s0UmZ1eTNHbWE5a1g2a3hiQlZrZTFYTmsxdnQ0MVhjdVc5UW01dXdUTGYtdUJQdjFfb2ZIMnBuRXQzcU9LakN6ZEp2WGxvVm5waEFpRldPZTZZam1GX1RmYWhZMkVQTEdqS25MV2NNQ3FDVWVNNy05ejhPYnIxS3ljUEV3bjhqWTRvRmQ0SjgxUVI0QkxfVVJaSWNSUkgydkRzQnhaemtoRXJmdFNUZml1a0FPQTh4dzh1Umtkd2dWazNZODFfYUxaOTB4dXhGNjdScUVWSXA3eQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L4)</span>
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVG8wYk8yS2s0UmZ1eTNHbWE5a1g2a3hiQlZrZTFYTmsxdnQ0MVhjdVc5UW01dXdUTGYtdUJQdjFfb2ZIMnBuRXQzcU9LakN6ZEp2WGxvVm5waEFpRldPZTZZam1GX1RmYWhZMkVQTEdqS25MV2NNQ3FDVWVNNy05ejhPYnIxS3ljUEV3bjhqWTRvRmQ0SjgxUVI0QkxfVVJaSWNSUkgydkRzQnhaemtoRXJmdFNUZml1a0FPQTh4dzh1Umtkd2dWazNZODFfYUxaOTB4dXhGNjdScUVWSXA3eQ?oc=5)
+
+---
+
+### [Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing - BioPharma Dive](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXctaFJ0RWgyeXNTMHhKbTg0Z0hMVkZGTDI5TXM2QjBGX0FERmlmMGNheDgtWjJURjhLSmhCVW05eUNFTVdVXzVPTjlBT3F3OXdRYUJUMzdUUmZub0dYZVFPYTZ4OTBKckxtZnpBRTZVXzRaeFBpMTc2UWJQQWozR1hOTGJmNmVudGJSRC1YcVROeC05eUdScnVFdHAydDg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXctaFJ0RWgyeXNTMHhKbTg0Z0hMVkZGTDI5TXM2QjBGX0FERmlmMGNheDgtWjJURjhLSmhCVW05eUNFTVdVXzVPTjlBT3F3OXdRYUJUMzdUUmZub0dYZVFPYTZ4OTBKckxtZnpBRTZVXzRaeFBpMTc2UWJQQWozR1hOTGJmNmVudGJSRC1YcVROeC05eUdScnVFdHAydDg?oc=5)
+
+---
 
 ### [ORKA-001 Supports Once-Yearly Psoriasis Dosing as 89% Retain PASI 100](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXhrb2pmaHJyOHkwaVBQbWUteTkyX2JVVC1aWVF1MzhGdEFwTWdVS25KVm1aNkd0S000NmV1WUU2RVJBakJSVmZIRGo0VHBjU2k5eHRIdlk2T0hSMUN2YTlrQnhvVEtaMVdfMnc2ZXlacWhmM0dPUEFmQTdvcUV3OFd5a2ZTM2lKRjROLTF2VDJJczNYaUpuX0hB?oc=5)
 
@@ -96,6 +126,16 @@ Source: [ETPharma](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMmU5U1Nv
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQM0hyTHd1aHNjcTJkS2dtRE93Ti1qdzlXcXFwaXg2NVF3NmFnMGpDWmpIcjJ4ZDVHT0JYQTlGbzNfZkZkXzVMY2FsZ0tHMFR4cFQxandScm5DOXI0ZE1qY3dPRkNKdEVaeG92M1R1WnBwN1dSUmtITE0zQXdTc1FNWGNZZWFMdXV1eW92VlExVTlzYzdOX3BISlktbU5zNTdBeXAybVpRSkcxLWpDVm1OTFk4OG12ZlZQc0RsSy1tODU0elpaZkJtb2hYcUVxc3hEcGZnQ3g3emZ2WDcyeE90aXlMWU5IWVNOQzlRRllCOHBhdm9jTy1ySHBweUF4Zw?oc=5)
+
+---
+
+### [Simone Biles reveals her years long silent battle with a frustrating skin condition: “I Googled it!”](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHpQYjRGX2FMLWFvSmM4WGR4TG5IYjVZZWd4bUhtTFZZWlZPUDg0dUFMd0FXSTd3VmJMTjZiNWJCTS1Ub0tDY21lOUY3YjhPclptNGd5NEdESnpDLTFGX2dvZ09QNWs4WFJOWW05b05uT0ZsMDRHRGxNeFFDRlNqbmdGazhldw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L4)</span>
+
+Source: [https://latination.com/](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHpQYjRGX2FMLWFvSmM4WGR4TG5IYjVZZWd4bUhtTFZZWlZPUDg0dUFMd0FXSTd3VmJMTjZiNWJCTS1Ub0tDY21lOUY3YjhPclptNGd5NEdESnpDLTFGX2dvZ09QNWs4WFJOWW05b05uT0ZsMDRHRGxNeFFDRlNqbmdGazhldw?oc=5)
 
 ---
 

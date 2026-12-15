@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>13 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (20)
+
+### [Elderly man suffers severe anaphylactic shock after being stung by a bee.](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+---
+
+### [Woman's sore throat was rare incurable cancer](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVRyemtCYnE0djFmQmJVUXJCOF9SVnpWLTFPSmdNc1NzX3NQcmlWeHJjMkMxNU9rRlQ5QVA2WGlBYmtkV0xBSW5kZHl6TDljVFZVUGZET0ZyankteFFSSmpEYWppOE9GMk52UkNYb1M5Y3drbVBPVXdPYk9rbHJfbWJBYjBfT3lKY2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVRyemtCYnE0djFmQmJVUXJCOF9SVnpWLTFPSmdNc1NzX3NQcmlWeHJjMkMxNU9rRlQ5QVA2WGlBYmtkV0xBSW5kZHl6TDljVFZVUGZET0ZyankteFFSSmpEYWppOE9GMk52UkNYb1M5Y3drbVBPVXdPYk9rbHJfbWJBYjBfT3lKY2c?oc=5)
+
+---
+
+### [How to tell if you have Covid, the flu or a common cold according to experts - News & Star](https://news.google.com/rss/articles/CBMie0FVX3lxTE9GMG5LSjZ4bVViUkJQb0QzRDNQdV9mbi1zaXJCRl9CQk5lSTRmTjM1azJ1OWgxNWs5SkRPMTFOcDhjemw3WFMzbEYyQzZFeWp4dy1aWXB1TEhGQU5GWnBKRW44bWtQMGhPSWNuV2ZsUHYtVlZJRldleURWQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L3)</span>
+
+Source: [News & Star](https://news.google.com/rss/articles/CBMie0FVX3lxTE9GMG5LSjZ4bVViUkJQb0QzRDNQdV9mbi1zaXJCRl9CQk5lSTRmTjM1azJ1OWgxNWs5SkRPMTFOcDhjemw3WFMzbEYyQzZFeWp4dy1aWXB1TEhGQU5GWnBKRW44bWtQMGhPSWNuV2ZsUHYtVlZJRldleURWQQ?oc=5)
+
+---
+
+### [Pregnant Lumberton Mom, 40, Dies After Severe Allergic Reaction, Baby Girl Survives: Family - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOUhnY0E2X0dlVFByTXdsVXV2RVZWYjVScTNkd3hwZVhUdy1KelIxNlVIUmU5dkJCUnFHS3RNOHFRV3B0eThuZlJORTJHT0dBcGZwd3VWV2ZsQWg0UGVDQnRuc3lnZi1Vdm85RlJFcXJLQXFSY3Z0OVFEa3NFZVh1aVNwNWFRUXFxRDRuRjRKTmpyNTFHOUJOX1RPMUFnSmhtZUhwUTRjUGR2bDNQUjVmVDdpUnhvRV8zekpkTEdOaHFndExfOHNTLThvM0xpSlM5WVAwLUVQV21BNVduajVr?oc=5)
+
+2026-12-14 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L2)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOUhnY0E2X0dlVFByTXdsVXV2RVZWYjVScTNkd3hwZVhUdy1KelIxNlVIUmU5dkJCUnFHS3RNOHFRV3B0eThuZlJORTJHT0dBcGZwd3VWV2ZsQWg0UGVDQnRuc3lnZi1Vdm85RlJFcXJLQXFSY3Z0OVFEa3NFZVh1aVNwNWFRUXFxRDRuRjRKTmpyNTFHOUJOX1RPMUFnSmhtZUhwUTRjUGR2bDNQUjVmVDdpUnhvRV8zekpkTEdOaHFndExfOHNTLThvM0xpSlM5WVAwLUVQV21BNVduajVr?oc=5)
+
+---
+
+### [A sore throat, as if swallowing razor blades: a new COVID-19 variant has been detected in Ukraine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLTdMZmpQQzNycldfeENsS0RWUnc2TUM0b1ZSdXJUTW45ZnFjRktMNGo1cS0wMXlWdVRvMmJHamRpTDZrWU5XTXlwS0pvLVhpQ0RTVVF3d1ZsckdNb1RlZVdwNV9hZ1U5Z3NGa2pHSVQ1YzJaY2F6eEtOa05zbUw4YXE1YnlJTTVONHBpRzNVendxbDJJWGcwenVUaTFTVlVJeGhYMVA1S3N3bVVqSElKZWtWUnBQY3NFMUVaQWFaWTJqMFFXbG54bXY1LVFYanNyc09z?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Корабелов.ІНФО](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLTdMZmpQQzNycldfeENsS0RWUnc2TUM0b1ZSdXJUTW45ZnFjRktMNGo1cS0wMXlWdVRvMmJHamRpTDZrWU5XTXlwS0pvLVhpQ0RTVVF3d1ZsckdNb1RlZVdwNV9hZ1U5Z3NGa2pHSVQ1YzJaY2F6eEtOa05zbUw4YXE1YnlJTTVONHBpRzNVendxbDJJWGcwenVUaTFTVlVJeGhYMVA1S3N3bVVqSElKZWtWUnBQY3NFMUVaQWFaWTJqMFFXbG54bXY1LVFYanNyc09z?oc=5)
+
+---
 
 ### [She thought she was healthy – until asthma left her gasping; KTPH clinic tackles adult-onset asthma](https://www.straitstimes.com/singapore/health/she-thought-she-was-healthy-until-asthma-left-her-gasping-ktph-clinic-tackles-adult-onset-asthma)
 
@@ -72,6 +122,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92OD
 
 ---
 
+### [Is Christmas Tree Allergy a real thing? - American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcWZxdmhJTFBqRFNpLVM0OWs2d04ycE5PS21JOUhpOVljZURwT0VvOWZCNWpzYjA4TXVrTlZPRm9wMUZxQnc5QWk5OFlVVlBtSi00SUYxZlRtX2VUUnpvZDE4NnR1ZE9QZWlNa2R1WEx0N28?oc=5)
+
+2026-12-11 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcWZxdmhJTFBqRFNpLVM0OWs2d04ycE5PS21JOUhpOVljZURwT0VvOWZCNWpzYjA4TXVrTlZPRm9wMUZxQnc5QWk5OFlVVlBtSi00SUYxZlRtX2VUUnpvZDE4NnR1ZE9QZWlNa2R1WEx0N28?oc=5)
+
+---
+
 ### [How you can tell the difference between 'Perijove' Covid and common cold or flu as cases surge](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xuQm9kc3RMdmtPdmpiUzh0a0ZrY3AyMzB1dV9nN3NXUVZnT08tOV96emRNYVUtTGRWNE4xV1RBUGx1OUhrc1ZPTWh6UnhmZ2trZHY1S0Y0S0Q0N2RtVFlsaV9yX1U2RmtRVndXXzNENVZ6eDlTUFI5b1J5V21qSjRnMTQ3UlpJbEFPQQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">common cold</span>
@@ -79,6 +139,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92OD
 <span class="news-basis">Link: “common cold” → predicted indication “common cold” (L3)</span>
 
 Source: [Tyla](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xuQm9kc3RMdmtPdmpiUzh0a0ZrY3AyMzB1dV9nN3NXUVZnT08tOV96emRNYVUtTGRWNE4xV1RBUGx1OUhrc1ZPTWh6UnhmZ2trZHY1S0Y0S0Q0N2RtVFlsaV9yX1U2RmtRVndXXzNENVZ6eDlTUFI5b1J5V21qSjRnMTQ3UlpJbEFPQQ?oc=5)
+
+---
+
+### [Keep Your Holidays and New Year Free From Allergies and Asthma - American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGp1ZmNfOW5xYi0xeHE1ZWdtTDNrSk1zckhSLVdRMlJjS0thNVhKdDFaRkgwcER4MVJVQ0dVWm10Ry1oY3ZEVnRzeENSQ082ZHhYQk9MTTl6aHQzNkdyTVRTV0FrN19jTnRDN3hQbzBGek1PbDRueVZvYWFyYzJnMHp0Q0UtcGxBd1FGMW1Dbw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGp1ZmNfOW5xYi0xeHE1ZWdtTDNrSk1zckhSLVdRMlJjS0thNVhKdDFaRkgwcER4MVJVQ0dVWm10Ry1oY3ZEVnRzeENSQ082ZHhYQk9MTTl6aHQzNkdyTVRTV0FrN19jTnRDN3hQbzBGek1PbDRueVZvYWFyYzJnMHp0Q0UtcGxBd1FGMW1Dbw?oc=5)
 
 ---
 

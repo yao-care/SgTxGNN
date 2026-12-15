@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Propafenone News
@@ -39,6 +39,46 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 </div>
 
 ## Related News (50)
+
+### [Women’s Health Update 2027: Cardiovascular Disease, Menopause, and Reproductive Health - San Diego - Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQjNJUVV6MUFLNHlSR3g4XzBfaFRVZXNfbHpCSXBEZEFMeXh6ekdFUmNldHN6clBCSGRQNllzTG14Qm9YcXFCUTIxWS1jOG4tY0l2VDI2cUtMNnUtTDBwMGZmSnhSN3dfYnRXc2NjNFF1RE16NUZoRjJUMHRmZmpET2U1UnJGUXpWR1Y3ODB5czJjSE9Xcm91QUEyX3dUcS1CejJSUGNrUEx5RnhTT1VIaEJSRi11QXRaU0FsT2pPTzlkUWNYUjhXYXNiMkw2VTN1Rmc4bFlQMmtwdWpfZVhwSVRwM1k2RzJDYTlqSS1FSkFVZHVadGd1al9RLWdKNXc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQjNJUVV6MUFLNHlSR3g4XzBfaFRVZXNfbHpCSXBEZEFMeXh6ekdFUmNldHN6clBCSGRQNllzTG14Qm9YcXFCUTIxWS1jOG4tY0l2VDI2cUtMNnUtTDBwMGZmSnhSN3dfYnRXc2NjNFF1RE16NUZoRjJUMHRmZmpET2U1UnJGUXpWR1Y3ODB5czJjSE9Xcm91QUEyX3dUcS1CejJSUGNrUEx5RnhTT1VIaEJSRi11QXRaU0FsT2pPTzlkUWNYUjhXYXNiMkw2VTN1Rmc4bFlQMmtwdWpfZVhwSVRwM1k2RzJDYTlqSS1FSkFVZHVadGd1al9RLWdKNXc?oc=5)
+
+---
+
+### [People with schizophrenia die of heart disease at twice the expected rate, yet often go undiagnosed - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQODEybHJCVVYtWDBiQVNQSDV1ZTB4akRPdEswUm1ka3h5Ql9aTEZBZFdWZTE4aGlrclNmckhZN2ZyYkNDQ0V0V3J4N0NVYlBoOG54MnZZbk56RGlHRXFrVjV3dzNPR2tPMnNFR0ppRkVEd3Jaa3ZaV3BHcmFsUG4yMU1DR2hjdDdQaG53RzYyXy1KSGdrTjNrLUNhYmhCRTNRY0tPMnlTTGd2LXkxX3RtVnhrUzFIRXFWS1B5UjBBTTJmRldoWXYyNWU5a2lYajcwTEdEd2tqUFRyTHJmUzY0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQODEybHJCVVYtWDBiQVNQSDV1ZTB4akRPdEswUm1ka3h5Ql9aTEZBZFdWZTE4aGlrclNmckhZN2ZyYkNDQ0V0V3J4N0NVYlBoOG54MnZZbk56RGlHRXFrVjV3dzNPR2tPMnNFR0ppRkVEd3Jaa3ZaV3BHcmFsUG4yMU1DR2hjdDdQaG53RzYyXy1KSGdrTjNrLUNhYmhCRTNRY0tPMnlTTGd2LXkxX3RtVnhrUzFIRXFWS1B5UjBBTTJmRldoWXYyNWU5a2lYajcwTEdEd2tqUFRyTHJmUzY0?oc=5)
+
+---
+
+### [Rethinking Myocardial Infarction Diagnosis and Classification - Cleveland Clinic](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzBSaVY2UGhIa013UFRKNzVYNTM5d2hsanVLdHAwYnFpemZxTTJUZ2RBOWZ0SzhpekYwSXhFY2x2eEJwYVFWNTlrUWhjNGFKeHNrWjBIRElQX0FfVWJGR1ItZUtqNDhxSUdwVWNIMEY1Y2g1WVVCa1lZSHRjMFN1blRYRDN1MGVFWGVuTXdHRjU1blpLdTBKY1ZaMlZCcW1v?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myocardial</span>
+
+<span class="news-basis">Link: “myocardial” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzBSaVY2UGhIa013UFRKNzVYNTM5d2hsanVLdHAwYnFpemZxTTJUZ2RBOWZ0SzhpekYwSXhFY2x2eEJwYVFWNTlrUWhjNGFKeHNrWjBIRElQX0FfVWJGR1ItZUtqNDhxSUdwVWNIMEY1Y2g1WVVCa1lZSHRjMFN1blRYRDN1MGVFWGVuTXdHRjU1blpLdTBKY1ZaMlZCcW1v?oc=5)
+
+---
+
+### [A Working Notebook on Magnesium, From Eclamptic Seizures, Cardiac Arrhythmias to Chelated Capsules Used at Home - Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
+
+---
 
 ### [Vitamin D Levels Track Cognitive Scores in Heart Failure Study](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
 
@@ -270,6 +310,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRG
 
 ---
 
+### [Redefining myocardial infarction: what the new definition means for women - FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">myocardial</span>
+
+<span class="news-basis">Link: “myocardial” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
+
+---
+
 ### [Congestive Heart Failure Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimgFBVV95cUxNa20zajhUSDZJdGVwS3FOb1cxWUoteTRwR0pKTWh5OTFwR0xyU0hoMGxhdlhFd3ozT1U4d011UXRqelBXQXJrS0hZTjY2WUt5d3laWWZVc1pvczlnTWQ2Z1IxNXhPQUhCYkd6N1ZHMjJCcXozRThENWJ6NmNLMWFFRlJKNmFVUVM5a3hrc3VfcldrcGU2Yy1TZkx3?oc=5)
 
 2026-12-11 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
@@ -487,56 +537,6 @@ Source: [MassDevice](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXhwbm
 <span class="news-basis">Link: “myocardial” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDM0a2w4Q00tZkxlZFcyX2ZZU01lNWUtRlc0c05CR21QRkt6b3YwbmRqZkRpOWlsVU40MG9GMTVVUHBsdUdkTEZ1bURsZTVZa3dhSzdoUTZ3R3NzZFJmc3YwdjdpTU9jVWZFRU1zZmdKVEVfWXNwYnR5Z2VBb18xeGJSX1VPLTFOdFI4RzlZWUhvZmx3NU9yc1BqNGFOc0xQc2lrNXdqMlFZNTNV?oc=5)
-
----
-
-### [How Ryanozole Selectively Inhibits Cardiac RyR2 Channels - Scientific Frontline](https://news.google.com/rss/articles/CBMiW0FVX3lxTFByUVNlbFpJZll0LTRXTElVT1l3NFBmRFpDczRJTzcwYUNXU0FsQS1jMG1ibnJ1ZWNtY2tjZ3R3MUljT1ZrREhKY1djaUFUQ3h0NHZrS21FMmlWdlk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cardiac</span>
-
-<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Scientific Frontline](https://news.google.com/rss/articles/CBMiW0FVX3lxTFByUVNlbFpJZll0LTRXTElVT1l3NFBmRFpDczRJTzcwYUNXU0FsQS1jMG1ibnJ1ZWNtY2tjZ3R3MUljT1ZrREhKY1djaUFUQ3h0NHZrS21FMmlWdlk?oc=5)
-
----
-
-### [Arslon develops AI tool to detect coronary artery disease from ECG data](https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEl2T3g5ZUVNTE9HejZrU3FwUXpzaXY0bkRnUkw4OFZLTnYzWXZnMl9naTlaYkE4ZzFMNkFQR083Tzdzb0tWZzdoampTS0ZNdUhzWHh3RzhuSkZpTS1SUGhrbnctWlo1SDlQSDVnUnJXQ3EzdTltbjN4bHhDSFBYcEp30gGWAUFVX3lxTFBCX2JJalYwR0UzVzl1LU1PY2dmLU95cmJPWVg2MnZTTXFFSmZqQndfX2NrMWs1Sy11MzR1OW1tTjhJS2hiVDF0Y0YtYzNjcXBFV0xpdElCR2hZM2NlYm9DazVvZUhfV1c5bFdOVHBZSDY0Vm5yQkZoaUJfNXF3SkYtcEszVHd2bnJSYzd5VkJfaEpPLWdrUQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">coronary artery disease</span>
-
-<span class="news-basis">Link: “coronary artery disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEl2T3g5ZUVNTE9HejZrU3FwUXpzaXY0bkRnUkw4OFZLTnYzWXZnMl9naTlaYkE4ZzFMNkFQR083Tzdzb0tWZzdoampTS0ZNdUhzWHh3RzhuSkZpTS1SUGhrbnctWlo1SDlQSDVnUnJXQ3EzdTltbjN4bHhDSFBYcEp30gGWAUFVX3lxTFBCX2JJalYwR0UzVzl1LU1PY2dmLU95cmJPWVg2MnZTTXFFSmZqQndfX2NrMWs1Sy11MzR1OW1tTjhJS2hiVDF0Y0YtYzNjcXBFV0xpdElCR2hZM2NlYm9DazVvZUhfV1c5bFdOVHBZSDY0Vm5yQkZoaUJfNXF3SkYtcEszVHd2bnJSYzd5VkJfaEpPLWdrUQ?oc=5)
-
----
-
-### [Sleep apnea test signals flag heart failure without ECG in new study](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHloX2FjUGdnNER2LVNsWjVIU3Nqc3JqOVdNYTE0MF9VN0lXWE9ocGZLVmtHeDFDRkxUWjVPNVo3SmUxQy10VTN0RXBRSlNqQkRNMmZycXl4Z25USVp6cGRuVkhJRnQ2M3VKVkJVZk5qWldOY1FzWGpqclE5RmJ5TmxSb0thZ0xpcno5SnJXSXl4MmUxYjJPMA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHloX2FjUGdnNER2LVNsWjVIU3Nqc3JqOVdNYTE0MF9VN0lXWE9ocGZLVmtHeDFDRkxUWjVPNVo3SmUxQy10VTN0RXBRSlNqQkRNMmZycXl4Z25USVp6cGRuVkhJRnQ2M3VKVkJVZk5qWldOY1FzWGpqclE5RmJ5TmxSb0thZ0xpcno5SnJXSXl4MmUxYjJPMA?oc=5)
-
----
-
-### [Bleeding Gums and Heart Disease: New Research Strengthens a Connection, but Questions Remain - Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
-
-2026-12-06 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
-
----
-
-### [Three Inflammatory Blood Biomarkers Linked to Prevalent Cardiovascular Disease in LMM-AO](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc085ak5QZFJlSnphZ0pqYnlGZnh0VV9PYXdUUWUzVjk5djdOX011cmp2d3hrMm4xd2hzbHB3LXFBdDJhU1dyNmxSTUtJOWV2alI1MnZpR0FuUlFueV9OVjZ2Y2w2QXFkeDVUQzdYMDJENXE5c3ZleVpBWXdZU01lRHJLYXc2bjF0ZUhORWFEaGpKTEU3c2tsWmcxYWRWcVVjVUpkb0drcXY2UzJieV9fNjF2OA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc085ak5QZFJlSnphZ0pqYnlGZnh0VV9PYXdUUWUzVjk5djdOX011cmp2d3hrMm4xd2hzbHB3LXFBdDJhU1dyNmxSTUtJOWV2alI1MnZpR0FuUlFueV9OVjZ2Y2w2QXFkeDVUQzdYMDJENXE5c3ZleVpBWXdZU01lRHJLYXc2bjF0ZUhORWFEaGpKTEU3c2tsWmcxYWRWcVVjVUpkb0drcXY2UzJieV9fNjF2OA?oc=5)
 
 ---
 

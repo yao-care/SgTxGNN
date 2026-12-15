@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Rifampicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Rifampicin?">
-<strong>Rifampicin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Rifampicin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
 
 ### [Can Toxic Air Aggravate Lupus And Rheumatoid Arthritis? Doctors Explain How Pollution Affects People With Auto - Times Now](https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ3Y2akRjTDRSUmRPWXlDMFNZT2YxZ2NuTTZCRDFvLXY0X05Pdmt4bTdQZlV1NGtZcE9DRm1WUndEVXpZZ3pFel81WlFlQy1aQ1kxcGtUd1p0S0xUVncxb1R4RlNLLWRacEpkUmt5WTJmMkRIck90MjkydGw0djhoWkFBeXM1ekJOMTNTcHNmZi1OLWRHOFNKTXp3cUNkT3hUTFRUcWZkV2U2cXJEM1lhcFYyMnh2dU02dHdyeThvYWJrNlBOOUQ4X3VsTHBLdmxXQ3pHbVhFTGxLdWdoQXJVekRVTGlSMUhudHpYQ2g3eEhjdmw2TG9FdHFuYnQ5ZDBfcUF3c2VDTVVhUdIBjwJBVV95cUxOOHB2M3kyNFpQMWc3NlZJeWFxV0dxaHEtVnVFQnFfSTBCc3pIOWE4UTRPdmczN1UzbUI4VlNZZmUzekpWNkoxMTd5WDd6QUJpRkpEQVRoNjI0UFRwMDRCV2VvbWZMZVpMcnpBYnk5ck5lenNVME5FSGtPX01WSGIxVGdoRzF0T2dNWlpNaENjNjc5bmpPREVMZ05YRE9FRGhFaGVNNmd2T29QMVVjNWp1UUNmbmNJbnR1MVpzWXlmLVdxT0RnZk5pRmJvS3dRTlVuamN1QXdoWlBpNWF3Rk5jRWxKUDlYQ2lqRVlQWGNCaXJQQ3M0ZVZWMlhrVFVCSlpaQWRNZXdaQUpwT1Rhd19n?oc=5)
 
@@ -61,6 +61,26 @@ Source: [Times Now](https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ3Y2akR
 <span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L4)</span>
 
 Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+---
+
+### [Fun in Japan: 3D cat, iconic Godzilla landmarks a sight for sore eyes - Stripes Japan](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtdE9ZaWVTVjZBM0Z1WXQzdTZnTlptZ3gwT1VjUjl4VlFLZnRvaWdfZHJybm5JLTF6dzh2b05raDh1cGJnY3FRZjFVemhhUVUwQmJNSmZEWWRlX203bzdnTmVQZnRwT2hfcHM5R21qSQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sore eyes</span>
+
+<span class="news-basis">Link: “sore eyes” → predicted indication “conjunctivitis” (L4)</span>
+
+Source: [Stripes Japan](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtdE9ZaWVTVjZBM0Z1WXQzdTZnTlptZ3gwT1VjUjl4VlFLZnRvaWdfZHJybm5JLTF6dzh2b05raDh1cGJnY3FRZjFVemhhUVUwQmJNSmZEWWRlX203bzdnTmVQZnRwT2hfcHM5R21qSQ?oc=5)
+
+---
+
+### [Hudson Westbrook’s Secret 17th Track “Sore Eyes” Gets Its Moment in the Spotlight - That Eric Alper](https://news.google.com/rss/articles/CBMivAFBVV95cUxObEFmWnhvTkdmM0JmVFFCNFRmbTQ3c3RkVjFhREozUHRnYnBseERmdENNRjZfUUxQUFpfUGxEWkpSNU9zYmxoc3RrSlBaQ2dQWW5GWTNvQk1rRlR1X25ZX3dKalEzYmV1b2FQWHJFbWhXT2hqZkItUDI1STJlQTlVYmlMZXAtYkRTZXp1ZERmRkZhZlVLaGYwN1p6QUl2NmZNQ1NFajFGRE16eDM5ZkRjWnBCNnhUYWI4TFZxRA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">sore eyes</span>
+
+<span class="news-basis">Link: “sore eyes” → predicted indication “conjunctivitis” (L4)</span>
+
+Source: [That Eric Alper](https://news.google.com/rss/articles/CBMivAFBVV95cUxObEFmWnhvTkdmM0JmVFFCNFRmbTQ3c3RkVjFhREozUHRnYnBseERmdENNRjZfUUxQUFpfUGxEWkpSNU9zYmxoc3RrSlBaQ2dQWW5GWTNvQk1rRlR1X25ZX3dKalEzYmV1b2FQWHJFbWhXT2hqZkItUDI1STJlQTlVYmlMZXAtYkRTZXp1ZERmRkZhZlVLaGYwN1p6QUl2NmZNQ1NFajFGRE16eDM5ZkRjWnBCNnhUYWI4TFZxRA?oc=5)
 
 ---
 

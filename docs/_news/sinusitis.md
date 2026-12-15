@@ -3,9 +3,9 @@ layout: default
 title: "sinusitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sinusitis. 4 articles, 2 related drugs."
+description: "Health news about sinusitis. 6 articles, 2 related drugs."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # sinusitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about sinusitis?">
-<strong>sinusitis</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>sinusitis</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “sinusitis” and lists
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Sinusitis Treatment Market Growth, Demand and Forecast - SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
+
+2026-12-15
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
+
+---
+
+### [Fortis Mohali Performs Endoscopic Surgery for Allergic Fungal Sinusitis Extending Towards the Skull Base - :: India News Calling ::](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeElQV0ZGeEVVejJUZFp4UDUtbEJBRGo0UURxZUU5WTdSRnJMTGdRek53Nm1lUDRQSTJIa2tUSkx3RlJUeHdTWGRwSDZiaGNVdVoteWIwd25mRHF6U0FDaDd2U1U2ZDRMdERDQ0FObngxbG5ud055NFlzaTJtQjlxbXZFYUVyUXhrOVl3dW5aOGZWWmQ3RS1fc05BQ0JMUkp1VERlWEhuTlRXM25YdHpzTzRzWXFBMWh1TlhtTFQyUmpQT19rdlBuQnRNUk5CWFFQOVAxY05fRjhXN2pOYWxmYjQ0ZWc?oc=5)
+
+2026-12-14
+
+Source: [:: India News Calling ::](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeElQV0ZGeEVVejJUZFp4UDUtbEJBRGo0UURxZUU5WTdSRnJMTGdRek53Nm1lUDRQSTJIa2tUSkx3RlJUeHdTWGRwSDZiaGNVdVoteWIwd25mRHF6U0FDaDd2U1U2ZDRMdERDQ0FObngxbG5ud055NFlzaTJtQjlxbXZFYUVyUXhrOVl3dW5aOGZWWmQ3RS1fc05BQ0JMUkp1VERlWEhuTlRXM25YdHpzTzRzWXFBMWh1TlhtTFQyUmpQT19rdlBuQnRNUk5CWFFQOVAxY05fRjhXN2pOYWxmYjQ0ZWc?oc=5)
+
+---
 
 ### [NPY/Y1R Blockade Reduced Inflammation in a Mouse Sinusitis Model](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5)
 

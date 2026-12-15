@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulpiride. 9 predicted indications."
 permalink: /news/sulpiride/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # Sulpiride News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Sulpiride?">
-<strong>Sulpiride</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Sulpiride</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ This page combines the AI-predicted indications for Sulpiride with the latest he
 <p><a href="{{ '/drugs/sulpiride/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (8)
+
+### [Woman with schizophrenia threatens self-harm in Acton, Acton CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQU0ydFJyTW5TUjlaRmdtTlVDOFFQTmJRdVEwcHVza3hoN0NjaUhsUlJVR3lnanlGdmRXQkgzRFFncTVrejVEQlZENVc1ZHBXRTVzdTFtZXluZ1pjdFBxc1hlLWctX2FFQjJ2QjBsczBkYU9mSTVhV25jaWZhNXZ6SXEwYTcyZ0lfckRCODlFdDIwMGdLSXJ5TGRaYkh5VGM5QWk0UUR3cWtnSDV1N2hOOVRYSWlKVllNR0hJMw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQU0ydFJyTW5TUjlaRmdtTlVDOFFQTmJRdVEwcHVza3hoN0NjaUhsUlJVR3lnanlGdmRXQkgzRFFncTVrejVEQlZENVc1ZHBXRTVzdTFtZXluZ1pjdFBxc1hlLWctX2FFQjJ2QjBsczBkYU9mSTVhV25jaWZhNXZ6SXEwYTcyZ0lfckRCODlFdDIwMGdLSXJ5TGRaYkh5VGM5QWk0UUR3cWtnSDV1N2hOOVRYSWlKVllNR0hJMw?oc=5)
+
+---
+
+### [People with schizophrenia die of heart disease at twice the expected rate, yet often go undiagnosed - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQODEybHJCVVYtWDBiQVNQSDV1ZTB4akRPdEswUm1ka3h5Ql9aTEZBZFdWZTE4aGlrclNmckhZN2ZyYkNDQ0V0V3J4N0NVYlBoOG54MnZZbk56RGlHRXFrVjV3dzNPR2tPMnNFR0ppRkVEd3Jaa3ZaV3BHcmFsUG4yMU1DR2hjdDdQaG53RzYyXy1KSGdrTjNrLUNhYmhCRTNRY0tPMnlTTGd2LXkxX3RtVnhrUzFIRXFWS1B5UjBBTTJmRldoWXYyNWU5a2lYajcwTEdEd2tqUFRyTHJmUzY0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQODEybHJCVVYtWDBiQVNQSDV1ZTB4akRPdEswUm1ka3h5Ql9aTEZBZFdWZTE4aGlrclNmckhZN2ZyYkNDQ0V0V3J4N0NVYlBoOG54MnZZbk56RGlHRXFrVjV3dzNPR2tPMnNFR0ppRkVEd3Jaa3ZaV3BHcmFsUG4yMU1DR2hjdDdQaG53RzYyXy1KSGdrTjNrLUNhYmhCRTNRY0tPMnlTTGd2LXkxX3RtVnhrUzFIRXFWS1B5UjBBTTJmRldoWXYyNWU5a2lYajcwTEdEd2tqUFRyTHJmUzY0?oc=5)
+
+---
+
+### [Woongjin Foundation to Distribute Free Medical Comic Book on Childhood-Onset Schizophrenia](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HRzZ3bVJoRG90U2VLTlRBci1YUnI1MGRCN3o2bGRXYzNMRlVaVFlxbTI2VjZpNjVHRVg5dFRocEhOQU1OdkI3MG13eUEzQ1o2WmNmMnBHQWhvTWkw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [국민일보](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HRzZ3bVJoRG90U2VLTlRBci1YUnI1MGRCN3o2bGRXYzNMRlVaVFlxbTI2VjZpNjVHRVg5dFRocEhOQU1OdkI3MG13eUEzQ1o2WmNmMnBHQWhvTWkw?oc=5)
+
+---
+
+### [French Trial Will Test Genetic and Blood Monitoring in Schizophrenia Care](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWnBEWEdJbDVhN3pNR0R1ZlkyUGI0MTlJUmNaeEx3elM5WDQ0blZSeDFpTEdKSHl3bjdZakhQX2p1MVNuZVFzdFAxX1pSdGphS0Z4eVE0RFl6OF9kd2pWQ3YzSjExWjNiaFM5SWl4SEtEOWsyZ1l0YVNkVnVRYk9mSm9MbnRkdXJKTW5hWmZ3UFNtS2pMaGtCZVBPNEd6LTQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWnBEWEdJbDVhN3pNR0R1ZlkyUGI0MTlJUmNaeEx3elM5WDQ0blZSeDFpTEdKSHl3bjdZakhQX2p1MVNuZVFzdFAxX1pSdGphS0Z4eVE0RFl6OF9kd2pWQ3YzSjExWjNiaFM5SWl4SEtEOWsyZ1l0YVNkVnVRYk9mSm9MbnRkdXJKTW5hWmZ3UFNtS2pMaGtCZVBPNEd6LTQ?oc=5)
+
+---
+
+### [Deprescribing Is Prescribing in Reverse: Untangling Adjuncts in Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbG9YejhIeGhMek9qcVRkWkdveU03UEZxYXlTX3A1czRmNW5aNXZDNDJoUW13aVJwRjV5ZFhkc0dxM19YSzBNZ1N1ajV4WHZrVG5BX0NadTVCOFdyaHhWR2hCZEdwalhLSm1aUnk2ZzRPelF2TW05eklQWGxMS1ZmUDVfVGVTWE53Y01aeVE0WjFPR0NDNXRHRHZKOEItQ1BnUENTaEp4X2VXY0lXZ25jbGYxbnA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbG9YejhIeGhMek9qcVRkWkdveU03UEZxYXlTX3A1czRmNW5aNXZDNDJoUW13aVJwRjV5ZFhkc0dxM19YSzBNZ1N1ajV4WHZrVG5BX0NadTVCOFdyaHhWR2hCZEdwalhLSm1aUnk2ZzRPelF2TW05eklQWGxMS1ZmUDVfVGVTWE53Y01aeVE0WjFPR0NDNXRHRHZKOEItQ1BnUENTaEp4X2VXY0lXZ25jbGYxbnA?oc=5)
+
+---
+
+### [Blood inflammation markers differed between acute and remission schizophrenia groups](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQktSUS0yVzJVQ2haR3hfc0pTV1AzU0FubnF5WTZ2cm8yeVRwY0pzQ3BXWjFXNUl6bFp6NGh6amtiWm5OUVp3YnpYLUM1TWRHS1dNelBMamdJTzhYU0FxcUgxMWFROW1GbnRkcFRaRDJlRlVpRVhqRzlYd2c1a2xDaGhhX2xTLUU5RDRrNnVZVU13X244U1l3NERicUdTNi1RREY0aUhiZ25sYlFLb0E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQktSUS0yVzJVQ2haR3hfc0pTV1AzU0FubnF5WTZ2cm8yeVRwY0pzQ3BXWjFXNUl6bFp6NGh6amtiWm5OUVp3YnpYLUM1TWRHS1dNelBMamdJTzhYU0FxcUgxMWFROW1GbnRkcFRaRDJlRlVpRVhqRzlYd2c1a2xDaGhhX2xTLUU5RDRrNnVZVU13X244U1l3NERicUdTNi1RREY0aUhiZ25sYlFLb0E?oc=5)
+
+---
 
 ### [Gene-Level Study Links Schizophrenia Methylation Signals to OCD and Anxiety, Prioritising Three Genes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWdqZlpzVnI3dkFBQm9BTkZ1Ty1WWWNibE55S0Q4cmJSb1dWVDlZTUJMLUlaYkJaSGRob0lGZ2lvWU5XZkdvQ2tNRmhsdE42TmdidTRZRFNmZWp3VFdFZ0xDa0FjeVRiVHpMbzE1T0h1dFMyZVNodXFTazJudm9NUzVVTy03SHRZYk40?oc=5)
 

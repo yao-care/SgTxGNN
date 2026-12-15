@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cisatracurium. 10 predicted indications."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Cisatracurium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Cisatracurium?">
-<strong>Cisatracurium</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Cisatracurium</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Cisatracurium with the lates
 <li>irritable bowel syndrome</li>
 <li>migraine with brainstem aura</li>
 <li>mild pre-eclampsia</li>
-<li>severe pre-eclampsia</li>
-<li>neurocirculatory asthenia</li>
+<li class="indication-matched">severe pre-eclampsia<span class="indication-tag">📰 severe preeclampsia</span></li>
+<li class="indication-matched">neurocirculatory asthenia<span class="indication-tag">📰 soldier's heart</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Higher Dietary Inflammatory Scores Linked to Severe Preeclampsia Risk](https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0k5cUlQT01jS1lNY2kzaEFjTzF4Z00zSlhBclY1TDg5WllmR29nRzllSVVSMW9FdXFtRVFQa2RoYVZXRUptZldYODJIc2J1OUx6RnpFQzB0dEZLUFpRU2pXVnVTeWJiZExBOS0xQjZZRHVPbmk4TTg3R0JZQkpyTlU4clBoR1RhNHpnY2NScW56bml4akR6R1NR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">preeclampsia</span> <span class="news-indication-tag">severe preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5); “severe preeclampsia” → predicted indication “severe pre-eclampsia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0k5cUlQT01jS1lNY2kzaEFjTzF4Z00zSlhBclY1TDg5WllmR29nRzllSVVSMW9FdXFtRVFQa2RoYVZXRUptZldYODJIc2J1OUx6RnpFQzB0dEZLUFpRU2pXVnVTeWJiZExBOS0xQjZZRHVPbmk4TTg3R0JZQkpyTlU4clBoR1RhNHpnY2NScW56bml4akR6R1NR?oc=5)
+
+---
 
 ### [2026 Heart Guidelines: Preeclampsia, PCOS and Women's Heart Risk - EEW Magazine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOUNmUk50dU9CeXNyb19XZEFJZk1WckVodloxMVdJUGtnWWtuTkVPaVlqZE1CS2VZMEc4Q1hEbnJQQWozNjVHZS14azhkaTlzRnZhbm9CTWY5RkRpR3VxdnV4bEFnd2taVDhPWGRyTWpVRnlXODI0THI2SmlFSGJjT20yMlBJUUtUNlBvdlpTZllCNHBGUk9CM193UVhNMGtoNXhjNlNuWkx5dGhTenlybzIyWjJjak1HaUt0Ng?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Cisatracurium with the lates
 <span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
 
 Source: [EEW Magazine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOUNmUk50dU9CeXNyb19XZEFJZk1WckVodloxMVdJUGtnWWtuTkVPaVlqZE1CS2VZMEc4Q1hEbnJQQWozNjVHZS14azhkaTlzRnZhbm9CTWY5RkRpR3VxdnV4bEFnd2taVDhPWGRyTWpVRnlXODI0THI2SmlFSGJjT20yMlBJUUtUNlBvdlpTZllCNHBGUk9CM193UVhNMGtoNXhjNlNuWkx5dGhTenlybzIyWjJjak1HaUt0Ng?oc=5)
+
+---
+
+### [The soldier's heart resonates with the language of dance.](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">soldier's heart</span>
+
+<span class="news-basis">Link: “soldier's heart” → predicted indication “neurocirculatory asthenia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5)
 
 ---
 

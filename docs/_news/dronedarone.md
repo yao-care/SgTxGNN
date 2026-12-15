@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Dronedarone News
@@ -240,6 +240,16 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUx
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVBwU3FKbkFIZkhSX19XcGlCeWtpVzVQanZ2SjNFc3J2LS1EdU8tbXVsX29OYmZiZXhjUjJYT2ozMEtFYmZITGZXd2dlMHViZ2owTk0wa0lqQ1JCcU1ZZzF2RTg0MEpLZVBmWU1fMjlCMGwwSzkwSHFWMGh3UHA1cGp1OEExa3pEd1R5TWlpU3FXRU1KN2NYT0ItLWZOTlJocUpN?oc=5)
+
+---
+
+### [Winter's silent stroke surge - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [pharmaphorum](https://news.google.com/rss/articles/CBMijAFBVV95cUxQemRM
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4); “ischaemic stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [NeuroNews International](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMHNlM2NNVWl4R2tORVpDMnRYY18tZ0JVVWlyTk1CMktad09xUVBTaEVqZWdSUDk4RUZvUzhoVDZaSUZoNTduTmJBbnBia2FVc0JKSEZmbVZneXJTVTRsR0QtQU9sTDAxZmRfak5OcnMzZnpLS2FsQUU3ZUN0ZGd4QmwzMXNaUmtqNlFTWGNOQVkyRGVQdnN4ZkI0aGlQVTNjelRtdjhaclRsTFhnYWdCaTdrVDdEbDF6TzRRbmFURVVMWWJTbGJCMw?oc=5)
-
----
-
-### [Pregnancy Hypertension Raises Risk of Heart Disease and Stroke - Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
 
 ---
 

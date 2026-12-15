@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,57 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (10)
+
+### [Woman With Stage 4 Cancer Stops Caring for Her Sick Brother-in-Law, and Her Sister Is Furious - The Daily Dot](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVJMb202NHlfTzdDMGlFMGRFRldUMl9DbUpScWJULWN4RVYwVlY2NHItc1BjT1YtSUY5UkJDa09feHZjdjFPUnVUeXdfUW9ybVNSQmFiWkZ0cDhCT2p6djJVWEZXbkQ0cmJlcDR1eVpkTm1ZSHpBVXYzMlVXT1VJTy0wOFRpem13REtaWUF2bGxSMkVaVXRNOENxSUdNZ0djczVtNkZnQVM0VVR3OFZiZUJaVQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [The Daily Dot](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVJMb202NHlfTzdDMGlFMGRFRldUMl9DbUpScWJULWN4RVYwVlY2NHItc1BjT1YtSUY5UkJDa09feHZjdjFPUnVUeXdfUW9ybVNSQmFiWkZ0cDhCT2p6djJVWEZXbkQ0cmJlcDR1eVpkTm1ZSHpBVXYzMlVXT1VJTy0wOFRpem13REtaWUF2bGxSMkVaVXRNOENxSUdNZ0djczVtNkZnQVM0VVR3OFZiZUJaVQ?oc=5)
+
+---
+
+### [A Soccer Ball to the Stomach Led to a 6-Year-Old’s Stage 4 Cancer Diagnosis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWwtak50ODJ4QlVWZlY4YmowRzRGVW1naENqRTYwcmkxZG55MnAzMmUzUk01cVNaRnpSRldxXzRLZWFobktGV3FRdGZXM2UxMm5qYXctS2NPTjBSOTRGQ3o4anQwZ0FWMGFRZjNCaTJJQW5TeUFoTXZ2TmloR2llVzlNYnE0V0ZQU1RVOWV3SUluY3h0OEJMSEl5RU5aWlM0M3FERDlObHFkSHAzTl9la0otU05lRmJqdUdqXzktR0ZTZWdtT3k0UlRBZFJ4ZlJVTXo2NURsQQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWwtak50ODJ4QlVWZlY4YmowRzRGVW1naENqRTYwcmkxZG55MnAzMmUzUk01cVNaRnpSRldxXzRLZWFobktGV3FRdGZXM2UxMm5qYXctS2NPTjBSOTRGQ3o4anQwZ0FWMGFRZjNCaTJJQW5TeUFoTXZ2TmloR2llVzlNYnE0V0ZQU1RVOWV3SUluY3h0OEJMSEl5RU5aWlM0M3FERDlObHFkSHAzTl9la0otU05lRmJqdUdqXzktR0ZTZWdtT3k0UlRBZFJ4ZlJVTXo2NURsQQ?oc=5)
+
+---
+
+### [A Soccer Ball to the Stomach Led to a 6-Year-Old’s Stage 4 Cancer Diagnosis - Wide Open Country](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWFlVDdxdFZIRWtxVWdxaTRfcTM0aEJrSjAydTJmNks3WTEtaEozSW40Vmt2MHl0WGlfWDY5aUUybzZtZDYxUzl1eHNGN21ZeXV0ZjBJMm5EQmZrNEwwaTFKRlNDakdXVDdTVVEyMDVrX2VadmsxZ2VWa3FkUWNqSl9KV2FwbVRfRkh0ZWwycUczR0x2ckxvU25SUV9fOEhRMUNiRW5Ya1JFSUU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [Wide Open Country](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWFlVDdxdFZIRWtxVWdxaTRfcTM0aEJrSjAydTJmNks3WTEtaEozSW40Vmt2MHl0WGlfWDY5aUUybzZtZDYxUzl1eHNGN21ZeXV0ZjBJMm5EQmZrNEwwaTFKRlNDakdXVDdTVVEyMDVrX2VadmsxZ2VWa3FkUWNqSl9KV2FwbVRfRkh0ZWwycUczR0x2ckxvU25SUV9fOEhRMUNiRW5Ya1JFSUU?oc=5)
+
+---
+
+### [Woman felt completely healthy until routine check-up uncovered stage 4 cancer - Discover SWNS](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1NKWHY2TV8zY2xYVG96bW53ajVEczVNWWhlVzdqSjY0MlRtMkhDMHVtbkFyWTROREl3T09vVHRMMGJJLWFPU3VFZ1loSi1USUs5YUpmb1A3elhxNnpWY2VaZkpvd0Z2UzkxamdKMjZ5UHZfa3Y0bDVpMW9XT1VaT2Fxck5ST1RiZ0lxeUQwUnNsZWMtWDh1MnZxSzdqTlBlVDNRSm5wV1lIYmcyOTJUQ213?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [Discover SWNS](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1NKWHY2TV8zY2xYVG96bW53ajVEczVNWWhlVzdqSjY0MlRtMkhDMHVtbkFyWTROREl3T09vVHRMMGJJLWFPU3VFZ1loSi1USUs5YUpmb1A3elhxNnpWY2VaZkpvd0Z2UzkxamdKMjZ5UHZfa3Y0bDVpMW9XT1VaT2Fxck5ST1RiZ0lxeUQwUnNsZWMtWDh1MnZxSzdqTlBlVDNRSm5wV1lIYmcyOTJUQ213?oc=5)
+
+---
+
+### [Josh Allen's heartwarming gesture for 4-year-old battling stage 4 cancer creates an unforgettable Bills m - The Times of India](https://news.google.com/rss/articles/CBMilgJBVV95cUxQVldDSzNWWi05RWkzWW5JZldtaXo2X0VFRWZ0RWdsZHFFMHpzek0wc2pLekhyTmNCSXJOblNyREptUnVlaUtNeU5yRTB4UUs0S2oxY3RjQXlkeGZ5dEZiVDE1djF3eWM1ZjJOTl8xdS1kVGlyUldPRTdSRkwwYnNkdXhvWjZWUkFBOTN6QlNLS09kOS1icW1YdXhFRWhhZWhHV19Ud3R0UjRoMjRYMk96SVRZQ1NpcnhHRUdhRloxdm83VnRyOVZTVEtkZWRkMjV4QlMwWGxhU21XZGh3VjgxYW9hb0F6Mkx1ZTdXSFFvTl9RQVJyaEdENU1pS19zQjJscnhjMnNrUmxtcGZHczRnN29hN01Hd9IBmwJBVV95cUxPRGZZbXFfX1R2VW1yYjZLTmE0UWd0dnRZUDZEdGsyelBLZDNYODUtM3pmWXg2S2tnSnNocS1ydUdwWnhGejRKWHVTNnJiMEl5Y3h6SjBYSUI5a2RIcVhjRWtHdjN3dmNIYmVxMm05OEtNbFFSVFVLdUdrOFhtdXJzRGtBZFNkVGpWcHhQYVR1SFg2UXVyMnBlWnZYeGluazhGTloxTFJTaF9sUkUtYmM2QzJLVGRFbWxWbUpvekhwd3RmNGJYYXhtVnBaZUdMclNaR0FUOG1kZEE3c1VDeEFWb2NKMGloYS1oM2Zael9JdTEtNE9xUDRaYUdZeFNLRW9EQ2lvVC1HMHdLb2lFYlRYbS1USnBFTEdRMXN3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMilgJBVV95cUxQVldDSzNWWi05RWkzWW5JZldtaXo2X0VFRWZ0RWdsZHFFMHpzek0wc2pLekhyTmNCSXJOblNyREptUnVlaUtNeU5yRTB4UUs0S2oxY3RjQXlkeGZ5dEZiVDE1djF3eWM1ZjJOTl8xdS1kVGlyUldPRTdSRkwwYnNkdXhvWjZWUkFBOTN6QlNLS09kOS1icW1YdXhFRWhhZWhHV19Ud3R0UjRoMjRYMk96SVRZQ1NpcnhHRUdhRloxdm83VnRyOVZTVEtkZWRkMjV4QlMwWGxhU21XZGh3VjgxYW9hb0F6Mkx1ZTdXSFFvTl9RQVJyaEdENU1pS19zQjJscnhjMnNrUmxtcGZHczRnN29hN01Hd9IBmwJBVV95cUxPRGZZbXFfX1R2VW1yYjZLTmE0UWd0dnRZUDZEdGsyelBLZDNYODUtM3pmWXg2S2tnSnNocS1ydUdwWnhGejRKWHVTNnJiMEl5Y3h6SjBYSUI5a2RIcVhjRWtHdjN3dmNIYmVxMm05OEtNbFFSVFVLdUdrOFhtdXJzRGtBZFNkVGpWcHhQYVR1SFg2UXVyMnBlWnZYeGluazhGTloxTFJTaF9sUkUtYmM2QzJLVGRFbWxWbUpvekhwd3RmNGJYYXhtVnBaZUdMclNaR0FUOG1kZEE3c1VDeEFWb2NKMGloYS1oM2Zael9JdTEtNE9xUDRaYUdZeFNLRW9EQ2lvVC1HMHdLb2lFYlRYbS1USnBFTEdRMXN3?oc=5)
+
+---
 
 ### [Small Study Finds Short-Term Responses After All-Site Ewing Sarcoma Radiation](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
 

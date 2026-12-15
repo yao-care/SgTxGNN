@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Granisetron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (17)
 
 ### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
 
@@ -54,6 +54,16 @@ Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaH
 
 ---
 
+### [Fun in Japan: 3D cat, iconic Godzilla landmarks a sight for sore eyes - Stripes Japan](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtdE9ZaWVTVjZBM0Z1WXQzdTZnTlptZ3gwT1VjUjl4VlFLZnRvaWdfZHJybm5JLTF6dzh2b05raDh1cGJnY3FRZjFVemhhUVUwQmJNSmZEWWRlX203bzdnTmVQZnRwT2hfcHM5R21qSQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sore eyes</span>
+
+<span class="news-basis">Link: “sore eyes” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [Stripes Japan](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtdE9ZaWVTVjZBM0Z1WXQzdTZnTlptZ3gwT1VjUjl4VlFLZnRvaWdfZHJybm5JLTF6dzh2b05raDh1cGJnY3FRZjFVemhhUVUwQmJNSmZEWWRlX203bzdnTmVQZnRwT2hfcHM5R21qSQ?oc=5)
+
+---
+
 ### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">bipolar mania</span> <span class="news-indication-tag">bipolar</span>
@@ -61,6 +71,16 @@ Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaH
 <span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+---
+
+### [Hudson Westbrook’s Secret 17th Track “Sore Eyes” Gets Its Moment in the Spotlight - That Eric Alper](https://news.google.com/rss/articles/CBMivAFBVV95cUxObEFmWnhvTkdmM0JmVFFCNFRmbTQ3c3RkVjFhREozUHRnYnBseERmdENNRjZfUUxQUFpfUGxEWkpSNU9zYmxoc3RrSlBaQ2dQWW5GWTNvQk1rRlR1X25ZX3dKalEzYmV1b2FQWHJFbWhXT2hqZkItUDI1STJlQTlVYmlMZXAtYkRTZXp1ZERmRkZhZlVLaGYwN1p6QUl2NmZNQ1NFajFGRE16eDM5ZkRjWnBCNnhUYWI4TFZxRA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">sore eyes</span>
+
+<span class="news-basis">Link: “sore eyes” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [That Eric Alper](https://news.google.com/rss/articles/CBMivAFBVV95cUxObEFmWnhvTkdmM0JmVFFCNFRmbTQ3c3RkVjFhREozUHRnYnBseERmdENNRjZfUUxQUFpfUGxEWkpSNU9zYmxoc3RrSlBaQ2dQWW5GWTNvQk1rRlR1X25ZX3dKalEzYmV1b2FQWHJFbWhXT2hqZkItUDI1STJlQTlVYmlMZXAtYkRTZXp1ZERmRkZhZlVLaGYwN1p6QUl2NmZNQ1NFajFGRE16eDM5ZkRjWnBCNnhUYWI4TFZxRA?oc=5)
 
 ---
 

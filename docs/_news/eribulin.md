@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Eribulin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Eribulin?">
-<strong>Eribulin</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+<strong>Eribulin</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <p><a href="{{ '/drugs/eribulin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Pleural Mesothelioma Drug Advances to Phase III Trial - Mesothelioma Center](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0doM25oRFZNdko0QVVEUnI5cTNxdWpzbDlwWEdBbm5Sc0tDVFdqVzZTV3Y1UGl6ZlM2bk1GSWR5ZnZLODV1SmdhUVJXakZueHU4a1hjRXllQVVpVGZCbV9NSzRxd1hEd1A0Z3d4RjZJMFdTWUo0Wl9BQlgzdGlFZTU3MTFETDBsMURMU09MNlpIcS1sbWhhSWdLbw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pleural mesothelioma</span>
+
+<span class="news-basis">Link: “pleural mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma Center](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0doM25oRFZNdko0QVVEUnI5cTNxdWpzbDlwWEdBbm5Sc0tDVFdqVzZTV3Y1UGl6ZlM2bk1GSWR5ZnZLODV1SmdhUVJXakZueHU4a1hjRXllQVVpVGZCbV9NSzRxd1hEd1A0Z3d4RjZJMFdTWUo0Wl9BQlgzdGlFZTU3MTFETDBsMURMU09MNlpIcS1sbWhhSWdLbw?oc=5)
+
+---
 
 ### [$140 Million in Series E Financing to Advance Mesothelioma Treatment Development - Vivace Therapeutics](https://news.google.com/rss/articles/CBMiekFVX3lxTFBNYWtFR0JubnZNc3JGY20wZlVsT1l3ZS13VmJmMXp2RUFzT3ZTTHl4aUpldmNkTG45eTdOYWl3Z2lEdWNGd1ZybDBCWnZsVW93VkZjNjNjWXRCeG5RaUtoMXJlZUV4M3hpWVhfcWpTWXZNT3FieDQ4enBn?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
 
 ### [Tulane University researchers assist in development of vaccine that may help dogs combat Chagas disease](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaUxnYnFhMHdCbjNfYTVfaUJWeHZKdVBaNFBFV0pPdjdQNUx6UTBRemwwRlMwSDl3MjhqUVY1aU9VQy1fUjFjYlFpRHJjeTMybUpmMVc2blU2Mk1Cd0RjNQ?oc=5)
 
@@ -61,6 +61,26 @@ Source: [louisianaradionetwork.com](https://news.google.com/rss/articles/CBMiYEF
 <span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L4)</span>
 
 Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+---
+
+### [Fun in Japan: 3D cat, iconic Godzilla landmarks a sight for sore eyes - Stripes Japan](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtdE9ZaWVTVjZBM0Z1WXQzdTZnTlptZ3gwT1VjUjl4VlFLZnRvaWdfZHJybm5JLTF6dzh2b05raDh1cGJnY3FRZjFVemhhUVUwQmJNSmZEWWRlX203bzdnTmVQZnRwT2hfcHM5R21qSQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sore eyes</span>
+
+<span class="news-basis">Link: “sore eyes” → predicted indication “conjunctivitis” (L4)</span>
+
+Source: [Stripes Japan](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtdE9ZaWVTVjZBM0Z1WXQzdTZnTlptZ3gwT1VjUjl4VlFLZnRvaWdfZHJybm5JLTF6dzh2b05raDh1cGJnY3FRZjFVemhhUVUwQmJNSmZEWWRlX203bzdnTmVQZnRwT2hfcHM5R21qSQ?oc=5)
+
+---
+
+### [Hudson Westbrook’s Secret 17th Track “Sore Eyes” Gets Its Moment in the Spotlight - That Eric Alper](https://news.google.com/rss/articles/CBMivAFBVV95cUxObEFmWnhvTkdmM0JmVFFCNFRmbTQ3c3RkVjFhREozUHRnYnBseERmdENNRjZfUUxQUFpfUGxEWkpSNU9zYmxoc3RrSlBaQ2dQWW5GWTNvQk1rRlR1X25ZX3dKalEzYmV1b2FQWHJFbWhXT2hqZkItUDI1STJlQTlVYmlMZXAtYkRTZXp1ZERmRkZhZlVLaGYwN1p6QUl2NmZNQ1NFajFGRE16eDM5ZkRjWnBCNnhUYWI4TFZxRA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">sore eyes</span>
+
+<span class="news-basis">Link: “sore eyes” → predicted indication “conjunctivitis” (L4)</span>
+
+Source: [That Eric Alper](https://news.google.com/rss/articles/CBMivAFBVV95cUxObEFmWnhvTkdmM0JmVFFCNFRmbTQ3c3RkVjFhREozUHRnYnBseERmdENNRjZfUUxQUFpfUGxEWkpSNU9zYmxoc3RrSlBaQ2dQWW5GWTNvQk1rRlR1X25ZX3dKalEzYmV1b2FQWHJFbWhXT2hqZkItUDI1STJlQTlVYmlMZXAtYkRTZXp1ZERmRkZhZlVLaGYwN1p6QUl2NmZNQ1NFajFGRE16eDM5ZkRjWnBCNnhUYWI4TFZxRA?oc=5)
 
 ---
 

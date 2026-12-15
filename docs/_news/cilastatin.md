@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Sinusitis Treatment Market Growth, Demand and Forecast - SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
+
+---
+
+### [Fortis Mohali Performs Endoscopic Surgery for Allergic Fungal Sinusitis Extending Towards the Skull Base - :: India News Calling ::](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeElQV0ZGeEVVejJUZFp4UDUtbEJBRGo0UURxZUU5WTdSRnJMTGdRek53Nm1lUDRQSTJIa2tUSkx3RlJUeHdTWGRwSDZiaGNVdVoteWIwd25mRHF6U0FDaDd2U1U2ZDRMdERDQ0FObngxbG5ud055NFlzaTJtQjlxbXZFYUVyUXhrOVl3dW5aOGZWWmQ3RS1fc05BQ0JMUkp1VERlWEhuTlRXM25YdHpzTzRzWXFBMWh1TlhtTFQyUmpQT19rdlBuQnRNUk5CWFFQOVAxY05fRjhXN2pOYWxmYjQ0ZWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [:: India News Calling ::](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeElQV0ZGeEVVejJUZFp4UDUtbEJBRGo0UURxZUU5WTdSRnJMTGdRek53Nm1lUDRQSTJIa2tUSkx3RlJUeHdTWGRwSDZiaGNVdVoteWIwd25mRHF6U0FDaDd2U1U2ZDRMdERDQ0FObngxbG5ud055NFlzaTJtQjlxbXZFYUVyUXhrOVl3dW5aOGZWWmQ3RS1fc05BQ0JMUkp1VERlWEhuTlRXM25YdHpzTzRzWXFBMWh1TlhtTFQyUmpQT19rdlBuQnRNUk5CWFFQOVAxY05fRjhXN2pOYWxmYjQ0ZWc?oc=5)
+
+---
 
 ### [NPY/Y1R Blockade Reduced Inflammation in a Mouse Sinusitis Model](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5)
 
