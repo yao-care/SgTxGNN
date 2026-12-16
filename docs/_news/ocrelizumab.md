@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>41 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>42 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [South Korean Study Finds Different Neurological Risks Across Checkpoint Inhibitors](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWRZMlBkYWt3S1FQcEdOYUlOY0o1bjR6dEZNSGJ5ZDIxUTE4YjZWWTZwaGJmWnpQOTdOWjg2aTViNnoxWjM1Um9YT0ZwT1VURFhlaDVWX1piSnlBSFp2dERoTkVJQUpvZVdPOXNwVDJ5Wl9odk5GRUpTNjkyekU0RzJZVGF6QnVLdVJheExjV3JNb0hKeFdGbENja3J6UWZkdDRDd0kwLWlJTVU?oc=5)
+
+2026-12-13 <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWRZMlBkYWt3S1FQcEdOYUlOY0o1bjR6dEZNSGJ5ZDIxUTE4YjZWWTZwaGJmWnpQOTdOWjg2aTViNnoxWjM1Um9YT0ZwT1VURFhlaDVWX1piSnlBSFp2dERoTkVJQUpvZVdPOXNwVDJ5Wl9odk5GRUpTNjkyekU0RzJZVGF6QnVLdVJheExjV3JNb0hKeFdGbENja3J6UWZkdDRDd0kwLWlJTVU?oc=5)
+
+---
 
 ### [Women with autoimmune diseases face higher misdiagnosis rates - Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnVuLTRBdmVhSmhyNDhuT0F1TlZRYm9RT2xNTTllRWlJX0U1dEZEQVdYRWx3eUYtTFBvakdma00wRzlhR1hGSHNJM1UzZVRqa3VHbEZqeFF2eFllWFJTNENmWUt2N3J6a2o3VDVEeUEtNzZvR3h2X0FWMU4tZVIwX3JfbEJVRGpyazRkaXcyZGZ2cXVFdjczLVBnMG83MXl0U3lVS1Y0TQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 <li>bronchitis</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
-<li>neuralgia</li>
+<li class="indication-matched">neuralgia<span class="indication-tag">📰 nerve pain</span></li>
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">atopic eczema<span class="indication-tag">📰 atopic dermatitis</span></li>
 <li>allergic asthma</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [When Nerve Pain Won't Go Away: A Look at Advanced Treatments - Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
+
+---
 
 ### [Atopic Dermatitis Patients Urged to Track Symptoms Between Visits](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sZE91X1BuaExNeDZVeDE0blhzN0VOYjNZLVJEN01zUnBGSTJOYnY3bXA0MDlZcFpUWlhBcFY5OVJTOWF6NDNCbnFNdw?oc=5)
 

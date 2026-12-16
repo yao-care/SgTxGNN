@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chloroquine. 4 predicted indications."
 permalink: /news/chloroquine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Chloroquine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Chloroquine?">
-<strong>Chloroquine</strong> currently has <strong>29 news articles</strong>, with 4 predicted indications.
+<strong>Chloroquine</strong> currently has <strong>35 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,67 @@ This page combines the AI-predicted indications for Chloroquine with the latest 
 <p><a href="{{ '/drugs/chloroquine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (35)
+
+### [Akkermansia eased cartilage damage in a mouse osteoarthritis study](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2xIRWUwbm9KN0tBeWpqOER1NHlOVDY3NjhSNnJwVE41VzhXMnRRRUZUazFHMjNXa0NUeDA5TGVGTjliZFNrRFRqbDVCcW9SN1QzZnU4cnEzeUo1V0dDeHlZM25XRmo4NXFrM214aEZxZE02TjlyOUdTMXl6WG44SkdJcllqZWdrMWV3RExtYXc2UDBFZ0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2xIRWUwbm9KN0tBeWpqOER1NHlOVDY3NjhSNnJwVE41VzhXMnRRRUZUazFHMjNXa0NUeDA5TGVGTjliZFNrRFRqbDVCcW9SN1QzZnU4cnEzeUo1V0dDeHlZM25XRmo4NXFrM214aEZxZE02TjlyOUdTMXl6WG44SkdJcllqZWdrMWV3RExtYXc2UDBFZ0E?oc=5)
+
+---
+
+### [From empiric cell therapy to precision mesenchymal stromal cell and extracellular vesicle therapy for osteoarthritis - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVkg4S1JPcUNoUWdKdDBROEdyeHE1TEEyWk9ZQ1dCSDZ3SDRIWmllZDRad292T1BFSm80aXpVZGtxdndrS1ltNzVtVVZaeTNtdzJLTE9ENFAxS3A2SDRVTnNpMzZHNllYQU13?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVkg4S1JPcUNoUWdKdDBROEdyeHE1TEEyWk9ZQ1dCSDZ3SDRIWmllZDRad292T1BFSm80aXpVZGtxdndrS1ltNzVtVVZaeTNtdzJLTE9ENFAxS3A2SDRVTnNpMzZHNllYQU13?oc=5)
+
+---
+
+### [How massage helps reduce knee pain due to osteoarthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVW1uZDJQQUp1UlZfR0doRGJQQ3NDVEM4RmxvbHJYYm9WM2hXblNwZ2xIbEQ4OTVRSG1jOWFWc2Z5N3NwRThkaWJLTkNLSmxXS19XV1FaSFlHWkdrcDZPMlpCbDI1OTczbmctbVowZVpwbU81Y0lWZEEtZzBZTG8zYzdNRnNWbjZWdWpyZy14VEdsVi1qV0Nad2hsTjU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVW1uZDJQQUp1UlZfR0doRGJQQ3NDVEM4RmxvbHJYYm9WM2hXblNwZ2xIbEQ4OTVRSG1jOWFWc2Z5N3NwRThkaWJLTkNLSmxXS19XV1FaSFlHWkdrcDZPMlpCbDI1OTczbmctbVowZVpwbU81Y0lWZEEtZzBZTG8zYzdNRnNWbjZWdWpyZy14VEdsVi1qV0Nad2hsTjU?oc=5)
+
+---
+
+### [Knee osteoarthritis relief at Allendale Acupuncture](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3B4d3ZyMWM3UFcxNngyUm5TNXRIbEJhZlpBdmI0a2FKQUlUSmRQRVlIMUtOZ0lqMWc4VTFmcTF4eVNrRDg3SW5Ec3pINzRVYVRzaGhnN0pKX25QSGFfank1MkUtcndjNzhQSC1meWNfUWtGb0drX1pjUW1OOVJUSGNsU1FYd1V6WTIwZGhTMTl1NUU3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [WOODTV.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3B4d3ZyMWM3UFcxNngyUm5TNXRIbEJhZlpBdmI0a2FKQUlUSmRQRVlIMUtOZ0lqMWc4VTFmcTF4eVNrRDg3SW5Ec3pINzRVYVRzaGhnN0pKX25QSGFfank1MkUtcndjNzhQSC1meWNfUWtGb0drX1pjUW1OOVJUSGNsU1FYd1V6WTIwZGhTMTl1NUU3?oc=5)
+
+---
+
+### [Strengthening family medicine through the ARNELI Model: preventing knee osteoarthritis among older adults in primary health care](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUy1HWjdLV0dEVXk4QzFOZW14LW83OHFUU2hLQ0NWWTNUSjZrSjlBbDBCS1gzRWxKODVqa0NLTkctZjZleEN6OFdLTERVR2dlV19LSnRvZEhzOFRXRVpuOWpfcVRUZXA4aDdLUUQ0VHRvUDRUc25TemYzSV9xMno1R09LNGZFU3k2U3A2Q1h3VTR5YlctVE1GZGNMaFdSaURBS1RFaF9jNXI0c056ZFlURFJlTVc0Qzhwd19odzYwT1lud29DQ2dueDF5RzRFMDd3MjVCWFp2UU5LNXJpcWhnclJyUVBMOW1tY2laZnI5b2NHeGg2cmduNUdxMl9qQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUy1HWjdLV0dEVXk4QzFOZW14LW83OHFUU2hLQ0NWWTNUSjZrSjlBbDBCS1gzRWxKODVqa0NLTkctZjZleEN6OFdLTERVR2dlV19LSnRvZEhzOFRXRVpuOWpfcVRUZXA4aDdLUUQ0VHRvUDRUc25TemYzSV9xMno1R09LNGZFU3k2U3A2Q1h3VTR5YlctVE1GZGNMaFdSaURBS1RFaF9jNXI0c056ZFlURFJlTVc0Qzhwd19odzYwT1lud29DQ2dueDF5RzRFMDd3MjVCWFp2UU5LNXJpcWhnclJyUVBMOW1tY2laZnI5b2NHeGg2cmduNUdxMl9qQQ?oc=5)
+
+---
+
+### [Farmers living with arthritis urged to share their stories](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlZpdVhCMUNQYjhMMDk1SWxwTVRJSEhYZ1FNME12WU9XSnZQUlB5WGg2b1JJNWJXMElnZW1WUkVHdHhoc3d2c21XRm96Q3FpWGdrNXZySFhDcW9hUWdwU2dXTVM5a1prTTUyZ3ZlQmt3TksyRi10UEQyQ0ZJQkUxQll5cHo0VFZUTzZZMEVPbUo3LTJYZTgtU2RMWXdrejc3MWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [FarmingUK](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlZpdVhCMUNQYjhMMDk1SWxwTVRJSEhYZ1FNME12WU9XSnZQUlB5WGg2b1JJNWJXMElnZW1WUkVHdHhoc3d2c21XRm96Q3FpWGdrNXZySFhDcW9hUWdwU2dXTVM5a1prTTUyZ3ZlQmt3TksyRi10UEQyQ0ZJQkUxQll5cHo0VFZUTzZZMEVPbUo3LTJYZTgtU2RMWXdrejc3MWc?oc=5)
+
+---
 
 ### [Drivers of the Arthritis Monoclonal Antibodies Market:](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
 

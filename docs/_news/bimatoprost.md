@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Bimatoprost News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li>genetic alopecia</li>
 <li>pulmonary arteriovenous malformation (disease)</li>
 </ul></li>
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 </div>
 
 ## Related News (50)
+
+### [Pickleball injuries linked to glaucoma risk - NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
+
+---
+
+### [The Year in Glaucoma: 150 Rapid-fire Tips - Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
+
+2026-12-15 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
+
+---
+
+### [Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
+
+---
 
 ### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
@@ -71,6 +101,16 @@ Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
+
+---
+
+### [Santen’s DE-117B Glaucoma Study Reaches a Key Milestone in China](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcTFQd3pXeC0zTXZfWm0zRHlzZWxFR1ozcEtDeThILXpSVVNwbG9Bd1puWFhnX3BST01pR1hmME90TkstMXRfVkpBOXFvNjhjNm9SMDVmeEFlY2dMcUFXZVU0T0F3a2x2NHdmV0dMbDJPdGtXWkpCUW5sTVJoQlNHbnFXU0owOGY1RmxxUkg2Ym1NNHc0T28xR0w3d0FqNzBXUGNySEpyMFVDMjFIQXhuUVl1YnUxdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcTFQd3pXeC0zTXZfWm0zRHlzZWxFR1ozcEtDeThILXpSVVNwbG9Bd1puWFhnX3BST01pR1hmME90TkstMXRfVkpBOXFvNjhjNm9SMDVmeEFlY2dMcUFXZVU0T0F3a2x2NHdmV0dMbDJPdGtXWkpCUW5sTVJoQlNHbnFXU0owOGY1RmxxUkg2Ym1NNHc0T28xR0w3d0FqNzBXUGNySEpyMFVDMjFIQXhuUVl1YnUxdw?oc=5)
 
 ---
 
@@ -211,6 +251,16 @@ Source: [Santa Fe New Mexican](https://news.google.com/rss/articles/CBMi5wFBVV95
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [StreetInsider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFdwdHc1RmdRRTNJQ1E5alZzNnBJYTJHLWR0RzgzTEdtY05mOW1oaFdHQXNURDVKekE5RW1PQUNSM3JUWVJ6ZzNPTnBQVU1YZ1g3SEZCcmNpRThieTlCMERyejR4VFVhT1U3UmJud19oTjdSYWozck9sREZWNS1XaXZVUTBIUlY0M1JuSDU4UnZfcUxIZHVldzg0VERTQzVUUFJzTnVURHRhZFZTeGlNZU5RNmh6Nm5jdkZVd250M2N2OXdBSzJHc2lXRkwyeFBZcF94MEVB?oc=5)
+
+---
+
+### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [ThePrint](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1BBX2hlVERLMks1VE5hVml1WmxTQmg5QVJkRmJZdkx2UWxBUk9pS3pjN0xJZnFIRHl3UW9IQTR6dlJyQUdsSkpnTnNlQkFMT0FDelBBZ0JCZmJQRm55MTFHd0xrRndtdmZwLWt3dlF1b2dfT3JESVM0QlNJTGVpN2c5OS02NzE4aDEzeUNEeU8ycjlxX0dKVzFXSG9mY1JVM2hvZFd4cGV3OFVFa1BYUURn?oc=5)
-
----
-
-### [Seonix Bio Tests Polygenic Risk Scoring for Glaucoma, Other Eye Diseases](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">eye diseases</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
-
----
-
-### [Stevia patch offers new hope for hair loss - Bol News](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS2M2WURzM29IbGd4YVVZWDN1MGVYNV9PVUd4aFhySTF5YkwyQzlzV29COVpZOHF0OHZSUHlCb3RJVGRId2RZR1ljcXA3c2V0OURYQUc5TFVqN3hpdi1LeWk3VnAtR1Y0VHZlN3NNSUxzdnpVdW1VNw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Bol News](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS2M2WURzM29IbGd4YVVZWDN1MGVYNV9PVUd4aFhySTF5YkwyQzlzV29COVpZOHF0OHZSUHlCb3RJVGRId2RZR1ljcXA3c2V0OURYQUc5TFVqN3hpdi1LeWk3VnAtR1Y0VHZlN3NNSUxzdnpVdW1VNw?oc=5)
-
----
-
-### [Milton Keynes mum battling cancer celebrates hair loss journey with heart-warming Christmas hat fundraiser - Milton Keynes Citizen](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX1IxQVphLW44NTY3MGxRRXdsMmZNbTBLalRFWVB2NFBpam5JSFozVFd6OE5xaU1VNy1FVjFNdVhTajBCbzVlaVJ5ZkFybDVDTENSRGZBUnRQWnBMRURUUlVlV2FlRjUyNzRMWUJwUW8wWVRXM0cyN0dQMzMzbzVFNTN5cUxsa0pRZDZPUkkwSG1FQXlPTE1Kak8tUklTLWsxMmxaMVBnWGZRcHNzOVowTXk4cGR4WFVXVGZlSW5uOXJYVU9VeDA5ZjFTb2xiVVFkdW5NN3dQWFJLaGZaZFJONEZIM2U?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Milton Keynes Citizen](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX1IxQVphLW44NTY3MGxRRXdsMmZNbTBLalRFWVB2NFBpam5JSFozVFd6OE5xaU1VNy1FVjFNdVhTajBCbzVlaVJ5ZkFybDVDTENSRGZBUnRQWnBMRURUUlVlV2FlRjUyNzRMWUJwUW8wWVRXM0cyN0dQMzMzbzVFNTN5cUxsa0pRZDZPUkkwSG1FQXlPTE1Kak8tUklTLWsxMmxaMVBnWGZRcHNzOVowTXk4cGR4WFVXVGZlSW5uOXJYVU9VeDA5ZjFTb2xiVVFkdW5NN3dQWFJLaGZaZFJONEZIM2U?oc=5)
-
----
-
-### [Pregnancy High Blood Pressure Was Linked to Nearly Double the Risk of Major Heart Events in English Mothers - Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxBN1hLOFdLQVRERFRwQnBhSnZUSF84YVdSVTZrTnNPMTl1d2Y4ZElQOW9KdV9JRHBuQXFKM21YeEFKd0sxNE5feDd1dzlLOUViMzg5YnpKVHJTQmpkMkhsVFI3WXBYQkxJdGlvaVNWZmUtUHozRzlYOUlnaDdpbkI0bW1DZlJKRVh6YkFLU3BVYlptVVNROEJR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxBN1hLOFdLQVRERFRwQnBhSnZUSF84YVdSVTZrTnNPMTl1d2Y4ZElQOW9KdV9JRHBuQXFKM21YeEFKd0sxNE5feDd1dzlLOUViMzg5YnpKVHJTQmpkMkhsVFI3WXBYQkxJdGlvaVNWZmUtUHozRzlYOUlnaDdpbkI0bW1DZlJKRVh6YkFLU3BVYlptVVNROEJR?oc=5)
-
----
-
-### [Pregnancy Hypertension Raises Risk of Heart Disease and Stroke - Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
 
 ---
 

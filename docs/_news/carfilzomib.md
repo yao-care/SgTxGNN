@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Targeting the ANXA5-PKCθ signaling axis: a novel therapeutic strategy for melanoma via PROTAC-mediated ANXA5 degradation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Va2pIdFBZRi1SU2pUa3d3UU1rS2FTUlZ6RjRmckNjbDc2ZFZLaWdoQXlEVFZkVk5CZFl1ZTduWEFqTU92MU1xNVZVQW5HUmVsRTRid0xlczNROHlBMUtv?oc=5)
+
+2026-12-16 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Va2pIdFBZRi1SU2pUa3d3UU1rS2FTUlZ6RjRmckNjbDc2ZFZLaWdoQXlEVFZkVk5CZFl1ZTduWEFqTU92MU1xNVZVQW5HUmVsRTRid0xlczNROHlBMUtv?oc=5)
+
+---
 
 ### [Intismeran plus pembrolizumab lowers melanoma recurrence in phase 3 trial](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1NHU2htU3hkZFpralczV2xZTG9fNy03ZHV0SGt6ZHdZd3QzNXIwYzJ2Y3l4YVdtaFNNVU5OdVFuZ29FeFJMdVVVTHAtN2s0Qm1LMjU5MlV1MzR6bmtJQXdJdVMxekQ4RHBocE9fa3k1RlNaZmRjeUJZekRhcUZKczc5WXc3MUxuazhuR0Y5RDJvLTRK?oc=5)
 

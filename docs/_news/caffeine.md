@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>35 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>36 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <li>nasal cavity disease</li>
 <li>thrombotic disease</li>
 <li>papillary conjunctivitis</li>
-<li>neuralgia</li>
+<li class="indication-matched">neuralgia<span class="indication-tag">📰 nerve pain</span></li>
 <li>glossodynia</li>
 <li>coccygodynia</li>
 <li>trigeminal autonomic cephalalgia</li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [When Nerve Pain Won't Go Away: A Look at Advanced Treatments - Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L4)</span>
+
+Source: [Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
+
+---
 
 ### [Caffeine's effect on gum health and periodontitis](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRldMMUowaGJrMFJKOC12Z0hEb0ktc3RMOHhhcndxb1JpOFg2dFFDRHVLb2o4UmZhSjNnR2xySllmNzRwQThZX2Zac2xhaW9kMGYwNFl6bXVHNHpMa1k3cDBFN0hxdTVCVFVsbTJJWmJCUVdseEE2cG55MGFMaHh6UnR4X3lKYVlEcTl3?oc=5)
 

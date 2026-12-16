@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 13 articles, 2 related drugs."
+description: "Health news about ovarian cancer. 20 articles, 2 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>20 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (13)
+## Related News (20)
+
+### [Ovarian Cancer Subtypes Show Different Immune Profiles and Survival](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRldlUkdVaFYxdTRPWG1fWGN2NTUyNHlkbUoyOURFZTJIc0ExcDhIWHp2Zk1aNzFHTXpoN2JFRExZNW5HT216UnlxT08xeHVzdExGcjhfMUVBanI2Y1IyYWJ3TXNVSXJya2xVRnJDR0RHS0ZZdW9jS01aamtVVFJuUnFtNkhBZFhNYXV1NjJmMmYyYzRQcUww?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRldlUkdVaFYxdTRPWG1fWGN2NTUyNHlkbUoyOURFZTJIc0ExcDhIWHp2Zk1aNzFHTXpoN2JFRExZNW5HT216UnlxT08xeHVzdExGcjhfMUVBanI2Y1IyYWJ3TXNVSXJya2xVRnJDR0RHS0ZZdW9jS01aamtVVFJuUnFtNkhBZFhNYXV1NjJmMmYyYzRQcUww?oc=5)
+
+---
+
+### [What Does Cleo Diagnostics' Validation Program Mean for Its Ovarian Cancer Blood Test (ASX:COV)?](https://news.google.com/rss/articles/CBMiygFBVV95cUxQOWd4LVJnWDZHazY3TmdYdWk1Y1dCOWJVZDgyYlFhNUc2SDhZY0Z2N2xtVkdjUFJMcmRxUjNsU0czSThpdHRlS0JEMWtZWkJoMTNMdFFBWlQyQlpVcDJ6MkE2YlZxeG5HLWZIVnE2RG01MG14QURsdmdtUFo4dmVFTXoySzNXRHNsX3VITHM5Z2hCSW04cGpNYlJjTjQ4VFBmVTV5ZG1pd2ZjTDB1c2FhT2JVSHd0U0d1LUdzeHlYT2pZS3BBUWUzQ1dn?oc=5)
+
+2026-12-16
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiygFBVV95cUxQOWd4LVJnWDZHazY3TmdYdWk1Y1dCOWJVZDgyYlFhNUc2SDhZY0Z2N2xtVkdjUFJMcmRxUjNsU0czSThpdHRlS0JEMWtZWkJoMTNMdFFBWlQyQlpVcDJ6MkE2YlZxeG5HLWZIVnE2RG01MG14QURsdmdtUFo4dmVFTXoySzNXRHNsX3VITHM5Z2hCSW04cGpNYlJjTjQ4VFBmVTV5ZG1pd2ZjTDB1c2FhT2JVSHd0U0d1LUdzeHlYT2pZS3BBUWUzQ1dn?oc=5)
+
+---
+
+### [Clinical characteristics and prognosis of primary ovarian sarcoma with a comparative evaluation against epithelial ovarian cancer and intra-group stratification using the SEER database](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jT1VmX3BCUUsyenVhZjJrcjV2bk9JTXFEeHFQa21Pc05IbWNsTGxtSm9EM3Z3TFJnWUZHNFZIOWFZN0c4LWFiUVNONTZxVzFLdXVJb3VkQWpuSzdPX2F3?oc=5)
+
+2026-12-16
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jT1VmX3BCUUsyenVhZjJrcjV2bk9JTXFEeHFQa21Pc05IbWNsTGxtSm9EM3Z3TFJnWUZHNFZIOWFZN0c4LWFiUVNONTZxVzFLdXVJb3VkQWpuSzdPX2F3?oc=5)
+
+---
+
+### [Advanced genomic profiling proves reliable in more than 90% of patients with most common form of ovarian cancer](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNTXpPMTBkSjVrZkFaeXAwRS01azJyQ0c5NmQzM09ZcjNQUThLOWxjenhRbVI1S08zMlo5RWlxeVd4eS01eDZWeDlmV1pleDRsZXdXQjhFTGkxUjl1?oc=5)
+
+2026-12-15
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNTXpPMTBkSjVrZkFaeXAwRS01azJyQ0c5NmQzM09ZcjNQUThLOWxjenhRbVI1S08zMlo5RWlxeVd4eS01eDZWeDlmV1pleDRsZXdXQjhFTGkxUjl1?oc=5)
+
+---
+
+### [FDA Approves GRAIL’s Multi-Cancer Blood Test, With Potential for Ovarian Cancer Detection - Femtech Insider](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmg0Q3VaSUNnSEptdEZTM05BdC1BZU0tVFNEY2NxQzV6Tkl2YjA3ckxqaGE5cFdxTXRMLThRV3ZQLTRHZjYyd1dvdy03ZmN4UGdKYWFmWUtkRkJpOHZEVzRSb05kcXV4OTl2Ny1WRldDRENXeWZXUy0tbDVKaEFYUnNwbDZvYU15bW9VWGdmTDFxeF9qRVk3LVBNYTJWTS1yN1JHeFU2aVRzU0QxUjFrbDg5QVJQZw?oc=5)
+
+2026-12-15
+
+Source: [Femtech Insider](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmg0Q3VaSUNnSEptdEZTM05BdC1BZU0tVFNEY2NxQzV6Tkl2YjA3ckxqaGE5cFdxTXRMLThRV3ZQLTRHZjYyd1dvdy03ZmN4UGdKYWFmWUtkRkJpOHZEVzRSb05kcXV4OTl2Ny1WRldDRENXeWZXUy0tbDVKaEFYUnNwbDZvYU15bW9VWGdmTDFxeF9qRVk3LVBNYTJWTS1yN1JHeFU2aVRzU0QxUjFrbDg5QVJQZw?oc=5)
+
+---
+
+### [Helping Spread Resources & Awareness for Ovarian Cancer Patients | Bloom](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjVRa0JBanU4aVFPSmhvSy1UWEdpWGQtVHZpRmJkSXJseFJkM2Q1T1BTRTFaVVgyTVlNaG41dy1OTE1PbjlUeE9tTWRrUENjdFVCaVZVOGtFLXFkVG9sSFU1WmZDVU5idHdXZ2U3eHluTmd5MVBIUDg2dHE1ZWk2NEtWbmtVZDFYLWs4V2djeW4wYnlJYmlxLVM3NU0yaHNvT2hyVkdVa3A?oc=5)
+
+2026-12-15
+
+Source: [WFLA](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjVRa0JBanU4aVFPSmhvSy1UWEdpWGQtVHZpRmJkSXJseFJkM2Q1T1BTRTFaVVgyTVlNaG41dy1OTE1PbjlUeE9tTWRrUENjdFVCaVZVOGtFLXFkVG9sSFU1WmZDVU5idHdXZ2U3eHluTmd5MVBIUDg2dHE1ZWk2NEtWbmtVZDFYLWs4V2djeW4wYnlJYmlxLVM3NU0yaHNvT2hyVkdVa3A?oc=5)
+
+---
+
+### [Future Directions in Platinum-Resistant Ovarian Cancer](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2NiVUUwWmZXTWNtV1k4anhyMU9keG9oaHNRVmRJeU5reTRQQkpwT29hOUQxSDJqT3dtUEJvczhfYTZheVRUUFg1ZFRzV0ZQek9kQXExN0Y4YWt6SUxzWU9BNldia1VnTnZ1dWtveDRfTFZ1QXRLd1BlVzlCbjdaV3VnTVFiQnU3dExJ?oc=5)
+
+2026-12-15
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2NiVUUwWmZXTWNtV1k4anhyMU9keG9oaHNRVmRJeU5reTRQQkpwT29hOUQxSDJqT3dtUEJvczhfYTZheVRUUFg1ZFRzV0ZQek9kQXExN0Y4YWt6SUxzWU9BNldia1VnTnZ1dWtveDRfTFZ1QXRLd1BlVzlCbjdaV3VnTVFiQnU3dExJ?oc=5)
+
+---
 
 ### [Ovarian Cancer Review Links Tumor Histotypes to Targeted Therapy Evidence](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0E1M2s3aEZqYTBQM3RoY25CNDZKT1lnbFJuSFNoTkpnM3lXQ3FmYUFZY2lHZndHZEx5ajFWNWVwTjFBWnZQSTBud094cVJaSTBwLTU3QTZWQjBGcUZZbE1VcGc4Qmg1MEp5em1seFVSX2tmbFBiUVFKRnNNMldTMTFsQWhNRDVaTjB3UDdNXzB0NnBRdmNNOGtmdy1XOUk?oc=5)
 

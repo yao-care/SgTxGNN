@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Eribulin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Eribulin?">
-<strong>Eribulin</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
+<strong>Eribulin</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <li>autosomal recessive familial Mediterranean fever</li>
 <li>dermatofibrosarcoma protuberans</li>
 <li class="indication-matched">pleural mesothelioma<span class="indication-tag">📰 pleural mesothelioma</span></li>
-<li>malignant peritoneal mesothelioma</li>
+<li class="indication-matched">malignant peritoneal mesothelioma<span class="indication-tag">📰 peritoneal mesothelioma</span></li>
 <li>pleural adenomatoid tumor</li>
 <li>pleural biphasic mesothelioma</li>
 <li>fibroblastic neoplasm</li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <p><a href="{{ '/drugs/eribulin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
 
 ### [Pleural Mesothelioma Drug Advances to Phase III Trial - Mesothelioma Center](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0doM25oRFZNdko0QVVEUnI5cTNxdWpzbDlwWEdBbm5Sc0tDVFdqVzZTV3Y1UGl6ZlM2bk1GSWR5ZnZLODV1SmdhUVJXakZueHU4a1hjRXllQVVpVGZCbV9NSzRxd1hEd1A0Z3d4RjZJMFdTWUo0Wl9BQlgzdGlFZTU3MTFETDBsMURMU09MNlpIcS1sbWhhSWdLbw?oc=5)
 
@@ -50,6 +50,26 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <span class="news-basis">Link: “pleural mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
 
 Source: [Mesothelioma Center](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0doM25oRFZNdko0QVVEUnI5cTNxdWpzbDlwWEdBbm5Sc0tDVFdqVzZTV3Y1UGl6ZlM2bk1GSWR5ZnZLODV1SmdhUVJXakZueHU4a1hjRXllQVVpVGZCbV9NSzRxd1hEd1A0Z3d4RjZJMFdTWUo0Wl9BQlgzdGlFZTU3MTFETDBsMURMU09MNlpIcS1sbWhhSWdLbw?oc=5)
+
+---
+
+### [Study Shows Peritoneal Mesothelioma Survival Odds Improve with Time](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUNxVU90ZnNYRmpOOVRXM0MwdGt2c1d6YnlaUEppOE0tLWhDMlV3SG9sSFZPdjhScGJiempPVmNfVnhHaGFRaVRPUVhVLWl3R2RqaWpndEI2dEZYNlo0NkxnbF9SQS1oQUFJbVhlYnR0M1NzZFJ1Z0tYTGVnMXRhQ3J1ZTFOQnNMOVFTSU40Q0hycjlKRlRaZk9JUDNaVzNEWEdlY25jX3Ixd0Z6ZnltRA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">mesothelioma</span> <span class="news-indication-tag">peritoneal mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5); “peritoneal mesothelioma” → predicted indication “malignant peritoneal mesothelioma” (L5)</span>
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUNxVU90ZnNYRmpOOVRXM0MwdGt2c1d6YnlaUEppOE0tLWhDMlV3SG9sSFZPdjhScGJiempPVmNfVnhHaGFRaVRPUVhVLWl3R2RqaWpndEI2dEZYNlo0NkxnbF9SQS1oQUFJbVhlYnR0M1NzZFJ1Z0tYTGVnMXRhQ3J1ZTFOQnNMOVFTSU40Q0hycjlKRlRaZk9JUDNaVzNEWEdlY25jX3Ixd0Z6ZnltRA?oc=5)
+
+---
+
+### [The Biggest Mesothelioma and Asbestos News of 2026 - Mesothelioma Center](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUN0NnYwQWktMEtWMzBUa1pmcWYwUVRxNThvSDhCZmZQa2JOOFl0OV9hRnpnVHBVYVl6ZFoyLTBqUl9NQmZsdzd4UU5yZUdPOHpQZDAyR0dpZS12M2R3NzFGcVVXZVM3SzcyTXh6ektOSUNFUVM5OUVmWndJZzVpQzhVckdocDNSWW92SUNaR2FENWpOT3Iw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma Center](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUN0NnYwQWktMEtWMzBUa1pmcWYwUVRxNThvSDhCZmZQa2JOOFl0OV9hRnpnVHBVYVl6ZFoyLTBqUl9NQmZsdzd4UU5yZUdPOHpQZDAyR0dpZS12M2R3NzFGcVVXZVM3SzcyTXh6ektOSUNFUVM5OUVmWndJZzVpQzhVckdocDNSWW92SUNaR2FENWpOT3Iw?oc=5)
 
 ---
 

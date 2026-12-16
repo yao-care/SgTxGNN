@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Ropinirole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Ropinirole?">
-<strong>Ropinirole</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Ropinirole</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Straits Times](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
+
+---
 
 ### [Woman with schizophrenia threatens self-harm in Acton, Acton CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQU0ydFJyTW5TUjlaRmdtTlVDOFFQTmJRdVEwcHVza3hoN0NjaUhsUlJVR3lnanlGdmRXQkgzRFFncTVrejVEQlZENVc1ZHBXRTVzdTFtZXluZ1pjdFBxc1hlLWctX2FFQjJ2QjBsczBkYU9mSTVhV25jaWZhNXZ6SXEwYTcyZ0lfckRCODlFdDIwMGdLSXJ5TGRaYkh5VGM5QWk0UUR3cWtnSDV1N2hOOVRYSWlKVllNR0hJMw?oc=5)
 

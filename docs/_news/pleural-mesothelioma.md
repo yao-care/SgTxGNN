@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 26 articles, 1 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 28 articles, 1 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (26)
+## Related News (28)
 
 ### [Pleural Mesothelioma Drug Advances to Phase III Trial - Mesothelioma Center](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0doM25oRFZNdko0QVVEUnI5cTNxdWpzbDlwWEdBbm5Sc0tDVFdqVzZTV3Y1UGl6ZlM2bk1GSWR5ZnZLODV1SmdhUVJXakZueHU4a1hjRXllQVVpVGZCbV9NSzRxd1hEd1A0Z3d4RjZJMFdTWUo0Wl9BQlgzdGlFZTU3MTFETDBsMURMU09MNlpIcS1sbWhhSWdLbw?oc=5)
 
 2026-12-14
 
 Source: [Mesothelioma Center](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0doM25oRFZNdko0QVVEUnI5cTNxdWpzbDlwWEdBbm5Sc0tDVFdqVzZTV3Y1UGl6ZlM2bk1GSWR5ZnZLODV1SmdhUVJXakZueHU4a1hjRXllQVVpVGZCbV9NSzRxd1hEd1A0Z3d4RjZJMFdTWUo0Wl9BQlgzdGlFZTU3MTFETDBsMURMU09MNlpIcS1sbWhhSWdLbw?oc=5)
+
+---
+
+### [Study Shows Peritoneal Mesothelioma Survival Odds Improve with Time](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUNxVU90ZnNYRmpOOVRXM0MwdGt2c1d6YnlaUEppOE0tLWhDMlV3SG9sSFZPdjhScGJiempPVmNfVnhHaGFRaVRPUVhVLWl3R2RqaWpndEI2dEZYNlo0NkxnbF9SQS1oQUFJbVhlYnR0M1NzZFJ1Z0tYTGVnMXRhQ3J1ZTFOQnNMOVFTSU40Q0hycjlKRlRaZk9JUDNaVzNEWEdlY25jX3Ixd0Z6ZnltRA?oc=5)
+
+2026-12-14
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUNxVU90ZnNYRmpOOVRXM0MwdGt2c1d6YnlaUEppOE0tLWhDMlV3SG9sSFZPdjhScGJiempPVmNfVnhHaGFRaVRPUVhVLWl3R2RqaWpndEI2dEZYNlo0NkxnbF9SQS1oQUFJbVhlYnR0M1NzZFJ1Z0tYTGVnMXRhQ3J1ZTFOQnNMOVFTSU40Q0hycjlKRlRaZk9JUDNaVzNEWEdlY25jX3Ixd0Z6ZnltRA?oc=5)
+
+---
+
+### [The Biggest Mesothelioma and Asbestos News of 2026 - Mesothelioma Center](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUN0NnYwQWktMEtWMzBUa1pmcWYwUVRxNThvSDhCZmZQa2JOOFl0OV9hRnpnVHBVYVl6ZFoyLTBqUl9NQmZsdzd4UU5yZUdPOHpQZDAyR0dpZS12M2R3NzFGcVVXZVM3SzcyTXh6ektOSUNFUVM5OUVmWndJZzVpQzhVckdocDNSWW92SUNaR2FENWpOT3Iw?oc=5)
+
+2026-12-11
+
+Source: [Mesothelioma Center](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUN0NnYwQWktMEtWMzBUa1pmcWYwUVRxNThvSDhCZmZQa2JOOFl0OV9hRnpnVHBVYVl6ZFoyLTBqUl9NQmZsdzd4UU5yZUdPOHpQZDAyR0dpZS12M2R3NzFGcVVXZVM3SzcyTXh6ektOSUNFUVM5OUVmWndJZzVpQzhVckdocDNSWW92SUNaR2FENWpOT3Iw?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "multiple myeloma (plasma cell myeloma) News"
+title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 18 articles, 1 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 19 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
-# multiple myeloma (plasma cell myeloma) News
+# myeloma (plasma cell myeloma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “multiple myeloma” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “myeloma” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Frontline Myeloma: Optimizing CD38-Based Regimens in the Infusion Room - Oncology Nursing News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTmRYRURRX1BySTZmckFadE14RE9FZFhtQkFXdGtUNjg1OC1wOEF4eFhQT2Q5OFVURjZLdUZXbERWYjVONVVONlA5Q1pwT0J1cWpkUmI4ckRXRmc2bnVENG9MNHJsb294QklmMDZDWWVwV1RFNzh2Y2pHTEtjWEhQLVZsd0RVZHBqVThXajJrMXpIM3M1Z2RkNFExQjdKTWVEZUVlNUtzR2w?oc=5)
+
+2026-12-15
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTmRYRURRX1BySTZmckFadE14RE9FZFhtQkFXdGtUNjg1OC1wOEF4eFhQT2Q5OFVURjZLdUZXbERWYjVONVVONlA5Q1pwT0J1cWpkUmI4ckRXRmc2bnVENG9MNHJsb294QklmMDZDWWVwV1RFNzh2Y2pHTEtjWEhQLVZsd0RVZHBqVThXajJrMXpIM3M1Z2RkNFExQjdKTWVEZUVlNUtzR2w?oc=5)
+
+---
 
 ### [DVRd Improves PFS in Transplant-Ineligible Multiple Myeloma - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
 

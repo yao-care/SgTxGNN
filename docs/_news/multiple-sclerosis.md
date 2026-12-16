@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "autoimmune (multiple sclerosis) News"
+title: "neurological (multiple sclerosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about autoimmune (multiple sclerosis). 41 articles, 4 related drugs."
+description: "Health news about neurological (multiple sclerosis). 42 articles, 4 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
-# autoimmune (multiple sclerosis) News
+# neurological (multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about autoimmune (multiple sclerosis)?">
-<strong>autoimmune (multiple sclerosis)</strong> currently has <strong>41 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about neurological (multiple sclerosis)?">
+<strong>neurological (multiple sclerosis)</strong> currently has <strong>42 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “autoimmune” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “neurological” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “autoimmune” and list
 </ul>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [South Korean Study Finds Different Neurological Risks Across Checkpoint Inhibitors](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWRZMlBkYWt3S1FQcEdOYUlOY0o1bjR6dEZNSGJ5ZDIxUTE4YjZWWTZwaGJmWnpQOTdOWjg2aTViNnoxWjM1Um9YT0ZwT1VURFhlaDVWX1piSnlBSFp2dERoTkVJQUpvZVdPOXNwVDJ5Wl9odk5GRUpTNjkyekU0RzJZVGF6QnVLdVJheExjV3JNb0hKeFdGbENja3J6UWZkdDRDd0kwLWlJTVU?oc=5)
+
+2026-12-13
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWRZMlBkYWt3S1FQcEdOYUlOY0o1bjR6dEZNSGJ5ZDIxUTE4YjZWWTZwaGJmWnpQOTdOWjg2aTViNnoxWjM1Um9YT0ZwT1VURFhlaDVWX1piSnlBSFp2dERoTkVJQUpvZVdPOXNwVDJ5Wl9odk5GRUpTNjkyekU0RzJZVGF6QnVLdVJheExjV3JNb0hKeFdGbENja3J6UWZkdDRDd0kwLWlJTVU?oc=5)
+
+---
 
 ### [Women with autoimmune diseases face higher misdiagnosis rates - Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnVuLTRBdmVhSmhyNDhuT0F1TlZRYm9RT2xNTTllRWlJX0U1dEZEQVdYRWx3eUYtTFBvakdma00wRzlhR1hGSHNJM1UzZVRqa3VHbEZqeFF2eFllWFJTNENmWUt2N3J6a2o3VDVEeUEtNzZvR3h2X0FWMU4tZVIwX3JfbEJVRGpyazRkaXcyZGZ2cXVFdjczLVBnMG83MXl0U3lVS1Y0TQ?oc=5)
 

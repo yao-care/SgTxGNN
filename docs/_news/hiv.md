@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (hiv) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv). 20 articles, 12 related drugs."
+description: "Health news about AIDS (hiv). 21 articles, 12 related drugs."
 permalink: /news/hiv/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # AIDS (hiv) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (hiv)?">
-<strong>AIDS (hiv)</strong> currently has <strong>20 news articles</strong> and 12 related drugs.
+<strong>AIDS (hiv)</strong> currently has <strong>21 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+2026-12-12
+
+Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+---
 
 ### [Doctor says number of HIV-related deaths in Davao City may be higher than reported](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2s0VzhqVFhVMVBxMDg2M2E4dVJWdkpzLXowYnFHRnVNbjdjcW8yNDlkLTRuX2hxWUJUOUdUSlU1TnZQaUtxYmRNZ3lBNk1oWXZNaTNjWHhFZ2h6Q3VKbkZ0U2V2aTAwa0Y0cm03VmxtOEpRQXJFNXFIZGpSTXpJM2JjaGw3OEFTYlJTQUxXc0VuUGpHdF90ZlNsaVhjc3JqSWFMWU9iZlpsR2tUVTdHdkZCUTdFbjk5QWxfclh5aWVKbVk?oc=5)
 
