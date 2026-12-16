@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cirrhosis (hepatitis) News"
+title: "liver disease (hepatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cirrhosis (hepatitis). 43 articles, 7 related drugs."
+description: "Health news about liver disease (hepatitis). 46 articles, 7 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
-# cirrhosis (hepatitis) News
+# liver disease (hepatitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cirrhosis (hepatitis)?">
-<strong>cirrhosis (hepatitis)</strong> currently has <strong>43 news articles</strong> and 7 related drugs.
+<p class="key-answer" data-question="What news is there about liver disease (hepatitis)?">
+<strong>liver disease (hepatitis)</strong> currently has <strong>46 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cirrhosis” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “liver disease” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,31 @@ This page brings together the latest health news about “cirrhosis” and lists
 </ul>
 </div>
 
-## Related News (43)
+## Related News (46)
+
+### [Autoimmune Hepatitis Followed by Cholestatic Liver Injury in an Older Adult: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+2026-12-15
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+---
+
+### [New global policy roadmap calls for earlier detection of kidney and liver disease - The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5)
+
+2026-12-15
+
+Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5)
+
+---
+
+### [HAV and HEV Show Clearest, Still Unproven Links to Autoimmune Hepatitis](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmwzTDF1UFdhd3ZZaXdBWDd3YUl6ZG4yYVZNYzZEWEFwTTJpTU5XdkZPbG1rR3M2ZEIxc1A1by1qQU5rTFlmMVZ6clRxRmM3WVZuYU5Bd2xfOGZKbjFfNTJIZFR2ZzZ4R25DVzRjY0RNSWMtZEtpV0tqVEZyb3lXMXA1WTB6eE94SmQ3dmFLZzVreWhubGFPTjRlMA?oc=5)
+
+2026-12-14
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmwzTDF1UFdhd3ZZaXdBWDd3YUl6ZG4yYVZNYzZEWEFwTTJpTU5XdkZPbG1rR3M2ZEIxc1A1by1qQU5rTFlmMVZ6clRxRmM3WVZuYU5Bd2xfOGZKbjFfNTJIZFR2ZzZ4R25DVzRjY0RNSWMtZEtpV0tqVEZyb3lXMXA1WTB6eE94SmQ3dmFLZzVreWhubGFPTjRlMA?oc=5)
+
+---
 
 ### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQS0E0VWpZajU3amFaYnFoTWhLa0VYd2xhXzJsWWN3dVpFTC04R2xDRlRzNld5bDhvMnNSamVqaUFmVDB1TDZoYjJTNnJMR2R5ZXRYU0p5NnBkZGpKd3Z6aEQwZGNLcmltRE9QNkxYcWN6dXVhcFRVaWtYWTJWcnpEVkFWTnkwbkkwa3pNaGROMDh3U0d5NEQyMkdjU0M2NU8zeXRva09VdFQ3MXFJdmcyNzlOR2VTQjE3MnVOeWY1TW5FUFJSYi1xWUJhMFJpeUpXcjZGTHJXeEljd3V6SjNJdExfNUZtTm41M1g5U3NDY1VuXzhuYkN0dGtFUEdkTEhtd0FGT2M0emhNTTg?oc=5)
 

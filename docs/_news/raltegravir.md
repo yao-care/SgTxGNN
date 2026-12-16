@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Raltegravir?">
-<strong>Raltegravir</strong> currently has <strong>21 news articles</strong>, with 3 predicted indications.
+<strong>Raltegravir</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ This page combines the AI-predicted indications for Raltegravir with the latest 
 <p><a href="{{ '/drugs/raltegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (24)
+
+### [People living with HIV anxious after court nullifies Sh208bn Kenya-US health deal - Daily Nation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdzFXNjFuZHlmMGVoU3RSdEhOSDE3NjVQaDlUUVAzUkZHNWdJYzJqY25EZklCN01wcG5DeHF3M09zZ2JUMzBiNzV5MGZUajBMaVFmeDVZeG80d2s1b1NfWm5USGRrSGl6OUZNUlhaZUxsY0JpZWJMUlRneFhoVVJYTDU3eWdDV2dQSGdBUk80RUliQ3QyRzhoX2VPM2NWQm1iRFg4TVQ3QUIyTnBENWdCVGxGZWM0ZncwUHFkS3huTVR3R2M?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hiv</span> <span class="news-indication-tag">anxious</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Daily Nation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdzFXNjFuZHlmMGVoU3RSdEhOSDE3NjVQaDlUUVAzUkZHNWdJYzJqY25EZklCN01wcG5DeHF3M09zZ2JUMzBiNzV5MGZUajBMaVFmeDVZeG80d2s1b1NfWm5USGRrSGl6OUZNUlhaZUxsY0JpZWJMUlRneFhoVVJYTDU3eWdDV2dQSGdBUk80RUliQ3QyRzhoX2VPM2NWQm1iRFg4TVQ3QUIyTnBENWdCVGxGZWM0ZncwUHFkS3huTVR3R2M?oc=5)
+
+---
+
+### [Africa: Advanced HIV Disease - Why People Are Still Falling Through the Gaps in HIV Care](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZT3AteC1QalNuY0RYWHFiTHJRT0ZxbDlRQ2cxVjlENE4wWUt1aUx4bmdwMUdmaXM5ZEFsMERVS2hHWGkzemVTYURpOTZaUFlMazJXRE1zaWNkclE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [allAfrica.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZT3AteC1QalNuY0RYWHFiTHJRT0ZxbDlRQ2cxVjlENE4wWUt1aUx4bmdwMUdmaXM5ZEFsMERVS2hHWGkzemVTYURpOTZaUFlMazJXRE1zaWNkclE?oc=5)
+
+---
+
+### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hiv</span> <span class="news-indication-tag">genitourinary tuberculosis</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+---
 
 ### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
 

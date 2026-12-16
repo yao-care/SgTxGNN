@@ -3,9 +3,9 @@ layout: default
 title: "headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about headache (migraine). 28 articles, 1 related drugs."
+description: "Health news about headache (migraine). 29 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about headache (migraine)?">
-<strong>headache (migraine)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<strong>headache (migraine)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “headache” and lists 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Mum, 47, dies 'after being told headache was ear infection' - Daily Star](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDRHWXppSzNtaWZZZ0FnTDVPSlVXZzJRR0lKcVloWW5qcGRhQkMydmtmNEJZSGJIekY0YUVPWmZrMkxhZjg3TkJSZk12MHBGbVpXTHlETGlNOFBOTmxkemlrVlZZOW9FRG9hYWo4MFdfTnZjWUJHLVU3VjJsUWROaHREbw?oc=5)
+
+2026-12-14
+
+Source: [Daily Star](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDRHWXppSzNtaWZZZ0FnTDVPSlVXZzJRR0lKcVloWW5qcGRhQkMydmtmNEJZSGJIekY0YUVPWmZrMkxhZjg3TkJSZk12MHBGbVpXTHlETGlNOFBOTmxkemlrVlZZOW9FRG9hYWo4MFdfTnZjWUJHLVU3VjJsUWROaHREbw?oc=5)
+
+---
 
 ### [Recent Headache Disorders Market Analysis by The Business Researc - The National Law Review](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWIxS3U0RUpJM3kwOGZzZUc2bERuN1pLTTZFY1RnMVQwMG5XZmVRS3VONEZLWVRmNDRPZTFKQlVIYnBuTW5Rc3NtVXh5MnhhX3ZCRi1VTDluenkyNHVFX3E0VnFUa0hOZ2FMVFQwdE8yUW83bDdLZVdMMFdIOTBGMnVuSzdxUFFWY1JKS0FvZ2JuZ3p0clBCVm95MURlQUtjcEFLa2ZJUUp3c3M?oc=5)
 

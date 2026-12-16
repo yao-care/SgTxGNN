@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>20 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (22)
+
+### [Child’s Psoriasis-Like Rash Cleared While Dupilumab Continued](https://news.google.com/rss/articles/CBMijgFBVV95cUxQYXFLeXJ1MGp6ZXF5Sm00Uk1qeTBMX3g1YW1BWFZQT2lTOUZneVZoSExhLW52QnVhREViRDRJSHAwd1cxblVXYVNMVzI2MVEwZ1NPUXBwWnZmTUctM0J3UzZpWlQwRV95a1UyaUVWRk1iOVBJaUZYbnkyb2FJS2hqWWZDRi1jdGlmYVpOV3Rn?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Dupilumab</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxQYXFLeXJ1MGp6ZXF5Sm00Uk1qeTBMX3g1YW1BWFZQT2lTOUZneVZoSExhLW52QnVhREViRDRJSHAwd1cxblVXYVNMVzI2MVEwZ1NPUXBwWnZmTUctM0J3UzZpWlQwRV95a1UyaUVWRk1iOVBJaUZYbnkyb2FJS2hqWWZDRi1jdGlmYVpOV3Rn?oc=5)
+
+---
 
 ### [Eric Omondi explains how Samuel’s rare skin condition started - K24 Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzhtNW1nWllXNFZNNklMNG1WRlhpNmxKWUdIbng5Y1JHRzZYVXVaMDA2UXdZN2tlRjIydEdpM1BwbGMwZFVxMW16QUI0N0I5enhlSjB5NUZIbjBRTWhBNWd4NGY5Vmt6UE9xdnUtVW9VRFNlTUlEU1BuazVHUkYtRjZXb2xBTk1EOFVJR2NhYlQwaGpPbHdZWEJIOXZLM0lmaHg2WGJTTQ?oc=5)
 
@@ -56,6 +66,16 @@ Source: [K24 Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzhtN
 <span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L4)</span>
 
 Source: [K24 Digital](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVG8wYk8yS2s0UmZ1eTNHbWE5a1g2a3hiQlZrZTFYTmsxdnQ0MVhjdVc5UW01dXdUTGYtdUJQdjFfb2ZIMnBuRXQzcU9LakN6ZEp2WGxvVm5waEFpRldPZTZZam1GX1RmYWhZMkVQTEdqS25MV2NNQ3FDVWVNNy05ejhPYnIxS3ljUEV3bjhqWTRvRmQ0SjgxUVI0QkxfVVJaSWNSUkgydkRzQnhaemtoRXJmdFNUZml1a0FPQTh4dzh1Umtkd2dWazNZODFfYUxaOTB4dXhGNjdScUVWSXA3eQ?oc=5)
+
+---
+
+### [University of Calgary - Experience Ventures Solutions Lab winners explore AI to improve dermatological care - Education News Canada](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT2hGczVSR2F6N2oyUmI5eEEwcnZocWxkRHBRSDFTWllkdi1xSE55RmFVbXpwZE03R1FvbldPejV6d1FxRjE1NjZRNTRhS2xSY2RvcFhKb2dHakRtQXZwUG5zQld2am5URG9YeXA0ZEJzM29ja0pjN1U5SFpNeW5NNC04RDJtcjBxNmhVaENlSEpoZlIwclpiRGJVVmtTRXpNN01UT21XYllvcXM5YjFRUC1YTHJ2Ui0zUklGc3lrV3d4Rk85VEVWeVhlTVYxYU10bXVrLWVKTVpmTXk2R1ExWTIwTmZ2MFFURnM0ai1xcEllcUR2ZGluWg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dermatological</span>
+
+<span class="news-basis">Link: “dermatological” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Education News Canada](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT2hGczVSR2F6N2oyUmI5eEEwcnZocWxkRHBRSDFTWllkdi1xSE55RmFVbXpwZE03R1FvbldPejV6d1FxRjE1NjZRNTRhS2xSY2RvcFhKb2dHakRtQXZwUG5zQld2am5URG9YeXA0ZEJzM29ja0pjN1U5SFpNeW5NNC04RDJtcjBxNmhVaENlSEpoZlIwclpiRGJVVmtTRXpNN01UT21XYllvcXM5YjFRUC1YTHJ2Ui0zUklGc3lrV3d4Rk85VEVWeVhlTVYxYU10bXVrLWVKTVpmTXk2R1ExWTIwTmZ2MFFURnM0ai1xcEllcUR2ZGluWg?oc=5)
 
 ---
 

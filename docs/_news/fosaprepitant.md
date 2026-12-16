@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosaprepitant. 10 predicted indications."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Fosaprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Improving Treatment Regimens for Cryptococcal Meningitis in Africa - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
+
+---
 
 ### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
 

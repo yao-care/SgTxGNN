@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Cabotegravir?">
-<strong>Cabotegravir</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
+<strong>Cabotegravir</strong> currently has <strong>27 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Cabotegravir with the latest
 <p><a href="{{ '/drugs/cabotegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (27)
+
+### [People living with HIV anxious after court nullifies Sh208bn Kenya-US health deal - Daily Nation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdzFXNjFuZHlmMGVoU3RSdEhOSDE3NjVQaDlUUVAzUkZHNWdJYzJqY25EZklCN01wcG5DeHF3M09zZ2JUMzBiNzV5MGZUajBMaVFmeDVZeG80d2s1b1NfWm5USGRrSGl6OUZNUlhaZUxsY0JpZWJMUlRneFhoVVJYTDU3eWdDV2dQSGdBUk80RUliQ3QyRzhoX2VPM2NWQm1iRFg4TVQ3QUIyTnBENWdCVGxGZWM0ZncwUHFkS3huTVR3R2M?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hiv</span> <span class="news-indication-tag">anxious</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Daily Nation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdzFXNjFuZHlmMGVoU3RSdEhOSDE3NjVQaDlUUVAzUkZHNWdJYzJqY25EZklCN01wcG5DeHF3M09zZ2JUMzBiNzV5MGZUajBMaVFmeDVZeG80d2s1b1NfWm5USGRrSGl6OUZNUlhaZUxsY0JpZWJMUlRneFhoVVJYTDU3eWdDV2dQSGdBUk80RUliQ3QyRzhoX2VPM2NWQm1iRFg4TVQ3QUIyTnBENWdCVGxGZWM0ZncwUHFkS3huTVR3R2M?oc=5)
+
+---
+
+### [Africa: Advanced HIV Disease - Why People Are Still Falling Through the Gaps in HIV Care](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZT3AteC1QalNuY0RYWHFiTHJRT0ZxbDlRQ2cxVjlENE4wWUt1aUx4bmdwMUdmaXM5ZEFsMERVS2hHWGkzemVTYURpOTZaUFlMazJXRE1zaWNkclE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [allAfrica.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZT3AteC1QalNuY0RYWHFiTHJRT0ZxbDlRQ2cxVjlENE4wWUt1aUx4bmdwMUdmaXM5ZEFsMERVS2hHWGkzemVTYURpOTZaUFlMazJXRE1zaWNkclE?oc=5)
+
+---
 
 ### [CHMP recommends approval of Dr. Falk Pharma’s norucholic acid (Yorlivi®) in primary sclerosing cholangitis - The Manila Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFlkR0l1NV9RUVozaXJtV0RvREFpYk1tcDZYM1laQllmXzBIalFkd093bHpEWmxUREhLZ2VNTXhVR1R2Y2pSVkV0WWhHX3Q4TFlEZGNpVlh6VUVkby1feGRNTE52cDV0S1ZYVW9rbGRycHVvQU5pSXZoSFlWeGpsdDNSUU80YXpMMFloVENlZnNIa0ktMXBnSXVTZmZ0amZpWUZqejJSMU0zbnlmV2MzcUpHR1k5YXlpeF92S0VSX295a2VBMTVaXzI2Z1FsbnlNX3VsVnZ0UzFDREtJa1RPVFlScW15Z2kyVXJBZjJRa19aWjdxSWdvUDA2T1dzcFZDalM1X3dn0gGLAkFVX3lxTFBZR1hya01ENy16dThiM29Ud3NLdk1kQmMyeGN1dGhkR1RibzdTQXFVYjlycFVWeklqUkNRYjJVS3RkY2xfLTBZaXdxcndUcExoMTJabjJ2dDBBWXFfS1RjNGNvSHBQcFQzVi15blpoZ3ZBdnR5UXA4MUxtUkduWTFuX0V4MnZlTmNVYVM4UkI3RllLam1uenpMckktYThrdDRDRENmem8teGlmYV9vdTFJTXVWeC1ZaDJEQXhzcVoxeHBqanhvTDBHdDdmREt1VldrTjZtdExMTHRkaGVNSnQxbWNhbTZGTzdHNkZlbFhMSkpqR0JsaE5UaHc5eWhXb1ZkVmNfU1QtMEZnNA?oc=5)
 
@@ -46,6 +66,16 @@ This page combines the AI-predicted indications for Cabotegravir with the latest
 <span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFlkR0l1NV9RUVozaXJtV0RvREFpYk1tcDZYM1laQllmXzBIalFkd093bHpEWmxUREhLZ2VNTXhVR1R2Y2pSVkV0WWhHX3Q4TFlEZGNpVlh6VUVkby1feGRNTE52cDV0S1ZYVW9rbGRycHVvQU5pSXZoSFlWeGpsdDNSUU80YXpMMFloVENlZnNIa0ktMXBnSXVTZmZ0amZpWUZqejJSMU0zbnlmV2MzcUpHR1k5YXlpeF92S0VSX295a2VBMTVaXzI2Z1FsbnlNX3VsVnZ0UzFDREtJa1RPVFlScW15Z2kyVXJBZjJRa19aWjdxSWdvUDA2T1dzcFZDalM1X3dn0gGLAkFVX3lxTFBZR1hya01ENy16dThiM29Ud3NLdk1kQmMyeGN1dGhkR1RibzdTQXFVYjlycFVWeklqUkNRYjJVS3RkY2xfLTBZaXdxcndUcExoMTJabjJ2dDBBWXFfS1RjNGNvSHBQcFQzVi15blpoZ3ZBdnR5UXA4MUxtUkduWTFuX0V4MnZlTmNVYVM4UkI3RllLam1uenpMckktYThrdDRDRENmem8teGlmYV9vdTFJTXVWeC1ZaDJEQXhzcVoxeHBqanhvTDBHdDdmREt1VldrTjZtdExMTHRkaGVNSnQxbWNhbTZGTzdHNkZlbFhMSkpqR0JsaE5UaHc5eWhXb1ZkVmNfU1QtMEZnNA?oc=5)
+
+---
+
+### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hiv</span> <span class="news-indication-tag">genitourinary tuberculosis</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
 
 ---
 

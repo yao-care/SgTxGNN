@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pibrentasvir. 10 predicted indications."
 permalink: /news/pibrentasvir/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Pibrentasvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Pibrentasvir?">
-<strong>Pibrentasvir</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Pibrentasvir</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Pibrentasvir with the latest
 <p><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (48)
+
+### [Autoimmune Hepatitis Followed by Cholestatic Liver Injury in an Older Adult: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+---
+
+### [New global policy roadmap calls for earlier detection of kidney and liver disease - The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5)
+
+---
+
+### [HAV and HEV Show Clearest, Still Unproven Links to Autoimmune Hepatitis](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmwzTDF1UFdhd3ZZaXdBWDd3YUl6ZG4yYVZNYzZEWEFwTTJpTU5XdkZPbG1rR3M2ZEIxc1A1by1qQU5rTFlmMVZ6clRxRmM3WVZuYU5Bd2xfOGZKbjFfNTJIZFR2ZzZ4R25DVzRjY0RNSWMtZEtpV0tqVEZyb3lXMXA1WTB6eE94SmQ3dmFLZzVreWhubGFPTjRlMA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmwzTDF1UFdhd3ZZaXdBWDd3YUl6ZG4yYVZNYzZEWEFwTTJpTU5XdkZPbG1rR3M2ZEIxc1A1by1qQU5rTFlmMVZ6clRxRmM3WVZuYU5Bd2xfOGZKbjFfNTJIZFR2ZzZ4R25DVzRjY0RNSWMtZEtpV0tqVEZyb3lXMXA1WTB6eE94SmQ3dmFLZzVreWhubGFPTjRlMA?oc=5)
+
+---
 
 ### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQS0E0VWpZajU3amFaYnFoTWhLa0VYd2xhXzJsWWN3dVpFTC04R2xDRlRzNld5bDhvMnNSamVqaUFmVDB1TDZoYjJTNnJMR2R5ZXRYU0p5NnBkZGpKd3Z6aEQwZGNLcmltRE9QNkxYcWN6dXVhcFRVaWtYWTJWcnpEVkFWTnkwbkkwa3pNaGROMDh3U0d5NEQyMkdjU0M2NU8zeXRva09VdFQ3MXFJdmcyNzlOR2VTQjE3MnVOeWY1TW5FUFJSYi1xWUJhMFJpeUpXcjZGTHJXeEljd3V6SjNJdExfNUZtTm41M1g5U3NDY1VuXzhuYkN0dGtFUEdkTEhtd0FGT2M0emhNTTg?oc=5)
 

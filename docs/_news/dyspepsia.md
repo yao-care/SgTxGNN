@@ -3,9 +3,9 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 2 articles, 3 related drugs."
+description: "Health news about indigestion (dyspepsia). 5 articles, 3 related drugs."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # indigestion (dyspepsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “indigestion” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Analysis of Functional Dyspepsia Drug Market Size Forecasts Growth to $12.24 Billion by 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSV9OYVZuUHFpaG9CLUlwS0h4azJrYVpDakN2MDY3MVpna3hTUHkzbFpsWnRKa0JSRDR2MTFOZHV0NmhlbHNNeW1wYUxzVi1ZZGFWSWdnVG1kUTQ5bHY2T2wwZDlSZS1qTFRFbFM3QmNsSkIxcE1fOGx4d2xNSEQ5YlozSUV3aDVicWM2M0ZzTTh1RW5tQlNtUklISQ?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSV9OYVZuUHFpaG9CLUlwS0h4azJrYVpDakN2MDY3MVpna3hTUHkzbFpsWnRKa0JSRDR2MTFOZHV0NmhlbHNNeW1wYUxzVi1ZZGFWSWdnVG1kUTQ5bHY2T2wwZDlSZS1qTFRFbFM3QmNsSkIxcE1fOGx4d2xNSEQ5YlozSUV3aDVicWM2M0ZzTTh1RW5tQlNtUklISQ?oc=5)
+
+---
+
+### [Review Finds Early Trial Signals for Ear Stimulation in Dyspepsia and Sleep](https://news.google.com/rss/articles/CBMiogFBVV95cUxORG53LTY3ZVF6U2kxQXB1aWtiZjljRWhrT3RJSWsxVEppMm9tQlhKeVY0OThDTUhPdEJaTmw0a2VkY2t5RVJ3WTFCT2FhQVFHaklieWNmREUtVnFvRU56UDc0eGNLLU1jNEpLTWZvZHlCUFV2aDRqQ1k5RGR6ZWxNZFFKVlI4TlpNekt1NDBma21uM284T2E4V29IZVdwc1RXZGc?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxORG53LTY3ZVF6U2kxQXB1aWtiZjljRWhrT3RJSWsxVEppMm9tQlhKeVY0OThDTUhPdEJaTmw0a2VkY2t5RVJ3WTFCT2FhQVFHaklieWNmREUtVnFvRU56UDc0eGNLLU1jNEpLTWZvZHlCUFV2aDRqQ1k5RGR6ZWxNZFFKVlI4TlpNekt1NDBma21uM284T2E4V29IZVdwc1RXZGc?oc=5)
+
+---
+
+### [Postmeal Stomach Signals Differ Across Scales in Dyspepsia Study](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnVtX2dxRzlIRy1LS01yT2gzNWdvWGlWTGlaTXZLcERwQUo5RFhJd2tKX0lJa3BEVGtQUHRVYVJUU0d2QVlyZ3p5SVdxRnNiSXRMMXJINW9LS0JENjZnbF9LaEJVY1h3eWVJdlZlWkc5U0pneDVZZXM0WWVXUXlxeVhqVmNmeWlUN0laTmxXWkxUYTQ?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnVtX2dxRzlIRy1LS01yT2gzNWdvWGlWTGlaTXZLcERwQUo5RFhJd2tKX0lJa3BEVGtQUHRVYVJUU0d2QVlyZ3p5SVdxRnNiSXRMMXJINW9LS0JENjZnbF9LaEJVY1h3eWVJdlZlWkc5U0pneDVZZXM0WWVXUXlxeVhqVmNmeWlUN0laTmxXWkxUYTQ?oc=5)
+
+---
 
 ### [“RHOP” Newbie Courtney Ajinça Was Told It Was Indigestion Before Heart Attacks Led to the Loss of Her Unborn Son - Baller Alert](https://news.google.com/rss/articles/CBMieEFVX3lxTE8zNjVZM01fdWVwYU55dWhLSi1SeW5MTUgwcUtKbngtdVNwd1R3cG5COGdNZFhuWmVZR0ZnXzVGUlQ0MEVXUTNteXdfR3N2X2ZxbHF3MU95MnlJSk1KZUpaODVIVm9GTUxhQU11ZGhtbUxhLXRXYTcwaA?oc=5)
 

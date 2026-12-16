@@ -3,9 +3,9 @@ layout: default
 title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 8 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 15 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # dementia (alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>dementia (alzheimer disease)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,69 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (15)
+
+### [Early sign of dementia that can appear during sleep, before memory loss - Gazeta Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGtpZmNDRy1kNjlhYjFvVHFkbzJ0eTNlS0lDZUhjd2dobkM5SDNxY0xMQ05KZEwxdVRqX0hBQkRPZ3NUNy13M0xKSGxOMHFuYmRHd0ZjaDNTaEo0cXljUFI1WmZtNzhWNW5vSWF2V2JiaU5iYW5fNDFBMHhQbHJ5WXlOODZCcWJsVUNmblVZZHJsVXU2Sno5WEtKbVlVS0RWNzBkX2xCaw?oc=5)
+
+2026-12-15
+
+Source: [Gazeta Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGtpZmNDRy1kNjlhYjFvVHFkbzJ0eTNlS0lDZUhjd2dobkM5SDNxY0xMQ05KZEwxdVRqX0hBQkRPZ3NUNy13M0xKSGxOMHFuYmRHd0ZjaDNTaEo0cXljUFI1WmZtNzhWNW5vSWF2V2JiaU5iYW5fNDFBMHhQbHJ5WXlOODZCcWJsVUNmblVZZHJsVXU2Sno5WEtKbVlVS0RWNzBkX2xCaw?oc=5)
+
+---
+
+### [Niagen Bioscience joins research on Parkinson’s and dementia - Nutrition Insight](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZXdTcWJHSDR5UlpDbTFETWc4QWZUYUZtQ29Bak14STNNaW1mc050NGFMUDUzeTdsdlFFYnhzNUJPdi1zZFh6blR3bjhHTkVrWDFSVnVDdm05eVkwNWw0VU5DZ3dQVVVQQnpDeEVEdHZDLWU3MjdER2VRN0lfaWZUX2VhVS1OZUZlV2cxdm5VVFVwcktibGREUU8wSklzQ1ZSbkk1V0xR?oc=5)
+
+2026-12-15
+
+Source: [Nutrition Insight](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZXdTcWJHSDR5UlpDbTFETWc4QWZUYUZtQ29Bak14STNNaW1mc050NGFMUDUzeTdsdlFFYnhzNUJPdi1zZFh6blR3bjhHTkVrWDFSVnVDdm05eVkwNWw0VU5DZ3dQVVVQQnpDeEVEdHZDLWU3MjdER2VRN0lfaWZUX2VhVS1OZUZlV2cxdm5VVFVwcktibGREUU8wSklzQ1ZSbkk1V0xR?oc=5)
+
+---
+
+### ['My little girl has childhood dementia and the first signs were so easy to miss' - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWndtSjJiR1owTDdzYWFVYk4xbkk5LTRNRFVwc3NmSGs1MzZGSUFyOVFUdjgxSjFqTmxnbXdFT3JQQ0t6VDRJd0tma0FIQnVHcnRYVzJJeDl1dkEyRmxZV3BVQ0pYMHhtYkNBZVdwVHhUdmsyRUw4OFpJR2RxR2JHVVk4MWVKTk9Dbm9F?oc=5)
+
+2026-12-14
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWndtSjJiR1owTDdzYWFVYk4xbkk5LTRNRFVwc3NmSGs1MzZGSUFyOVFUdjgxSjFqTmxnbXdFT3JQQ0t6VDRJd0tma0FIQnVHcnRYVzJJeDl1dkEyRmxZV3BVQ0pYMHhtYkNBZVdwVHhUdmsyRUw4OFpJR2RxR2JHVVk4MWVKTk9Dbm9F?oc=5)
+
+---
+
+### [Respiratory Disease Led Recorded Immediate Death Causes in Finnish Neurodegenerative Cohort](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDlxcDNNNkcxTk01UUpQZVYyTkZxRGlUZUM0WFExSmhZRkxWOHJGVzdJRTRiamhUV2h3dkhpSm5mYzIweWp0NUFJYUd2NU0wdWNyOTc3Y1NCRnVJOGY0VjRGVV9ad3dtc01UTEtKTXlsYnNBdjl2NThXUVpGMndFMU5xdTZUTnA2d1U0LVFSbk5OSzlfdzBOcTRTSGFDWVlUZUZiWEY0R0FrSkh2dDA4YnJkaEhCV2M?oc=5)
+
+2026-12-14
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDlxcDNNNkcxTk01UUpQZVYyTkZxRGlUZUM0WFExSmhZRkxWOHJGVzdJRTRiamhUV2h3dkhpSm5mYzIweWp0NUFJYUd2NU0wdWNyOTc3Y1NCRnVJOGY0VjRGVV9ad3dtc01UTEtKTXlsYnNBdjl2NThXUVpGMndFMU5xdTZUTnA2d1U0LVFSbk5OSzlfdzBOcTRTSGFDWVlUZUZiWEY0R0FrSkh2dDA4YnJkaEhCV2M?oc=5)
+
+---
 
 ### [77-year-old man with dementia and COPD very weak at home, Prospect KY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
 
 2026-12-13
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
+
+---
+
+### [Sleep red flag that's common early symptom of dementia — before memory loss - The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SbU5NaHlaZ2xGX0VrYWZOUVdKcUp1cjJVYUpUZnlXMFBrMlpWdnZ4cWc1bEFPYV9WYUE3elo3Um1xdHljZWlmR3MzTWFGdlZoOGhCdXhjeDZIdVQ3LXlPR1N1SWQ4UVJlc3lRSWt0MUpNemdUb3JybWRRQm10QdIBgwFBVV95cUxPQWVRbkxKejZPWEJsMW5HX245VHhiMDNVMTJsSm1hWVJjenpFQnhwM05TeGpjNGo2bWVITDlRUzBvRk1HLWh3X3ZIakFkUHFwZm1WQ3FPSFQxc202UTdCdldBeE92aml4aVBkRFFtT1RSVVN1YUNQeWZQelRNNlpmRFRrYw?oc=5)
+
+2026-12-12
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SbU5NaHlaZ2xGX0VrYWZOUVdKcUp1cjJVYUpUZnlXMFBrMlpWdnZ4cWc1bEFPYV9WYUE3elo3Um1xdHljZWlmR3MzTWFGdlZoOGhCdXhjeDZIdVQ3LXlPR1N1SWQ4UVJlc3lRSWt0MUpNemdUb3JybWRRQm10QdIBgwFBVV95cUxPQWVRbkxKejZPWEJsMW5HX245VHhiMDNVMTJsSm1hWVJjenpFQnhwM05TeGpjNGo2bWVITDlRUzBvRk1HLWh3X3ZIakFkUHFwZm1WQ3FPSFQxc202UTdCdldBeE92aml4aVBkRFFtT1RSVVN1YUNQeWZQelRNNlpmRFRrYw?oc=5)
+
+---
+
+### [Common sleep symptom that's early red flag for dementia before memory loss - Irish Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSnhrY0g5cnUtQmtMQ3M3Ui1rSUNCY1R5OFVnSFZQa1VWZ2x2RUROUmZmcEptS3dxenk4N2RUMFNUcEZxZFd6T0Q5X09PcTdPVXdtTEhIMUtLS2FIejE0cVFzMkdSaGNOcFdXNDZ5TjJIRnJUUHFNSDNmWDZCaUVpeTZlY29EMEdGV2dPRE530gGTAUFVX3lxTE54c0RBMmNCNE5IUFd5MS16Nlo0eElYVm1fZFA0cmRfQXlSS21fbElSS0dFTnZ4azZia211d3lpSWc2YV9PRFJXZ1gwOWJ2UjRyMkpTVjhFTlVUYWh0NEJISXp2V1F5WFBiaUVEVzVZRVAySHJLZjJIMC1xd3VidDBNZDkyUnp3UGlJa0VBQTJjV1N3SQ?oc=5)
+
+2026-12-12
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSnhrY0g5cnUtQmtMQ3M3Ui1rSUNCY1R5OFVnSFZQa1VWZ2x2RUROUmZmcEptS3dxenk4N2RUMFNUcEZxZFd6T0Q5X09PcTdPVXdtTEhIMUtLS2FIejE0cVFzMkdSaGNOcFdXNDZ5TjJIRnJUUHFNSDNmWDZCaUVpeTZlY29EMEdGV2dPRE530gGTAUFVX3lxTE54c0RBMmNCNE5IUFd5MS16Nlo0eElYVm1fZFA0cmRfQXlSS21fbElSS0dFTnZ4azZia211d3lpSWc2YV9PRFJXZ1gwOWJ2UjRyMkpTVjhFTlVUYWh0NEJISXp2V1F5WFBiaUVEVzVZRVAySHJLZjJIMC1xd3VidDBNZDkyUnp3UGlJa0VBQTJjV1N3SQ?oc=5) · [Wales Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV0kxMmxlWmV3bXpBNC02S1dFd0JDU1NNaGxIZTRmd3Q2ZmtxcmU5eFB1bUV1UTMwbWlWUjBIb2VSV2pzc1FqWGc4S09rbEp0LVljemZPV0U3cjJMaC0zZnlrR2ktUmo4NFEtcnhqckJrYjZtaGFoU2FHNzZNQXNxS0Foa2t5NVlIdzVJ0gGQAUFVX3lxTFBlY0NhNUNJZEtuZWxGX3o1ZUxtcjlPSWVKdVZvMGo0X3BXcTh3bzhteU5ZS3ZmMkFrVjd5eHNpOFdxd1lRdnExdktaU2JwdHFNM1pKdGxSZldEZEM2WW1YS0FQWm1sSWdhWjFjUVNreTM3Sk1rWXgxWUgyenI3ZDZYWHVqd2xscXRIaFBFclRxbA?oc=5)
+
+---
+
+### [Why Lewy Body Dementia Is More Difficult to Diagnose in Women - University of Colorado Anschutz](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWY3NVV6OERnOWhHcGplTXN4TDV0bHlvNWpLdnhndXVsVWkyeUt6dFoxVkIwakdVR21MbG5BSlRKd3hmQ096VXFtVDVVcFFlR05TcTRvOE1vY09sR3FQVE9zeDcteUFxS0EtTTNQNmdfbzhObzIxWWU1b0loTnZqY2VPdUNrUmFRMGdQNTEwcnJTemJZTkpMQlVxcnNlUTBJSFpBTTFrXzl5a2hsbjJ3UkdKd2_SAbQBQVVfeXFMUHFmNzVVejhEZzloR3BqZU1zeEw1dGx5bzVqS3Z4Z3V1bFVpMnlLenRaMVZCMGpHVUdtTGxuQUpUSnd4ZkNPelVxbVQ1VXBRZUdOU3E0bzhNb2NPbEdxUFRPc3g3LXlBcUtBLU0zUDZnX284Tm8yMVllNW9JaE52amNlT3VDa1JhUTBnUDUxMHJyU3piWU5KTEJVcXJzZVEwSUhaQU0xa185eWtobG4yd1JHSndv?oc=5)
+
+2026-12-11
+
+Source: [University of Colorado Anschutz](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWY3NVV6OERnOWhHcGplTXN4TDV0bHlvNWpLdnhndXVsVWkyeUt6dFoxVkIwakdVR21MbG5BSlRKd3hmQ096VXFtVDVVcFFlR05TcTRvOE1vY09sR3FQVE9zeDcteUFxS0EtTTNQNmdfbzhObzIxWWU1b0loTnZqY2VPdUNrUmFRMGdQNTEwcnJTemJZTkpMQlVxcnNlUTBJSFpBTTFrXzl5a2hsbjJ3UkdKd2_SAbQBQVVfeXFMUHFmNzVVejhEZzloR3BqZU1zeEw1dGx5bzVqS3Z4Z3V1bFVpMnlLenRaMVZCMGpHVUdtTGxuQUpUSnd4ZkNPelVxbVQ1VXBRZUdOU3E0bzhNb2NPbEdxUFRPc3g3LXlBcUtBLU0zUDZnX284Tm8yMVllNW9JaE52amNlT3VDa1JhUTBnUDUxMHJyU3piWU5KTEJVcXJzZVEwSUhaQU0xa185eWtobG4yd1JHSndv?oc=5)
 
 ---
 

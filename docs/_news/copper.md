@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Copper. 0 predicted indications."
 permalink: /news/copper/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 ---
 
 # Copper News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Copper?">
-<strong>Copper</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Copper</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Copper with the latest healt
 <p><a href="{{ '/drugs/copper/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Nicholas Unkovskoy makes World Cup debut in giant slalom at Copper Mountain](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QQVItYkJsY2JwWmN6cURHOXVCUjBKN2xVNEtKNlozQnVXVG53QjNLdlVSbHdsRy1qMm1yZ2NlalhPMldOMUVkSHN1NGVCSVU?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Copper</span>
+
+<span class="news-basis">Link: “copper” → the news mentions this drug</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QQVItYkJsY2JwWmN6cURHOXVCUjBKN2xVNEtKNlozQnVXVG53QjNLdlVSbHdsRy1qMm1yZ2NlalhPMldOMUVkSHN1NGVCSVU?oc=5)
+
+---
 
 ### [Review Finds Uneven Evidence for Copper-Driven Cell Death in Cardiovascular Disease](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVdTN0xGOTB1N1dITjhzSTIta2V2SzU2NW9tSFNMSUo3NUcxa3RrSGg5T2xhdk5nTlFORUhHXzNKNUpHWjBzQVZLak9hbDNRalJUNEhWZFM4U05HRnV5NEQyTVBJX0FuZlpsSXE4WWx1c3ZiRmFtRTk5blg3MWRpamszZDZsSF9ndEltWEZVRGFTWHBXaktQQlI1QzJhRWptaGh1RVRab1hjWGFP?oc=5)
 

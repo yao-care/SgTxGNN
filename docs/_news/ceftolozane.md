@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceftolozane. 10 predicted indications."
 permalink: /news/ceftolozane/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # Ceftolozane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Ceftolozane?">
-<strong>Ceftolozane</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Ceftolozane</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ceftolozane with the latest 
 <li>xanthogranulomatous pyelonephritis</li>
 <li>polyclonal hyperviscosity syndrome</li>
 <li>hyperamylasemia</li>
-<li>urogenital tuberculosis</li>
+<li class="indication-matched">urogenital tuberculosis<span class="indication-tag">📰 genitourinary tuberculosis</span></li>
 <li>congenital analbuminemia</li>
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ceftolozane with the latest 
 <p><a href="{{ '/drugs/ceftolozane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hiv</span> <span class="news-indication-tag">genitourinary tuberculosis</span>
+
+<span class="news-basis">Link: “genitourinary tuberculosis” → predicted indication “urogenital tuberculosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+---
 
 ### [Post-Pandemic Gonorrhea Positivity Rates More Than Double, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hZRXVabGVHWHJXakV4VEs1NjlaTFAzcUNTeUJhdkJhVlY5RVExQ1Q4dWZ6Tk5NMzFjSW9Ga05YMWh3LWNRRlNKdUV1MHFGV2hIZGhPY1JPb3hyblk3bkJfM0FHUXdtQ2I2Q3ExMHNLSEI4eDNzelA2Q1IzaHIyUmdqM2l4cUROQjduTXd6YnFYMWtyTWU0ZjMyTllVYWlkTFdnUHFKREc5bnUybUhQZUZHS2dzZWY0d21tcHVn0gHDAUFVX3lxTE1tTC1LWkczTkltMjk2dUJvMzA3cDVEUi0tNW1TaEVBcUNDV1QwbFlpVHMta3BHYnBXQU1halNGNE1qUmM4WU5QUVZZOURGR1lqb2lVTUFXakhWNkdVdlZHSEdGeTJMaXZ6S2tRWnNpbm9zWE5oeGc0WkVTSkNYZmJtcVV0VEx6emswTHphSkpST1Z2VEtPVVN3WEJLYmhxNmRmSnAzMWVZV1R0YUc1aG9aaVltU1I5WTd5LUtqNmVQRkR5bw?oc=5)
 

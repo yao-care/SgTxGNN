@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Flavoxate?">
-<strong>Flavoxate</strong> currently has <strong>22 news articles</strong>, with 8 predicted indications.
+<strong>Flavoxate</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,13 @@ This page combines the AI-predicted indications for Flavoxate with the latest he
 <li>cauda equina syndrome</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>gastroduodenitis</li>
-<li>peptic ulcer disease</li>
+<li class="indication-matched">peptic ulcer disease<span class="indication-tag">📰 duodenal ulcer</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/flavoxate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Flavoxate with the latest he
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
+
+---
+
+### [Duodenal Ulcer Treatment Market Set to Reach US$ 7.2 Billion by 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">duodenal ulcer</span>
+
+<span class="news-basis">Link: “duodenal ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
 
 ---
 

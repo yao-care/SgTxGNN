@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Cysteine?">
-<strong>Cysteine</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
+<strong>Cysteine</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ This page combines the AI-predicted indications for Cysteine with the latest hea
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (8)
+
+### [Forecasts Predict Dry Eye Syndrome Market Will Reach $5.96 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVzVBenBqYzFEX0doby1HUzFscDVpMXFmZ2JxZ2p5dzktd2NrbTczcHpMcDlKSGRuUHEydDMzeWR1YWFGc2F2ZFBFNnhTdTY1d0lQRGxfd2Fab3F3Wi1lM2cwNUhfVlVvZ0J1V2hEczhuYnhOMHZxeF9hU3pxekdIOTZtdGdYRUwxc1FNckZMeW9yWXMyNVdvZg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dry eye syndrome</span>
+
+<span class="news-basis">Link: “dry eye syndrome” → predicted indication “dry eye syndrome” (L4)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVzVBenBqYzFEX0doby1HUzFscDVpMXFmZ2JxZ2p5dzktd2NrbTczcHpMcDlKSGRuUHEydDMzeWR1YWFGc2F2ZFBFNnhTdTY1d0lQRGxfd2Fab3F3Wi1lM2cwNUhfVlVvZ0J1V2hEczhuYnhOMHZxeF9hU3pxekdIOTZtdGdYRUwxc1FNckZMeW9yWXMyNVdvZg?oc=5)
+
+---
+
+### [Retrospective Study Reports Week-Four Group Differences in Screen-Related Dry Eye](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDhjd0ZTUXVOQmZnWXoxT2ZoS09IZGNJWmtUUlVYSzZFSGpUVllZcDFYRW5MeDBETTJqTXZmc01aVHdRdFVKUjNHam1tTF95SzRaWUVsQU5BcDlYbk5DY1dMWkMtMlhSa2dCZHk3V3U2NmJhRnM3WUdJTUI1bkRaZmhVZ1dQTDE5Z196aHVONmNrV2JxQk1MX05JUVpPVWtaYlNxTzV2dmlEZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDhjd0ZTUXVOQmZnWXoxT2ZoS09IZGNJWmtUUlVYSzZFSGpUVllZcDFYRW5MeDBETTJqTXZmc01aVHdRdFVKUjNHam1tTF95SzRaWUVsQU5BcDlYbk5DY1dMWkMtMlhSa2dCZHk3V3U2NmJhRnM3WUdJTUI1bkRaZmhVZ1dQTDE5Z196aHVONmNrV2JxQk1MX05JUVpPVWtaYlNxTzV2dmlEZw?oc=5)
+
+---
+
+### [Reinventing dry eye relief: U of A students win big in Paris - University of Alberta](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmJmaFVQNEd5Tnh6dV9UN3RlbXhVbnUyTHpGOGNHbVNEdGFYVi1SMGlJZjRfTm9CQ0Z5Y0c1UmVldzJNYU52Vlcyd2h2RGdjdTBqT3pTWlJENWlzQUxXX1k2Zm1zZkxQbGR0SVVxazhxSC0xdXA0YTVKaWszLTZWWS1nNEhSLUlpbkczajktbHg1d1hBWGdybk9GbEtqMVlKMXJIeWVUUWJvQ2pBbWpj?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L4)</span>
+
+Source: [University of Alberta](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmJmaFVQNEd5Tnh6dV9UN3RlbXhVbnUyTHpGOGNHbVNEdGFYVi1SMGlJZjRfTm9CQ0Z5Y0c1UmVldzJNYU52Vlcyd2h2RGdjdTBqT3pTWlJENWlzQUxXX1k2Zm1zZkxQbGR0SVVxazhxSC0xdXA0YTVKaWszLTZWWS1nNEhSLUlpbkczajktbHg1d1hBWGdybk9GbEtqMVlKMXJIeWVUUWJvQ2pBbWpj?oc=5)
+
+---
+
+### [Dry Eye Medication Market: How Innovative Single-Ingredient](https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1lOM0t3aTVaMS00M054TTRDczVjV1dRel9WQWJ2SlV6VTRmRUNjZDJBSTA5TU1xdWQyX1hRd1ZaZmZXOUg3UjFWREl6cm9Qb1pNNE93b3kyTG5ESEk4ZWt6R2JuMVBPVjBGUmltTlpYMnA1V1ZoTXc1ZEJqMUF5Y2pLNXV3YVBTMk12MloxR0RkTmxOY09USmFR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L4)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1lOM0t3aTVaMS00M054TTRDczVjV1dRel9WQWJ2SlV6VTRmRUNjZDJBSTA5TU1xdWQyX1hRd1ZaZmZXOUg3UjFWREl6cm9Qb1pNNE93b3kyTG5ESEk4ZWt6R2JuMVBPVjBGUmltTlpYMnA1V1ZoTXc1ZEJqMUF5Y2pLNXV3YVBTMk12MloxR0RkTmxOY09USmFR?oc=5)
+
+---
 
 ### [Woman's sore throat was rare incurable cancer](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVRyemtCYnE0djFmQmJVUXJCOF9SVnpWLTFPSmdNc1NzX3NQcmlWeHJjMkMxNU9rRlQ5QVA2WGlBYmtkV0xBSW5kZHl6TDljVFZVUGZET0ZyankteFFSSmpEYWppOE9GMk52UkNYb1M5Y3drbVBPVXdPYk9rbHJfbWJBYjBfT3lKY2c?oc=5)
 

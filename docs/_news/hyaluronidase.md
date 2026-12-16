@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hyaluronidase. 10 predicted indications."
 permalink: /news/hyaluronidase/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Hyaluronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Hyaluronidase?">
-<strong>Hyaluronidase</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Hyaluronidase</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Hyaluronidase with the lates
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (24)
+
+### [Can a Humidifier Help Your Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
+
+---
+
+### [Analysis of the Digital Therapeutics Market for Atopic Dermatitis Reveals Major Growth Opportunities](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeFhQdXpLamJLWEkzNGdqSmZBY2o5aHlfUlIycUYwVGJfVV9JbEoyMEo5aFVzTzBJR1NTZG1kbk1JbDcyZ0hDUDJ3YWpIZFg3eU1jTDVWc3dqSktKNTFYT3FYamxyRWw0WUFRV2d0WnhELXFIVVlJZG8xbkZtUjQ3SU5kQTVSTk9hNXdBYktvOWlJaHlz?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeFhQdXpLamJLWEkzNGdqSmZBY2o5aHlfUlIycUYwVGJfVV9JbEoyMEo5aFVzTzBJR1NTZG1kbk1JbDcyZ0hDUDJ3YWpIZFg3eU1jTDVWc3dqSktKNTFYT3FYamxyRWw0WUFRV2d0WnhELXFIVVlJZG8xbkZtUjQ3SU5kQTVSTk9hNXdBYktvOWlJaHlz?oc=5)
+
+---
+
+### [New Severity Score Improves Hand and Foot Dermatitis Assessment](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFQ2N3RRSV9qWWtiUS1PcnFuaFFLYW8xbGZzc3BRU1p1UlR3ZzhMaGlxdzNtQUlJRWFEZnB4alY2NzVKQ3hnZEJkLUlmWFpuekx6eW9FN191NjZlcHE1Y0VmMm9XOURjQTFJWThtdmttU09YR0lRc24wS3FOZkd5WDhKZ21HT2pGdUtrQ0Vzd01JUUtZSnJaOWFXRHVFdEt0ODIwWlVUQVZEWGIy?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFQ2N3RRSV9qWWtiUS1PcnFuaFFLYW8xbGZzc3BRU1p1UlR3ZzhMaGlxdzNtQUlJRWFEZnB4alY2NzVKQ3hnZEJkLUlmWFpuekx6eW9FN191NjZlcHE1Y0VmMm9XOURjQTFJWThtdmttU09YR0lRc24wS3FOZkd5WDhKZ21HT2pGdUtrQ0Vzd01JUUtZSnJaOWFXRHVFdEt0ODIwWlVUQVZEWGIy?oc=5)
+
+---
+
+### [Atopic dermatitis seeks a gap in the political agenda: PSOE, PP and Vox agree in calling for a national strategy](https://news.google.com/rss/articles/CBMimgJBVV95cUxPamdSWGdydXVDRFJtWkhwV0FmWHVrRDB2X2xGSzN2TS1pdGJwVGNHS1dsS2FlR2hucElWbU1Oamg2WHZLbkdIcG9jYnVnNzF2NkltcHF0S0RDTFZ3cHpDeDltMk5SMHFCVnROSjJFM1R2bFRaczJFeVlpbnhVVHVSUUJUaHVMa2dVbVBQdU1kRktGM3F0c2dtQ1RwUjZlT0E5QnVLUEpyM282MUJFcVlybnk5dC1xcHFKek85Tk93U09CSVFpRnU5YTQ4YUFmRUZfalZIV2d4VFV2bkhzZGxvWEx2YVVsbXFWRmkzWG8wVVlzNHB0bllBdUhpMGRNdm5tM0RsbUZNMHl4QlpjQzVudU4wdE81SDlMU1HSAZ8CQVVfeXFMTVM0UVZVZGtNM0JfeGVjTGk3NHdraU41LUVwRTQzaHo4ZFMxSXV0eEJDNWVtcFA1VEdhazF2U2R4bmViQTlac1NmZ3ZBWnFWTFBZQkJpS0pRb1pNeUREcjdGNGpFbWtWWTNGSnFMZzlYZW9OaGp4bjZWM0N5R3NSVkZFMkhfVEQ4YlREc21jQ1RhN3NISnV0bWQ5LWlGRV80blAxMUNGNllXUzZiS1ZpUWdSU0RNV1p2amNEVkN1M1BvcHhlODJyQzZrTXFrMnpQb2F3eDJOU1I2OFRaTVcwdmRmZGw2eWhsTFRGdHNmLVlzZWhscXgzOVI4cFhNakYzNGFKYTZMenpqR3d0cmN1RTZBSi1wQmRRMmhucVdWa0k?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMimgJBVV95cUxPamdSWGdydXVDRFJtWkhwV0FmWHVrRDB2X2xGSzN2TS1pdGJwVGNHS1dsS2FlR2hucElWbU1Oamg2WHZLbkdIcG9jYnVnNzF2NkltcHF0S0RDTFZ3cHpDeDltMk5SMHFCVnROSjJFM1R2bFRaczJFeVlpbnhVVHVSUUJUaHVMa2dVbVBQdU1kRktGM3F0c2dtQ1RwUjZlT0E5QnVLUEpyM282MUJFcVlybnk5dC1xcHFKek85Tk93U09CSVFpRnU5YTQ4YUFmRUZfalZIV2d4VFV2bkhzZGxvWEx2YVVsbXFWRmkzWG8wVVlzNHB0bllBdUhpMGRNdm5tM0RsbUZNMHl4QlpjQzVudU4wdE81SDlMU1HSAZ8CQVVfeXFMTVM0UVZVZGtNM0JfeGVjTGk3NHdraU41LUVwRTQzaHo4ZFMxSXV0eEJDNWVtcFA1VEdhazF2U2R4bmViQTlac1NmZ3ZBWnFWTFBZQkJpS0pRb1pNeUREcjdGNGpFbWtWWTNGSnFMZzlYZW9OaGp4bjZWM0N5R3NSVkZFMkhfVEQ4YlREc21jQ1RhN3NISnV0bWQ5LWlGRV80blAxMUNGNllXUzZiS1ZpUWdSU0RNV1p2amNEVkN1M1BvcHhlODJyQzZrTXFrMnpQb2F3eDJOU1I2OFRaTVcwdmRmZGw2eWhsTFRGdHNmLVlzZWhscXgzOVI4cFhNakYzNGFKYTZMenpqR3d0cmN1RTZBSi1wQmRRMmhucVdWa0k?oc=5)
+
+---
 
 ### [Atopic Dermatitis Patients Urged to Track Symptoms Between Visits](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sZE91X1BuaExNeDZVeDE0blhzN0VOYjNZLVJEN01zUnBGSTJOYnY3bXA0MDlZcFpUWlhBcFY5OVJTOWF6NDNCbnFNdw?oc=5)
 
@@ -51,6 +91,46 @@ This page combines the AI-predicted indications for Hyaluronidase with the lates
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sZE91X1BuaExNeDZVeDE0blhzN0VOYjNZLVJEN01zUnBGSTJOYnY3bXA0MDlZcFpUWlhBcFY5OVJTOWF6NDNCbnFNdw?oc=5)
+
+---
+
+### [Study looks at prevalence of diabetic retinopathy assessment - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmw5YXgtNW95aWQwUXVXVVMyeFRvZmQ5NXBGYjNfWVhhalNPRDdfdGVqczRvMW9ETXpQVzdCZ1ozdzB3REVDR0lDeWdLRUxBdm9vSGk4SlN3bnRrajhWQW9GU3pmeFFBekZiR3VtNTFRTnljZktDYkptRllqSEpBeg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">retinopathy</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmw5YXgtNW95aWQwUXVXVVMyeFRvZmQ5NXBGYjNfWVhhalNPRDdfdGVqczRvMW9ETXpQVzdCZ1ozdzB3REVDR0lDeWdLRUxBdm9vSGk4SlN3bnRrajhWQW9GU3pmeFFBekZiR3VtNTFRTnljZktDYkptRllqSEpBeg?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa09CbFdHS2RIcHNxX2JJeEtXNXJCR3RaQmJpNVZxZTVMN29GRjloM21WdlFyUGx0R0o4bUlYMmZKMFRXd283aDE2c3BjZkFySVZ5R1RKRVB3TG1zeUtrOEdHc0RrcTB6NGZRWW96ZUtkSTNNdmc0VjFneEdTanZVWDlmM2pjMWZzTE1wc0NZWEU4eG13dWR1SkNaYzFBVThxTUpvX2hqQ1ZtMGtfdE5r?oc=5)
+
+---
+
+### [Walkathon held in Chennai to raise awareness on diabetic retinopathy - The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">retinopathy</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5)
+
+---
+
+### [Does Smoking Make Diabetic Eye Disease Worse? - Health and Me](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHNCWW14aW0wR0pxY3lDNlY5SmxZTXE3Z0Z0UDVvd2V1aXdxeWRDaU5jdmdwc2NUdXhfZ0ZjUG9EZHdLc05MYmJQd3VIN1NtQURVUEoyZGlsSTBaME5RY3p6cm5nbnd6Vi1HdERzRVRvQnlvYnNWTFpTOWNWOTY0d0lMa2JSNHBDMGQ0YW5yYW9pZ2JsZ3ZrYWlLUmJBOUxTdlJSZy05TkxtZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic eye disease</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “diabetic eye disease” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHNCWW14aW0wR0pxY3lDNlY5SmxZTXE3Z0Z0UDVvd2V1aXdxeWRDaU5jdmdwc2NUdXhfZ0ZjUG9EZHdLc05MYmJQd3VIN1NtQURVUEoyZGlsSTBaME5RY3p6cm5nbnd6Vi1HdERzRVRvQnlvYnNWTFpTOWNWOTY0d0lMa2JSNHBDMGQ0YW5yYW9pZ2JsZ3ZrYWlLUmJBOUxTdlJSZy05TkxtZw?oc=5)
+
+---
+
+### [Diabetic retinopathy: Why do you need an eye test even if you see clearly - India Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSnQ5dllSRnFJbnhualRLaWg2a2xrYjYxMmh4NF9JeTJ3SFZuOVhtUzBTN0plRmVmc1NPUGNpcGxDVThFV0tYMndIZGJGV0tSaGVQMi1lZW5vOXZ2MVpkWWZkTlZtQ21vNXd5SDNZdGlfaWkyalkyTE9pSTFlRlgyQzhJaGlmSGc4RG5WMzN5aVQ2b1FBY2ZqUXlweXNXdy02U19uMEZjTXZYaVhjazJ2cFpCYlRkekdh0gG4AUFVX3lxTFBKdDl2WVJGcUlueG5qVEtpaDZrbGtiNjEyaHg0X0l5MndIVm45WG1TMFM3SmVGZWZzU09QY2lwbENVOEVXS1gyd0hkYkZXS1JoZVAyLWVlbm85dnYxWmRZZmROVm1DbW81d3lIM1l0aV9paTJqWTJMT2lJMWVGWDJDOEloaWZIZzhEblYzM3lpVDZvUUFjZmpReXB5c1d3LTZTX24wRmNNdlhpWGNrMnZwWkJiVGR6R2E?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">retinopathy</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [India Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSnQ5dllSRnFJbnhualRLaWg2a2xrYjYxMmh4NF9JeTJ3SFZuOVhtUzBTN0plRmVmc1NPUGNpcGxDVThFV0tYMndIZGJGV0tSaGVQMi1lZW5vOXZ2MVpkWWZkTlZtQ21vNXd5SDNZdGlfaWkyalkyTE9pSTFlRlgyQzhJaGlmSGc4RG5WMzN5aVQ2b1FBY2ZqUXlweXNXdy02U19uMEZjTXZYaVhjazJ2cFpCYlRkekdh0gG4AUFVX3lxTFBKdDl2WVJGcUlueG5qVEtpaDZrbGtiNjEyaHg0X0l5MndIVm45WG1TMFM3SmVGZWZzU09QY2lwbENVOEVXS1gyd0hkYkZXS1JoZVAyLWVlbm85dnYxWmRZZmROVm1DbW81d3lIM1l0aV9paTJqWTJMT2lJMWVGWDJDOEloaWZIZzhEblYzM3lpVDZvUUFjZmpReXB5c1d3LTZTX24wRmNNdlhpWGNrMnZwWkJiVGR6R2E?oc=5)
 
 ---
 

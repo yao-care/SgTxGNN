@@ -44,6 +44,56 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 
 ## Related News (50)
 
+### [Can a Humidifier Help Your Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
+
+---
+
+### [Analysis of the Digital Therapeutics Market for Atopic Dermatitis Reveals Major Growth Opportunities](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeFhQdXpLamJLWEkzNGdqSmZBY2o5aHlfUlIycUYwVGJfVV9JbEoyMEo5aFVzTzBJR1NTZG1kbk1JbDcyZ0hDUDJ3YWpIZFg3eU1jTDVWc3dqSktKNTFYT3FYamxyRWw0WUFRV2d0WnhELXFIVVlJZG8xbkZtUjQ3SU5kQTVSTk9hNXdBYktvOWlJaHlz?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeFhQdXpLamJLWEkzNGdqSmZBY2o5aHlfUlIycUYwVGJfVV9JbEoyMEo5aFVzTzBJR1NTZG1kbk1JbDcyZ0hDUDJ3YWpIZFg3eU1jTDVWc3dqSktKNTFYT3FYamxyRWw0WUFRV2d0WnhELXFIVVlJZG8xbkZtUjQ3SU5kQTVSTk9hNXdBYktvOWlJaHlz?oc=5)
+
+---
+
+### [New Severity Score Improves Hand and Foot Dermatitis Assessment](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFQ2N3RRSV9qWWtiUS1PcnFuaFFLYW8xbGZzc3BRU1p1UlR3ZzhMaGlxdzNtQUlJRWFEZnB4alY2NzVKQ3hnZEJkLUlmWFpuekx6eW9FN191NjZlcHE1Y0VmMm9XOURjQTFJWThtdmttU09YR0lRc24wS3FOZkd5WDhKZ21HT2pGdUtrQ0Vzd01JUUtZSnJaOWFXRHVFdEt0ODIwWlVUQVZEWGIy?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFQ2N3RRSV9qWWtiUS1PcnFuaFFLYW8xbGZzc3BRU1p1UlR3ZzhMaGlxdzNtQUlJRWFEZnB4alY2NzVKQ3hnZEJkLUlmWFpuekx6eW9FN191NjZlcHE1Y0VmMm9XOURjQTFJWThtdmttU09YR0lRc24wS3FOZkd5WDhKZ21HT2pGdUtrQ0Vzd01JUUtZSnJaOWFXRHVFdEt0ODIwWlVUQVZEWGIy?oc=5)
+
+---
+
+### [Atopic dermatitis seeks a gap in the political agenda: PSOE, PP and Vox agree in calling for a national strategy](https://news.google.com/rss/articles/CBMimgJBVV95cUxPamdSWGdydXVDRFJtWkhwV0FmWHVrRDB2X2xGSzN2TS1pdGJwVGNHS1dsS2FlR2hucElWbU1Oamg2WHZLbkdIcG9jYnVnNzF2NkltcHF0S0RDTFZ3cHpDeDltMk5SMHFCVnROSjJFM1R2bFRaczJFeVlpbnhVVHVSUUJUaHVMa2dVbVBQdU1kRktGM3F0c2dtQ1RwUjZlT0E5QnVLUEpyM282MUJFcVlybnk5dC1xcHFKek85Tk93U09CSVFpRnU5YTQ4YUFmRUZfalZIV2d4VFV2bkhzZGxvWEx2YVVsbXFWRmkzWG8wVVlzNHB0bllBdUhpMGRNdm5tM0RsbUZNMHl4QlpjQzVudU4wdE81SDlMU1HSAZ8CQVVfeXFMTVM0UVZVZGtNM0JfeGVjTGk3NHdraU41LUVwRTQzaHo4ZFMxSXV0eEJDNWVtcFA1VEdhazF2U2R4bmViQTlac1NmZ3ZBWnFWTFBZQkJpS0pRb1pNeUREcjdGNGpFbWtWWTNGSnFMZzlYZW9OaGp4bjZWM0N5R3NSVkZFMkhfVEQ4YlREc21jQ1RhN3NISnV0bWQ5LWlGRV80blAxMUNGNllXUzZiS1ZpUWdSU0RNV1p2amNEVkN1M1BvcHhlODJyQzZrTXFrMnpQb2F3eDJOU1I2OFRaTVcwdmRmZGw2eWhsTFRGdHNmLVlzZWhscXgzOVI4cFhNakYzNGFKYTZMenpqR3d0cmN1RTZBSi1wQmRRMmhucVdWa0k?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMimgJBVV95cUxPamdSWGdydXVDRFJtWkhwV0FmWHVrRDB2X2xGSzN2TS1pdGJwVGNHS1dsS2FlR2hucElWbU1Oamg2WHZLbkdIcG9jYnVnNzF2NkltcHF0S0RDTFZ3cHpDeDltMk5SMHFCVnROSjJFM1R2bFRaczJFeVlpbnhVVHVSUUJUaHVMa2dVbVBQdU1kRktGM3F0c2dtQ1RwUjZlT0E5QnVLUEpyM282MUJFcVlybnk5dC1xcHFKek85Tk93U09CSVFpRnU5YTQ4YUFmRUZfalZIV2d4VFV2bkhzZGxvWEx2YVVsbXFWRmkzWG8wVVlzNHB0bllBdUhpMGRNdm5tM0RsbUZNMHl4QlpjQzVudU4wdE81SDlMU1HSAZ8CQVVfeXFMTVM0UVZVZGtNM0JfeGVjTGk3NHdraU41LUVwRTQzaHo4ZFMxSXV0eEJDNWVtcFA1VEdhazF2U2R4bmViQTlac1NmZ3ZBWnFWTFBZQkJpS0pRb1pNeUREcjdGNGpFbWtWWTNGSnFMZzlYZW9OaGp4bjZWM0N5R3NSVkZFMkhfVEQ4YlREc21jQ1RhN3NISnV0bWQ5LWlGRV80blAxMUNGNllXUzZiS1ZpUWdSU0RNV1p2amNEVkN1M1BvcHhlODJyQzZrTXFrMnpQb2F3eDJOU1I2OFRaTVcwdmRmZGw2eWhsTFRGdHNmLVlzZWhscXgzOVI4cFhNakYzNGFKYTZMenpqR3d0cmN1RTZBSi1wQmRRMmhucVdWa0k?oc=5)
+
+---
+
+### [Child’s Psoriasis-Like Rash Cleared While Dupilumab Continued](https://news.google.com/rss/articles/CBMijgFBVV95cUxQYXFLeXJ1MGp6ZXF5Sm00Uk1qeTBMX3g1YW1BWFZQT2lTOUZneVZoSExhLW52QnVhREViRDRJSHAwd1cxblVXYVNMVzI2MVEwZ1NPUXBwWnZmTUctM0J3UzZpWlQwRV95a1UyaUVWRk1iOVBJaUZYbnkyb2FJS2hqWWZDRi1jdGlmYVpOV3Rn?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Dupilumab</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxQYXFLeXJ1MGp6ZXF5Sm00Uk1qeTBMX3g1YW1BWFZQT2lTOUZneVZoSExhLW52QnVhREViRDRJSHAwd1cxblVXYVNMVzI2MVEwZ1NPUXBwWnZmTUctM0J3UzZpWlQwRV95a1UyaUVWRk1iOVBJaUZYbnkyb2FJS2hqWWZDRi1jdGlmYVpOV3Rn?oc=5)
+
+---
+
 ### [Akkermansia eased cartilage damage in a mouse osteoarthritis study](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2xIRWUwbm9KN0tBeWpqOER1NHlOVDY3NjhSNnJwVE41VzhXMnRRRUZUazFHMjNXa0NUeDA5TGVGTjliZFNrRFRqbDVCcW9SN1QzZnU4cnEzeUo1V0dDeHlZM25XRmo4NXFrM214aEZxZE02TjlyOUdTMXl6WG44SkdJcllqZWdrMWV3RExtYXc2UDBFZ0E?oc=5)
 
 2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
@@ -131,6 +181,16 @@ Source: [K24 Digital](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVG8wY
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
 
 Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sZE91X1BuaExNeDZVeDE0blhzN0VOYjNZLVJEN01zUnBGSTJOYnY3bXA0MDlZcFpUWlhBcFY5OVJTOWF6NDNCbnFNdw?oc=5)
+
+---
+
+### [University of Calgary - Experience Ventures Solutions Lab winners explore AI to improve dermatological care - Education News Canada](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT2hGczVSR2F6N2oyUmI5eEEwcnZocWxkRHBRSDFTWllkdi1xSE55RmFVbXpwZE03R1FvbldPejV6d1FxRjE1NjZRNTRhS2xSY2RvcFhKb2dHakRtQXZwUG5zQld2am5URG9YeXA0ZEJzM29ja0pjN1U5SFpNeW5NNC04RDJtcjBxNmhVaENlSEpoZlIwclpiRGJVVmtTRXpNN01UT21XYllvcXM5YjFRUC1YTHJ2Ui0zUklGc3lrV3d4Rk85VEVWeVhlTVYxYU10bXVrLWVKTVpmTXk2R1ExWTIwTmZ2MFFURnM0ai1xcEllcUR2ZGluWg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dermatological</span>
+
+<span class="news-basis">Link: “dermatological” → original (approved) indication</span>
+
+Source: [Education News Canada](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT2hGczVSR2F6N2oyUmI5eEEwcnZocWxkRHBRSDFTWllkdi1xSE55RmFVbXpwZE03R1FvbldPejV6d1FxRjE1NjZRNTRhS2xSY2RvcFhKb2dHakRtQXZwUG5zQld2am5URG9YeXA0ZEJzM29ja0pjN1U5SFpNeW5NNC04RDJtcjBxNmhVaENlSEpoZlIwclpiRGJVVmtTRXpNN01UT21XYllvcXM5YjFRUC1YTHJ2Ui0zUklGc3lrV3d4Rk85VEVWeVhlTVYxYU10bXVrLWVKTVpmTXk2R1ExWTIwTmZ2MFFURnM0ai1xcEllcUR2ZGluWg?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMijwJBVV95cUxQLV9yZVFlTF
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNDU2X2lHUDZMa19DcmczUE5rLVJpQ3B2RzVHellWb2dONHNVZ0lnX1ZaNDBJcnVXNmM4aWROUlZ4NE5WNTFHZDNXc0dmQXBFZUJCaEMxTFRMY21JVTBYaTlUcm9zaDdPeTBVY3FXS3FPOGlFekY1ZlJXVGZZeG9nZmhSS29pMkNIeDZCU0p3OUQ?oc=5)
-
----
-
-### [The Psoriasis Treatment Puzzle: Balancing Efficacy and Reality - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxONFZNa0VvemNSdTdBcW10ajBxX1hDRDNDaTFsLUs4MjFGZjhqZ2I0b3NfSENHeUlDdUNva3RYY21jbkhfYVc2aVVJMHZ6MkVXc3JuQmtJS1NfS2JBZHVMTW9pN05ZZHBHc1FMNzItQy1LZXhQT3ZySVE0LWF0ZHhSNDJLSzdnelZVMkpYZXJqQVFseFcwOVBsRng2VU1pZ29v?oc=5)
-
-2026-12-08 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxONFZNa0VvemNSdTdBcW10ajBxX1hDRDNDaTFsLUs4MjFGZjhqZ2I0b3NfSENHeUlDdUNva3RYY21jbkhfYVc2aVVJMHZ6MkVXc3JuQmtJS1NfS2JBZHVMTW9pN05ZZHBHc1FMNzItQy1LZXhQT3ZySVE0LWF0ZHhSNDJLSzdnelZVMkpYZXJqQVFseFcwOVBsRng2VU1pZ29v?oc=5)
-
----
-
-### [The inspiring teenager helping young arthritis patients through a tough winter](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09wSUxXQzhZeUpVVkFNbnloSkZhV3hXcWR2S1d3NVo0S294djlQNFg3TXlEVzZhMGJBQkh3azFGUjJJRnFQS0haMTd4Znd2UTM4T3BacUx2LUZUbC1kOGV4TnVTSzB0WlRxUEVhb2R5bldkTDE0UjZVV1BGb3VRQklwUEQtYXlQMWQxV2dlTlVCVGJ5bGVpdXlmeEZDNTRiakdZV3ZCMDQzU3ZrbElwVFJ3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [InYourArea](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09wSUxXQzhZeUpVVkFNbnloSkZhV3hXcWR2S1d3NVo0S294djlQNFg3TXlEVzZhMGJBQkh3azFGUjJJRnFQS0haMTd4Znd2UTM4T3BacUx2LUZUbC1kOGV4TnVTSzB0WlRxUEVhb2R5bldkTDE0UjZVV1BGb3VRQklwUEQtYXlQMWQxV2dlTlVCVGJ5bGVpdXlmeEZDNTRiakdZV3ZCMDQzU3ZrbElwVFJ3?oc=5)
-
----
-
-### [Ustekinumab Ranks Highest for Short-Term Pediatric Plaque Psoriasis Treatment](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
-
-2026-12-08 <span class="news-drug-tag">Ustekinumab</span> <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “ustekinumab” → the news mentions this drug; “psoriasis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
-
----
-
-### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
-
----
-
-### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
-
-2026-12-06 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">septic arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
-
----
-
-### [Lizzo Opens Up About Weight, Joint Pain And Finding A Healthier Balance - Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
-
-Source: [Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
 
 ---
 

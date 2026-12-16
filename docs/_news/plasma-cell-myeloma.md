@@ -3,7 +3,7 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 19 articles, 1 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 20 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [Frontline Myeloma: Optimizing CD38-Based Regimens in the Infusion Room - Oncology Nursing News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTmRYRURRX1BySTZmckFadE14RE9FZFhtQkFXdGtUNjg1OC1wOEF4eFhQT2Q5OFVURjZLdUZXbERWYjVONVVONlA5Q1pwT0J1cWpkUmI4ckRXRmc2bnVENG9MNHJsb294QklmMDZDWWVwV1RFNzh2Y2pHTEtjWEhQLVZsd0RVZHBqVThXajJrMXpIM3M1Z2RkNFExQjdKTWVEZUVlNUtzR2w?oc=5)
 
 2026-12-15
 
 Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTmRYRURRX1BySTZmckFadE14RE9FZFhtQkFXdGtUNjg1OC1wOEF4eFhQT2Q5OFVURjZLdUZXbERWYjVONVVONlA5Q1pwT0J1cWpkUmI4ckRXRmc2bnVENG9MNHJsb294QklmMDZDWWVwV1RFNzh2Y2pHTEtjWEhQLVZsd0RVZHBqVThXajJrMXpIM3M1Z2RkNFExQjdKTWVEZUVlNUtzR2w?oc=5)
+
+---
+
+### [MagnetisMM-32: Elranatamab Monotherapy Reduces Progression or Death Risk by 59% in Anti-CD38-Exposed Myeloma](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4eWtYVW5TQ1JrVkk2YzNiNUJ0QXdrekRBOUpIWkpYcU9kQW5FQXBVNjhaaUxuUWU5UHJxQW0xOG9BdEl2TGZNNmVBV1dTRWV2YTdudUZWd1BoYXJ3Vy00azhyT2NSS1pqS1FLY0RiQWx6UnFZU0FV?oc=5)
+
+2026-12-15
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4eWtYVW5TQ1JrVkk2YzNiNUJ0QXdrekRBOUpIWkpYcU9kQW5FQXBVNjhaaUxuUWU5UHJxQW0xOG9BdEl2TGZNNmVBV1dTRWV2YTdudUZWd1BoYXJ3Vy00azhyT2NSS1pqS1FLY0RiQWx6UnFZU0FV?oc=5)
 
 ---
 

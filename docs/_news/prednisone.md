@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Prednisone?">
-<strong>Prednisone</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
+<strong>Prednisone</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 <p><a href="{{ '/drugs/prednisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (46)
+
+### [Autoimmune Hepatitis Followed by Cholestatic Liver Injury in an Older Adult: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+---
+
+### [HAV and HEV Show Clearest, Still Unproven Links to Autoimmune Hepatitis](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmwzTDF1UFdhd3ZZaXdBWDd3YUl6ZG4yYVZNYzZEWEFwTTJpTU5XdkZPbG1rR3M2ZEIxc1A1by1qQU5rTFlmMVZ6clRxRmM3WVZuYU5Bd2xfOGZKbjFfNTJIZFR2ZzZ4R25DVzRjY0RNSWMtZEtpV0tqVEZyb3lXMXA1WTB6eE94SmQ3dmFLZzVreWhubGFPTjRlMA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmwzTDF1UFdhd3ZZaXdBWDd3YUl6ZG4yYVZNYzZEWEFwTTJpTU5XdkZPbG1rR3M2ZEIxc1A1by1qQU5rTFlmMVZ6clRxRmM3WVZuYU5Bd2xfOGZKbjFfNTJIZFR2ZzZ4R25DVzRjY0RNSWMtZEtpV0tqVEZyb3lXMXA1WTB6eE94SmQ3dmFLZzVreWhubGFPTjRlMA?oc=5)
+
+---
 
 ### [South Korean Study Finds Different Neurological Risks Across Checkpoint Inhibitors](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWRZMlBkYWt3S1FQcEdOYUlOY0o1bjR6dEZNSGJ5ZDIxUTE4YjZWWTZwaGJmWnpQOTdOWjg2aTViNnoxWjM1Um9YT0ZwT1VURFhlaDVWX1piSnlBSFp2dERoTkVJQUpvZVdPOXNwVDJ5Wl9odk5GRUpTNjkyekU0RzJZVGF6QnVLdVJheExjV3JNb0hKeFdGbENja3J6UWZkdDRDd0kwLWlJTVU?oc=5)
 
@@ -150,6 +170,16 @@ Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi2AFBVV95cU
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [Stocks Down Under](https://news.google.com/rss/articles/CBMib0FVX3lxTE12WGo3RVZWMHBpek9rLWVzcWd6WkN2NW44QzZ4enJjOU9Kb19oVkJQR243cU9OQjlKemliUzRqTzZxZVJfYXNpaFJKQ3ppNDVmMnBROUg3TlptUHZ5WnVvLWo3LW94T2g0SUh3eFVGUQ?oc=5)
+
+---
+
+### [Find Therapeutics Announces FDA Fast Track Designation for Tasronetide (FTX-101) for Relapsing Forms of Multiple Sclerosis - Business Wire](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMEpfeDVPcE4tVzllQ19kLURFYkNYQkdZaEVodllIVHMyeWJFcWZVNzBXVnhSeUM3ZElzYllzVXdFVjU2YXlBa2UzYlpnNS1VTUJ0M2R6bHlxYXFPbTRZWUtiR2dUSlhLYk1HWG55S1hiX3J1OEZodE9NQml4MDIzUkt0UkJqSC10bVN5S2JmNHBmVDJRRFIyT0V4YTA5RFJJb3V6bmtZWGtOb0p0bThoYWZoaUNlb1JUZFZxVWhFU1ZCSWl4TnIzdno5WE95M1BGNjdrRGJta2Y0WlBfZGU1M0R2VVB6LWdCRjZKSDJlWWpabERFN3lVdHNYNWJaaGJGSG1WYU1RQWo?oc=5)
+
+2026-12-10 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMEpfeDVPcE4tVzllQ19kLURFYkNYQkdZaEVodllIVHMyeWJFcWZVNzBXVnhSeUM3ZElzYllzVXdFVjU2YXlBa2UzYlpnNS1VTUJ0M2R6bHlxYXFPbTRZWUtiR2dUSlhLYk1HWG55S1hiX3J1OEZodE9NQml4MDIzUkt0UkJqSC10bVN5S2JmNHBmVDJRRFIyT0V4YTA5RFJJb3V6bmtZWGtOb0p0bThoYWZoaUNlb1JUZFZxVWhFU1ZCSWl4TnIzdno5WE95M1BGNjdrRGJta2Y0WlBfZGU1M0R2VVB6LWdCRjZKSDJlWWpabERFN3lVdHNYNWJaaGJGSG1WYU1RQWo?oc=5)
 
 ---
 

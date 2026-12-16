@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vitamin D. 0 predicted indications."
 permalink: /news/vitamin-d/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Vitamin D News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Vitamin D?">
-<strong>Vitamin D</strong> currently has <strong>16 news articles</strong>, with 0 predicted indications.
+<strong>Vitamin D</strong> currently has <strong>17 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Vitamin D with the latest he
 
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [How Daily Vitamin D Supplements May Affect Your Liver Health - Verywell Health](https://news.google.com/rss/articles/CBMidEFVX3lxTE5EUTFLbHFfdDcyWWk5WlR2M2J2OEhYeUlKQ2lHZjZoN0oyMGx6OXE1YXN2Z0xYWlo5RmMwRnlSd1A1SURTd3N0eVBwbldqeEI3NnZocVFZbkRCMlh1UEJTRnlkN3gwNEhYXzFuSUlvVkR1TVgx?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Vitamin D</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMidEFVX3lxTE5EUTFLbHFfdDcyWWk5WlR2M2J2OEhYeUlKQ2lHZjZoN0oyMGx6OXE1YXN2Z0xYWlo5RmMwRnlSd1A1SURTd3N0eVBwbldqeEI3NnZocVFZbkRCMlh1UEJTRnlkN3gwNEhYXzFuSUlvVkR1TVgx?oc=5)
+
+---
 
 ### [Vitamin D, Explained Simply: What Your Number Means and How Much You Really Need](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYTlvMUZQbDhxZ1ExNGxoTGp5c2t2RHdtOGRVdGRaOE1hVHp4b1hUWVplSzFXZVcyNjVmR2RWcnctaXgzS3JMaHU1RzZTdGE2bUdXa0xMOGZVdVk5LWFkZ3NrQ1V3c2hfVU1Pb0l5MDdRdEtxZ3V3WUQzemRxNHJEMlVVSU9rWWdseXlCM0s1UDFBQ2FwcmN4TlVWYmk3SlZSR0h0V1FJRFZpS29X?oc=5)
 

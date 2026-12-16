@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biotin. 2 predicted indications."
 permalink: /news/biotin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Biotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Biotin?">
-<strong>Biotin</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Biotin</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Analysis of Functional Dyspepsia Drug Market Size Forecasts Growth to $12.24 Billion by 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSV9OYVZuUHFpaG9CLUlwS0h4azJrYVpDakN2MDY3MVpna3hTUHkzbFpsWnRKa0JSRDR2MTFOZHV0NmhlbHNNeW1wYUxzVi1ZZGFWSWdnVG1kUTQ5bHY2T2wwZDlSZS1qTFRFbFM3QmNsSkIxcE1fOGx4d2xNSEQ5YlozSUV3aDVicWM2M0ZzTTh1RW5tQlNtUklISQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSV9OYVZuUHFpaG9CLUlwS0h4azJrYVpDakN2MDY3MVpna3hTUHkzbFpsWnRKa0JSRDR2MTFOZHV0NmhlbHNNeW1wYUxzVi1ZZGFWSWdnVG1kUTQ5bHY2T2wwZDlSZS1qTFRFbFM3QmNsSkIxcE1fOGx4d2xNSEQ5YlozSUV3aDVicWM2M0ZzTTh1RW5tQlNtUklISQ?oc=5)
+
+---
+
+### [Review Finds Early Trial Signals for Ear Stimulation in Dyspepsia and Sleep](https://news.google.com/rss/articles/CBMiogFBVV95cUxORG53LTY3ZVF6U2kxQXB1aWtiZjljRWhrT3RJSWsxVEppMm9tQlhKeVY0OThDTUhPdEJaTmw0a2VkY2t5RVJ3WTFCT2FhQVFHaklieWNmREUtVnFvRU56UDc0eGNLLU1jNEpLTWZvZHlCUFV2aDRqQ1k5RGR6ZWxNZFFKVlI4TlpNekt1NDBma21uM284T2E4V29IZVdwc1RXZGc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxORG53LTY3ZVF6U2kxQXB1aWtiZjljRWhrT3RJSWsxVEppMm9tQlhKeVY0OThDTUhPdEJaTmw0a2VkY2t5RVJ3WTFCT2FhQVFHaklieWNmREUtVnFvRU56UDc0eGNLLU1jNEpLTWZvZHlCUFV2aDRqQ1k5RGR6ZWxNZFFKVlI4TlpNekt1NDBma21uM284T2E4V29IZVdwc1RXZGc?oc=5)
+
+---
+
+### [Postmeal Stomach Signals Differ Across Scales in Dyspepsia Study](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnVtX2dxRzlIRy1LS01yT2gzNWdvWGlWTGlaTXZLcERwQUo5RFhJd2tKX0lJa3BEVGtQUHRVYVJUU0d2QVlyZ3p5SVdxRnNiSXRMMXJINW9LS0JENjZnbF9LaEJVY1h3eWVJdlZlWkc5U0pneDVZZXM0WWVXUXlxeVhqVmNmeWlUN0laTmxXWkxUYTQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnVtX2dxRzlIRy1LS01yT2gzNWdvWGlWTGlaTXZLcERwQUo5RFhJd2tKX0lJa3BEVGtQUHRVYVJUU0d2QVlyZ3p5SVdxRnNiSXRMMXJINW9LS0JENjZnbF9LaEJVY1h3eWVJdlZlWkc5U0pneDVZZXM0WWVXUXlxeVhqVmNmeWlUN0laTmxXWkxUYTQ?oc=5)
+
+---
 
 ### [“RHOP” Newbie Courtney Ajinça Was Told It Was Indigestion Before Heart Attacks Led to the Loss of Her Unborn Son - Baller Alert](https://news.google.com/rss/articles/CBMieEFVX3lxTE8zNjVZM01fdWVwYU55dWhLSi1SeW5MTUgwcUtKbngtdVNwd1R3cG5COGdNZFhuWmVZR0ZnXzVGUlQ0MEVXUTNteXdfR3N2X2ZxbHF3MU95MnlJSk1KZUpaODVIVm9GTUxhQU11ZGhtbUxhLXRXYTcwaA?oc=5)
 
