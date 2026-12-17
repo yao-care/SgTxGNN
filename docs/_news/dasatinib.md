@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Dasatinib News
@@ -45,7 +45,7 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-16 <span class="news-indication-tag">cancer</span>
+2026-12-17 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
 
@@ -55,7 +55,7 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 
 ### [Adding immunotherapy to chemotherapy improves outcomes for operable gastric cancer patients](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
 
-2026-12-16 <span class="news-indication-tag">cancer</span>
+2026-12-17 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
 

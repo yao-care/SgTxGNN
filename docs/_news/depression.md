@@ -3,9 +3,9 @@ layout: default
 title: "mental health (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mental health (depression). 18 articles, 2 related drugs."
+description: "Health news about mental health (depression). 19 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # mental health (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about mental health (depression)?">
-<strong>mental health (depression)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<strong>mental health (depression)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “mental health” and l
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
 
 2026-12-15
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
+
+---
+
+### [Anxiety and Depression – Health Challenges in Adolescence - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
+
+2026-12-15
+
+Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
 
 ---
 

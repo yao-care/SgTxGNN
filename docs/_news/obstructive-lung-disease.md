@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 11 articles, 3 related drugs."
+description: "Health news about COPD (obstructive lung disease). 12 articles, 3 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [COPD Pain’s Mortality Link Fades After Accounting for Disease Burden](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
 
@@ -94,6 +94,14 @@ Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rs
 2026-12-12
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmU1Z2lWRVg2RFFfVm45Rm56T0laVkkwN2NqUkhoeHBFRVlLdzBtZ0x1T2tlcU1FWFYxNG5BQ3ZiTEY2LWRFcm0xWWNYaUdqMnk3dWV5UzhvSG4tOG1NTDZqN1UtenNabENDN3Rfc3pyTlV1Vkh4bUttUUZrWTRJRkVJc0dnRkFjZmlzME0zZ0RKUWozM1hHZ1NySWE0MWVISl95MVFaQlZ5M3picHZfYmhvQTlzOTg5NWtMdFRGLVk2V0MtV1Y3ZlpHeUhSNU1hYloxSVVldXhoLTQ?oc=5)
+
+---
+
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
 
 ---
 

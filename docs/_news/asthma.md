@@ -3,9 +3,9 @@ layout: default
 title: "inhaler (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about inhaler (asthma). 8 articles, 3 related drugs."
+description: "Health news about inhaler (asthma). 9 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # inhaler (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about inhaler (asthma)?">
-<strong>inhaler (asthma)</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
+<strong>inhaler (asthma)</strong> currently has <strong>9 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “inhaler” and lists t
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [She thought she was healthy – until asthma left her gasping; KTPH clinic tackles adult-onset asthma](https://www.straitstimes.com/singapore/health/she-thought-she-was-healthy-until-asthma-left-her-gasping-ktph-clinic-tackles-adult-onset-asthma)
 
 2026-12-13
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/she-thought-she-was-healthy-until-asthma-left-her-gasping-ktph-clinic-tackles-adult-onset-asthma)
+
+---
+
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
 
 ---
 

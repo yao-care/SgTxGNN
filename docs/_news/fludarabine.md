@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Fludarabine News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-16 <span class="news-indication-tag">cancer</span>
+2026-12-17 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
@@ -56,11 +56,21 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 
 ### [Adding immunotherapy to chemotherapy improves outcomes for operable gastric cancer patients](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
 
-2026-12-16 <span class="news-indication-tag">cancer</span>
+2026-12-17 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
+
+---
+
+### [Anti-BCMA CAR-T Shows Comparable Outcomes in Older Myeloma Population](https://news.google.com/rss/articles/CBMipwFBVV95cUxQajZDRFdpTTRiWjV1amVURUZEVm1BME1CamlVUWJ2S2ZIU3NlRHVTOTB3dGNJbGZDWmZ6N3h3X0pmbW1XdWlzd3hUVnpJMU03a1FnUGdwRTNjaTJ0VG9GUy00NzM1ZmpOMHF4bDlGV2JmN1NNMEN1dHRjS2h0ZE9ITTNwZFktUTI3bnZoSzVaaE9KOFJSYms0a0xOcW54MnNzTWVsamUtNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMipwFBVV95cUxQajZDRFdpTTRiWjV1amVURUZEVm1BME1CamlVUWJ2S2ZIU3NlRHVTOTB3dGNJbGZDWmZ6N3h3X0pmbW1XdWlzd3hUVnpJMU03a1FnUGdwRTNjaTJ0VG9GUy00NzM1ZmpOMHF4bDlGV2JmN1NNMEN1dHRjS2h0ZE9ITTNwZFktUTI3bnZoSzVaaE9KOFJSYms0a0xOcW54MnNzTWVsamUtNA?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU
 <span class="news-basis">Link: “tumour” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZmlTOE9iOUFtVEJzSTVLVkNXazB0VkE3eVNNcEVVY3NVMmZmRFE3d0cyZzBzUUhaanhvVlREVDIxVzlWeS1JdE13ZlI3R3ZwdDV2c1IyT0ZaZkNuQ1Z5M1JuQjJHeEF6NTVjLS02SThkYUtud09EZ0o3Y1RrWFpXU2NBNUN6dkU?oc=5)
-
----
-
-### [Vivoryon announces a €7 million raise at €0.50 per share for a trial in diabetic kidney disease - Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3JzeXZLRTNGaWM4UXJmWWJ0aGljQVNaSEduOEtHMjJubEFSUWdBZWUxWTVFVmJWQXlVRWJtMWlyYmlGRkY3UGV4bmtNUzVDLUh3c1I5a3RqZkprUXB4TTF2Tkx1clFkQmJkQ2hab3BNYXppWmR6aUZwOWxmaktxUUNDOTJlNkFoY2JBQllXMEllX2FNSk1qV2lrSlJUOWhONDBvTE9CVFNEUU5NRVUtLVJKWGNPMHJ1MDN1bk9yVlRUREJPeWYwSTVkcDdVRnhQTG9jWmtjeV9NMTFuN0hlNWhNclFaWXFlLXFVdXd3OA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
-
-Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3JzeXZLRTNGaWM4UXJmWWJ0aGljQVNaSEduOEtHMjJubEFSUWdBZWUxWTVFVmJWQXlVRWJtMWlyYmlGRkY3UGV4bmtNUzVDLUh3c1I5a3RqZkprUXB4TTF2Tkx1clFkQmJkQ2hab3BNYXppWmR6aUZwOWxmaktxUUNDOTJlNkFoY2JBQllXMEllX2FNSk1qV2lrSlJUOWhONDBvTE9CVFNEUU5NRVUtLVJKWGNPMHJ1MDN1bk9yVlRUREJPeWYwSTVkcDdVRnhQTG9jWmtjeV9NMTFuN0hlNWhNclFaWXFlLXFVdXd3OA?oc=5)
 
 ---
 

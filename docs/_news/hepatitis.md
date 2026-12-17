@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "liver disease (hepatitis) News"
+title: "cirrhosis (hepatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about liver disease (hepatitis). 46 articles, 7 related drugs."
+description: "Health news about cirrhosis (hepatitis). 48 articles, 7 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# liver disease (hepatitis) News
+# cirrhosis (hepatitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about liver disease (hepatitis)?">
-<strong>liver disease (hepatitis)</strong> currently has <strong>46 news articles</strong> and 7 related drugs.
+<p class="key-answer" data-question="What news is there about cirrhosis (hepatitis)?">
+<strong>cirrhosis (hepatitis)</strong> currently has <strong>48 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “liver disease” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cirrhosis” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “liver disease” and l
 </ul>
 </div>
 
-## Related News (46)
+## Related News (48)
+
+### [Cirrhosis Complications Track Higher Odds of Same-Hospital Readmission](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjRGSldscjJobGlvRFZwM3M3Y2puR2NrMEFublpWYUtGTUpBWmZURnpUUlhqZW41YmU4dlJRa0NPUGZwNmtjTmctdTBtcjdLeHJiSHVkNDBYRVZnTmFtLTYwSm51SzhxQjVhX3ZCcXNuZm9XR3AyWVA5dkVjalg0Q0xnTDNJZU44SzhYWTNjYkJlNElybVZEcWdyNA?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjRGSldscjJobGlvRFZwM3M3Y2puR2NrMEFublpWYUtGTUpBWmZURnpUUlhqZW41YmU4dlJRa0NPUGZwNmtjTmctdTBtcjdLeHJiSHVkNDBYRVZnTmFtLTYwSm51SzhxQjVhX3ZCcXNuZm9XR3AyWVA5dkVjalg0Q0xnTDNJZU44SzhYWTNjYkJlNElybVZEcWdyNA?oc=5)
+
+---
 
 ### [Autoimmune Hepatitis Followed by Cholestatic Liver Injury in an Older Adult: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
 
@@ -49,6 +57,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bj
 2026-12-15
 
 Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5)
+
+---
+
+### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5)
+
+2026-12-14
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5) · [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5)
 
 ---
 

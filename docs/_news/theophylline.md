@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>30 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
 
 ### [Woman's sore throat was rare incurable cancer](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVRyemtCYnE0djFmQmJVUXJCOF9SVnpWLTFPSmdNc1NzX3NQcmlWeHJjMkMxNU9rRlQ5QVA2WGlBYmtkV0xBSW5kZHl6TDljVFZVUGZET0ZyankteFFSSmpEYWppOE9GMk52UkNYb1M5Y3drbVBPVXdPYk9rbHJfbWJBYjBfT3lKY2c?oc=5)
 
@@ -77,6 +77,16 @@ Source: [Корабелов.ІНФО](https://news.google.com/rss/articles/CBMi0
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDlxcDNNNkcxTk01UUpQZVYyTkZxRGlUZUM0WFExSmhZRkxWOHJGVzdJRTRiamhUV2h3dkhpSm5mYzIweWp0NUFJYUd2NU0wdWNyOTc3Y1NCRnVJOGY0VjRGVV9ad3dtc01UTEtKTXlsYnNBdjl2NThXUVpGMndFMU5xdTZUTnA2d1U0LVFSbk5OSzlfdzBOcTRTSGFDWVlUZUZiWEY0R0FrSkh2dDA4YnJkaEhCV2M?oc=5)
+
+---
+
+### [How to Stay Healthy on Campus This Respiratory Virus Season - American Lung Association](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Dems5b0VwVjRyRGZWYWZJVkdieXZwM3pSM3VyTzkwbkhpYXNnS1gzMFdyd1JYTlVJOUIxblZKNS1vQmUxQkFlMVdWcGRtZ1BfNHFMUVZ0XzY2YUdnVDdNODVLdG5rQQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [American Lung Association](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Dems5b0VwVjRyRGZWYWZJVkdieXZwM3pSM3VyTzkwbkhpYXNnS1gzMFdyd1JYTlVJOUIxblZKNS1vQmUxQkFlMVdWcGRtZ1BfNHFMUVZ0XzY2YUdnVDdNODVLdG5rQQ?oc=5)
 
 ---
 
@@ -157,6 +167,16 @@ Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rs
 <span class="news-basis">Link: “copd” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmU1Z2lWRVg2RFFfVm45Rm56T0laVkkwN2NqUkhoeHBFRVlLdzBtZ0x1T2tlcU1FWFYxNG5BQ3ZiTEY2LWRFcm0xWWNYaUdqMnk3dWV5UzhvSG4tOG1NTDZqN1UtenNabENDN3Rfc3pyTlV1Vkh4bUttUUZrWTRJRkVJc0dnRkFjZmlzME0zZ0RKUWozM1hHZ1NySWE0MWVISl95MVFaQlZ5M3picHZfYmhvQTlzOTg5NWtMdFRGLVk2V0MtV1Y3ZlpHeUhSNU1hYloxSVVldXhoLTQ?oc=5)
+
+---
+
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication; “copd” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
 
 ---
 

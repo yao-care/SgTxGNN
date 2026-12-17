@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Propafenone News
@@ -57,6 +57,16 @@ Source: [Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMi_wFB
 <span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQODEybHJCVVYtWDBiQVNQSDV1ZTB4akRPdEswUm1ka3h5Ql9aTEZBZFdWZTE4aGlrclNmckhZN2ZyYkNDQ0V0V3J4N0NVYlBoOG54MnZZbk56RGlHRXFrVjV3dzNPR2tPMnNFR0ppRkVEd3Jaa3ZaV3BHcmFsUG4yMU1DR2hjdDdQaG53RzYyXy1KSGdrTjNrLUNhYmhCRTNRY0tPMnlTTGd2LXkxX3RtVnhrUzFIRXFWS1B5UjBBTTJmRldoWXYyNWU5a2lYajcwTEdEd2tqUFRyTHJmUzY0?oc=5)
+
+---
+
+### [Clinical significance of the congenital heart disease-associated miRNA-mRNAs biomarker panel among infants of diabetic mothers](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSWJJWGcwT21rWG9uVG12V2ZrSnBWMGEzMHhYNlJ3UlhWQWZPU3pyVTd3cHFlTVl5c3FfaDBfaHdRZk4tcE10Q01PTWc0SURvSmdQblk3NjJv?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSWJJWGcwT21rWG9uVG12V2ZrSnBWMGEzMHhYNlJ3UlhWQWZPU3pyVTd3cHFlTVl5c3FfaDBfaHdRZk4tcE10Q01PTWc0SURvSmdQblk3NjJv?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [Eurasia Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOU
 <span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDMtTmlrYTlIc2JiaXUwUE9mS1hLVi1JLUhreHA2VW5pMFFmTEZSMHVOUjVyY3o0WTlSWGdLbWJmSlpYa2NzT09veXF2d21SNkJ4S2pVdER3YmI1bTFsYVU0eUcxREZScWF0UXVBNVpnTlJyZzRxOXZlR1cxYmFud0tMMWxCSzdLak5WTVJR?oc=5)
-
----
-
-### [Relief Cardiovascular raises $62M to develop smart heart failure implant](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXhwbmx5SlZ3aVdxQm9SM2xNSy1JN2dzcmRMNFg1MmdoZUdFNHpzVWRLRFRWdkNGNGFZT0taQkF6Rk1Xb0xjOTl0RkNKcWVQWWhwdjF3ckljZS1rT04xNEtocVVOekR0dy1BTGFJZ09Mc0RHRk4wYjJQUWk2Q2JUUnpuUEZfbGRpZzBDRmtjSDNPTUk3LU92ZWYzMThvcHU1?oc=5)
-
-2026-12-07 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [MassDevice](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXhwbmx5SlZ3aVdxQm9SM2xNSy1JN2dzcmRMNFg1MmdoZUdFNHpzVWRLRFRWdkNGNGFZT0taQkF6Rk1Xb0xjOTl0RkNKcWVQWWhwdjF3ckljZS1rT04xNEtocVVOekR0dy1BTGFJZ09Mc0RHRk4wYjJQUWk2Q2JUUnpuUEZfbGRpZzBDRmtjSDNPTUk3LU92ZWYzMThvcHU1?oc=5)
 
 ---
 

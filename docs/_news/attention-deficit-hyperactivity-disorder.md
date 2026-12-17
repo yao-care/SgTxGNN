@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about ADHD (attention deficit-hyperactivity disorder). 22 articles, 12 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) News
@@ -45,7 +45,7 @@ This page brings together the latest health news about “ADHD” and lists the 
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
-2026-12-16
+2026-12-17
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 

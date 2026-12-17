@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Ethambutol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>15 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cirrhosis</span> <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5) · [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5)
+
+---
 
 ### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQS0E0VWpZajU3amFaYnFoTWhLa0VYd2xhXzJsWWN3dVpFTC04R2xDRlRzNld5bDhvMnNSamVqaUFmVDB1TDZoYjJTNnJMR2R5ZXRYU0p5NnBkZGpKd3Z6aEQwZGNLcmltRE9QNkxYcWN6dXVhcFRVaWtYWTJWcnpEVkFWTnkwbkkwa3pNaGROMDh3U0d5NEQyMkdjU0M2NU8zeXRva09VdFQ3MXFJdmcyNzlOR2VTQjE3MnVOeWY1TW5FUFJSYi1xWUJhMFJpeUpXcjZGTHJXeEljd3V6SjNJdExfNUZtTm41M1g5U3NDY1VuXzhuYkN0dGtFUEdkTEhtd0FGT2M0emhNTTg?oc=5)
 
@@ -66,6 +76,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM
 <span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHRQSFNNQzNJRWQxUEowN2lrenB3MXZZR252OURhTm4tVGdjdFc1cEtsbl9TWEdrTWtrclExUXlMU051emJmLTZySFFTY21hZ2x3WXZoaWxPU3RlcWpIaG54RlhtWEhad0RoOTNyajFtNlhTeHVRTF8yUDIyemZBelhBM29VS0ZmUE1KNU1LU0RhcEY0RW5mTjZsOEc?oc=5)
+
+---
+
+### [Peritonitis | Abdominal Infection, Inflammation & Treatment](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZ1Q4OVhjeml5a2FIdUFSQ3gzUlhiS21jUmZfbHUtcXB0NXZGS29ZQmxzb1F1ellLQ0VhOE9CVm0wRjZhd0ZHRl9nWHVVRmV3dy1xRWoyVThtUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZ1Q4OVhjeml5a2FIdUFSQ3gzUlhiS21jUmZfbHUtcXB0NXZGS29ZQmxzb1F1ellLQ0VhOE9CVm0wRjZhd0ZHRl9nWHVVRmV3dy1xRWoyVThtUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about tumour (cancer). 50 articles, 22 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # tumour (cancer) News
@@ -55,7 +55,7 @@ This page brings together the latest health news about “tumour” and lists th
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-16
+2026-12-17
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
@@ -63,7 +63,7 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 
 ### [Adding immunotherapy to chemotherapy improves outcomes for operable gastric cancer patients](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
 
-2026-12-16
+2026-12-17
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
 

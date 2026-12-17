@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dolutegravir. 3 predicted indications."
 permalink: /news/dolutegravir/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Dolutegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Dolutegravir?">
-<strong>Dolutegravir</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
+<strong>Dolutegravir</strong> currently has <strong>26 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Dolutegravir with the latest
 <p><a href="{{ '/drugs/dolutegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### [From HIV to rabies Delhi records 17 090 deaths due to infectious and parasitic diseases in 2025 - The Week](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ3hPVkxWQ2RlRFhoWmtZYkpkbkVFWnM2cG4zNmctY212RTJ1Yks1UnV5c1VVZy1xWXJzZVlFa01vcU91bXowNURfejFaZW44dGM5bGhoLVMxS3psdTRtd0pmWTY1b2FwTmpLejFuQlExaVRrclJINmNQeUpveDk1NngtZUo2N1hQSWl2bmFGZW9ob3FPZ1N5aFpIS1pHZUtzNHE0QmlBLXNtSy1xUmc2UlJGczhtdWVtUEVzOGl1OUhSWWJEWUMtZ3BSZFpUZDg3akdSQmNYWVVIZ2F3RHpTUVE2SHlVSEFiX0pGNNIB8gFBVV95cUxPV21aQ0I1enlBU3FjQXRXZVZZME45b0EyYjE5Q1ViLXhDMjFSclZQZnRWLWtzZWJJcXBnMUZLNEJ6Nk1HNF85Uk4ydVlDQTdUd0EwemtDeU5EanlsTHZlaFAxSjg0TTktci1uVFFZVnBkZkg0Z214aDB6MUE4ZjZ0WWJTbENIX19wdzZmTUljUHZONThwVmRzdUg0YTktYUJuVzFVTGZBVWc0S3RiME1mTW5RWnNPX3FTandhekRPRW4wc1dKSF9tS01mYlp6Tl84bzdfQjNwM2lYaGhRelFXSVZrLV9rdnlrOVAyV0dOQ1JUdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ3hPVkxWQ2RlRFhoWmtZYkpkbkVFWnM2cG4zNmctY212RTJ1Yks1UnV5c1VVZy1xWXJzZVlFa01vcU91bXowNURfejFaZW44dGM5bGhoLVMxS3psdTRtd0pmWTY1b2FwTmpLejFuQlExaVRrclJINmNQeUpveDk1NngtZUo2N1hQSWl2bmFGZW9ob3FPZ1N5aFpIS1pHZUtzNHE0QmlBLXNtSy1xUmc2UlJGczhtdWVtUEVzOGl1OUhSWWJEWUMtZ3BSZFpUZDg3akdSQmNYWVVIZ2F3RHpTUVE2SHlVSEFiX0pGNNIB8gFBVV95cUxPV21aQ0I1enlBU3FjQXRXZVZZME45b0EyYjE5Q1ViLXhDMjFSclZQZnRWLWtzZWJJcXBnMUZLNEJ6Nk1HNF85Uk4ydVlDQTdUd0EwemtDeU5EanlsTHZlaFAxSjg0TTktci1uVFFZVnBkZkg0Z214aDB6MUE4ZjZ0WWJTbENIX19wdzZmTUljUHZONThwVmRzdUg0YTktYUJuVzFVTGZBVWc0S3RiME1mTW5RWnNPX3FTandhekRPRW4wc1dKSF9tS01mYlp6Tl84bzdfQjNwM2lYaGhRelFXSVZrLV9rdnlrOVAyV0dOQ1JUdw?oc=5)
+
+---
 
 ### [People living with HIV anxious after court nullifies Sh208bn Kenya-US health deal - Daily Nation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdzFXNjFuZHlmMGVoU3RSdEhOSDE3NjVQaDlUUVAzUkZHNWdJYzJqY25EZklCN01wcG5DeHF3M09zZ2JUMzBiNzV5MGZUajBMaVFmeDVZeG80d2s1b1NfWm5USGRrSGl6OUZNUlhaZUxsY0JpZWJMUlRneFhoVVJYTDU3eWdDV2dQSGdBUk80RUliQ3QyRzhoX2VPM2NWQm1iRFg4TVQ3QUIyTnBENWdCVGxGZWM0ZncwUHFkS3huTVR3R2M?oc=5)
 
@@ -54,6 +64,16 @@ Source: [Daily Nation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdzFX
 <span class="news-basis">Link: “hiv” → original (approved) indication</span>
 
 Source: [allAfrica.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZT3AteC1QalNuY0RYWHFiTHJRT0ZxbDlRQ2cxVjlENE4wWUt1aUx4bmdwMUdmaXM5ZEFsMERVS2hHWGkzemVTYURpOTZaUFlMazJXRE1zaWNkclE?oc=5)
+
+---
+
+### [History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 20 articles, 1 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 21 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Anti-BCMA CAR-T Shows Comparable Outcomes in Older Myeloma Population](https://news.google.com/rss/articles/CBMipwFBVV95cUxQajZDRFdpTTRiWjV1amVURUZEVm1BME1CamlVUWJ2S2ZIU3NlRHVTOTB3dGNJbGZDWmZ6N3h3X0pmbW1XdWlzd3hUVnpJMU03a1FnUGdwRTNjaTJ0VG9GUy00NzM1ZmpOMHF4bDlGV2JmN1NNMEN1dHRjS2h0ZE9ITTNwZFktUTI3bnZoSzVaaE9KOFJSYms0a0xOcW54MnNzTWVsamUtNA?oc=5)
+
+2026-12-16
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMipwFBVV95cUxQajZDRFdpTTRiWjV1amVURUZEVm1BME1CamlVUWJ2S2ZIU3NlRHVTOTB3dGNJbGZDWmZ6N3h3X0pmbW1XdWlzd3hUVnpJMU03a1FnUGdwRTNjaTJ0VG9GUy00NzM1ZmpOMHF4bDlGV2JmN1NNMEN1dHRjS2h0ZE9ITTNwZFktUTI3bnZoSzVaaE9KOFJSYms0a0xOcW54MnNzTWVsamUtNA?oc=5)
+
+---
 
 ### [Frontline Myeloma: Optimizing CD38-Based Regimens in the Infusion Room - Oncology Nursing News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTmRYRURRX1BySTZmckFadE14RE9FZFhtQkFXdGtUNjg1OC1wOEF4eFhQT2Q5OFVURjZLdUZXbERWYjVONVVONlA5Q1pwT0J1cWpkUmI4ckRXRmc2bnVENG9MNHJsb294QklmMDZDWWVwV1RFNzh2Y2pHTEtjWEhQLVZsd0RVZHBqVThXajJrMXpIM3M1Z2RkNFExQjdKTWVEZUVlNUtzR2w?oc=5)
 
