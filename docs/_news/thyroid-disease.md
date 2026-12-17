@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "goiter (thyroid disease) News"
+title: "thyroid (thyroid disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about goiter (thyroid disease). 3 articles, 1 related drugs."
+description: "Health news about thyroid (thyroid disease). 7 articles, 1 related drugs."
 permalink: /news/thyroid-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
-# goiter (thyroid disease) News
+# thyroid (thyroid disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about goiter (thyroid disease)?">
-<strong>goiter (thyroid disease)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about thyroid (thyroid disease)?">
+<strong>thyroid (thyroid disease)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “goiter” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “thyroid” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,45 @@ This page brings together the latest health news about “goiter” and lists th
 </ul>
 </div>
 
-## Related News (3)
+## Related News (7)
+
+### [Thyroid Changes Linked to Survival in a Single-Center Cancer Study](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRjNHUDQyb3A1TW9sUGRsMGtiWVI3RXZ5REU3aFRmOE5LUXR4bWNySnpVOFlEUFJlNkFtV2pKa3h0b1NldksyNmZWY1Y3VzV3NFZjVlpVZHMta2RIVzd1cHdFek9PY0IzUk9XS2d5ai1EeUF5d192UEFQQ1l5U3hGbGdncjFwSlFBZmhGdVZfTnNnei1hcXc?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRjNHUDQyb3A1TW9sUGRsMGtiWVI3RXZ5REU3aFRmOE5LUXR4bWNySnpVOFlEUFJlNkFtV2pKa3h0b1NldksyNmZWY1Y3VzV3NFZjVlpVZHMta2RIVzd1cHdFek9PY0IzUk9XS2d5ai1EeUF5d192UEFQQ1l5U3hGbGdncjFwSlFBZmhGdVZfTnNnei1hcXc?oc=5)
+
+---
+
+### [Suffering from Basedow for 10 years, a 68-year-old man has a thyroid tumor compressing his trachea, leaving only 4 mm](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeUVaN0trOS1GT2JpT2FfcDBUU1dXMG1HNVMxMGRXamNwblhSQnBSenN5UU1zaXpIS1VkTUEycGVIX0NTbGwzZ1I0Z3NKSFk0M05ZLXhpS3kxQ0Uzd2VFT2Y0V1dGMklhSnl6endSQ2V3bDM0T3gwN2RvLUR6NGh0bGlsS2VkLVdyOG1Fb08xdjZqWS0tNGhnT1VzYmkzb21xOXV0a21OQ01vbS1FQ2RiaUUwRlJVZnhFa1Z3aWVZQnJOZW5pRmZ5S1lfN0luVW1YYVFDLQ?oc=5)
+
+2026-12-12
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeUVaN0trOS1GT2JpT2FfcDBUU1dXMG1HNVMxMGRXamNwblhSQnBSenN5UU1zaXpIS1VkTUEycGVIX0NTbGwzZ1I0Z3NKSFk0M05ZLXhpS3kxQ0Uzd2VFT2Y0V1dGMklhSnl6endSQ2V3bDM0T3gwN2RvLUR6NGh0bGlsS2VkLVdyOG1Fb08xdjZqWS0tNGhnT1VzYmkzb21xOXV0a21OQ01vbS1FQ2RiaUUwRlJVZnhFa1Z3aWVZQnJOZW5pRmZ5S1lfN0luVW1YYVFDLQ?oc=5)
+
+---
+
+### [Your Thyroid’s Role in Pregnancy - UNC Health Talk](https://news.google.com/rss/articles/CBMieEFVX3lxTE9UMjBSenpicV9MNjlSaURTTEFoSmFhQkVsVlk1UGlCWXJIMWkwMFUwTEVEOGsza0phbXNiT1p1ZXp2dlFjd1ZJVDY4SEt3d2lzcVUtOE9saTVjVVZyTjZDQTVMS3NQeDRzeE45ajg2b1BnUlJuYXo0MtIBfkFVX3lxTE1uMkN2SHBGei1wYVh1RkU2aWRMRkRsaGtkck1YLWthVDZSOEs0Y3lNYlZxT2MyeVpORl9aTl9va2p5V1g0Q3JKOHlxdU8wLUZGTmhjcjJQdkU5cWdnLUNfbm51dDgza25iZEhyRkhZcmV6YndCY0FRNzh6Z2FuQQ?oc=5)
+
+2026-12-11
+
+Source: [UNC Health Talk](https://news.google.com/rss/articles/CBMieEFVX3lxTE9UMjBSenpicV9MNjlSaURTTEFoSmFhQkVsVlk1UGlCWXJIMWkwMFUwTEVEOGsza0phbXNiT1p1ZXp2dlFjd1ZJVDY4SEt3d2lzcVUtOE9saTVjVVZyTjZDQTVMS3NQeDRzeE45ajg2b1BnUlJuYXo0MtIBfkFVX3lxTE1uMkN2SHBGei1wYVh1RkU2aWRMRkRsaGtkck1YLWthVDZSOEs0Y3lNYlZxT2MyeVpORl9aTl9va2p5V1g0Q3JKOHlxdU8wLUZGTmhjcjJQdkU5cWdnLUNfbm51dDgza25iZEhyRkhZcmV6YndCY0FRNzh6Z2FuQQ?oc=5)
+
+---
 
 ### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
 
 2026-12-11
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
+
+---
+
+### [How Often to Check Thyroid Levels: 2026 Schedule - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZHdCUUhTdkRiT2xOVHBQMDZyZmh6UDBDZzlXcTgzV1V4UkhPXzZZVWxYb1RJQnZGSXRwdVdjVU9fMVhSUGlaRnNmT0tkckU1Tk1CR3p4R2ROY1lma3Z6UDN1QlJSTUFEVUhjb3FLSHhIYlIxaDc3YUhHeDk5OVpGUVBR?oc=5)
+
+2026-12-11
+
+Source: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZHdCUUhTdkRiT2xOVHBQMDZyZmh6UDBDZzlXcTgzV1V4UkhPXzZZVWxYb1RJQnZGSXRwdVdjVU9fMVhSUGlaRnNmT0tkckU1Tk1CR3p4R2ROY1lma3Z6UDN1QlJSTUFEVUhjb3FLSHhIYlIxaDc3YUhHeDk5OVpGUVBR?oc=5)
 
 ---
 

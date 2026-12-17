@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (24)
 
 ### [GLP-1 Drugs Linked to Lower Bowel Obstruction Hazard After Bariatric Surgery](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
 
@@ -54,6 +54,96 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb
 
 ---
 
+### [Genetic Study Maps Opposing and Shared Cardiomyopathy Risks](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFZ4NkZhclJNZjl0azlZbDdsX09SV1ZUVjVBalpzZUxoNVlkTGtyN0V4cGJmNWh4WjY4X0tWUk9LNEFlQ2dVcVRfYThsZ3d2X202RXNxSXBDWGRuaVZBMnQydmZDNlFrNWlKRVFkX3ZRNEtBdHo1aGdhMGJnZlFPNWU0V19DNDBuZkFMZg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFZ4NkZhclJNZjl0azlZbDdsX09SV1ZUVjVBalpzZUxoNVlkTGtyN0V4cGJmNWh4WjY4X0tWUk9LNEFlQ2dVcVRfYThsZ3d2X202RXNxSXBDWGRuaVZBMnQydmZDNlFrNWlKRVFkX3ZRNEtBdHo1aGdhMGJnZlFPNWU0V19DNDBuZkFMZg?oc=5)
+
+---
+
+### [Hypertrophic Cardiomyopathy Program at TGH and USF Health - Tampa Bay 28](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Tampa Bay 28](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5)
+
+---
+
+### [Non-Obstructive Hypertrophic Cardiomyopathy Market 2026:](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5)
+
+---
+
+### [Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">intestinal obstruction</span>
+
+<span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
+
+---
+
+### [Cardiomyopathy Genetic Differences Offer Precision Medicine Hope - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkJudTJzNm90XzBOWXNPZU91dkpJazdyZTQyS2RObm96amhPUTRveFZ0U1NXT3JhbU44OHVySmdVaDV4Tm1odnhBSExvanFmdVZmQnhVdG9scFdLa24yekV3M183d1VRUVJQaHdKT2FTckxybS1RVVdKeDVheXBCeGhNcXZMUmd4ZXh1NHY0UkdOamNpZjg2dzVyLTlWV3pJaFlhY0VuWHhwWU9wc0hNdlk4dmZESmRSV2d0RlB1eC1sX3BZVy1yZGRabw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkJudTJzNm90XzBOWXNPZU91dkpJazdyZTQyS2RObm96amhPUTRveFZ0U1NXT3JhbU44OHVySmdVaDV4Tm1odnhBSExvanFmdVZmQnhVdG9scFdLa24yekV3M183d1VRUVJQaHdKT2FTckxybS1RVVdKeDVheXBCeGhNcXZMUmd4ZXh1NHY0UkdOamNpZjg2dzVyLTlWV3pJaFlhY0VuWHhwWU9wc0hNdlk4dmZESmRSV2d0RlB1eC1sX3BZVy1yZGRabw?oc=5)
+
+---
+
+### [Could You Have a Bowel Obstruction? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGtnTW1OUUxxSXVFWWk2MjJ1UkE4M1pRREpmVjRFOGZMR0VoQmYweG1EWElzSEVULXJhcFlSTWF1S3FRQW1UMngxOFdqX01LZUhYWlctYmpabDlPR0Qxc1U1S1ZGdHRKYTU3cmFUN3ZjcWFva0xkQ2l1ZXFRQWpkck5CRWFZWXYxRE5FLUVFUU9yN0xadWwybmxFM1FsbUk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGtnTW1OUUxxSXVFWWk2MjJ1UkE4M1pRREpmVjRFOGZMR0VoQmYweG1EWElzSEVULXJhcFlSTWF1S3FRQW1UMngxOFdqX01LZUhYWlctYmpabDlPR0Qxc1U1S1ZGdHRKYTU3cmFUN3ZjcWFva0xkQ2l1ZXFRQWpkck5CRWFZWXYxRE5FLUVFUU9yN0xadWwybmxFM1FsbUk?oc=5)
+
+---
+
+### [Hypertrophic Cardiomyopathy Referrals Can Mean 8-Month Waits - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMmpwZDFoaDNyRXVvS1VQS2NFX013UGtMTDJoR2J5d05WZUxBdUkzeEJNLW0yM3BmTjFRVk9QQzV6a28zaWg3NVdrVnZhTlV1d2dKT2FXZG1uTE1pU0laS2V6LUVKSUp2Q3pxUE96U2V2UFVaNjdHVUVkbDlkNm9teGpBc3p2cjdPdzFUcWFqcw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMmpwZDFoaDNyRXVvS1VQS2NFX013UGtMTDJoR2J5d05WZUxBdUkzeEJNLW0yM3BmTjFRVk9QQzV6a28zaWg3NVdrVnZhTlV1d2dKT2FXZG1uTE1pU0laS2V6LUVKSUp2Q3pxUE96U2V2UFVaNjdHVUVkbDlkNm9teGpBc3p2cjdPdzFUcWFqcw?oc=5)
+
+---
+
+### [Acute Small Bowel Obstruction Associated With a Benign Mesothelial-Lined Ileal Cyst in a Two-Year-Old Boy: A Case Report](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOa2VYenBxX2pVTlAwSnlkaVJfbHZSREJSMHVqQmUzb29rNzdCdXNPVEVTMFZNekFvaHNhMXRuU29SeWRQa09XTlF5d0MtbEc3ckY4Um1yazNRZ0hTeFRuM0tOazBRbTJhOUpDYVFWUGoxcmMwV21ZckE5bEwtMUt4a2g1T19Lay1ITUJ6NkhNNlkwZjJsZUtUQ0hyb284dmNsTXB1aHcyYjNmbkZVNVl5VjBNYm5rbFNkXzhoZXpiZUd1OFZUdHNvU1YyeHhpbVNxczFUak1MbHprSmZXOWZZTHA3cGt3dkxwdmRzcnZDcjR3R2JlZ0I4cllPSzktUXppRGZITk5ZN0g?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOa2VYenBxX2pVTlAwSnlkaVJfbHZSREJSMHVqQmUzb29rNzdCdXNPVEVTMFZNekFvaHNhMXRuU29SeWRQa09XTlF5d0MtbEc3ckY4Um1yazNRZ0hTeFRuM0tOazBRbTJhOUpDYVFWUGoxcmMwV21ZckE5bEwtMUt4a2g1T19Lay1ITUJ6NkhNNlkwZjJsZUtUQ0hyb284dmNsTXB1aHcyYjNmbkZVNVl5VjBNYm5rbFNkXzhoZXpiZUd1OFZUdHNvU1YyeHhpbVNxczFUak1MbHprSmZXOWZZTHA3cGt3dkxwdmRzcnZDcjR3R2JlZ0I4cllPSzktUXppRGZITk5ZN0g?oc=5)
+
+---
+
+### [HAYA Therapeutics Completes Part 1 of Phase 1 Trial of HTX-001 with Favorable Safety Profile and Doses First Patient with Nonobstructive Hypertrophic Cardiomyopathy (nHCM) - Business Wire](https://news.google.com/rss/articles/CBMiygJBVV95cUxOSUE2aFdOSXlielZWeFRuNzd5TmxjQnhzQzNTeV9pb0cxUWNiZHNDcWgzaXF6YUkwRWFDYWgwRlpBUXQzcmhZTHNKY3U1c0ljOTNHbW04bHdKVERPcVN5M01Pb0p1Y2pxQnVLN3dLdDZIZ0ZVaTVkZ0ZXaDVwbG5PQjE1NUp5U1F2RURDWmFsa2xKNFN4YXhfOXpvdWRFeXRVSUFJZXFTSDdOOC1Nd1pqM1FSS2RfUGJFTHVjVHdILUFaXzRpRUEzN0thRXp0YWhIRFAyR2FPNUtDZnViSEZ0QlFVemdqT0NWbHg4SFJnWXdKNWpGeFlIY2tjNXlFMEdHY0xVQ1h2bHYwbXc2UVNIY0lVVnNfSUdqWllfXzNUUHFqd3NuVld0R1hrVlNfaEU4RWtIOXJvUjBTZkstbUNRVDRORE5ENU1NNGc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMiygJBVV95cUxOSUE2aFdOSXlielZWeFRuNzd5TmxjQnhzQzNTeV9pb0cxUWNiZHNDcWgzaXF6YUkwRWFDYWgwRlpBUXQzcmhZTHNKY3U1c0ljOTNHbW04bHdKVERPcVN5M01Pb0p1Y2pxQnVLN3dLdDZIZ0ZVaTVkZ0ZXaDVwbG5PQjE1NUp5U1F2RURDWmFsa2xKNFN4YXhfOXpvdWRFeXRVSUFJZXFTSDdOOC1Nd1pqM1FSS2RfUGJFTHVjVHdILUFaXzRpRUEzN0thRXp0YWhIRFAyR2FPNUtDZnViSEZ0QlFVemdqT0NWbHg4SFJnWXdKNWpGeFlIY2tjNXlFMEdHY0xVQ1h2bHYwbXc2UVNIY0lVVnNfSUdqWllfXzNUUHFqd3NuVld0R1hrVlNfaEU4RWtIOXJvUjBTZkstbUNRVDRORE5ENU1NNGc?oc=5)
+
+---
+
 ### [FDA Expands Pombiliti Plus Opfolda Approval to Adolescents 12 Years and Older With Late-Onset Pompe Disease](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM1M2Um9Hdm9pWHFWTEtQZkdvTWdmejAwOTFWNWtLa3plakxreldKVDJiRUlqYkhNOTM2cW9McndUNDF5OTBsWXdtVXY5dmFHS2N4Ykw3WUE3eGlvQmJibXVud2s2MVRCSURmSkNLMlpWQjF1TW5Hak55RmtvWENrNEoxTFVQWk04QW93VE5nS0p3N1JEMWxyNGlEWlRLM0Q3WTB0SGpoalJpSy1FOU8wSlViNWtZdWFIR2lIVXdEYzJqa0lRZEtjZ29R?oc=5)
 
 2026-12-15 <span class="news-indication-tag">Pompe disease</span>
@@ -61,6 +151,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb
 <span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
 
 Source: [NeurologyLive](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM1M2Um9Hdm9pWHFWTEtQZkdvTWdmejAwOTFWNWtLa3plakxreldKVDJiRUlqYkhNOTM2cW9McndUNDF5OTBsWXdtVXY5dmFHS2N4Ykw3WUE3eGlvQmJibXVud2s2MVRCSURmSkNLMlpWQjF1TW5Hak55RmtvWENrNEoxTFVQWk04QW93VE5nS0p3N1JEMWxyNGlEWlRLM0Q3WTB0SGpoalJpSy1FOU8wSlViNWtZdWFIR2lIVXdEYzJqa0lRZEtjZ29R?oc=5)
+
+---
+
+### [The Hypertrophic Cardiomyopathy Treatment Market is Projected to Grow Rapidly at a 5.4% CAGR Until 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ1VRRmJBU2twcl84RUViNTV1ZnR4ZUs5aFZmOGNaWHI5ZGlVZlRCR09tRUdmSUtEdktBeFlyRlpRREppcUtzdmhEdDdxUDlzUDg3a1JMNG9QN2ZtY09KbUtfWENRS2NWVTY0RVhEaG5ZeUJMOTV1SUdYMlJ0X0pDMk5BZkI5Q0lqX0duUEVBOEpKSDJHdTl6dkp2bFVYTnpHQzdmcW9jX3RDcW9XaGt5ZlZOM3pJSEkwREQzMFhzM3BxYnprUDJUQ1o4aEItT3g1VS1HSFV1MmdUWHpoVnpDZ29KWQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ1VRRmJBU2twcl84RUViNTV1ZnR4ZUs5aFZmOGNaWHI5ZGlVZlRCR09tRUdmSUtEdktBeFlyRlpRREppcUtzdmhEdDdxUDlzUDg3a1JMNG9QN2ZtY09KbUtfWENRS2NWVTY0RVhEaG5ZeUJMOTV1SUdYMlJ0X0pDMk5BZkI5Q0lqX0duUEVBOEpKSDJHdTl6dkp2bFVYTnpHQzdmcW9jX3RDcW9XaGt5ZlZOM3pJSEkwREQzMFhzM3BxYnprUDJUQ1o4aEItT3g1VS1HSFV1MmdUWHpoVnpDZ29KWQ?oc=5)
+
+---
+
+### [The Hypertrophic Cardiomyopathy (HCM) Therapeutics Market is Projected to Reach $1.62 Billion by 2030 - EIN News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWhuWmItd0RudThoTWR4bk1DRTFfclI5YXM1Ty11aGJ0VG5kbXAybnhLdU95S292c2N2cTloVWl4anh3R1hsQnM5NjNPZHhDZ1pQc1dCVVNVVU5VR2ZfZWQ4ZVZ2d3hfcHNDeVIyNUw3N1piQmJlY2t6YlRjRXJZZW5jRXhXQWZRX1ZHc2Y5TlJjRFdrZGl1bTFRQ1ctSTJqcVg3WkJhVFh6bGVFXzB5cmd1VjZ0dEo2SW9SSloxSHZoWVZ0TkV0ZHJlUTZ6d0xKYnY2VjZGaw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWhuWmItd0RudThoTWR4bk1DRTFfclI5YXM1Ty11aGJ0VG5kbXAybnhLdU95S292c2N2cTloVWl4anh3R1hsQnM5NjNPZHhDZ1pQc1dCVVNVVU5VR2ZfZWQ4ZVZ2d3hfcHNDeVIyNUw3N1piQmJlY2t6YlRjRXJZZW5jRXhXQWZRX1ZHc2Y5TlJjRFdrZGl1bTFRQ1ctSTJqcVg3WkJhVFh6bGVFXzB5cmd1VjZ0dEo2SW9SSloxSHZoWVZ0TkV0ZHJlUTZ6d0xKYnY2VjZGaw?oc=5)
 
 ---
 

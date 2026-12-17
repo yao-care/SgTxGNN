@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (13)
+
+### [Updated AHA guideline offers recommendations for treating adults with intracerebral hemorrhage - McKnight's Long-Term Care News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQi1URXdTR2NVaU5wQjVTbmpmM1drQ0doTS1DUnRkRGozc29yYzhMb3QwWVgzWS14US1lZ2pGSWhxV0EzcmRaOHplSm9RMW5uNEh1Vkd5ZkFtNFdFbnNTLThHZGV3M3kyeVRfV2w4RnhwQWV1LTAwemhUYk9lVGF5SWdHaXd3OS1URlc3YnNEenFFWlRyNUY4ekkxSW5VNF9YNmEtLXBqOGFVWVlHLWMxbk13aGowUUpzbFdoTFFNZzVPVWF4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [McKnight's Long-Term Care News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQi1URXdTR2NVaU5wQjVTbmpmM1drQ0doTS1DUnRkRGozc29yYzhMb3QwWVgzWS14US1lZ2pGSWhxV0EzcmRaOHplSm9RMW5uNEh1Vkd5ZkFtNFdFbnNTLThHZGV3M3kyeVRfV2w4RnhwQWV1LTAwemhUYk9lVGF5SWdHaXd3OS1URlc3YnNEenFFWlRyNUY4ekkxSW5VNF9YNmEtLXBqOGFVWVlHLWMxbk13aGowUUpzbFdoTFFNZzVPVWF4?oc=5)
+
+---
+
+### [US Guidelines Tighten Intracerebral Hemorrhage Standards](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBHenFtWWhPX0FhSEhwYURaeVpSRGJicXRRdXBKTVZ4OTY4N201REpDZmIyRm1hcFRScW9KSzNTbXh0ZHZWVklJMzRhN2djdXRQaUNPMUhYMEZCbmRQQXZXZ0prR2JfS2hTQ2x6Z2V4cWxmcUxNWktRYXQ0NjgwSGJOLXdOeWp0YWxj?oc=5)
+
+2026-12-17 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [TCTMD.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBHenFtWWhPX0FhSEhwYURaeVpSRGJicXRRdXBKTVZ4OTY4N201REpDZmIyRm1hcFRScW9KSzNTbXh0ZHZWVklJMzRhN2djdXRQaUNPMUhYMEZCbmRQQXZXZ0prR2JfS2hTQ2x6Z2V4cWxmcUxNWktRYXQ0NjgwSGJOLXdOeWp0YWxj?oc=5)
+
+---
+
+### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
+
+---
+
+### [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [professional.heart.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5)
+
+---
+
+### [Genome-wide association study identifies risk loci for intracerebral hemorrhage in 2,024,474 individuals primarily of European and East Asian ancestry](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15N0xXNmFHZW1WWTY5TWE3dFdoaXV2Wm40N29PZVRySmJUcTBBeUoyWHg3NUE5dTdCVVptYV94ei1jVEZ5OFEwYll0ZFJDZ2VLd1NOaFRqOFUtRXBRYlVJ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15N0xXNmFHZW1WWTY5TWE3dFdoaXV2Wm40N29PZVRySmJUcTBBeUoyWHg3NUE5dTdCVVptYV94ei1jVEZ5OFEwYll0ZFJDZ2VLd1NOaFRqOFUtRXBRYlVJ?oc=5)
+
+---
 
 ### [Devon building firm fined £32k after carpenter suffered brain bleed in roof fall - Devon Live](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnFpNC1MdGRXUXRhb1p5TDVsVWRZVDVIeVZ1RThvbUJWVVNkQ3lNckpOZjVJVUswcDlYWnQyS1ZqbnViVzFXXzZMVDlPZDZHV1lwVnBsblRESG5NTGNOZTd1U29adHVYeTh3YS1VRk1YemlOYlBKV1paY1g0Qk5oTG5ITVExVFHSAYwBQVVfeXFMTW5xUHlFZjFPTGRrbE9mc0JNTW9fWjlUc1hLOHdPNWZxVzBPbHBxVkFwU1NNNGlNUVFQU0ZZOU05dGNqVnUxeTBkTHFTaHV3SnE0dnZsLWtndm5sS0pEbVVVOE5mbUlPdFdBd2JGUlBvdTZpdnRhZVhnbVRNU3l6MmtyRkdKTTdnUDhscTI?oc=5)
 

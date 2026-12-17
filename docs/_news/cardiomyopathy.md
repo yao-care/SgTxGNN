@@ -3,9 +3,9 @@ layout: default
 title: "cardiomyopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiomyopathy. 4 articles, 1 related drugs."
+description: "Health news about cardiomyopathy. 12 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # cardiomyopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about cardiomyopathy?">
-<strong>cardiomyopathy</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>cardiomyopathy</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “cardiomyopathy” and 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (12)
+
+### [Genetic Study Maps Opposing and Shared Cardiomyopathy Risks](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFZ4NkZhclJNZjl0azlZbDdsX09SV1ZUVjVBalpzZUxoNVlkTGtyN0V4cGJmNWh4WjY4X0tWUk9LNEFlQ2dVcVRfYThsZ3d2X202RXNxSXBDWGRuaVZBMnQydmZDNlFrNWlKRVFkX3ZRNEtBdHo1aGdhMGJnZlFPNWU0V19DNDBuZkFMZg?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFZ4NkZhclJNZjl0azlZbDdsX09SV1ZUVjVBalpzZUxoNVlkTGtyN0V4cGJmNWh4WjY4X0tWUk9LNEFlQ2dVcVRfYThsZ3d2X202RXNxSXBDWGRuaVZBMnQydmZDNlFrNWlKRVFkX3ZRNEtBdHo1aGdhMGJnZlFPNWU0V19DNDBuZkFMZg?oc=5)
+
+---
+
+### [Hypertrophic Cardiomyopathy Program at TGH and USF Health - Tampa Bay 28](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5)
+
+2026-12-16
+
+Source: [Tampa Bay 28](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5)
+
+---
+
+### [Non-Obstructive Hypertrophic Cardiomyopathy Market 2026:](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5)
+
+---
+
+### [Cardiomyopathy Genetic Differences Offer Precision Medicine Hope - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkJudTJzNm90XzBOWXNPZU91dkpJazdyZTQyS2RObm96amhPUTRveFZ0U1NXT3JhbU44OHVySmdVaDV4Tm1odnhBSExvanFmdVZmQnhVdG9scFdLa24yekV3M183d1VRUVJQaHdKT2FTckxybS1RVVdKeDVheXBCeGhNcXZMUmd4ZXh1NHY0UkdOamNpZjg2dzVyLTlWV3pJaFlhY0VuWHhwWU9wc0hNdlk4dmZESmRSV2d0RlB1eC1sX3BZVy1yZGRabw?oc=5)
+
+2026-12-16
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkJudTJzNm90XzBOWXNPZU91dkpJazdyZTQyS2RObm96amhPUTRveFZ0U1NXT3JhbU44OHVySmdVaDV4Tm1odnhBSExvanFmdVZmQnhVdG9scFdLa24yekV3M183d1VRUVJQaHdKT2FTckxybS1RVVdKeDVheXBCeGhNcXZMUmd4ZXh1NHY0UkdOamNpZjg2dzVyLTlWV3pJaFlhY0VuWHhwWU9wc0hNdlk4dmZESmRSV2d0RlB1eC1sX3BZVy1yZGRabw?oc=5)
+
+---
+
+### [Hypertrophic Cardiomyopathy Referrals Can Mean 8-Month Waits - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMmpwZDFoaDNyRXVvS1VQS2NFX013UGtMTDJoR2J5d05WZUxBdUkzeEJNLW0yM3BmTjFRVk9QQzV6a28zaWg3NVdrVnZhTlV1d2dKT2FXZG1uTE1pU0laS2V6LUVKSUp2Q3pxUE96U2V2UFVaNjdHVUVkbDlkNm9teGpBc3p2cjdPdzFUcWFqcw?oc=5)
+
+2026-12-15
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMmpwZDFoaDNyRXVvS1VQS2NFX013UGtMTDJoR2J5d05WZUxBdUkzeEJNLW0yM3BmTjFRVk9QQzV6a28zaWg3NVdrVnZhTlV1d2dKT2FXZG1uTE1pU0laS2V6LUVKSUp2Q3pxUE96U2V2UFVaNjdHVUVkbDlkNm9teGpBc3p2cjdPdzFUcWFqcw?oc=5)
+
+---
+
+### [HAYA Therapeutics Completes Part 1 of Phase 1 Trial of HTX-001 with Favorable Safety Profile and Doses First Patient with Nonobstructive Hypertrophic Cardiomyopathy (nHCM) - Business Wire](https://news.google.com/rss/articles/CBMiygJBVV95cUxOSUE2aFdOSXlielZWeFRuNzd5TmxjQnhzQzNTeV9pb0cxUWNiZHNDcWgzaXF6YUkwRWFDYWgwRlpBUXQzcmhZTHNKY3U1c0ljOTNHbW04bHdKVERPcVN5M01Pb0p1Y2pxQnVLN3dLdDZIZ0ZVaTVkZ0ZXaDVwbG5PQjE1NUp5U1F2RURDWmFsa2xKNFN4YXhfOXpvdWRFeXRVSUFJZXFTSDdOOC1Nd1pqM1FSS2RfUGJFTHVjVHdILUFaXzRpRUEzN0thRXp0YWhIRFAyR2FPNUtDZnViSEZ0QlFVemdqT0NWbHg4SFJnWXdKNWpGeFlIY2tjNXlFMEdHY0xVQ1h2bHYwbXc2UVNIY0lVVnNfSUdqWllfXzNUUHFqd3NuVld0R1hrVlNfaEU4RWtIOXJvUjBTZkstbUNRVDRORE5ENU1NNGc?oc=5)
+
+2026-12-15
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMiygJBVV95cUxOSUE2aFdOSXlielZWeFRuNzd5TmxjQnhzQzNTeV9pb0cxUWNiZHNDcWgzaXF6YUkwRWFDYWgwRlpBUXQzcmhZTHNKY3U1c0ljOTNHbW04bHdKVERPcVN5M01Pb0p1Y2pxQnVLN3dLdDZIZ0ZVaTVkZ0ZXaDVwbG5PQjE1NUp5U1F2RURDWmFsa2xKNFN4YXhfOXpvdWRFeXRVSUFJZXFTSDdOOC1Nd1pqM1FSS2RfUGJFTHVjVHdILUFaXzRpRUEzN0thRXp0YWhIRFAyR2FPNUtDZnViSEZ0QlFVemdqT0NWbHg4SFJnWXdKNWpGeFlIY2tjNXlFMEdHY0xVQ1h2bHYwbXc2UVNIY0lVVnNfSUdqWllfXzNUUHFqd3NuVld0R1hrVlNfaEU4RWtIOXJvUjBTZkstbUNRVDRORE5ENU1NNGc?oc=5)
+
+---
+
+### [The Hypertrophic Cardiomyopathy Treatment Market is Projected to Grow Rapidly at a 5.4% CAGR Until 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ1VRRmJBU2twcl84RUViNTV1ZnR4ZUs5aFZmOGNaWHI5ZGlVZlRCR09tRUdmSUtEdktBeFlyRlpRREppcUtzdmhEdDdxUDlzUDg3a1JMNG9QN2ZtY09KbUtfWENRS2NWVTY0RVhEaG5ZeUJMOTV1SUdYMlJ0X0pDMk5BZkI5Q0lqX0duUEVBOEpKSDJHdTl6dkp2bFVYTnpHQzdmcW9jX3RDcW9XaGt5ZlZOM3pJSEkwREQzMFhzM3BxYnprUDJUQ1o4aEItT3g1VS1HSFV1MmdUWHpoVnpDZ29KWQ?oc=5)
+
+2026-12-14
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ1VRRmJBU2twcl84RUViNTV1ZnR4ZUs5aFZmOGNaWHI5ZGlVZlRCR09tRUdmSUtEdktBeFlyRlpRREppcUtzdmhEdDdxUDlzUDg3a1JMNG9QN2ZtY09KbUtfWENRS2NWVTY0RVhEaG5ZeUJMOTV1SUdYMlJ0X0pDMk5BZkI5Q0lqX0duUEVBOEpKSDJHdTl6dkp2bFVYTnpHQzdmcW9jX3RDcW9XaGt5ZlZOM3pJSEkwREQzMFhzM3BxYnprUDJUQ1o4aEItT3g1VS1HSFV1MmdUWHpoVnpDZ29KWQ?oc=5)
+
+---
+
+### [The Hypertrophic Cardiomyopathy (HCM) Therapeutics Market is Projected to Reach $1.62 Billion by 2030 - EIN News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWhuWmItd0RudThoTWR4bk1DRTFfclI5YXM1Ty11aGJ0VG5kbXAybnhLdU95S292c2N2cTloVWl4anh3R1hsQnM5NjNPZHhDZ1pQc1dCVVNVVU5VR2ZfZWQ4ZVZ2d3hfcHNDeVIyNUw3N1piQmJlY2t6YlRjRXJZZW5jRXhXQWZRX1ZHc2Y5TlJjRFdrZGl1bTFRQ1ctSTJqcVg3WkJhVFh6bGVFXzB5cmd1VjZ0dEo2SW9SSloxSHZoWVZ0TkV0ZHJlUTZ6d0xKYnY2VjZGaw?oc=5)
+
+2026-12-14
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWhuWmItd0RudThoTWR4bk1DRTFfclI5YXM1Ty11aGJ0VG5kbXAybnhLdU95S292c2N2cTloVWl4anh3R1hsQnM5NjNPZHhDZ1pQc1dCVVNVVU5VR2ZfZWQ4ZVZ2d3hfcHNDeVIyNUw3N1piQmJlY2t6YlRjRXJZZW5jRXhXQWZRX1ZHc2Y5TlJjRFdrZGl1bTFRQ1ctSTJqcVg3WkJhVFh6bGVFXzB5cmd1VjZ0dEo2SW9SSloxSHZoWVZ0TkV0ZHJlUTZ6d0xKYnY2VjZGaw?oc=5)
+
+---
 
 ### [Study Finds 25.8% Mortality Among Women With Peripartum Cardiomyopathy in Louisiana Registry](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFc4VXNSR29mYWt1Z3BhVDhWS2RncXh0UDVGZU8wRlp6YU92clM2Zi1iU1VjM0o3ZDZRcGd6QmFWbmlrQWdrajJpOFBzNk9CNkV6TjhsaXdrN1l5UFJqRmQzMmtDekl0VTNfTGNYWlpCSVJjT3hDRjR0c2VJTDZudGZoWWQ0T0dkYXFNb29zYnhXdjRaTTBhZXVibGZnOW8?oc=5)
 

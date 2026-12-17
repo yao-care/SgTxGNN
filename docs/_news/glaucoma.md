@@ -3,9 +3,9 @@ layout: default
 title: "intraocular pressure (glaucoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about intraocular pressure (glaucoma). 27 articles, 4 related drugs."
+description: "Health news about intraocular pressure (glaucoma). 31 articles, 4 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # intraocular pressure (glaucoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about intraocular pressure (glaucoma)?">
-<strong>intraocular pressure (glaucoma)</strong> currently has <strong>27 news articles</strong> and 4 related drugs.
+<strong>intraocular pressure (glaucoma)</strong> currently has <strong>31 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,45 @@ This page brings together the latest health news about “intraocular pressure�
 </ul>
 </div>
 
-## Related News (27)
+## Related News (31)
+
+### [The Silent Nature of Glaucoma - Why Most Patients Don’t Notice It Early - The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkRyekEzWWZrQkpXLUpLTnVvbkg4ZkZUcGJ0ZVNrUGw5R2lZUEhzMUZoT0U1RjhVZl9JNUYtVlpTa3I1bUEzazVyLUVvWVF5Q2Q2QXV0VDhjdTA2ZUp6U19hX2F4ZXFrYTV0a2tTTUxSN2JlQlZXV3pGX25xcVA0WjNEb01ZSGFyRXQzbzdveDZWZ3c4cUg5SE0zS2hSWnd6YklBQm1DaXdKQ0Rxa3QzV3U5R1h3Z0tZenBNRkI0ZmvSAcYBQVVfeXFMTkJLOVpsNW1TOWl6VUc0RHFhRjN0Nko2MmMtVW9KWjhSRnNwQXY2c2VUVzEyd3FyNlVfR2JGdmhuUWVHMXVMSEdpVllOTmtQakpVSE9RYzZBVVoxa1NpaWZGUi0zWmROZkJyazhqZ1dPcVoxYkNTdGNyQmRnT3hhRFgtaTY5b01PVm9wdWVZVjYwNUQ3TTRZeDVVNlgyZkNzUGhibmMwZGZSTlg2SkdXUXBKTkpOOFc5d2lRQVIwR3hRSEozR3RB?oc=5)
+
+2026-12-17
+
+Source: [The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkRyekEzWWZrQkpXLUpLTnVvbkg4ZkZUcGJ0ZVNrUGw5R2lZUEhzMUZoT0U1RjhVZl9JNUYtVlpTa3I1bUEzazVyLUVvWVF5Q2Q2QXV0VDhjdTA2ZUp6U19hX2F4ZXFrYTV0a2tTTUxSN2JlQlZXV3pGX25xcVA0WjNEb01ZSGFyRXQzbzdveDZWZ3c4cUg5SE0zS2hSWnd6YklBQm1DaXdKQ0Rxa3QzV3U5R1h3Z0tZenBNRkI0ZmvSAcYBQVVfeXFMTkJLOVpsNW1TOWl6VUc0RHFhRjN0Nko2MmMtVW9KWjhSRnNwQXY2c2VUVzEyd3FyNlVfR2JGdmhuUWVHMXVMSEdpVllOTmtQakpVSE9RYzZBVVoxa1NpaWZGUi0zWmROZkJyazhqZ1dPcVoxYkNTdGNyQmRnT3hhRFgtaTY5b01PVm9wdWVZVjYwNUQ3TTRZeDVVNlgyZkNzUGhibmMwZGZSTlg2SkdXUXBKTkpOOFc5d2lRQVIwR3hRSEozR3RB?oc=5)
+
+---
+
+### [Moorfields performs world-first open-clinic SLT with OCT-guided laser to lower intraocular pressure - Ophthalmology Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVU9sb05Zc1pDVG9rUm5na1hwN05VSWVkdHU3NUdZWXNBb1l4RGVweXIzVkE1TnNkSC1sNG9maC00am5GUXBtU2dmOUVZTGRBbEd0bWQ1SjRLN2VKSDFRV2NWS29LWnF6bHJYNVBNSk93a2piMXJFM1duM1JfX1J2V0tIT2Noa0dPRExzVU1Tbkt1RkZYTXBqYjFmRnlIamdydk9IdC1uR3JwRTRUVEJ4M3l1U21hdHFJdDN2c0ZwZ1NubElDb043STlZM1V5Y2E4cm1RQ0VB?oc=5)
+
+2026-12-17
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVU9sb05Zc1pDVG9rUm5na1hwN05VSWVkdHU3NUdZWXNBb1l4RGVweXIzVkE1TnNkSC1sNG9maC00am5GUXBtU2dmOUVZTGRBbEd0bWQ1SjRLN2VKSDFRV2NWS29LWnF6bHJYNVBNSk93a2piMXJFM1duM1JfX1J2V0tIT2Noa0dPRExzVU1Tbkt1RkZYTXBqYjFmRnlIamdydk9IdC1uR3JwRTRUVEJ4M3l1U21hdHFJdDN2c0ZwZ1NubElDb043STlZM1V5Y2E4cm1RQ0VB?oc=5)
+
+---
+
+### [Insilico Medicine's Ophthalmic Drug Candidate ISM6200 Eye Drops Selected as PCC, Cuts Intraocular Pressure by 53% in Mouse Model, Outperforming Timolol - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Xc3dZaExpVFA3ZGtyNzlOVzBqeXFHNVlRdG0wZEFmcjJxZmxOMTNtSkZLdWRiTVQ0X1dWcDhLald3RGdySHFLQ3haakotQWQwei1UUzVSam9CS2g4bk1zYlVSdWVSTDdxNmhBS1kxaWVpWHlrN3c?oc=5)
+
+2026-12-16
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Xc3dZaExpVFA3ZGtyNzlOVzBqeXFHNVlRdG0wZEFmcjJxZmxOMTNtSkZLdWRiTVQ0X1dWcDhLald3RGdySHFLQ3haakotQWQwei1UUzVSam9CS2g4bk1zYlVSdWVSTDdxNmhBS1kxaWVpWHlrN3c?oc=5)
+
+---
 
 ### [Pickleball injuries linked to glaucoma risk - NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
 
 2026-12-16
 
 Source: [NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
+
+---
+
+### [A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
 
 ---
 

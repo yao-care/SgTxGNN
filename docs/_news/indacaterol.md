@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Argenx reports positive Phase 3 data for efgartigimod in myositis](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
+
+---
 
 ### [Elderly man suffers severe anaphylactic shock after being stung by a bee.](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
 
@@ -61,6 +71,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE
 <span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOUhnY0E2X0dlVFByTXdsVXV2RVZWYjVScTNkd3hwZVhUdy1KelIxNlVIUmU5dkJCUnFHS3RNOHFRV3B0eThuZlJORTJHT0dBcGZwd3VWV2ZsQWg0UGVDQnRuc3lnZi1Vdm85RlJFcXJLQXFSY3Z0OVFEa3NFZVh1aVNwNWFRUXFxRDRuRjRKTmpyNTFHOUJOX1RPMUFnSmhtZUhwUTRjUGR2bDNQUjVmVDdpUnhvRV8zekpkTEdOaHFndExfOHNTLThvM0xpSlM5WVAwLUVQV21BNVduajVr?oc=5)
+
+---
+
+### [When Strength Suddenly Slips Away: Larisa’s Journey to a Myositis Diagnosis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa1dsRVZfQUZyNnZuenJrZFVwMFJKT0prOGFRQjNLRWNieTd2VFVHbzNUdzFtdFdaV24yWk9NVXRLSk5IUDcwX2gtT3otNmtGX0FmbUNpeDZlZVB1c1dVNU1FYllJZ1lJZ3NmRnJzclJabnVDVGpCbEE3allDc1lFS1RDMGQxRlZLXzZja29wVkhOSzFENTZGQkJvTS15el9IM2plZml3ZGVtMlk4WVdkX00xUk1WV25OaE1PTTB2aGQwSWdENGx1Mms4cGIydWw3RFE1WlFSZjVBa2tjM2U0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [Argenx](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa1dsRVZfQUZyNnZuenJrZFVwMFJKT0prOGFRQjNLRWNieTd2VFVHbzNUdzFtdFdaV24yWk9NVXRLSk5IUDcwX2gtT3otNmtGX0FmbUNpeDZlZVB1c1dVNU1FYllJZ1lJZ3NmRnJzclJabnVDVGpCbEE3allDc1lFS1RDMGQxRlZLXzZja29wVkhOSzFENTZGQkJvTS15el9IM2plZml3ZGVtMlk4WVdkX00xUk1WV25OaE1PTTB2aGQwSWdENGx1Mms4cGIydWw3RFE1WlFSZjVBa2tjM2U0?oc=5)
 
 ---
 

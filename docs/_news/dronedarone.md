@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Dronedarone News
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 </div>
 
 ## Related News (50)
+
+### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
+
+---
+
+### [Prognostic Significance of Early Blood Pressure Variability Patterns Following Mechanical Thrombectomy for Acute Ischemic Stroke: A Systematic Review and Meta-Analysis With Time-Window and Hypertension-Related Analyses](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
+
+---
+
+### [Stroke Preceded Fatal Hemorrhage in a Thrombosed Basilar Aneurysm](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkFRcUFHOFZHSnlodUh1b2s3UDE0NkJRX3Nra08wcmpqVXItOFgxQ0xnZTk2bHdObmpjM3dSU2ZSNGdVNEk4NUQzRnVta2NKYjliU081MUFQV3p1c3hJSVFNVWFTdlQ5UmdYY1g2cW9nNUV0MnVzQUtMeFBhcU94X1B1NXRLUWRtVnAtRHVTdzdLWmlk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkFRcUFHOFZHSnlodUh1b2s3UDE0NkJRX3Nra08wcmpqVXItOFgxQ0xnZTk2bHdObmpjM3dSU2ZSNGdVNEk4NUQzRnVta2NKYjliU081MUFQV3p1c3hJSVFNVWFTdlQ5UmdYY1g2cW9nNUV0MnVzQUtMeFBhcU94X1B1NXRLUWRtVnAtRHVTdzdLWmlk?oc=5)
+
+---
 
 ### [Exploratory Study Finds Altered Cerebrovascular Responses in Older Fallers](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdmVFZXFObTZpaGQtLWdwU1VlQnFJenRBWVVhamRjSzRfb3IwTEFnVS1jX1hGdVJ4VS1PSFBSdXI0UlpnMnNGYy1JQmFaR3JaYVhOdFRyTGs3YmhWT1JSRmtwVFR1elJ3QUJsZEFOWXhjNmFaRW5icnVUX1VaSjVNbGt3RTVyNXhVenoza0xLRG9LN3huMnRuMWlGamhvVGNM?oc=5)
 
@@ -510,36 +540,6 @@ Source: [Dealroom](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdWJGb0Fl
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaDRkSGVUNVpHcndUcG5ZenpOUTh2eEhfbGNRZXBfRXRkT25RRkl3czA2MWxEcVlOVFQtRFhvSEJZcFhzZlZhTk9abzlacDRMUFV0bk9wR253RS04Ymg0X1JXTFZPaFV5dVdvZ0E3d3VxQ1RkcHM0Y2F5b1NtOEQ2dHN3bGRRYzlLVEdzaGZPYnI3elhtQUlNNGdCR1l1ZGJJdThoMl9odUY2NFU1XzQtUWEtYmstMEVuZ3pEQUdPU1hfc24wZ1HSAcYBQVVfeXFMTWg0ZEhlVDVaR3J3VHBuWXp6TlE4dnhIX2xjUWVwX0V0ZE9uUUZJd3MwNjFsRHFZTlRULURYb0hCWXBYc2ZWYU5PWm85WnA0TFBVdG5PcEdud0UtOGJoNF9SV0xWT2hVeXVXb2dBN3d1cUNUZHBzNGNheW9TbThENnRzd2xkUWM5S1RHc2hmT2JyN3pYbUFJTTRnQkdZdWRiSXU4aDJfaHVGNjRVNV80LVFhLWJrLTBFbmd6REFHT1NYX3NuMGdR?oc=5)
-
----
-
-### [FDA Approves Asundexian as First Factor XIa Stroke Drug](https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTU5SFRkclNLcURRUDY2SjNJZXlOTHpmdTQzMnoxQ2tHTHgyS1BnSXM2Zm1NY3VieHFVdlpJRnJKWHk3WHR6c1lBbmpTNF96S0FnaTNnVFU0akNadkUyQUtRclAzYjJFYng4S19raEJldlVZU0YzSUU1WVM5em5FQVJCREdkYU43Z241UWxhQWZ2enUwakEzYw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTU5SFRkclNLcURRUDY2SjNJZXlOTHpmdTQzMnoxQ2tHTHgyS1BnSXM2Zm1NY3VieHFVdlpJRnJKWHk3WHR6c1lBbmpTNF96S0FnaTNnVFU0akNadkUyQUtRclAzYjJFYng4S19raEJldlVZU0YzSUU1WVM5em5FQVJCREdkYU43Z241UWxhQWZ2enUwakEzYw?oc=5)
-
----
-
-### [GSK tests Shingrix shot for heart attack, stroke prevention](https://news.google.com/rss/articles/CBMijAFBVV95cUxQemRMUHozLXFrVVJpNWdoMUNRYUtKTmVNSy0xUTRTSndQc0g3NC0tUk5vbFJqMUJiblRxUDVjUlRIaUV6YTFMaFFEWG9qU29LS0tmQUlBZmw5TDRHTXNtVGN3cW1JQ2hPaHgxNkF6TUs1SW0wY2dyRGUxZ2JhUVFidlVieU9yZ3FNTURYSA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [pharmaphorum](https://news.google.com/rss/articles/CBMijAFBVV95cUxQemRMUHozLXFrVVJpNWdoMUNRYUtKTmVNSy0xUTRTSndQc0g3NC0tUk5vbFJqMUJiblRxUDVjUlRIaUV6YTFMaFFEWG9qU29LS0tmQUlBZmw5TDRHTXNtVGN3cW1JQ2hPaHgxNkF6TUs1SW0wY2dyRGUxZ2JhUVFidlVieU9yZ3FNTURYSA?oc=5)
-
----
-
-### [Basking receives US FDA fast-track designation for BB-031 in acute ischaemic stroke treatment - NeuroNews International](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMHNlM2NNVWl4R2tORVpDMnRYY18tZ0JVVWlyTk1CMktad09xUVBTaEVqZWdSUDk4RUZvUzhoVDZaSUZoNTduTmJBbnBia2FVc0JKSEZmbVZneXJTVTRsR0QtQU9sTDAxZmRfak5OcnMzZnpLS2FsQUU3ZUN0ZGd4QmwzMXNaUmtqNlFTWGNOQVkyRGVQdnN4ZkI0aGlQVTNjelRtdjhaclRsTFhnYWdCaTdrVDdEbDF6TzRRbmFURVVMWWJTbGJCMw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">ischaemic stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4); “ischaemic stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [NeuroNews International](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMHNlM2NNVWl4R2tORVpDMnRYY18tZ0JVVWlyTk1CMktad09xUVBTaEVqZWdSUDk4RUZvUzhoVDZaSUZoNTduTmJBbnBia2FVc0JKSEZmbVZneXJTVTRsR0QtQU9sTDAxZmRfak5OcnMzZnpLS2FsQUU3ZUN0ZGd4QmwzMXNaUmtqNlFTWGNOQVkyRGVQdnN4ZkI0aGlQVTNjelRtdjhaclRsTFhnYWdCaTdrVDdEbDF6TzRRbmFURVVMWWJTbGJCMw?oc=5)
 
 ---
 

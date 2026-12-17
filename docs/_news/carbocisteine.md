@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Carbocisteine?">
-<strong>Carbocisteine</strong> currently has <strong>48 news articles</strong>, with 1 predicted indications.
+<strong>Carbocisteine</strong> currently has <strong>50 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Review Examines Uric Acid, Inflammation and Calcification in CKD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2hqOUJGUTFOUnZKMnJELXBsdzBxRzhmNnloLUtEYXdGdFlUVFR5M1Jvc0FfX3V5NGdqTkU3V1VLWUJJQXpxWUZKQjhUSmFmNXVZQ3dCMkdlcDd0UVZrSDVLcldYbk5EVGJ4WkxiMGJzV0pxVkFOZGJCbUszNjd4NU0tT2F1dS1SaVJWQVZrdklSUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2hqOUJGUTFOUnZKMnJELXBsdzBxRzhmNnloLUtEYXdGdFlUVFR5M1Jvc0FfX3V5NGdqTkU3V1VLWUJJQXpxWUZKQjhUSmFmNXVZQ3dCMkdlcDd0UVZrSDVLcldYbk5EVGJ4WkxiMGJzV0pxVkFOZGJCbUszNjd4NU0tT2F1dS1SaVJWQVZrdklSUQ?oc=5)
+
+---
+
+### [High uric acid levels but no joint pain? Here’s what a doctor wants you to know - The Indian Express](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLVNqSHU2T2ZoNGFIdlktOGc4bHppdi1pazZhNlpwODBMRVV6c2N3VUktU0NSRng4WGJRYlZzbjZoUEVPSWM0ZUFjY18zbVc1SnhfZFl0TXhzNkxWTS11eEwxSmo0QXFTR203eXpub2tRU0dPbmtoT08wa05PdzlZeU1yaW95M05NOFZudW00Rm9xc2tRalNuRUFseWhLX2RGUDBSTWRRNUVpWGxlaWpIZjBCaHJrY0dSYWh4NEI2VG44dm51cXNHTDJibmtwbTBDSDNOZ9IB2wFBVV95cUxQWjNUSi1sUVJycDNEMnFyMHpPTG1Wb25NVktkSWc1MHZBeFV6Tk5OV3IxUnNlNi1DUVBnS2VvUHd2cWJGRFdhTmowRldWeFZ1eGQ3MUhpNkJVNlZ1dzNBSnd5Q2tIR2ZEbmh2NUM0c1F4cDV5b1RBYnd5Z2ducWNSY1VfUU56OTNYcnpMcjhEdjNiMHJSbWhoOVRZM0pxR2c1dC1UMUtMVV9wSExQNERtWldVMjdUblc0aXFuZkN0S0NtdmYxbkFnd3J6OVllRnlET01FazRXNmpGbFE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLVNqSHU2T2ZoNGFIdlktOGc4bHppdi1pazZhNlpwODBMRVV6c2N3VUktU0NSRng4WGJRYlZzbjZoUEVPSWM0ZUFjY18zbVc1SnhfZFl0TXhzNkxWTS11eEwxSmo0QXFTR203eXpub2tRU0dPbmtoT08wa05PdzlZeU1yaW95M05NOFZudW00Rm9xc2tRalNuRUFseWhLX2RGUDBSTWRRNUVpWGxlaWpIZjBCaHJrY0dSYWh4NEI2VG44dm51cXNHTDJibmtwbTBDSDNOZ9IB2wFBVV95cUxQWjNUSi1sUVJycDNEMnFyMHpPTG1Wb25NVktkSWc1MHZBeFV6Tk5OV3IxUnNlNi1DUVBnS2VvUHd2cWJGRFdhTmowRldWeFZ1eGQ3MUhpNkJVNlZ1dzNBSnd5Q2tIR2ZEbmh2NUM0c1F4cDV5b1RBYnd5Z2ducWNSY1VfUU56OTNYcnpMcjhEdjNiMHJSbWhoOVRZM0pxR2c1dC1UMUtMVV9wSExQNERtWldVMjdUblc0aXFuZkN0S0NtdmYxbkFnd3J6OVllRnlET01FazRXNmpGbFE?oc=5)
+
+---
 
 ### [Lung Cancer Drug Candidate May Shrink Tumors - Respiratory Therapy](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFNqMzEyYjNsVkhrYWxXTmNveVdmUm85MFZZMmxkcngzMjMweUlXaUJMTkQ3b1ZraTNXTGxxZGlKNEYtLTI2Z0RDdEZqNDlxNDNUMkJkQVVrdnZfdHlGU0JfZDA5cGhjcmZoUlU2OGxLSW5kZlNaeG5OQ2s2S29wSnQwM21zVURJdmFibmxFSUFDLVJsUURWWFZLeXpjd2l6RjdqWG42OXdtdWpSSkdOMzBsa1FpMXdBVFRaak40T0FzOHR2NUlWdmdUbw?oc=5)
 

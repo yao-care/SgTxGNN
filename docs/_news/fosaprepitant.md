@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosaprepitant. 10 predicted indications."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Fosaprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <li>intracranial abscess</li>
 <li>retinitis</li>
 <li>Plasmodium falciparum malaria</li>
-<li>echinococcus granulosus infectious disease</li>
+<li class="indication-matched">echinococcus granulosus infectious disease<span class="indication-tag">📰 hydatid disease</span></li>
 <li>hyperargininemia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Improving Treatment Regimens for Cryptococcal Meningitis in Africa - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
 
 Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
+
+---
+
+### [Seven Cases Show Thoracic Hydatid Disease’s Varied Imaging Patterns](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZy0zaW5oajdaWTJ4eEpmUmtrQ01VVFNLb0RpTHByN252T0RmaDdZUGk3MmlObVRjQlJSUDJhNVE0N2RZbi1xUTVab1IxeGhQX3hrWFZVX28zM3N0OFJzdFp6SjQ4dU95UG5FYzBYMnFsanJ2NUhWNHdxY2kwWVVoR1RDWW1aaWFsMm5wVE9OcGJnMUVGUVE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hydatid disease</span>
+
+<span class="news-basis">Link: “hydatid disease” → predicted indication “echinococcus granulosus infectious disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZy0zaW5oajdaWTJ4eEpmUmtrQ01VVFNLb0RpTHByN252T0RmaDdZUGk3MmlObVRjQlJSUDJhNVE0N2RZbi1xUTVab1IxeGhQX3hrWFZVX28zM3N0OFJzdFp6SjQ4dU95UG5FYzBYMnFsanJ2NUhWNHdxY2kwWVVoR1RDWW1aaWFsMm5wVE9OcGJnMUVGUVE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "hypertrophic cardiomyopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hypertrophic cardiomyopathy. 2 articles, 1 related drugs."
+description: "Health news about hypertrophic cardiomyopathy. 8 articles, 1 related drugs."
 permalink: /news/hypertrophic-cardiomyopathy/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # hypertrophic cardiomyopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about hypertrophic cardiomyopathy?">
-<strong>hypertrophic cardiomyopathy</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>hypertrophic cardiomyopathy</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “hypertrophic cardiomyo
 </ul>
 </div>
 
-## Related News (2)
+## Related News (8)
+
+### [Hypertrophic Cardiomyopathy Program at TGH and USF Health - Tampa Bay 28](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5)
+
+2026-12-16
+
+Source: [Tampa Bay 28](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5)
+
+---
+
+### [Non-Obstructive Hypertrophic Cardiomyopathy Market 2026:](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5)
+
+---
+
+### [Hypertrophic Cardiomyopathy Referrals Can Mean 8-Month Waits - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMmpwZDFoaDNyRXVvS1VQS2NFX013UGtMTDJoR2J5d05WZUxBdUkzeEJNLW0yM3BmTjFRVk9QQzV6a28zaWg3NVdrVnZhTlV1d2dKT2FXZG1uTE1pU0laS2V6LUVKSUp2Q3pxUE96U2V2UFVaNjdHVUVkbDlkNm9teGpBc3p2cjdPdzFUcWFqcw?oc=5)
+
+2026-12-15
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMmpwZDFoaDNyRXVvS1VQS2NFX013UGtMTDJoR2J5d05WZUxBdUkzeEJNLW0yM3BmTjFRVk9QQzV6a28zaWg3NVdrVnZhTlV1d2dKT2FXZG1uTE1pU0laS2V6LUVKSUp2Q3pxUE96U2V2UFVaNjdHVUVkbDlkNm9teGpBc3p2cjdPdzFUcWFqcw?oc=5)
+
+---
+
+### [HAYA Therapeutics Completes Part 1 of Phase 1 Trial of HTX-001 with Favorable Safety Profile and Doses First Patient with Nonobstructive Hypertrophic Cardiomyopathy (nHCM) - Business Wire](https://news.google.com/rss/articles/CBMiygJBVV95cUxOSUE2aFdOSXlielZWeFRuNzd5TmxjQnhzQzNTeV9pb0cxUWNiZHNDcWgzaXF6YUkwRWFDYWgwRlpBUXQzcmhZTHNKY3U1c0ljOTNHbW04bHdKVERPcVN5M01Pb0p1Y2pxQnVLN3dLdDZIZ0ZVaTVkZ0ZXaDVwbG5PQjE1NUp5U1F2RURDWmFsa2xKNFN4YXhfOXpvdWRFeXRVSUFJZXFTSDdOOC1Nd1pqM1FSS2RfUGJFTHVjVHdILUFaXzRpRUEzN0thRXp0YWhIRFAyR2FPNUtDZnViSEZ0QlFVemdqT0NWbHg4SFJnWXdKNWpGeFlIY2tjNXlFMEdHY0xVQ1h2bHYwbXc2UVNIY0lVVnNfSUdqWllfXzNUUHFqd3NuVld0R1hrVlNfaEU4RWtIOXJvUjBTZkstbUNRVDRORE5ENU1NNGc?oc=5)
+
+2026-12-15
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMiygJBVV95cUxOSUE2aFdOSXlielZWeFRuNzd5TmxjQnhzQzNTeV9pb0cxUWNiZHNDcWgzaXF6YUkwRWFDYWgwRlpBUXQzcmhZTHNKY3U1c0ljOTNHbW04bHdKVERPcVN5M01Pb0p1Y2pxQnVLN3dLdDZIZ0ZVaTVkZ0ZXaDVwbG5PQjE1NUp5U1F2RURDWmFsa2xKNFN4YXhfOXpvdWRFeXRVSUFJZXFTSDdOOC1Nd1pqM1FSS2RfUGJFTHVjVHdILUFaXzRpRUEzN0thRXp0YWhIRFAyR2FPNUtDZnViSEZ0QlFVemdqT0NWbHg4SFJnWXdKNWpGeFlIY2tjNXlFMEdHY0xVQ1h2bHYwbXc2UVNIY0lVVnNfSUdqWllfXzNUUHFqd3NuVld0R1hrVlNfaEU4RWtIOXJvUjBTZkstbUNRVDRORE5ENU1NNGc?oc=5)
+
+---
+
+### [The Hypertrophic Cardiomyopathy Treatment Market is Projected to Grow Rapidly at a 5.4% CAGR Until 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ1VRRmJBU2twcl84RUViNTV1ZnR4ZUs5aFZmOGNaWHI5ZGlVZlRCR09tRUdmSUtEdktBeFlyRlpRREppcUtzdmhEdDdxUDlzUDg3a1JMNG9QN2ZtY09KbUtfWENRS2NWVTY0RVhEaG5ZeUJMOTV1SUdYMlJ0X0pDMk5BZkI5Q0lqX0duUEVBOEpKSDJHdTl6dkp2bFVYTnpHQzdmcW9jX3RDcW9XaGt5ZlZOM3pJSEkwREQzMFhzM3BxYnprUDJUQ1o4aEItT3g1VS1HSFV1MmdUWHpoVnpDZ29KWQ?oc=5)
+
+2026-12-14
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ1VRRmJBU2twcl84RUViNTV1ZnR4ZUs5aFZmOGNaWHI5ZGlVZlRCR09tRUdmSUtEdktBeFlyRlpRREppcUtzdmhEdDdxUDlzUDg3a1JMNG9QN2ZtY09KbUtfWENRS2NWVTY0RVhEaG5ZeUJMOTV1SUdYMlJ0X0pDMk5BZkI5Q0lqX0duUEVBOEpKSDJHdTl6dkp2bFVYTnpHQzdmcW9jX3RDcW9XaGt5ZlZOM3pJSEkwREQzMFhzM3BxYnprUDJUQ1o4aEItT3g1VS1HSFV1MmdUWHpoVnpDZ29KWQ?oc=5)
+
+---
+
+### [The Hypertrophic Cardiomyopathy (HCM) Therapeutics Market is Projected to Reach $1.62 Billion by 2030 - EIN News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWhuWmItd0RudThoTWR4bk1DRTFfclI5YXM1Ty11aGJ0VG5kbXAybnhLdU95S292c2N2cTloVWl4anh3R1hsQnM5NjNPZHhDZ1pQc1dCVVNVVU5VR2ZfZWQ4ZVZ2d3hfcHNDeVIyNUw3N1piQmJlY2t6YlRjRXJZZW5jRXhXQWZRX1ZHc2Y5TlJjRFdrZGl1bTFRQ1ctSTJqcVg3WkJhVFh6bGVFXzB5cmd1VjZ0dEo2SW9SSloxSHZoWVZ0TkV0ZHJlUTZ6d0xKYnY2VjZGaw?oc=5)
+
+2026-12-14
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWhuWmItd0RudThoTWR4bk1DRTFfclI5YXM1Ty11aGJ0VG5kbXAybnhLdU95S292c2N2cTloVWl4anh3R1hsQnM5NjNPZHhDZ1pQc1dCVVNVVU5VR2ZfZWQ4ZVZ2d3hfcHNDeVIyNUw3N1piQmJlY2t6YlRjRXJZZW5jRXhXQWZRX1ZHc2Y5TlJjRFdrZGl1bTFRQ1ctSTJqcVg3WkJhVFh6bGVFXzB5cmd1VjZ0dEo2SW9SSloxSHZoWVZ0TkV0ZHJlUTZ6d0xKYnY2VjZGaw?oc=5)
+
+---
 
 ### [Growth of the Hypertrophic Cardiomyopathy Treatment Market Fueled by Shifts in Industry Demand](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjZGMVFBdmJoWFB1X0hNcHNubnNVaWE5eVA3alFtckE1YXdmYzlqcEpoTTBDczdtT29uUmo4YXNya2drTzVPRlhGZ3M3NWpvWWo2b05vbGRCLV9jRnJQSHYzOU5zemlEekZvSHJfOFZpdll0RmxkSEl1SllzUld5VUNhOHpEYm5OaWM5c3JuSVBLRGdPa1Q1MzlB?oc=5)
 

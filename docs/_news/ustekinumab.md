@@ -274,6 +274,16 @@ Source: [Education News Canada](https://news.google.com/rss/articles/CBMi-AFBVV9
 
 ---
 
+### [High uric acid levels but no joint pain? Here’s what a doctor wants you to know - The Indian Express](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLVNqSHU2T2ZoNGFIdlktOGc4bHppdi1pazZhNlpwODBMRVV6c2N3VUktU0NSRng4WGJRYlZzbjZoUEVPSWM0ZUFjY18zbVc1SnhfZFl0TXhzNkxWTS11eEwxSmo0QXFTR203eXpub2tRU0dPbmtoT08wa05PdzlZeU1yaW95M05NOFZudW00Rm9xc2tRalNuRUFseWhLX2RGUDBSTWRRNUVpWGxlaWpIZjBCaHJrY0dSYWh4NEI2VG44dm51cXNHTDJibmtwbTBDSDNOZ9IB2wFBVV95cUxQWjNUSi1sUVJycDNEMnFyMHpPTG1Wb25NVktkSWc1MHZBeFV6Tk5OV3IxUnNlNi1DUVBnS2VvUHd2cWJGRFdhTmowRldWeFZ1eGQ3MUhpNkJVNlZ1dzNBSnd5Q2tIR2ZEbmh2NUM0c1F4cDV5b1RBYnd5Z2ducWNSY1VfUU56OTNYcnpMcjhEdjNiMHJSbWhoOVRZM0pxR2c1dC1UMUtMVV9wSExQNERtWldVMjdUblc0aXFuZkN0S0NtdmYxbkFnd3J6OVllRnlET01FazRXNmpGbFE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLVNqSHU2T2ZoNGFIdlktOGc4bHppdi1pazZhNlpwODBMRVV6c2N3VUktU0NSRng4WGJRYlZzbjZoUEVPSWM0ZUFjY18zbVc1SnhfZFl0TXhzNkxWTS11eEwxSmo0QXFTR203eXpub2tRU0dPbmtoT08wa05PdzlZeU1yaW95M05NOFZudW00Rm9xc2tRalNuRUFseWhLX2RGUDBSTWRRNUVpWGxlaWpIZjBCaHJrY0dSYWh4NEI2VG44dm51cXNHTDJibmtwbTBDSDNOZ9IB2wFBVV95cUxQWjNUSi1sUVJycDNEMnFyMHpPTG1Wb25NVktkSWc1MHZBeFV6Tk5OV3IxUnNlNi1DUVBnS2VvUHd2cWJGRFdhTmowRldWeFZ1eGQ3MUhpNkJVNlZ1dzNBSnd5Q2tIR2ZEbmh2NUM0c1F4cDV5b1RBYnd5Z2ducWNSY1VfUU56OTNYcnpMcjhEdjNiMHJSbWhoOVRZM0pxR2c1dC1UMUtMVV9wSExQNERtWldVMjdUblc0aXFuZkN0S0NtdmYxbkFnd3J6OVllRnlET01FazRXNmpGbFE?oc=5)
+
+---
+
 ### [Oruka Therapeutics stock soars as drug trial puts it on path to compete in crowded psoriasis space - The Business Journals](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0ZQdGltZTk2cEdpTTVGTkpRZUh3b2NxNnFZSDBMREpzVmVHR0pYUzZFQjVsWGZZU0JwNDFsVjQtNktBdWZodlliUkF3MUlCNFEtVVlMaTNOTjc2ZkRaN0NIY01TNV9xU2xyLU1IU19ScXlIRGtlZW80UVVJemExMHpPQUI4VDFiRkptZXpDNEFOZ2Q1NktBNllwdmlqTlZ3VGJlQUs3SzE?oc=5)
 
 2026-12-14 <span class="news-indication-tag">psoriasis</span>
@@ -531,16 +541,6 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3M
 <span class="news-basis">Link: “joint pain” → original (approved) indication</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
-
----
-
-### [MemorialCare First in South LA County to Offer Non-Surgical Minimally Invasive Treatment GAE for Knee Osteoarthritis - PR Newswire](https://news.google.com/rss/articles/CBMiggJBVV95cUxOQWhQcDM0R0lJZzRvSUVuMTFBckFHZlIteDBrNEFBVl9XS05XdmZNRmU4blNjQWlHLUwtYWc2WGRtWi1JZWNvSFZOeTZmQUVHempGX0lHdG1sOS1MTGdpb2JKWjdxOUo0blN4T1hSOFlHUjczVDBFQUo4Mi1HVUs0d1RuM0RvaUdJZTNoUUpxRG1DOTlTZXJ0T1IwdmY2cnM1bWUwRHprcjJXclN2VzEwZUxIclQ4aGtOVElWWFZSdkRpdl9ZOGlnckNoV3Z6NVhVZGZKN2xnOXd3YUp3TjJBZEJDNTlzeWd2R0dzLWVKMkJYdTMzLUxPLTRDaUNkcllmaGc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMiggJBVV95cUxOQWhQcDM0R0lJZzRvSUVuMTFBckFHZlIteDBrNEFBVl9XS05XdmZNRmU4blNjQWlHLUwtYWc2WGRtWi1JZWNvSFZOeTZmQUVHempGX0lHdG1sOS1MTGdpb2JKWjdxOUo0blN4T1hSOFlHUjczVDBFQUo4Mi1HVUs0d1RuM0RvaUdJZTNoUUpxRG1DOTlTZXJ0T1IwdmY2cnM1bWUwRHprcjJXclN2VzEwZUxIclQ4aGtOVElWWFZSdkRpdl9ZOGlnckNoV3Z6NVhVZGZKN2xnOXd3YUp3TjJBZEJDNTlzeWd2R0dzLWVKMkJYdTMzLUxPLTRDaUNkcllmaGc?oc=5)
 
 ---
 
