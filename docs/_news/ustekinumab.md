@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 
 ## Related News (50)
 
+### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
+
+2026-12-17 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
+
+---
+
 ### [Can a Humidifier Help Your Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
@@ -121,6 +131,16 @@ Source: [JournalArta](https://news.google.com/rss/articles/CBMirwFBVV95cUxQWlhGU
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2xIRWUwbm9KN0tBeWpqOER1NHlOVDY3NjhSNnJwVE41VzhXMnRRRUZUazFHMjNXa0NUeDA5TGVGTjliZFNrRFRqbDVCcW9SN1QzZnU4cnEzeUo1V0dDeHlZM25XRmo4NXFrM214aEZxZE02TjlyOUdTMXl6WG44SkdJcllqZWdrMWV3RExtYXc2UDBFZ0E?oc=5)
+
+---
+
+### [Thinking bone and joint pain due to development, going to the doctor was diagnosed with blood cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVklpVnRxeUJGV0E2TmpiclVKN002eVFOc0FMdWY3TVJEdUR1QXBtMWF3a0MyOFFUeDgwMDE0Qk90NkhBbGRVRjZhNmxQb2dJY2FRNlFlZDdJbTFtOU5BR0lCMmZsY1E0eGwyS1ZDZHFON2JhQnBEdzFaYng5Yy1oTzZRMlpEZTZKNkRXNy1PelVPbXplelhOdlFzbk8zYmozWnhyeXYyZW9ZdzlnZjVfdC1wUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVklpVnRxeUJGV0E2TmpiclVKN002eVFOc0FMdWY3TVJEdUR1QXBtMWF3a0MyOFFUeDgwMDE0Qk90NkhBbGRVRjZhNmxQb2dJY2FRNlFlZDdJbTFtOU5BR0lCMmZsY1E0eGwyS1ZDZHFON2JhQnBEdzFaYng5Yy1oTzZRMlpEZTZKNkRXNy1PelVPbXplelhOdlFzbk8zYmozWnhyeXYyZW9ZdzlnZjVfdC1wUQ?oc=5)
 
 ---
 
@@ -211,6 +231,16 @@ Source: [FarmingUK](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlZpdVh
 <span class="news-basis">Link: “skin condition” → original (approved) indication</span>
 
 Source: [K24 Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzhtNW1nWllXNFZNNklMNG1WRlhpNmxKWUdIbng5Y1JHRzZYVXVaMDA2UXdZN2tlRjIydEdpM1BwbGMwZFVxMW16QUI0N0I5enhlSjB5NUZIbjBRTWhBNWd4NGY5Vmt6UE9xdnUtVW9VRFNlTUlEU1BuazVHUkYtRjZXb2xBTk1EOFVJR2NhYlQwaGpPbHdZWEJIOXZLM0lmaHg2WGJTTQ?oc=5)
+
+---
+
+### [If children experience prolonged bone and joint pain, parents should be wary of signs of acute leukemia.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEx2dkRwU0FGbnhNVk1wZEtfQ3lxRm42ekxKaEl6czdyVjU4aTkxNExGUGstbGFYUlNsc0RRRFdvTzVFZUpKZmJaUnp0cm83c0c1REcwOWh2OGdaMjRWSGlzME5kS0ZNUnlmR1RtdkdEM2ZrS3lCNlVzRk9GUlZLYW1Pd1M5NWJPTmFTUXRuUWRsRWc5MnpudHJxYU1vSmk2U09vQzJpWQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEx2dkRwU0FGbnhNVk1wZEtfQ3lxRm42ekxKaEl6czdyVjU4aTkxNExGUGstbGFYUlNsc0RRRFdvTzVFZUpKZmJaUnp0cm83c0c1REcwOWh2OGdaMjRWSGlzME5kS0ZNUnlmR1RtdkdEM2ZrS3lCNlVzRk9GUlZLYW1Pd1M5NWJPTmFTUXRuUWRsRWc5MnpudHJxYU1vSmk2U09vQzJpWQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWX
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMiggJBVV95cUxOQWhQcDM0R0lJZzRvSUVuMTFBckFHZlIteDBrNEFBVl9XS05XdmZNRmU4blNjQWlHLUwtYWc2WGRtWi1JZWNvSFZOeTZmQUVHempGX0lHdG1sOS1MTGdpb2JKWjdxOUo0blN4T1hSOFlHUjczVDBFQUo4Mi1HVUs0d1RuM0RvaUdJZTNoUUpxRG1DOTlTZXJ0T1IwdmY2cnM1bWUwRHprcjJXclN2VzEwZUxIclQ4aGtOVElWWFZSdkRpdl9ZOGlnckNoV3Z6NVhVZGZKN2xnOXd3YUp3TjJBZEJDNTlzeWd2R0dzLWVKMkJYdTMzLUxPLTRDaUNkcllmaGc?oc=5)
-
----
-
-### [Jeff Deminski's Cold Weather Reminder: You Don't Have to Live with Arthritis Pain. OrthoNJ Can Help. - New Jersey 101.5](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hZVdweGk2MW40NlNUbVRORm9idE5jUllDQ0FOUWJiZXRLdlVyaWZOR1JKbW44ekxZd3pVSWdqTEx0Q0cxR0FmMnBmdmVfaFNXN2R2bktINkd2LW1UTXFabWd0cEc4Tko4amZr?oc=5)
-
-2026-12-10 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [New Jersey 101.5](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hZVdweGk2MW40NlNUbVRORm9idE5jUllDQ0FOUWJiZXRLdlVyaWZOR1JKbW44ekxZd3pVSWdqTEx0Q0cxR0FmMnBmdmVfaFNXN2R2bktINkd2LW1UTXFabWd0cEc4Tko4amZr?oc=5)
-
----
-
-### [Osteoarthritis doesn’t have to mean a steady decline in mobility](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2ZqY0VDQmJ3bW9nN0ZaaEpDOEFUcUdqMkU4QUNCRUItRVN6amxCOHBRZjdlaFZYTldnc3YwSi00Zk5zeXRreGpuMm1HdW02ZG9RYWJwOUpPNk03U256UnJSS0hhQkhKWEN4WWRCdUZMZ3ZzSnkzejg1a21GM05MUnNhZ1I5RXRnSENrWHd2NkNSanljZnJGZTRFSkZFNUVjZ19ONk42S05CY0Znc3BvbEJBcXJvMzFC?oc=5)
-
-2026-12-10 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2ZqY0VDQmJ3bW9nN0ZaaEpDOEFUcUdqMkU4QUNCRUItRVN6amxCOHBRZjdlaFZYTldnc3YwSi00Zk5zeXRreGpuMm1HdW02ZG9RYWJwOUpPNk03U256UnJSS0hhQkhKWEN4WWRCdUZMZ3ZzSnkzejg1a21GM05MUnNhZ1I5RXRnSENrWHd2NkNSanljZnJGZTRFSkZFNUVjZ19ONk42S05CY0Znc3BvbEJBcXJvMzFC?oc=5)
-
----
-
-### [Alumis Submits Envudeucitinib Psoriasis Drug Application to FDA as It Cuts Workforce by One-Third](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWNqeFZRZGxDZGZFYk1FdnRkUm1tUjBlU0luNGtYZ2ozczhzTi1hakM1RGcyajZaSHBBN3FGcnRRYzIxU0tiWUZ2RFFISUl1ejBPTjY4M1Q5Z2ZwV1VjOE5OSUVuVkd1VlloQUVjcGQ3dnB6X0ZoVkRRaTRjaTNndzVwUnRDV05FMTNJd3paRDExYnhoejIzanFB?oc=5)
-
-2026-12-09 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWNqeFZRZGxDZGZFYk1FdnRkUm1tUjBlU0luNGtYZ2ozczhzTi1hakM1RGcyajZaSHBBN3FGcnRRYzIxU0tiWUZ2RFFISUl1ejBPTjY4M1Q5Z2ZwV1VjOE5OSUVuVkd1VlloQUVjcGQ3dnB6X0ZoVkRRaTRjaTNndzVwUnRDV05FMTNJd3paRDExYnhoejIzanFB?oc=5)
 
 ---
 

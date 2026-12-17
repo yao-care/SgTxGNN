@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "osteoarthritis (arthritis) News"
+title: "joint pain (arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoarthritis (arthritis). 35 articles, 4 related drugs."
+description: "Health news about joint pain (arthritis). 38 articles, 4 related drugs."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# osteoarthritis (arthritis) News
+# joint pain (arthritis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about osteoarthritis (arthritis)?">
-<strong>osteoarthritis (arthritis)</strong> currently has <strong>35 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about joint pain (arthritis)?">
+<strong>joint pain (arthritis)</strong> currently has <strong>38 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “osteoarthritis” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “joint pain” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,13 +33,29 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (35)
+## Related News (38)
+
+### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
+
+---
 
 ### [Akkermansia eased cartilage damage in a mouse osteoarthritis study](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2xIRWUwbm9KN0tBeWpqOER1NHlOVDY3NjhSNnJwVE41VzhXMnRRRUZUazFHMjNXa0NUeDA5TGVGTjliZFNrRFRqbDVCcW9SN1QzZnU4cnEzeUo1V0dDeHlZM25XRmo4NXFrM214aEZxZE02TjlyOUdTMXl6WG44SkdJcllqZWdrMWV3RExtYXc2UDBFZ0E?oc=5)
 
 2026-12-16
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2xIRWUwbm9KN0tBeWpqOER1NHlOVDY3NjhSNnJwVE41VzhXMnRRRUZUazFHMjNXa0NUeDA5TGVGTjliZFNrRFRqbDVCcW9SN1QzZnU4cnEzeUo1V0dDeHlZM25XRmo4NXFrM214aEZxZE02TjlyOUdTMXl6WG44SkdJcllqZWdrMWV3RExtYXc2UDBFZ0E?oc=5)
+
+---
+
+### [Thinking bone and joint pain due to development, going to the doctor was diagnosed with blood cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVklpVnRxeUJGV0E2TmpiclVKN002eVFOc0FMdWY3TVJEdUR1QXBtMWF3a0MyOFFUeDgwMDE0Qk90NkhBbGRVRjZhNmxQb2dJY2FRNlFlZDdJbTFtOU5BR0lCMmZsY1E0eGwyS1ZDZHFON2JhQnBEdzFaYng5Yy1oTzZRMlpEZTZKNkRXNy1PelVPbXplelhOdlFzbk8zYmozWnhyeXYyZW9ZdzlnZjVfdC1wUQ?oc=5)
+
+2026-12-16
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVklpVnRxeUJGV0E2TmpiclVKN002eVFOc0FMdWY3TVJEdUR1QXBtMWF3a0MyOFFUeDgwMDE0Qk90NkhBbGRVRjZhNmxQb2dJY2FRNlFlZDdJbTFtOU5BR0lCMmZsY1E0eGwyS1ZDZHFON2JhQnBEdzFaYng5Yy1oTzZRMlpEZTZKNkRXNy1PelVPbXplelhOdlFzbk8zYmozWnhyeXYyZW9ZdzlnZjVfdC1wUQ?oc=5)
 
 ---
 
@@ -80,6 +96,14 @@ Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUy1HWjdL
 2026-12-15
 
 Source: [FarmingUK](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlZpdVhCMUNQYjhMMDk1SWxwTVRJSEhYZ1FNME12WU9XSnZQUlB5WGg2b1JJNWJXMElnZW1WUkVHdHhoc3d2c21XRm96Q3FpWGdrNXZySFhDcW9hUWdwU2dXTVM5a1prTTUyZ3ZlQmt3TksyRi10UEQyQ0ZJQkUxQll5cHo0VFZUTzZZMEVPbUo3LTJYZTgtU2RMWXdrejc3MWc?oc=5)
+
+---
+
+### [If children experience prolonged bone and joint pain, parents should be wary of signs of acute leukemia.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEx2dkRwU0FGbnhNVk1wZEtfQ3lxRm42ekxKaEl6czdyVjU4aTkxNExGUGstbGFYUlNsc0RRRFdvTzVFZUpKZmJaUnp0cm83c0c1REcwOWh2OGdaMjRWSGlzME5kS0ZNUnlmR1RtdkdEM2ZrS3lCNlVzRk9GUlZLYW1Pd1M5NWJPTmFTUXRuUWRsRWc5MnpudHJxYU1vSmk2U09vQzJpWQ?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEx2dkRwU0FGbnhNVk1wZEtfQ3lxRm42ekxKaEl6czdyVjU4aTkxNExGUGstbGFYUlNsc0RRRFdvTzVFZUpKZmJaUnp0cm83c0c1REcwOWh2OGdaMjRWSGlzME5kS0ZNUnlmR1RtdkdEM2ZrS3lCNlVzRk9GUlZLYW1Pd1M5NWJPTmFTUXRuUWRsRWc5MnpudHJxYU1vSmk2U09vQzJpWQ?oc=5)
 
 ---
 

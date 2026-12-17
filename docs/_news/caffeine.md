@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>38 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>39 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [Kevin’s Christmas traps leave the Wet Bandits with a headache - Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUxNNWtxSkg2U0dweUdsMGtWT0c2TUhxTXBPX0d0OENaNmUtRTNsb0FSZGJXc2RMYjZKQ0Z1TTZjZ09BMFJLTWtldkQ3TWVReTBuQXlkRDBKcV9uckhWbkN3aEEzMU1UZ3Vpc2pWVnZpWXpiTXpyRHkxUUp3QUFIekc2Q1lfRElaZDNMVFdNLTJ0NzZtTWRfV1NmQ1BkaDR3Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">headache</span> <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “headache” → original (approved) indication</span>
+
+Source: [Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUxNNWtxSkg2U0dweUdsMGtWT0c2TUhxTXBPX0d0OENaNmUtRTNsb0FSZGJXc2RMYjZKQ0Z1TTZjZ09BMFJLTWtldkQ3TWVReTBuQXlkRDBKcV9uckhWbkN3aEEzMU1UZ3Vpc2pWVnZpWXpiTXpyRHkxUUp3QUFIekc2Q1lfRElaZDNMVFdNLTJ0NzZtTWRfV1NmQ1BkaDR3Zw?oc=5)
+
+---
 
 ### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 22 articles, 12 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 23 articles, 12 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>22 news articles</strong> and 12 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>23 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,13 +41,21 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
 2026-12-17
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
+
+---
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSEYxMWQ2TjhZQjZDMGtrZVU4S1V1UDNybEtkbGJpbV9PVXNCbzRkLVRXaFRweUxPd011QVJSVVBQb2V2NnN3TjhSaGE2WDZoNVpudHJUY3ZqWXZ6MDYwTHpVWjFBZWJERlpHTEsxbnI1dmJJVUZvQVppQWhQRkJrZXUwQUxBZjRNOFhROGs?oc=5)
+
+2026-12-17
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSEYxMWQ2TjhZQjZDMGtrZVU4S1V1UDNybEtkbGJpbV9PVXNCbzRkLVRXaFRweUxPd011QVJSVVBQb2V2NnN3TjhSaGE2WDZoNVpudHJUY3ZqWXZ6MDYwTHpVWjFBZWJERlpHTEsxbnI1dmJJVUZvQVppQWhQRkJrZXUwQUxBZjRNOFhROGs?oc=5)
 
 ---
 

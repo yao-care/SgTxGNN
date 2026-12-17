@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Bosentan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Bosentan?">
-<strong>Bosentan</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
+<strong>Bosentan</strong> currently has <strong>46 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
 
 ### [Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
 
@@ -109,6 +109,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPR
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5)
+
+---
+
+### [Bosentan reduces precapillary PH detection in systemic sclerosis, study finds - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTzBsbXpaaDRWT3U0NGhkd3hEYkxuMjlrdEgzZnd2MHN3WHgyRlJXZEVSQk1iYXptdXkyTHduejlNdkktejh0T252QTRRT0xFaFhSNl90TzlGQkZrWDUtNllEdEJNWHM5X0RQRXJhcHFvR3VGSFlQaVYtdTJISzNxdHNsSzZNVnNyX1Fja1Nub3dhem40bXBySnNIbkozU2VxVnJJdnJDTkVITWZFX1JuZXg1TjNjQklYb2o5Q1pNbDdMR2JPNHNmcGc2YV9YZw?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Bosentan</span>
+
+<span class="news-basis">Link: “bosentan” → the news mentions this drug</span>
+
+Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTzBsbXpaaDRWT3U0NGhkd3hEYkxuMjlrdEgzZnd2MHN3WHgyRlJXZEVSQk1iYXptdXkyTHduejlNdkktejh0T252QTRRT0xFaFhSNl90TzlGQkZrWDUtNllEdEJNWHM5X0RQRXJhcHFvR3VGSFlQaVYtdTJISzNxdHNsSzZNVnNyX1Fja1Nub3dhem40bXBySnNIbkozU2VxVnJJdnJDTkVITWZFX1JuZXg1TjNjQklYb2o5Q1pNbDdMR2JPNHNmcGc2YV9YZw?oc=5)
 
 ---
 

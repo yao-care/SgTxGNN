@@ -3,9 +3,9 @@ layout: default
 title: "small cell lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about small cell lung cancer (small cell lung carcinoma). 20 articles, 8 related drugs."
+description: "Health news about small cell lung cancer (small cell lung carcinoma). 24 articles, 8 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # small cell lung cancer (small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
-<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>20 news articles</strong> and 8 related drugs.
+<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>24 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ This page brings together the latest health news about “small cell lung cancer
 </ul>
 </div>
 
-## Related News (20)
+## Related News (24)
 
 ### [Caris Life Sciences Receives FDA Approval for RNA-based ALK Fusion Companion Diagnostic Indication in Non-Small Cell Lung Cancer - PR Newswire](https://news.google.com/rss/articles/CBMikgJBVV95cUxNWUVET2tWZERvaWIxSDNSTWh3emNibHBYTVJaTjlLSzJvV0NuQWkzcnpCVkpRZ0RJaVdaU3ZWVGdCOUx2V1hJWGpHSVpERmZxaTBZZ2JSV0VRSGtUcDhPdXhvMDJjWDNuSU5lSWdWUHh1MGVkTml0NFYwSkstSU5sY29HMi1mNkZLYi1xVjhmWjlJWlJjTmRLSS16LTZzQk4ya1BTcTg1Y3ZTU3Nac1g2b1g3Z3dhU0tjeUpzX2lDckxpY3FoRlk2NllTU2pQT1FBbHowdWpEUHA4V0JSREV6WkkyN3ZLREg1a282clRVTjktLXpBdXJPLWZiekVzaFRkaC1BdkQyOXhLR2llMFlQMnNn?oc=5)
 
@@ -62,11 +62,51 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNEVobE
 
 ---
 
+### [France Rejects Zepzelca for ES-SCLC Following Incorporation of EU JCA in National Assessment - NAVLIN DAILY](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTlB0Q0FuX1RadHRkX3B2TnM4MVZ1TkxjQkxwcFpvaVpuQ19VMHZSTnEtWXVpclJUQXJHXzl3V0VSb1FMYUJFRm9KMXAwNXdNajhiRDhGZUdxVlFycXNVZTZTRXREVXEwTGYtbXQxV2dmSGNLdi1icnZaWEhHaXRHTXRHcFZXZTFVUzRCMGpEWTdfWXhDelk0WVNneHV6dmRsS0lEeFpYWjdBMjFuTHZWSjlwSmsyZHNaaTJETkdLd3JuWUczZFMzZDUwaVdTSHc?oc=5)
+
+2026-12-15
+
+Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTlB0Q0FuX1RadHRkX3B2TnM4MVZ1TkxjQkxwcFpvaVpuQ19VMHZSTnEtWXVpclJUQXJHXzl3V0VSb1FMYUJFRm9KMXAwNXdNajhiRDhGZUdxVlFycXNVZTZTRXREVXEwTGYtbXQxV2dmSGNLdi1icnZaWEhHaXRHTXRHcFZXZTFVUzRCMGpEWTdfWXhDelk0WVNneHV6dmRsS0lEeFpYWjdBMjFuTHZWSjlwSmsyZHNaaTJETkdLd3JuWUczZFMzZDUwaVdTSHc?oc=5)
+
+---
+
+### [Thoracic Radiotherapy Added to Atezolizumab Raised Toxicity in SCLC - Targeted Onc](https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1JuZVBxUWwyM3J4c05mRWI0QnNKaW1tZ1NJQ3NDODBTYzZkYzl4V25IOEZNUFI2aVhuM1hZTDF6SVJROUQxdVJiYkR4RnctNkc5UTIxeldpb2hUdjFhUFdxQWQtREpra09YYjZJQ0RCVy1Qd1JkS3BCZDlGQ21OU1BNTnJQSUJmemRxby1GNkJxY3RxZVotUzc1MXd0T185RXc?oc=5)
+
+2026-12-15
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1JuZVBxUWwyM3J4c05mRWI0QnNKaW1tZ1NJQ3NDODBTYzZkYzl4V25IOEZNUFI2aVhuM1hZTDF6SVJROUQxdVJiYkR4RnctNkc5UTIxeldpb2hUdjFhUFdxQWQtREpra09YYjZJQ0RCVy1Qd1JkS3BCZDlGQ21OU1BNTnJQSUJmemRxby1GNkJxY3RxZVotUzc1MXd0T185RXc?oc=5)
+
+---
+
 ### [FoundationOne CDx Gets FDA OK for Use With Nuvation’s Ibtrozi in Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcUZKNUpzX0QycldZVThyckpETzZNd2hwSmNQNUxuVU53Q0w0U29yaFI3TVRNZ0puZTJ3SVRDTjM5SFFDUGVwOE5HbWZOYkpEM0IxRmFHVERudm5NVUdtTk9rTE1Pa1RtV1IxcjJGMnp1UHV6TjVmR2lyc2ZxY1RNSENZb1EwN1AtZ3pPVWhSWEZZWlUzRGxuMmFRQ1ZZTFN3MzhXbkU4bERjM1M3RmVwYU9R?oc=5)
 
 2026-12-14
 
 Source: [GenomeWeb](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcUZKNUpzX0QycldZVThyckpETzZNd2hwSmNQNUxuVU53Q0w0U29yaFI3TVRNZ0puZTJ3SVRDTjM5SFFDUGVwOE5HbWZOYkpEM0IxRmFHVERudm5NVUdtTk9rTE1Pa1RtV1IxcjJGMnp1UHV6TjVmR2lyc2ZxY1RNSENZb1EwN1AtZ3pPVWhSWEZZWlUzRGxuMmFRQ1ZZTFN3MzhXbkU4bERjM1M3RmVwYU9R?oc=5)
+
+---
+
+### [Antibody-Drug Conjugates and the Next Wave of First-Line Strategies in SCLC](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZTFlTlVJcXJjNE9lZDVSLUprZ2VCU3FhWXV0M09aV2tNeXdHVWE1emE2NWVERDQ0TFljVjhYYnlUWjFEektUbjRvdlduWTNKb3NscWlCTXg5SEg2NnVPQUdDaVYwWU1kbHljZ2tkcHdVLXpzdUZRcE9oRHMtZm1SdmNtbVVGWmhJMHJ1ZDFBd1lGQ1Q5MDBoUFcxRUs1Q2JpRXB1dU9xYw?oc=5)
+
+2026-12-14
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZTFlTlVJcXJjNE9lZDVSLUprZ2VCU3FhWXV0M09aV2tNeXdHVWE1emE2NWVERDQ0TFljVjhYYnlUWjFEektUbjRvdlduWTNKb3NscWlCTXg5SEg2NnVPQUdDaVYwWU1kbHljZ2tkcHdVLXpzdUZRcE9oRHMtZm1SdmNtbVVGWmhJMHJ1ZDFBd1lGQ1Q5MDBoUFcxRUs1Q2JpRXB1dU9xYw?oc=5)
+
+---
+
+### [Martin Luther King, Jr. - Civil Rights, SCLC, Nonviolence](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5)
+
+2026-12-14
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5)
+
+---
+
+### [Tarlatamab-dlle for Extensive-Stage Small Cell Lung Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
+
+2026-12-12
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
 
 ---
 
@@ -147,14 +187,6 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSHB
 2026-12-02
 
 Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMitgFBVV95cUxObXRjT3VaVUswNzVjWFJvd09pRHRLZ25sMFhGaktkRUFjQk01MElrQVZ3UHRIdHJMS1F1NEtuWEw4MTlkaWdSWXFWM3VfclVPdk9uOWlhdzBrczJfelVZNjFQcG9LTWl6blR6TnBuTDY2cE9VVWRqbzlIUWl3OFBoWTZTb1VwajJLam9yUkhRVENaSjJuWVVjNVhMUDhMNXF3blpYRGRLZXdSWS01UWd3eEVCSktRQQ?oc=5)
-
----
-
-### [Martin Luther King, Jr. - Civil Rights, SCLC, Nonviolence](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5)
-
-2026-12-02
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5)
 
 ---
 

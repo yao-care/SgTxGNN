@@ -3,9 +3,9 @@ layout: default
 title: "headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about headache (migraine). 29 articles, 1 related drugs."
+description: "Health news about headache (migraine). 30 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about headache (migraine)?">
-<strong>headache (migraine)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
+<strong>headache (migraine)</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “headache” and lists 
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Kevin’s Christmas traps leave the Wet Bandits with a headache - Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUxNNWtxSkg2U0dweUdsMGtWT0c2TUhxTXBPX0d0OENaNmUtRTNsb0FSZGJXc2RMYjZKQ0Z1TTZjZ09BMFJLTWtldkQ3TWVReTBuQXlkRDBKcV9uckhWbkN3aEEzMU1UZ3Vpc2pWVnZpWXpiTXpyRHkxUUp3QUFIekc2Q1lfRElaZDNMVFdNLTJ0NzZtTWRfV1NmQ1BkaDR3Zw?oc=5)
+
+2026-12-17
+
+Source: [Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUxNNWtxSkg2U0dweUdsMGtWT0c2TUhxTXBPX0d0OENaNmUtRTNsb0FSZGJXc2RMYjZKQ0Z1TTZjZ09BMFJLTWtldkQ3TWVReTBuQXlkRDBKcV9uckhWbkN3aEEzMU1UZ3Vpc2pWVnZpWXpiTXpyRHkxUUp3QUFIekc2Q1lfRElaZDNMVFdNLTJ0NzZtTWRfV1NmQ1BkaDR3Zw?oc=5)
+
+---
 
 ### [Mum, 47, dies 'after being told headache was ear infection' - Daily Star](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDRHWXppSzNtaWZZZ0FnTDVPSlVXZzJRR0lKcVloWW5qcGRhQkMydmtmNEJZSGJIekY0YUVPWmZrMkxhZjg3TkJSZk12MHBGbVpXTHlETGlNOFBOTmxkemlrVlZZOW9FRG9hYWo4MFdfTnZjWUJHLVU3VjJsUWROaHREbw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Copper. 0 predicted indications."
 permalink: /news/copper/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Copper News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Copper?">
-<strong>Copper</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Copper</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Copper with the latest healt
 <p><a href="{{ '/drugs/copper/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [RareX homes in on potential copper traps - The Australian](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdExzSWo1RERDU3VNd3VKNmtDMkhON3NyOVA4eWpIWFZMcXVuWEs2OVplbEd3MGFMSEVKbUhEU1N3aEVmRWU3YkRHZU4wYXpGQ1V5Y2pESE8ybGtrMUdsaVpQMFlpZ0xJYnlHamQyLTVVRTdmcUw5WHdsRS1IUTAyc3pnSHE0STN6VHNDSjY4T0dsZVVIeXBIQjFkc3lhVlBqRVdzVGpTckt5YXhLT1FxYU56OFlfN3l2WmczRGI5bnhPT0kxQVBESlZ6Z21WX2hUWklzT25PRlFpSjc3aXVn?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Copper</span> <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “copper” → the news mentions this drug</span>
+
+Source: [The Australian](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdExzSWo1RERDU3VNd3VKNmtDMkhON3NyOVA4eWpIWFZMcXVuWEs2OVplbEd3MGFMSEVKbUhEU1N3aEVmRWU3YkRHZU4wYXpGQ1V5Y2pESE8ybGtrMUdsaVpQMFlpZ0xJYnlHamQyLTVVRTdmcUw5WHdsRS1IUTAyc3pnSHE0STN6VHNDSjY4T0dsZVVIeXBIQjFkc3lhVlBqRVdzVGpTckt5YXhLT1FxYU56OFlfN3l2WmczRGI5bnhPT0kxQVBESlZ6Z21WX2hUWklzT25PRlFpSjc3aXVn?oc=5)
+
+---
 
 ### [Nicholas Unkovskoy makes World Cup debut in giant slalom at Copper Mountain](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QQVItYkJsY2JwWmN6cURHOXVCUjBKN2xVNEtKNlozQnVXVG53QjNLdlVSbHdsRy1qMm1yZ2NlalhPMldOMUVkSHN1NGVCSVU?oc=5)
 

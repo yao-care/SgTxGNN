@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenobarbital. 3 predicted indications."
 permalink: /news/phenobarbital/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Phenobarbital News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Phenobarbital?">
-<strong>Phenobarbital</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
+<strong>Phenobarbital</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Phenobarbital with the lates
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Two children look forward to a seizure-free Christmas after Alder Hey surgery - St Helens Star](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVEl0LXl0dS1OcHl1R0N6d3lnLWgyNFFKZzVPNXJZOGROM2RFaWtDRXg2Zk1Hb0cySk9JZFlaOWZKMFotbkdvS1JEM0o2RmVLVHFGWlVaakhPMDFiTDl4TEZEWld2ZkNGLThrOEVHZUJLWksyRmFwVHJZU0ZlZkY4RGd5TEpCa2Fod0locWdfc3dTMG5xSXBMeXVPQQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">seizure</span>
+
+<span class="news-basis">Link: “seizure” → original (approved) indication</span>
+
+Source: [St Helens Star](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVEl0LXl0dS1OcHl1R0N6d3lnLWgyNFFKZzVPNXJZOGROM2RFaWtDRXg2Zk1Hb0cySk9JZFlaOWZKMFotbkdvS1JEM0o2RmVLVHFGWlVaakhPMDFiTDl4TEZEWld2ZkNGLThrOEVHZUJLWksyRmFwVHJZU0ZlZkY4RGd5TEpCa2Fod0locWdfc3dTMG5xSXBMeXVPQQ?oc=5)
+
+---
 
 ### [Greg Dickerson’s Health: About the Late Celtics Reporter’s Epilepsy & Medical History - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVk2bjhxdjQtQ3FHQl9kMTdvMHYzQ2Ewak43VXh6TDRoNkZUZEw5bzEwSjE4Y01OMnQzZUUxOUhUNUQ2UkRta1lYclZWTjJ0Q3BtbGJvZnMwWWJJeGZuZGk0X2F1TGFXUXpqR0NlSzNWSWhOM1g2bzdjS2lmUEdmRnA1QnZaSm1oZklXSFFPTkNaMlVaTkZIdDdPeVFzNUt0d0pERTBTLXoyeFN5a3Z1TFNXMlNVUHRmbTRaY1c0REdxd0s4RHpWNlBVcHFZWlg0ay13WGpVZGJMSnM?oc=5)
 

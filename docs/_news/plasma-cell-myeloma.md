@@ -3,7 +3,7 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 21 articles, 1 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 22 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Anti-BCMA CAR-T Shows Comparable Outcomes in Older Myeloma Population](https://news.google.com/rss/articles/CBMipwFBVV95cUxQajZDRFdpTTRiWjV1amVURUZEVm1BME1CamlVUWJ2S2ZIU3NlRHVTOTB3dGNJbGZDWmZ6N3h3X0pmbW1XdWlzd3hUVnpJMU03a1FnUGdwRTNjaTJ0VG9GUy00NzM1ZmpOMHF4bDlGV2JmN1NNMEN1dHRjS2h0ZE9ITTNwZFktUTI3bnZoSzVaaE9KOFJSYms0a0xOcW54MnNzTWVsamUtNA?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiqAFBVV9
 2026-12-15
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4eWtYVW5TQ1JrVkk2YzNiNUJ0QXdrekRBOUpIWkpYcU9kQW5FQXBVNjhaaUxuUWU5UHJxQW0xOG9BdEl2TGZNNmVBV1dTRWV2YTdudUZWd1BoYXJ3Vy00azhyT2NSS1pqS1FLY0RiQWx6UnFZU0FV?oc=5)
+
+---
+
+### [ASH 2026 Preview: AML, Myeloma, CLL, and Lymphoma Data to Watch - Oncology News Central](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYmdHT3BYM1RnUHd0cEJBTFQta0pGNXVwUHR0cS14ZUNTQ1JiN1FwMHlzMjlxdGFwejBuMkJuX3c1U0M4WWo2dktONjJ5OFlsLW9McFMwb0FKNlg4eC1fM19ZYWJRdHNJUk5WdXc4LTlKRF92cW9MWUxJcDdLY1Q4UGNpLURZUTJl?oc=5)
+
+2026-12-12
+
+Source: [Oncology News Central](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYmdHT3BYM1RnUHd0cEJBTFQta0pGNXVwUHR0cS14ZUNTQ1JiN1FwMHlzMjlxdGFwejBuMkJuX3c1U0M4WWo2dktONjJ5OFlsLW9McFMwb0FKNlg4eC1fM19ZYWJRdHNJUk5WdXc4LTlKRF92cW9MWUxJcDdLY1Q4UGNpLURZUTJl?oc=5)
 
 ---
 

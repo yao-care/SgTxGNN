@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <li>childhood onset epileptic encephalopathy</li>
 <li>benign occipital epilepsy</li>
 <li>early-onset epileptic encephalopathy and intellectual disability due to GRIN2A mutation</li>
-<li>restless legs syndrome</li>
+<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs syndrome</span></li>
 <li>polymicrogyria with optic nerve hypoplasia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Nidra Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDcyRmdfYlBBRTlaN1NYYjh2aUNibFNsQ2pYSndwdjBOTXdEYXROMUc1VldRa21fdW5ieG1wMnFzMFRvTlRtaDdqbFA1VG9jSGhnS2JoSnA0Mm5XRXRuRUxiUmY1VFZfUHZieTdsdzJ6RzV3Znd4bl9uRjF0aGVkYTMtU3dDV2dvZzRVT2M2UTFHeEd6RmlDb0FINDgwOWdhUVp5RUhRY2xPQVROVWM3SDVmQmtRSHdtV2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDcyRmdfYlBBRTlaN1NYYjh2aUNibFNsQ2pYSndwdjBOTXdEYXROMUc1VldRa21fdW5ieG1wMnFzMFRvTlRtaDdqbFA1VG9jSGhnS2JoSnA0Mm5XRXRuRUxiUmY1VFZfUHZieTdsdzJ6RzV3Znd4bl9uRjF0aGVkYTMtU3dDV2dvZzRVT2M2UTFHeEd6RmlDb0FINDgwOWdhUVp5RUhRY2xPQVROVWM3SDVmQmtRSHdtV2c?oc=5)
+
+---
 
 ### [Gian Van Veen fires in three superb finishes on the way to cruise past Fred Krueger - Sky Sports](https://news.google.com/rss/articles/CBMiygFBVV95cUxQeHN1ckpQR1lKSGkxcEp6VW9iZWhfcjBNZUliSC1ncGdHbW9QZy1vWlNhbm1FVFk3U0cyZjduWThGOXVkcDd5Tkk4UFZ3WWFEU3NlQkpDSXJSLVd6N1dHeVk5eEtIUzBQYWdOVWc1dkRiRlhZT19QNVJjSk5YbE14VWFxWWxlSzRkM0h0STdlc2o5dng1QUVFcFN6VFVYQXZoQTIxQ2tPRUYwemxtZGFyZFBPSDhWY3BpNHVhVDFpR3NtcUZuakllR3VR?oc=5)
 
