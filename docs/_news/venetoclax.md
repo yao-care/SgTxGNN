@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial](https://news.google.com/rss/articles/CBMiW0FVX3lxTE95MDFpUEx4M3lodHVRaHRpZ1hNWXROVC14ZmQ2MVgyUGl0d3N5ejVzeVlQSWRnMDVxSGJjMHIweEYtMnlxaEVsZi1Ib3JJZ3hDbDdkZy1hbkRDVWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE95MDFpUEx4M3lodHVRaHRpZ1hNWXROVC14ZmQ2MVgyUGl0d3N5ejVzeVlQSWRnMDVxSGJjMHIweEYtMnlxaEVsZi1Ib3JJZ3hDbDdkZy1hbkRDVWc?oc=5)
+
+---
 
 ### [Woman With Stage 4 Cancer Stops Caring for Her Sick Brother-in-Law, and Her Sister Is Furious - The Daily Dot](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVJMb202NHlfTzdDMGlFMGRFRldUMl9DbUpScWJULWN4RVYwVlY2NHItc1BjT1YtSUY5UkJDa09feHZjdjFPUnVUeXdfUW9ybVNSQmFiWkZ0cDhCT2p6djJVWEZXbkQ0cmJlcDR1eVpkTm1ZSHpBVXYzMlVXT1VJTy0wOFRpem13REtaWUF2bGxSMkVaVXRNOENxSUdNZ0djczVtNkZnQVM0VVR3OFZiZUJaVQ?oc=5)
 

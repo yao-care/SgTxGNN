@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>38 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>43 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (43)
+
+### [Gene-expression patterns align with cortical differences in adult bipolar disorder](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+---
+
+### [Man with bipolar breaks items at Westwood Square, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalNCWTRzNjJIVVFCcVQzY0lKTG96dW5VQ2NWSG82MjdQbHlGQnBFZ2ZGNGJkby0wUFFDTDVZWHpjeHpiQkNIeEFQV1lhQkw2UEgzSzB0SHREODhSWnBsb0ZvZTBnendBRHQ5N05rcnFIMk54WlRJVU1nTXlyUG1qNnJ0MFdPTFpNZDJKaVRRa3VFZDJRVDBQQV9JU2J1TWtBa1NVQ0ZDSU1ISmwtcmJLMzV1OEdEb1U?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalNCWTRzNjJIVVFCcVQzY0lKTG96dW5VQ2NWSG82MjdQbHlGQnBFZ2ZGNGJkby0wUFFDTDVZWHpjeHpiQkNIeEFQV1lhQkw2UEgzSzB0SHREODhSWnBsb0ZvZTBnendBRHQ5N05rcnFIMk54WlRJVU1nTXlyUG1qNnJ0MFdPTFpNZDJKaVRRa3VFZDJRVDBQQV9JU2J1TWtBa1NVQ0ZDSU1ISmwtcmJLMzV1OEdEb1U?oc=5)
+
+---
+
+### [Olanzapine Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXRUtPMVNRNlpiVklINzBld3NJenJKWnpaOU40OExQV09EbGlvQklEUEtDWGFIbFhuMnRVcjFPYTk1R2c4aWVDX1QwMlYzMUNHOWlWc1pFYU5qVUE?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Olanzapine</span>
+
+<span class="news-basis">Link: “olanzapine” → the news mentions this drug</span>
+
+Source: [Fact.MR](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXRUtPMVNRNlpiVklINzBld3NJenJKWnpaOU40OExQV09EbGlvQklEUEtDWGFIbFhuMnRVcjFPYTk1R2c4aWVDX1QwMlYzMUNHOWlWc1pFYU5qVUE?oc=5)
+
+---
+
+### [Observation transport for female with bipolar and autism, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1U3WDZqY21Qek1nVGxwYjlyQWFEZVQ3ZDI0ZmtiTTZUWmRwcjFaTlNYUXBDakw1SkhDaU9QT00takNpUzF4VkxWMG5LbXFyNUpqeGVyZklDN1lqRjN6Y2I2QVZ5T0w5NjRFZ2E1QURidVV5bFNleXpYZFB3WHBNY2VJd09qM1pVSEt5SFNqT0NtbTNkR3hDUy1ZUzNXN2hlRVF0eWNaVElTSDd4aEwzRXdPUlpRRWxVcE9vUHVsMUpIeFNMZXNn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1U3WDZqY21Qek1nVGxwYjlyQWFEZVQ3ZDI0ZmtiTTZUWmRwcjFaTlNYUXBDakw1SkhDaU9QT00takNpUzF4VkxWMG5LbXFyNUpqeGVyZklDN1lqRjN6Y2I2QVZ5T0w5NjRFZ2E1QURidVV5bFNleXpYZFB3WHBNY2VJd09qM1pVSEt5SFNqT0NtbTNkR3hDUy1ZUzNXN2hlRVF0eWNaVElTSDd4aEwzRXdPUlpRRWxVcE9vUHVsMUpIeFNMZXNn?oc=5)
+
+---
 
 ### [Xenon’s azetukalner meets primary endpoint in Phase 3 depression trial](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
 
@@ -53,6 +93,16 @@ Source: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb
 <span class="news-basis">Link: “major depressive disorder” → original (approved) indication</span>
 
 Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96RXo0eTh5Y3JpZlYxNWF3WlhndG9rTThpRTU2LUtMbVdrclpScWJCMmgxRWw3aTQ5SXIyVkZHc2tlVGgyTDdIWVlkeVhWNktPckFB?oc=5)
+
+---
+
+### [Bell disciplines technician for time theft after mental health leave - Canadian HR Reporter](https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXNzMmkxY0ZocFVmd1JuMER1cHRWMVdtSTZ6cWFiRzdBeGxmNE9GeFU0VGdiMTFlZGxLT2lOdHQ5c0J1SjNQWG5HbnZmdlFfYmU1aXNIRkdBclFNSjZaNS1HVGhtdF85T3ItUkd0R3VoaTI1UkFlb0x4TW5WTWtfUnkyd3ctMGsxUHhPSnBJSWFjTTh0dE1PQkJDNV9OZzlibnNpUXVYeXliR3BZQ0p5Q0s0YUdLZWoxVmw1NkxHYTVJWS1kbHc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Canadian HR Reporter](https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXNzMmkxY0ZocFVmd1JuMER1cHRWMVdtSTZ6cWFiRzdBeGxmNE9GeFU0VGdiMTFlZGxLT2lOdHQ5c0J1SjNQWG5HbnZmdlFfYmU1aXNIRkdBclFNSjZaNS1HVGhtdF85T3ItUkd0R3VoaTI1UkFlb0x4TW5WTWtfUnkyd3ctMGsxUHhPSnBJSWFjTTh0dE1PQkJDNV9OZzlibnNpUXVYeXliR3BZQ0p5Q0s0YUdLZWoxVmw1NkxHYTVJWS1kbHc?oc=5)
 
 ---
 

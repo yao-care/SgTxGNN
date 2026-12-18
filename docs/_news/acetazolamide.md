@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (26)
 
 ### [GLP-1 Drugs Linked to Lower Bowel Obstruction Hazard After Bariatric Surgery](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb
 <span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFZ4NkZhclJNZjl0azlZbDdsX09SV1ZUVjVBalpzZUxoNVlkTGtyN0V4cGJmNWh4WjY4X0tWUk9LNEFlQ2dVcVRfYThsZ3d2X202RXNxSXBDWGRuaVZBMnQydmZDNlFrNWlKRVFkX3ZRNEtBdHo1aGdhMGJnZlFPNWU0V19DNDBuZkFMZg?oc=5)
+
+---
+
+### [Gastrointestinal Sarcoidosis With Suspected Small Bowel Obstruction: A Case Report and Literature Review](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0lNSVdfT0JsNmNGVU1aT2VLbC13REJKOVQ4Q19odUQ2SnRvVlNyUTUtcXdYejVGTjFKMWlYcnBLUy13RlQ1bTgyOVFYc3VFVkc4b042bVFpNUlKQzJwOHdjdW9PY2RIbWdMOGtPMjNNNUdEV3QwLTlqUUp2VmJmb1QtSUI4UUJsSnFXZ25lSE1NbE9WQ29ZaFNGc2NVeTlXc2llNUdReTN6Z3pzWG1vV2dVY1ctU1pvUUhfbV9zS1M5VkRwbHN2ck91SnRKSmpIc21BZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0lNSVdfT0JsNmNGVU1aT2VLbC13REJKOVQ4Q19odUQ2SnRvVlNyUTUtcXdYejVGTjFKMWlYcnBLUy13RlQ1bTgyOVFYc3VFVkc4b042bVFpNUlKQzJwOHdjdW9PY2RIbWdMOGtPMjNNNUdEV3QwLTlqUUp2VmJmb1QtSUI4UUJsSnFXZ25lSE1NbE9WQ29ZaFNGc2NVeTlXc2llNUdReTN6Z3pzWG1vV2dVY1ctU1pvUUhfbV9zS1M5VkRwbHN2ck91SnRKSmpIc21BZw?oc=5)
 
 ---
 
@@ -131,6 +141,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOa2VYenBxX2pVTlAwSnlkaVJfbHZSREJSMHVqQmUzb29rNzdCdXNPVEVTMFZNekFvaHNhMXRuU29SeWRQa09XTlF5d0MtbEc3ckY4Um1yazNRZ0hTeFRuM0tOazBRbTJhOUpDYVFWUGoxcmMwV21ZckE5bEwtMUt4a2g1T19Lay1ITUJ6NkhNNlkwZjJsZUtUQ0hyb284dmNsTXB1aHcyYjNmbkZVNVl5VjBNYm5rbFNkXzhoZXpiZUd1OFZUdHNvU1YyeHhpbVNxczFUak1MbHprSmZXOWZZTHA3cGt3dkxwdmRzcnZDcjR3R2JlZ0I4cllPSzktUXppRGZITk5ZN0g?oc=5)
+
+---
+
+### [Broad Ligament Internal Hernia as a Cause of Small Bowel Obstruction](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHg2dnh0Vk8xb25BU29SU1pYRUszWTN3U3kxMzJZb2hObnpFTUNzWWotRmNaRVBDY0xvQ1BXbnZxbkxjcm1fZEctNS1NVG0tRW5ZU2FPVXVkZ1VyYmxGalREbGlEQW43YWtKbU5kdFc1aW5wMl9rWTJ6RnJCRW1KMUIxM2pxQ0ZCWDVWZlh6Zzg4UFFNei05Y3FzcDg0Nk9yMFNET0VtcFFod2M?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHg2dnh0Vk8xb25BU29SU1pYRUszWTN3U3kxMzJZb2hObnpFTUNzWWotRmNaRVBDY0xvQ1BXbnZxbkxjcm1fZEctNS1NVG0tRW5ZU2FPVXVkZ1VyYmxGalREbGlEQW43YWtKbU5kdFc1aW5wMl9rWTJ6RnJCRW1KMUIxM2pxQ0ZCWDVWZlh6Zzg4UFFNei05Y3FzcDg0Nk9yMFNET0VtcFFod2M?oc=5)
 
 ---
 

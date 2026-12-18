@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
 
 ### [Xenon’s azetukalner meets primary endpoint in Phase 3 depression trial](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
 
@@ -80,6 +80,16 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [The Straits Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOGlyWUJiYnBUVGxWOGc0dDVsRzdyMk5hMVRTbHJYNmFNRFdsWTJZN1prMnUwYlVLVFZwQmdTM0N2ZThrRlpWM21ZZWRUbk5XNHY3VTVjWmtHX3VMZWFtdU1zczRhT3Vhay1uZW9BOXEzVW5JX1FkQWh3M25TZDNaX1VQUURtNnVB?oc=5) · [The Irish Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbklNX1lvYnY0TUt2SVVMR29TQ2k3NnRycVoxS3kwMXllVC1nSmV0QU5Xak56TkhoMzBKTmpEMUtQNTVzOUlvTjk0cFNFYU9VQXhhS3g0V082Y3ZGbzVTSFM2VXVjTHBOMTgtbzd0RFhJUEhVRUo5S24yWEpkeHh2Q3JXTEt5Tk4ybkhSQW1UVGFIMVNxRllB?oc=5)
+
+---
+
+### [Bell disciplines technician for time theft after mental health leave - Canadian HR Reporter](https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXNzMmkxY0ZocFVmd1JuMER1cHRWMVdtSTZ6cWFiRzdBeGxmNE9GeFU0VGdiMTFlZGxLT2lOdHQ5c0J1SjNQWG5HbnZmdlFfYmU1aXNIRkdBclFNSjZaNS1HVGhtdF85T3ItUkd0R3VoaTI1UkFlb0x4TW5WTWtfUnkyd3ctMGsxUHhPSnBJSWFjTTh0dE1PQkJDNV9OZzlibnNpUXVYeXliR3BZQ0p5Q0s0YUdLZWoxVmw1NkxHYTVJWS1kbHc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Canadian HR Reporter](https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXNzMmkxY0ZocFVmd1JuMER1cHRWMVdtSTZ6cWFiRzdBeGxmNE9GeFU0VGdiMTFlZGxLT2lOdHQ5c0J1SjNQWG5HbnZmdlFfYmU1aXNIRkdBclFNSjZaNS1HVGhtdF85T3ItUkd0R3VoaTI1UkFlb0x4TW5WTWtfUnkyd3ctMGsxUHhPSnBJSWFjTTh0dE1PQkJDNV9OZzlibnNpUXVYeXliR3BZQ0p5Q0s0YUdLZWoxVmw1NkxHYTVJWS1kbHc?oc=5)
 
 ---
 

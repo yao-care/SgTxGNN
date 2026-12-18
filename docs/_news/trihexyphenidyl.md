@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Trihexyphenidyl?">
-<strong>Trihexyphenidyl</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Trihexyphenidyl</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Trihexyphenidyl with the lat
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Trihexyphenidyl with the lat
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
+
+---
+
+### [INDIGO Biosciences Launches Dopamine D2 Receptor Reporter Assay - The Detroit News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0NSRDJabWwxeUFsRXlKazQ3MFZMQzBRY2k3MzVxM2FQVVBsZk1UOGZCZzkwXy0yV0Frako2MlV0ekZQaW1QNnFMdkZiMEcwRjU5MlpjNGFRUTR1clBUMzRMRkE3d29FR0lHdklmbHFHa0FlN3RHSWVtcXV2RTh0VnR2WlNfR0s5cWo0ZHpLZURQWk4tTmpvOWRUWGJzYUNpRG5XVmtxTlc2UmxfTjEyd2dfa29SNHVCZHNN?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Dopamine</span> <span class="news-indication-tag">dopamine</span>
+
+<span class="news-basis">Link: “dopamine” → original (approved) indication</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0NSRDJabWwxeUFsRXlKazQ3MFZMQzBRY2k3MzVxM2FQVVBsZk1UOGZCZzkwXy0yV0Frako2MlV0ekZQaW1QNnFMdkZiMEcwRjU5MlpjNGFRUTR1clBUMzRMRkE3d29FR0lHdklmbHFHa0FlN3RHSWVtcXV2RTh0VnR2WlNfR0s5cWo0ZHpLZURQWk4tTmpvOWRUWGJzYUNpRG5XVmtxTlc2UmxfTjEyd2dfa29SNHVCZHNN?oc=5)
 
 ---
 

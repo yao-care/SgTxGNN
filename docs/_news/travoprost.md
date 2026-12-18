@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <li>neurogenic thoracic outlet syndrome</li>
 <li class="indication-matched">vascular disease<span class="indication-tag">📰 vascular disease</span></li>
 <li>angiodysplasia of stomach</li>
-<li>blue toe syndrome</li>
+<li class="indication-matched">blue toe syndrome<span class="indication-tag">📰 blue toe syndrome</span></li>
 <li>lymphangiectasis</li>
 <li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 SCAD</span></li>
 <li>hemangioendothelioma</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [Blue Toe Syndrome in a Patient With Syphilis](https://news.google.com/rss/articles/CBMiiwFBVV95cUxORTZLR1RkZ0dqOTJOelVabVg3dkRLN1kzV2ZzY0MzM29CZWdGcUZwM1JBMDZJdDl4eDMtclhvS2x2X3U0dnhMeXBMOHFYTTc5UEl4ZlItem05di1STUdTRmNHUnBCc2dZNVRDekFmNVk1TEMwd0x1YXVySF9Ed2FwWGgyNG1HdjVxVjBr?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blue toe syndrome</span>
+
+<span class="news-basis">Link: “blue toe syndrome” → predicted indication “blue toe syndrome” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiiwFBVV95cUxORTZLR1RkZ0dqOTJOelVabVg3dkRLN1kzV2ZzY0MzM29CZWdGcUZwM1JBMDZJdDl4eDMtclhvS2x2X3U0dnhMeXBMOHFYTTc5UEl4ZlItem05di1STUdTRmNHUnBCc2dZNVRDekFmNVk1TEMwd0x1YXVySF9Ed2FwWGgyNG1HdjVxVjBr?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0cxcWpsa21jVXFod2JSZWZJRW95cUJmSnBYMHowd0F4ZW91N3dZR2ZvSXFsZTV3dlhWclJER0ZKN1hmbFlYRHNXOTRfVDhjSmhjd1VLQXZQUEFZSlREa1VvYVN0VnFKUlpsNWFUU0l1T3NWbTRRd1F5Tm5Uams2RGZtemN3RUxnQk1VNUhJdmRWS0pFcWJNNURHYkdzMW40UEExRQ?oc=5)
+
+---
 
 ### [Food Is Love, Food Is Culture, Food Is Medicine: AstraZeneca Catalyzes Collective Action on Hypertension in New Orleans - AstraZeneca US](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQ1ViZEZGR2Y1M3BhZC1IWmFxakhfcUs3Z0FWcEhhRHVUQ1ppcmFwRGljc2FQTkNmcG5RWlVFS0s3RmZNSHl5OXhTRE82NVZQSlJ3Z3J0U05sdDcwb3k4cVY2cXBZTUxvVUEwU3JEdW5ROUFkQlVJQ19WX000Qm9ZbHowUTBwZ2FneFdGQzJYWGZISzBTOHpoUElzRmh3YjgtTzlfdG1LamhVWDFwZF82SVRzQzd5VE1GWlUyLTJKNDhSUC1EX2RPYXZVenNrZTdZWnQ2WHVwZEVTWDEzS1JOSEYwVEg2c3VuSlUyeHJyY3JuUmZvOHZmZmxFR05TbEJGVU0xNmJyZ25UbV9NSm80NQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The Journal of Blacks in Higher Education](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZWZGd185ODdxNXJDX3ZXNXJRcUxQRnN3cTg2Z2tENGxjZmgxUTlfMThxMXFXT1ZGMXVnVFhYOFNjemNRRVdqUUk5YjNuaVhOSXJzbXp3ZklCcWJYZ2Nhbi0yMnNUUm02Yy0xZEk0NzlYMU5aZmtfUDhfQXFqRXJrSng0bjRjSEJVMDhEYnJEa1F2NEF1TmEtd1BCeGVqcXp5VUhEUkRGMmJGSGhSaHJkQTVrdmkzN3dVRFczVFpQbmg?oc=5)
-
----
-
-### [Gut Fungal-Bacterial Interactions Drive the Development of Hypertension - American Heart Association Journals](https://news.google.com/rss/articles/CBMic0FVX3lxTE5HRGU1UVZUNzBVTjd2cUk4Snp3VG02RHcwVlJqdGhOSmdyR2Q1SnJ0eTY4WTRmdGt2cC0tb2tNUkZhbEZlSVJDNkxFZ0tWVmNIbURleFBTVDg0a1NTc2c2XzFFcVIxVjFPRW91YV9KTE5UT3M?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [American Heart Association Journals](https://news.google.com/rss/articles/CBMic0FVX3lxTE5HRGU1UVZUNzBVTjd2cUk4Snp3VG02RHcwVlJqdGhOSmdyR2Q1SnJ0eTY4WTRmdGt2cC0tb2tNUkZhbEZlSVJDNkxFZ0tWVmNIbURleFBTVDg0a1NTc2c2XzFFcVIxVjFPRW91YV9KTE5UT3M?oc=5)
 
 ---
 

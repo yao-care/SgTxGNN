@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ticagrelor?">
-<strong>Ticagrelor</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Ticagrelor</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ticagrelor with the latest h
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [85-year-old man has pulmonary embolism at Stamford center, Stamford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzVDOW1jNUdqWUp1dTdleHJRQnZpLXVCR1NqRTFwRi1ybW1tTnJDVndRYi1BZUFsbnM0a19jYlpvM2t2YjZCa2pmOF9Qc011SC1EaW82R3NXWjBpWlRCUkp4YWJnTzR6UXRLUV9WYVItU3o3SFB2Y0oyWTl1UDhMcWNqaHFzNXA4LTBkX3hhZHB6TTN5dHBPa05RZENLRVpYdmlQaVliYzV4TExscXYxZUlNV2loM0NMbzFNckJIbzRSX3NBUEE?oc=5)
 
@@ -70,6 +70,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkZ2aU
 <span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcnMtc1lrcFcwNVdyU0NSc21MLUxGTEIxWTI4MTN4YWZ5MWNJUENqejdNUm1sTl9oRm9KN0JUSTNrQ0x6Sl9JNGs2SE9QSm96V2NfTlFQSklMdFJyMThNNmFwUTBFZUpQN0FVRTRuSFZmTzRKRGQ1a0xzNDV4d0x0ek9DRmliNnpBQk1lR2o0MU53dFFleDVhRVpPVW1vRXJvUGFReGp5Q29iYU9mUXJ5UnYzcjhldHBta2E4b1dsRGc?oc=5)
+
+---
+
+### [Evaluating Initial ECG Abnormalities, Daniel Score and Documentation in Imaging-Confirmed Pulmonary Embolism: A Retrospective Single-Centre Study](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMlg4a1lIdFZjWkxyVDJUZWFzSkhlRVNtcUs3cG9HNjRZei1lUU8wc2NxUFdVYVVDWjZzS2dWQUVhRjRzSENYWmVEQ1JBOUNWVnFYNzAwMENjZE8xYmRrQnpVN1dzYXlqNkFYbHZ1UjVkWVdBVXdMMmdaNWlvVS1nOTczYVdxZmt6S0sxQU5Qd1ItNUJoVTBaOGVIaU5WZU1FRXo0R3R5aVQxTUFERkxjbUEtQmtUZ3p6RGVXUzZSUC1NUG5wY0tDWG9GbTZwc2NhVy1VbS1IbmsxZVJ2NlVMdS1KLTFGd2VEOHR3OHJFV2dKdS12VnhwTlRuTVNGeEw3bGNKMjRKSzRkLVJ1LTdsaXhldXZFSnBkMVJ3SzBFd2JCT0Zaai1vZQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMlg4a1lIdFZjWkxyVDJUZWFzSkhlRVNtcUs3cG9HNjRZei1lUU8wc2NxUFdVYVVDWjZzS2dWQUVhRjRzSENYWmVEQ1JBOUNWVnFYNzAwMENjZE8xYmRrQnpVN1dzYXlqNkFYbHZ1UjVkWVdBVXdMMmdaNWlvVS1nOTczYVdxZmt6S0sxQU5Qd1ItNUJoVTBaOGVIaU5WZU1FRXo0R3R5aVQxTUFERkxjbUEtQmtUZ3p6RGVXUzZSUC1NUG5wY0tDWG9GbTZwc2NhVy1VbS1IbmsxZVJ2NlVMdS1KLTFGd2VEOHR3OHJFV2dKdS12VnhwTlRuTVNGeEw3bGNKMjRKSzRkLVJ1LTdsaXhldXZFSnBkMVJ3SzBFd2JCT0Zaai1vZQ?oc=5)
 
 ---
 

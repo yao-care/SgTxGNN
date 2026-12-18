@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Dopamine?">
-<strong>Dopamine</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Dopamine</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Dopamine with the latest hea
 <p><a href="{{ '/drugs/dopamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [INDIGO Biosciences Launches Dopamine D2 Receptor Reporter Assay - The Detroit News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0NSRDJabWwxeUFsRXlKazQ3MFZMQzBRY2k3MzVxM2FQVVBsZk1UOGZCZzkwXy0yV0Frako2MlV0ekZQaW1QNnFMdkZiMEcwRjU5MlpjNGFRUTR1clBUMzRMRkE3d29FR0lHdklmbHFHa0FlN3RHSWVtcXV2RTh0VnR2WlNfR0s5cWo0ZHpLZURQWk4tTmpvOWRUWGJzYUNpRG5XVmtxTlc2UmxfTjEyd2dfa29SNHVCZHNN?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Dopamine</span> <span class="news-indication-tag">dopamine</span>
+
+<span class="news-basis">Link: “dopamine” → the news mentions this drug</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0NSRDJabWwxeUFsRXlKazQ3MFZMQzBRY2k3MzVxM2FQVVBsZk1UOGZCZzkwXy0yV0Frako2MlV0ekZQaW1QNnFMdkZiMEcwRjU5MlpjNGFRUTR1clBUMzRMRkE3d29FR0lHdklmbHFHa0FlN3RHSWVtcXV2RTh0VnR2WlNfR0s5cWo0ZHpLZURQWk4tTmpvOWRUWGJzYUNpRG5XVmtxTlc2UmxfTjEyd2dfa29SNHVCZHNN?oc=5)
+
+---
 
 ### [Gambling Disorder in Patients Receiving Dopamine Agonists - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMigwFBVV95cUxORkVwMkk1a1hwY3hNNnpDZ3RqRjZOVUdnV1ZhRXNVSFI4Um9YNUlYVTBaZVJzV3YtVzU0dUJ4TmZ4R2ZpXzdrRUJ0VnliSGFORHBqTGlUX0JzdExMWW5hMnE4cmd3OFNqT194TDl6d1RxcGtlalJmMElJY291NUYtRjBXOA?oc=5)
 

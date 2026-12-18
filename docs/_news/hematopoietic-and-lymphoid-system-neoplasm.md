@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 18 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 24 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (18)
+## Related News (24)
+
+### [Blood cancer in young people, many cases are detected when the disease has progressed](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkc5TC11aXZBU2dZY1NFNzdleHV1dE5ZRy1ZU1N6eWEtbUtiaWE4dE5PVEkxUzlkZGN1WnZOSW1XZ0JYRnRMNEIzVmFBY2JlZDFqMjRZNXlFOWoxUHdkaDJuZkpKTDI4c1JJNGxkc3F4NXI0UmJ4Yjd5eXo3ODhRZWJ6QmxVTTNRWHNheFlLZ2tFUGZiX19fb1Fqd3lmbU5zdE02bWV5a0ZCT0NDcjZOS0FhcElNeHQ2N3c?oc=5)
+
+2026-12-18
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkc5TC11aXZBU2dZY1NFNzdleHV1dE5ZRy1ZU1N6eWEtbUtiaWE4dE5PVEkxUzlkZGN1WnZOSW1XZ0JYRnRMNEIzVmFBY2JlZDFqMjRZNXlFOWoxUHdkaDJuZkpKTDI4c1JJNGxkc3F4NXI0UmJ4Yjd5eXo3ODhRZWJ6QmxVTTNRWHNheFlLZ2tFUGZiX19fb1Fqd3lmbU5zdE02bWV5a0ZCT0NDcjZOS0FhcElNeHQ2N3c?oc=5)
+
+---
+
+### [Blood cancer in young people and easily confusing signs](https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ00tOVhZclFOLXBtcGtrV3dyQUhRcWF6Z0RrV2s1TGlCVThpYmdKQUYzcy1ycXpXTlRCenZiRmk0cWJMTFR1dDlQSHlLamh3cGhJMzBMS2pYY2NhSkUzaktrT2dROGx1T2RudlVwRTJaT1JhM1Vnd0d6TGtTRTdBcWF0Vl9pX2RzRlVjbkI5UWp3T0IxejZvblJvcUwwd3ZSNENldA?oc=5)
+
+2026-12-18
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ00tOVhZclFOLXBtcGtrV3dyQUhRcWF6Z0RrV2s1TGlCVThpYmdKQUYzcy1ycXpXTlRCenZiRmk0cWJMTFR1dDlQSHlLamh3cGhJMzBMS2pYY2NhSkUzaktrT2dROGx1T2RudlVwRTJaT1JhM1Vnd0d6TGtTRTdBcWF0Vl9pX2RzRlVjbkI5UWp3T0IxejZvblJvcUwwd3ZSNENldA?oc=5)
+
+---
+
+### [Warning signs of blood cancer that are easily overlooked](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV0lFTVpzX2Z0eTBaTTZ0UmR6SEZZS29UYTRxZkdlTVdOaHM4WXBnYkMybm9CU0RfcUZJTmYxQjhLTW9lelBDWE5ESG5McEduOFdJQ09hdDNOR09tQ0gtZll3OFZIVk5TOXJkTnhUWVJiT2RWd241RUJ4enhtaExNWVcwdXc0cUlaMHNhbm1zZE4yUU8ybWJV?oc=5)
+
+2026-12-18
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV0lFTVpzX2Z0eTBaTTZ0UmR6SEZZS29UYTRxZkdlTVdOaHM4WXBnYkMybm9CU0RfcUZJTmYxQjhLTW9lelBDWE5ESG5McEduOFdJQ09hdDNOR09tQ0gtZll3OFZIVk5TOXJkTnhUWVJiT2RWd241RUJ4enhtaExNWVcwdXc0cUlaMHNhbm1zZE4yUU8ybWJV?oc=5)
+
+---
+
+### [Blood cancer can progress rapidly, so why is it often detected late?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
+
+2026-12-18
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
+
+---
+
+### [Blood Publishes Series of Papers Unifying and Updating Blood Cancer Classifications - The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlRfb3VIMDUxTmxheHdZSngycFFpMHFnVWxXMDE1M2dsYXdzRjhTbjZsc3lfYnVhWGhOMjNBWERxQ3pINjd2eGFrUWtObjFQdVhwcDNOQWlYdTBJVVduTWNfTUhTOEd0ejdlRnQyUl9zTzFPekZKWFNRX0tpSlRTNWNCLTFySFJjWXZNUVpoSVJDcldXaTBfeUxRQUo4V0NoaEsxWXRfRDRKNFBwSEZQdU10UFlaS0dSdTh5X2ZXYXRwSnFwcEQzYlh2bw?oc=5)
+
+2026-12-17
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlRfb3VIMDUxTmxheHdZSngycFFpMHFnVWxXMDE1M2dsYXdzRjhTbjZsc3lfYnVhWGhOMjNBWERxQ3pINjd2eGFrUWtObjFQdVhwcDNOQWlYdTBJVVduTWNfTUhTOEd0ejdlRnQyUl9zTzFPekZKWFNRX0tpSlRTNWNCLTFySFJjWXZNUVpoSVJDcldXaTBfeUxRQUo4V0NoaEsxWXRfRDRKNFBwSEZQdU10UFlaS0dSdTh5X2ZXYXRwSnFwcEQzYlh2bw?oc=5)
+
+---
+
+### [Students Continue to Raise Millions For Blood Cancer Research - Milwaukee Magazine](https://news.google.com/rss/articles/CBMihAFBVV95cUxOanY1a2N4ajI0Umo0RkxxSFVjUXVUSlNDa1B0Xzl2U1puODdpMEVlV05iZk9KX2p0amkyOXVoajVpRVNrNThHMVJ3TWI3c0l5Q0cxTUFhUEkwN2ttUTBncmVuSTdxZDNmVlNZV1JYTjhEbXU4ejJuRWRMVkJsNHFVVUtCWWU?oc=5)
+
+2026-12-17
+
+Source: [Milwaukee Magazine](https://news.google.com/rss/articles/CBMihAFBVV95cUxOanY1a2N4ajI0Umo0RkxxSFVjUXVUSlNDa1B0Xzl2U1puODdpMEVlV05iZk9KX2p0amkyOXVoajVpRVNrNThHMVJ3TWI3c0l5Q0cxTUFhUEkwN2ttUTBncmVuSTdxZDNmVlNZV1JYTjhEbXU4ejJuRWRMVkJsNHFVVUtCWWU?oc=5)
+
+---
 
 ### [The UAE’s first homegrown CAR-T therapy targets a life-threatening blood cancer - Fast Company Middle East](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFhHTUVnTURLSDhoSWlNb1BqcFNKTUtMWTZvRG9hOVozalUwTGl1WXdUdl81VmhXU3JjbFFpcU9WLU9BRFl4clFldFd0LXl6SE1wMHJTNkxaWUpIYW4tUURqSlBPX0hSdDY2VEJGU1dSaU9tRHQ3dVQyX3VVUjFRWUsxMUEwSVV0MWFlU09mWWhha3RQT0pLMFVRa3RjYmNxWHExUGtKVzQ3VFJwZGxz?oc=5)
 

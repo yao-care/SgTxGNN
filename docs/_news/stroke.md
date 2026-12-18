@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about cerebrovascular (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # cerebrovascular (stroke) News
@@ -32,6 +32,22 @@ This page brings together the latest health news about “cerebrovascular” and
 
 ## Related News (50)
 
+### [New Stroke Guideline Urges Hospitals to Launch Code ICH Protocols and Scan Brain Bleed Patients Within 25 Minutes - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
+
+2026-12-18
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
+
+---
+
+### [New AHA/ASA Stroke Guidelines Call for Faster Brain Bleed Treatment - Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0h4T3gzSm1relhzRV9mc183VWkyNndWREsxLTlSSjlpdG96Y3JOU25pUHZESWxKaGlUWmdUMy1TS3NIWXpCajhFRWRjRTNxMkZBMDROMUlyVFlEZkFyaTNFcF9RNG9aOGVJVkZnY1dYNVNCemNKM3Uwa2xkYUo1S05hdGpaZXpoOE54bzQ0cmoybmNpMWVrQ3RySGhrcWFiU0ZFQWxOaXdBQQ?oc=5)
+
+2026-12-18
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0h4T3gzSm1relhzRV9mc183VWkyNndWREsxLTlSSjlpdG96Y3JOU25pUHZESWxKaGlUWmdUMy1TS3NIWXpCajhFRWRjRTNxMkZBMDROMUlyVFlEZkFyaTNFcF9RNG9aOGVJVkZnY1dYNVNCemNKM3Uwa2xkYUo1S05hdGpaZXpoOE54bzQ0cmoybmNpMWVrQ3RySGhrcWFiU0ZFQWxOaXdBQQ?oc=5)
+
+---
+
 ### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
 
 2026-12-17
@@ -53,6 +69,22 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMG
 2026-12-17
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkFRcUFHOFZHSnlodUh1b2s3UDE0NkJRX3Nra08wcmpqVXItOFgxQ0xnZTk2bHdObmpjM3dSU2ZSNGdVNEk4NUQzRnVta2NKYjliU081MUFQV3p1c3hJSVFNVWFTdlQ5UmdYY1g2cW9nNUV0MnVzQUtMeFBhcU94X1B1NXRLUWRtVnAtRHVTdzdLWmlk?oc=5)
+
+---
+
+### [5 Health Conditions That Can Cause Stroke-Like Symptoms](https://news.google.com/rss/articles/CBMieEFVX3lxTE5HUXVLenVUa2Q5elBEMF9LcnNuY3BRZ0tWQjhlODRaaVZvNjNRbEFuNE1Xdk1peDluSWtBNnM3R214eWVLYWEwakcwOUxtdkZNdXkydFpmZWZ2SzF0T0FuWkdDeUgzTmh5aC1jV25rSFlOV0lXTUFoRw?oc=5)
+
+2026-12-15
+
+Source: [AARP](https://news.google.com/rss/articles/CBMieEFVX3lxTE5HUXVLenVUa2Q5elBEMF9LcnNuY3BRZ0tWQjhlODRaaVZvNjNRbEFuNE1Xdk1peDluSWtBNnM3R214eWVLYWEwakcwOUxtdkZNdXkydFpmZWZ2SzF0T0FuWkdDeUgzTmh5aC1jV25rSFlOV0lXTUFoRw?oc=5)
+
+---
+
+### [‘I had to adjust to a life I never expected’: Newry woman who suffered stroke at 20 hails charity that helped her recover - Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
+
+2026-12-15
+
+Source: [Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [DT Next](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGtZWjJaU
 2026-12-03
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWm5yR3JsSzhGRlBfVTVPR01wWGUwYTBhVldnUnZ0M3h0dF9ydDd1MWU2c0w1TGJJMVgtYnlZN2JNTlViRXpScWlWdVZKUkZCM2tJX29PV3FreHNBRmc3cTZTT2dualhtUnhZTjcyVVhqelFPTGRHQUluN1RteHdwcQ?oc=5)
-
----
-
-### [Tamil Nadu’s Faster Stroke-Care Protocol Explained - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ncmlxclFEQmdaaENUSGl5RUxuTGo3cXkwMXYySzZyQzV2TkxXR0xobC04dzllNE8xQ1dIc1MyMnZUSDg2c1lra1hzT1dTaFllRDYxLXdGejJHdG0tUjNuMVA1ZzFBcGY4WjR1ODNLbUdwdlp2OXU3TjVR?oc=5)
-
-2026-12-03
-
-Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ncmlxclFEQmdaaENUSGl5RUxuTGo3cXkwMXYySzZyQzV2TkxXR0xobC04dzllNE8xQ1dIc1MyMnZUSDg2c1lra1hzT1dTaFllRDYxLXdGejJHdG0tUjNuMVA1ZzFBcGY4WjR1ODNLbUdwdlp2OXU3TjVR?oc=5)
-
----
-
-### [Two Blood Indices Tied to 24-Hour Stroke Thrombolysis Response, Not Prediction](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNEtSaGd5S3lGVkdjSzdSWWpkQjd0OFFib3lTeEI0NkQ1T0F1N0ZNalFlV0wxWkk0cWQzdGxzMHZDTVhFdnhMVFplRDd0RVprY19wYjZ6S2ZmdnNLNHdpTEN2TXVDWmRjdE05UmFINEFZOFc1YmNsNVRaeG1JaF9Xb2w1cHMzT0I4M21nVU1LeVZoZk9xR1Bub3FkSzZoWmpCMHJ6OA?oc=5)
-
-2026-12-03
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNEtSaGd5S3lGVkdjSzdSWWpkQjd0OFFib3lTeEI0NkQ1T0F1N0ZNalFlV0wxWkk0cWQzdGxzMHZDTVhFdnhMVFplRDd0RVprY19wYjZ6S2ZmdnNLNHdpTEN2TXVDWmRjdE05UmFINEFZOFc1YmNsNVRaeG1JaF9Xb2w1cHMzT0I4M21nVU1LeVZoZk9xR1Bub3FkSzZoWmpCMHJ6OA?oc=5)
-
----
-
-### [Carvolix lands €1.98 million France 2030 grant for stroke robot](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdWJGb0FlRmNHMkJVbnktLUtPdTJ2RVRhcTF6R1FYZ1Y2ckJzMmlQVEppQl81TjYyRTNZNV9qWXEwUURIVnZGZ1piYkZGOW9rMUtPbnlqb0VhbERRTWZtSDNFbHZvMVZBS1hmNzlxZi14NWNnekpneVBsMkp1Sy1YMmlSZTNkN0w1NTFhaXRDX1BBanh5S3pEdUNHc0o?oc=5)
-
-2026-12-03
-
-Source: [Dealroom](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdWJGb0FlRmNHMkJVbnktLUtPdTJ2RVRhcTF6R1FYZ1Y2ckJzMmlQVEppQl81TjYyRTNZNV9qWXEwUURIVnZGZ1piYkZGOW9rMUtPbnlqb0VhbERRTWZtSDNFbHZvMVZBS1hmNzlxZi14NWNnekpneVBsMkp1Sy1YMmlSZTNkN0w1NTFhaXRDX1BBanh5S3pEdUNHc0o?oc=5)
-
----
-
-### [Tamil Nadu Revamps Stroke Protocol With Faster Treatment - Deccan Chronicle](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaDRkSGVUNVpHcndUcG5ZenpOUTh2eEhfbGNRZXBfRXRkT25RRkl3czA2MWxEcVlOVFQtRFhvSEJZcFhzZlZhTk9abzlacDRMUFV0bk9wR253RS04Ymg0X1JXTFZPaFV5dVdvZ0E3d3VxQ1RkcHM0Y2F5b1NtOEQ2dHN3bGRRYzlLVEdzaGZPYnI3elhtQUlNNGdCR1l1ZGJJdThoMl9odUY2NFU1XzQtUWEtYmstMEVuZ3pEQUdPU1hfc24wZ1HSAcYBQVVfeXFMTWg0ZEhlVDVaR3J3VHBuWXp6TlE4dnhIX2xjUWVwX0V0ZE9uUUZJd3MwNjFsRHFZTlRULURYb0hCWXBYc2ZWYU5PWm85WnA0TFBVdG5PcEdud0UtOGJoNF9SV0xWT2hVeXVXb2dBN3d1cUNUZHBzNGNheW9TbThENnRzd2xkUWM5S1RHc2hmT2JyN3pYbUFJTTRnQkdZdWRiSXU4aDJfaHVGNjRVNV80LVFhLWJrLTBFbmd6REFHT1NYX3NuMGdR?oc=5)
-
-2026-12-03
-
-Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaDRkSGVUNVpHcndUcG5ZenpOUTh2eEhfbGNRZXBfRXRkT25RRkl3czA2MWxEcVlOVFQtRFhvSEJZcFhzZlZhTk9abzlacDRMUFV0bk9wR253RS04Ymg0X1JXTFZPaFV5dVdvZ0E3d3VxQ1RkcHM0Y2F5b1NtOEQ2dHN3bGRRYzlLVEdzaGZPYnI3elhtQUlNNGdCR1l1ZGJJdThoMl9odUY2NFU1XzQtUWEtYmstMEVuZ3pEQUdPU1hfc24wZ1HSAcYBQVVfeXFMTWg0ZEhlVDVaR3J3VHBuWXp6TlE4dnhIX2xjUWVwX0V0ZE9uUUZJd3MwNjFsRHFZTlRULURYb0hCWXBYc2ZWYU5PWm85WnA0TFBVdG5PcEdud0UtOGJoNF9SV0xWT2hVeXVXb2dBN3d1cUNUZHBzNGNheW9TbThENnRzd2xkUWM5S1RHc2hmT2JyN3pYbUFJTTRnQkdZdWRiSXU4aDJfaHVGNjRVNV80LVFhLWJrLTBFbmd6REFHT1NYX3NuMGdR?oc=5)
 
 ---
 

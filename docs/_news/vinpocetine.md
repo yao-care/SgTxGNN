@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Vinpocetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [All Saints Home marks 40 years with shift to more personalised eldercare, expanded dementia care](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
+
+2026-12-18 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
+
+---
 
 ### [Early sign of dementia that can appear during sleep, before memory loss - Gazeta Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGtpZmNDRy1kNjlhYjFvVHFkbzJ0eTNlS0lDZUhjd2dobkM5SDNxY0xMQ05KZEwxdVRqX0hBQkRPZ3NUNy13M0xKSGxOMHFuYmRHd0ZjaDNTaEo0cXljUFI1WmZtNzhWNW5vSWF2V2JiaU5iYW5fNDFBMHhQbHJ5WXlOODZCcWJsVUNmblVZZHJsVXU2Sno5WEtKbVlVS0RWNzBkX2xCaw?oc=5)
 
@@ -78,6 +88,16 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWndtSj
 <span class="news-basis">Link: “neurodegenerative” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDlxcDNNNkcxTk01UUpQZVYyTkZxRGlUZUM0WFExSmhZRkxWOHJGVzdJRTRiamhUV2h3dkhpSm5mYzIweWp0NUFJYUd2NU0wdWNyOTc3Y1NCRnVJOGY0VjRGVV9ad3dtc01UTEtKTXlsYnNBdjl2NThXUVpGMndFMU5xdTZUTnA2d1U0LVFSbk5OSzlfdzBOcTRTSGFDWVlUZUZiWEY0R0FrSkh2dDA4YnJkaEhCV2M?oc=5)
+
+---
+
+### [Major Trial Challenges Popular Approach to Reversing Cognitive Decline - Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3JEQWVoamE3WHpBVlVSWk1GSmFiVy1YSG8xcjgxTVBUYjRfQVVCQ1hXdW53N0lmVjBZT3ROOHpHOWtVcm05STNpMk9rQ1JDWWd2UzlnWENTSHhYTTY3TzBKSzR5bG5Eazl1ekJRX09URUNfNGE2RlN6SUdfOVNwVXpvdTQ4WENLSXBwWmtMdjg3VnlYN0UwVmpaUnhLZDhaR2tING5VNkVOdlIwVk9WdTJqZXVTa3RsQXlwaG96M2hYeW5PY1FsOUQ5S1R0Qk5sNmxYZHpVMA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cognitive decline</span>
+
+<span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3JEQWVoamE3WHpBVlVSWk1GSmFiVy1YSG8xcjgxTVBUYjRfQVVCQ1hXdW53N0lmVjBZT3ROOHpHOWtVcm05STNpMk9rQ1JDWWd2UzlnWENTSHhYTTY3TzBKSzR5bG5Eazl1ekJRX09URUNfNGE2RlN6SUdfOVNwVXpvdTQ4WENLSXBwWmtMdjg3VnlYN0UwVmpaUnhLZDhaR2tING5VNkVOdlIwVk9WdTJqZXVTa3RsQXlwaG96M2hYeW5PY1FsOUQ5S1R0Qk5sNmxYZHpVMA?oc=5)
 
 ---
 

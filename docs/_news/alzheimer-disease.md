@@ -3,9 +3,9 @@ layout: default
 title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 15 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 17 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # dementia (alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>dementia (alzheimer disease)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [All Saints Home marks 40 years with shift to more personalised eldercare, expanded dementia care](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
+
+2026-12-18
+
+Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
+
+---
 
 ### [Early sign of dementia that can appear during sleep, before memory loss - Gazeta Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGtpZmNDRy1kNjlhYjFvVHFkbzJ0eTNlS0lDZUhjd2dobkM5SDNxY0xMQ05KZEwxdVRqX0hBQkRPZ3NUNy13M0xKSGxOMHFuYmRHd0ZjaDNTaEo0cXljUFI1WmZtNzhWNW5vSWF2V2JiaU5iYW5fNDFBMHhQbHJ5WXlOODZCcWJsVUNmblVZZHJsVXU2Sno5WEtKbVlVS0RWNzBkX2xCaw?oc=5)
 
@@ -61,6 +69,14 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWndtSj
 2026-12-14
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDlxcDNNNkcxTk01UUpQZVYyTkZxRGlUZUM0WFExSmhZRkxWOHJGVzdJRTRiamhUV2h3dkhpSm5mYzIweWp0NUFJYUd2NU0wdWNyOTc3Y1NCRnVJOGY0VjRGVV9ad3dtc01UTEtKTXlsYnNBdjl2NThXUVpGMndFMU5xdTZUTnA2d1U0LVFSbk5OSzlfdzBOcTRTSGFDWVlUZUZiWEY0R0FrSkh2dDA4YnJkaEhCV2M?oc=5)
+
+---
+
+### [Major Trial Challenges Popular Approach to Reversing Cognitive Decline - Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3JEQWVoamE3WHpBVlVSWk1GSmFiVy1YSG8xcjgxTVBUYjRfQVVCQ1hXdW53N0lmVjBZT3ROOHpHOWtVcm05STNpMk9rQ1JDWWd2UzlnWENTSHhYTTY3TzBKSzR5bG5Eazl1ekJRX09URUNfNGE2RlN6SUdfOVNwVXpvdTQ4WENLSXBwWmtMdjg3VnlYN0UwVmpaUnhLZDhaR2tING5VNkVOdlIwVk9WdTJqZXVTa3RsQXlwaG96M2hYeW5PY1FsOUQ5S1R0Qk5sNmxYZHpVMA?oc=5)
+
+2026-12-14
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3JEQWVoamE3WHpBVlVSWk1GSmFiVy1YSG8xcjgxTVBUYjRfQVVCQ1hXdW53N0lmVjBZT3ROOHpHOWtVcm05STNpMk9rQ1JDWWd2UzlnWENTSHhYTTY3TzBKSzR5bG5Eazl1ekJRX09URUNfNGE2RlN6SUdfOVNwVXpvdTQ4WENLSXBwWmtMdjg3VnlYN0UwVmpaUnhLZDhaR2tING5VNkVOdlIwVk9WdTJqZXVTa3RsQXlwaG96M2hYeW5PY1FsOUQ5S1R0Qk5sNmxYZHpVMA?oc=5)
 
 ---
 

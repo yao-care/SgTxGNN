@@ -3,9 +3,9 @@ layout: default
 title: "stage 4 cancer (metastatic neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stage 4 cancer (metastatic neoplasm). 7 articles, 2 related drugs."
+description: "Health news about stage 4 cancer (metastatic neoplasm). 8 articles, 2 related drugs."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # stage 4 cancer (metastatic neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about stage 4 cancer (metastatic neoplasm)?">
-<strong>stage 4 cancer (metastatic neoplasm)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>stage 4 cancer (metastatic neoplasm)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “stage 4 cancer” and 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial](https://news.google.com/rss/articles/CBMiW0FVX3lxTE95MDFpUEx4M3lodHVRaHRpZ1hNWXROVC14ZmQ2MVgyUGl0d3N5ejVzeVlQSWRnMDVxSGJjMHIweEYtMnlxaEVsZi1Ib3JJZ3hDbDdkZy1hbkRDVWc?oc=5)
+
+2026-12-18
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE95MDFpUEx4M3lodHVRaHRpZ1hNWXROVC14ZmQ2MVgyUGl0d3N5ejVzeVlQSWRnMDVxSGJjMHIweEYtMnlxaEVsZi1Ib3JJZ3hDbDdkZy1hbkRDVWc?oc=5)
+
+---
 
 ### [Woman With Stage 4 Cancer Stops Caring for Her Sick Brother-in-Law, and Her Sister Is Furious - The Daily Dot](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVJMb202NHlfTzdDMGlFMGRFRldUMl9DbUpScWJULWN4RVYwVlY2NHItc1BjT1YtSUY5UkJDa09feHZjdjFPUnVUeXdfUW9ybVNSQmFiWkZ0cDhCT2p6djJVWEZXbkQ0cmJlcDR1eVpkTm1ZSHpBVXYzMlVXT1VJTy0wOFRpem13REtaWUF2bGxSMkVaVXRNOENxSUdNZ0djczVtNkZnQVM0VVR3OFZiZUJaVQ?oc=5)
 
