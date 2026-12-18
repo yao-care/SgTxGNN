@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenoterol. 8 predicted indications."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Fenoterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Fenoterol?">
-<strong>Fenoterol</strong> currently has <strong>37 news articles</strong>, with 8 predicted indications.
+<strong>Fenoterol</strong> currently has <strong>38 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fenoterol with the latest he
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
 
 ### [HMRC clarifies more detail on IHT on pension pots - Business & Accountancy Daily](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDR2YzZJcWJHbVNiR1ZkTS1YRGdUUzg5ckx6OUxXLWR5RzBhbEdtakhHemt2MUFfcGxhU2IzM3dxNFQ5ZVhRQURvQXJkZDdpWWV6Ujd5eXJQNkhPTzVPcTh3b0l6VGtVeGxwVjd2NnptRDZkR1hjVDZsSVFhS2pyaw?oc=5)
 
@@ -109,6 +109,16 @@ Source: [Racing Queensland](https://news.google.com/rss/articles/CBMisgFBVV95cUx
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQmdZVHhsS1hGWmgwb3VJMkZYRDhwQl91WEJHTXMtWk9EeHl4MWJ0UjBtYzZOZmxBX1YySTg2OTR5MEh0UW1pMDBJaGx2SXhFbUpEekxpaC1aeHpDclI5ZQ?oc=5)
+
+---
+
+### [What Does Alterity's FDA Alignment Mean for Its Multiple System Atrophy Program (ASX:ATH)?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWduVlRUalhlWmpQckdGeURJMW50ZVJKU0FSWEFTdzRfNmhMb2lCbnd6eTRfS0tWS1hhSFJuc1JRdk0wVGpkbVNsb1NBc0U0b3J4WFpMbVZMLUo4NkJJVnRBSlJma0IyVmJseUpvdHRlaGN6T3RYOG5meEtPWGY5OUpWRHdtckVQWHg3TlFlOTg1RmNldkFvMDBfNEw2aS1BVXA2cllaTmFqLTlrQWpsbnEycmpadDNHdE5DSjQzNUxYQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple system atrophy</span>
+
+<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWduVlRUalhlWmpQckdGeURJMW50ZVJKU0FSWEFTdzRfNmhMb2lCbnd6eTRfS0tWS1hhSFJuc1JRdk0wVGpkbVNsb1NBc0U0b3J4WFpMbVZMLUo4NkJJVnRBSlJma0IyVmJseUpvdHRlaGN6T3RYOG5meEtPWGY5OUpWRHdtckVQWHg3TlFlOTg1RmNldkFvMDBfNEw2aS1BVXA2cllaTmFqLTlrQWpsbnEycmpadDNHdE5DSjQzNUxYQQ?oc=5)
 
 ---
 

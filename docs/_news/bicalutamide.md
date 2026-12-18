@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 
 ## Related News (50)
 
+### [SABCS 2026: Big doings in breast cancer research - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGN0cFh2akNIU2djYmN4NS0xdXhQTThiZkxqY2NiWUQ5Y3BvYVptSWlrekEwdlhLMW1aMjY0MS1jTkNweGRvS3JDc01fNG80NVh1dEg3YW9GNGtHbWdCdWtuZFdHNEdhZWJacHRqNFJBWG5Rc0YwM1JvUE93clBxM1NfXzhRRHVTQTdsOU12UkwzUFFScEVtZHB5S1VNaGFreWlNOTBR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGN0cFh2akNIU2djYmN4NS0xdXhQTThiZkxqY2NiWUQ5Y3BvYVptSWlrekEwdlhLMW1aMjY0MS1jTkNweGRvS3JDc01fNG80NVh1dEg3YW9GNGtHbWdCdWtuZFdHNEdhZWJacHRqNFJBWG5Rc0YwM1JvUE93clBxM1NfXzhRRHVTQTdsOU12UkwzUFFScEVtZHB5S1VNaGFreWlNOTBR?oc=5)
+
+---
+
+### [Oligoprogression in Triple-Negative Breast Cancer(TNBC): 57 Experts Support Local Treatment While Warning Against Routine Use](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbXlGRWY2U09Wb3loNmRQaUtCMVRDV3UzanNrd1hYeWdkUDVnWnVtUkZWQl9FYTVLajd3cjd2ZVhRZGJJTWtzamtKYm10cF9FX1pNT2tvYV9VdXRzby1LMXZmZ0xwUHBHZUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbXlGRWY2U09Wb3loNmRQaUtCMVRDV3UzanNrd1hYeWdkUDVnWnVtUkZWQl9FYTVLajd3cjd2ZVhRZGJJTWtzamtKYm10cF9FX1pNT2tvYV9VdXRzby1LMXZmZ0xwUHBHZUE?oc=5)
+
+---
+
 ### [Male Breast Cancer: Leone on Endocrine Therapy and the ETHAN Trial - Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -51,6 +71,26 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
+
+---
+
+### [Saudi Breast Cancer Series Finds IDC Dominant, With Data Gaps](https://news.google.com/rss/articles/CBMijgFBVV95cUxOajE0U19xMXNEMUNfaXU3X0x5TkQxdFY5dzFSVnBLdVpUdnRCSHZJSmU1bjRiNzNhcDFvODN2cFNXaVZXWG02SXhqRUNJaEpuaHhROHBxVmdMeGw2MFB3SVNMUHMyWm5aNW9WaW13RVJrUjRqS2ZoUmN3QVZVd2p5YWJIUTZlRzlpenpPS25R?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOajE0U19xMXNEMUNfaXU3X0x5TkQxdFY5dzFSVnBLdVpUdnRCSHZJSmU1bjRiNzNhcDFvODN2cFNXaVZXWG02SXhqRUNJaEpuaHhROHBxVmdMeGw2MFB3SVNMUHMyWm5aNW9WaW13RVJrUjRqS2ZoUmN3QVZVd2p5YWJIUTZlRzlpenpPS25R?oc=5)
+
+---
+
+### [Decoding the mechanism of anti-hormonal resistance: A new treatment direction for advanced breast cancer.](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
 
 ---
 
@@ -184,6 +224,16 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 
 ---
 
+### [Gilberto Lopes: STOP-HER2 Study Explores Safe Treatment Discontinuation in Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMickFVX3lxTFBkdEw1VEt5NGQzUFhCY0o4VWVMNHpPUk1NblNsTnNScjZQUmV0VFNlVi1iT1Q0YzVaVUpacXVNVmUySXRoa1gyRkNfbWpvLUJqOTJ6REIyaEl5V2NhUVZ5STZOeU5yTFdnbnB5Z2p2RVhEQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTFBkdEw1VEt5NGQzUFhCY0o4VWVMNHpPUk1NblNsTnNScjZQUmV0VFNlVi1iT1Q0YzVaVUpacXVNVmUySXRoa1gyRkNfbWpvLUJqOTJ6REIyaEl5V2NhUVZ5STZOeU5yTFdnbnB5Z2p2RVhEQQ?oc=5)
+
+---
+
 ### [OPTIMA: How Skipping Chemo With Prosigna Cut Distress in Breast Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVdhZHROSzNObXlQSDFkdXVGcENMT2J4bkd6ZDBfQUdrRjdiTUlISkxDOHdZQm9GR2EybzhVNWsxS2hXSXotTHE0eW55ajUybVBXWm93UjFxbzVHRDFsQ3RfbVVSQ3RkQVlVNDYzTVFjeXhHRTBITlBFTHk3aWVhMUpfdWRlLVdqVlBKbXNiRFc2SlJWTzBFRHFnNzE4Zm5KUWJvcGJsdHE?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -311,6 +361,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTFA1VGl6ZC1
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE11djFCWFpFNC0xOXZlN2twdHBKRXpqWmFWTGVNUHJodFdhSVJwVi1qWHhYNF9iNnB4cHB6TXpGSGRfU0NoUEhJMVJZbkdScEFmYV9DTklYblVzNFVJdEFGLTVjejk?oc=5)
+
+---
+
+### [She stopped treatment for Stage 4 breast cancer. She’s still okay. - The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZy1
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMimwJBVV95cUxQUG5wUlZLUlhvcEhKWGhkbVVwR09NOFRKU25lcU5wQm04dThGYnhqejFVYTlkaDNlT3lwSDhHMl9FWnJ4N3hkRFpJVzY5Ym5GeVQzYWh0YU1jN1VfYnZKWnNNb1NzRmxlVjQ3OGpWZXhUcUdDaDduU3NUZGlVQWxQR0ZTb093MlY1eXlUMkhHNjNGYWlMN3RoQm5XQVFLNTZGTGx1NEhpa05XYzdfbnM4Rk1oTXE0ck8xMlhsNkJYYW5WVUtGZ3pHUzJ0dFJQaFI0MzVjZGJoNm9KNl8wemtwVzZ1TG45Y3gtTVJNNElkeXc3c2p5UC1UNlZjaHViMlBXV09jWW1Sb3VtNmVQQ1BZblRtNGh4NGhLaURZ?oc=5)
-
----
-
-### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
-
----
-
-### [TRADE-DXd Trial: 0% Objective Response Rate With Dato-DXd After T-DXd in Breast Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
-
----
-
-### [NSABP B-51 Trial: 8-Year Results Support Radiation De-escalation in Breast Cancer](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xUEMtQjBoc3VQTlpDYW5XVVp2UnZXdDlyWEk5X3R6bXBEMlpfUjdXSWNzWk5BZldDUkdJWUg5OUdqcG1RSUIwQnNxYzF4VS0tRWFBX3h6bHFiR01EalY2WExTS3E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xUEMtQjBoc3VQTlpDYW5XVVp2UnZXdDlyWEk5X3R6bXBEMlpfUjdXSWNzWk5BZldDUkdJWUg5OUdqcG1RSUIwQnNxYzF4VS0tRWFBX3h6bHFiR01EalY2WExTS3E?oc=5)
-
----
-
-### [What breast cancer in the family means for men and prostate cancer screening - Local 3 News](https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGxhUHBzVjRseGlSRno0MUJoT2FIeHZ0Nm1OSnZNYlJqOFotV2l3TmRTVFM1MHhMTjdHZVl0blNabVQ4REFaQTRfcXE3UTVhdXV1c0ZoRmQzMEliMDNodEtHTmRUTzdFWUlvSnRIQWdHV2JwcVRsc29aSUotZHZyWU9rU2kxQUpXeHF0MVl3MW9FbC1TY29WTzFwWkFUWDRLczdpUDhoWGQtMHQzbWMxNE9KV2Z5VEZGVF9kZWZBcVh1dEUtRzVKdEU4VDQ2cHJYUkpoWDdnb0s5dEl4RjNldFVBVktrdnBaRVYweGYzUC1QcThCdUtSUlZpZDRSNXBVTVpiazNscTQ2UQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Local 3 News](https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGxhUHBzVjRseGlSRno0MUJoT2FIeHZ0Nm1OSnZNYlJqOFotV2l3TmRTVFM1MHhMTjdHZVl0blNabVQ4REFaQTRfcXE3UTVhdXV1c0ZoRmQzMEliMDNodEtHTmRUTzdFWUlvSnRIQWdHV2JwcVRsc29aSUotZHZyWU9rU2kxQUpXeHF0MVl3MW9FbC1TY29WTzFwWkFUWDRLczdpUDhoWGQtMHQzbWMxNE9KV2Z5VEZGVF9kZWZBcVh1dEUtRzVKdEU4VDQ2cHJYUkpoWDdnb0s5dEl4RjNldFVBVktrdnBaRVYweGYzUC1QcThCdUtSUlZpZDRSNXBVTVpiazNscTQ2UQ?oc=5)
-
----
-
-### [Giredestrant's Breast Cancer Approvals: What Nurses Should Know - Oncology Nursing News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2RaWktkOUYxYXVhbWo3d19PSEhDZ2otd0piZkpvMEVlbW5MejlGb1FFTHNMa05UbDBhM3hXMmdQUjdrRVlfamN3VG15SGVMTWlxUnc0UHJvU1pRTmxDUnhjTUpubW5ZcDhnZzJITFo5R0h1aWQ4ejV6T1VkUFpnMTl0enVqWE1ldTI5cVEyb0NlWXVTOHpweVZGQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2RaWktkOUYxYXVhbWo3d19PSEhDZ2otd0piZkpvMEVlbW5MejlGb1FFTHNMa05UbDBhM3hXMmdQUjdrRVlfamN3VG15SGVMTWlxUnc0UHJvU1pRTmxDUnhjTUpubW5ZcDhnZzJITFo5R0h1aWQ4ejV6T1VkUFpnMTl0enVqWE1ldTI5cVEyb0NlWXVTOHpweVZGQQ?oc=5)
-
----
-
-### [Key Breast Cancer Research Takeaways From the 2025 ASCO Annual Meeting - Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE11V3ZPQ1d4aHFMT3AwTlVpRFhlTGpoY0FFVEN0d0N2T09ZWVpEbVNHVGQ0enJQcXRmcXFWYmNMYnI5WG84aVJidDhwT1RtUXRzTVBhbldRMU5qeW9IVTlpNlh2VzZVZUVzeFg1UUpkMA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE11V3ZPQ1d4aHFMT3AwTlVpRFhlTGpoY0FFVEN0d0N2T09ZWVpEbVNHVGQ0enJQcXRmcXFWYmNMYnI5WG84aVJidDhwT1RtUXRzTVBhbldRMU5qeW9IVTlpNlh2VzZVZUVzeFg1UUpkMA?oc=5)
 
 ---
 

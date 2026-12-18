@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Mitoxantrone?">
-<strong>Mitoxantrone</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
+<strong>Mitoxantrone</strong> currently has <strong>32 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 <p><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (32)
+
+### [Prognostic factors associated with overall survival among Malaysian adults with chronic myeloid leukaemia treated with tyrosine kinase inhibitors | PLOS One](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVMRTF1S01ZOWxSSkZkOVU5Tl8tMDludjEzSmhFN2ZCRGFubDJMc0dCUjJlaDZXUEJoQ1E0bS1LVHlORWszRUtiYWhaMEVHSGsxTnlTN0M2cHFoNk1yUTkxLUUzQmdPTUdNOTVSNVZaTDlwcWZTek9XU0NWYWpXVVdEalBOQy03?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Tyrosine</span> <span class="news-indication-tag">chronic myeloid leukaemia</span> <span class="news-indication-tag">myeloid leukaemia</span>
+
+<span class="news-basis">Link: “myeloid leukaemia” → original (approved) indication</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVMRTF1S01ZOWxSSkZkOVU5Tl8tMDludjEzSmhFN2ZCRGFubDJMc0dCUjJlaDZXUEJoQ1E0bS1LVHlORWszRUtiYWhaMEVHSGsxTnlTN0M2cHFoNk1yUTkxLUUzQmdPTUdNOTVSNVZaTDlwcWZTek9XU0NWYWpXVVdEalBOQy03?oc=5)
+
+---
+
+### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">myelodysplastic syndrome</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+---
+
+### [Do Mutation Locations Affect Treatment Decisions for Acute Myeloid Leukemia? - University of Colorado Anschutz](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOGhGU3NydHdoTWt2bXA1dWFKdGI3NlJaZmZDNGtvclNPcVF1czZmTEZEQUVkNldQVjB0aTRCUU8zazZ2cVo3d2RBWlpHM0t1R1pYWlRsWGJCVV9lNnh6R01jMmxGbzdMd3Z3WnRGMm9uMEVnS2oxc19iY210T3JCRDV2eEVIYm9XaTNr0gGbAUFVX3lxTE83MURxM0FfY3VIeU5wU0hvZFNCOUxRQzBFOE1UejBPdUI1YjJoZFVmZDhwNE10eEhQb1d4TTRsRHg0emVSMDMtbWpRdkhEUEFkOG5BRzc0MzhiTW1VU2ZqM0J0STdhRWtYTmlQdU9uUGtzNDgzSDRuVms0ck1iMWU5TDJ3Nm9EajZpb0RfZXBDY1MwRFF3NjdxOVo4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → original (approved) indication</span>
+
+Source: [University of Colorado Anschutz](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOGhGU3NydHdoTWt2bXA1dWFKdGI3NlJaZmZDNGtvclNPcVF1czZmTEZEQUVkNldQVjB0aTRCUU8zazZ2cVo3d2RBWlpHM0t1R1pYWlRsWGJCVV9lNnh6R01jMmxGbzdMd3Z3WnRGMm9uMEVnS2oxc19iY210T3JCRDV2eEVIYm9XaTNr0gGbAUFVX3lxTE83MURxM0FfY3VIeU5wU0hvZFNCOUxRQzBFOE1UejBPdUI1YjJoZFVmZDhwNE10eEhQb1d4TTRsRHg0emVSMDMtbWpRdkhEUEFkOG5BRzc0MzhiTW1VU2ZqM0J0STdhRWtYTmlQdU9uUGtzNDgzSDRuVms0ck1iMWU5TDJ3Nm9EajZpb0RfZXBDY1MwRFF3NjdxOVo4?oc=5)
+
+---
+
+### [Acute Myeloid Leukemia (AML) Biomarker Testing Market Growth](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDk3OFBVVzJaQnM1cm9yWlFYZmVKemZHNDBlLTVIbFlQM1hiT2hFU3YxN3EwN1ZoNE5WcHJ2akNyMWktdUZBNXctN2RhU0Qyc1J4T29nTnVrUDhUUVliUnFnRlAzV19DVks4SVZ6VmtoQU5CS2liTFoyWU1XMXBYMTZfNlBmUWdUbjN6eUw0UnhZWTdxUGFhQWNR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDk3OFBVVzJaQnM1cm9yWlFYZmVKemZHNDBlLTVIbFlQM1hiT2hFU3YxN3EwN1ZoNE5WcHJ2akNyMWktdUZBNXctN2RhU0Qyc1J4T29nTnVrUDhUUVliUnFnRlAzV19DVks4SVZ6VmtoQU5CS2liTFoyWU1XMXBYMTZfNlBmUWdUbjN6eUw0UnhZWTdxUGFhQWNR?oc=5)
+
+---
 
 ### [New dyspnea before ES-SCLC maintenance. Could it be checkpoint pneumonitis?](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDZhcmVnclZmbEVqUXRwRzBmdjBhRFUzbXotNmRsZy1BWDdLdXgyeXRaWFlLcVNFblBCZXY1QVE3SkJGS3UwajdxaFhFSlA0OEp0UmdDbDhWWmZBV1AwVmV3Z1c5TmYxMVFuT1dOR2FhZEQ4U20zM2F0OTItdER6Wm14bVBXWTlIM3JXY0pocEM2UkR5WGV4LU92NzBQMllXZVJjeWdoQ29uOW40TzQxcjVVRjVzcktTQlhnNmRXQnI5LW8wU3c?oc=5)
 
@@ -48,6 +88,26 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 <span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [MDLinx](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDZhcmVnclZmbEVqUXRwRzBmdjBhRFUzbXotNmRsZy1BWDdLdXgyeXRaWFlLcVNFblBCZXY1QVE3SkJGS3UwajdxaFhFSlA0OEp0UmdDbDhWWmZBV1AwVmV3Z1c5TmYxMVFuT1dOR2FhZEQ4U20zM2F0OTItdER6Wm14bVBXWTlIM3JXY0pocEM2UkR5WGV4LU92NzBQMllXZVJjeWdoQ29uOW40TzQxcjVVRjVzcktTQlhnNmRXQnI5LW8wU3c?oc=5)
+
+---
+
+### [Racura Oncology Receives Final Ethics Approval for Seamless Phase 2b/3 EMILI Trial of RC220 in Relapsed or Refractory Acute Myeloid Leukemia and Selects PSI as Global CRO - The Manila Times](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPcWZ2eEpBS3RlR0xkUlFSV3FmczNSLUwxcFE3T3lWd19PT0o5Vnd5SW9yVFFXMGFTZnBpY2g4ZFlDVEgyMkhTNEc1SWtjMEhEbmdSNlF1VDdhYUtDZUc0d2VBc2REaURRRm01QVZzbmp6Y2k3eHFFTE1LWDJJNjVXY1JuNmJISWJEUi0xNjVuZEF2RXNLeVpzVGF6eTVnWDhVMWJ2M01hb0pIVy1JbThtdU4xWklxUUhNaklQcWdqdkxDdlNqdFlfZ3IydDJEd1dwam05LVg1bVdxdjlNcEUxc0RaZlVQWWdid242bU96YlFmckFTamNwbGt1NERsQnFGdHdRMnd0bVpySnpvZTdyODVfbGlVV1NUcUdCZ3loMFlYZGVuWllkeXBhMGRUMlZ0Snd1WEt5WFBXWHRxNTdKeHBEa290NUljRVVmdTAxVjJvVkVPdHVtamszbWRaUdIB4wJBVV95cUxOS18tdHl3clh0cFVpWVFodG53eVEwdkNGd2lPWW5rSUpReXBwZE1RZnJzLTRLRmZpRC1nWFZzakRqVkV5ekxSM1hMX3FkX3Itdmh4ckxrWWFvMFhLTmdjVDlOX1dfZUpFU1dWUTAxMTJ2bWtzTEtMdUs4b0RCLVBzM1FRWlp5LXdwZlpwMEY0SDMyTV9CM21UTGdSbkljdVk0SWxqd2hQM0FBaGVROG5xeVNSRHJhQ0plSGJ3ZVk2c0RkMWE0T09DLXEtN1BRUjVNYXVFTEllb2FxRzRocXI3ZUZsWk1SdWxCdUVkMVVGcVViTjRYbDNpVjdMb3JZVExvS21oaERUTGxJbzItNWpFWll3aS1xRDlnX001cVpHSjRvVmQyWGgyMlhFbUZDal9INnNHckdwMG9JNWNDRXFXamtUa0NDdG5iaGNWQ3VlbGFibER2OWUyMmt2dG5vbmpFMlNv?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPcWZ2eEpBS3RlR0xkUlFSV3FmczNSLUwxcFE3T3lWd19PT0o5Vnd5SW9yVFFXMGFTZnBpY2g4ZFlDVEgyMkhTNEc1SWtjMEhEbmdSNlF1VDdhYUtDZUc0d2VBc2REaURRRm01QVZzbmp6Y2k3eHFFTE1LWDJJNjVXY1JuNmJISWJEUi0xNjVuZEF2RXNLeVpzVGF6eTVnWDhVMWJ2M01hb0pIVy1JbThtdU4xWklxUUhNaklQcWdqdkxDdlNqdFlfZ3IydDJEd1dwam05LVg1bVdxdjlNcEUxc0RaZlVQWWdid242bU96YlFmckFTamNwbGt1NERsQnFGdHdRMnd0bVpySnpvZTdyODVfbGlVV1NUcUdCZ3loMFlYZGVuWllkeXBhMGRUMlZ0Snd1WEt5WFBXWHRxNTdKeHBEa290NUljRVVmdTAxVjJvVkVPdHVtamszbWRaUdIB4wJBVV95cUxOS18tdHl3clh0cFVpWVFodG53eVEwdkNGd2lPWW5rSUpReXBwZE1RZnJzLTRLRmZpRC1nWFZzakRqVkV5ekxSM1hMX3FkX3Itdmh4ckxrWWFvMFhLTmdjVDlOX1dfZUpFU1dWUTAxMTJ2bWtzTEtMdUs4b0RCLVBzM1FRWlp5LXdwZlpwMEY0SDMyTV9CM21UTGdSbkljdVk0SWxqd2hQM0FBaGVROG5xeVNSRHJhQ0plSGJ3ZVk2c0RkMWE0T09DLXEtN1BRUjVNYXVFTEllb2FxRzRocXI3ZUZsWk1SdWxCdUVkMVVGcVViTjRYbDNpVjdMb3JZVExvS21oaERUTGxJbzItNWpFWll3aS1xRDlnX001cVpHSjRvVmQyWGgyMlhFbUZDal9INnNHckdwMG9JNWNDRXFXamtUa0NDdG5iaGNWQ3VlbGFibER2OWUyMmt2dG5vbmpFMlNv?oc=5)
+
+---
+
+### [PHI-101: A Novel FLT3 Inhibitor That Overcomes Resistance in Acute Myeloid Leukemia - Resonance](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GT0dmNjh3dXdvb3dHbFhPZ1l4WTFOLTZaZEE1aFZnYTRJMGZHUmlDMVEzQjZBT1A4Mzd1OFlXTTFUUzdPZ3V4NXBHbEk2TDZISEF1bTRGYw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GT0dmNjh3dXdvb3dHbFhPZ1l4WTFOLTZaZEE1aFZnYTRJMGZHUmlDMVEzQjZBT1A4Mzd1OFlXTTFUUzdPZ3V4NXBHbEk2TDZISEF1bTRGYw?oc=5)
 
 ---
 

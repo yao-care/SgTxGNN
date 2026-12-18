@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Dopamine?">
-<strong>Dopamine</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Dopamine</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Dopamine with the latest hea
 <p><a href="{{ '/drugs/dopamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [INDIGO Biosciences Launches Dopamine D2 Receptor Reporter Assay - The Detroit News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0NSRDJabWwxeUFsRXlKazQ3MFZMQzBRY2k3MzVxM2FQVVBsZk1UOGZCZzkwXy0yV0Frako2MlV0ekZQaW1QNnFMdkZiMEcwRjU5MlpjNGFRUTR1clBUMzRMRkE3d29FR0lHdklmbHFHa0FlN3RHSWVtcXV2RTh0VnR2WlNfR0s5cWo0ZHpLZURQWk4tTmpvOWRUWGJzYUNpRG5XVmtxTlc2UmxfTjEyd2dfa29SNHVCZHNN?oc=5)
 
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Dopamine with the latest hea
 <span class="news-basis">Link: “dopamine” → the news mentions this drug</span>
 
 Source: [The Detroit News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0NSRDJabWwxeUFsRXlKazQ3MFZMQzBRY2k3MzVxM2FQVVBsZk1UOGZCZzkwXy0yV0Frako2MlV0ekZQaW1QNnFMdkZiMEcwRjU5MlpjNGFRUTR1clBUMzRMRkE3d29FR0lHdklmbHFHa0FlN3RHSWVtcXV2RTh0VnR2WlNfR0s5cWo0ZHpLZURQWk4tTmpvOWRUWGJzYUNpRG5XVmtxTlc2UmxfTjEyd2dfa29SNHVCZHNN?oc=5)
+
+---
+
+### [INDIGO Biosciences Launches Dopamine D2 Receptor Reporter Assay - Journal & Courier](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNlNwT2FucW52b3FERjVZV2xqMVpSR1NyN211NFRzY3Z2S0lObTlGMkFYaG1JNUFLZ2FwT0FDbjF3ZW9mVmlPWnNERVQ3OXFkUE1PR0EzTkhBZ29Ma1lfVmptWnhzc0M2QUtJcjhIbjJZSmhWRl9FRmhBRlZhVkpjUDkydHE0cGxPUUZxY09TdWQwVXI4XzNFdWxQWmxNVkNNb0FfelN1bERacTZycW8xSjI0UzNlZUE?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Dopamine</span> <span class="news-indication-tag">dopamine</span>
+
+<span class="news-basis">Link: “dopamine” → the news mentions this drug</span>
+
+Source: [Journal & Courier](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNlNwT2FucW52b3FERjVZV2xqMVpSR1NyN211NFRzY3Z2S0lObTlGMkFYaG1JNUFLZ2FwT0FDbjF3ZW9mVmlPWnNERVQ3OXFkUE1PR0EzTkhBZ29Ma1lfVmptWnhzc0M2QUtJcjhIbjJZSmhWRl9FRmhBRlZhVkpjUDkydHE0cGxPUUZxY09TdWQwVXI4XzNFdWxQWmxNVkNNb0FfelN1bERacTZycW8xSjI0UzNlZUE?oc=5)
 
 ---
 

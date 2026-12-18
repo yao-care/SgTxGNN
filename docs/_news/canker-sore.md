@@ -3,9 +3,9 @@ layout: default
 title: "mouth ulcer (canker sore) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mouth ulcer (canker sore). 1 articles, 1 related drugs."
+description: "Health news about mouth ulcer (canker sore). 2 articles, 1 related drugs."
 permalink: /news/canker-sore/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-18
 ---
 
 # mouth ulcer (canker sore) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about mouth ulcer (canker sore)?">
-<strong>mouth ulcer (canker sore)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>mouth ulcer (canker sore)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mouth ulcer” and lis
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Mouth Ulcer Treatment Market to Reach USD 2.41 Billion by 2036,](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVo4a3lqWXV3c2pjSUdQMm5qclVWV09rQ3h0bURSYWQ4eWowUGFxYUVsdUlJUkJsUEtNNXUyazZwUjdkYXpETDNrdS1CbFBzcEp5M2N5UF83UjJfLTBZbmk5TUktZkh5NTRJclN4U1lCaXNPT2pTa0l5SnpKbzBJZ1VsbXl3bTd3RWlyVnNmcm93SnVZbG1OUHBVMmNDSDg?oc=5)
+
+2026-12-17
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVo4a3lqWXV3c2pjSUdQMm5qclVWV09rQ3h0bURSYWQ4eWowUGFxYUVsdUlJUkJsUEtNNXUyazZwUjdkYXpETDNrdS1CbFBzcEp5M2N5UF83UjJfLTBZbmk5TUktZkh5NTRJclN4U1lCaXNPT2pTa0l5SnpKbzBJZ1VsbXl3bTd3RWlyVnNmcm93SnVZbG1OUHBVMmNDSDg?oc=5)
+
+---
 
 ### [Mouth Ulcer Treatment Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybnh4UzNtQWtqczZyZkZSRlZwTE5MOGdVdU5ocFlDS3VKTDVJVktDS3pKVC13eGludUcteFNtOURHYWd6VXNQNFF4OEJsREFLV2JsS2g0RUpST2R2VE1kemdNSUV4MGRRQmc?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [All Saints Home marks 40 years with shift to more personalised eldercare, expanded dementia care](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
+
+---
+
+### [Respiratory diseases are leading immediate cause of death in people with progressive neurodegenerative disorders - Medical Xpress](https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3NIRVdrdDVMM25WWU1CcHZLcDZsOTkwMjFKRGJpRXlzaHhSYllOeWYwQnFrdWlDWjlRYktVQWtaYWE3VnhOXzU3ZVlxUHQwYTZmZHlGaGRZNnNwOWx4UDA1QkVIZjFwU0w2WXM0em5mYTE5bGo4cXk3SF9BaDJUX0p1TUtlZ0FPTlEtdzVnanB4M1d2ODl2Ml9UOA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">neurodegenerative</span> <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “neurodegenerative” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3NIRVdrdDVMM25WWU1CcHZLcDZsOTkwMjFKRGJpRXlzaHhSYllOeWYwQnFrdWlDWjlRYktVQWtaYWE3VnhOXzU3ZVlxUHQwYTZmZHlGaGRZNnNwOWx4UDA1QkVIZjFwU0w2WXM0em5mYTE5bGo4cXk3SF9BaDJUX0p1TUtlZ0FPTlEtdzVnanB4M1d2ODl2Ml9UOA?oc=5)
 
 ---
 

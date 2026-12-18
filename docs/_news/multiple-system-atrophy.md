@@ -3,9 +3,9 @@ layout: default
 title: "multiple system atrophy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple system atrophy. 2 articles, 1 related drugs."
+description: "Health news about multiple system atrophy. 3 articles, 1 related drugs."
 permalink: /news/multiple-system-atrophy/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-18
 ---
 
 # multiple system atrophy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about multiple system atrophy?">
-<strong>multiple system atrophy</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>multiple system atrophy</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “multiple system atroph
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [What Does Alterity's FDA Alignment Mean for Its Multiple System Atrophy Program (ASX:ATH)?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWduVlRUalhlWmpQckdGeURJMW50ZVJKU0FSWEFTdzRfNmhMb2lCbnd6eTRfS0tWS1hhSFJuc1JRdk0wVGpkbVNsb1NBc0U0b3J4WFpMbVZMLUo4NkJJVnRBSlJma0IyVmJseUpvdHRlaGN6T3RYOG5meEtPWGY5OUpWRHdtckVQWHg3TlFlOTg1RmNldkFvMDBfNEw2aS1BVXA2cllaTmFqLTlrQWpsbnEycmpadDNHdE5DSjQzNUxYQQ?oc=5)
+
+2026-12-16
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWduVlRUalhlWmpQckdGeURJMW50ZVJKU0FSWEFTdzRfNmhMb2lCbnd6eTRfS0tWS1hhSFJuc1JRdk0wVGpkbVNsb1NBc0U0b3J4WFpMbVZMLUo4NkJJVnRBSlJma0IyVmJseUpvdHRlaGN6T3RYOG5meEtPWGY5OUpWRHdtckVQWHg3TlFlOTg1RmNldkFvMDBfNEw2aS1BVXA2cllaTmFqLTlrQWpsbnEycmpadDNHdE5DSjQzNUxYQQ?oc=5)
+
+---
 
 ### [Why Alterity Therapeutics (ASX:ATH) is seeking a path to fund its Phase 3 trial in multiple system atrophy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CVW50cXpIUlA0MFVhRzl2RUp1OXcxZWxYSFlmQmJUV09tSHVudk8wWTdPbjM3R2RoVFJSSG1xaF9BLXV2U3VTUzhJTlBTbVVSbkVGSk8yb1JaQXNiYnFmdms4ZGR5enR5U0R1a2RJcDJCN2JSYjJNdTItOVhLcG9zXzJuV29ZQ2dPdjJlZEtLbWxCTmQxQnNIYTZFd0lVMVNNU05Jc0Vrak5wWGUxVEs4ekdFTWRYQ1h1dlRYZmstTDZ3S2FHcVZpZWlsSnhaakdBc3NpQQ?oc=5)
 

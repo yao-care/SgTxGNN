@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Prognostic factors associated with overall survival among Malaysian adults with chronic myeloid leukaemia treated with tyrosine kinase inhibitors | PLOS One](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVMRTF1S01ZOWxSSkZkOVU5Tl8tMDludjEzSmhFN2ZCRGFubDJMc0dCUjJlaDZXUEJoQ1E0bS1LVHlORWszRUtiYWhaMEVHSGsxTnlTN0M2cHFoNk1yUTkxLUUzQmdPTUdNOTVSNVZaTDlwcWZTek9XU0NWYWpXVVdEalBOQy03?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Tyrosine</span> <span class="news-indication-tag">chronic myeloid leukaemia</span> <span class="news-indication-tag">myeloid leukaemia</span>
+
+<span class="news-basis">Link: “tyrosine” → the news mentions this drug</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVMRTF1S01ZOWxSSkZkOVU5Tl8tMDludjEzSmhFN2ZCRGFubDJMc0dCUjJlaDZXUEJoQ1E0bS1LVHlORWszRUtiYWhaMEVHSGsxTnlTN0M2cHFoNk1yUTkxLUUzQmdPTUdNOTVSNVZaTDlwcWZTek9XU0NWYWpXVVdEalBOQy03?oc=5)
+
+---
 
 ### [HMRC clarifies more detail on IHT on pension pots - Business & Accountancy Daily](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDR2YzZJcWJHbVNiR1ZkTS1YRGdUUzg5ckx6OUxXLWR5RzBhbEdtakhHemt2MUFfcGxhU2IzM3dxNFQ5ZVhRQURvQXJkZDdpWWV6Ujd5eXJQNkhPTzVPcTh3b0l6VGtVeGxwVjd2NnptRDZkR1hjVDZsSVFhS2pyaw?oc=5)
 

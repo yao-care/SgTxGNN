@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "inhaler (asthma) News"
+title: "airway (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about inhaler (asthma). 12 articles, 3 related drugs."
+description: "Health news about airway (asthma). 13 articles, 3 related drugs."
 permalink: /news/asthma/
 last_modified_at: 2026-12-18
 ---
 
-# inhaler (asthma) News
+# airway (asthma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about inhaler (asthma)?">
-<strong>inhaler (asthma)</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about airway (asthma)?">
+<strong>airway (asthma)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “inhaler” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “airway” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “inhaler” and lists t
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [MHRA recalls asthma and COPD tablets over seizure 'increased risk' - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
 
@@ -54,6 +54,14 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2
 2026-12-15
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWZ0TnluQjdSREJLdlNjZG1EV2VqWE5IWF9CWW5UOFp3SEd4aDhzaDdjblBuOEtHQXZ0UTh4dFU5ZU4zZkc4SHY0Q2RXbmpqU3VROURZOWRWNzF3QjE0aTlwTzF0enVjSkZyODZOSmN6ZHBjX1MzSDZVdS1jMThlQW9GR2pTd9IBiwFBVV95cUxQVzU1VHhsUVJJZ3daMUdDU1BBaExLSWQ1bkJMQWxuTlZUclRwWU5WbkswUllMZW9YYWJFNjhWMldjd09oMGROaGRYbkFmS19rVk9IQm5xR211VjRFQ0szSEt3YW80UmhESFR6bE05WGlvQmhIWTVaYXFWdTBYVXg4SllrSlRlb0NpUlBZ?oc=5)
+
+---
+
+### [Review Maps Ear, Airway and Palatal Concerns in 22q11.2 Syndrome](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVAzdWlzMDlRZUtnX2g3UXYtRlVMM2licXh5aWxwNHZfbHFiSGRHUGFBYmJMZmRTbmpqWUVZczdWeGROeVc3TXpGWDV1UkloRU5ZM3Y0bWlBRFhrd05LSnpxQmRxcndWYl9qNVgzS0tRd2JJck1XcjNTek9sX2tRa3Zmbl9EMG80VlFYSU9CZWI0UQ?oc=5)
+
+2026-12-14
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVAzdWlzMDlRZUtnX2g3UXYtRlVMM2licXh5aWxwNHZfbHFiSGRHUGFBYmJMZmRTbmpqWUVZczdWeGROeVc3TXpGWDV1UkloRU5ZM3Y0bWlBRFhrd05LSnpxQmRxcndWYl9qNVgzS0tRd2JJck1XcjNTek9sX2tRa3Zmbl9EMG80VlFYSU9CZWI0UQ?oc=5)
 
 ---
 

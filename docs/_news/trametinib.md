@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trametinib. 1 predicted indications."
 permalink: /news/trametinib/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Trametinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Trametinib?">
-<strong>Trametinib</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
+<strong>Trametinib</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ This page combines the AI-predicted indications for Trametinib with the latest h
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (12)
+
+### [Brandon Blackstock cause of death: Kelly Clarkson's ex kept melanoma private for three years — what coroner confirmed](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVE4VmFEalItSDVoQzZDZmZZd2hua0hCNGQ5a2RyZ0QzOFpydm1kaW9JbE5PZGZ6S0JCbnY4Y0pidFNvc2d0YXRKY3RwUzBUQm1PZzZUQzZFQkZDYXVpT3IzMGlCWThmQ3FZbFZmVlFjMUpTUGwwUFVJUm9RSmRVMU9sNWp6VlE5MVBIa0s4TGRvaXhNUTNiQkYtUDc4UHY5X3k2aTIyVlBabDJwX1JNNUhlTW5CX3FsWVBTRkd1NFE0SWtPbjJJWWtJWUFwWmpabHF1eHFn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVE4VmFEalItSDVoQzZDZmZZd2hua0hCNGQ5a2RyZ0QzOFpydm1kaW9JbE5PZGZ6S0JCbnY4Y0pidFNvc2d0YXRKY3RwUzBUQm1PZzZUQzZFQkZDYXVpT3IzMGlCWThmQ3FZbFZmVlFjMUpTUGwwUFVJUm9RSmRVMU9sNWp6VlE5MVBIa0s4TGRvaXhNUTNiQkYtUDc4UHY5X3k2aTIyVlBabDJwX1JNNUhlTW5CX3FsWVBTRkd1NFE0SWtPbjJJWWtJWUFwWmpabHF1eHFn?oc=5)
+
+---
+
+### [Research Aims To Improve Melanoma Immunotherapy Care - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3d3RldZSE43cl9lREh4eHhkdzR1UUlJQVZZR1kxem1sWlFTSVAtc0I4Q0xLejBUWFJKV1p4RWdkdW5QdDk2WTBnbG5odU9RdzhqU0s5bl9Oa2lQcmtFWGlXcFdlZ0FISmpKSkViZzdtT01CT2psU3liTUZiVXhja3VmVEc4Z08yZ25z?oc=5)
+
+2026-12-18 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3d3RldZSE43cl9lREh4eHhkdzR1UUlJQVZZR1kxem1sWlFTSVAtc0I4Q0xLejBUWFJKV1p4RWdkdW5QdDk2WTBnbG5odU9RdzhqU0s5bl9Oa2lQcmtFWGlXcFdlZ0FISmpKSkViZzdtT01CT2psU3liTUZiVXhja3VmVEc4Z08yZ25z?oc=5)
+
+---
+
+### [Merck and Moderna say skin cancer treatment shows promising results in a late-stage trial for melanoma](https://news.google.com/rss/articles/CBMirwJBVV95cUxNNnJ4b0VhTUFfOHVVNm44NF9BUmlBSjdHNjZibGMwekVtQjYxS3RyS1Y5Q29HTjBYT3RSbWtFUC1uVXFnT1JETFFKWEpibnMxZzI0MG0ybHg3d01pSFl4VEVNN2RUS3ZFMDlLcUt6cGJXQnJudmg0ZWp0Q0Q0M1AwVUpqR2pjU2h0cGpXVk95MWMzLS1IMDdkbDFtRE4xbHBCZ2xyNlE0NzF4UXZLbEQ4RkdfWUp4dmJtRTFJRU1TVnIyTXdQSGRKNElBUXkzT0JJWVdDeldpNHJOUEZsaFlvWTN4R0VmR3JZWWZUdGUya3JtOWxVN2x3RGN6bXpGQ0xLY2NnUVJ1TldQYlJjVDFqc01HRmtsR0ZXOGp0NUZKZXFFQXgxQlpIS0pvQkI1QTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [KHOU](https://news.google.com/rss/articles/CBMirwJBVV95cUxNNnJ4b0VhTUFfOHVVNm44NF9BUmlBSjdHNjZibGMwekVtQjYxS3RyS1Y5Q29HTjBYT3RSbWtFUC1uVXFnT1JETFFKWEpibnMxZzI0MG0ybHg3d01pSFl4VEVNN2RUS3ZFMDlLcUt6cGJXQnJudmg0ZWp0Q0Q0M1AwVUpqR2pjU2h0cGpXVk95MWMzLS1IMDdkbDFtRE4xbHBCZ2xyNlE0NzF4UXZLbEQ4RkdfWUp4dmJtRTFJRU1TVnIyTXdQSGRKNElBUXkzT0JJWVdDeldpNHJOUEZsaFlvWTN4R0VmR3JZWWZUdGUya3JtOWxVN2x3RGN6bXpGQ0xLY2NnUVJ1TldQYlJjVDFqc01HRmtsR0ZXOGp0NUZKZXFFQXgxQlpIS0pvQkI1QTQ?oc=5)
+
+---
 
 ### [Targeting the ANXA5-PKCθ signaling axis: a novel therapeutic strategy for melanoma via PROTAC-mediated ANXA5 degradation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Va2pIdFBZRi1SU2pUa3d3UU1rS2FTUlZ6RjRmckNjbDc2ZFZLaWdoQXlEVFZkVk5CZFl1ZTduWEFqTU92MU1xNVZVQW5HUmVsRTRid0xlczNROHlBMUtv?oc=5)
 

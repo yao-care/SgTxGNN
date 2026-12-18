@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>25 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [MHRA recalls asthma and COPD tablets over seizure 'increased risk' - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
 
@@ -119,6 +119,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Корабелов.ІНФО](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLTdMZmpQQzNycldfeENsS0RWUnc2TUM0b1ZSdXJUTW45ZnFjRktMNGo1cS0wMXlWdVRvMmJHamRpTDZrWU5XTXlwS0pvLVhpQ0RTVVF3d1ZsckdNb1RlZVdwNV9hZ1U5Z3NGa2pHSVQ1YzJaY2F6eEtOa05zbUw4YXE1YnlJTTVONHBpRzNVendxbDJJWGcwenVUaTFTVlVJeGhYMVA1S3N3bVVqSElKZWtWUnBQY3NFMUVaQWFaWTJqMFFXbG54bXY1LVFYanNyc09z?oc=5)
+
+---
+
+### [Review Maps Ear, Airway and Palatal Concerns in 22q11.2 Syndrome](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVAzdWlzMDlRZUtnX2g3UXYtRlVMM2licXh5aWxwNHZfbHFiSGRHUGFBYmJMZmRTbmpqWUVZczdWeGROeVc3TXpGWDV1UkloRU5ZM3Y0bWlBRFhrd05LSnpxQmRxcndWYl9qNVgzS0tRd2JJck1XcjNTek9sX2tRa3Zmbl9EMG80VlFYSU9CZWI0UQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">airway</span>
+
+<span class="news-basis">Link: “airway” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVAzdWlzMDlRZUtnX2g3UXYtRlVMM2licXh5aWxwNHZfbHFiSGRHUGFBYmJMZmRTbmpqWUVZczdWeGROeVc3TXpGWDV1UkloRU5ZM3Y0bWlBRFhrd05LSnpxQmRxcndWYl9qNVgzS0tRd2JJck1XcjNTek9sX2tRa3Zmbl9EMG80VlFYSU9CZWI0UQ?oc=5)
 
 ---
 

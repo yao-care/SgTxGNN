@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daratumumab. 0 predicted indications."
 permalink: /news/daratumumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Daratumumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Daratumumab?">
-<strong>Daratumumab</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Daratumumab</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,27 @@ This page combines the AI-predicted indications for Daratumumab with the latest 
 <p><a href="{{ '/drugs/daratumumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Final AURIGA Data: Daratumumab Plus Lenalidomide Extends Myeloma PFS - Targeted Onc](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnh6eWpKa3pIUU9PVTRwUFdJMGYyYmhCUnhrUGV5SW9HeDhpaEFFcmFGSTJpU0dFOWZmTGZkQnFCbVlUNG5QZExqaFVTQ2RwYTlGTXZCVVd6b2xEbkw2NHhwTjB0bUdlWVUzM2V4WFhRLXNqWHpGaFY5TmxWRnppYzFqSnNEbnVuaXh4TnJjemY2RlRtR1ZSZ2tB?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Daratumumab</span> <span class="news-drug-tag">Lenalidomide</span> <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “daratumumab” → the news mentions this drug</span>
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnh6eWpKa3pIUU9PVTRwUFdJMGYyYmhCUnhrUGV5SW9HeDhpaEFFcmFGSTJpU0dFOWZmTGZkQnFCbVlUNG5QZExqaFVTQ2RwYTlGTXZCVVd6b2xEbkw2NHhwTjB0bUdlWVUzM2V4WFhRLXNqWHpGaFY5TmxWRnppYzFqSnNEbnVuaXh4TnJjemY2RlRtR1ZSZ2tB?oc=5)
+
+---
+
+### [Dr Raab on the Potential for Ramantamig Plus Daratumumab/Lenalidomide to Challenge Transplant in Myeloma](https://news.google.com/rss/articles/CBMizgFBVV95cUxQRFJkTlA4eHBCTm5XdlE5VlNtUlI0TlpJRk9wZzVPYktqU2g1aUxlQU1sdFBxZzNtdV92SFVLLUZoWDN3TVhDakJFdm05U0ZXZV9ZRl9TYlB0VENmd2pOZ204ZWwzUXNjaWRuT3hDaFhpcmpmU3I1MllnTFpvbkJCSTV1N1l1MGxYb2xNbklUZUo3MUhjYVgwcDk4QUJHMVU4bXk0SVlhQThVQWpmeVZEUkQta0xYTjJsVWJkaXlfSHlkbXZ5dUNuSkEzMVMzZw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Daratumumab</span> <span class="news-drug-tag">Lenalidomide</span> <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “daratumumab” → the news mentions this drug</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMizgFBVV95cUxQRFJkTlA4eHBCTm5XdlE5VlNtUlI0TlpJRk9wZzVPYktqU2g1aUxlQU1sdFBxZzNtdV92SFVLLUZoWDN3TVhDakJFdm05U0ZXZV9ZRl9TYlB0VENmd2pOZ204ZWwzUXNjaWRuT3hDaFhpcmpmU3I1MllnTFpvbkJCSTV1N1l1MGxYb2xNbklUZUo3MUhjYVgwcDk4QUJHMVU4bXk0SVlhQThVQWpmeVZEUkQta0xYTjJsVWJkaXlfSHlkbXZ5dUNuSkEzMVMzZw?oc=5)
+
+---
 
 ### [Decitabine-induced CD38 upregulation augments daratumumab activity in xenograft T-cell acute lymphoblastic leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05SjlhbXBsTlpsTFlYV2l3N1lmTGFIeERlUHZaWGRNeXhseXlLVWNYM2xuZENneE43NjZpYkRvbDNWWTRpVXpCRTczMmV3MDFlQ0c3OUJlSGNKZHFucDRB?oc=5)
 

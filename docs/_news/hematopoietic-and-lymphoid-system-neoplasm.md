@@ -3,7 +3,7 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 24 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 26 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (24)
+## Related News (26)
 
 ### [Blood cancer in young people, many cases are detected when the disease has progressed](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkc5TC11aXZBU2dZY1NFNzdleHV1dE5ZRy1ZU1N6eWEtbUtiaWE4dE5PVEkxUzlkZGN1WnZOSW1XZ0JYRnRMNEIzVmFBY2JlZDFqMjRZNXlFOWoxUHdkaDJuZkpKTDI4c1JJNGxkc3F4NXI0UmJ4Yjd5eXo3ODhRZWJ6QmxVTTNRWHNheFlLZ2tFUGZiX19fb1Fqd3lmbU5zdE02bWV5a0ZCT0NDcjZOS0FhcElNeHQ2N3c?oc=5)
 
@@ -88,6 +88,14 @@ Source: [Fast Company Middle East](https://news.google.com/rss/articles/CBMirwFB
 
 ---
 
+### [66-year-old man admitted with septic shock diagnosed and treated for rare blood cancer - The Hindu](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWnNxYmw5cUh1YnhDbm1CMEN5dGdwakJUcFJ6THAyTjVISDRFU1BsTDRHa0xTQzYtYkk3b1dTMlZXNVNONmpWdTJWcUR6Ylp6Q1IxLXlfQVRLazhzQ0d1Q3FDeGVIaFVNZG1NSUJRN0tmdUZNYndRVE1feUpMemFab1I3QzlQNnllZWVPeElpVTNDQzhGSkF0VVkxR0VpRDNkYVg4XzBRSVQ4Rk0wQV9RREQ5SzNCS0lsOUEyVl96MmZOYnplcTZ6Nkh3VFdTUEZqb20zbGgySFpaV3R4YXg2dHVfZ2lud9IB7AFBVV95cUxQclE2OFl3dFBFa1RwLTVLQTlQUWpvcF8tR2ZyRUdYRDRQYWpBSy1RQW4xNzBDNV9acjRPSy0tWFBfT2pXWWhkeVpjZDRUdVFINVl6eThaUkxBOHFraFpKcmpocE1rbVpWNTJQU3Y5eGZvRlhBLTh5Rk1Jc2ktT2R1NGJSRTA0TVFkcEVXSGszRktfY0dMVVZIMkxJZm82LUhHckRFWkYtVW9yeWVqaHczNU1TaEFaeUY0VWp0b2Itbk5QMVV2ODJrMzU5Tkh2MGtFYU95WlM0Z2NTN09vdG1qc1F5Zk84Yi10WHZMNw?oc=5)
+
+2026-12-16
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWnNxYmw5cUh1YnhDbm1CMEN5dGdwakJUcFJ6THAyTjVISDRFU1BsTDRHa0xTQzYtYkk3b1dTMlZXNVNONmpWdTJWcUR6Ylp6Q1IxLXlfQVRLazhzQ0d1Q3FDeGVIaFVNZG1NSUJRN0tmdUZNYndRVE1feUpMemFab1I3QzlQNnllZWVPeElpVTNDQzhGSkF0VVkxR0VpRDNkYVg4XzBRSVQ4Rk0wQV9RREQ5SzNCS0lsOUEyVl96MmZOYnplcTZ6Nkh3VFdTUEZqb20zbGgySFpaV3R4YXg2dHVfZ2lud9IB7AFBVV95cUxQclE2OFl3dFBFa1RwLTVLQTlQUWpvcF8tR2ZyRUdYRDRQYWpBSy1RQW4xNzBDNV9acjRPSy0tWFBfT2pXWWhkeVpjZDRUdVFINVl6eThaUkxBOHFraFpKcmpocE1rbVpWNTJQU3Y5eGZvRlhBLTh5Rk1Jc2ktT2R1NGJSRTA0TVFkcEVXSGszRktfY0dMVVZIMkxJZm82LUhHckRFWkYtVW9yeWVqaHczNU1TaEFaeUY0VWp0b2Itbk5QMVV2ODJrMzU5Tkh2MGtFYU95WlM0Z2NTN09vdG1qc1F5Zk84Yi10WHZMNw?oc=5)
+
+---
+
 ### [Thinking bone and joint pain due to development, going to the doctor was diagnosed with blood cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVklpVnRxeUJGV0E2TmpiclVKN002eVFOc0FMdWY3TVJEdUR1QXBtMWF3a0MyOFFUeDgwMDE0Qk90NkhBbGRVRjZhNmxQb2dJY2FRNlFlZDdJbTFtOU5BR0lCMmZsY1E0eGwyS1ZDZHFON2JhQnBEdzFaYng5Yy1oTzZRMlpEZTZKNkRXNy1PelVPbXplelhOdlFzbk8zYmozWnhyeXYyZW9ZdzlnZjVfdC1wUQ?oc=5)
 
 2026-12-16
@@ -101,6 +109,14 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVklpVn
 2026-12-15
 
 Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ieFgxcTlWbThjcXloWGtXM1ZqY3RGUUVqTmdWODZ6UWJiRUx2UWw2NHBwRThOR3FlUG5IV2tfQ1BVeWRab0Fwa1BiTmhMMHRRZDF4VDZn?oc=5)
+
+---
+
+### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears](https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHY0UVhUSkQwWmFaeFpacG5QS3ZZRXN6Vktod3NmTXplYkhCOWpZRTlsWWJjVGQ2LS0zUmVfeFdhbVkwNkNpbVZMU1J6eGxUcEVySmxiRGY4eU5haFVqbDdnV3drdEN2bXRYQzc5a2ZDRVRkSURCVkloQW5CemFmX2N2dEJPenhoTVZ3ZXhYSlNIOUx1R2lHNnF6UXE1YUJnTzZ2MmRCWng2UjF5U1BGSzM1QnZJOVJJMDhTMGg4cWRUWHRtX2s5eWhn?oc=5)
+
+2026-12-13
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHY0UVhUSkQwWmFaeFpacG5QS3ZZRXN6Vktod3NmTXplYkhCOWpZRTlsWWJjVGQ2LS0zUmVfeFdhbVkwNkNpbVZMU1J6eGxUcEVySmxiRGY4eU5haFVqbDdnV3drdEN2bXRYQzc5a2ZDRVRkSURCVkloQW5CemFmX2N2dEJPenhoTVZ3ZXhYSlNIOUx1R2lHNnF6UXE1YUJnTzZ2MmRCWng2UjF5U1BGSzM1QnZJOVJJMDhTMGg4cWRUWHRtX2s5eWhn?oc=5)
 
 ---
 

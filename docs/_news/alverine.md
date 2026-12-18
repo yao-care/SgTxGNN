@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Alverine. 9 predicted indications."
 permalink: /news/alverine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Alverine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Alverine?">
-<strong>Alverine</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
+<strong>Alverine</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Alverine with the latest hea
 <p><a href="{{ '/drugs/alverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [Cannes 2011 - Melancholia Red Carpet Premiere](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWNPUFgtOGYwY1J0OHRMOXdWcndPd21pMzEwRi1FSlpqblZzZ21sQVBJdlpwM0h0ZnJvVTVwY0xSM2kyUk04N2J3cWRYRlpjWjR2ZDhWbXhPaS1FS2dfUThkUDB1Vm5QTTdQT3JTaEJOdDVTb0NOQ3Jrdl9ybm1ZaDVqdVZzbHIw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">melancholia</span>
+
+<span class="news-basis">Link: “melancholia” → predicted indication “melancholia” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWNPUFgtOGYwY1J0OHRMOXdWcndPd21pMzEwRi1FSlpqblZzZ21sQVBJdlpwM0h0ZnJvVTVwY0xSM2kyUk04N2J3cWRYRlpjWjR2ZDhWbXhPaS1FS2dfUThkUDB1Vm5QTTdQT3JTaEJOdDVTb0NOQ3Jrdl9ybm1ZaDVqdVZzbHIw?oc=5)
+
+---
+
+### [Serenity Release 'Lucretia's Fall' Video Ahead of Melancholia Album and 20th Anniversary Tour With Visions of Atlantis Singers](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUmR1MTltNDM1TjdySTNzbUxHME1oMnIwajJ2VEljOXJUNDJ1MTlBYXhzRmdQT0k4Z1VBeC1KRzdHQ0VlS2g5Z202T2pjZVZuUW1xa042VG9CWkZpb3kyNmM4WW9XNGtxLTR5VjRhOV9QTHgwVlJFaTN2VlBmRHFMZDFuZE0wbktRV3oxQkUtdXU5d3RVZHRXLWEzaEctcEJBcGZOZUdSWXg5OGFMNVp6WG1pUE5mWnhmYWJwdFBYNEhMQjFWelU2c1MxdlRLWExFaS12WjR4OVVoZTJlVUxLNDk1LVZhZVNRRFY4YkFOcGZ2bUZEdkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">melancholia</span>
+
+<span class="news-basis">Link: “melancholia” → predicted indication “melancholia” (L5)</span>
+
+Source: [Rockum](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUmR1MTltNDM1TjdySTNzbUxHME1oMnIwajJ2VEljOXJUNDJ1MTlBYXhzRmdQT0k4Z1VBeC1KRzdHQ0VlS2g5Z202T2pjZVZuUW1xa042VG9CWkZpb3kyNmM4WW9XNGtxLTR5VjRhOV9QTHgwVlJFaTN2VlBmRHFMZDFuZE0wbktRV3oxQkUtdXU5d3RVZHRXLWEzaEctcEJBcGZOZUdSWXg5OGFMNVp6WG1pUE5mWnhmYWJwdFBYNEhMQjFWelU2c1MxdlRLWExFaS12WjR4OVVoZTJlVUxLNDk1LVZhZVNRRFY4YkFOcGZ2bUZEdkE?oc=5)
+
+---
+
+### [Austria's Symphonic Metal SERENITY Releases New Single "Lucretia's Fall" From Upcoming Album "Melancholia" - Sonic Perspectives](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSHBPdlZDMTR1cDc1eFg4T3VfeFl0bUp4c3pISWtrT0xsZVhJTnI5VFdfQmZuQWh2R19yQjBFeW9SMS1IeklNajRBeUtaeE9DOVp0S19ISmtVb1JNMVpYLXN5RnVxMjc2RmNBSGtMRmhyMHNydnF2el8xcjhIZm1YbHBxRjVxUFJ2VHYzQ0ZIb0t4T3M3aWNldkp1cm9wZXByZ1pmaFY1WE9SV2U1UGd6Rng4WFd6cTRkVHg1RTZKWHBBSXBVaGFRVFFxNk5HVnA1TXpETms2bw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">melancholia</span>
+
+<span class="news-basis">Link: “melancholia” → predicted indication “melancholia” (L5)</span>
+
+Source: [Sonic Perspectives](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSHBPdlZDMTR1cDc1eFg4T3VfeFl0bUp4c3pISWtrT0xsZVhJTnI5VFdfQmZuQWh2R19yQjBFeW9SMS1IeklNajRBeUtaeE9DOVp0S19ISmtVb1JNMVpYLXN5RnVxMjc2RmNBSGtMRmhyMHNydnF2el8xcjhIZm1YbHBxRjVxUFJ2VHYzQ0ZIb0t4T3M3aWNldkp1cm9wZXByZ1pmaFY1WE9SV2U1UGd6Rng4WFd6cTRkVHg1RTZKWHBBSXBVaGFRVFFxNk5HVnA1TXpETms2bw?oc=5)
+
+---
 
 ### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
 

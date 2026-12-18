@@ -40,6 +40,14 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONUR
 
 ---
 
+### [Migraine, Smoking Both Associated With Premature Stroke - Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
+
+2026-12-18
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
+
+---
+
 ### [New AHA/ASA Stroke Guidelines Call for Faster Brain Bleed Treatment - Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0h4T3gzSm1relhzRV9mc183VWkyNndWREsxLTlSSjlpdG96Y3JOU25pUHZESWxKaGlUWmdUMy1TS3NIWXpCajhFRWRjRTNxMkZBMDROMUlyVFlEZkFyaTNFcF9RNG9aOGVJVkZnY1dYNVNCemNKM3Uwa2xkYUo1S05hdGpaZXpoOE54bzQ0cmoybmNpMWVrQ3RySGhrcWFiU0ZFQWxOaXdBQQ?oc=5)
 
 2026-12-18
@@ -421,14 +429,6 @@ Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPby1jY0
 2026-12-04
 
 Source: [DT Next](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGtZWjJaU0k5U1l6SVc0Y0E2cFVYWVVsbzRQN1M4ZnVUaUhnVzdzUDNmaVpUdnM1YlF6YllESUNITTlTOHp1ZTQwWU1fd09JcmtNZHBuLXlaUUZkdEt1U0gyUC05RjJGVW1hUzU4QWdLeFpWS0J2bTN6SXRPMjdfYlVTWW9iVFMxc3RvMno3b3Joa0hmN280RDlFNXlROHQ4QzBZcGNULW5QdFF5aVgw0gG8AUFVX3lxTE9KYmFKNkZUa2VtSGc2dkVaWmd3UFh5eXJPd0RQZTkwZW5Uc2JVUHdldnA5ZUpRelNOZDR4cVk1VGhWbUhEU1dCLW5fTTNfb3MweVhFaDM4WVNJSG9hWGVGOU00a3c4dmk5cVpYaTViNnZ2QklBNVM1Y2F0ZWJsUmxkUnp5MjNCc0ZVVWhQYy10VU15LThUR0hmcV9SWC1RTm01NUxaS0RYNW4yQ2lEdk1SZ0p4X2I3bkRwbVd4?oc=5)
-
----
-
-### [Persistent Inflammation After Acute Ischemic Stroke Raises Recurrence Risk 2.46-Fold](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWm5yR3JsSzhGRlBfVTVPR01wWGUwYTBhVldnUnZ0M3h0dF9ydDd1MWU2c0w1TGJJMVgtYnlZN2JNTlViRXpScWlWdVZKUkZCM2tJX29PV3FreHNBRmc3cTZTT2dualhtUnhZTjcyVVhqelFPTGRHQUluN1RteHdwcQ?oc=5)
-
-2026-12-03
-
-Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWm5yR3JsSzhGRlBfVTVPR01wWGUwYTBhVldnUnZ0M3h0dF9ydDd1MWU2c0w1TGJJMVgtYnlZN2JNTlViRXpScWlWdVZKUkZCM2tJX29PV3FreHNBRmc3cTZTT2dualhtUnhZTjcyVVhqelFPTGRHQUluN1RteHdwcQ?oc=5)
 
 ---
 
