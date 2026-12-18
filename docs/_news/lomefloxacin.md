@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lomefloxacin. 10 predicted indications."
 permalink: /news/lomefloxacin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-18
 ---
 
 # Lomefloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Lomefloxacin?">
-<strong>Lomefloxacin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Lomefloxacin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>laryngotracheitis</li>
 <li class="indication-matched">heart valve disease<span class="indication-tag">📰 heart valve disease</span></li>
-<li>heart conduction disease</li>
+<li class="indication-matched">heart conduction disease<span class="indication-tag">📰 heart block</span></li>
 <li>congenital anomaly of ventricular septum</li>
 <li>heart neoplasm</li>
 <li>pericardium disease</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <p><a href="{{ '/drugs/lomefloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Heart Block Considered the Likeliest Cause of Recurrent Fainting](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHQ3NnlRbjlKdW9YbGJycFVQaXg3Rm9sbWEzS0oyRnBzTW8tQjQwVGZCMzR0dFFfYzBVZzc2YU9wSVZhUXFGb2QyeVhGU1d1bW9fRFZYVUVrRTR6WTV3eEgzX2s1MW9iQU5SeDdzVnJOc0VoS3NzZ19BbmpfMHZjbU5DazNZc3k4bklwRVBQZ2UxV0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart block</span>
+
+<span class="news-basis">Link: “heart block” → predicted indication “heart conduction disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHQ3NnlRbjlKdW9YbGJycFVQaXg3Rm9sbWEzS0oyRnBzTW8tQjQwVGZCMzR0dFFfYzBVZzc2YU9wSVZhUXFGb2QyeVhGU1d1bW9fRFZYVUVrRTR6WTV3eEgzX2s1MW9iQU5SeDdzVnJOc0VoS3NzZ19BbmpfMHZjbU5DazNZc3k4bklwRVBQZ2UxV0E?oc=5)
+
+---
 
 ### [Health experts in Chennai discuss age-related heart valve disease - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaE5kYzBfenZMeWVudVFHS1pNaEhSbVZoWjdTVWdOZVpqNEozSVY3Y3cydk56eEhJT3ZWcmhUNEp4NVptem14T2xIT1dqRk5scW45RDJid3otdW85RkJwRkV3eUJidHRZUmxQdzM0ekxiOS00X2htTVpwU0t5V3Itak05c2FHN2NESVFNUS1RdWxFNTg3MUgxaURpQ3pfYmdGNzM0UFVTV283Mzg?oc=5)
 

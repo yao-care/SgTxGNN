@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irbesartan. 3 predicted indications."
 permalink: /news/irbesartan/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Irbesartan News
@@ -107,6 +107,16 @@ Source: [The Labor Tribune](https://news.google.com/rss/articles/CBMingFBVV95cUx
 
 ---
 
+### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+---
+
 ### [Chinese Cohort Links Hypertension Multimorbidity Cluster to Higher Mortality](https://news.google.com/rss/articles/CBMiowFBVV95cUxPM19nd0JvZjRicnpJZ1VpNGVCUG9yeS1oTzJPRWYteG1HMGt5UzNpUzA0RGRFZ21feGl5ckxxeXp5STVGSzhQU0dDb1pfQzJBMDRRc2JzaW5sS2t0aHhvSG1pQ3p0bzRGUjY1TFhTcEs5ZjRVVW1JdXU4emk2SE9wVktGSFdzWmV6UWl6LUxGVUlTY0xZZjUtOVVuWW9BUTdvTUpV?oc=5)
 
 2026-12-17 <span class="news-indication-tag">hypertension</span>
@@ -114,6 +124,36 @@ Source: [The Labor Tribune](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxPM19nd0JvZjRicnpJZ1VpNGVCUG9yeS1oTzJPRWYteG1HMGt5UzNpUzA0RGRFZ21feGl5ckxxeXp5STVGSzhQU0dDb1pfQzJBMDRRc2JzaW5sS2t0aHhvSG1pQ3p0bzRGUjY1TFhTcEs5ZjRVVW1JdXU4emk2SE9wVktGSFdzWmV6UWl6LUxGVUlTY0xZZjUtOVVuWW9BUTdvTUpV?oc=5)
+
+---
+
+### [He Died Less Than Four Months After June — Johnny Cash Cause of Death: The Diabetes Complications Confirmed in Nashville](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
+
+---
+
+### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
+
+---
+
+### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lung disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
 
 ---
 
@@ -164,6 +204,26 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVF
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+---
+
+### [CalciMedica appoints Lexicon CEO Mike Exton to its board as it advances pulmonary hypertension drug programs.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+---
+
+### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lung disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
 
 ---
 
@@ -474,66 +534,6 @@ Source: [The Journal of Blacks in Higher Education](https://news.google.com/rss/
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [American Heart Association Journals](https://news.google.com/rss/articles/CBMic0FVX3lxTE5HRGU1UVZUNzBVTjd2cUk4Snp3VG02RHcwVlJqdGhOSmdyR2Q1SnJ0eTY4WTRmdGt2cC0tb2tNUkZhbEZlSVJDNkxFZ0tWVmNIbURleFBTVDg0a1NTc2c2XzFFcVIxVjFPRW91YV9KTE5UT3M?oc=5)
-
----
-
-### [Impaired Heart Strain Linked to Long-Term Outcomes in Diabetic HFpEF Cohort](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHZTeHBVUWVPSElVMDN4THhpbnZwM3diSllLMG5kRmRkM3JMX25ST0dYY2xaQUJkV3NKQVRoTnZjWTkwZmxwM2lqOEdQUmhNcVZPTmtqTUktX0tva29MeTkzUlFuQTk3X0FkWG15S2l3U203SGgyR1dQOWc0YkF1aFJOMkVkT3h1OWEycnlKMFp0V0k0SWFzcVM5RnotOHBVWEE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHZTeHBVUWVPSElVMDN4THhpbnZwM3diSllLMG5kRmRkM3JMX25ST0dYY2xaQUJkV3NKQVRoTnZjWTkwZmxwM2lqOEdQUmhNcVZPTmtqTUktX0tva29MeTkzUlFuQTk3X0FkWG15S2l3U203SGgyR1dQOWc0YkF1aFJOMkVkT3h1OWEycnlKMFp0V0k0SWFzcVM5RnotOHBVWEE?oc=5)
-
----
-
-### [The woman suffered a heart attack after a hypertensive episode.](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlhETzQ2Z0hPQzVBSWczT0p5Y1dFbE1kZENmMDNac2sxTHVXakZqckZrS3lxUVZnS2t6MGtkYTZXSTN6OXFTdGVnSEJpY2FNQTdndEp4a01VMEFDX3cwc0dUaThuazhibThmN254T0dlc0tzQzNDaW5NNDRucU5NOXN3?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hypertensive</span>
-
-<span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlhETzQ2Z0hPQzVBSWczT0p5Y1dFbE1kZENmMDNac2sxTHVXakZqckZrS3lxUVZnS2t6MGtkYTZXSTN6OXFTdGVnSEJpY2FNQTdndEp4a01VMEFDX3cwc0dUaThuazhibThmN254T0dlc0tzQzNDaW5NNDRucU5NOXN3?oc=5)
-
----
-
-### [Hypertensive pregnancy signals higher cardiovascular risk across ethnic groups, Perspective notes](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTBQcGNIQ1lVOUpoQVFrUXY1S2UyTjFKNTg5aHQ1Umt6d2g5U2pHSmV6aG9BNUFGdm0zRzV1U3ZUeHYycnFvVUM4NGliYndjbS15dGJJQXVaa3BGM3ZkcTV3RFdET2duYTRiTkFsYXRMLTlyTkxrcWJqOGRVaExndkZOejBXTmQ0OFBlSU03VjB1WDFLLU1vR3N5ak96YXVjY2NaR2ZKbk9iYlhaNVZTTmFqTGROWjlxSWl1Q3Jn?oc=5)
-
-2026-12-06 <span class="news-indication-tag">hypertensive</span>
-
-<span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTBQcGNIQ1lVOUpoQVFrUXY1S2UyTjFKNTg5aHQ1Umt6d2g5U2pHSmV6aG9BNUFGdm0zRzV1U3ZUeHYycnFvVUM4NGliYndjbS15dGJJQXVaa3BGM3ZkcTV3RFdET2duYTRiTkFsYXRMLTlyTkxrcWJqOGRVaExndkZOejBXTmQ0OFBlSU03VjB1WDFLLU1vR3N5ak96YXVjY2NaR2ZKbk9iYlhaNVZTTmFqTGROWjlxSWl1Q3Jn?oc=5)
-
----
-
-### [Cardiovascular risks after hypertensive pregnancy disorders differ by ethnicity in England](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUxSNEFGNFdnNFNERmx4THFHVmFoM252R1pmRi1sTTBhdDdGVGFOMVRvcjJCRFdvRWJlaFRfaHFKeWlKbnBTMHhsSFBUbHVIZTdzZVB3b3dxMTVWRENPRFR2THk4SVNVckpYRzZCMUxpWWtMV05VbTlUOFFFX2MxOW9aV0s0ZjNpRDNHeUMzbTdLRVI0WjRMdkR3VUVvNjBZUmZFSFhrTWRWOUJzLU9pM2ZwOXhiQQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">hypertensive</span>
-
-<span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUxSNEFGNFdnNFNERmx4THFHVmFoM252R1pmRi1sTTBhdDdGVGFOMVRvcjJCRFdvRWJlaFRfaHFKeWlKbnBTMHhsSFBUbHVIZTdzZVB3b3dxMTVWRENPRFR2THk4SVNVckpYRzZCMUxpWWtMV05VbTlUOFFFX2MxOW9aV0s0ZjNpRDNHeUMzbTdLRVI0WjRMdkR3VUVvNjBZUmZFSFhrTWRWOUJzLU9pM2ZwOXhiQQ?oc=5)
-
----
-
-### [Females show stronger type 2 diabetes comorbidity odds in Austrian claims data](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSV9JRVhfTGQ3bTJ2bFVQUzN2TUN0b2NGN1dBcVlzazhkZmxyUUV6MGNPOG9LZ25PSjM4dGpQV3lkbkcwRXdHaExPZUtXX05LdkhpU3lCLUZMNkRldWxwUnJ1U0NPREpocDl0cGlMMnVKY3c4cU52di02NWVmekhiMmRfMU0xa1ZkV2RQQThWMzBTLThTUmhFby1ZbjVLa011ZzI5WFRB?oc=5)
-
-2026-12-06 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSV9JRVhfTGQ3bTJ2bFVQUzN2TUN0b2NGN1dBcVlzazhkZmxyUUV6MGNPOG9LZ25PSjM4dGpQV3lkbkcwRXdHaExPZUtXX05LdkhpU3lCLUZMNkRldWxwUnJ1U0NPREpocDl0cGlMMnVKY3c4cU52di02NWVmekhiMmRfMU0xa1ZkV2RQQThWMzBTLThTUmhFby1ZbjVLa011ZzI5WFRB?oc=5)
-
----
-
-### [Diabetes-Related Vision Difficulty in US Adults Stalls After 2006 - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Bosentan News
@@ -112,6 +112,16 @@ Source: [The Labor Tribune](https://news.google.com/rss/articles/CBMingFBVV95cUx
 
 ---
 
+### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+---
+
 ### [Chinese Cohort Links Hypertension Multimorbidity Cluster to Higher Mortality](https://news.google.com/rss/articles/CBMiowFBVV95cUxPM19nd0JvZjRicnpJZ1VpNGVCUG9yeS1oTzJPRWYteG1HMGt5UzNpUzA0RGRFZ21feGl5ckxxeXp5STVGSzhQU0dDb1pfQzJBMDRRc2JzaW5sS2t0aHhvSG1pQ3p0bzRGUjY1TFhTcEs5ZjRVVW1JdXU4emk2SE9wVktGSFdzWmV6UWl6LUxGVUlTY0xZZjUtOVVuWW9BUTdvTUpV?oc=5)
 
 2026-12-17 <span class="news-indication-tag">hypertension</span>
@@ -119,6 +129,26 @@ Source: [The Labor Tribune](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxPM19nd0JvZjRicnpJZ1VpNGVCUG9yeS1oTzJPRWYteG1HMGt5UzNpUzA0RGRFZ21feGl5ckxxeXp5STVGSzhQU0dDb1pfQzJBMDRRc2JzaW5sS2t0aHhvSG1pQ3p0bzRGUjY1TFhTcEs5ZjRVVW1JdXU4emk2SE9wVktGSFdzWmV6UWl6LUxGVUlTY0xZZjUtOVVuWW9BUTdvTUpV?oc=5)
+
+---
+
+### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
+
+---
+
+### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lung disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
 
 ---
 
@@ -139,6 +169,26 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTB
 <span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2hqOUJGUTFOUnZKMnJELXBsdzBxRzhmNnloLUtEYXdGdFlUVFR5M1Jvc0FfX3V5NGdqTkU3V1VLWUJJQXpxWUZKQjhUSmFmNXVZQ3dCMkdlcDd0UVZrSDVLcldYbk5EVGJ4WkxiMGJzV0pxVkFOZGJCbUszNjd4NU0tT2F1dS1SaVJWQVZrdklSUQ?oc=5)
+
+---
+
+### [CalciMedica appoints Lexicon CEO Mike Exton to its board as it advances pulmonary hypertension drug programs.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+---
+
+### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lung disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2t4R2
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRXJkc3hoaXRkaWthTnB3amhTVmFsYndIeFJNTlhtQVlZWERQVEJNTHBfUkN4b0pnLVJUc0VRSHUwdzJiN3ZLbG00TUl1bnpFcThpU29SSGZQUzRFMDl3dUdnM2xQbkE1bnFaZ0FfaUdMVlBMNUhDQnhBbTg2M3FSWVZiWjFFOG4yNzltU0tPNEU4czE5SzFXREVIcEhUR01zRUh6dXRwRzRtUGdvSDJ0czE4cWYwZmhtaDBfUmVHYVdnZGFTaVhaLdIByAFBVV95cUxQRXJkc3hoaXRkaWthTnB3amhTVmFsYndIeFJNTlhtQVlZWERQVEJNTHBfUkN4b0pnLVJUc0VRSHUwdzJiN3ZLbG00TUl1bnpFcThpU29SSGZQUzRFMDl3dUdnM2xQbkE1bnFaZ0FfaUdMVlBMNUhDQnhBbTg2M3FSWVZiWjFFOG4yNzltU0tPNEU4czE5SzFXREVIcEhUR01zRUh6dXRwRzRtUGdvSDJ0czE4cWYwZmhtaDBfUmVHYVdnZGFTaVhaLQ?oc=5)
-
----
-
-### [Pregnancy High Blood Pressure Was Linked to Nearly Double the Risk of Major Heart Events in English Mothers - Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxBN1hLOFdLQVRERFRwQnBhSnZUSF84YVdSVTZrTnNPMTl1d2Y4ZElQOW9KdV9JRHBuQXFKM21YeEFKd0sxNE5feDd1dzlLOUViMzg5YnpKVHJTQmpkMkhsVFI3WXBYQkxJdGlvaVNWZmUtUHozRzlYOUlnaDdpbkI0bW1DZlJKRVh6YkFLU3BVYlptVVNROEJR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxBN1hLOFdLQVRERFRwQnBhSnZUSF84YVdSVTZrTnNPMTl1d2Y4ZElQOW9KdV9JRHBuQXFKM21YeEFKd0sxNE5feDd1dzlLOUViMzg5YnpKVHJTQmpkMkhsVFI3WXBYQkxJdGlvaVNWZmUtUHozRzlYOUlnaDdpbkI0bW1DZlJKRVh6YkFLU3BVYlptVVNROEJR?oc=5)
-
----
-
-### [Pregnancy Hypertension Raises Risk of Heart Disease and Stroke - Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
-
----
-
-### [JD Sports takes Mary Fowler, Gout Gout and a trans-Tasman all-star cast off duty in new Christmas campaign via Andpeople - Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
-
----
-
-### [Darbinurad-Allopurinol Shows Promise for Gout in Mid-Stage Study - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTFBrLTgyMHFzc0s5MGx0aE5NamZKaE5NSVlXNktwejJUY2JCdmFDbFR4bEl0ZElCc3c5QU5BVHB6RXkzMTVER1hWZ0hFWXlwZWxUek5qb2hKbXJqS0s3NjBGRDl4UVplN2xCbGxTOTZFbUNEVnQ1?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTFBrLTgyMHFzc0s5MGx0aE5NamZKaE5NSVlXNktwejJUY2JCdmFDbFR4bEl0ZElCc3c5QU5BVHB6RXkzMTVER1hWZ0hFWXlwZWxUek5qb2hKbXJqS0s3NjBGRDl4UVplN2xCbGxTOTZFbUNEVnQ1?oc=5)
-
----
-
-### [Eating only vegetables and broth from hot pot can still trigger an acute gout attack: Why?](https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3B0cldvZmJXN3NNNngzSTRBRHAydW02bllFQ2s1N2gtRUNyNmc3cTE3RF93Zl9laUtSdUdjaUg3N0RfSlpBaVVYN2E5cWtpTFdTZmxVQm0yaC1FNzhENHhXQ0RybHhlSEdTalpwcnkwMmZEVUYwQUtxcDBnRUg5Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3B0cldvZmJXN3NNNngzSTRBRHAydW02bllFQ2s1N2gtRUNyNmc3cTE3RF93Zl9laUtSdUdjaUg3N0RfSlpBaVVYN2E5cWtpTFdTZmxVQm0yaC1FNzhENHhXQ0RybHhlSEdTalpwcnkwMmZEVUYwQUtxcDBnRUg5Yw?oc=5)
 
 ---
 

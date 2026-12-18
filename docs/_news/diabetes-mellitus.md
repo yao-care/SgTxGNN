@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 40 articles, 7 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 41 articles, 7 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>40 news articles</strong> and 7 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>41 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,21 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [Food Contaminants Tied to Diabetes, Hypertension, and CVD Risk - Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXB5TnA3NHZaRUFFZDNaQUhNM2s4ZHFOU2lTdk5pNmxPMF9mc2FhQW92d0pXejFSMUt2Rmx5NFgtVnltWnRHUDBqOFlBZXdWUWtMZ1NRWUtmZENnYzdGZW02d3NvTEM4ZWZRTU52YnNKb0RjaE5MdkM1Y3lZRmpLZHlUcUlydzdFVDI2MU1rbFBWcXZvc2NzTlIzNA?oc=5)
 
 2026-12-17
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXB5TnA3NHZaRUFFZDNaQUhNM2s4ZHFOU2lTdk5pNmxPMF9mc2FhQW92d0pXejFSMUt2Rmx5NFgtVnltWnRHUDBqOFlBZXdWUWtMZ1NRWUtmZENnYzdGZW02d3NvTEM4ZWZRTU52YnNKb0RjaE5MdkM1Y3lZRmpLZHlUcUlydzdFVDI2MU1rbFBWcXZvc2NzTlIzNA?oc=5)
+
+---
+
+### [He Died Less Than Four Months After June — Johnny Cash Cause of Death: The Diabetes Complications Confirmed in Nashville](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
+
+2026-12-17
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
 
 ---
 

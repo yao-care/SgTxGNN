@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Olanzapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>32 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>38 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (38)
+
+### [Xenon’s azetukalner meets primary endpoint in Phase 3 depression trial](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
+
+---
+
+### [Xenon's azetukalner succeeds in pivotal major depressive disorder study - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96RXo0eTh5Y3JpZlYxNWF3WlhndG9rTThpRTU2LUtMbVdrclpScWJCMmgxRWw3aTQ5SXIyVkZHc2tlVGgyTDdIWVlkeVhWNktPckFB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">major depressive disorder</span>
+
+<span class="news-basis">Link: “major depressive disorder” → original (approved) indication</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96RXo0eTh5Y3JpZlYxNWF3WlhndG9rTThpRTU2LUtMbVdrclpScWJCMmgxRWw3aTQ5SXIyVkZHc2tlVGgyTDdIWVlkeVhWNktPckFB?oc=5)
+
+---
+
+### [Study Finds More Negative Gray Matter Deviations in Schizophrenia Spectrum Disorders](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+---
 
 ### [How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
 
@@ -53,6 +83,26 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
+
+---
+
+### [ADHD Linked to Higher Odds of Past Suicide Attempts in Bipolar Inpatients](https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1JRS1BNTnZZQkFzal9ZZ3VSMFZ0YVNrR1JYbEd2alh4Q3B0RmpHbXA1VE9Ebk0tOHdqN3VpeHl3Y0FxeVVpS1RlLUotU3ZDQzZ4OVlpbUppYnBpZmJ3YWJkdUdQaWIwNVVITlNmRThaYlpaR2NMYmFVZUU3TmRIS2ZCNnJINmZPR21lN3hVUDRVZDVXVTJRc2VWb1ZZQW8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1JRS1BNTnZZQkFzal9ZZ3VSMFZ0YVNrR1JYbEd2alh4Q3B0RmpHbXA1VE9Ebk0tOHdqN3VpeHl3Y0FxeVVpS1RlLUotU3ZDQzZ4OVlpbUppYnBpZmJ3YWJkdUdQaWIwNVVITlNmRThaYlpaR2NMYmFVZUU3TmRIS2ZCNnJINmZPR21lN3hVUDRVZDVXVTJRc2VWb1ZZQW8?oc=5)
+
+---
+
+### [Allah, black magic and Ottoman herbs: the Islamic mental health guide for Birmingham health staff](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1iTUNtUjBlUzVxaXBwQ3h2cHQ1STNRQko4ckVrQXdqNEs2ajZRVzZQcFhCRTNsNm90ZWMw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1iTUNtUjBlUzVxaXBwQ3h2cHQ1STNRQko4ckVrQXdqNEs2ajZRVzZQcFhCRTNsNm90ZWMw?oc=5)
 
 ---
 
@@ -213,6 +263,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhRVUhYeWpHX1pZVlNsTTF4ekZEM0JrZE5DSXBnZkpMOE1hTU9oYzM2dHdSUkdWYlhaRlFzSjhNMll5Y2sxanRuSWZ0dWd2dTA3cnZNMklQZTdsTG05aXNGRlZjUnA2bUIzV0RQeFAwUkFqcDQ0LUM3aHcxYUc5VUFtS0V3WXM1UlZTbmFnQ3JOcjQ1aFh2cVo0eDlIVXNIcEI1ajJrWEZwR3VnamZOY0w3RFFYXzMyVk4wY3hzRkVYMkI5dlNF?oc=5)
+
+---
+
+### [Man with schizophrenia took a loan of 4700 UAH and did not repay – creditors demanded 26 thousand hryvnias, and the court declared the contract invalid - Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxQMkhFMUpxeDNZUjlNazlnTm1RQ2FNTkhJNXNtQkhEYi1mNEFDTC1kS1VQa3hwdGpvdElJVlltYWxuSEJNS2ZfWnpOV1dXTlhFNGx2T3ZpZkNvWDB0RTMxNFh6aFQ3VEhrSTN2WmZ3MWxsZjVZNW82UG56OUxVcmZUM0JGdnB6MlNCWXBCNGdmSWNBTEJiMkhScGZ5UFZYSFRnWGFaa1d3QkNtRkNKNS04R2M1ZVVxNWphX3BvTDhod3hrRkNRWDZhVEpidzFqMkJ0WUtpNkNsVWtmalZUbzExMkxLekQ0ZHpwa0M2SEY4WUVGV29FMlJfc1g2SDBNRjI4elJLdFE5c0w0N0tMZmNQaXJDWU9ON0lJ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxQMkhFMUpxeDNZUjlNazlnTm1RQ2FNTkhJNXNtQkhEYi1mNEFDTC1kS1VQa3hwdGpvdElJVlltYWxuSEJNS2ZfWnpOV1dXTlhFNGx2T3ZpZkNvWDB0RTMxNFh6aFQ3VEhrSTN2WmZ3MWxsZjVZNW82UG56OUxVcmZUM0JGdnB6MlNCWXBCNGdmSWNBTEJiMkhScGZ5UFZYSFRnWGFaa1d3QkNtRkNKNS04R2M1ZVVxNWphX3BvTDhod3hrRkNRWDZhVEpidzFqMkJ0WUtpNkNsVWtmalZUbzExMkxLekQ0ZHpwa0M2SEY4WUVGV29FMlJfc1g2SDBNRjI4elJLdFE5c0w0N0tMZmNQaXJDWU9ON0lJ?oc=5)
 
 ---
 

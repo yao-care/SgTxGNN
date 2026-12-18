@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mitoxantrone. 7 predicted indications."
 permalink: /news/mitoxantrone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Mitoxantrone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Mitoxantrone?">
-<strong>Mitoxantrone</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
+<strong>Mitoxantrone</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 <p><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [New dyspnea before ES-SCLC maintenance. Could it be checkpoint pneumonitis?](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDZhcmVnclZmbEVqUXRwRzBmdjBhRFUzbXotNmRsZy1BWDdLdXgyeXRaWFlLcVNFblBCZXY1QVE3SkJGS3UwajdxaFhFSlA0OEp0UmdDbDhWWmZBV1AwVmV3Z1c5TmYxMVFuT1dOR2FhZEQ4U20zM2F0OTItdER6Wm14bVBXWTlIM3JXY0pocEM2UkR5WGV4LU92NzBQMllXZVJjeWdoQ29uOW40TzQxcjVVRjVzcktTQlhnNmRXQnI5LW8wU3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDZhcmVnclZmbEVqUXRwRzBmdjBhRFUzbXotNmRsZy1BWDdLdXgyeXRaWFlLcVNFblBCZXY1QVE3SkJGS3UwajdxaFhFSlA0OEp0UmdDbDhWWmZBV1AwVmV3Z1c5TmYxMVFuT1dOR2FhZEQ4U20zM2F0OTItdER6Wm14bVBXWTlIM3JXY0pocEM2UkR5WGV4LU92NzBQMllXZVJjeWdoQ29uOW40TzQxcjVVRjVzcktTQlhnNmRXQnI5LW8wU3c?oc=5)
+
+---
 
 ### [Caris Life Sciences Receives FDA Approval for RNA-based ALK Fusion Companion Diagnostic Indication in Non-Small Cell Lung Cancer - PR Newswire](https://news.google.com/rss/articles/CBMikgJBVV95cUxNWUVET2tWZERvaWIxSDNSTWh3emNibHBYTVJaTjlLSzJvV0NuQWkzcnpCVkpRZ0RJaVdaU3ZWVGdCOUx2V1hJWGpHSVpERmZxaTBZZ2JSV0VRSGtUcDhPdXhvMDJjWDNuSU5lSWdWUHh1MGVkTml0NFYwSkstSU5sY29HMi1mNkZLYi1xVjhmWjlJWlJjTmRLSS16LTZzQk4ya1BTcTg1Y3ZTU3Nac1g2b1g3Z3dhU0tjeUpzX2lDckxpY3FoRlk2NllTU2pQT1FBbHowdWpEUHA4V0JSREV6WkkyN3ZLREg1a282clRVTjktLXpBdXJPLWZiekVzaFRkaC1BdkQyOXhLR2llMFlQMnNn?oc=5)
 

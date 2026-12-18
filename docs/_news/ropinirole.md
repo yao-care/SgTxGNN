@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ropinirole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ropinirole?">
-<strong>Ropinirole</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Ropinirole</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,25 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (40)
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
-2026-12-17 <span class="news-indication-tag">ADHD</span>
+2026-12-18 <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
+
+---
+
+### [RLStop founder answers common questions about restless legs at night](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Link: “restless legs” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5)
 
 ---
 
@@ -74,6 +84,56 @@ Source: [Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV
 
 ---
 
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - The Napa Valley Register](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRW40LUdYbXFSZXk4M0U4d0ZpdXNpVmtRV09BTnpPUjFVWkVxRU52VzhiQ196ZkRvOWdTQ3ZUc25kVXNBVGt6b29UNjFSNnVNUE5jbTdUdWRFMmVMRUlLckFtVjF3Vm0tWmkxRUVDTWlmaEdtQnd4WUJvV1pVWHp1RVBzTmxka1k5ZUluYncxb1R6S1lSaURWU04zSVdtNFBCRm81SzZRanpqd25hSTdHMEJqS0dQOWFBSWNXYk9LMFZvemtRU1NrdUt5WlMtTVl1OEZyaW1CTkdQTjVRNWJLS2p6YjZUdTRPcVJnRkdIbWZLdV9wd3ZFajA0YnpXNk9fNEtUbGh5LTNfYktOckNGblVRNUhTLUc1WFRSa19Jc2xzdXJpMnpDdUFuUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → original (approved) indication</span>
+
+Source: [The Napa Valley Register](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRW40LUdYbXFSZXk4M0U4d0ZpdXNpVmtRV09BTnpPUjFVWkVxRU52VzhiQ196ZkRvOWdTQ3ZUc25kVXNBVGt6b29UNjFSNnVNUE5jbTdUdWRFMmVMRUlLckFtVjF3Vm0tWmkxRUVDTWlmaEdtQnd4WUJvV1pVWHp1RVBzTmxka1k5ZUluYncxb1R6S1lSaURWU04zSVdtNFBCRm81SzZRanpqd25hSTdHMEJqS0dQOWFBSWNXYk9LMFZvemtRU1NrdUt5WlMtTVl1OEZyaW1CTkdQTjVRNWJLS2p6YjZUdTRPcVJnRkdIbWZLdV9wd3ZFajA0YnpXNk9fNEtUbGh5LTNfYktOckNGblVRNUhTLUc1WFRSa19Jc2xzdXJpMnpDdUFuUQ?oc=5) · [The Missoulian](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3h2TUY0Q0NrUFhycVhLdV9POThTNmJsVHNGam81S2VNVE81ZnU2SnFYSnhqWF84RjRLMjZzaXFUdWg2VWN3Vm5sbTYzbnhQSmZERjgtM3cxVUFobURjTFhvaV94eFowaHNSTDdoWC13TkdTVS1SOFhOc3k2RFozMFVidEdIQnRPR21kV1dNUUJaRWV4SUNOMFRBWnlpYldWT29UOHR3?oc=5) · [PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTdPSkZDaTF6eTVZazkyQjAzUzVycktJTHdoUV9VNXhJbUxsekM0QTVrdlAxUGNPeWp4QkRWYzFydEV0VHczNDlDYzdlVjVrczV2QTFrMUdmN290R1JnNG5La3NHY1BlWkF6eDNQQkNCelUzQzVvaVM2NmdHZVQyOGtBN1NEOXdJeXpTcmpCYUx5WUhpX0pjTFBmMS10RVdDYlBYeG1wV3daSDdTUHlnZHFSMy13RDRVcmh1U0pHaE1VMW9udzkwRzhkREZ1OVhZZE5OSmwwdnlPQVBhQzJsNg?oc=5)
+
+---
+
+### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3); “restless legs” → original (approved) indication</span>
+
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+---
+
+### [Study Finds More Negative Gray Matter Deviations in Schizophrenia Spectrum Disorders](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+---
+
+### [Gambling Disorder in Patients Receiving Dopamine Agonists - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMigwFBVV95cUxORkVwMkk1a1hwY3hNNnpDZ3RqRjZOVUdnV1ZhRXNVSFI4Um9YNUlYVTBaZVJzV3YtVzU0dUJ4TmZ4R2ZpXzdrRUJ0VnliSGFORHBqTGlUX0JzdExMWW5hMnE4cmd3OFNqT194TDl6d1RxcGtlalJmMElJY291NUYtRjBXOA?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Dopamine</span> <span class="news-indication-tag">dopamine</span>
+
+<span class="news-basis">Link: “dopamine” → original (approved) indication</span>
+
+Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMigwFBVV95cUxORkVwMkk1a1hwY3hNNnpDZ3RqRjZOVUdnV1ZhRXNVSFI4Um9YNUlYVTBaZVJzV3YtVzU0dUJ4TmZ4R2ZpXzdrRUJ0VnliSGFORHBqTGlUX0JzdExMWW5hMnE4cmd3OFNqT194TDl6d1RxcGtlalJmMElJY291NUYtRjBXOA?oc=5)
+
+---
+
+### [ADHD Linked to Higher Odds of Past Suicide Attempts in Bipolar Inpatients](https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1JRS1BNTnZZQkFzal9ZZ3VSMFZ0YVNrR1JYbEd2alh4Q3B0RmpHbXA1VE9Ebk0tOHdqN3VpeHl3Y0FxeVVpS1RlLUotU3ZDQzZ4OVlpbUppYnBpZmJ3YWJkdUdQaWIwNVVITlNmRThaYlpaR2NMYmFVZUU3TmRIS2ZCNnJINmZPR21lN3hVUDRVZDVXVTJRc2VWb1ZZQW8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1JRS1BNTnZZQkFzal9ZZ3VSMFZ0YVNrR1JYbEd2alh4Q3B0RmpHbXA1VE9Ebk0tOHdqN3VpeHl3Y0FxeVVpS1RlLUotU3ZDQzZ4OVlpbUppYnBpZmJ3YWJkdUdQaWIwNVVITlNmRThaYlpaR2NMYmFVZUU3TmRIS2ZCNnJINmZPR21lN3hVUDRVZDVXVTJRc2VWb1ZZQW8?oc=5)
+
+---
+
 ### [Woman with schizophrenia threatens self-harm in Acton, Acton CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQU0ydFJyTW5TUjlaRmdtTlVDOFFQTmJRdVEwcHVza3hoN0NjaUhsUlJVR3lnanlGdmRXQkgzRFFncTVrejVEQlZENVc1ZHBXRTVzdTFtZXluZ1pjdFBxc1hlLWctX2FFQjJ2QjBsczBkYU9mSTVhV25jaWZhNXZ6SXEwYTcyZ0lfckRCODlFdDIwMGdLSXJ5TGRaYkh5VGM5QWk0UUR3cWtnSDV1N2hOOVRYSWlKVllNR0hJMw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">schizophrenia</span>
@@ -81,6 +141,16 @@ Source: [Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQU0ydFJyTW5TUjlaRmdtTlVDOFFQTmJRdVEwcHVza3hoN0NjaUhsUlJVR3lnanlGdmRXQkgzRFFncTVrejVEQlZENVc1ZHBXRTVzdTFtZXluZ1pjdFBxc1hlLWctX2FFQjJ2QjBsczBkYU9mSTVhV25jaWZhNXZ6SXEwYTcyZ0lfckRCODlFdDIwMGdLSXJ5TGRaYkh5VGM5QWk0UUR3cWtnSDV1N2hOOVRYSWlKVllNR0hJMw?oc=5)
+
+---
+
+### [Restless Legs Syndrome Treatment: 5 Things Neurologists Should Know](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
+
+2026-12-14 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → original (approved) indication</span>
+
+Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
 
 ---
 
@@ -261,6 +331,16 @@ Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUlBUTliY0VGenZRZkZOVno4ZVRfelpVb1ZJbXZ1NXB5dWw3X1k2c0gxU09iUm9vLWd2XzNCcmFiUzhWZ2ktbm02bEpPem5rMC1BT1Y2aE1RbVNWeTZVMzhfdVRzVVRSSEZTcEU5cTZjakRLTEI3RnZDWE5MeHphZnNVM0hQZGFRemZZ?oc=5)
+
+---
+
+### [Man with schizophrenia took a loan of 4700 UAH and did not repay – creditors demanded 26 thousand hryvnias, and the court declared the contract invalid - Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxQMkhFMUpxeDNZUjlNazlnTm1RQ2FNTkhJNXNtQkhEYi1mNEFDTC1kS1VQa3hwdGpvdElJVlltYWxuSEJNS2ZfWnpOV1dXTlhFNGx2T3ZpZkNvWDB0RTMxNFh6aFQ3VEhrSTN2WmZ3MWxsZjVZNW82UG56OUxVcmZUM0JGdnB6MlNCWXBCNGdmSWNBTEJiMkhScGZ5UFZYSFRnWGFaa1d3QkNtRkNKNS04R2M1ZVVxNWphX3BvTDhod3hrRkNRWDZhVEpidzFqMkJ0WUtpNkNsVWtmalZUbzExMkxLekQ0ZHpwa0M2SEY4WUVGV29FMlJfc1g2SDBNRjI4elJLdFE5c0w0N0tMZmNQaXJDWU9ON0lJ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxQMkhFMUpxeDNZUjlNazlnTm1RQ2FNTkhJNXNtQkhEYi1mNEFDTC1kS1VQa3hwdGpvdElJVlltYWxuSEJNS2ZfWnpOV1dXTlhFNGx2T3ZpZkNvWDB0RTMxNFh6aFQ3VEhrSTN2WmZ3MWxsZjVZNW82UG56OUxVcmZUM0JGdnB6MlNCWXBCNGdmSWNBTEJiMkhScGZ5UFZYSFRnWGFaa1d3QkNtRkNKNS04R2M1ZVVxNWphX3BvTDhod3hrRkNRWDZhVEpidzFqMkJ0WUtpNkNsVWtmalZUbzExMkxLekQ0ZHpwa0M2SEY4WUVGV29FMlJfc1g2SDBNRjI4elJLdFE5c0w0N0tMZmNQaXJDWU9ON0lJ?oc=5)
 
 ---
 

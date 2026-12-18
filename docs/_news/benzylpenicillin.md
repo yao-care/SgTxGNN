@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benzylpenicillin. 7 predicted indications."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # Benzylpenicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Benzylpenicillin</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>pericoronitis</li>
-<li>gingival recession</li>
+<li class="indication-matched">gingival recession<span class="indication-tag">📰 receding gums</span></li>
 <li class="indication-matched">canker sore<span class="indication-tag">📰 mouth ulcer</span></li>
 <li>ulcerative stomatitis</li>
 <li>denture stomatitis</li>
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Severe Oral Mucositis Linked to Worse Quality of Life in Brazilian Study](https://news.google.com/rss/articles/CBMingFBVV95cUxPWVdxa2phV3ZYZDZCdWU1UUtPZWUxYTQyOWMtTlBoY2RuMk9lSmNKU0ZwX2dCSWp1VGpwQXoycHR2ZmdQaTdNWE81dFRpakhIQlZ1TnkxV1ZKUVpBamtIY0NtcGRpNjNtTXI4YzVHQllmcGRlVTVrVFBHRTBjMGhxY0VkQkNoeWJSam4xM1BhTHdJZ1ZReEhTaGRyeGRGdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">oral mucositis</span>
+
+<span class="news-basis">Link: “oral mucositis” → predicted indication “chemotherapy-induced oral mucositis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPWVdxa2phV3ZYZDZCdWU1UUtPZWUxYTQyOWMtTlBoY2RuMk9lSmNKU0ZwX2dCSWp1VGpwQXoycHR2ZmdQaTdNWE81dFRpakhIQlZ1TnkxV1ZKUVpBamtIY0NtcGRpNjNtTXI4YzVHQllmcGRlVTVrVFBHRTBjMGhxY0VkQkNoeWJSam4xM1BhTHdJZ1ZReEhTaGRyeGRGdw?oc=5)
+
+---
+
+### [People Who 'Tried EVERYTHING’ For Receding Gums Say This Toothpaste Showed ‘Amazing Results’ In 4 Days](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeElnQmFNMzZiWW82MmY1Z2NDVWJlWUVlS3hWd1ZYb3c3bWRva2pCMUUtM3dicjl0RDc1SjdtX2JMSzhBYWk5eXZiN0JmX0VXWDA0NmZxNDVrazVUOUdGSFdMZ3Z5M3RIRlc4SGs4S1lkNDdzWE9GcVdLc0p4MWFkSTdBM0MwcGFlaDdnVWVqRjNBTTDSAZgBQVVfeXFMTW44WkliQ1dDQXVMZXNlNVBkRUxaaXpYRHVZVFFxZ1lzd3lBQVpGZXNxRmNNakNRTnRpTUtKZ21WRG5fN19pck16cERTRUItaDI3ZjN4d05nNzJsTG1hRVI5cXJ1VUxXTU1yblEwaG55cE8tcnpIcWtqQTlRVmhBdGJJWHJPYWVyZkdYMXQtdEdnaTdabGUtdlM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">receding gums</span>
+
+<span class="news-basis">Link: “receding gums” → predicted indication “gingival recession” (L5)</span>
+
+Source: [HuffPost](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeElnQmFNMzZiWW82MmY1Z2NDVWJlWUVlS3hWd1ZYb3c3bWRva2pCMUUtM3dicjl0RDc1SjdtX2JMSzhBYWk5eXZiN0JmX0VXWDA0NmZxNDVrazVUOUdGSFdMZ3Z5M3RIRlc4SGs4S1lkNDdzWE9GcVdLc0p4MWFkSTdBM0MwcGFlaDdnVWVqRjNBTTDSAZgBQVVfeXFMTW44WkliQ1dDQXVMZXNlNVBkRUxaaXpYRHVZVFFxZ1lzd3lBQVpGZXNxRmNNakNRTnRpTUtKZ21WRG5fN19pck16cERTRUItaDI3ZjN4d05nNzJsTG1hRVI5cXJ1VUxXTU1yblEwaG55cE8tcnpIcWtqQTlRVmhBdGJJWHJPYWVyZkdYMXQtdEdnaTdabGUtdlM?oc=5)
+
+---
 
 ### [Growth Projections and Industry Outlook for the Radiotherapy Induced Oral Mucositis Treatment Market Through 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxOajMwUU9rLUVFYUpIamVlbnhJeG5wUjVuUmdVM2RLUzlhQXAxaEpudWZsaXR6T01UYmtlXzVWQzRPMTRKQ0xnRTg2M2ozcEpjdFY2emRBd3BKeHd5ZkhEMHMxaGlmenpRTWxmSFRpdDdsMmt4VW1rQ3F2SlVrRVp4c0MwdXFjRV83cURBR1F5ek1IQWhkVG5oM3dFbkE?oc=5)
 

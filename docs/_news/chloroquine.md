@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chloroquine. 4 predicted indications."
 permalink: /news/chloroquine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Chloroquine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Chloroquine?">
-<strong>Chloroquine</strong> currently has <strong>39 news articles</strong>, with 4 predicted indications.
+<strong>Chloroquine</strong> currently has <strong>40 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Chloroquine with the latest 
 <p><a href="{{ '/drugs/chloroquine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
 
 ### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
 
@@ -135,6 +135,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEx2dk
 <span class="news-basis">Link: “joint pain” → original (approved) indication</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLVNqSHU2T2ZoNGFIdlktOGc4bHppdi1pazZhNlpwODBMRVV6c2N3VUktU0NSRng4WGJRYlZzbjZoUEVPSWM0ZUFjY18zbVc1SnhfZFl0TXhzNkxWTS11eEwxSmo0QXFTR203eXpub2tRU0dPbmtoT08wa05PdzlZeU1yaW95M05NOFZudW00Rm9xc2tRalNuRUFseWhLX2RGUDBSTWRRNUVpWGxlaWpIZjBCaHJrY0dSYWh4NEI2VG44dm51cXNHTDJibmtwbTBDSDNOZ9IB2wFBVV95cUxQWjNUSi1sUVJycDNEMnFyMHpPTG1Wb25NVktkSWc1MHZBeFV6Tk5OV3IxUnNlNi1DUVBnS2VvUHd2cWJGRFdhTmowRldWeFZ1eGQ3MUhpNkJVNlZ1dzNBSnd5Q2tIR2ZEbmh2NUM0c1F4cDV5b1RBYnd5Z2ducWNSY1VfUU56OTNYcnpMcjhEdjNiMHJSbWhoOVRZM0pxR2c1dC1UMUtMVV9wSExQNERtWldVMjdUblc0aXFuZkN0S0NtdmYxbkFnd3J6OVllRnlET01FazRXNmpGbFE?oc=5)
+
+---
+
+### [Few patients with psoriatic arthritis achieve minimal, very low disease activity despite targeted treatment - Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxQb0NCUUdFcm1yaVB2QnlqbTZKRXdpaTJIT3NKWWtMZUJydGVoanNYV3VIMEw1dXoybjU1THp6MU8zQWx5bWhqUWJVOXhyNkNKd2Zka3pRVTdId09BemQ4VVB6cl9vcm00SVRGbzI3UDdqeWg5a0YzcEJTcTItanpsQ1lLa1pFRlV4TkcxUGhhVWJ6QQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriatic</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxQb0NCUUdFcm1yaVB2QnlqbTZKRXdpaTJIT3NKWWtMZUJydGVoanNYV3VIMEw1dXoybjU1THp6MU8zQWx5bWhqUWJVOXhyNkNKd2Zka3pRVTdId09BemQ4VVB6cl9vcm00SVRGbzI3UDdqeWg5a0YzcEJTcTItanpsQ1lLa1pFRlV4TkcxUGhhVWJ6QQ?oc=5)
 
 ---
 

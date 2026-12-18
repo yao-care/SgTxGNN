@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbocisteine. 1 predicted indications."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Carbocisteine News
@@ -27,13 +27,63 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (1)</strong>:<ul>
-<li class="indication-matched">gout<span class="indication-tag">📰 uric acid</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [GSK to acquire Clement, developer of respiratory antibody, for up to $1.4 billion](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUc4SXc1S3ROcUtYc3hJS0EzbjUtLVBQTGFFblRHOGI2QlI1MmI5YlN5TjF4LTlkVVNiTXF6aXplV2pBMjFfZFhjZXBHTGp1c0FKejNYbE1LZ0wyZmRYOGs5ODl1TTZJNUo0VWF1MmRDQ3B1X2x3NzdrRjhSNnBGSWxvZkhGRXJKZ2RJb3dIV3dJVC15LUN2V3czdjZQRjhBRWdPektHc1Q?oc=5)
+
+2026-12-17 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUc4SXc1S3ROcUtYc3hJS0EzbjUtLVBQTGFFblRHOGI2QlI1MmI5YlN5TjF4LTlkVVNiTXF6aXplV2pBMjFfZFhjZXBHTGp1c0FKejNYbE1LZ0wyZmRYOGs5ODl1TTZJNUo0VWF1MmRDQ3B1X2x3NzdrRjhSNnBGSWxvZkhGRXJKZ2RJb3dIV3dJVC15LUN2V3czdjZQRjhBRWdPektHc1Q?oc=5)
+
+---
+
+### [Pediatric Respiratory Syncytial Virus Infection: 5 Things to Know](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUhyYlNYZjVLcDZXWGdsNGVxOG1JeWREX1BXLUZDSW9PZkJ4bkNiNUtkOGxwZXp6RkE1ampVcGZtM2loSkU4Z2ZrS0xBVjA3UE5sbElJQWdZcWlYWUxaZnFqUENDaENRNE1Fei1ndzFOYWFzSlpSMjZtQkZTX1dVc002NVpCUTc4VG9jMmFab2d0WXNaVjNlaGVxeE1jMHpGenJJWGw3bUt3dw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUhyYlNYZjVLcDZXWGdsNGVxOG1JeWREX1BXLUZDSW9PZkJ4bkNiNUtkOGxwZXp6RkE1ampVcGZtM2loSkU4Z2ZrS0xBVjA3UE5sbElJQWdZcWlYWUxaZnFqUENDaENRNE1Fei1ndzFOYWFzSlpSMjZtQkZTX1dVc002NVpCUTc4VG9jMmFab2d0WXNaVjNlaGVxeE1jMHpGenJJWGw3bUt3dw?oc=5)
+
+---
+
+### [Among U.S. Adults 35+, COPD–VTE Co-Recorded Death Rates Rose Overall, 1999–2024](https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlMySGs2OHZaeUhKUTh0MXV1R09aM0JvbDQ1YzBReEtfR1RUSzRyM09WLUJzZTN3NGE4RG8yNHhiVlkzT19VaWpaNW94VGEtTTdaNU9uREdWOXJKU3BURDQ3OERGa1Y0OXdCNVlqREdSYnJXM29WUDBZUkVOQ2E5QThRa2Z5bjVtTV91MURSaWx1MlYtUHM5a050T1pzZ1ZUdVE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlMySGs2OHZaeUhKUTh0MXV1R09aM0JvbDQ1YzBReEtfR1RUSzRyM09WLUJzZTN3NGE4RG8yNHhiVlkzT19VaWpaNW94VGEtTTdaNU9uREdWOXJKU3BURDQ3OERGa1Y0OXdCNVlqREdSYnJXM29WUDBZUkVOQ2E5QThRa2Z5bjVtTV91MURSaWx1MlYtUHM5a050T1pzZ1ZUdVE?oc=5)
+
+---
+
+### [Respiratory Syncytial Virus (RSV) - Medical Park](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT2p1MHpvSnk3Z1lDczZENEY1UVM1WC1rb0J1SXZiSDBFQXZGNEdha0ZZUEkxbGdqMUNxTlRwNTctbGxJamxUTDlodlBmaXFpc3IzbHoxbG1aYWNIYjVtbTZKWW5wRG1uYkVpMGlQcUN1U1d1R2hJbEZQWWp2ejJROXhySTM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Medical Park](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT2p1MHpvSnk3Z1lDczZENEY1UVM1WC1rb0J1SXZiSDBFQXZGNEdha0ZZUEkxbGdqMUNxTlRwNTctbGxJamxUTDlodlBmaXFpc3IzbHoxbG1aYWNIYjVtbTZKWW5wRG1uYkVpMGlQcUN1U1d1R2hJbEZQWWp2ejJROXhySTM?oc=5)
+
+---
+
+### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lung disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “lung disease” → original (approved) indication</span>
+
+Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+---
 
 ### [Review Examines Uric Acid, Inflammation and Calcification in CKD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2hqOUJGUTFOUnZKMnJELXBsdzBxRzhmNnloLUtEYXdGdFlUVFR5M1Jvc0FfX3V5NGdqTkU3V1VLWUJJQXpxWUZKQjhUSmFmNXVZQ3dCMkdlcDd0UVZrSDVLcldYbk5EVGJ4WkxiMGJzV0pxVkFOZGJCbUszNjd4NU0tT2F1dS1SaVJWQVZrdklSUQ?oc=5)
 
@@ -42,6 +92,16 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2hqOUJGUTFOUnZKMnJELXBsdzBxRzhmNnloLUtEYXdGdFlUVFR5M1Jvc0FfX3V5NGdqTkU3V1VLWUJJQXpxWUZKQjhUSmFmNXVZQ3dCMkdlcDd0UVZrSDVLcldYbk5EVGJ4WkxiMGJzV0pxVkFOZGJCbUszNjd4NU0tT2F1dS1SaVJWQVZrdklSUQ?oc=5)
+
+---
+
+### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lung disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “lung disease” → original (approved) indication</span>
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
 
 ---
 
@@ -472,66 +532,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2t4R2
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRXJkc3hoaXRkaWthTnB3amhTVmFsYndIeFJNTlhtQVlZWERQVEJNTHBfUkN4b0pnLVJUc0VRSHUwdzJiN3ZLbG00TUl1bnpFcThpU29SSGZQUzRFMDl3dUdnM2xQbkE1bnFaZ0FfaUdMVlBMNUhDQnhBbTg2M3FSWVZiWjFFOG4yNzltU0tPNEU4czE5SzFXREVIcEhUR01zRUh6dXRwRzRtUGdvSDJ0czE4cWYwZmhtaDBfUmVHYVdnZGFTaVhaLdIByAFBVV95cUxQRXJkc3hoaXRkaWthTnB3amhTVmFsYndIeFJNTlhtQVlZWERQVEJNTHBfUkN4b0pnLVJUc0VRSHUwdzJiN3ZLbG00TUl1bnpFcThpU29SSGZQUzRFMDl3dUdnM2xQbkE1bnFaZ0FfaUdMVlBMNUhDQnhBbTg2M3FSWVZiWjFFOG4yNzltU0tPNEU4czE5SzFXREVIcEhUR01zRUh6dXRwRzRtUGdvSDJ0czE4cWYwZmhtaDBfUmVHYVdnZGFTaVhaLQ?oc=5)
-
----
-
-### [JD Sports takes Mary Fowler, Gout Gout and a trans-Tasman all-star cast off duty in new Christmas campaign via Andpeople - Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
-
----
-
-### [Darbinurad-Allopurinol Shows Promise for Gout in Mid-Stage Study - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTFBrLTgyMHFzc0s5MGx0aE5NamZKaE5NSVlXNktwejJUY2JCdmFDbFR4bEl0ZElCc3c5QU5BVHB6RXkzMTVER1hWZ0hFWXlwZWxUek5qb2hKbXJqS0s3NjBGRDl4UVplN2xCbGxTOTZFbUNEVnQ1?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTFBrLTgyMHFzc0s5MGx0aE5NamZKaE5NSVlXNktwejJUY2JCdmFDbFR4bEl0ZElCc3c5QU5BVHB6RXkzMTVER1hWZ0hFWXlwZWxUek5qb2hKbXJqS0s3NjBGRDl4UVplN2xCbGxTOTZFbUNEVnQ1?oc=5)
-
----
-
-### [Eating only vegetables and broth from hot pot can still trigger an acute gout attack: Why?](https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3B0cldvZmJXN3NNNngzSTRBRHAydW02bllFQ2s1N2gtRUNyNmc3cTE3RF93Zl9laUtSdUdjaUg3N0RfSlpBaVVYN2E5cWtpTFdTZmxVQm0yaC1FNzhENHhXQ0RybHhlSEdTalpwcnkwMmZEVUYwQUtxcDBnRUg5Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3B0cldvZmJXN3NNNngzSTRBRHAydW02bllFQ2s1N2gtRUNyNmc3cTE3RF93Zl9laUtSdUdjaUg3N0RfSlpBaVVYN2E5cWtpTFdTZmxVQm0yaC1FNzhENHhXQ0RybHhlSEdTalpwcnkwMmZEVUYwQUtxcDBnRUg5Yw?oc=5)
-
----
-
-### [The dal dilemma for high uric acid, explained - The New Indian Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3NsWXNKaVdxVHF3SmViVXZ1a1JmWlVhRVNqT3BoNzVoQ281VFhlR0Q0VkRyT0gyczZIS0RXbVZtcWRDQ1dCNzhJVkxFQm50UTdFcXdDV1NyQTV1c01NUTJzamVHWXBMbUVVTC1KN2RWaDZ4eThidzVuTU1KTGE1cXMtUWFyWXNmajAzM0JqYUNtemszVnpBeWM4SXplMWFxTUdpOXdfRdIBtAFBVV95cUxQeFp5SmNZbVdCR1BtaW5kOF90YkxqUnR6bnFJVGp1RVZYTWhBN0lTeXhlT0ZNWDY3QnBEdWFDRS01VVZSQ2NCWnIzdGlteEYxSDlLbGxjVjVoaEpvRzVYczhqOVBiN2tjdjJNYnNfbmZXVi0zb19GZE0yZ1hXbTlWdTFVZHU0N2RlS3BhNm5MU1Rtb2gxVGhKQm0yRnhudXRqNV9hZ21HSEl1aGVfN2JQaHk4SzA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
-
-Source: [The New Indian Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3NsWXNKaVdxVHF3SmViVXZ1a1JmWlVhRVNqT3BoNzVoQ281VFhlR0Q0VkRyT0gyczZIS0RXbVZtcWRDQ1dCNzhJVkxFQm50UTdFcXdDV1NyQTV1c01NUTJzamVHWXBMbUVVTC1KN2RWaDZ4eThidzVuTU1KTGE1cXMtUWFyWXNmajAzM0JqYUNtemszVnpBeWM4SXplMWFxTUdpOXdfRdIBtAFBVV95cUxQeFp5SmNZbVdCR1BtaW5kOF90YkxqUnR6bnFJVGp1RVZYTWhBN0lTeXhlT0ZNWDY3QnBEdWFDRS01VVZSQ2NCWnIzdGlteEYxSDlLbGxjVjVoaEpvRzVYczhqOVBiN2tjdjJNYnNfbmZXVi0zb19GZE0yZ1hXbTlWdTFVZHU0N2RlS3BhNm5MU1Rtb2gxVGhKQm0yRnhudXRqNV9hZ21HSEl1aGVfN2JQaHk4SzA?oc=5)
-
----
-
-### [Atom Therapeutics Receives FDA Fast Track Designation to Advance Late-Stage Clinical Development of Lingdolinurad for Gout and Hyperuricemia - Business Wire](https://news.google.com/rss/articles/CBMiowJBVV95cUxPN0xBNFp6TXNBVDFtYk1HRWh1dVVVRkFJYVlCZHpPbnhpYlRnQ2tBazRZMGYxWEw4SDlURGNIS0p2SUZScXBQVGd6Z0RFYUc4TFhWRXlZSktNeTVJbHRiREhCRHozODJ4T2kwcnR3QzFBTGItR1hYdm10MFhBQjcxWGdnc3BPZGpoRVY1SE92Q3c1a1VSZzI3ZFY5RWJxQWVrQ2F4TTFhR2loV0NyQXRINDlEeTNqMlNZSnFJUlh4bmFpOTRiZDJMNHN5bVVrNThRZkJOb0hlbFB0ZExNRmp5aEVXSU9VUnhMdGNDanI2TWxpSHhxcTZKSU5RZWthOGRyVjF2NnllWUduSFBMWW4zVkFsVXZnaTRsZm5LOG9ObTl5SFk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMiowJBVV95cUxPN0xBNFp6TXNBVDFtYk1HRWh1dVVVRkFJYVlCZHpPbnhpYlRnQ2tBazRZMGYxWEw4SDlURGNIS0p2SUZScXBQVGd6Z0RFYUc4TFhWRXlZSktNeTVJbHRiREhCRHozODJ4T2kwcnR3QzFBTGItR1hYdm10MFhBQjcxWGdnc3BPZGpoRVY1SE92Q3c1a1VSZzI3ZFY5RWJxQWVrQ2F4TTFhR2loV0NyQXRINDlEeTNqMlNZSnFJUlh4bmFpOTRiZDJMNHN5bVVrNThRZkJOb0hlbFB0ZExNRmp5aEVXSU9VUnhMdGNDanI2TWxpSHhxcTZKSU5RZWthOGRyVjF2NnllWUduSFBMWW4zVkFsVXZnaTRsZm5LOG9ObTl5SFk?oc=5)
-
----
-
-### [Low-purine fish, suitable for people with high uric acid and good for bones and joints](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWJtY0ZIZ21CWk5ieHNva3NSRFV3NFB4aUxZUEJoZjRKcEllRFduWnM5QnRxTUFqTmhQcU5mQmpxQjluM2x3VzRVR2NwODhxTUYyV2dCS1djYm5mYVNLN0pGckkwQ2E5cmdZXzNJX2RKcmZkU3M3dHFWaEtwQm14UGhNWU1WWVREXzlueWFUcmlDRWhRMHhpb1FYVDB1dVEtNERxNGpRUUlYQWo2TW5lRGJXSVdGTXNrOTRHclIxSUJWMFlHbllv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWJtY0ZIZ21CWk5ieHNva3NSRFV3NFB4aUxZUEJoZjRKcEllRFduWnM5QnRxTUFqTmhQcU5mQmpxQjluM2x3VzRVR2NwODhxTUYyV2dCS1djYm5mYVNLN0pGckkwQ2E5cmdZXzNJX2RKcmZkU3M3dHFWaEtwQm14UGhNWU1WWVREXzlueWFUcmlDRWhRMHhpb1FYVDB1dVEtNERxNGpRUUlYQWo2TW5lRGJXSVdGTXNrOTRHclIxSUJWMFlHbllv?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "small cell lung cancer (small cell lung carcinoma) News"
+title: "SCLC (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about small cell lung cancer (small cell lung carcinoma). 24 articles, 8 related drugs."
+description: "Health news about SCLC (small cell lung carcinoma). 25 articles, 8 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# small cell lung cancer (small cell lung carcinoma) News
+# SCLC (small cell lung carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
-<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>24 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about SCLC (small cell lung carcinoma)?">
+<strong>SCLC (small cell lung carcinoma)</strong> currently has <strong>25 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “small cell lung cancer” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “SCLC” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “small cell lung cancer
 </ul>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [New dyspnea before ES-SCLC maintenance. Could it be checkpoint pneumonitis?](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDZhcmVnclZmbEVqUXRwRzBmdjBhRFUzbXotNmRsZy1BWDdLdXgyeXRaWFlLcVNFblBCZXY1QVE3SkJGS3UwajdxaFhFSlA0OEp0UmdDbDhWWmZBV1AwVmV3Z1c5TmYxMVFuT1dOR2FhZEQ4U20zM2F0OTItdER6Wm14bVBXWTlIM3JXY0pocEM2UkR5WGV4LU92NzBQMllXZVJjeWdoQ29uOW40TzQxcjVVRjVzcktTQlhnNmRXQnI5LW8wU3c?oc=5)
+
+2026-12-18
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDZhcmVnclZmbEVqUXRwRzBmdjBhRFUzbXotNmRsZy1BWDdLdXgyeXRaWFlLcVNFblBCZXY1QVE3SkJGS3UwajdxaFhFSlA0OEp0UmdDbDhWWmZBV1AwVmV3Z1c5TmYxMVFuT1dOR2FhZEQ4U20zM2F0OTItdER6Wm14bVBXWTlIM3JXY0pocEM2UkR5WGV4LU92NzBQMllXZVJjeWdoQ29uOW40TzQxcjVVRjVzcktTQlhnNmRXQnI5LW8wU3c?oc=5)
+
+---
 
 ### [Caris Life Sciences Receives FDA Approval for RNA-based ALK Fusion Companion Diagnostic Indication in Non-Small Cell Lung Cancer - PR Newswire](https://news.google.com/rss/articles/CBMikgJBVV95cUxNWUVET2tWZERvaWIxSDNSTWh3emNibHBYTVJaTjlLSzJvV0NuQWkzcnpCVkpRZ0RJaVdaU3ZWVGdCOUx2V1hJWGpHSVpERmZxaTBZZ2JSV0VRSGtUcDhPdXhvMDJjWDNuSU5lSWdWUHh1MGVkTml0NFYwSkstSU5sY29HMi1mNkZLYi1xVjhmWjlJWlJjTmRLSS16LTZzQk4ya1BTcTg1Y3ZTU3Nac1g2b1g3Z3dhU0tjeUpzX2lDckxpY3FoRlk2NllTU2pQT1FBbHowdWpEUHA4V0JSREV6WkkyN3ZLREg1a282clRVTjktLXpBdXJPLWZiekVzaFRkaC1BdkQyOXhLR2llMFlQMnNn?oc=5)
 

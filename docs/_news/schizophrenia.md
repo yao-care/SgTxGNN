@@ -3,9 +3,9 @@ layout: default
 title: "schizophrenia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenia. 8 articles, 8 related drugs."
+description: "Health news about schizophrenia. 10 articles, 8 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # schizophrenia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about schizophrenia?">
-<strong>schizophrenia</strong> currently has <strong>8 news articles</strong> and 8 related drugs.
+<strong>schizophrenia</strong> currently has <strong>10 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “schizophrenia” and l
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Study Finds More Negative Gray Matter Deviations in Schizophrenia Spectrum Disorders](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+---
 
 ### [Woman with schizophrenia threatens self-harm in Acton, Acton CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQU0ydFJyTW5TUjlaRmdtTlVDOFFQTmJRdVEwcHVza3hoN0NjaUhsUlJVR3lnanlGdmRXQkgzRFFncTVrejVEQlZENVc1ZHBXRTVzdTFtZXluZ1pjdFBxc1hlLWctX2FFQjJ2QjBsczBkYU9mSTVhV25jaWZhNXZ6SXEwYTcyZ0lfckRCODlFdDIwMGdLSXJ5TGRaYkh5VGM5QWk0UUR3cWtnSDV1N2hOOVRYSWlKVllNR0hJMw?oc=5)
 
@@ -91,6 +99,14 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMitAFBVV95cUx
 2026-12-14
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQktSUS0yVzJVQ2haR3hfc0pTV1AzU0FubnF5WTZ2cm8yeVRwY0pzQ3BXWjFXNUl6bFp6NGh6amtiWm5OUVp3YnpYLUM1TWRHS1dNelBMamdJTzhYU0FxcUgxMWFROW1GbnRkcFRaRDJlRlVpRVhqRzlYd2c1a2xDaGhhX2xTLUU5RDRrNnVZVU13X244U1l3NERicUdTNi1RREY0aUhiZ25sYlFLb0E?oc=5)
+
+---
+
+### [Man with schizophrenia took a loan of 4700 UAH and did not repay – creditors demanded 26 thousand hryvnias, and the court declared the contract invalid - Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxQMkhFMUpxeDNZUjlNazlnTm1RQ2FNTkhJNXNtQkhEYi1mNEFDTC1kS1VQa3hwdGpvdElJVlltYWxuSEJNS2ZfWnpOV1dXTlhFNGx2T3ZpZkNvWDB0RTMxNFh6aFQ3VEhrSTN2WmZ3MWxsZjVZNW82UG56OUxVcmZUM0JGdnB6MlNCWXBCNGdmSWNBTEJiMkhScGZ5UFZYSFRnWGFaa1d3QkNtRkNKNS04R2M1ZVVxNWphX3BvTDhod3hrRkNRWDZhVEpidzFqMkJ0WUtpNkNsVWtmalZUbzExMkxLekQ0ZHpwa0M2SEY4WUVGV29FMlJfc1g2SDBNRjI4elJLdFE5c0w0N0tMZmNQaXJDWU9ON0lJ?oc=5)
+
+2026-12-11
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxQMkhFMUpxeDNZUjlNazlnTm1RQ2FNTkhJNXNtQkhEYi1mNEFDTC1kS1VQa3hwdGpvdElJVlltYWxuSEJNS2ZfWnpOV1dXTlhFNGx2T3ZpZkNvWDB0RTMxNFh6aFQ3VEhrSTN2WmZ3MWxsZjVZNW82UG56OUxVcmZUM0JGdnB6MlNCWXBCNGdmSWNBTEJiMkhScGZ5UFZYSFRnWGFaa1d3QkNtRkNKNS04R2M1ZVVxNWphX3BvTDhod3hrRkNRWDZhVEpidzFqMkJ0WUtpNkNsVWtmalZUbzExMkxLekQ0ZHpwa0M2SEY4WUVGV29FMlJfc1g2SDBNRjI4elJLdFE5c0w0N0tMZmNQaXJDWU9ON0lJ?oc=5)
 
 ---
 

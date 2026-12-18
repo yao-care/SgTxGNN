@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>39 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>40 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
 
 ### [Kevin’s Christmas traps leave the Wet Bandits with a headache - Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUxNNWtxSkg2U0dweUdsMGtWT0c2TUhxTXBPX0d0OENaNmUtRTNsb0FSZGJXc2RMYjZKQ0Z1TTZjZ09BMFJLTWtldkQ3TWVReTBuQXlkRDBKcV9uckhWbkN3aEEzMU1UZ3Vpc2pWVnZpWXpiTXpyRHkxUUp3QUFIekc2Q1lfRElaZDNMVFdNLTJ0NzZtTWRfV1NmQ1BkaDR3Zw?oc=5)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <span class="news-basis">Link: “headache” → original (approved) indication</span>
 
 Source: [Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUxNNWtxSkg2U0dweUdsMGtWT0c2TUhxTXBPX0d0OENaNmUtRTNsb0FSZGJXc2RMYjZKQ0Z1TTZjZ09BMFJLTWtldkQ3TWVReTBuQXlkRDBKcV9uckhWbkN3aEEzMU1UZ3Vpc2pWVnZpWXpiTXpyRHkxUUp3QUFIekc2Q1lfRElaZDNMVFdNLTJ0NzZtTWRfV1NmQ1BkaDR3Zw?oc=5)
+
+---
+
+### [Woman has chest pain and headache at kidney care center, Troy NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdDg0YVBZMXVNWHQ4SUh0RXVWRjRUTkpGR1N5Um1IRmQ3WXBkd3I4ZnhieVZDS0FWYkx1eVdtY3dldWRUeEhwN2IxNkpWSGhRUG5FVXp4LXNGc3k1MEpfVDFtTF9VQjlvd2F5dkY5Nkg1TDdTMzFkVFVrV2VKRlhMVmNXUHFWZjNYRF9PZTNzOENsZGtna3IwdE43NjdaZHBOblVDWDZjcTZ6X0lIQlhVZ0M3OGxZTUp1RXF2Y193?oc=5)
+
+2026-12-17 <span class="news-indication-tag">headache</span>
+
+<span class="news-basis">Link: “headache” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdDg0YVBZMXVNWHQ4SUh0RXVWRjRUTkpGR1N5Um1IRmQ3WXBkd3I4ZnhieVZDS0FWYkx1eVdtY3dldWRUeEhwN2IxNkpWSGhRUG5FVXp4LXNGc3k1MEpfVDFtTF9VQjlvd2F5dkY5Nkg1TDdTMzFkVFVrV2VKRlhMVmNXUHFWZjNYRF9PZTNzOENsZGtna3IwdE43NjdaZHBOblVDWDZjcTZ6X0lIQlhVZ0M3OGxZTUp1RXF2Y193?oc=5)
 
 ---
 

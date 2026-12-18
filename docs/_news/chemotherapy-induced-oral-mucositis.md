@@ -3,9 +3,9 @@ layout: default
 title: "oral mucositis (chemotherapy-induced oral mucositis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about oral mucositis (chemotherapy-induced oral mucositis). 2 articles, 1 related drugs."
+description: "Health news about oral mucositis (chemotherapy-induced oral mucositis). 3 articles, 1 related drugs."
 permalink: /news/chemotherapy-induced-oral-mucositis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # oral mucositis (chemotherapy-induced oral mucositis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about oral mucositis (chemotherapy-induced oral mucositis)?">
-<strong>oral mucositis (chemotherapy-induced oral mucositis)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>oral mucositis (chemotherapy-induced oral mucositis)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “oral mucositis” and 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Severe Oral Mucositis Linked to Worse Quality of Life in Brazilian Study](https://news.google.com/rss/articles/CBMingFBVV95cUxPWVdxa2phV3ZYZDZCdWU1UUtPZWUxYTQyOWMtTlBoY2RuMk9lSmNKU0ZwX2dCSWp1VGpwQXoycHR2ZmdQaTdNWE81dFRpakhIQlZ1TnkxV1ZKUVpBamtIY0NtcGRpNjNtTXI4YzVHQllmcGRlVTVrVFBHRTBjMGhxY0VkQkNoeWJSam4xM1BhTHdJZ1ZReEhTaGRyeGRGdw?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPWVdxa2phV3ZYZDZCdWU1UUtPZWUxYTQyOWMtTlBoY2RuMk9lSmNKU0ZwX2dCSWp1VGpwQXoycHR2ZmdQaTdNWE81dFRpakhIQlZ1TnkxV1ZKUVpBamtIY0NtcGRpNjNtTXI4YzVHQllmcGRlVTVrVFBHRTBjMGhxY0VkQkNoeWJSam4xM1BhTHdJZ1ZReEhTaGRyeGRGdw?oc=5)
+
+---
 
 ### [Growth Projections and Industry Outlook for the Radiotherapy Induced Oral Mucositis Treatment Market Through 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxOajMwUU9rLUVFYUpIamVlbnhJeG5wUjVuUmdVM2RLUzlhQXAxaEpudWZsaXR6T01UYmtlXzVWQzRPMTRKQ0xnRTg2M2ozcEpjdFY2emRBd3BKeHd5ZkhEMHMxaGlmenpRTWxmSFRpdDdsMmt4VW1rQ3F2SlVrRVp4c0MwdXFjRV83cURBR1F5ek1IQWhkVG5oM3dFbkE?oc=5)
 

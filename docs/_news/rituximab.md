@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rituximab. 0 predicted indications."
 permalink: /news/rituximab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Rituximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Rituximab?">
-<strong>Rituximab</strong> currently has <strong>6 news articles</strong>, with 0 predicted indications.
+<strong>Rituximab</strong> currently has <strong>7 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Rituximab with the latest he
 <p><a href="{{ '/drugs/rituximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Disability Worsening Persists With Rituximab in RRMS](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkRhRkp6RE5fY0VfdGZvZVpJanpMazMzYVRYRnNlS2NiXzdxWm5kMWZ3SnppSzlPSVZTTDRXVWNWZzNWdTB6SG54ZVdEN2liaVZQS013ell0ekJLTS1lVXhWLXp5UUVZV0pVNFhkYkl6Q0FhZVNjS0w1QnBHYnBtemc4MThIZUxFVm8xOUtNeDREdDRPX2hfMHhNaEMzdlRpc2wxWC0yQW9Vd2kw?oc=5)
 
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Rituximab with the latest he
 <span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkRhRkp6RE5fY0VfdGZvZVpJanpMazMzYVRYRnNlS2NiXzdxWm5kMWZ3SnppSzlPSVZTTDRXVWNWZzNWdTB6SG54ZVdEN2liaVZQS013ell0ekJLTS1lVXhWLXp5UUVZV0pVNFhkYkl6Q0FhZVNjS0w1QnBHYnBtemc4MThIZUxFVm8xOUtNeDREdDRPX2hfMHhNaEMzdlRpc2wxWC0yQW9Vd2kw?oc=5)
+
+---
+
+### [Rituximab Linked to Sustained Suppression of Relapses in Relapsing-Remitting MS - Optometry Advisor](https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2ZTODdIOFJwUGgtdVppbWsycWhETnNpcjBZNEJ5V0t1bF9wQl9fZE9vSmJuVUNlSVNodTFCRzlRamp2U214ZlVoTnoyWDFxZl9MNWRYVUFPNFpsbmlRaFpHRWRiNk1jMEZHc0tLR0lpUWFHa3AxOWJkVnpocnlfbjlWM0lQNnRwYTdXSURNbTRRR0JlYW0wSEY3anAxX1F0LXlxNy1la3phNERVSUFkdFc4aWVPUlhPVnc?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Rituximab</span>
+
+<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
+
+Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2ZTODdIOFJwUGgtdVppbWsycWhETnNpcjBZNEJ5V0t1bF9wQl9fZE9vSmJuVUNlSVNodTFCRzlRamp2U214ZlVoTnoyWDFxZl9MNWRYVUFPNFpsbmlRaFpHRWRiNk1jMEZHc0tLR0lpUWFHa3AxOWJkVnpocnlfbjlWM0lQNnRwYTdXSURNbTRRR0JlYW0wSEY3anAxX1F0LXlxNy1la3phNERVSUFkdFc4aWVPUlhPVnc?oc=5)
 
 ---
 

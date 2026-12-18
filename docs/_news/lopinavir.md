@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lopinavir. 3 predicted indications."
 permalink: /news/lopinavir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Lopinavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Lopinavir?">
-<strong>Lopinavir</strong> currently has <strong>26 news articles</strong>, with 3 predicted indications.
+<strong>Lopinavir</strong> currently has <strong>27 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Lopinavir with the latest he
 <p><a href="{{ '/drugs/lopinavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [Ten-Year Case Tracks Persistent Psychosis During HIV Suppression](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmp0ZktzVlFGeDlNb2t3QjA3ai1rbmpDcVBzeEdzUnZIcEVhM25jU1JhYXR6cG9mR2h1R1U0Y3B0OVl1a3V0UnVyWjZzejJRSHBSaXExeW5YVF9Rd2JGdFZlMzdUWHdTcjJCS2JJMnJtclBoMlJuLWYtQ2JkQ0hBVFM5WUJBTHVKV09qVGNZSHJSWW8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmp0ZktzVlFGeDlNb2t3QjA3ai1rbmpDcVBzeEdzUnZIcEVhM25jU1JhYXR6cG9mR2h1R1U0Y3B0OVl1a3V0UnVyWjZzejJRSHBSaXExeW5YVF9Rd2JGdFZlMzdUWHdTcjJCS2JJMnJtclBoMlJuLWYtQ2JkQ0hBVFM5WUJBTHVKV09qVGNZSHJSWW8?oc=5)
+
+---
 
 ### [From HIV to rabies Delhi records 17 090 deaths due to infectious and parasitic diseases in 2025 - The Week](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ3hPVkxWQ2RlRFhoWmtZYkpkbkVFWnM2cG4zNmctY212RTJ1Yks1UnV5c1VVZy1xWXJzZVlFa01vcU91bXowNURfejFaZW44dGM5bGhoLVMxS3psdTRtd0pmWTY1b2FwTmpLejFuQlExaVRrclJINmNQeUpveDk1NngtZUo2N1hQSWl2bmFGZW9ob3FPZ1N5aFpIS1pHZUtzNHE0QmlBLXNtSy1xUmc2UlJGczhtdWVtUEVzOGl1OUhSWWJEWUMtZ3BSZFpUZDg3akdSQmNYWVVIZ2F3RHpTUVE2SHlVSEFiX0pGNNIB8gFBVV95cUxPV21aQ0I1enlBU3FjQXRXZVZZME45b0EyYjE5Q1ViLXhDMjFSclZQZnRWLWtzZWJJcXBnMUZLNEJ6Nk1HNF85Uk4ydVlDQTdUd0EwemtDeU5EanlsTHZlaFAxSjg0TTktci1uVFFZVnBkZkg0Z214aDB6MUE4ZjZ0WWJTbENIX19wdzZmTUljUHZONThwVmRzdUg0YTktYUJuVzFVTGZBVWc0S3RiME1mTW5RWnNPX3FTandhekRPRW4wc1dKSF9tS01mYlp6Tl84bzdfQjNwM2lYaGhRelFXSVZrLV9rdnlrOVAyV0dOQ1JUdw?oc=5)
 

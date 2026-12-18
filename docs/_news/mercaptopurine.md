@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Mercaptopurine News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <li>pulmonary blastoma</li>
 <li>Hodgkins lymphoma</li>
 <li>primary pulmonary lymphoma</li>
-<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 small cell lung cancer</span></li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 SCLC</span></li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 </ul></li>
 </ul>
@@ -44,7 +44,7 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-17 <span class="news-indication-tag">cancer</span>
+2026-12-18 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
@@ -54,11 +54,91 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 
 ### [Adding immunotherapy to chemotherapy improves outcomes for operable gastric cancer patients](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
 
-2026-12-17 <span class="news-indication-tag">cancer</span>
+2026-12-18 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
+
+---
+
+### [Large chest tumor shrinks within days, helping patient breathe on own again at UAE hospital - The Global Filipino Magazine](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMjBma2lycFpBZHplUUd6cTVDQ3RRcFd3RXRTUjNDQ3JVdjNFeE9qVDJOdmhPaEQ3RVlvc01haGdrQXY4ZFJieWk3S2NZWkRmSFR6QmpJalBKUnB6TU9jRVo1MjFMYTJGeUhybl9ZZ1o5X2xMbFAwWVRSOUZVbDJZY0RZSjhLLWVCcVdfbUlSMHRqbnlMNEdXWnE3TFQ2ekJGYmxIMHphT1lsYlU0dm4zOU01Qlcya0ZjRndXaUVobDFON1Z3SGkxUA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [The Global Filipino Magazine](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMjBma2lycFpBZHplUUd6cTVDQ3RRcFd3RXRTUjNDQ3JVdjNFeE9qVDJOdmhPaEQ3RVlvc01haGdrQXY4ZFJieWk3S2NZWkRmSFR6QmpJalBKUnB6TU9jRVo1MjFMYTJGeUhybl9ZZ1o5X2xMbFAwWVRSOUZVbDJZY0RZSjhLLWVCcVdfbUlSMHRqbnlMNEdXWnE3TFQ2ekJGYmxIMHphT1lsYlU0dm4zOU01Qlcya0ZjRndXaUVobDFON1Z3SGkxUA?oc=5)
+
+---
+
+### [Radiotherapy shortage leaves thousands of cancer patients in limbo - The Business Standard](https://news.google.com/rss/articles/CBMirwFBVV95cUxOekpQTllWWW1aSHJIUXVlSEJaNzM5bzZwVUszUnFJYnJyTVR5UlgxYk1Cd2djdXlXYkNGVUd6Tzk4WUhEcmJWR1BuekdhWlYzM2c3YTE2Um5YNW41VEFxZEV4WWtIYXhQOVNLRWtrclJuYXlJRWZka1hsYS0xTjVtZG9EcThWTkU4T3JpSmNPTE9YaTVPb0VMclNjaGY2cTJNNVZwSWlHVFdYLVVOYm5r?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [The Business Standard](https://news.google.com/rss/articles/CBMirwFBVV95cUxOekpQTllWWW1aSHJIUXVlSEJaNzM5bzZwVUszUnFJYnJyTVR5UlgxYk1Cd2djdXlXYkNGVUd6Tzk4WUhEcmJWR1BuekdhWlYzM2c3YTE2Um5YNW41VEFxZEV4WWtIYXhQOVNLRWtrclJuYXlJRWZka1hsYS0xTjVtZG9EcThWTkU4T3JpSmNPTE9YaTVPb0VMclNjaGY2cTJNNVZwSWlHVFdYLVVOYm5r?oc=5)
+
+---
+
+### [USM puts quality of life at heart of cancer care - NST Online](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0d4c1NJajU4SnNPcTBBcEVtVHdrOEpaOU1mcTdFalpiZ2N3WktEUUJ0VDdaa1I5eGlzbzB2U21iUm1Oa3JZRFEwTS14Ykxmc2tKT1ptaGxRQVlQRHZrLUpvYXZoZVluZHNOeldaeG15a1pOUm5YeVB1Sjh5bUx5NzlzZFNlSkwzTXF0MnhQem5Eb0F3MUNDRNIBngFBVV95cUxPQm1fRHFhTG00TGY5SlZFSjJnWEsxSGg1S2x0ckNyd0dDUHdmekpBamFHQ01rUThRLV9BMTZncnlGZnBvZnN5VzViSk9OckozcUpBaEl5eC13ZmxRQU1vZHVka3ZoZHR3ZnFwanJHbHZMWFJqQmREUUN4T3J2cXlXekc1RW00a3VXZlJvcE1HNHN1czByUGd1aDd5T1R1UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0d4c1NJajU4SnNPcTBBcEVtVHdrOEpaOU1mcTdFalpiZ2N3WktEUUJ0VDdaa1I5eGlzbzB2U21iUm1Oa3JZRFEwTS14Ykxmc2tKT1ptaGxRQVlQRHZrLUpvYXZoZVluZHNOeldaeG15a1pOUm5YeVB1Sjh5bUx5NzlzZFNlSkwzTXF0MnhQem5Eb0F3MUNDRNIBngFBVV95cUxPQm1fRHFhTG00TGY5SlZFSjJnWEsxSGg1S2x0ckNyd0dDUHdmekpBamFHQ01rUThRLV9BMTZncnlGZnBvZnN5VzViSk9OckozcUpBaEl5eC13ZmxRQU1vZHVka3ZoZHR3ZnFwanJHbHZMWFJqQmREUUN4T3J2cXlXekc1RW00a3VXZlJvcE1HNHN1czByUGd1aDd5T1R1UQ?oc=5)
+
+---
+
+### [New dyspnea before ES-SCLC maintenance. Could it be checkpoint pneumonitis?](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDZhcmVnclZmbEVqUXRwRzBmdjBhRFUzbXotNmRsZy1BWDdLdXgyeXRaWFlLcVNFblBCZXY1QVE3SkJGS3UwajdxaFhFSlA0OEp0UmdDbDhWWmZBV1AwVmV3Z1c5TmYxMVFuT1dOR2FhZEQ4U20zM2F0OTItdER6Wm14bVBXWTlIM3JXY0pocEM2UkR5WGV4LU92NzBQMllXZVJjeWdoQ29uOW40TzQxcjVVRjVzcktTQlhnNmRXQnI5LW8wU3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDZhcmVnclZmbEVqUXRwRzBmdjBhRFUzbXotNmRsZy1BWDdLdXgyeXRaWFlLcVNFblBCZXY1QVE3SkJGS3UwajdxaFhFSlA0OEp0UmdDbDhWWmZBV1AwVmV3Z1c5TmYxMVFuT1dOR2FhZEQ4U20zM2F0OTItdER6Wm14bVBXWTlIM3JXY0pocEM2UkR5WGV4LU92NzBQMllXZVJjeWdoQ29uOW40TzQxcjVVRjVzcktTQlhnNmRXQnI5LW8wU3c?oc=5)
+
+---
+
+### [Watchdog moves to restore Mpilo radiotherapy](https://news.google.com/rss/articles/CBMie0FVX3lxTE5vbHg5SjdVcDdIeVctMVVGckdPbG1ldnBIZ0ZkZ2JUWUR0RnJFY29mMnRYLXhMay1YUzZJaTJ2UVF0WGhsaFJCZjZaU1BVdldibnlfblZsSUZDQnFiUHItYk9qcm52UTVPbnQ2SEJSRU9nZjVBWHdDWVp1Z9IBgAFBVV95cUxPY2VoVkk3T2gxQVZuWGlQTmdGNzVJcjJLY2lRckxuRU1Cc1M5eG9OdVdrTWV4Q3cxTFN4bTVZUmRKM1dQTU1odnNibWVFZllBVFhZN1lzZkxmejBsTnpoREM0UUQtelFRbTJ2WE41ZWVqbTBaaVV6czJmWUUza2E1Nw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">radiotherapy</span>
+
+<span class="news-basis">Link: “radiotherapy” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [DailyNews.co.zw](https://news.google.com/rss/articles/CBMie0FVX3lxTE5vbHg5SjdVcDdIeVctMVVGckdPbG1ldnBIZ0ZkZ2JUWUR0RnJFY29mMnRYLXhMay1YUzZJaTJ2UVF0WGhsaFJCZjZaU1BVdldibnlfblZsSUZDQnFiUHItYk9qcm52UTVPbnQ2SEJSRU9nZjVBWHdDWVp1Z9IBgAFBVV95cUxPY2VoVkk3T2gxQVZuWGlQTmdGNzVJcjJLY2lRckxuRU1Cc1M5eG9OdVdrTWV4Q3cxTFN4bTVZUmRKM1dQTU1odnNibWVFZllBVFhZN1lzZkxmejBsTnpoREM0UUQtelFRbTJ2WE41ZWVqbTBaaVV6czJmWUUza2E1Nw?oc=5)
+
+---
+
+### [Nanobiotix updates timeline for cancer drug trials with J&J](https://news.google.com/rss/articles/CBMivAFBVV95cUxObmhMZlNWVHVjRmVzRk56cEp3QjM4b05yUkNNSFpNMXYtaEp4QUozNjFWTGNjbWNTcy1YODlFU0hQOFpKeGxuLTVzeWFSbHBFUDI3UmhYNi0zb05ORnpIU3ZYcHVUZ2MtLTFvcjU0MEF3bTRfd19BM2R0MjYySTBMVTdyS0lMa0RibEhTV0pqZl9wVW5qMFZDUGZfVnNZWWVxOEwwU1NUTHRReGJPVEpFNV9TeWZEVUlFZ1I2ZA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMivAFBVV95cUxObmhMZlNWVHVjRmVzRk56cEp3QjM4b05yUkNNSFpNMXYtaEp4QUozNjFWTGNjbWNTcy1YODlFU0hQOFpKeGxuLTVzeWFSbHBFUDI3UmhYNi0zb05ORnpIU3ZYcHVUZ2MtLTFvcjU0MEF3bTRfd19BM2R0MjYySTBMVTdyS0lMa0RibEhTV0pqZl9wVW5qMFZDUGZfVnNZWWVxOEwwU1NUTHRReGJPVEpFNV9TeWZEVUlFZ1I2ZA?oc=5)
+
+---
+
+### [Review Finds No Trials of PRF Before Head and Neck Radiotherapy](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnExMGhzenY4TUFMS19sQzJ1eUJKclpwNGRmN0dpYkt6dW5DUnY0UDJra1F1d1VTY1JPUk51SEZQYjNZakpibllQTy1pRVdnanpXV0lIV2pQbEpHVnVyTjNQYWFmOE8yYVVtNnVabm1nRlMxZUoyYTdlMVVpMVA2NEtMdFBTYUM1TzlHamU5Y1hzQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">radiotherapy</span>
+
+<span class="news-basis">Link: “radiotherapy” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnExMGhzenY4TUFMS19sQzJ1eUJKclpwNGRmN0dpYkt6dW5DUnY0UDJra1F1d1VTY1JPUk51SEZQYjNZakpibllQTy1pRVdnanpXV0lIV2pQbEpHVnVyTjNQYWFmOE8yYVVtNnVabm1nRlMxZUoyYTdlMVVpMVA2NEtMdFBTYUM1TzlHamU5Y1hzQQ?oc=5)
+
+---
+
+### [Elekta Introduces Advanced Cancer Treatment, Brain Radiosurgery in Morocco - Morocco World News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQQlBiQUk0VnpOdUdzSFdJN0ktbGJsN2dWenYxNkZWQWpOa2otZUhYQ3Fnam5aZ1VQTlV2azUxYTdQWGhDbGg4bGJIXzQza0ttNEtKaFpzZGduYThFZVE4TDhIa3MtVWNHeThIZDNsZ3hjSVRYQlBvaS13ZkEtRFpua0VQNjBNb0pMamJhRkdoMlV1QzREUEk4cDgwZ1dZVmNjZjRkZG9FVy1EYWQ3QU9ObmZGQVdUNUpOS0FiLTBxVQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [Morocco World News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQQlBiQUk0VnpOdUdzSFdJN0ktbGJsN2dWenYxNkZWQWpOa2otZUhYQ3Fnam5aZ1VQTlV2azUxYTdQWGhDbGg4bGJIXzQza0ttNEtKaFpzZGduYThFZVE4TDhIa3MtVWNHeThIZDNsZ3hjSVRYQlBvaS13ZkEtRFpua0VQNjBNb0pMamJhRkdoMlV1QzREUEk4cDgwZ1dZVmNjZjRkZG9FVy1EYWQ3QU9ObmZGQVdUNUpOS0FiLTBxVQ?oc=5)
 
 ---
 
@@ -102,6 +182,26 @@ Source: [Fast Company Middle East](https://news.google.com/rss/articles/CBMirwFB
 
 ---
 
+### [Frank Herbert Cause of Death: Dune's Author Was Recovering From Cancer Surgery When a Sudden Embolism Struck](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWi1ybHNHVndHaEkzZGtnUjRDUG52Nm03Zmt4aFpqNjkzdW9EYTBFYTlKNG9pb1cxWFV0YktFcnREczM5b1NZTDV6LXlON29jN28xQnhIci0zU1o2WEdpSEtUUms3Tk94Ukg2ZlZXN2JpanhPS2VHN1NyalotbTQxNHhFOS1tNm9vU09zcC01MS1Ha1NIWVhJVV9hdVc1d0w3RWltUnBKRk1pZUZYQ3M4S21qNldWSWJWYXNZYlhjMlJSNmxObzhRT2ZIX3g?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWi1ybHNHVndHaEkzZGtnUjRDUG52Nm03Zmt4aFpqNjkzdW9EYTBFYTlKNG9pb1cxWFV0YktFcnREczM5b1NZTDV6LXlON29jN28xQnhIci0zU1o2WEdpSEtUUms3Tk94Ukg2ZlZXN2JpanhPS2VHN1NyalotbTQxNHhFOS1tNm9vU09zcC01MS1Ha1NIWVhJVV9hdVc1d0w3RWltUnBKRk1pZUZYQ3M4S21qNldWSWJWYXNZYlhjMlJSNmxObzhRT2ZIX3g?oc=5)
+
+---
+
+### [Severe Multifactorial Hypophosphatemic Osteomalacia Misdiagnosed as Osteoporosis and Mimicking Metastatic Bone Disease: A Case Report](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlczaGF4MGpwU2YyR2I0RmY1TXU3SnYyUXF2bUJuaTFlWVUyX0g1TmFfcVdKa2tBSjVHd21DTHdnOTFzRTI3RDhySVdmWXlpZHc0RjdQNzNOTXR0Q0tUSnVQaVhHQm5TRjdudnkyUDhJSDIwQW50ejNRQ21Vem1rVlpvVFNEZnJjLXRlYmZ6OVltQkZLY0kyaGZoUTl2djNwNDZlR2tfQlFldldpUnFvd1NCeERQWEItbEo1bHh5cEx5SUhwVkttb2JGUTd6NUM5TUllZnQ0UWxpaDZvSEYtNFd3VzVGS1d0SFN4aWRGb0c1NHJLNE8ya3dwQUs1OG03?oc=5)
+
+2026-12-16 <span class="news-indication-tag">metastatic</span>
+
+<span class="news-basis">Link: “metastatic” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlczaGF4MGpwU2YyR2I0RmY1TXU3SnYyUXF2bUJuaTFlWVUyX0g1TmFfcVdKa2tBSjVHd21DTHdnOTFzRTI3RDhySVdmWXlpZHc0RjdQNzNOTXR0Q0tUSnVQaVhHQm5TRjdudnkyUDhJSDIwQW50ejNRQ21Vem1rVlpvVFNEZnJjLXRlYmZ6OVltQkZLY0kyaGZoUTl2djNwNDZlR2tfQlFldldpUnFvd1NCeERQWEItbEo1bHh5cEx5SUhwVkttb2JGUTd6NUM5TUllZnQ0UWxpaDZvSEYtNFd3VzVGS1d0SFN4aWRGb0c1NHJLNE8ya3dwQUs1OG03?oc=5)
+
+---
+
 ### [Rottweiler Rescued by Wall Man From Neglect Now Battling Cancer as Owner Continues Fight Save His Life - Shore News Network](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdldxcmljVFpXU1FpdG42NmtBekwyQ1A5T2hwZFM1OFkxaXJJRzNyazRXaGdOWlV3a0hXSEFfSm1kdVRDZUJyQTF1Vm5NZGhrTTJOS3IwaVFHUXppUi1xOEJFdlhFSFVhM2pIUlU4TjE2RDFob1NRU0Nra2dtbzM0SGpuZzUxUEt0bVh2YWg5ZDltUzQ3eHZ5aG9aSVFLbnFqZG13c1VULW00QjdiLWJvQjMzTXpvTC1zcXJYOWRxdUFHQUEzV251ZUN5bU5GVl9qT2c?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span>
@@ -129,6 +229,16 @@ Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNODBuVUNwUlk0T2FybF9ZNk5IN25GQWIxdFJYVjduMWtmQzJiTlpVa1VaY3VHdU94TzBkNmhmQkkwc0dSUlM4d2hSbFdfOW1JQTlaZXpaZUI5T2VGX2ZicFd6OGlhX3ZFd2dYV3FzZFFRMW52T0l1cWQ5UFo4cHVYbVZ3Y2QybkpFN0RqdVFFRmJ5R1JOZTBLeU5uR2JpMGFkVnZ2VkhYY0xnbm9zUU9veTNwZ1FBVnRDbVp6cUg0WXFKeGJmM0hyd1NVWjNzTHg0N0E?oc=5)
+
+---
+
+### [Stage, Age, Germline Status Predict Localized Rhabdoid Tumor Survival - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbG9vcWg0NWJGZmZTZTZMam1JNWtPY1ZHeGlkTEl6OFN4aWZ6ajB4dEZBVU5vYkxKSUdMeU5ZN1R3Vzh0NnlYazRmYmVwVTREbkxZLV9fcnhzaHJ3aG1obGNKVDZEdTVpSVhMdjhfSkZlY0hNM2d5bzZ3azdpS2FqblU0MHppMVdyaFFaeTFhRVlYZ1FZbmpBLQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">rhabdoid tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbG9vcWg0NWJGZmZTZTZMam1JNWtPY1ZHeGlkTEl6OFN4aWZ6ajB4dEZBVU5vYkxKSUdMeU5ZN1R3Vzh0NnlYazRmYmVwVTREbkxZLV9fcnhzaHJ3aG1obGNKVDZEdTVpSVhMdjhfSkZlY0hNM2d5bzZ3azdpS2FqblU0MHppMVdyaFFaeTFhRVlYZ1FZbmpBLQ?oc=5)
 
 ---
 
@@ -429,116 +539,6 @@ Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1Ju
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWE4dmllMWRvMEQxbEZqWW93anRYNVJOZTBjSWpNYXhfbkpkakFXaUU2d1J4VlZHcGpmNkVSS2tsUkZmSUtKdU5xSVJFcEJCWVdKU0NaX1pCYVJqbk05MFdyeXprdzhMOFVUUG9yTkdDdWIzdXBlUmZ1eWVVZXpHTzV2UkUxN1ZaYVFSdnpkUmhLU0NxaVJ6T3dB?oc=5)
-
----
-
-### [Teddi Mellencamp celebrates growing her hair from bald to a bob during cancer treatment](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXBDcnUyQzdmMHFpdVV0RVJiOXNrZ0xKSmxndGI1YTN6ZFZ3NG5tal8tSUFfSGhaN2dqaEp4cmprM0pFUGczWGZpeTRqT1c4a1lPRndhWmdIS2pTWTFNVHYtNGZBLTZCcWhMaEp2RldNVU80TXlGcjdGaWdBcmxMSk5SdHk5ci1GdG9wYXdETzVkTkcxMUpTaF9NYjJaQzA0LWVTMEVsay1odw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [Enstarz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXBDcnUyQzdmMHFpdVV0RVJiOXNrZ0xKSmxndGI1YTN6ZFZ3NG5tal8tSUFfSGhaN2dqaEp4cmprM0pFUGczWGZpeTRqT1c4a1lPRndhWmdIS2pTWTFNVHYtNGZBLTZCcWhMaEp2RldNVU80TXlGcjdGaWdBcmxMSk5SdHk5ci1GdG9wYXdETzVkTkcxMUpTaF9NYjJaQzA0LWVTMEVsay1odw?oc=5)
-
----
-
-### [LigaChem Biosciences' Blood Cancer Drug Candidate Posts 57% Response Rate in Phase 1 Trial](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ieFgxcTlWbThjcXloWGtXM1ZqY3RGUUVqTmdWODZ6UWJiRUx2UWw2NHBwRThOR3FlUG5IV2tfQ1BVeWRab0Fwa1BiTmhMMHRRZDF4VDZn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ieFgxcTlWbThjcXloWGtXM1ZqY3RGUUVqTmdWODZ6UWJiRUx2UWw2NHBwRThOR3FlUG5IV2tfQ1BVeWRab0Fwa1BiTmhMMHRRZDF4VDZn?oc=5)
-
----
-
-### [SAARC Experts Call For Affordable Lung Cancer Care - BW Healthcare World](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaEJPQXhzZXduNlB2QlI4dGtaZ0NXcUFPVVozcldRZGNiZU9qMVM1blBfUThKQm0zYmVtcUpBUW9XZUZBU09PU0ZSd29hdlo0eUdwWjdyMU84cTBsVDdCUE5JV01JWFhZY0lEYm5BWDMwdk9SRkV0Tm9EdmZfcmNFbURPRjBxLVgwVkpmVmlrTU05RkpHaVVFLVBkYkY5aXRk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [BW Healthcare World](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaEJPQXhzZXduNlB2QlI4dGtaZ0NXcUFPVVozcldRZGNiZU9qMVM1blBfUThKQm0zYmVtcUpBUW9XZUZBU09PU0ZSd29hdlo0eUdwWjdyMU84cTBsVDdCUE5JV01JWFhZY0lEYm5BWDMwdk9SRkV0Tm9EdmZfcmNFbURPRjBxLVgwVkpmVmlrTU05RkpHaVVFLVBkYkY5aXRk?oc=5)
-
----
-
-### [Shardaben Hospital team removes teenager’s tongue tumour without a throat incision — Ahmedabad](https://news.google.com/rss/articles/CBMioAFBVV95cUxOU0xrQTU4M3FHdmMxYmZVbHVBTkVlZFJLVFdQSk44c29VVkg2ZUdrd0V0U1o0MmxIa3dMbC1od09wZjB5UW5MQnVQc1hVQVBSc21FZHJ5WDBtdWlqQjZvRzFEZEdadVI4WUxZSHRlNUQxTGVZSHM0eWJzVkF4cmtzalhWZnp0OWxYaThzQ0h1dzBBX3Z5MFZrZFAzVzh3dTRL?oc=5)
-
-2026-12-15 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [NYOOOZ](https://news.google.com/rss/articles/CBMioAFBVV95cUxOU0xrQTU4M3FHdmMxYmZVbHVBTkVlZFJLVFdQSk44c29VVkg2ZUdrd0V0U1o0MmxIa3dMbC1od09wZjB5UW5MQnVQc1hVQVBSc21FZHJ5WDBtdWlqQjZvRzFEZEdadVI4WUxZSHRlNUQxTGVZSHM0eWJzVkF4cmtzalhWZnp0OWxYaThzQ0h1dzBBX3Z5MFZrZFAzVzh3dTRL?oc=5)
-
----
-
-### [IDEAYA reaches FDA deal on IDE849 Phase 3 lung cancer trial plan](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmpQZXp6Yko1WTl5V21GT0JqNkxYUk9VVHhDSUlzSEI3YVZBN2czT1VfMVBHck9BYklyTDllTDFWTWlsbjBEYTFWeTMycnlGTnpOS3BCSG9LM2swWnl2NTNRVXJZdVBSRkR0dDczRV9DaGFhbnBzaFNWYkZzRFNQOEVNbU1Ra3hwZzVCLTJsTEJ2OU5LS25fTS1Uc21ITnNZUUd2RklXR21wSE1hY2FlWXFzUDNVaFVjeVE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmpQZXp6Yko1WTl5V21GT0JqNkxYUk9VVHhDSUlzSEI3YVZBN2czT1VfMVBHck9BYklyTDllTDFWTWlsbjBEYTFWeTMycnlGTnpOS3BCSG9LM2swWnl2NTNRVXJZdVBSRkR0dDczRV9DaGFhbnBzaFNWYkZzRFNQOEVNbU1Ra3hwZzVCLTJsTEJ2OU5LS25fTS1Uc21ITnNZUUd2RklXR21wSE1hY2FlWXFzUDNVaFVjeVE?oc=5)
-
----
-
-### [Daewoong Pharmaceutical stock: Qymune deal expands cancer pipeline - AD HOC NEWS](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdkltSmgyOGdMNkptbWtiMjUwdXlQVUJPN3lxVVRNQllXc3JoZ3F6d3pJUGlCSWh3anloMkh4TjI1eUUzcHo1Y2FmN3BlaEp3bVh6cmNhZ0J0empKMElYbXJLeTZSLTl6VzgtVWVFVDFSazFmMU50SjhITzhaU3QyWUJpY0xxemk1N2REbWhlRGtxaHZZWEstNnBCM0RCRWY4Y3VYZVBJSWFJYTBUdEhSc2x0VldFNnUzVUZyQ05rVVBHdw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdkltSmgyOGdMNkptbWtiMjUwdXlQVUJPN3lxVVRNQllXc3JoZ3F6d3pJUGlCSWh3anloMkh4TjI1eUUzcHo1Y2FmN3BlaEp3bVh6cmNhZ0J0empKMElYbXJLeTZSLTl6VzgtVWVFVDFSazFmMU50SjhITzhaU3QyWUJpY0xxemk1N2REbWhlRGtxaHZZWEstNnBCM0RCRWY4Y3VYZVBJSWFJYTBUdEhSc2x0VldFNnUzVUZyQ05rVVBHdw?oc=5)
-
----
-
-### [Lung cancer has also attacked the liver and adrenal glands. 51-year-old Tomasz has lost his strength and independence – let’s help him fight for his health - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE8weFBBV2kyTFhUZklHdDR2RFF3M1h3Z3BSUmtCc1lMX0VscTBYVVFvTy1SVDBtYlQxRzFoejNLOHR6M3kwVFd2bWxrOVhqMDBqeVVmT3VqeElhQi1rbTdhSFFnSE5aejZDUVBNVQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE8weFBBV2kyTFhUZklHdDR2RFF3M1h3Z3BSUmtCc1lMX0VscTBYVVFvTy1SVDBtYlQxRzFoejNLOHR6M3kwVFd2bWxrOVhqMDBqeVVmT3VqeElhQi1rbTdhSFFnSE5aejZDUVBNVQ?oc=5)
-
----
-
-### [Lung Cancer Drug Candidate May Shrink Tumors - Respiratory Therapy](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFNqMzEyYjNsVkhrYWxXTmNveVdmUm85MFZZMmxkcngzMjMweUlXaUJMTkQ3b1ZraTNXTGxxZGlKNEYtLTI2Z0RDdEZqNDlxNDNUMkJkQVVrdnZfdHlGU0JfZDA5cGhjcmZoUlU2OGxLSW5kZlNaeG5OQ2s2S29wSnQwM21zVURJdmFibmxFSUFDLVJsUURWWFZLeXpjd2l6RjdqWG42OXdtdWpSSkdOMzBsa1FpMXdBVFRaak40T0FzOHR2NUlWdmdUbw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFNqMzEyYjNsVkhrYWxXTmNveVdmUm85MFZZMmxkcngzMjMweUlXaUJMTkQ3b1ZraTNXTGxxZGlKNEYtLTI2Z0RDdEZqNDlxNDNUMkJkQVVrdnZfdHlGU0JfZDA5cGhjcmZoUlU2OGxLSW5kZlNaeG5OQ2s2S29wSnQwM21zVURJdmFibmxFSUFDLVJsUURWWFZLeXpjd2l6RjdqWG42OXdtdWpSSkdOMzBsa1FpMXdBVFRaak40T0FzOHR2NUlWdmdUbw?oc=5)
-
----
-
-### [FoundationOne CDx Gets FDA OK for Use With Nuvation’s Ibtrozi in Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcUZKNUpzX0QycldZVThyckpETzZNd2hwSmNQNUxuVU53Q0w0U29yaFI3TVRNZ0puZTJ3SVRDTjM5SFFDUGVwOE5HbWZOYkpEM0IxRmFHVERudm5NVUdtTk9rTE1Pa1RtV1IxcjJGMnp1UHV6TjVmR2lyc2ZxY1RNSENZb1EwN1AtZ3pPVWhSWEZZWlUzRGxuMmFRQ1ZZTFN3MzhXbkU4bERjM1M3RmVwYU9R?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3); “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcUZKNUpzX0QycldZVThyckpETzZNd2hwSmNQNUxuVU53Q0w0U29yaFI3TVRNZ0puZTJ3SVRDTjM5SFFDUGVwOE5HbWZOYkpEM0IxRmFHVERudm5NVUdtTk9rTE1Pa1RtV1IxcjJGMnp1UHV6TjVmR2lyc2ZxY1RNSENZb1EwN1AtZ3pPVWhSWEZZWlUzRGxuMmFRQ1ZZTFN3MzhXbkU4bERjM1M3RmVwYU9R?oc=5)
-
----
-
-### [A Soccer Ball to the Stomach Led to a 6-Year-Old’s Stage 4 Cancer Diagnosis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWwtak50ODJ4QlVWZlY4YmowRzRGVW1naENqRTYwcmkxZG55MnAzMmUzUk01cVNaRnpSRldxXzRLZWFobktGV3FRdGZXM2UxMm5qYXctS2NPTjBSOTRGQ3o4anQwZ0FWMGFRZjNCaTJJQW5TeUFoTXZ2TmloR2llVzlNYnE0V0ZQU1RVOWV3SUluY3h0OEJMSEl5RU5aWlM0M3FERDlObHFkSHAzTl9la0otU05lRmJqdUdqXzktR0ZTZWdtT3k0UlRBZFJ4ZlJVTXo2NURsQQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWwtak50ODJ4QlVWZlY4YmowRzRGVW1naENqRTYwcmkxZG55MnAzMmUzUk01cVNaRnpSRldxXzRLZWFobktGV3FRdGZXM2UxMm5qYXctS2NPTjBSOTRGQ3o4anQwZ0FWMGFRZjNCaTJJQW5TeUFoTXZ2TmloR2llVzlNYnE0V0ZQU1RVOWV3SUluY3h0OEJMSEl5RU5aWlM0M3FERDlObHFkSHAzTl9la0otU05lRmJqdUdqXzktR0ZTZWdtT3k0UlRBZFJ4ZlJVTXo2NURsQQ?oc=5)
-
----
-
-### [A Soccer Ball to the Stomach Led to a 6-Year-Old’s Stage 4 Cancer Diagnosis - Wide Open Country](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWFlVDdxdFZIRWtxVWdxaTRfcTM0aEJrSjAydTJmNks3WTEtaEozSW40Vmt2MHl0WGlfWDY5aUUybzZtZDYxUzl1eHNGN21ZeXV0ZjBJMm5EQmZrNEwwaTFKRlNDakdXVDdTVVEyMDVrX2VadmsxZ2VWa3FkUWNqSl9KV2FwbVRfRkh0ZWwycUczR0x2ckxvU25SUV9fOEhRMUNiRW5Ya1JFSUU?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [Wide Open Country](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWFlVDdxdFZIRWtxVWdxaTRfcTM0aEJrSjAydTJmNks3WTEtaEozSW40Vmt2MHl0WGlfWDY5aUUybzZtZDYxUzl1eHNGN21ZeXV0ZjBJMm5EQmZrNEwwaTFKRlNDakdXVDdTVVEyMDVrX2VadmsxZ2VWa3FkUWNqSl9KV2FwbVRfRkh0ZWwycUczR0x2ckxvU25SUV9fOEhRMUNiRW5Ya1JFSUU?oc=5)
 
 ---
 

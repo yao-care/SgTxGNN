@@ -3,9 +3,9 @@ layout: default
 title: "headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about headache (migraine). 30 articles, 1 related drugs."
+description: "Health news about headache (migraine). 31 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about headache (migraine)?">
-<strong>headache (migraine)</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
+<strong>headache (migraine)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “headache” and lists 
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Kevin’s Christmas traps leave the Wet Bandits with a headache - Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUxNNWtxSkg2U0dweUdsMGtWT0c2TUhxTXBPX0d0OENaNmUtRTNsb0FSZGJXc2RMYjZKQ0Z1TTZjZ09BMFJLTWtldkQ3TWVReTBuQXlkRDBKcV9uckhWbkN3aEEzMU1UZ3Vpc2pWVnZpWXpiTXpyRHkxUUp3QUFIekc2Q1lfRElaZDNMVFdNLTJ0NzZtTWRfV1NmQ1BkaDR3Zw?oc=5)
 
 2026-12-17
 
 Source: [Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUxNNWtxSkg2U0dweUdsMGtWT0c2TUhxTXBPX0d0OENaNmUtRTNsb0FSZGJXc2RMYjZKQ0Z1TTZjZ09BMFJLTWtldkQ3TWVReTBuQXlkRDBKcV9uckhWbkN3aEEzMU1UZ3Vpc2pWVnZpWXpiTXpyRHkxUUp3QUFIekc2Q1lfRElaZDNMVFdNLTJ0NzZtTWRfV1NmQ1BkaDR3Zw?oc=5)
+
+---
+
+### [Woman has chest pain and headache at kidney care center, Troy NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdDg0YVBZMXVNWHQ4SUh0RXVWRjRUTkpGR1N5Um1IRmQ3WXBkd3I4ZnhieVZDS0FWYkx1eVdtY3dldWRUeEhwN2IxNkpWSGhRUG5FVXp4LXNGc3k1MEpfVDFtTF9VQjlvd2F5dkY5Nkg1TDdTMzFkVFVrV2VKRlhMVmNXUHFWZjNYRF9PZTNzOENsZGtna3IwdE43NjdaZHBOblVDWDZjcTZ6X0lIQlhVZ0M3OGxZTUp1RXF2Y193?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdDg0YVBZMXVNWHQ4SUh0RXVWRjRUTkpGR1N5Um1IRmQ3WXBkd3I4ZnhieVZDS0FWYkx1eVdtY3dldWRUeEhwN2IxNkpWSGhRUG5FVXp4LXNGc3k1MEpfVDFtTF9VQjlvd2F5dkY5Nkg1TDdTMzFkVFVrV2VKRlhMVmNXUHFWZjNYRF9PZTNzOENsZGtna3IwdE43NjdaZHBOblVDWDZjcTZ6X0lIQlhVZ0M3OGxZTUp1RXF2Y193?oc=5)
 
 ---
 

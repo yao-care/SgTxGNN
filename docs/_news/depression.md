@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "mental health (depression) News"
+title: "major depressive disorder (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mental health (depression). 19 articles, 2 related drugs."
+description: "Health news about major depressive disorder (depression). 22 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# mental health (depression) News
+# major depressive disorder (depression) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about mental health (depression)?">
-<strong>mental health (depression)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about major depressive disorder (depression)?">
+<strong>major depressive disorder (depression)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “mental health” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “major depressive disorder” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “mental health” and l
 </ul>
 </div>
 
-## Related News (19)
+## Related News (22)
+
+### [Xenon’s azetukalner meets primary endpoint in Phase 3 depression trial](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
+
+2026-12-17
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
+
+---
+
+### [Xenon's azetukalner succeeds in pivotal major depressive disorder study - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96RXo0eTh5Y3JpZlYxNWF3WlhndG9rTThpRTU2LUtMbVdrclpScWJCMmgxRWw3aTQ5SXIyVkZHc2tlVGgyTDdIWVlkeVhWNktPckFB?oc=5)
+
+2026-12-16
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96RXo0eTh5Y3JpZlYxNWF3WlhndG9rTThpRTU2LUtMbVdrclpScWJCMmgxRWw3aTQ5SXIyVkZHc2tlVGgyTDdIWVlkeVhWNktPckFB?oc=5)
+
+---
 
 ### [How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
 
@@ -46,6 +62,14 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 2026-12-15
 
 Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
+
+---
+
+### [Allah, black magic and Ottoman herbs: the Islamic mental health guide for Birmingham health staff](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1iTUNtUjBlUzVxaXBwQ3h2cHQ1STNRQko4ckVrQXdqNEs2ajZRVzZQcFhCRTNsNm90ZWMw?oc=5)
+
+2026-12-15
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1iTUNtUjBlUzVxaXBwQ3h2cHQ1STNRQko4ckVrQXdqNEs2ajZRVzZQcFhCRTNsNm90ZWMw?oc=5)
 
 ---
 

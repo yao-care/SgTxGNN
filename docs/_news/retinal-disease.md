@@ -3,9 +3,9 @@ layout: default
 title: "retina (retinal disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about retina (retinal disease). 8 articles, 1 related drugs."
+description: "Health news about retina (retinal disease). 10 articles, 1 related drugs."
 permalink: /news/retinal-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # retina (retinal disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about retina (retinal disease)?">
-<strong>retina (retinal disease)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>retina (retinal disease)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “retina” and lists th
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [AAVB-081 gene therapy yields acuity gains in some with Usher type 1B | Eye Care Network - Modern Retina - Ophthalmology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPMXRzVHpROGVLNnhybGYzZWp2WlgwV1RHMlRmbnR5VjM3THZ5Q0pTbmM1UHJJWE91a2NTWWNwNUNkcVM0UHVSZ2tiZDdpS0hLOV9vdUFMVEhMNExPTjVnelBrQXptU2NMQ2NQbmNldnJRZi1ZS1ZMcTlXWGU0a2o2dGdyMUxrenJYYUFpdG1hV0RiTTFGQVk1T2tXcjRQUQ?oc=5)
+
+2026-12-17
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPMXRzVHpROGVLNnhybGYzZWp2WlgwV1RHMlRmbnR5VjM3THZ5Q0pTbmM1UHJJWE91a2NTWWNwNUNkcVM0UHVSZ2tiZDdpS0hLOV9vdUFMVEhMNExPTjVnelBrQXptU2NMQ2NQbmNldnJRZi1ZS1ZMcTlXWGU0a2o2dGdyMUxrenJYYUFpdG1hV0RiTTFGQVk1T2tXcjRQUQ?oc=5)
+
+---
 
 ### [Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
 
 2026-12-16
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
+
+---
+
+### [Thinner retina predicts faster vision loss in retinitis pigmentosa | Eye Care Network - Modern Retina - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVh0MlVVM3h0RE5wRkxJNGxWNGhWR2xyUHZqZFQ5ZjdBUFAzb01ZZ1FuZzdSbzRqVzhLVkt3aUdIY3c3djBtUERfOGtoRVJOdGRleG5FYjRIdmdxZnFVbDRJY2ZIOG9GNE9mMXAzejhxVjZ0dXpwNk8wQnl3SGF1aUEzQXdIbXRyZlU2ZTRjbmZZdF9lSzJkbHZwUWR5Uk01cnBGMXNEUU5MQQ?oc=5)
+
+2026-12-15
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVh0MlVVM3h0RE5wRkxJNGxWNGhWR2xyUHZqZFQ5ZjdBUFAzb01ZZ1FuZzdSbzRqVzhLVkt3aUdIY3c3djBtUERfOGtoRVJOdGRleG5FYjRIdmdxZnFVbDRJY2ZIOG9GNE9mMXAzejhxVjZ0dXpwNk8wQnl3SGF1aUEzQXdIbXRyZlU2ZTRjbmZZdF9lSzJkbHZwUWR5Uk01cnBGMXNEUU5MQQ?oc=5)
 
 ---
 

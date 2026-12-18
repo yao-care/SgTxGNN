@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>46 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>49 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (49)
+
+### [Better brain scans are changing how doctors spot multiple sclerosis – and sometimes overturning old diagnoses - The Conversation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRktLUTNmUTR3UUdRUlVtWjMxek9FeXRmdUdQdzVvRjBxQk1SU1ZMVWdORTlQYS0yVEhmOUEyOXNwM3NfSHRqS1VZVDdBSGFYQ1NvYjBFRjBCSkRlYWZvSGpBQU1rTGRveW5hNXQ1WHlTWE1QZFI3c295VTlvTDFjaVVxWk94cTZ4SklzdW1nSjZVdWt3MEktUDY2NEtrV09uN1d5RDM1X1NPVS1fYnl4MUYxNVFhMzZIMUVwNlRaYmVuaUgzelBVYmdjRWdfb1VURUVJdTdxaEZUUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [The Conversation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRktLUTNmUTR3UUdRUlVtWjMxek9FeXRmdUdQdzVvRjBxQk1SU1ZMVWdORTlQYS0yVEhmOUEyOXNwM3NfSHRqS1VZVDdBSGFYQ1NvYjBFRjBCSkRlYWZvSGpBQU1rTGRveW5hNXQ1WHlTWE1QZFI3c295VTlvTDFjaVVxWk94cTZ4SklzdW1nSjZVdWt3MEktUDY2NEtrV09uN1d5RDM1X1NPVS1fYnl4MUYxNVFhMzZIMUVwNlRaYmVuaUgzelBVYmdjRWdfb1VURUVJdTdxaEZUUQ?oc=5)
+
+---
+
+### [Analysis suggests regular exercise may lower risk of relapse in MS - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeG9ndl8wUy1oMUNVTmE5SC1GaFdHM2xYUUpJdlVkTDZlSUM5cFIyeGd2N05QaHozMUg2czV4UTR0dGh2SWR5dGc1WC1xWW01bDg2dHlWd3k2Z0hNWDYwTXZVZmJOYjFJQlp0eWQyUnpzZnV2OHJnbnExQUotczd4cmpvbldpeGdvYUt5RnFyQmNUQVZJWGdqeG5QdzRTZFlhajNrZkt1eDNha1AwQm5icWp3QUhEOGN3a0NNVXhCTTR1S2lmRWx0Y0pfdjQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeG9ndl8wUy1oMUNVTmE5SC1GaFdHM2xYUUpJdlVkTDZlSUM5cFIyeGd2N05QaHozMUg2czV4UTR0dGh2SWR5dGc1WC1xWW01bDg2dHlWd3k2Z0hNWDYwTXZVZmJOYjFJQlp0eWQyUnpzZnV2OHJnbnExQUotczd4cmpvbldpeGdvYUt5RnFyQmNUQVZJWGdqeG5QdzRTZFlhajNrZkt1eDNha1AwQm5icWp3QUhEOGN3a0NNVXhCTTR1S2lmRWx0Y0pfdjQ?oc=5)
+
+---
 
 ### [Autoimmune Hepatitis Followed by Cholestatic Liver Injury in an Older Adult: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
 
@@ -66,6 +86,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNS
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZDVUT1FJNVdORjFQMUZzd0FTSW9sTkVuQzc1UnN0a2lBZWdja0ZfbjRMT09VODlVYk5kLU9DV2U2RWF2TEZpX1QzUld5cDR4QVBxUlU3TlMzX0RFb2IwenpWTUZoNzlJRFEySG1pR0NFTk9mMUJ0VkpITXJkUW9sWGRTWWpWS0JqRkpGZ01SZW1QNlc4a2pRRndlSGtrU3RXTE93Qlh3?oc=5)
+
+---
+
+### [MRI Study Finds Regional Gray-Matter Differences in Multiple Sclerosis](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHFWakx5QW92SlU0MEhiMFZqNlA5cjJwbXB3MHZTYXdwQmlzeS02S1dEZUFPWmdySHVycjVuRDd5dDMxdnY4UzNrWS1tdjZLRERyZzdva3g4bjd4Qy1JaDRLVURSTGR5UURMWEdzVi1CbUR5Z3BWZzNpbHp1RVVxNUFvYW1KWnNlM0VLOUtJU3ZNV3R3Q2xvS1Q3RQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHFWakx5QW92SlU0MEhiMFZqNlA5cjJwbXB3MHZTYXdwQmlzeS02S1dEZUFPWmdySHVycjVuRDd5dDMxdnY4UzNrWS1tdjZLRERyZzdva3g4bjd4Qy1JaDRLVURSTGR5UURMWEdzVi1CbUR5Z3BWZzNpbHp1RVVxNUFvYW1KWnNlM0VLOUtJU3ZNV3R3Q2xvS1Q3RQ?oc=5)
 
 ---
 
