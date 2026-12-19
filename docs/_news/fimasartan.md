@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fimasartan. 3 predicted indications."
 permalink: /news/fimasartan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Fimasartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Fimasartan?">
-<strong>Fimasartan</strong> currently has <strong>32 news articles</strong>, with 3 predicted indications.
+<strong>Fimasartan</strong> currently has <strong>33 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Fimasartan with the latest h
 <p><a href="{{ '/drugs/fimasartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Beyond Initial Clinical Presentation: Neurological Recovery After a Bihemispheric, Transventricular Gunshot Wound With Refractory Intracranial Hypertension](https://news.google.com/rss/articles/CBMinAJBVV95cUxNNlFUbzk1YmxUblR5V3FIM1dxVDVqd3E4bDJ6Qk52aU9OMzdfVDNGREdWUDBROFZSMGRyMVZabk1NTktLMzBpUHRTYlEzNTJfVDhyTDRZX0JGNmx3cjhBRmtEMDhGSk5oOGpRNGhBbFN5a2s2VDgzVzRGZ1ljQlJYOEpUbkg2Y3RIMElualJrQ21oWFdaSVR3OHA2OWZzTW03Zkx1bGdaRWFtYWlFU0RfdFRwb2FjMjBzNEtDa2V1ejZfN3VaUmVXRFBid2ZYei1HUE5tZWwzX0FCMzVHamwyOXdxQVBNaGk2X0hoWXRucGFNVG9USm85X3NBUnpsQTl6QmxOLUJ6QmtOOVd1a0VTd3RSampzendOdzFkLQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinAJBVV95cUxNNlFUbzk1YmxUblR5V3FIM1dxVDVqd3E4bDJ6Qk52aU9OMzdfVDNGREdWUDBROFZSMGRyMVZabk1NTktLMzBpUHRTYlEzNTJfVDhyTDRZX0JGNmx3cjhBRmtEMDhGSk5oOGpRNGhBbFN5a2s2VDgzVzRGZ1ljQlJYOEpUbkg2Y3RIMElualJrQ21oWFdaSVR3OHA2OWZzTW03Zkx1bGdaRWFtYWlFU0RfdFRwb2FjMjBzNEtDa2V1ejZfN3VaUmVXRFBid2ZYei1HUE5tZWwzX0FCMzVHamwyOXdxQVBNaGk2X0hoWXRucGFNVG9USm85X3NBUnpsQTl6QmxOLUJ6QmtOOVd1a0VTd3RSampzendOdzFkLQ?oc=5)
+
+---
 
 ### [Food Is Love, Food Is Culture, Food Is Medicine: AstraZeneca Catalyzes Collective Action on Hypertension in New Orleans - AstraZeneca US](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQ1ViZEZGR2Y1M3BhZC1IWmFxakhfcUs3Z0FWcEhhRHVUQ1ppcmFwRGljc2FQTkNmcG5RWlVFS0s3RmZNSHl5OXhTRE82NVZQSlJ3Z3J0U05sdDcwb3k4cVY2cXBZTUxvVUEwU3JEdW5ROUFkQlVJQ19WX000Qm9ZbHowUTBwZ2FneFdGQzJYWGZISzBTOHpoUElzRmh3YjgtTzlfdG1LamhVWDFwZF82SVRzQzd5VE1GWlUyLTJKNDhSUC1EX2RPYXZVenNrZTdZWnQ2WHVwZEVTWDEzS1JOSEYwVEg2c3VuSlUyeHJyY3JuUmZvOHZmZmxFR05TbEJGVU0xNmJyZ25UbV9NSm80NQ?oc=5)
 

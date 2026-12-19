@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Norepinephrine?">
-<strong>Norepinephrine</strong> currently has <strong>17 news articles</strong>, with 3 predicted indications.
+<strong>Norepinephrine</strong> currently has <strong>21 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Norepinephrine with the late
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (21)
+
+### [Study Identifies COPD Associations in Occupational Pneumoconiosis Patients](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWx3aERGQXdTUThzd3FNTHJ1cXJ4c29UeGpoZTMtWThsWXI1aDd4NVVON0V0Mnc0RExpOHhOWU82czRvQkpkNU1UVUJTVzJ2WC1wUDMyemdIQzFzblRnSTlfUnFGc19rR081QUptajN3Nmdsb0paM1pmQnA5TlRGQ2xjUkxyREVOaUNMMHpvYjBKNHJkTzdVREw2U0ZKdVFP?oc=5)
+
+2026-12-18 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWx3aERGQXdTUThzd3FNTHJ1cXJ4c29UeGpoZTMtWThsWXI1aDd4NVVON0V0Mnc0RExpOHhOWU82czRvQkpkNU1UVUJTVzJ2WC1wUDMyemdIQzFzblRnSTlfUnFGc19rR081QUptajN3Nmdsb0paM1pmQnA5TlRGQ2xjUkxyREVOaUNMMHpvYjBKNHJkTzdVREw2U0ZKdVFP?oc=5)
+
+---
 
 ### [MHRA recalls asthma and COPD tablets over seizure 'increased risk' - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
 
@@ -67,6 +77,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNM
 
 ---
 
+### [New Simple Test May Predict COPD Risk Years Before Lung Disease Develops: Study - The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L4)</span>
+
+Source: [The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
+
+---
+
+### [The Year COPD Biologics Stopped Being Simple](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L4)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5)
+
+---
+
 ### [Asthma-COPD Overlap Driven by Race and Residence](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
@@ -84,6 +114,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2
 <span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L4)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWZ0TnluQjdSREJLdlNjZG1EV2VqWE5IWF9CWW5UOFp3SEd4aDhzaDdjblBuOEtHQXZ0UTh4dFU5ZU4zZkc4SHY0Q2RXbmpqU3VROURZOWRWNzF3QjE0aTlwTzF0enVjSkZyODZOSmN6ZHBjX1MzSDZVdS1jMThlQW9GR2pTd9IBiwFBVV95cUxQVzU1VHhsUVJJZ3daMUdDU1BBaExLSWQ1bkJMQWxuTlZUclRwWU5WbkswUllMZW9YYWJFNjhWMldjd09oMGROaGRYbkFmS19rVk9IQm5xR211VjRFQ0szSEt3YW80UmhESFR6bE05WGlvQmhIWTVaYXFWdTBYVXg4SllrSlRlb0NpUlBZ?oc=5)
+
+---
+
+### [Platelet-Related Biomarkers in COPD: Associations with Systemic Inflammation and Prognosis](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L4)</span>
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
 
 ---
 

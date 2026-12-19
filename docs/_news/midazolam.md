@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>26 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+---
+
+### [AI anxiety moves from layoff worries to existential fears - The Economic Times](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHpMMTAzVWNUaGJ5ekwtZ2dIYzZsRHpZcUI0QTVNVW9IUE53Z3d1V1lveXJWTnNCcXgzejFnSktQVzYzcFR4dGhiS1RSWVJoU3NPeU1uZTl0ODBQaWdCSjZhMTYzVjVxanJOaTlReFNldlg1Ym5MNzVRdUhhZ1pYSnFmcW82MDZWN0ZMLUdZVDB4ZGRJR2tKSl9JOFRLM3dENTRIS3UxNVo4ZWJuRHYwSHhDYllyMXlIN1l4TVliMEN6WllxTDBEYVRYZllPUklUUTlEaHJMMNIB3AFBVV95cUxPTHE2VVdiV1RjQl9ZNVUwT1l4bE5MSzVZS0wwdW9QVWFPbHRqZkpqZVcyZnlxSFZhV3IzSHhJYXNxanV1ejZTeDc3UUVNeXd5VWlQalVhbTZRXzRBTTZFakZkZDdCUUVIYy1fOWNKVHdkdzYtZnlxUzFmcHVaLWdnT29nVExPMk5fQl9DMHZFaWtselZ4WDl4SDl2WkVNR3RiQTJJWUpKREs5TzlHSnk4OG9fdUQ3ZWU2aGdKVXRkN3JKMWM3RHB5TDhjU19seTUwODdTYUwxNXNrSHVh?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHpMMTAzVWNUaGJ5ekwtZ2dIYzZsRHpZcUI0QTVNVW9IUE53Z3d1V1lveXJWTnNCcXgzejFnSktQVzYzcFR4dGhiS1RSWVJoU3NPeU1uZTl0ODBQaWdCSjZhMTYzVjVxanJOaTlReFNldlg1Ym5MNzVRdUhhZ1pYSnFmcW82MDZWN0ZMLUdZVDB4ZGRJR2tKSl9JOFRLM3dENTRIS3UxNVo4ZWJuRHYwSHhDYllyMXlIN1l4TVliMEN6WllxTDBEYVRYZllPUklUUTlEaHJMMNIB3AFBVV95cUxPTHE2VVdiV1RjQl9ZNVUwT1l4bE5MSzVZS0wwdW9QVWFPbHRqZkpqZVcyZnlxSFZhV3IzSHhJYXNxanV1ejZTeDc3UUVNeXd5VWlQalVhbTZRXzRBTTZFakZkZDdCUUVIYy1fOWNKVHdkdzYtZnlxUzFmcHVaLWdnT29nVExPMk5fQl9DMHZFaWtselZ4WDl4SDl2WkVNR3RiQTJJWUpKREs5TzlHSnk4OG9fdUQ3ZWU2aGdKVXRkN3JKMWM3RHB5TDhjU19seTUwODdTYUwxNXNrSHVh?oc=5)
 
 ---
 

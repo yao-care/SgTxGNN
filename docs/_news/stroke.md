@@ -32,6 +32,14 @@ This page brings together the latest health news about “cerebrovascular” and
 
 ## Related News (50)
 
+### [A medical prior-guided multimodal fusion framework for predicting early neurological deterioration after acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTmVubGxNYjZvaURpTks5YUI5RHQ4TlRGMG1ubDlENlhBNks0bi1aSTNTN1hCZUFaYVd2NHpJS0hxVEliQk9mNUp0ZFhlNEg4NnZiVjVBX1FwU01XQ2dZ?oc=5)
+
+2026-12-19
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTmVubGxNYjZvaURpTks5YUI5RHQ4TlRGMG1ubDlENlhBNks0bi1aSTNTN1hCZUFaYVd2NHpJS0hxVEliQk9mNUp0ZFhlNEg4NnZiVjVBX1FwU01XQ2dZ?oc=5)
+
+---
+
 ### [Acute Ischemic Stroke Adjacent to a Developmental Venous Anomaly](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFNzbWJFWUdRRE5vUTRJaVFLelNfZmhHRVBldXBCTWl1VXdLTjAzNHNXdlVJTmRCb2FfOHQwRk53Z09USzg5UnM2aHZ6QXJoS05lVnNhWXlmSXFxOTJGX2wwS01PNDltd1BOV293RVVWVEhrVnJJSFkydmFDZHdfUVF2Qm16NjVaeU5PUTRIcDM5bDZJeGkzMjN0NDNybmZPOF93SHV3?oc=5)
 
 2026-12-19
@@ -421,14 +429,6 @@ Source: [The Hill](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRTY1OUNQ
 2026-12-07
 
 Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
-
----
-
-### [Ischemic stroke leaves Visalia mom needing round-the-clock care](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWxYMmp5NnhvQjNsUFRkTDMydHFQdFNWSlpXQmo5cTB0U2tRVTJDQ3VrVEk5M3IzenJJU3NzaVhUem95WnN5VG5HMUttTk1DYThwVHZaVHdvaVRVTG05UEc1c3MyZ2w4bHg4RXdGZUlJc295ZVFOejc1SU53TG9zemFhZ1Rjd1FXTmdyMzEzR3NRaW11T0lVR3VsUXNjWGpt?oc=5)
-
-2026-12-06
-
-Source: [kmph.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWxYMmp5NnhvQjNsUFRkTDMydHFQdFNWSlpXQmo5cTB0U2tRVTJDQ3VrVEk5M3IzenJJU3NzaVhUem95WnN5VG5HMUttTk1DYThwVHZaVHdvaVRVTG05UEc1c3MyZ2w4bHg4RXdGZUlJc295ZVFOejc1SU53TG9zemFhZ1Rjd1FXTmdyMzEzR3NRaW11T0lVR3VsUXNjWGpt?oc=5) · [KMPH Fox 26](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTBUQ3gzZHZkUkNObVFPdndFODlxUFJubWJYVjRVM2t3aGdHeUlCX213NEV3N0hWVm85dHlTWDhHM08xMnBvQXFxY0pHaXVXZlhnR3pheGhvS0NXNUdia3pTMldONkFHV0R2Q2R6MHY4YUxtM1NxeWp1amZ5NXprek1nRFByaWpGbFlLLVZJM0RyR1FCQ2c?oc=5)
 
 ---
 

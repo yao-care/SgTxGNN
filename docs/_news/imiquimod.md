@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imiquimod. 10 predicted indications."
 permalink: /news/imiquimod/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Imiquimod News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Imiquimod?">
-<strong>Imiquimod</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Imiquimod</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Imiquimod with the latest he
 <li>pre-malignant neoplasm</li>
 <li>benign neoplasm of buccal mucosa</li>
 <li>cervical neuroblastoma</li>
-<li>odontogenic cyst</li>
+<li class="indication-matched">odontogenic cyst<span class="indication-tag">📰 odontogenic cyst</span></li>
 <li>benign neoplasm of tongue</li>
 <li>nasopharyngeal teratoma</li>
 <li class="indication-matched">cystic neoplasm<span class="indication-tag">📰 cystic neoplasm</span></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Imiquimod with the latest he
 <p><a href="{{ '/drugs/imiquimod/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Peripheral calcifying odontogenic cyst: rare gingival finding in an older adult and brief review of the literature](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RMVRDN25JMlpESVlxU3ZtX2tYbjJibUYybTBFOGhqLW5JY3BBaENsc2pLVU9CLV96SE9vc0dNdzhhYmNHUFhuVzVwemZHbWRZckE2ZXRhaWdrRG12Wmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">odontogenic cyst</span>
+
+<span class="news-basis">Link: “odontogenic cyst” → predicted indication “odontogenic cyst” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RMVRDN25JMlpESVlxU3ZtX2tYbjJibUYybTBFOGhqLW5JY3BBaENsc2pLVU9CLV96SE9vc0dNdzhhYmNHUFhuVzVwemZHbWRZckE2ZXRhaWdrRG12Wmc?oc=5)
+
+---
 
 ### [Small Case Series Links Sinecatechins Regimens With Wart Clearance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjJKdGx3RnM1VzVDSk4yZ2Y0SnBpX1FHZjdiVWI1ckxGZS1tNzN4TWlZOUgyekZqMUdvZUJodm9hSGJuSkxyWDAyVlRPUllNM3REZHc4UWJ3c3pkdkw3NVk5eDM2Vi0xdmJFd201RV9EalFlV3lBYWd3WklxN0FQalRYNzU3ZnpQSnZOUkpoelpBeGNEWnc?oc=5)
 

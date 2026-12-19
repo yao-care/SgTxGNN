@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Trazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [Xenon’s azetukalner meets primary endpoint in Phase 3 depression trial](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
 
@@ -70,6 +70,16 @@ Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96
 <span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [HuffPost UK](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5)
+
+---
+
+### [This Mental Health Condition Is on the Rise—But It Takes an Average of 12 Years to Get a Diagnosis - Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzdHQWozQnMzbmh0S3VNQ3Y0RVhPMjM0QjNuUFcxa244bWNKenJkYm1Tdk41WHdZSlVTaDE2RG1VWWRLeTMzSGwta1p6bzRKNkM5cnhPLXBFTnNwWWpRMXpkb3FIcWRHdEhKUHNuM0tFNmZZZjg5ZGtUVjVBUnJVbmtoMmxhWHJ0Uy1fNGNfU2Y5UHAxTlhpbUZKV0VSdVNRS0M0ckIzSFBnY0hobE5sNktB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzdHQWozQnMzbmh0S3VNQ3Y0RVhPMjM0QjNuUFcxa244bWNKenJkYm1Tdk41WHdZSlVTaDE2RG1VWWRLeTMzSGwta1p6bzRKNkM5cnhPLXBFTnNwWWpRMXpkb3FIcWRHdEhKUHNuM0tFNmZZZjg5ZGtUVjVBUnJVbmtoMmxhWHJ0Uy1fNGNfU2Y5UHAxTlhpbUZKV0VSdVNRS0M0ckIzSFBnY0hobE5sNktB?oc=5)
 
 ---
 

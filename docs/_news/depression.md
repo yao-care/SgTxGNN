@@ -3,9 +3,9 @@ layout: default
 title: "major depressive disorder (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about major depressive disorder (depression). 23 articles, 2 related drugs."
+description: "Health news about major depressive disorder (depression). 24 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # major depressive disorder (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about major depressive disorder (depression)?">
-<strong>major depressive disorder (depression)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
+<strong>major depressive disorder (depression)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “major depressive disor
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Xenon’s azetukalner meets primary endpoint in Phase 3 depression trial](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
 
@@ -46,6 +46,14 @@ Source: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb
 2026-12-16
 
 Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96RXo0eTh5Y3JpZlYxNWF3WlhndG9rTThpRTU2LUtMbVdrclpScWJCMmgxRWw3aTQ5SXIyVkZHc2tlVGgyTDdIWVlkeVhWNktPckFB?oc=5)
+
+---
+
+### [This Mental Health Condition Is on the Rise—But It Takes an Average of 12 Years to Get a Diagnosis - Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzdHQWozQnMzbmh0S3VNQ3Y0RVhPMjM0QjNuUFcxa244bWNKenJkYm1Tdk41WHdZSlVTaDE2RG1VWWRLeTMzSGwta1p6bzRKNkM5cnhPLXBFTnNwWWpRMXpkb3FIcWRHdEhKUHNuM0tFNmZZZjg5ZGtUVjVBUnJVbmtoMmxhWHJ0Uy1fNGNfU2Y5UHAxTlhpbUZKV0VSdVNRS0M0ckIzSFBnY0hobE5sNktB?oc=5)
+
+2026-12-16
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzdHQWozQnMzbmh0S3VNQ3Y0RVhPMjM0QjNuUFcxa244bWNKenJkYm1Tdk41WHdZSlVTaDE2RG1VWWRLeTMzSGwta1p6bzRKNkM5cnhPLXBFTnNwWWpRMXpkb3FIcWRHdEhKUHNuM0tFNmZZZjg5ZGtUVjVBUnJVbmtoMmxhWHJ0Uy1fNGNfU2Y5UHAxTlhpbUZKV0VSdVNRS0M0ckIzSFBnY0hobE5sNktB?oc=5)
 
 ---
 
