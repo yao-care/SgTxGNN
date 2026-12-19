@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 
 ## Related News (50)
 
+### [Respiratory virus is circulating in Southern California this holiday season. What to know](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZEEzclpEcExPY3pMQkxpbjRtWWdnamtqMDBMdEI2MzNVVE5HTVJIeXpsRjg3OTRaSDNtVXJlTUFBeXMxS3lJdENTaVk3YXQ0SFp4Q29aYkZEaHp0WTVzb0ZtMlZPdmlKNXlJWlBfTXloNEhR0gF6QVVfeXFMTV9yVnZKc3dJenlqUFVjZXVLeEN6Qi1rS2E5T1JzTHUzV2FfTXgyeENEbGgyVEFxUmt4UlBzeExuNlh5X2JZOThpREFrc1dsRmx0Y2tVTjRGbklrNHVHNmxfc0praUJSZlVfZG9lNGVFR2JObHJQbHJEZFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [KTLA](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZEEzclpEcExPY3pMQkxpbjRtWWdnamtqMDBMdEI2MzNVVE5HTVJIeXpsRjg3OTRaSDNtVXJlTUFBeXMxS3lJdENTaVk3YXQ0SFp4Q29aYkZEaHp0WTVzb0ZtMlZPdmlKNXlJWlBfTXloNEhR0gF6QVVfeXFMTV9yVnZKc3dJenlqUFVjZXVLeEN6Qi1rS2E5T1JzTHUzV2FfTXgyeENEbGgyVEFxUmt4UlBzeExuNlh5X2JZOThpREFrc1dsRmx0Y2tVTjRGbklrNHVHNmxfc0praUJSZlVfZG9lNGVFR2JObHJQbHJEZFE?oc=5)
+
+---
+
 ### [Severe respiratory virus is circulating in California. ‘There are no vaccines’ - Sacramento Bee](https://news.google.com/rss/articles/CBMibEFVX3lxTFBZQkx1UEtxdEZERVM1dzhlQTBEa244TThZRXlPS1M5Vm5MOWJRZmxzVVJZN0I0R1dNNUFHZ3RuQW81OWJqcGc2MGFFUm1VbUl4NVhnOVRHNWZZaEJmVVZzQlZxT3E4enhzdzBuMQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">respiratory</span>
@@ -102,6 +112,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY
 <span class="news-basis">Link: “copd” → original (approved) indication</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
+
+---
+
+### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+---
+
+### [The Lancet Respiratory Medicine Publishes Positive Results](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
+
+2026-12-17 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
 
 ---
 
@@ -202,6 +232,16 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlNPUDdjdnBySTFOR25zZEw1SXdLUXhIWUl3REo3N0JHU2c3czRzWGFaVW90Z0ZKeHhGOHJ3cGlnMjZMY2NadmdtX3BTMWZBQUNlR3Q4RWhheHdkQkhpbld3cTkyVndlVkVFS05tNUlQS1ZhcXBFQ0lBQ3JJTXF0cm1JWjRITGl1MmdQNFJrLS10NGJJWVY2di1HOGp5ZjA?oc=5)
+
+---
+
+### [Adenovirus cases rising as Houston doctor warns of respiratory illness symptoms](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDh1U3ZYRGFGbVgtSWlfRGJMZXJyaHZqRXE2LVNPUm9zX1l3a3JHVURYMHRmejY4LTVTNEk5Mmx2ajNPcFVSSHB6dkxnVHlYMVR2RDhOR3F6OXcyazhyNlZSWDhXUTdzYnBiX3hpREpUZUpuZXpZOVRoSFFEZG1ib09PbU5FajB5M2xEYy1KWXpTQUlObTBSMHY2cC1YV0ViMmFHcTc1OUtrVnE1UFM3M0EwRGlhaEJmb1pfYVdvVEY0Y0ZhOWFTeTYxMUd2R0M3enhicGFZMzdDT0w1WlQyZ1ozcTk2Y1R0czZZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [KHOU](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDh1U3ZYRGFGbVgtSWlfRGJMZXJyaHZqRXE2LVNPUm9zX1l3a3JHVURYMHRmejY4LTVTNEk5Mmx2ajNPcFVSSHB6dkxnVHlYMVR2RDhOR3F6OXcyazhyNlZSWDhXUTdzYnBiX3hpREpUZUpuZXpZOVRoSFFEZG1ib09PbU5FajB5M2xEYy1KWXpTQUlObTBSMHY2cC1YV0ViMmFHcTc1OUtrVnE1UFM3M0EwRGlhaEJmb1pfYVdvVEY0Y0ZhOWFTeTYxMUd2R0M3enhicGFZMzdDT0w1WlQyZ1ozcTk2Y1R0czZZ?oc=5)
 
 ---
 
@@ -492,46 +532,6 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMivwFBVV95cUxORVBoc3F
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [GuruFocus](https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDliLTBpbWhoN3V1WTg0UnBNY0NMcEZzSFJOS3FMZ1haYnRxNTFDcWRDZzY5UklxY1ROSzZzTDdyTzNUWlVkR1pCdGJBSGhQRlpkckh3UU1GRDMwOE9ISkxQeVRMalY2NHIta2N5MDRTcDl2T000UkZweW5JNWVDQUl2eEpYU183eUtCbGc3dmJJSGhodF9FbXFLaVV6WU5rVjV3UFo3SExZUno2cVlXS0FSbmVmR2gtT09jNFln?oc=5)
-
----
-
-### [Allopurinol Dose Escalation Safe Despite Mild Liver Enzyme Elevation in Gout: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFBsVmlnS2ZrRUNaX1A0Z3BWNnp5UEE4U1M3UWtHd3gyRkdacXplX0VXZ2h3Tk11VlhoTEtZMlA3YnFBaVcteU0xcktfWkxVY0FQNTFSUkRiMW1RbWRCSjZGZVNIYUhrSnpaYkIzU3o0TnpRRDE2QXgzN0E5alR2QmNHajdlZWNBLVBtcTA4TjJuRXBGc2dRTjdGTDFQcVUtYTA1N19Fd3hBZnFjdi1CT3ZFejhGOVNyRkw1T2hlWnV6dHFmczVrTWE3R252aW5F0gHWAUFVX3lxTE5MN1ZhYnMwVzhGei1Xb0JMSGtPaVI4VEJ2RGY3ZE5SZXJ4bHdQSmloYlgxOWd3eENwYkd5Z004SkZIdm04bjRndDlRd0Z3LUFPNkROZU1FYUp1MUNXVlpKSzI4RU50SkMxMkVoWUdVdXZ2LWdKb3RYRGZSLVJIWWpfT19MbjNzeEFPRjdvSDJ1MGpjWnpEZlZwSHFzWHNFbmI5azgtZ1dpN3RfdXJxSVJiUWMwT3NRbWNkbG1adlZNb0I0NmZnNEVEUWlkdnlkLUxxZWpqNlE?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFBsVmlnS2ZrRUNaX1A0Z3BWNnp5UEE4U1M3UWtHd3gyRkdacXplX0VXZ2h3Tk11VlhoTEtZMlA3YnFBaVcteU0xcktfWkxVY0FQNTFSUkRiMW1RbWRCSjZGZVNIYUhrSnpaYkIzU3o0TnpRRDE2QXgzN0E5alR2QmNHajdlZWNBLVBtcTA4TjJuRXBGc2dRTjdGTDFQcVUtYTA1N19Fd3hBZnFjdi1CT3ZFejhGOVNyRkw1T2hlWnV6dHFmczVrTWE3R252aW5F0gHWAUFVX3lxTE5MN1ZhYnMwVzhGei1Xb0JMSGtPaVI4VEJ2RGY3ZE5SZXJ4bHdQSmloYlgxOWd3eENwYkd5Z004SkZIdm04bjRndDlRd0Z3LUFPNkROZU1FYUp1MUNXVlpKSzI4RU50SkMxMkVoWUdVdXZ2LWdKb3RYRGZSLVJIWWpfT19MbjNzeEFPRjdvSDJ1MGpjWnpEZlZwSHFzWHNFbmI5azgtZ1dpN3RfdXJxSVJiUWMwT3NRbWNkbG1adlZNb0I0NmZnNEVEUWlkdnlkLUxxZWpqNlE?oc=5)
-
----
-
-### [Full text: Does an innovative approach to inhalation therapy in asthma and chronic obstructive pulmonary disease translate into clinical benefits? An analysis of data on ease of use, patient preferences, and error rates in the handling of the Spiromax® inhaler b](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNbi11Zk1Ycm5LUlduTWx2V1VnTk13dnktSE1rTnR0ZUdySnp5bmhtZjVyRGNkUERfLVFyckdjbm5JTWpwbDBNckFIcVNSUFNjOXhadElVdVF1RTlTc2FuN3FaeGE3eVZCSTZoZVJvOXNPMDFpSkFUQlAxMS1RYlJneUMzcmtPNlZTbFl0dExvRVJtQ2hhbG1lX0x0c1ZMY05fME40cXNQam96Wld0SmFfTFd0Y3F6RnhnUElYNi1yT1l5bG1PTDBXNWMxWXVpZHZ2V3F4Z2I5a3NZWXU2VXhfdWc4MU8zVGQxTVVIb2Y2bHZpNE0wem5aRlF1bkxod3Y4MTdlYTNfMGhPUktUdlVjT0lfbWJPZ3NvWjQ2WExGYjc0cXpicV9UZFFwc1lFQ1dSU3BTcnZ6QXNCeEVaVTFEU1pWT3dvTjlqcVJ0d0wwM0thQ3ZxOUFvT3NsdWV3VjJh?oc=5)
-
-2026-12-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
-
-<span class="news-basis">Link: “chronic obstructive pulmonary disease” → original (approved) indication</span>
-
-Source: [Termedia](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNbi11Zk1Ycm5LUlduTWx2V1VnTk13dnktSE1rTnR0ZUdySnp5bmhtZjVyRGNkUERfLVFyckdjbm5JTWpwbDBNckFIcVNSUFNjOXhadElVdVF1RTlTc2FuN3FaeGE3eVZCSTZoZVJvOXNPMDFpSkFUQlAxMS1RYlJneUMzcmtPNlZTbFl0dExvRVJtQ2hhbG1lX0x0c1ZMY05fME40cXNQam96Wld0SmFfTFd0Y3F6RnhnUElYNi1yT1l5bG1PTDBXNWMxWXVpZHZ2V3F4Z2I5a3NZWXU2VXhfdWc4MU8zVGQxTVVIb2Y2bHZpNE0wem5aRlF1bkxod3Y4MTdlYTNfMGhPUktUdlVjT0lfbWJPZ3NvWjQ2WExGYjc0cXpicV9UZFFwc1lFQ1dSU3BTcnZ6QXNCeEVaVTFEU1pWT3dvTjlqcVJ0d0wwM0thQ3ZxOUFvT3NsdWV3VjJh?oc=5)
-
----
-
-### [Data Support Genetic Variant Screening Before Starting Allopurinol for Gout - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
-
-2026-12-09 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
-
----
-
-### [LA28's ultimate races: Noah Lyles, Julien Alfred, Gout Gout, Melissa Jefferson-Wooden, Letsile Tebogo and Sha'Carri Richardson set for epic sprint showdowns](https://news.google.com/rss/articles/CBMifEFVX3lxTE03bzZQRzBtUGg1bmM5VldOajZZYllfSkRtNWFfbFJhMlFuWVZLWWNkejktTEU0Tm1iTlBoN29UbUlDdDhRYmY2ZVNOWDQ0QS1JRkhMZDZTaElXOTFYbHZ2a1hXcmpOY1lpNG5Nei1JcnB5ZnlCWXlWMkFJNjM?oc=5)
-
-2026-12-09 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Olympics](https://news.google.com/rss/articles/CBMifEFVX3lxTE03bzZQRzBtUGg1bmM5VldOajZZYllfSkRtNWFfbFJhMlFuWVZLWWNkejktTEU0Tm1iTlBoN29UbUlDdDhRYmY2ZVNOWDQ0QS1JRkhMZDZTaElXOTFYbHZ2a1hXcmpOY1lpNG5Nei1JcnB5ZnlCWXlWMkFJNjM?oc=5)
 
 ---
 

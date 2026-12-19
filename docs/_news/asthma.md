@@ -3,9 +3,9 @@ layout: default
 title: "airway (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about airway (asthma). 13 articles, 3 related drugs."
+description: "Health news about airway (asthma). 15 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # airway (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about airway (asthma)?">
-<strong>airway (asthma)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
+<strong>airway (asthma)</strong> currently has <strong>15 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “airway” and lists th
 </ul>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [New study looks at managing multiple conditions for people living with severe asthma - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+2026-12-18
+
+Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+---
 
 ### [MHRA recalls asthma and COPD tablets over seizure 'increased risk' - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
 
@@ -54,6 +62,14 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2
 2026-12-15
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWZ0TnluQjdSREJLdlNjZG1EV2VqWE5IWF9CWW5UOFp3SEd4aDhzaDdjblBuOEtHQXZ0UTh4dFU5ZU4zZkc4SHY0Q2RXbmpqU3VROURZOWRWNzF3QjE0aTlwTzF0enVjSkZyODZOSmN6ZHBjX1MzSDZVdS1jMThlQW9GR2pTd9IBiwFBVV95cUxQVzU1VHhsUVJJZ3daMUdDU1BBaExLSWQ1bkJMQWxuTlZUclRwWU5WbkswUllMZW9YYWJFNjhWMldjd09oMGROaGRYbkFmS19rVk9IQm5xR211VjRFQ0szSEt3YW80UmhESFR6bE05WGlvQmhIWTVaYXFWdTBYVXg4SllrSlRlb0NpUlBZ?oc=5)
+
+---
+
+### [Santiago Quirce calls for more efficient treatments for severe asthma and rhinosinusitis](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2dqTnh6djYtRU82bDZ5ZlZHV2FHNi1fV2xURlBsR0RlUzFJeFZ3M0d1MUdMSHk4cUR4cjlLOF9QQnlNUmNJOG5fX0VKbF9jdlRaeXVuWmRTN1dEQjg0SURiZUhJREhTeTQ2MV9fWjUxSDFDNXpvd3FpdUNubmtwZEhjYTY5b083aXFmaFhkTGlRRi1OSWt1NkUwS0pzTW1sRUdsS0llSWNlWHpQLWpFU0R4c1hvOTA1ck5sWkh4cUhHZ9IBxwFBVV95cUxQcEQ1MXJ5VC1kczlRXy1KUGplS3V2RUY1X2ZOamNYTllsLW8wSEdRV0JYSU80blVaSXNPYnFyd1piOVhNS2Fud1pyTlU2WXZlQ3pBdk9zRG1xMVFDMy1UUnRUaFlRMXdGUHYwZVluYkZoSVAtOXJlUlIwcUswSDBTYkpFb29pZ3JySmF3Szh5cUZ2NENhVmNfN3RuMWU1bld4Y0ZlbFR1dWp4ZUFTOXFydEFoVmVuRHpndzVSWU5mRnhuVkUwZERj?oc=5)
+
+2026-12-14
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2dqTnh6djYtRU82bDZ5ZlZHV2FHNi1fV2xURlBsR0RlUzFJeFZ3M0d1MUdMSHk4cUR4cjlLOF9QQnlNUmNJOG5fX0VKbF9jdlRaeXVuWmRTN1dEQjg0SURiZUhJREhTeTQ2MV9fWjUxSDFDNXpvd3FpdUNubmtwZEhjYTY5b083aXFmaFhkTGlRRi1OSWt1NkUwS0pzTW1sRUdsS0llSWNlWHpQLWpFU0R4c1hvOTA1ck5sWkh4cUhHZ9IBxwFBVV95cUxQcEQ1MXJ5VC1kczlRXy1KUGplS3V2RUY1X2ZOamNYTllsLW8wSEdRV0JYSU80blVaSXNPYnFyd1piOVhNS2Fud1pyTlU2WXZlQ3pBdk9zRG1xMVFDMy1UUnRUaFlRMXdGUHYwZVluYkZoSVAtOXJlUlIwcUswSDBTYkpFb29pZ3JySmF3Szh5cUZ2NENhVmNfN3RuMWU1bld4Y0ZlbFR1dWp4ZUFTOXFydEFoVmVuRHpndzVSWU5mRnhuVkUwZERj?oc=5)
 
 ---
 

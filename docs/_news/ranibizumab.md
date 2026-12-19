@@ -203,6 +203,16 @@ Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMie0FVX3lxT
 
 ---
 
+### [Smoking Raises Type 2 Diabetes Risk and Damages the Pancreas More Than Alcohol, Internist Says](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
+
+---
+
 ### [FDA Approves Oral GLP-1 Drug for Type 2 Diabetes​‌ - Technology Networks](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcE9wSzdfemNEM3dJRUhPVVU1V0gzVnFaVWM1M1FHMTdyenF5Y2VQQlRJV0ZZUUZnQ2Fzd09Yc2hYcXg2WlplN2ZjZGdTckVucjFMTWdLNEdqcFZrd3lFSWt4RWh6a1FYZFBuYTVmZmxwZUhjYmZEOEN1VDk3MmltaUUzZE9kc3d0WlZNN3J5ZTkyajlKZVZScHBfX3NMdGc?oc=5)
 
 2026-12-14 <span class="news-indication-tag">diabetes</span>
@@ -230,6 +240,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSW
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUG5oLW1mRDJwckJVX2hDb3JQZFhLQTdGNVkwZFNzNGZ0SDdYRUVIVWtHQ1kyVTY5bFJhSUtmZ2tJclhrZGRaTHRzRVI1Ui1XVUFqMWFIenVtay05eFRrNGU3dFF3ZkN1MEZwcHNBNkw1R29jY2ZCeVNhSThwdllNTGlKV3JvMDAxTUs4Y3hQblEzVVdNb0ptakFKX3VDVG83YnNF?oc=5)
+
+---
+
+### [Eye disease - Retinal Detachment, Symptoms, Treatment](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">retinal detachment</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “retinal detachment” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Vanuatu Daily Post](https://news.google.com/rss/articles/CBMiigJBVV95cU
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUhOY1E5d2RteGV4MWk2TDRJVXF3MnRSVU81Sy1GUUtaQjhxdHZibGxINldEdERlQnhXUU1MQWptaGRxR0EyMzZ2LXdsbnY4X05LRXJvRGd3bFJMc19xX0FYa2d1c0x0Zk93cEFzRGFybkg5a2FGWFVtQ2tUZEwwdw?oc=5)
-
----
-
-### [Novo Nordisk Expands Diabetes Portfolio With Highest-Dose Ozempic Pill](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekhGNkRGOXFTN1VKWEkzeWtoSExscXhiNFAwQV9LUnJycFhiVlh5dHEwZzRKX1lJcnQ0Q1g3TTFSTDM0bTd2OVpGaktPTDhDWkIwbEJlMXVKZkdlMHd5TEp2YmJuM2FYamRsal9jS1dWVXlLd1NnV3Qxb1piRFdEeW5nVldhNlZEVk5KVUdBN095dlNnTmJSMDc5N05COE41aXI3N2RVbDhFaDhJalBsek56d18weVRPX1FR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Benzinga](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekhGNkRGOXFTN1VKWEkzeWtoSExscXhiNFAwQV9LUnJycFhiVlh5dHEwZzRKX1lJcnQ0Q1g3TTFSTDM0bTd2OVpGaktPTDhDWkIwbEJlMXVKZkdlMHd5TEp2YmJuM2FYamRsal9jS1dWVXlLd1NnV3Qxb1piRFdEeW5nVldhNlZEVk5KVUdBN095dlNnTmJSMDc5N05COE41aXI3N2RVbDhFaDhJalBsek56d18weVRPX1FR?oc=5)
-
----
-
-### [Key Drivers of the Diabetic Foot Ulcer Market: Impact of the Aging](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
 
 ---
 

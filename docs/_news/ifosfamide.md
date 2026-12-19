@@ -54,6 +54,16 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQ
 
 ---
 
+### [AI-Grade Refines Distant Recurrence Risk in Node-Negative, ER-Positive Breast Cancer](https://news.google.com/rss/articles/CBMisgFBVV95cUxNc3FIZlBPSWtYcHNFcC1leXAzbE9LVlN4ZHZVTDRDLW9CTXIwNjdMSkdETFVGY3FPazZGNTFhRU05QmViTlpBZjdGY2Z2ODJyVVUwa0VoRl9Tdm12REJYUmNQRkd0Uk9CQTk3dGE4aFpBQkJUZkJjZFZneXdwZ09pcG5wNC03N1J6bmhIalp0NkJ6cGpvSWN1elpVSko2ZjhTQno3b1czdEMtMTNpemd4cVpB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNc3FIZlBPSWtYcHNFcC1leXAzbE9LVlN4ZHZVTDRDLW9CTXIwNjdMSkdETFVGY3FPazZGNTFhRU05QmViTlpBZjdGY2Z2ODJyVVUwa0VoRl9Tdm12REJYUmNQRkd0Uk9CQTk3dGE4aFpBQkJUZkJjZFZneXdwZ09pcG5wNC03N1J6bmhIalp0NkJ6cGpvSWN1elpVSko2ZjhTQno3b1czdEMtMTNpemd4cVpB?oc=5)
+
+---
+
 ### [SABCS 2026: Big doings in breast cancer research - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGN0cFh2akNIU2djYmN4NS0xdXhQTThiZkxqY2NiWUQ5Y3BvYVptSWlrekEwdlhLMW1aMjY0MS1jTkNweGRvS3JDc01fNG80NVh1dEg3YW9GNGtHbWdCdWtuZFdHNEdhZWJacHRqNFJBWG5Rc0YwM1JvUE93clBxM1NfXzhRRHVTQTdsOU12UkwzUFFScEVtZHB5S1VNaGFreWlNOTBR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -71,6 +81,16 @@ Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbXlGRWY2U09Wb3loNmRQaUtCMVRDV3UzanNrd1hYeWdkUDVnWnVtUkZWQl9FYTVLajd3cjd2ZVhRZGJJTWtzamtKYm10cF9FX1pNT2tvYV9VdXRzby1LMXZmZ0xwUHBHZUE?oc=5)
+
+---
+
+### [AI-Grade Shows Prognostic Power in NSABP B-20 Breast Cancer - Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [American Association for Cancer Research (AACR)](https://news.google.co
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZy1HenR3WkY0Qk16N29uSXdRRHkzTl9VSWpld283UkhZOXhHZ0MwVjc4N3RJSWs2TVFGUnlLUTFSNFZ5am1mQ0kxTmFkYWtTYVlZWE00QmJGcDdMOEptQnJROUJXazFPLUhudC1KbXZiUHlBaXlpbnpUTmYzcjJ6S0N5ZEFwQQ?oc=5)
-
----
-
-### [SABCS 2026: Early Study Findings Suggest Neoadjuvant T-DXd as Possible Alternative to Chemotherapy-Based Regimen for HER2-Positive Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMimwJBVV95cUxQUG5wUlZLUlhvcEhKWGhkbVVwR09NOFRKU25lcU5wQm04dThGYnhqejFVYTlkaDNlT3lwSDhHMl9FWnJ4N3hkRFpJVzY5Ym5GeVQzYWh0YU1jN1VfYnZKWnNNb1NzRmxlVjQ3OGpWZXhUcUdDaDduU3NUZGlVQWxQR0ZTb093MlY1eXlUMkhHNjNGYWlMN3RoQm5XQVFLNTZGTGx1NEhpa05XYzdfbnM4Rk1oTXE0ck8xMlhsNkJYYW5WVUtGZ3pHUzJ0dFJQaFI0MzVjZGJoNm9KNl8wemtwVzZ1TG45Y3gtTVJNNElkeXc3c2p5UC1UNlZjaHViMlBXV09jWW1Sb3VtNmVQQ1BZblRtNGh4NGhLaURZ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMimwJBVV95cUxQUG5wUlZLUlhvcEhKWGhkbVVwR09NOFRKU25lcU5wQm04dThGYnhqejFVYTlkaDNlT3lwSDhHMl9FWnJ4N3hkRFpJVzY5Ym5GeVQzYWh0YU1jN1VfYnZKWnNNb1NzRmxlVjQ3OGpWZXhUcUdDaDduU3NUZGlVQWxQR0ZTb093MlY1eXlUMkhHNjNGYWlMN3RoQm5XQVFLNTZGTGx1NEhpa05XYzdfbnM4Rk1oTXE0ck8xMlhsNkJYYW5WVUtGZ3pHUzJ0dFJQaFI0MzVjZGJoNm9KNl8wemtwVzZ1TG45Y3gtTVJNNElkeXc3c2p5UC1UNlZjaHViMlBXV09jWW1Sb3VtNmVQQ1BZblRtNGh4NGhLaURZ?oc=5)
-
----
-
-### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 20 articles, 2 related drugs."
+description: "Health news about ovarian cancer. 21 articles, 2 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>20 news articles</strong> and 2 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Simvastatin Trial Misses Feasibility Target in Recurrent Ovarian Cancer](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzRlQ1lPNjg3TS1uVkp2eUlaT2x1T2xoQmRISzg4UFQ3dDlvY1BjZGpROGdkalJzc3ZhT1BCODVTYW5lVGZld3dfVnRNazFFRWdrUEdPZWRTRlJUTURUV0ZCNXNQMmRFQXlzM0dud3lkSGdMZE43d2FYRUxvd3RYZ0NXYnZCNHltTEY3aWo2YUFRRnZHaTJ1MjBXMXQ?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzRlQ1lPNjg3TS1uVkp2eUlaT2x1T2xoQmRISzg4UFQ3dDlvY1BjZGpROGdkalJzc3ZhT1BCODVTYW5lVGZld3dfVnRNazFFRWdrUEdPZWRTRlJUTURUV0ZCNXNQMmRFQXlzM0dud3lkSGdMZE43d2FYRUxvd3RYZ0NXYnZCNHltTEY3aWo2YUFRRnZHaTJ1MjBXMXQ?oc=5)
+
+---
 
 ### [Ovarian Cancer Subtypes Show Different Immune Profiles and Survival](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRldlUkdVaFYxdTRPWG1fWGN2NTUyNHlkbUoyOURFZTJIc0ExcDhIWHp2Zk1aNzFHTXpoN2JFRExZNW5HT216UnlxT08xeHVzdExGcjhfMUVBanI2Y1IyYWJ3TXNVSXJya2xVRnJDR0RHS0ZZdW9jS01aamtVVFJuUnFtNkhBZFhNYXV1NjJmMmYyYzRQcUww?oc=5)
 

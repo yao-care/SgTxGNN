@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Revefenacin. 1 predicted indications."
 permalink: /news/revefenacin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Revefenacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Revefenacin?">
-<strong>Revefenacin</strong> currently has <strong>36 news articles</strong>, with 1 predicted indications.
+<strong>Revefenacin</strong> currently has <strong>40 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Revefenacin with the latest 
 <p><a href="{{ '/drugs/revefenacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (40)
+
+### [Respiratory virus is circulating in Southern California this holiday season. What to know](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZEEzclpEcExPY3pMQkxpbjRtWWdnamtqMDBMdEI2MzNVVE5HTVJIeXpsRjg3OTRaSDNtVXJlTUFBeXMxS3lJdENTaVk3YXQ0SFp4Q29aYkZEaHp0WTVzb0ZtMlZPdmlKNXlJWlBfTXloNEhR0gF6QVVfeXFMTV9yVnZKc3dJenlqUFVjZXVLeEN6Qi1rS2E5T1JzTHUzV2FfTXgyeENEbGgyVEFxUmt4UlBzeExuNlh5X2JZOThpREFrc1dsRmx0Y2tVTjRGbklrNHVHNmxfc0praUJSZlVfZG9lNGVFR2JObHJQbHJEZFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [KTLA](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZEEzclpEcExPY3pMQkxpbjRtWWdnamtqMDBMdEI2MzNVVE5HTVJIeXpsRjg3OTRaSDNtVXJlTUFBeXMxS3lJdENTaVk3YXQ0SFp4Q29aYkZEaHp0WTVzb0ZtMlZPdmlKNXlJWlBfTXloNEhR0gF6QVVfeXFMTV9yVnZKc3dJenlqUFVjZXVLeEN6Qi1rS2E5T1JzTHUzV2FfTXgyeENEbGgyVEFxUmt4UlBzeExuNlh5X2JZOThpREFrc1dsRmx0Y2tVTjRGbklrNHVHNmxfc0praUJSZlVfZG9lNGVFR2JObHJQbHJEZFE?oc=5)
+
+---
 
 ### [Severe respiratory virus is circulating in California. ‘There are no vaccines’ - Sacramento Bee](https://news.google.com/rss/articles/CBMibEFVX3lxTFBZQkx1UEtxdEZERVM1dzhlQTBEa244TThZRXlPS1M5Vm5MOWJRZmxzVVJZN0I0R1dNNUFHZ3RuQW81OWJqcGc2MGFFUm1VbUl4NVhnOVRHNWZZaEJmVVZzQlZxT3E4enhzdzBuMQ?oc=5)
 
@@ -72,6 +82,26 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUhyYlNY
 <span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
+
+---
+
+### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+---
+
+### [The Lancet Respiratory Medicine Publishes Positive Results](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
+
+2026-12-17 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
 
 ---
 
@@ -142,6 +172,16 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlNPUDdjdnBySTFOR25zZEw1SXdLUXhIWUl3REo3N0JHU2c3czRzWGFaVW90Z0ZKeHhGOHJ3cGlnMjZMY2NadmdtX3BTMWZBQUNlR3Q4RWhheHdkQkhpbld3cTkyVndlVkVFS05tNUlQS1ZhcXBFQ0lBQ3JJTXF0cm1JWjRITGl1MmdQNFJrLS10NGJJWVY2di1HOGp5ZjA?oc=5)
+
+---
+
+### [Adenovirus cases rising as Houston doctor warns of respiratory illness symptoms](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDh1U3ZYRGFGbVgtSWlfRGJMZXJyaHZqRXE2LVNPUm9zX1l3a3JHVURYMHRmejY4LTVTNEk5Mmx2ajNPcFVSSHB6dkxnVHlYMVR2RDhOR3F6OXcyazhyNlZSWDhXUTdzYnBiX3hpREpUZUpuZXpZOVRoSFFEZG1ib09PbU5FajB5M2xEYy1KWXpTQUlObTBSMHY2cC1YV0ViMmFHcTc1OUtrVnE1UFM3M0EwRGlhaEJmb1pfYVdvVEY0Y0ZhOWFTeTYxMUd2R0M3enhicGFZMzdDT0w1WlQyZ1ozcTk2Y1R0czZZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [KHOU](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDh1U3ZYRGFGbVgtSWlfRGJMZXJyaHZqRXE2LVNPUm9zX1l3a3JHVURYMHRmejY4LTVTNEk5Mmx2ajNPcFVSSHB6dkxnVHlYMVR2RDhOR3F6OXcyazhyNlZSWDhXUTdzYnBiX3hpREpUZUpuZXpZOVRoSFFEZG1ib09PbU5FajB5M2xEYy1KWXpTQUlObTBSMHY2cC1YV0ViMmFHcTc1OUtrVnE1UFM3M0EwRGlhaEJmb1pfYVdvVEY0Y0ZhOWFTeTYxMUd2R0M3enhicGFZMzdDT0w1WlQyZ1ozcTk2Y1R0czZZ?oc=5)
 
 ---
 

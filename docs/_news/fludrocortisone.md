@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludrocortisone. 8 predicted indications."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Fludrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>14 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>15 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Review Maps Senescence Pathways Across Four Age-Related Eye Diseases](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDZmeS1MaDVEMXFqMFJ3THdjWkdETlNKSER5Qm9jTlFaaV9XRXJhYVJDOWlKNXJ0US1va1lNUXcxZ0R0NEdqSWUzQWNpVmIyM29GcGpLOHR6cmFFNXVvSkQ2MzlzdkQ0bTRUTzdEODhlbEhFa2M4MWg5WFJ5dFRsT3kyMG92cV85N2F5Q0xsa0pidGZNeEtwZw?oc=5)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <span class="news-basis">Link: “eye diseases” → predicted indication “eye disease” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDZmeS1MaDVEMXFqMFJ3THdjWkdETlNKSER5Qm9jTlFaaV9XRXJhYVJDOWlKNXJ0US1va1lNUXcxZ0R0NEdqSWUzQWNpVmIyM29GcGpLOHR6cmFFNXVvSkQ2MzlzdkQ0bTRUTzdEODhlbEhFa2M4MWg5WFJ5dFRsT3kyMG92cV85N2F5Q0xsa0pidGZNeEtwZw?oc=5)
+
+---
+
+### [Eye disease - Retinal Detachment, Symptoms, Treatment](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">retinal detachment</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
 
 ---
 
