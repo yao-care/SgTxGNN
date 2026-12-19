@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Selegiline. 4 predicted indications."
 permalink: /news/selegiline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Selegiline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Selegiline?">
-<strong>Selegiline</strong> currently has <strong>10 news articles</strong>, with 4 predicted indications.
+<strong>Selegiline</strong> currently has <strong>11 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Selegiline with the latest h
 <p><a href="{{ '/drugs/selegiline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Data Trends: Schizophrenia Trends in the US: Burden, Care Gaps, and Treatment Advances](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGZMT0xHM3k2bzFZay11T0ljM2Z0SjBMWl9NTVowY1JSYjlyLUkybDdqWmp5cjdjMjVKcE1WT2w1SGRGbVFxWGlhN3pIaUJDVl9UWjRVZnVBZm5IU0lueUJ4SmZ0WXBLcHVkd2pIOVA0aTl0c29nVlVLRGRETWRrTXh0cGRwQXFtXzZ3WGZQaHpnT19DN1hGdnJmQ1pxZTdLLUd0S0NQaEI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGZMT0xHM3k2bzFZay11T0ljM2Z0SjBMWl9NTVowY1JSYjlyLUkybDdqWmp5cjdjMjVKcE1WT2w1SGRGbVFxWGlhN3pIaUJDVl9UWjRVZnVBZm5IU0lueUJ4SmZ0WXBLcHVkd2pIOVA0aTl0c29nVlVLRGRETWRrTXh0cGRwQXFtXzZ3WGZQaHpnT19DN1hGdnJmQ1pxZTdLLUd0S0NQaEI?oc=5)
+
+---
 
 ### [Study Finds More Negative Gray Matter Deviations in Schizophrenia Spectrum Disorders](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
 

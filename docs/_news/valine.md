@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Valine. 10 predicted indications."
 permalink: /news/valine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Valine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Valine?">
-<strong>Valine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Valine</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Valine with the latest healt
 <li>angle-closure glaucoma</li>
 <li>hyperthyroidism</li>
 <li>aqueous misdirection</li>
-<li>traumatic glaucoma</li>
+<li class="indication-matched">traumatic glaucoma<span class="indication-tag">📰 traumatic glaucoma</span></li>
 <li>neovascular glaucoma</li>
 <li>glaucomatous atrophy of optic disc</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Valine with the latest healt
 <p><a href="{{ '/drugs/valine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">retinal detachment</span> <span class="news-indication-tag">traumatic glaucoma</span>
+
+<span class="news-basis">Link: “traumatic glaucoma” → predicted indication “traumatic glaucoma” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+---
 
 ### [CHMP recommends approval of Dr. Falk Pharma’s norucholic acid (Yorlivi®) in primary sclerosing cholangitis - The Manila Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFlkR0l1NV9RUVozaXJtV0RvREFpYk1tcDZYM1laQllmXzBIalFkd093bHpEWmxUREhLZ2VNTXhVR1R2Y2pSVkV0WWhHX3Q4TFlEZGNpVlh6VUVkby1feGRNTE52cDV0S1ZYVW9rbGRycHVvQU5pSXZoSFlWeGpsdDNSUU80YXpMMFloVENlZnNIa0ktMXBnSXVTZmZ0amZpWUZqejJSMU0zbnlmV2MzcUpHR1k5YXlpeF92S0VSX295a2VBMTVaXzI2Z1FsbnlNX3VsVnZ0UzFDREtJa1RPVFlScW15Z2kyVXJBZjJRa19aWjdxSWdvUDA2T1dzcFZDalM1X3dn0gGLAkFVX3lxTFBZR1hya01ENy16dThiM29Ud3NLdk1kQmMyeGN1dGhkR1RibzdTQXFVYjlycFVWeklqUkNRYjJVS3RkY2xfLTBZaXdxcndUcExoMTJabjJ2dDBBWXFfS1RjNGNvSHBQcFQzVi15blpoZ3ZBdnR5UXA4MUxtUkduWTFuX0V4MnZlTmNVYVM4UkI3RllLam1uenpMckktYThrdDRDRENmem8teGlmYV9vdTFJTXVWeC1ZaDJEQXhzcVoxeHBqanhvTDBHdDdmREt1VldrTjZtdExMTHRkaGVNSnQxbWNhbTZGTzdHNkZlbFhMSkpqR0JsaE5UaHc5eWhXb1ZkVmNfU1QtMEZnNA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Olanzapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>43 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>44 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
 
 ### [Gene-expression patterns align with cortical differences in adult bipolar disorder](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
 
@@ -63,6 +63,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “olanzapine” → the news mentions this drug</span>
 
 Source: [Fact.MR](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXRUtPMVNRNlpiVklINzBld3NJenJKWnpaOU40OExQV09EbGlvQklEUEtDWGFIbFhuMnRVcjFPYTk1R2c4aWVDX1QwMlYzMUNHOWlWc1pFYU5qVUE?oc=5)
+
+---
+
+### [Data Trends: Schizophrenia Trends in the US: Burden, Care Gaps, and Treatment Advances](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGZMT0xHM3k2bzFZay11T0ljM2Z0SjBMWl9NTVowY1JSYjlyLUkybDdqWmp5cjdjMjVKcE1WT2w1SGRGbVFxWGlhN3pIaUJDVl9UWjRVZnVBZm5IU0lueUJ4SmZ0WXBLcHVkd2pIOVA0aTl0c29nVlVLRGRETWRrTXh0cGRwQXFtXzZ3WGZQaHpnT19DN1hGdnJmQ1pxZTdLLUd0S0NQaEI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGZMT0xHM3k2bzFZay11T0ljM2Z0SjBMWl9NTVowY1JSYjlyLUkybDdqWmp5cjdjMjVKcE1WT2w1SGRGbVFxWGlhN3pIaUJDVl9UWjRVZnVBZm5IU0lueUJ4SmZ0WXBLcHVkd2pIOVA0aTl0c29nVlVLRGRETWRrTXh0cGRwQXFtXzZ3WGZQaHpnT19DN1hGdnJmQ1pxZTdLLUd0S0NQaEI?oc=5)
 
 ---
 

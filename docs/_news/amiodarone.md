@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amiodarone. 9 predicted indications."
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Amiodarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Amiodarone?">
-<strong>Amiodarone</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
+<strong>Amiodarone</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Amiodarone with the latest h
 <p><a href="{{ '/drugs/amiodarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (34)
+
+### [PFAS Mixtures Linked to Hyperuricemia in a U.S. Adult Survey](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2liMG5wek5tUnZpLTkwdmNzbHNOU010dU5IVWE4elVxN3NCRkR0bTZxVFhvX2t6MUw2Y0xhWGVSMWlqYmd3UE01YWpOX2F5cnNUN1k1aURSLTA0MEpGeDFOdVVvQ1B6b0NyVEhjTnF2Q084N2NydDVRdDZZOXQwenE0WF9NZW9jRWY1Wg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hyperuricemia</span>
+
+<span class="news-basis">Link: “hyperuricemia” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2liMG5wek5tUnZpLTkwdmNzbHNOU010dU5IVWE4elVxN3NCRkR0bTZxVFhvX2t6MUw2Y0xhWGVSMWlqYmd3UE01YWpOX2F5cnNUN1k1aURSLTA0MEpGeDFOdVVvQ1B6b0NyVEhjTnF2Q084N2NydDVRdDZZOXQwenE0WF9NZW9jRWY1Wg?oc=5)
+
+---
+
+### [Study Links Body Composition and Fatty Liver Through Uric Acid, Insulin](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
+
+---
+
+### [Two Milk-Derived Bacterial Strains Lowered Uric Acid in Worms](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2dscVpVOHdKa052am1qZVlrYTk4R1NRR1FrRWZIUDRqLXB1ODRRWmRZeWlfV1MxbklYbHcyZ2RyNnp3UmhuaHNXMFlLcXFpTTlkcTFNaURXcWloUVJ5eTZmZHpsdjVVVTVrSmUta3pzb3dNaVE2M0NDUXVrZTRZcE50SFFTTU5KNkNaLXoydw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2dscVpVOHdKa052am1qZVlrYTk4R1NRR1FrRWZIUDRqLXB1ODRRWmRZeWlfV1MxbklYbHcyZ2RyNnp3UmhuaHNXMFlLcXFpTTlkcTFNaURXcWloUVJ5eTZmZHpsdjVVVTVrSmUta3pzb3dNaVE2M0NDUXVrZTRZcE50SFFTTU5KNkNaLXoydw?oc=5)
+
+---
+
+### [K-Wellness Nutrition: Brain-Like Fish Milt Packs Protein and Omega-3s, but High Purines Require Gout Caution](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVCNmRYQWFrVUpDM3lQdzlSSExmck1Za1RwdU82eTMyZHhDZU1kajlkdFdid1FMdlBOR2lJR3pCWnJJQWZJRVdWNFYxWDR4dzlkU1NJZVc2U1p2eUtURExKRzdNelZWZV9GNFlwdVpyb3F0WjA5YkJpQS1oTldId0hWYVN6UVdUbEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVCNmRYQWFrVUpDM3lQdzlSSExmck1Za1RwdU82eTMyZHhDZU1kajlkdFdid1FMdlBOR2lJR3pCWnJJQWZJRVdWNFYxWDR4dzlkU1NJZVc2U1p2eUtURExKRzdNelZWZV9GNFlwdVpyb3F0WjA5YkJpQS1oTldId0hWYVN6UVdUbEE?oc=5)
+
+---
+
+### [4 potential mechanisms to help coffee support uric acid control](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFZYVjRSZkF6Q0tmRjZxZFR5a1pBbTBiWUM5T2RXUlJxVjlPWlpvREpqU05CMS1hX2dpdkc4TnI0ekdrQU9OaFBWSmlNR3VFTWdoWUQwbWNta3NXR3YteFZEc0ZjU1FDSUdIZjhHaE9qdGZFZ1A3UnBvZmRlSGpwQi1ZSUV0bXdjZXQ2bVhFSnc3RUVaanZndXBTd05BMENkX3ZtZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFZYVjRSZkF6Q0tmRjZxZFR5a1pBbTBiWUM5T2RXUlJxVjlPWlpvREpqU05CMS1hX2dpdkc4TnI0ekdrQU9OaFBWSmlNR3VFTWdoWUQwbWNta3NXR3YteFZEc0ZjU1FDSUdIZjhHaE9qdGZFZ1A3UnBvZmRlSGpwQi1ZSUV0bXdjZXQ2bVhFSnc3RUVaanZndXBTd05BMENkX3ZtZw?oc=5)
+
+---
 
 ### [Review Examines Uric Acid, Inflammation and Calcification in CKD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2hqOUJGUTFOUnZKMnJELXBsdzBxRzhmNnloLUtEYXdGdFlUVFR5M1Jvc0FfX3V5NGdqTkU3V1VLWUJJQXpxWUZKQjhUSmFmNXVZQ3dCMkdlcDd0UVZrSDVLcldYbk5EVGJ4WkxiMGJzV0pxVkFOZGJCbUszNjd4NU0tT2F1dS1SaVJWQVZrdklSUQ?oc=5)
 

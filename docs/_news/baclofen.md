@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Baclofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Baclofen?">
-<strong>Baclofen</strong> currently has <strong>30 news articles</strong>, with 2 predicted indications.
+<strong>Baclofen</strong> currently has <strong>33 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,15 +34,35 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (33)
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
+
+2026-12-19 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Straits Times](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
+
+---
+
+### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
-Source: [Straits Times](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+---
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
 
 ---
 
@@ -53,6 +73,16 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/this-is-ho
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSEYxMWQ2TjhZQjZDMGtrZVU4S1V1UDNybEtkbGJpbV9PVXNCbzRkLVRXaFRweUxPd011QVJSVVBQb2V2NnN3TjhSaGE2WDZoNVpudHJUY3ZqWXZ6MDYwTHpVWjFBZWJERlpHTEsxbnI1dmJJVUZvQVppQWhQRkJrZXUwQUxBZjRNOFhROGs?oc=5)
+
+---
+
+### [The Nicotine Addiction Treatment Market Is Projected to Grow at a 10.1% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVJ4UGMxN1dwV2p6QmExaE5BdGI3Nmd4YWltaG1RZW5kZDI1Q3VEV2w1VW9VcGZYWWRGVXBWMkRvTzh4WTN1YXJMT1pJWlpNbnBGcDRIajJfTXBleU56RjhsR09PQ1hVc1VuOHR5OEJONFh3dzZ6MVhuMFlVb0szdVpxTmVHZkNkNzF6NDNHWExGX0VHeEtxdklweHJKYzBZcVd1ZHFTOXJoQ2N3U09laGpCQVg1TkdHbnJmaWVGRnZJTzBkemhndUFB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVJ4UGMxN1dwV2p6QmExaE5BdGI3Nmd4YWltaG1RZW5kZDI1Q3VEV2w1VW9VcGZYWWRGVXBWMkRvTzh4WTN1YXJMT1pJWlpNbnBGcDRIajJfTXBleU56RjhsR09PQ1hVc1VuOHR5OEJONFh3dzZ6MVhuMFlVb0szdVpxTmVHZkNkNzF6NDNHWExGX0VHeEtxdklweHJKYzBZcVd1ZHFTOXJoQ2N3U09laGpCQVg1TkdHbnJmaWVGRnZJTzBkemhndUFB?oc=5)
 
 ---
 

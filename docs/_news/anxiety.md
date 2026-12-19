@@ -3,9 +3,9 @@ layout: default
 title: "anxious (anxiety) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxious (anxiety). 25 articles, 2 related drugs."
+description: "Health news about anxious (anxiety). 26 articles, 2 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # anxious (anxiety) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about anxious (anxiety)?">
-<strong>anxious (anxiety)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
+<strong>anxious (anxiety)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “anxious” and lists t
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+---
 
 ### [People living with HIV anxious after court nullifies Sh208bn Kenya-US health deal - Daily Nation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdzFXNjFuZHlmMGVoU3RSdEhOSDE3NjVQaDlUUVAzUkZHNWdJYzJqY25EZklCN01wcG5DeHF3M09zZ2JUMzBiNzV5MGZUajBMaVFmeDVZeG80d2s1b1NfWm5USGRrSGl6OUZNUlhaZUxsY0JpZWJMUlRneFhoVVJYTDU3eWdDV2dQSGdBUk80RUliQ3QyRzhoX2VPM2NWQm1iRFg4TVQ3QUIyTnBENWdCVGxGZWM0ZncwUHFkS3huTVR3R2M?oc=5)
 

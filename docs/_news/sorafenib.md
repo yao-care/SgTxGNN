@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sorafenib. 6 predicted indications."
 permalink: /news/sorafenib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Sorafenib News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Sorafenib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Early-Stage, Triple-Negative Breast Cancer Patients May Benefit From Personalized Therapy Based on Their Tumor’s Immune Activity | Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
+
+---
 
 ### [SABCS 2026: Big doings in breast cancer research - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGN0cFh2akNIU2djYmN4NS0xdXhQTThiZkxqY2NiWUQ5Y3BvYVptSWlrekEwdlhLMW1aMjY0MS1jTkNweGRvS3JDc01fNG80NVh1dEg3YW9GNGtHbWdCdWtuZFdHNEdhZWJacHRqNFJBWG5Rc0YwM1JvUE93clBxM1NfXzhRRHVTQTdsOU12UkwzUFFScEVtZHB5S1VNaGFreWlNOTBR?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xUEMtQjB
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Local 3 News](https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGxhUHBzVjRseGlSRno0MUJoT2FIeHZ0Nm1OSnZNYlJqOFotV2l3TmRTVFM1MHhMTjdHZVl0blNabVQ4REFaQTRfcXE3UTVhdXV1c0ZoRmQzMEliMDNodEtHTmRUTzdFWUlvSnRIQWdHV2JwcVRsc29aSUotZHZyWU9rU2kxQUpXeHF0MVl3MW9FbC1TY29WTzFwWkFUWDRLczdpUDhoWGQtMHQzbWMxNE9KV2Z5VEZGVF9kZWZBcVh1dEUtRzVKdEU4VDQ2cHJYUkpoWDdnb0s5dEl4RjNldFVBVktrdnBaRVYweGYzUC1QcThCdUtSUlZpZDRSNXBVTVpiazNscTQ2UQ?oc=5)
-
----
-
-### [Giredestrant's Breast Cancer Approvals: What Nurses Should Know - Oncology Nursing News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2RaWktkOUYxYXVhbWo3d19PSEhDZ2otd0piZkpvMEVlbW5MejlGb1FFTHNMa05UbDBhM3hXMmdQUjdrRVlfamN3VG15SGVMTWlxUnc0UHJvU1pRTmxDUnhjTUpubW5ZcDhnZzJITFo5R0h1aWQ4ejV6T1VkUFpnMTl0enVqWE1ldTI5cVEyb0NlWXVTOHpweVZGQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2RaWktkOUYxYXVhbWo3d19PSEhDZ2otd0piZkpvMEVlbW5MejlGb1FFTHNMa05UbDBhM3hXMmdQUjdrRVlfamN3VG15SGVMTWlxUnc0UHJvU1pRTmxDUnhjTUpubW5ZcDhnZzJITFo5R0h1aWQ4ejV6T1VkUFpnMTl0enVqWE1ldTI5cVEyb0NlWXVTOHpweVZGQQ?oc=5)
 
 ---
 

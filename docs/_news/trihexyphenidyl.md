@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trihexyphenidyl. 10 predicted indications."
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Trihexyphenidyl News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Trihexyphenidyl?">
-<strong>Trihexyphenidyl</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Trihexyphenidyl</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,11 +42,11 @@ This page combines the AI-predicted indications for Trihexyphenidyl with the lat
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
-2026-12-18 <span class="news-indication-tag">ADHD</span>
+2026-12-19 <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
@@ -74,6 +74,16 @@ Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lx
 
 ---
 
+### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+---
+
 ### [Peter LeWitt, MD, on 5-Year InfusON Data for Continuous Subcutaneous Apomorphine Infusion in Parkinson Disease](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFAzZTJUUjJEa3M3eHNyNlBHTVVtbkdTaHdmeHRxUVJybTFkWVBDb0pXUzJGS015UVZIdFlBMWdLZ3praTZ4amM5a2dleFlOcFh6SWZBenZkSEZTYUVaMGFNcnA3RTk5dWhxMFNxZkwza1hqbC1zRFkxNHR4akZ0aFFXdWEwRXJBc2lqMFl4dzJJVDdR?oc=5)
 
 2026-12-17 <span class="news-indication-tag">parkinson disease</span>
@@ -91,6 +101,16 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFA
 <span class="news-basis">Link: “dopamine” → original (approved) indication</span>
 
 Source: [The Detroit News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0NSRDJabWwxeUFsRXlKazQ3MFZMQzBRY2k3MzVxM2FQVVBsZk1UOGZCZzkwXy0yV0Frako2MlV0ekZQaW1QNnFMdkZiMEcwRjU5MlpjNGFRUTR1clBUMzRMRkE3d29FR0lHdklmbHFHa0FlN3RHSWVtcXV2RTh0VnR2WlNfR0s5cWo0ZHpLZURQWk4tTmpvOWRUWGJzYUNpRG5XVmtxTlc2UmxfTjEyd2dfa29SNHVCZHNN?oc=5)
+
+---
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
 
 ---
 

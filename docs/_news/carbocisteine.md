@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbocisteine. 1 predicted indications."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Carbocisteine News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (1)</strong>:<ul>
-<li class="indication-matched">gout<span class="indication-tag">📰 gouty arthritis</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">View full drug report →</a></p>
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Sacramento Bee](https://news.google.com/rss/articles/CBMibEFVX3lxTFBZQkx1UEtxdEZERVM1dzhlQTBEa244TThZRXlPS1M5Vm5MOWJRZmxzVVJZN0I0R1dNNUFHZ3RuQW81OWJqcGc2MGFFUm1VbUl4NVhnOVRHNWZZaEJmVVZzQlZxT3E4enhzdzBuMQ?oc=5)
+
+---
+
+### [PFAS Mixtures Linked to Hyperuricemia in a U.S. Adult Survey](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2liMG5wek5tUnZpLTkwdmNzbHNOU010dU5IVWE4elVxN3NCRkR0bTZxVFhvX2t6MUw2Y0xhWGVSMWlqYmd3UE01YWpOX2F5cnNUN1k1aURSLTA0MEpGeDFOdVVvQ1B6b0NyVEhjTnF2Q084N2NydDVRdDZZOXQwenE0WF9NZW9jRWY1Wg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hyperuricemia</span>
+
+<span class="news-basis">Link: “hyperuricemia” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2liMG5wek5tUnZpLTkwdmNzbHNOU010dU5IVWE4elVxN3NCRkR0bTZxVFhvX2t6MUw2Y0xhWGVSMWlqYmd3UE01YWpOX2F5cnNUN1k1aURSLTA0MEpGeDFOdVVvQ1B6b0NyVEhjTnF2Q084N2NydDVRdDZZOXQwenE0WF9NZW9jRWY1Wg?oc=5)
+
+---
+
+### [Study Links Body Composition and Fatty Liver Through Uric Acid, Insulin](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
 
 ---
 
@@ -65,6 +85,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUhyYlNY
 
 ---
 
+### [Two Milk-Derived Bacterial Strains Lowered Uric Acid in Worms](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2dscVpVOHdKa052am1qZVlrYTk4R1NRR1FrRWZIUDRqLXB1ODRRWmRZeWlfV1MxbklYbHcyZ2RyNnp3UmhuaHNXMFlLcXFpTTlkcTFNaURXcWloUVJ5eTZmZHpsdjVVVTVrSmUta3pzb3dNaVE2M0NDUXVrZTRZcE50SFFTTU5KNkNaLXoydw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2dscVpVOHdKa052am1qZVlrYTk4R1NRR1FrRWZIUDRqLXB1ODRRWmRZeWlfV1MxbklYbHcyZ2RyNnp3UmhuaHNXMFlLcXFpTTlkcTFNaURXcWloUVJ5eTZmZHpsdjVVVTVrSmUta3pzb3dNaVE2M0NDUXVrZTRZcE50SFFTTU5KNkNaLXoydw?oc=5)
+
+---
+
 ### [MHRA recalls asthma and COPD tablets over seizure 'increased risk' - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
 
 2026-12-17 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">seizure</span> <span class="news-indication-tag">COPD</span>
@@ -85,6 +115,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNM
 
 ---
 
+### [K-Wellness Nutrition: Brain-Like Fish Milt Packs Protein and Omega-3s, but High Purines Require Gout Caution](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVCNmRYQWFrVUpDM3lQdzlSSExmck1Za1RwdU82eTMyZHhDZU1kajlkdFdid1FMdlBOR2lJR3pCWnJJQWZJRVdWNFYxWDR4dzlkU1NJZVc2U1p2eUtURExKRzdNelZWZV9GNFlwdVpyb3F0WjA5YkJpQS1oTldId0hWYVN6UVdUbEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVCNmRYQWFrVUpDM3lQdzlSSExmck1Za1RwdU82eTMyZHhDZU1kajlkdFdid1FMdlBOR2lJR3pCWnJJQWZJRVdWNFYxWDR4dzlkU1NJZVc2U1p2eUtURExKRzdNelZWZV9GNFlwdVpyb3F0WjA5YkJpQS1oTldId0hWYVN6UVdUbEE?oc=5)
+
+---
+
 ### [Woman with flu and breathing difficulty at Woodland Drive, Rome GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUU0bWdPQ0NwMEoya3pkNnk0cGZhWDdsZFpNOGE4elktbExQdlhoMXNKMGsxYjV6Ynh0SnlKMi1kLUpueHdIU0lkVmFYUHBpRUJLdGhsaGVuM3Q0elMtbnFPR1ZDb2xLSENzQVJjVERQczlzWTBzQTl5OWpQZUpZbFRQUHp1NGVZT2ZVZDRTWmxmc0xwM21jRUtTT0RnRWpNeWctcFJpUXNIWExBNGZhcVpVN0oyXzJSOUduQUZYX2o?oc=5)
 
 2026-12-17 <span class="news-indication-tag">breathing difficulty</span>
@@ -92,6 +132,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNM
 <span class="news-basis">Link: “breathing difficulty” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUU0bWdPQ0NwMEoya3pkNnk0cGZhWDdsZFpNOGE4elktbExQdlhoMXNKMGsxYjV6Ynh0SnlKMi1kLUpueHdIU0lkVmFYUHBpRUJLdGhsaGVuM3Q0elMtbnFPR1ZDb2xLSENzQVJjVERQczlzWTBzQTl5OWpQZUpZbFRQUHp1NGVZT2ZVZDRTWmxmc0xwM21jRUtTT0RnRWpNeWctcFJpUXNIWExBNGZhcVpVN0oyXzJSOUduQUZYX2o?oc=5)
+
+---
+
+### [4 potential mechanisms to help coffee support uric acid control](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFZYVjRSZkF6Q0tmRjZxZFR5a1pBbTBiWUM5T2RXUlJxVjlPWlpvREpqU05CMS1hX2dpdkc4TnI0ekdrQU9OaFBWSmlNR3VFTWdoWUQwbWNta3NXR3YteFZEc0ZjU1FDSUdIZjhHaE9qdGZFZ1A3UnBvZmRlSGpwQi1ZSUV0bXdjZXQ2bVhFSnc3RUVaanZndXBTd05BMENkX3ZtZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFZYVjRSZkF6Q0tmRjZxZFR5a1pBbTBiWUM5T2RXUlJxVjlPWlpvREpqU05CMS1hX2dpdkc4TnI0ekdrQU9OaFBWSmlNR3VFTWdoWUQwbWNta3NXR3YteFZEc0ZjU1FDSUdIZjhHaE9qdGZFZ1A3UnBvZmRlSGpwQi1ZSUV0bXdjZXQ2bVhFSnc3RUVaanZndXBTd05BMENkX3ZtZw?oc=5)
 
 ---
 
@@ -482,56 +532,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlR
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Olympics](https://news.google.com/rss/articles/CBMifEFVX3lxTE03bzZQRzBtUGg1bmM5VldOajZZYllfSkRtNWFfbFJhMlFuWVZLWWNkejktTEU0Tm1iTlBoN29UbUlDdDhRYmY2ZVNOWDQ0QS1JRkhMZDZTaElXOTFYbHZ2a1hXcmpOY1lpNG5Nei1JcnB5ZnlCWXlWMkFJNjM?oc=5)
-
----
-
-### [Elevated cardiac troponin in acute respiratory distress syndrome: Myocardial dysfunction marker or integrated signal of critical illness severity? - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xSmVhTFZiZmdGeEcwY2FDa1BjUjBFUmJaOHlGZF80S21EVHhxLUV2SjQ2bEVuS3R6M0R3Z0ExX1p6c1h2Y0JHb1hDQ1BKNS00eTF1aVhXSFRoVjE1Z1p4QVhjWUxFVm9DUlE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cardiac</span> <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xSmVhTFZiZmdGeEcwY2FDa1BjUjBFUmJaOHlGZF80S21EVHhxLUV2SjQ2bEVuS3R6M0R3Z0ExX1p6c1h2Y0JHb1hDQ1BKNS00eTF1aVhXSFRoVjE1Z1p4QVhjWUxFVm9DUlE?oc=5)
-
----
-
-### [Respiratory infections this winter: what to watch out for and how to stay protected - The Hindu](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRkR3NjYzVU9qRVpkU3c0SmdBbFk4eTdmTGg0WjBuaFJwU1JwWURjVDc0QnpVWTA2VWZ3QkwteHc4UzhtVHJVOE9vZFlwaTlVSWdaVExRQVg1dU1Ub0J0bGpUSVY3U0ZTaVpjeU9jd2xteVg4Y3FfbVdUdEh5bEdQNHJVTnBKRHdrX1hlR00zMmx5UjVSby1tWlBHLTVDMktiSXh4X1dxN3RmZ2hXSTVSOWI0RTlZenp4SHNhV1V6c2tiMXB6R0dyTzNDcFN2WHNlYzNlckpCSm9XX1nSAeIBQVVfeXFMUE5wekJvNU9LRjlfVjZ2a0tnZGdKbDhkWUFTMDFsQjhoaTkySllWRnFsUUJoWTUwbFhoSy13dmdqY2ltZzRWM0R0Y1VRUU1zMEFhQTVJRTNtLURxVmR1ZV90dHpFdVJIS0dqYk5QaW8yS1EtOFdlWkhyOFlBdDhSYXBROGdLOGhvLUl1b0l4Ri1xdnU5aVRGUkQ2bVY5TmUtX29wUV8tdWdoTzRabFk3TmNqclVGamJ4bGtJLV9yNElnZDM1ZW1iYXktaWpkMEpIdU1MNHRpOERCSE5fQXlXaXRTdw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRkR3NjYzVU9qRVpkU3c0SmdBbFk4eTdmTGg0WjBuaFJwU1JwWURjVDc0QnpVWTA2VWZ3QkwteHc4UzhtVHJVOE9vZFlwaTlVSWdaVExRQVg1dU1Ub0J0bGpUSVY3U0ZTaVpjeU9jd2xteVg4Y3FfbVdUdEh5bEdQNHJVTnBKRHdrX1hlR00zMmx5UjVSby1tWlBHLTVDMktiSXh4X1dxN3RmZ2hXSTVSOWI0RTlZenp4SHNhV1V6c2tiMXB6R0dyTzNDcFN2WHNlYzNlckpCSm9XX1nSAeIBQVVfeXFMUE5wekJvNU9LRjlfVjZ2a0tnZGdKbDhkWUFTMDFsQjhoaTkySllWRnFsUUJoWTUwbFhoSy13dmdqY2ltZzRWM0R0Y1VRUU1zMEFhQTVJRTNtLURxVmR1ZV90dHpFdVJIS0dqYk5QaW8yS1EtOFdlWkhyOFlBdDhSYXBROGdLOGhvLUl1b0l4Ri1xdnU5aVRGUkQ2bVY5TmUtX29wUV8tdWdoTzRabFk3TmNqclVGamJ4bGtJLV9yNElnZDM1ZW1iYXktaWpkMEpIdU1MNHRpOERCSE5fQXlXaXRTdw?oc=5)
-
----
-
-### [[Interview] Korea expands COPD screening, but access to biologics remains limited - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
-
----
-
-### [UK Cohort Links Once-Daily Triple Inhaler to Fewer COPD Exacerbations](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVlDelhKby1VU0kzeXE1RVlpRk52d3NDRGdBN09PNFFsaG1LRFZXQ3ZLTVV3RUtQWUtzRi04c2tPUmZ4bEgtZ1ZlTVFIdkM4UFppckRmb0VtR2g5ZmRIdnRSRUxSWmhjMnFEZFlUOW1RMjdETkZiWUUwRGpBS3g0Sm4wUzNRYkpwM3lLU2x1NTJ0V0IxeWRRZ3R3?oc=5)
-
-2026-12-07 <span class="news-indication-tag">inhaler</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVlDelhKby1VU0kzeXE1RVlpRk52d3NDRGdBN09PNFFsaG1LRFZXQ3ZLTVV3RUtQWUtzRi04c2tPUmZ4bEgtZ1ZlTVFIdkM4UFppckRmb0VtR2g5ZmRIdnRSRUxSWmhjMnFEZFlUOW1RMjdETkZiWUUwRGpBS3g0Sm4wUzNRYkpwM3lLU2x1NTJ0V0IxeWRRZ3R3?oc=5)
-
----
-
-### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “gouty arthritis” → predicted indication “gout” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
 
 ---
 

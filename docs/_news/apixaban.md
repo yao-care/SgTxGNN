@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Apixaban. 1 predicted indications."
 permalink: /news/apixaban/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Apixaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Apixaban?">
-<strong>Apixaban</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
+<strong>Apixaban</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Apixaban with the latest hea
 <p><a href="{{ '/drugs/apixaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Apixaban with the latest hea
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+---
+
+### [Chinese NVAF Model Finds Apixaban Had Highest Net Benefit](https://news.google.com/rss/articles/CBMiigFBVV95cUxNM0c0emxvS3gzTUJGV1NWZHlmSW5WN2s0MHVGMHBmcXVFWXg0WnpjVHpoZER6Y1k5eWNCaDFmSUVmc1gzUjhzTC1KNzE2akROTmozNkV0MGpuU0JHQ2V0R3NTdzRnTE1jeGZHd3NlWV9WRE83Z2FHNHA2TnY3eWxoeVNqQVljT25mZ3c?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Apixaban</span>
+
+<span class="news-basis">Link: “apixaban” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxNM0c0emxvS3gzTUJGV1NWZHlmSW5WN2s0MHVGMHBmcXVFWXg0WnpjVHpoZER6Y1k5eWNCaDFmSUVmc1gzUjhzTC1KNzE2akROTmozNkV0MGpuU0JHQ2V0R3NTdzRnTE1jeGZHd3NlWV9WRE83Z2FHNHA2TnY3eWxoeVNqQVljT25mZ3c?oc=5)
 
 ---
 

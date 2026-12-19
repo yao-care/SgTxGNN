@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eltrombopag. 1 predicted indications."
 permalink: /news/eltrombopag/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # Eltrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Eltrombopag?">
-<strong>Eltrombopag</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Eltrombopag</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Eltrombopag with the latest 
 <p><a href="{{ '/drugs/eltrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Eltrombopag Drugs Market Expected to Grow at an 8.6% CAGR Until 2030](https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW5STTdPUTVMRnlBYXZkWUpqSi1pdHFsZHJnZVZjTVZHZk1hTWplQk1zb1VCd3lLWDlUYVpuZVFaUmQ0Q1RtcHJPSV9ZcTYxX29sZjJFNUJjUnkzSEw4MEMtRmFRRkFtSFJMQnQycUkycmtuOEVwbDRjNldkZFY1ZEh5NXJBRU4xMng2ZmNHczU5Y2xaYTl3cmpTU0xiUDQ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Eltrombopag</span>
+
+<span class="news-basis">Link: “eltrombopag” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW5STTdPUTVMRnlBYXZkWUpqSi1pdHFsZHJnZVZjTVZHZk1hTWplQk1zb1VCd3lLWDlUYVpuZVFaUmQ0Q1RtcHJPSV9ZcTYxX29sZjJFNUJjUnkzSEw4MEMtRmFRRkFtSFJMQnQycUkycmtuOEVwbDRjNldkZFY1ZEh5NXJBRU4xMng2ZmNHczU5Y2xaYTl3cmpTU0xiUDQ?oc=5)
+
+---
 
 ### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 

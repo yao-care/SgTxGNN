@@ -3,9 +3,9 @@ layout: default
 title: "retina (retinal disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about retina (retinal disease). 10 articles, 1 related drugs."
+description: "Health news about retina (retinal disease). 11 articles, 1 related drugs."
 permalink: /news/retinal-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # retina (retinal disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about retina (retinal disease)?">
-<strong>retina (retinal disease)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>retina (retinal disease)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “retina” and lists th
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [AAVB-081 gene therapy yields acuity gains in some with Usher type 1B | Eye Care Network - Modern Retina - Ophthalmology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPMXRzVHpROGVLNnhybGYzZWp2WlgwV1RHMlRmbnR5VjM3THZ5Q0pTbmM1UHJJWE91a2NTWWNwNUNkcVM0UHVSZ2tiZDdpS0hLOV9vdUFMVEhMNExPTjVnelBrQXptU2NMQ2NQbmNldnJRZi1ZS1ZMcTlXWGU0a2o2dGdyMUxrenJYYUFpdG1hV0RiTTFGQVk1T2tXcjRQUQ?oc=5)
 
 2026-12-17
 
 Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPMXRzVHpROGVLNnhybGYzZWp2WlgwV1RHMlRmbnR5VjM3THZ5Q0pTbmM1UHJJWE91a2NTWWNwNUNkcVM0UHVSZ2tiZDdpS0hLOV9vdUFMVEhMNExPTjVnelBrQXptU2NMQ2NQbmNldnJRZi1ZS1ZMcTlXWGU0a2o2dGdyMUxrenJYYUFpdG1hV0RiTTFGQVk1T2tXcjRQUQ?oc=5)
+
+---
+
+### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+2026-12-17
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
 
 ---
 

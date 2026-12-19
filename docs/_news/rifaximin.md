@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifaximin. 6 predicted indications."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Rifaximin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Rifaximin?">
-<strong>Rifaximin</strong> currently has <strong>49 news articles</strong>, with 6 predicted indications.
+<strong>Rifaximin</strong> currently has <strong>50 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,53 @@ This page combines the AI-predicted indications for Rifaximin with the latest he
 <li>osteoradionecrosis of the mandible</li>
 <li>burning mouth syndrome</li>
 <li>oral leukoedema</li>
-<li class="indication-matched">candidiasis<span class="indication-tag">📰 candidiasis</span></li>
+<li class="indication-matched">candidiasis<span class="indication-tag">📰 thrush</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/rifaximin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Thrush's Nest & Crab Apples (2026) by Hilary Irons - For Sale](https://news.google.com/rss/articles/CBMie0FVX3lxTE92VnM4OHZiLUdQZzhueWRRV2F0M05IdnBEYUVJa2gyeVNpX19rVzMzdUsyZjFkcmtkY1liS2tnZU1HbHRzNzhoa0k5cWNGcl9GU0MxQzhDZW9NWkRLUEt2aVhpQmdkOFduUjhjeUZWUDdRbmNjM01MRHlhMA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [Artsy](https://news.google.com/rss/articles/CBMie0FVX3lxTE92VnM4OHZiLUdQZzhueWRRV2F0M05IdnBEYUVJa2gyeVNpX19rVzMzdUsyZjFkcmtkY1liS2tnZU1HbHRzNzhoa0k5cWNGcl9GU0MxQzhDZW9NWkRLUEt2aVhpQmdkOFduUjhjeUZWUDdRbmNjM01MRHlhMA?oc=5)
+
+---
+
+### [The Loneliest Hermit Thrush in North America](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vVTZxZk1KWWszTnlzdldxQ1RJNTF6ck96bGZyLUdQQUpYMEVOSUsyOWVqcVhEQVpCY2s2NURkX3ZOM2l3RlRhZjlBZFA2VjY3am1YeFp5LXd1Q2dQUFVYLUo0WDcwMExJX3lJTHdWN0JBXzRVN0VV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [bioGraphic](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vVTZxZk1KWWszTnlzdldxQ1RJNTF6ck96bGZyLUdQQUpYMEVOSUsyOWVqcVhEQVpCY2s2NURkX3ZOM2l3RlRhZjlBZFA2VjY3am1YeFp5LXd1Q2dQUFVYLUo0WDcwMExJX3lJTHdWN0JBXzRVN0VV?oc=5)
+
+---
+
+### [Thrush (2026) by Marvin Perry Mann - For Sale](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zc1VaTmh3TWktVXotdTZOZ3Vuel9Wd3JxZXpzUlcxWGd2dUNPM2dvSUNpZnJweFdRdkNpMDRXNVhkencza3RMME01LThHRXJMN3dnMTB4OWk0NlVXX3FzRS1oMEI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [Artsy](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zc1VaTmh3TWktVXotdTZOZ3Vuel9Wd3JxZXpzUlcxWGd2dUNPM2dvSUNpZnJweFdRdkNpMDRXNVhkencza3RMME01LThHRXJMN3dnMTB4OWk0NlVXX3FzRS1oMEI?oc=5)
+
+---
+
+### [What 13 Years of Data Reveals About Wood Thrush Habitat - National Park Service (.gov)](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdkt0T0FpNkcyQUVTeThaQjBqSDVpT1BjZFJkSnJHbWdpVHAxQkNZa0JXMm8xakFnVUZ2dUZfLUd1emZzV0tJQjVCSTdyOGRVaV9SSmRsZFphdGpwTTR6TEJXZnVzOXQtREdLUDI2bnh1R3RNaldkS1h2OEgzLV90ald2QnBKYWY4bXBOY2hCYk51QllVZy1n?oc=5)
+
+2026-12-16 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [National Park Service (.gov)](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdkt0T0FpNkcyQUVTeThaQjBqSDVpT1BjZFJkSnJHbWdpVHAxQkNZa0JXMm8xakFnVUZ2dUZfLUd1emZzV0tJQjVCSTdyOGRVaV9SSmRsZFphdGpwTTR6TEJXZnVzOXQtREdLUDI2bnh1R3RNaldkS1h2OEgzLV90ald2QnBKYWY4bXBOY2hCYk51QllVZy1n?oc=5)
+
+---
 
 ### [Cirrhosis Complications Track Higher Odds of Same-Hospital Readmission](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjRGSldscjJobGlvRFZwM3M3Y2puR2NrMEFublpWYUtGTUpBWmZURnpUUlhqZW41YmU4dlJRa0NPUGZwNmtjTmctdTBtcjdLeHJiSHVkNDBYRVZnTmFtLTYwSm51SzhxQjVhX3ZCcXNuZm9XR3AyWVA5dkVjalg0Q0xnTDNJZU44SzhYWTNjYkJlNElybVZEcWdyNA?oc=5)
 
@@ -497,36 +537,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
-
----
-
-### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
----
-
-### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
----
-
-### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Amphotericin B</span> <span class="news-indication-tag">candidiasis</span> <span class="news-indication-tag">invasive candidiasis</span>
-
-<span class="news-basis">Link: “candidiasis” → predicted indication “candidiasis” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 
 ---
 

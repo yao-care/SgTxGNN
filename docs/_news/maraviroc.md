@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Maraviroc. 10 predicted indications."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Maraviroc News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Maraviroc?">
-<strong>Maraviroc</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Maraviroc</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (6)
+
+### [Thrush's Nest & Crab Apples (2026) by Hilary Irons - For Sale](https://news.google.com/rss/articles/CBMie0FVX3lxTE92VnM4OHZiLUdQZzhueWRRV2F0M05IdnBEYUVJa2gyeVNpX19rVzMzdUsyZjFkcmtkY1liS2tnZU1HbHRzNzhoa0k5cWNGcl9GU0MxQzhDZW9NWkRLUEt2aVhpQmdkOFduUjhjeUZWUDdRbmNjM01MRHlhMA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [Artsy](https://news.google.com/rss/articles/CBMie0FVX3lxTE92VnM4OHZiLUdQZzhueWRRV2F0M05IdnBEYUVJa2gyeVNpX19rVzMzdUsyZjFkcmtkY1liS2tnZU1HbHRzNzhoa0k5cWNGcl9GU0MxQzhDZW9NWkRLUEt2aVhpQmdkOFduUjhjeUZWUDdRbmNjM01MRHlhMA?oc=5)
+
+---
+
+### [The Loneliest Hermit Thrush in North America](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vVTZxZk1KWWszTnlzdldxQ1RJNTF6ck96bGZyLUdQQUpYMEVOSUsyOWVqcVhEQVpCY2s2NURkX3ZOM2l3RlRhZjlBZFA2VjY3am1YeFp5LXd1Q2dQUFVYLUo0WDcwMExJX3lJTHdWN0JBXzRVN0VV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [bioGraphic](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vVTZxZk1KWWszTnlzdldxQ1RJNTF6ck96bGZyLUdQQUpYMEVOSUsyOWVqcVhEQVpCY2s2NURkX3ZOM2l3RlRhZjlBZFA2VjY3am1YeFp5LXd1Q2dQUFVYLUo0WDcwMExJX3lJTHdWN0JBXzRVN0VV?oc=5)
+
+---
+
+### [Thrush (2026) by Marvin Perry Mann - For Sale](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zc1VaTmh3TWktVXotdTZOZ3Vuel9Wd3JxZXpzUlcxWGd2dUNPM2dvSUNpZnJweFdRdkNpMDRXNVhkencza3RMME01LThHRXJMN3dnMTB4OWk0NlVXX3FzRS1oMEI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [Artsy](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zc1VaTmh3TWktVXotdTZOZ3Vuel9Wd3JxZXpzUlcxWGd2dUNPM2dvSUNpZnJweFdRdkNpMDRXNVhkencza3RMME01LThHRXJMN3dnMTB4OWk0NlVXX3FzRS1oMEI?oc=5)
+
+---
+
+### [What 13 Years of Data Reveals About Wood Thrush Habitat - National Park Service (.gov)](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdkt0T0FpNkcyQUVTeThaQjBqSDVpT1BjZFJkSnJHbWdpVHAxQkNZa0JXMm8xakFnVUZ2dUZfLUd1emZzV0tJQjVCSTdyOGRVaV9SSmRsZFphdGpwTTR6TEJXZnVzOXQtREdLUDI2bnh1R3RNaldkS1h2OEgzLV90ald2QnBKYWY4bXBOY2hCYk51QllVZy1n?oc=5)
+
+2026-12-16 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [National Park Service (.gov)](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdkt0T0FpNkcyQUVTeThaQjBqSDVpT1BjZFJkSnJHbWdpVHAxQkNZa0JXMm8xakFnVUZ2dUZfLUd1emZzV0tJQjVCSTdyOGRVaV9SSmRsZFphdGpwTTR6TEJXZnVzOXQtREdLUDI2bnh1R3RNaldkS1h2OEgzLV90ald2QnBKYWY4bXBOY2hCYk51QllVZy1n?oc=5)
+
+---
 
 ### [Secura Bio Initiates Phase 1 Trial of Topical Duvelisib in Early-stage Mycosis Fungoides - The Manila Times](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObjItUVhkU01qanNSM1J6Y3U5ZzI3UDNnazhVal9SMzRrbFRQQXFiNF9JSTJ3YXF4eU5PNXEyWXRDcHFIM3F4a2Zkc0RkTThWOC1XOFVGXzFIekNFT0szdElSQ2ZCa0ludkFiMjJKa3lOZjZ4Rk9uc3ZjZng2QlZPNHdqVzBqMFNiTW5Mb2NkYTlxZjQ2blZZMVlRa1JMdjd4OENHS0M5Ylk0SHFzLXdpOG9sN1lvWlJQUUxUQXBhVjhJNUVVX1RGMjBIR2Z1OHJRTG1GWUtpTGpyTGt2MDdncG5KV1hwcnZ0SlVZUUNKbjh6SDU40gH6AUFVX3lxTE1BeWJqZkd1NU90ckxnMlhobllJaGZBc1VOVWVGY192QWx5aVA3WFlUVzBjbXhlQlh3SHI2WUpmWXRrS2s2aWE5QTBjVFloZFdpSDVVX0dLcDRVRklmTElCNzFHdzZWcVh5V0lYaFVQdVRkbVpTM3Y0Q0ltWU9kSFU2aWpZdnBxWUdwR0gtcHctS2h5TmRaZUxJSHhRQlJrVXhfems5bTZYZTVfSW4xNGFEdk9uSlNHR0Z3N3lwT1NxMDBqb1NEdXlhMjRMVEVPYWF2MGhMNk9jUEtMNXlNNUxjSGVBRkZqa3Q0QWdoOHN5R3dZdE5lcnZGTVE?oc=5)
 
