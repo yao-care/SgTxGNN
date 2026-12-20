@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 46 articles, 7 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 47 articles, 7 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>46 news articles</strong> and 7 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>47 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,21 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (46)
+## Related News (47)
 
 ### [Food Contaminants Tied to Diabetes, Hypertension, and CVD Risk - Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXB5TnA3NHZaRUFFZDNaQUhNM2s4ZHFOU2lTdk5pNmxPMF9mc2FhQW92d0pXejFSMUt2Rmx5NFgtVnltWnRHUDBqOFlBZXdWUWtMZ1NRWUtmZENnYzdGZW02d3NvTEM4ZWZRTU52YnNKb0RjaE5MdkM1Y3lZRmpLZHlUcUlydzdFVDI2MU1rbFBWcXZvc2NzTlIzNA?oc=5)
 
 2026-12-17
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXB5TnA3NHZaRUFFZDNaQUhNM2s4ZHFOU2lTdk5pNmxPMF9mc2FhQW92d0pXejFSMUt2Rmx5NFgtVnltWnRHUDBqOFlBZXdWUWtMZ1NRWUtmZENnYzdGZW02d3NvTEM4ZWZRTU52YnNKb0RjaE5MdkM1Y3lZRmpLZHlUcUlydzdFVDI2MU1rbFBWcXZvc2NzTlIzNA?oc=5)
+
+---
+
+### [MRSA Found in 28.5% of Cultured Diabetic SSI Cases in Jordan](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1BUWlJOOW5WVDNKbmZvdFN0WmV6TWEyUUZ5OWN5MkJ6ZlpiT2Vua0t0c0lnMmpJUS04bEtVMVNHZ2dwWElLelA0cFNVWEZ6VlpFY3gtRWpRQlZ3VnZIOU01VXBwUzk3VjR5WTk5V3ItY1lHc0ZZZ0hBb1JucUd2dzZ1bXZwSXZEMEM4Nw?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1BUWlJOOW5WVDNKbmZvdFN0WmV6TWEyUUZ5OWN5MkJ6ZlpiT2Vua0t0c0lnMmpJUS04bEtVMVNHZ2dwWElLelA0cFNVWEZ6VlpFY3gtRWpRQlZ3VnZIOU01VXBwUzk3VjR5WTk5V3ItY1lHc0ZZZ0hBb1JucUd2dzZ1bXZwSXZEMEM4Nw?oc=5)
 
 ---
 

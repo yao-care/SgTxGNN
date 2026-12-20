@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">neurological</span> <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
+
+---
 
 ### [BLA submitted for tralesinidase alfa in Sanfilippo syndrome type B - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbWFxcmwxQnJraVZ3UkxwaEE1QkVpY0ZVMmk0WU9RdTJsSVA4VE5ESGM4UWk3UmNYYUxMLUx6YnlGaW91cEt4dGI3bl82UGxvcXpFRUZpZk52WnZnTUJVYlVZN3dxZC1DUmttdnRFSVdCWW9kaEN0dzJXQ3B3dVNhN2pCUG1UV0RSNl9HMXBNYTNQdE9HbXlvcVRkaWFTQjBrSVZYNlRtSGg4THRkNXZv?oc=5)
 

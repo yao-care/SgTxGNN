@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ropinirole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Ropinirole?">
-<strong>Ropinirole</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Ropinirole</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,11 +42,11 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
-2026-12-19 <span class="news-indication-tag">ADHD</span>
+2026-12-20 <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
@@ -101,6 +101,16 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFA
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGZMT0xHM3k2bzFZay11T0ljM2Z0SjBMWl9NTVowY1JSYjlyLUkybDdqWmp5cjdjMjVKcE1WT2w1SGRGbVFxWGlhN3pIaUJDVl9UWjRVZnVBZm5IU0lueUJ4SmZ0WXBLcHVkd2pIOVA0aTl0c29nVlVLRGRETWRrTXh0cGRwQXFtXzZ3WGZQaHpnT19DN1hGdnJmQ1pxZTdLLUd0S0NQaEI?oc=5)
+
+---
+
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → original (approved) indication</span>
+
+Source: [Webull](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5)
 
 ---
 

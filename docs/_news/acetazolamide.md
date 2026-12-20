@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (30)
+
+### [Pompe Disease Treatment Market to Reach US$4.06 Billion by 2033](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnFqUjdLZzhvNFZ5UG1leV8xZFNJSllsdXhQYUZ6UEtWUXZIRExOZlB1US05cGRzME5XTGdRVGVtcEk5NnlFQW01LWFVMTdIai1jdV9UV2lRUVFKZnVoRTNWdVladHVJTG9MaFFzQXlTVlBwNENaTW9iWTd5bkNEWk84bEctQ3dNb0ZtU3hGa2RacmVsRVlUM1liX3ZGMkRK?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnFqUjdLZzhvNFZ5UG1leV8xZFNJSllsdXhQYUZ6UEtWUXZIRExOZlB1US05cGRzME5XTGdRVGVtcEk5NnlFQW01LWFVMTdIai1jdV9UV2lRUVFKZnVoRTNWdVladHVJTG9MaFFzQXlTVlBwNENaTW9iWTd5bkNEWk84bEctQ3dNb0ZtU3hGa2RacmVsRVlUM1liX3ZGMkRK?oc=5)
+
+---
+
+### [FDA approves expanded use of late-onset Pompe therapy - Pompe Disease News](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1JRM2hvTnNWRW1JNE5tcl9wRHJWRzJTeDR2U1p5cEVaUmUxTHBKRmtQUVB2VEZjQjhaY3BnOFZIdVVQd3dFbkpITndIRTJOdnF1bE9ueDFlRmlocktSbk02Z0pEV3ZTclNBcHZ1RGt4RHpIY3VPUXEwclU0TFFEMUd2WkVjcU0xbnlCZWRB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [Pompe Disease News](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1JRM2hvTnNWRW1JNE5tcl9wRHJWRzJTeDR2U1p5cEVaUmUxTHBKRmtQUVB2VEZjQjhaY3BnOFZIdVVQd3dFbkpITndIRTJOdnF1bE9ueDFlRmlocktSbk02Z0pEV3ZTclNBcHZ1RGt4RHpIY3VPUXEwclU0TFFEMUd2WkVjcU0xbnlCZWRB?oc=5)
+
+---
 
 ### [GLP-1 Drugs Linked to Lower Bowel Obstruction Hazard After Bariatric Surgery](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
 
@@ -154,6 +174,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHg2dnh0Vk
 
 ---
 
+### [Chronic pain is present in more than 8 out of 10 patients with late-onset Pompe disease - Institut Myologie](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFIwZDJNQkNhejJKWjBNcURoaV9QWjlSVVpwcndONnNXajVJSmdLZzFPeXJRY3pVZHBnenliT2xSVjRVWXJ4YnpJTncwRVRoY0t2MjVxcU82emFUVUxDMDBfWVpTZTNxUmhCVmtlTEZOaURzRDZDQnRSam5tdjY5ZEFLQWFBc1J2OVgxbzFsRkl1VUVoZnEwT1RONTA4VWVNd0VLTThXWHJSNS1taHVDblFrU2ZEN2lTOVhZZG00dU9IRVowaXFHbnVYSzdHZlBvOC0yRGp4b01FYkE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [Institut Myologie](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFIwZDJNQkNhejJKWjBNcURoaV9QWjlSVVpwcndONnNXajVJSmdLZzFPeXJRY3pVZHBnenliT2xSVjRVWXJ4YnpJTncwRVRoY0t2MjVxcU82emFUVUxDMDBfWVpTZTNxUmhCVmtlTEZOaURzRDZDQnRSam5tdjY5ZEFLQWFBc1J2OVgxbzFsRkl1VUVoZnEwT1RONTA4VWVNd0VLTThXWHJSNS1taHVDblFrU2ZEN2lTOVhZZG00dU9IRVowaXFHbnVYSzdHZlBvOC0yRGp4b01FYkE?oc=5)
+
+---
+
 ### [HAYA Therapeutics Completes Part 1 of Phase 1 Trial of HTX-001 with Favorable Safety Profile and Doses First Patient with Nonobstructive Hypertrophic Cardiomyopathy (nHCM) - Business Wire](https://news.google.com/rss/articles/CBMiygJBVV95cUxOSUE2aFdOSXlielZWeFRuNzd5TmxjQnhzQzNTeV9pb0cxUWNiZHNDcWgzaXF6YUkwRWFDYWgwRlpBUXQzcmhZTHNKY3U1c0ljOTNHbW04bHdKVERPcVN5M01Pb0p1Y2pxQnVLN3dLdDZIZ0ZVaTVkZ0ZXaDVwbG5PQjE1NUp5U1F2RURDWmFsa2xKNFN4YXhfOXpvdWRFeXRVSUFJZXFTSDdOOC1Nd1pqM1FSS2RfUGJFTHVjVHdILUFaXzRpRUEzN0thRXp0YWhIRFAyR2FPNUtDZnViSEZ0QlFVemdqT0NWbHg4SFJnWXdKNWpGeFlIY2tjNXlFMEdHY0xVQ1h2bHYwbXc2UVNIY0lVVnNfSUdqWllfXzNUUHFqd3NuVld0R1hrVlNfaEU4RWtIOXJvUjBTZkstbUNRVDRORE5ENU1NNGc?oc=5)
 
 2026-12-15 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
@@ -191,6 +221,16 @@ Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ1V
 <span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWhuWmItd0RudThoTWR4bk1DRTFfclI5YXM1Ty11aGJ0VG5kbXAybnhLdU95S292c2N2cTloVWl4anh3R1hsQnM5NjNPZHhDZ1pQc1dCVVNVVU5VR2ZfZWQ4ZVZ2d3hfcHNDeVIyNUw3N1piQmJlY2t6YlRjRXJZZW5jRXhXQWZRX1ZHc2Y5TlJjRFdrZGl1bTFRQ1ctSTJqcVg3WkJhVFh6bGVFXzB5cmd1VjZ0dEo2SW9SSloxSHZoWVZ0TkV0ZHJlUTZ6d0xKYnY2VjZGaw?oc=5)
+
+---
+
+### [US FDA clears BioMarin’s Pompe disease therapy for adolescents](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZUxRUGNWdHJtWUdKcGttc2x4TWVxQklsRUxGVkdUTUEzNlFmRUw2Uzc4UzA0bURuUTRodmlIWENOdUZUNm5CdjVkVTdlbUktZTN2SDFiWFRfbzlFM3RCRms2aHE0MzBTWnFKcDNyM0ZwVDJLQU5IdjJWTDdxTlJMOUlhaVBSRE50SEE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZUxRUGNWdHJtWUdKcGttc2x4TWVxQklsRUxGVkdUTUEzNlFmRUw2Uzc4UzA0bURuUTRodmlIWENOdUZUNm5CdjVkVTdlbUktZTN2SDFiWFRfbzlFM3RCRms2aHE0MzBTWnFKcDNyM0ZwVDJLQU5IdjJWTDdxTlJMOUlhaVBSRE50SEE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Fludarabine News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-19 <span class="news-indication-tag">cancer</span>
+2026-12-20 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
@@ -56,7 +56,7 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 
 ### [Adding immunotherapy to chemotherapy improves outcomes for operable gastric cancer patients](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
 
-2026-12-19 <span class="news-indication-tag">cancer</span>
+2026-12-20 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
@@ -84,6 +84,16 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiqAFBVV9
 
 ---
 
+### [Omental Tumor Removal Resolved Hypoglycemia in an 83-Year-Old Woman](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWZJckRIR0RfcFoySlpBMlY3YzZLUElVM0RIQnZScXR5T2JsQ0pZR0xvenNJLVVGV2tpU0RSQkMzODJuX0RJNGNxUkJuT1pER1h2ZEZOQ1VlZXFTSVpWVnRvdXRpTm5RUVpfRV9UdURNakJ4WWRCZ2xyZnM1RE9RZDdpVHdjcTNpRXJsLVhMdGZMeUZwbXRR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWZJckRIR0RfcFoySlpBMlY3YzZLUElVM0RIQnZScXR5T2JsQ0pZR0xvenNJLVVGV2tpU0RSQkMzODJuX0RJNGNxUkJuT1pER1h2ZEZOQ1VlZXFTSVpWVnRvdXRpTm5RUVpfRV9UdURNakJ4WWRCZ2xyZnM1RE9RZDdpVHdjcTNpRXJsLVhMdGZMeUZwbXRR?oc=5)
+
+---
+
 ### [2027 Policy Shifts Put Community Oncology Programs on Watch - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUS13VnJjN0QxVVFob2FRWFZqNXA3NGQ2SjVqT0tvZXZIaExWWFN6Mng4QkVJb2dWRlVidG1aa0VWZEt3amRzZ1dURTFra2c5QTV6dUh0VmVlYTRhRFQ5eXRWTER6VG5DbHBUdDJxOWhMQjR4aXRQZW1qdlZaNmIzVUNBcldzLTM5TWJZcXdB?oc=5)
 
 2026-12-19 <span class="news-indication-tag">oncology</span>
@@ -101,6 +111,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “oncology” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMlEwYkgwZFdCR19Scy1HdjFPQzloLTgwcUd0ZldDRFg3ZnlOMlJndlh5cV85RnhmUnRsT05mT1M1Zzd1Tm9qd0NjUEl1TUZqa29tLUFGMFczaUFuNVV2Q1dtb01lZElCeF9Pc1lJRDdyVlpHbWk1RW1wZ1ZkU2dQM1RkYUE4SWpMZWJCaA?oc=5)
+
+---
+
+### [SGH uses AI to reduce foetal radiation exposure during pregnant woman’s cancer scan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEduUXdJU3FTSHlvNk5PMXpPRnAxdlNxVlU5Z2RGNllJRnhxYTNiUFRjMnRNdm5QbjE2WmZ2UGdLN3hFelJZeVZSMHAtYXU3N3JBc0VVNVYzaE9uSklodVJUOHlJSnN3N2hjQ0VuUFNUclNQdWJLZ3AyYUxLUElhRHdOanJnbC1yZXRlYi16b3h4cjF5T19PMGR6cHFjTmFUa0NXaVVBMll6cERSUHluSjlQZjJ5bXNSUC13a1dvQnk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [联合早报](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEduUXdJU3FTSHlvNk5PMXpPRnAxdlNxVlU5Z2RGNllJRnhxYTNiUFRjMnRNdm5QbjE2WmZ2UGdLN3hFelJZeVZSMHAtYXU3N3JBc0VVNVYzaE9uSklodVJUOHlJSnN3N2hjQ0VuUFNUclNQdWJLZ3AyYUxLUElhRHdOanJnbC1yZXRlYi16b3h4cjF5T19PMGR6cHFjTmFUa0NXaVVBMll6cERSUHluSjlQZjJ5bXNSUC13a1dvQnk?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVU0TGZ4W
 <span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGRPemc4anRsTnQzV0tlVUNyUW9SdkV0REdINmtCMkh0UWNCcmgyT3RhckpfeGgwRkxoRXBuYUN6RnhKT3djSlpjQl95bTJQcF9weFBHSWFHZXVtQWNjX1k2T1FZVHNCNFRjZEJ3bGVsRllzSUJVRnl3TExhQ0MzbW9IZzVZajVUb0tGRDdHZmtiMTVSQnd5SVJUUlBzUHFaV2ljNzktWFNGR3plS2M3Zzg4UnlIdE14UzRXcTBEbTBOdw?oc=5)
-
----
-
-### [Managing Recurrent Ocular Toxicity With Belantamab Mafodotin in Relapsed/Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcXQ3RTE1R3VUVFdWRE4wUERPYThBXzRZd2xCTHVWTm40dkdzQVBHeFlQeFRRbzFHQjVwQm9YaFhndk53MEVJdHdFUm4yUzkzZEt6c1FiQUNUcS1NcEhTMXZnWVQ1N3RuUGRHcWVGSVdROVJpQ0Q1VUxCQmJyeGhmN0ZzZjIwWjhRYWxRM3dVeUJPYUhZNXVPd2FDbUZDTGdCNDBkRjd6dTFEWkpxNm5YMnBZUVZtSzVrcGdRY19wUm96NllRZ0d4TA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcXQ3RTE1R3VUVFdWRE4wUERPYThBXzRZd2xCTHVWTm40dkdzQVBHeFlQeFRRbzFHQjVwQm9YaFhndk53MEVJdHdFUm4yUzkzZEt6c1FiQUNUcS1NcEhTMXZnWVQ1N3RuUGRHcWVGSVdROVJpQ0Q1VUxCQmJyeGhmN0ZzZjIwWjhRYWxRM3dVeUJPYUhZNXVPd2FDbUZDTGdCNDBkRjd6dTFEWkpxNm5YMnBZUVZtSzVrcGdRY19wUm96NllRZ0d4TA?oc=5)
-
----
-
-### [Oligoprogression in Triple-Negative Breast Cancer(TNBC): 57 Experts Support Local Treatment While Warning Against Routine Use](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbXlGRWY2U09Wb3loNmRQaUtCMVRDV3UzanNrd1hYeWdkUDVnWnVtUkZWQl9FYTVLajd3cjd2ZVhRZGJJTWtzamtKYm10cF9FX1pNT2tvYV9VdXRzby1LMXZmZ0xwUHBHZUE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbXlGRWY2U09Wb3loNmRQaUtCMVRDV3UzanNrd1hYeWdkUDVnWnVtUkZWQl9FYTVLajd3cjd2ZVhRZGJJTWtzamtKYm10cF9FX1pNT2tvYV9VdXRzby1LMXZmZ0xwUHBHZUE?oc=5)
 
 ---
 

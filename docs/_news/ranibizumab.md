@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ranibizumab. 9 predicted indications."
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ranibizumab News
@@ -60,6 +60,16 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWX
 <span class="news-basis">Link: “retina” → original (approved) indication</span>
 
 Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPMXRzVHpROGVLNnhybGYzZWp2WlgwV1RHMlRmbnR5VjM3THZ5Q0pTbmM1UHJJWE91a2NTWWNwNUNkcVM0UHVSZ2tiZDdpS0hLOV9vdUFMVEhMNExPTjVnelBrQXptU2NMQ2NQbmNldnJRZi1ZS1ZMcTlXWGU0a2o2dGdyMUxrenJYYUFpdG1hV0RiTTFGQVk1T2tXcjRQUQ?oc=5)
+
+---
+
+### [MRSA Found in 28.5% of Cultured Diabetic SSI Cases in Jordan](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1BUWlJOOW5WVDNKbmZvdFN0WmV6TWEyUUZ5OWN5MkJ6ZlpiT2Vua0t0c0lnMmpJUS04bEtVMVNHZ2dwWElLelA0cFNVWEZ6VlpFY3gtRWpRQlZ3VnZIOU01VXBwUzk3VjR5WTk5V3ItY1lHc0ZZZ0hBb1JucUd2dzZ1bXZwSXZEMEM4Nw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1BUWlJOOW5WVDNKbmZvdFN0WmV6TWEyUUZ5OWN5MkJ6ZlpiT2Vua0t0c0lnMmpJUS04bEtVMVNHZ2dwWElLelA0cFNVWEZ6VlpFY3gtRWpRQlZ3VnZIOU01VXBwUzk3VjR5WTk5V3ItY1lHc0ZZZ0hBb1JucUd2dzZ1bXZwSXZEMEM4Nw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Inkorr](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Vanuatu Daily Post](https://news.google.com/rss/articles/CBMiigJBVV95cUxOTTRjRXNtd2lzSlpRUUpQZ3pYcUcyNFZvRWwzUzRfNFU3LUlLWUlJT3NBdElDcDFGdTdkRV9oeUJqVDZ2X0ZCdHJpb1VUOU5ramZjMFBrUzNIUzZuaGVsQW9oekNsWTMyOEF6bmV1YkJMZEEycGlQemloRm9jODh5WG43ZUM0RkVhdEpLVEluOEFPSTVnSXRrSmVwTDRMZmVJbWQ0dFdxQjhWZjliUy1pVjBEZFZiTVpfVTRKemNyLUVDMkI3Z3lhcDF6aGw0YnBnOTBpTTRndzNKQkNlWjJHQ0FaWFBWOVBzU3lQamxZbkJ2T1JGYVh0TFdFTS16YUxfZmxiVDVoS2NMZw?oc=5)
-
----
-
-### [How Does Type 2 Diabetes Affect Ischemic Stroke Incidence? - Neurology Advisor](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUhOY1E5d2RteGV4MWk2TDRJVXF3MnRSVU81Sy1GUUtaQjhxdHZibGxINldEdERlQnhXUU1MQWptaGRxR0EyMzZ2LXdsbnY4X05LRXJvRGd3bFJMc19xX0FYa2d1c0x0Zk93cEFzRGFybkg5a2FGWFVtQ2tUZEwwdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUhOY1E5d2RteGV4MWk2TDRJVXF3MnRSVU81Sy1GUUtaQjhxdHZibGxINldEdERlQnhXUU1MQWptaGRxR0EyMzZ2LXdsbnY4X05LRXJvRGd3bFJMc19xX0FYa2d1c0x0Zk93cEFzRGFybkg5a2FGWFVtQ2tUZEwwdw?oc=5)
 
 ---
 

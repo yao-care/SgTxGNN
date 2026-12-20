@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ocrelizumab News
@@ -186,6 +186,16 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXF
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVdqYXhtNkwxNFI0VGtuWG5YN0tlckE5ZVExNDVNZms2RjJtWXdOQXk5ektQQjk2azVQVkFSbUFUUzB3dzJKYnRYdFBFd1diNWJYOWNRZGFvT0wxNzM2U0tscWpDcFhwOFVqRFZBRVUtOFYwY0EzSDhjdFdfOVVsM3IydC04bVByY3FQVHA3SExBa1cxYUJsd1B2VkNvVTc1T0NyRHVYQ1NWWFpMenAwNVRkVWc0S3pmTWc?oc=5)
+
+---
+
+### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">neurological</span> <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Cold Agglutinin Disease News](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1Nra3VjbGZaZ0FYZWk4VzhlOVBUdldYeGNvUy1mcEp6Q3J5cy1GV0wtN3Z6MW0xZkFoVTVhWWxEN2FWOXZnWWNCSjVGN3dvY0NFdmlLNjl3Wl83NV9mSUFtRjQ3TjNYMG5FNHhkN1d0dmt4ZXdRaXE2SnVFN0RwS3ppSGNmbXd6LVlxdEFoMUVZbDE4eENheUU0QVd0eE54MVdxQUwzTG40bzFPSU9rYQ?oc=5)
-
----
-
-### [‘The doctor basically told me I was lying’: 10 women with autoimmune conditions on being misdiagnosed - The Guardian](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOUdJUzB5ejkyeVBPME0zTFpuNGpBMjBQX2VMWGp2Y1dqVGFIczVVLVQ1ZXJfejJyd2djNENpbjczN2NJVFE3MDFoWnROZ1g5S1dfems3bjdzZE5iWVZPcW5TaldPT250WlRhazRyWmdQdWc0eHlMcTI1SzA4OEdiMFFlR2picC1EOTRUemlUX3FWVTA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOUdJUzB5ejkyeVBPME0zTFpuNGpBMjBQX2VMWGp2Y1dqVGFIczVVLVQ1ZXJfejJyd2djNENpbjczN2NJVFE3MDFoWnROZ1g5S1dfems3bjdzZE5iWVZPcW5TaldPT250WlRhazRyWmdQdWc0eHlMcTI1SzA4OEdiMFFlR2picC1EOTRUemlUX3FWVTA?oc=5)
 
 ---
 

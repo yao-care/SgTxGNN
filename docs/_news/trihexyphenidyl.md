@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trihexyphenidyl. 10 predicted indications."
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Trihexyphenidyl News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Trihexyphenidyl with the lat
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
-2026-12-19 <span class="news-indication-tag">ADHD</span>
+2026-12-20 <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
