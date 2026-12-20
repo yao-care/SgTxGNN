@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Colchicine. 2 predicted indications."
 permalink: /news/colchicine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Colchicine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Colchicine?">
-<strong>Colchicine</strong> currently has <strong>33 news articles</strong>, with 2 predicted indications.
+<strong>Colchicine</strong> currently has <strong>34 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Colchicine with the latest h
 <p><a href="{{ '/drugs/colchicine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [PFAS Mixtures Linked to Hyperuricemia in a U.S. Adult Survey](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2liMG5wek5tUnZpLTkwdmNzbHNOU010dU5IVWE4elVxN3NCRkR0bTZxVFhvX2t6MUw2Y0xhWGVSMWlqYmd3UE01YWpOX2F5cnNUN1k1aURSLTA0MEpGeDFOdVVvQ1B6b0NyVEhjTnF2Q084N2NydDVRdDZZOXQwenE0WF9NZW9jRWY1Wg?oc=5)
 
@@ -103,6 +103,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR
 <span class="news-basis">Link: “uric acid” → original (approved) indication</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLVNqSHU2T2ZoNGFIdlktOGc4bHppdi1pazZhNlpwODBMRVV6c2N3VUktU0NSRng4WGJRYlZzbjZoUEVPSWM0ZUFjY18zbVc1SnhfZFl0TXhzNkxWTS11eEwxSmo0QXFTR203eXpub2tRU0dPbmtoT08wa05PdzlZeU1yaW95M05NOFZudW00Rm9xc2tRalNuRUFseWhLX2RGUDBSTWRRNUVpWGxlaWpIZjBCaHJrY0dSYWh4NEI2VG44dm51cXNHTDJibmtwbTBDSDNOZ9IB2wFBVV95cUxQWjNUSi1sUVJycDNEMnFyMHpPTG1Wb25NVktkSWc1MHZBeFV6Tk5OV3IxUnNlNi1DUVBnS2VvUHd2cWJGRFdhTmowRldWeFZ1eGQ3MUhpNkJVNlZ1dzNBSnd5Q2tIR2ZEbmh2NUM0c1F4cDV5b1RBYnd5Z2ducWNSY1VfUU56OTNYcnpMcjhEdjNiMHJSbWhoOVRZM0pxR2c1dC1UMUtMVV9wSExQNERtWldVMjdUblc0aXFuZkN0S0NtdmYxbkFnd3J6OVllRnlET01FazRXNmpGbFE?oc=5)
+
+---
+
+### [Concomitant Use of Colchicine and Statin Linked to Small Increase in Adverse Events: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcVBWZXJia092SUhsdTBzS0JQb1lUQWY4M0tEY3FEV1NzYkhpZzVtd29RdXpGZFpseVJXZjZ2Uno4ajZLaXFoOG12UDM2QnczUlV6UXNtbTZUMGtTUjhoSHJsMjhlekJIR2YtbGxlaWZTZzhXVHMtcEo0QTFEOTNfenp6bWxCRWdMWEZaREFxT3ZNbVdndGFxLWtfQzRxR0tsUXlRbXJqUUdGVjY1cGxfMVRRV0lqTDlJaGVVR0U1XzRLRXNISWRPTDJJSzdpb0tDWTc1ZNIB2gFBVV95cUxONFlfZUpCUzVuNG1NVm1selJtemVMLUpzcEYzVmRnalVoRFJDVHFqOVVCUlN1OExYUTRnS0lBSHJ6dkRTb1ZwMU5hU05vcU5HMnh4Z1VWamVCallsZVJrS2tVQ3VBXzBlZDVfbVZBNHpsNWlDSVQ0OER5QUQ4Z2pPZlhtQTVXbWp3VmxubDNpSzBfb1lfa2FkeXI1Q2x2RUZ1QjUzZjY0R3c5RFNsRVEwMU9FRHZXQVFjZk51cXVaODFtUFE3empzeWlzVGs0cEFuQm1NaW1ZYy1uZw?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Colchicine</span>
+
+<span class="news-basis">Link: “colchicine” → the news mentions this drug</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcVBWZXJia092SUhsdTBzS0JQb1lUQWY4M0tEY3FEV1NzYkhpZzVtd29RdXpGZFpseVJXZjZ2Uno4ajZLaXFoOG12UDM2QnczUlV6UXNtbTZUMGtTUjhoSHJsMjhlekJIR2YtbGxlaWZTZzhXVHMtcEo0QTFEOTNfenp6bWxCRWdMWEZaREFxT3ZNbVdndGFxLWtfQzRxR0tsUXlRbXJqUUdGVjY1cGxfMVRRV0lqTDlJaGVVR0U1XzRLRXNISWRPTDJJSzdpb0tDWTc1ZNIB2gFBVV95cUxONFlfZUpCUzVuNG1NVm1selJtemVMLUpzcEYzVmRnalVoRFJDVHFqOVVCUlN1OExYUTRnS0lBSHJ6dkRTb1ZwMU5hU05vcU5HMnh4Z1VWamVCallsZVJrS2tVQ3VBXzBlZDVfbVZBNHpsNWlDSVQ0OER5QUQ4Z2pPZlhtQTVXbWp3VmxubDNpSzBfb1lfa2FkeXI1Q2x2RUZ1QjUzZjY0R3c5RFNsRVEwMU9FRHZXQVFjZk51cXVaODFtUFE3empzeWlzVGs0cEFuQm1NaW1ZYy1uZw?oc=5)
 
 ---
 

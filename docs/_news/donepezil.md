@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li>psychogenic movement disorders</li>
+<li class="indication-matched">psychogenic movement disorders<span class="indication-tag">📰 functional neurological disorder</span></li>
 <li>chronic tic disorder</li>
 <li>primary orthostatic tremor</li>
 <li>benign shuddering attacks</li>
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [UT Physicians launches one-stop clinic for pediatric movement disorders](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDU3ZVZ4bHdkeFJoVjUweGtDSVJlaE13RmNCZzVOcFRjNjBKYXYwTWV0M3hKRVRfQ2hTR0ZBZWdnNENKWG1ESUgybHFfUGhoQ192bXpRQmRZMWNUQzZpQWd0dnRyX1k1NG9WYTYxc2dPRW5BV1l1MTBvN1FEN3p4b2NpcEN1LTVNV01rWFNtM2FhUnVxbkMycXBpUEZxVmdaU1AybEZnREpUdklqOTdlUnJhSkVLeHFKTnN3?oc=5)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDU3ZVZ4bHdkeFJoVjUweGtDSVJlaE13RmNCZzVOcFRjNjBKYXYwTWV0M3hKRVRfQ2hTR0ZBZWdnNENKWG1ESUgybHFfUGhoQ192bXpRQmRZMWNUQzZpQWd0dnRyX1k1NG9WYTYxc2dPRW5BV1l1MTBvN1FEN3p4b2NpcEN1LTVNV01rWFNtM2FhUnVxbkMycXBpUEZxVmdaU1AybEZnREpUdklqOTdlUnJhSkVLeHFKTnN3?oc=5)
+
+---
+
+### [my Functional Neurological Disorder starterpack | /r/starterpacks - Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">neurological</span> <span class="news-indication-tag">functional neurological disorder</span>
+
+<span class="news-basis">Link: “functional neurological disorder” → predicted indication “psychogenic movement disorders” (L5)</span>
+
+Source: [Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
 
 ---
 

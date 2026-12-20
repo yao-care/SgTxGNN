@@ -50,6 +50,16 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMi7wFBVV95cU
 
 ---
 
+### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+---
+
 ### [Respiratory virus is circulating in Southern California this holiday season. What to know](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZEEzclpEcExPY3pMQkxpbjRtWWdnamtqMDBMdEI2MzNVVE5HTVJIeXpsRjg3OTRaSDNtVXJlTUFBeXMxS3lJdENTaVk3YXQ0SFp4Q29aYkZEaHp0WTVzb0ZtMlZPdmlKNXlJWlBfTXloNEhR0gF6QVVfeXFMTV9yVnZKc3dJenlqUFVjZXVLeEN6Qi1rS2E5T1JzTHUzV2FfTXgyeENEbGgyVEFxUmt4UlBzeExuNlh5X2JZOThpREFrc1dsRmx0Y2tVTjRGbklrNHVHNmxfc0praUJSZlVfZG9lNGVFR2JObHJQbHJEZFE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">respiratory</span>
@@ -527,16 +537,6 @@ Source: [Cville Right Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxP
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUF9CQUJNcm9NS25Pc0NNMlNNNi1tVy14d25ZMDJXTENOMmpNcFBZTnBjSFduZzQycjh2aXZSSFo5ZjJ3cDZVSlAzVTF5cDhsbURuY3FURnQxTUNOeGFHbFE5T0hWVzhXOXQ4XzdLRTdsR0hRN05JVFdaY1pyTDB6WEd0NmQ?oc=5)
-
----
-
-### [Keep Your Holidays and New Year Free From Allergies and Asthma - American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGp1ZmNfOW5xYi0xeHE1ZWdtTDNrSk1zckhSLVdRMlJjS0thNVhKdDFaRkgwcER4MVJVQ0dVWm10Ry1oY3ZEVnRzeENSQ082ZHhYQk9MTTl6aHQzNkdyTVRTV0FrN19jTnRDN3hQbzBGek1PbDRueVZvYWFyYzJnMHp0Q0UtcGxBd1FGMW1Dbw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGp1ZmNfOW5xYi0xeHE1ZWdtTDNrSk1zckhSLVdRMlJjS0thNVhKdDFaRkgwcER4MVJVQ0dVWm10Ry1oY3ZEVnRzeENSQ082ZHhYQk9MTTl6aHQzNkdyTVRTV0FrN19jTnRDN3hQbzBGek1PbDRueVZvYWFyYzJnMHp0Q0UtcGxBd1FGMW1Dbw?oc=5)
 
 ---
 

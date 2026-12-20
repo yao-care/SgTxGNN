@@ -223,6 +223,16 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 
 ---
 
+### [Christina Applegate Shares Daily Pain After MS Misdiagnosis: Can Multiple Sclerosis Be Misdiagnosed?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVJSWU5EWVhBemhOeTQ0T01QbFdfVjlVeHpmYUVzNEtMSnlEeFZMNjc4RWpGMGFQZWhWTEJEbFpNdk93dlNaYkZ6Ti1MV3h5bWpmRE5oUXc1ZkRPQlJzVWhMX055Um43Tm1jNV83NTBrTkVwdWppVmg0M1A5UmltTWtDcE1Bb3dHUGVKY3h6UXdlYVpVSFV2QW90SDVtbWg4QkhmdF9OWkFrdGVGNnFpSlpMVjREdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVJSWU5EWVhBemhOeTQ0T01QbFdfVjlVeHpmYUVzNEtMSnlEeFZMNjc4RWpGMGFQZWhWTEJEbFpNdk93dlNaYkZ6Ti1MV3h5bWpmRE5oUXc1ZkRPQlJzVWhMX055Um43Tm1jNV83NTBrTkVwdWppVmg0M1A5UmltTWtDcE1Bb3dHUGVKY3h6UXdlYVpVSFV2QW90SDVtbWg4QkhmdF9OWkFrdGVGNnFpSlpMVjREdw?oc=5)
+
+---
+
 ### [Autoimmune Hepatitis Followed by Cholestatic Liver Injury in an Older Adult: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
 
 2026-12-15 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
@@ -270,6 +280,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZDVUT1FJ
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHFWakx5QW92SlU0MEhiMFZqNlA5cjJwbXB3MHZTYXdwQmlzeS02S1dEZUFPWmdySHVycjVuRDd5dDMxdnY4UzNrWS1tdjZLRERyZzdva3g4bjd4Qy1JaDRLVURSTGR5UURMWEdzVi1CbUR5Z3BWZzNpbHp1RVVxNUFvYW1KWnNlM0VLOUtJU3ZNV3R3Q2xvS1Q3RQ?oc=5)
+
+---
+
+### [my Functional Neurological Disorder starterpack | /r/starterpacks - Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">neurological</span> <span class="news-indication-tag">functional neurological disorder</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdWZ0MnBQdV
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
-
----
-
-### [Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus - Fierce Pharma](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5)
-
----
-
-### [Changes in blood stem cells may raise risk of autoimmune hemolytic anemia - Cold Agglutinin Disease News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVNmOUVwUVlIQndPbTN6YWFwV2lZMVJNb1J2ak9vRE1YTnE0eWppM2VUU0xKcGxnQk9jY3Y4dmpMel94aGFUWGtZV1FVTVhMeTRnYWRDOW5kLURMbWRPeF9UOGZkUjYzN3UtaUh5UnVxd0M0S2VvZW5WQjdfNV9PT2xXQ1ZKbWRqeU5ZbUpxeGlXRk0xOWFJ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Cold Agglutinin Disease News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVNmOUVwUVlIQndPbTN6YWFwV2lZMVJNb1J2ak9vRE1YTnE0eWppM2VUU0xKcGxnQk9jY3Y4dmpMel94aGFUWGtZV1FVTVhMeTRnYWRDOW5kLURMbWRPeF9UOGZkUjYzN3UtaUh5UnVxd0M0S2VvZW5WQjdfNV9PT2xXQ1ZKbWRqeU5ZbUpxeGlXRk0xOWFJ?oc=5)
 
 ---
 
