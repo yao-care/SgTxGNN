@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (hiv) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv). 27 articles, 12 related drugs."
+description: "Health news about AIDS (hiv). 30 articles, 12 related drugs."
 permalink: /news/hiv/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # AIDS (hiv) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (hiv)?">
-<strong>AIDS (hiv)</strong> currently has <strong>27 news articles</strong> and 12 related drugs.
+<strong>AIDS (hiv)</strong> currently has <strong>30 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,29 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (27)
+## Related News (30)
 
 ### [Ten-Year Case Tracks Persistent Psychosis During HIV Suppression](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmp0ZktzVlFGeDlNb2t3QjA3ai1rbmpDcVBzeEdzUnZIcEVhM25jU1JhYXR6cG9mR2h1R1U0Y3B0OVl1a3V0UnVyWjZzejJRSHBSaXExeW5YVF9Rd2JGdFZlMzdUWHdTcjJCS2JJMnJtclBoMlJuLWYtQ2JkQ0hBVFM5WUJBTHVKV09qVGNZSHJSWW8?oc=5)
 
 2026-12-17
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmp0ZktzVlFGeDlNb2t3QjA3ai1rbmpDcVBzeEdzUnZIcEVhM25jU1JhYXR6cG9mR2h1R1U0Y3B0OVl1a3V0UnVyWjZzejJRSHBSaXExeW5YVF9Rd2JGdFZlMzdUWHdTcjJCS2JJMnJtclBoMlJuLWYtQ2JkQ0hBVFM5WUJBTHVKV09qVGNZSHJSWW8?oc=5)
+
+---
+
+### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
+
+2026-12-16
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
+
+---
+
+### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+2026-12-16
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
 
 ---
 
@@ -63,6 +79,14 @@ Source: [The Week](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ3hPVkxW
 2026-12-16
 
 Source: [Daily Nation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdzFXNjFuZHlmMGVoU3RSdEhOSDE3NjVQaDlUUVAzUkZHNWdJYzJqY25EZklCN01wcG5DeHF3M09zZ2JUMzBiNzV5MGZUajBMaVFmeDVZeG80d2s1b1NfWm5USGRrSGl6OUZNUlhaZUxsY0JpZWJMUlRneFhoVVJYTDU3eWdDV2dQSGdBUk80RUliQ3QyRzhoX2VPM2NWQm1iRFg4TVQ3QUIyTnBENWdCVGxGZWM0ZncwUHFkS3huTVR3R2M?oc=5)
+
+---
+
+### [CATIE | Canadian study examines drivers of aging-related health issues in older people with HIV - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5)
+
+2026-12-16
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5)
 
 ---
 

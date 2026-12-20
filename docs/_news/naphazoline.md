@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Naphazoline. 10 predicted indications."
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Naphazoline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Naphazoline?">
-<strong>Naphazoline</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Naphazoline</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Naphazoline with the latest 
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Scalp cooling may help reduce hair loss during chemotherapy | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">chemotherapy</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+---
 
 ### [New Oral Pill for Hair Loss From Veradermics](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
 

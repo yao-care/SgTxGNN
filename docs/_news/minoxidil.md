@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Minoxidil News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 </div>
 
 ## Related News (50)
+
+### [Beyond Initial Clinical Presentation: Neurological Recovery After a Bihemispheric, Transventricular Gunshot Wound With Refractory Intracranial Hypertension](https://news.google.com/rss/articles/CBMinAJBVV95cUxNNlFUbzk1YmxUblR5V3FIM1dxVDVqd3E4bDJ6Qk52aU9OMzdfVDNGREdWUDBROFZSMGRyMVZabk1NTktLMzBpUHRTYlEzNTJfVDhyTDRZX0JGNmx3cjhBRmtEMDhGSk5oOGpRNGhBbFN5a2s2VDgzVzRGZ1ljQlJYOEpUbkg2Y3RIMElualJrQ21oWFdaSVR3OHA2OWZzTW03Zkx1bGdaRWFtYWlFU0RfdFRwb2FjMjBzNEtDa2V1ejZfN3VaUmVXRFBid2ZYei1HUE5tZWwzX0FCMzVHamwyOXdxQVBNaGk2X0hoWXRucGFNVG9USm85X3NBUnpsQTl6QmxOLUJ6QmtOOVd1a0VTd3RSampzendOdzFkLQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinAJBVV95cUxNNlFUbzk1YmxUblR5V3FIM1dxVDVqd3E4bDJ6Qk52aU9OMzdfVDNGREdWUDBROFZSMGRyMVZabk1NTktLMzBpUHRTYlEzNTJfVDhyTDRZX0JGNmx3cjhBRmtEMDhGSk5oOGpRNGhBbFN5a2s2VDgzVzRGZ1ljQlJYOEpUbkg2Y3RIMElualJrQ21oWFdaSVR3OHA2OWZzTW03Zkx1bGdaRWFtYWlFU0RfdFRwb2FjMjBzNEtDa2V1ejZfN3VaUmVXRFBid2ZYei1HUE5tZWwzX0FCMzVHamwyOXdxQVBNaGk2X0hoWXRucGFNVG9USm85X3NBUnpsQTl6QmxOLUJ6QmtOOVd1a0VTd3RSampzendOdzFkLQ?oc=5)
+
+---
+
+### [Scalp cooling may help reduce hair loss during chemotherapy | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">chemotherapy</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+---
 
 ### [Food Is Love, Food Is Culture, Food Is Medicine: AstraZeneca Catalyzes Collective Action on Hypertension in New Orleans - AstraZeneca US](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQ1ViZEZGR2Y1M3BhZC1IWmFxakhfcUs3Z0FWcEhhRHVUQ1ppcmFwRGljc2FQTkNmcG5RWlVFS0s3RmZNSHl5OXhTRE82NVZQSlJ3Z3J0U05sdDcwb3k4cVY2cXBZTUxvVUEwU3JEdW5ROUFkQlVJQ19WX000Qm9ZbHowUTBwZ2FneFdGQzJYWGZISzBTOHpoUElzRmh3YjgtTzlfdG1LamhVWDFwZF82SVRzQzd5VE1GWlUyLTJKNDhSUC1EX2RPYXZVenNrZTdZWnQ2WHVwZEVTWDEzS1JOSEYwVEg2c3VuSlUyeHJyY3JuUmZvOHZmZmxFR05TbEJGVU0xNmJyZ25UbV9NSm80NQ?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “hair loss” → original (approved) indication</span>
 
 Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkRoZnNZY0UzUmIxLTNTUXNiNEd2SENDZVFvTWN3SzBwUGs1Tk1xVFhiZWZSa0FfQ1dGNEwxbURyLXpFTk04WjdGaDZzTVltRGRuVUgtNm5rTUZIa0Fxb0RpOGU2YmE2c1hNcUtMMmhTcmtQWmF0SU9BekNGU096VUJGSVlKaWFYQ3g4RGNJS3VJd1dSVFU0RFdSX2pCNzZXZEE?oc=5)
-
----
-
-### [Woman, 38, 'over the moon' as £14 serum made 'incredible' difference to hair loss - The Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXE3bWZucUxmZExEOXhxYWJ5NThqZ1pjcHVLaDlQSDBMNVFSNDZva3V4SUpiVHRTUm5IZnZtcE1fMjRoRHdhSDV5UUEtYlpQMmd0MjRnNktXcHRYbjZjTDJSa3l6NXRuWTVSQlM3YVo2X3Q3RTh1ajdlU21FZE1ZcF9ZbkU2azdXQ0pHVU41ONIBlAFBVV95cUxNOEJqWVVZZ3ZWck93WkVpQmFHenFKT25ZQ2NVX1hSNjhJNG5oa29yMFlxZV9qZEZBRGFqMkl4MzQyUFB4QThnNGRHX0JfTnVHSU9uZW5HMHM0ZVllNFZFQWJEMGdUbUR0VkJJOFNlenlqVVlWSHJ3NUpYcWhFNDRIMTNDQU9xczQ2ZnVCQms3cmJzNlhL?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXE3bWZucUxmZExEOXhxYWJ5NThqZ1pjcHVLaDlQSDBMNVFSNDZva3V4SUpiVHRTUm5IZnZtcE1fMjRoRHdhSDV5UUEtYlpQMmd0MjRnNktXcHRYbjZjTDJSa3l6NXRuWTVSQlM3YVo2X3Q3RTh1ajdlU21FZE1ZcF9ZbkU2azdXQ0pHVU41ONIBlAFBVV95cUxNOEJqWVVZZ3ZWck93WkVpQmFHenFKT25ZQ2NVX1hSNjhJNG5oa29yMFlxZV9qZEZBRGFqMkl4MzQyUFB4QThnNGRHX0JfTnVHSU9uZW5HMHM0ZVllNFZFQWJEMGdUbUR0VkJJOFNlenlqVVlWSHJ3NUpYcWhFNDRIMTNDQU9xczQ2ZnVCQms3cmJzNlhL?oc=5)
-
----
-
-### [This convenient laser cap can help change your hair loss - TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeUtpNDdiMXkyMTZEVTI2X01JOEtCc1ZFNTU5Q0hhN1R2MEIxNmVMN1R2RFhnaUZUSGZDZ1hZRTJ1TlYyU3JFQkNuTndlS0Zvazc5Mkh3YlNLZDZtRFgyMmc5NjlnNWdGX3JwYTRWckJCRkJ4dlQxWUdic2x2dFdNNVhheE5CNHQzNnFuSFRwSko0bS1zVFdQeFZzWko1bFdXUEF4cnVFTWZyVF9WQjFwVmRyQnp5OWZvcUVZTnlWOWQ4Nl9lRmhIZGpsTUFPSmROYUhTN0w4QzVKbGRVbHJhd3hRaWVMaDVpUExRME1WNGpRN25GMXVN0gH3AUFVX3lxTE55S2k0N2IxeTIxNkRVMjZfTUk4S0JzVkU1NTlDSGE3VHYwQjE2ZUw3VHZEWGdpRlRIZkNnWFlFMnVOVjJTckVCQ25Od2VLRm9rNzkySHdiU0tkNm1EWDIyZzk2OWc1Z0ZfcnBhNFZyQkJGQnh2VDFZR2JzbHZ0V001WGF4TkI0dDM2cW5IVHBKSjRtLXNUV1B4VnNaSjVsV1dQQXhydUVNZnJUX1ZCMXBWZHJCenk5Zm9xRVlOeVY5ZDg2X2VGaEhkamxNQU9KZE5hSFM3TDhDNUpsZFVscmF3eFFpZUxoNWlQTFEwTVY0alE3bkYxdU0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
-
-Source: [TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeUtpNDdiMXkyMTZEVTI2X01JOEtCc1ZFNTU5Q0hhN1R2MEIxNmVMN1R2RFhnaUZUSGZDZ1hZRTJ1TlYyU3JFQkNuTndlS0Zvazc5Mkh3YlNLZDZtRFgyMmc5NjlnNWdGX3JwYTRWckJCRkJ4dlQxWUdic2x2dFdNNVhheE5CNHQzNnFuSFRwSko0bS1zVFdQeFZzWko1bFdXUEF4cnVFTWZyVF9WQjFwVmRyQnp5OWZvcUVZTnlWOWQ4Nl9lRmhIZGpsTUFPSmROYUhTN0w4QzVKbGRVbHJhd3hRaWVMaDVpUExRME1WNGpRN25GMXVN0gH3AUFVX3lxTE55S2k0N2IxeTIxNkRVMjZfTUk4S0JzVkU1NTlDSGE3VHYwQjE2ZUw3VHZEWGdpRlRIZkNnWFlFMnVOVjJTckVCQ25Od2VLRm9rNzkySHdiU0tkNm1EWDIyZzk2OWc1Z0ZfcnBhNFZyQkJGQnh2VDFZR2JzbHZ0V001WGF4TkI0dDM2cW5IVHBKSjRtLXNUV1B4VnNaSjVsV1dQQXhydUVNZnJUX1ZCMXBWZHJCenk5Zm9xRVlOeVY5ZDg2X2VGaEhkamxNQU9KZE5hSFM3TDhDNUpsZFVscmF3eFFpZUxoNWlQTFEwTVY0alE3bkYxdU0?oc=5)
 
 ---
 

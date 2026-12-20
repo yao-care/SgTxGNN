@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Enfortumab Vedotin. 9 predicted indications."
 permalink: /news/enfortumab-vedotin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Enfortumab Vedotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Enfortumab Vedotin?">
-<strong>Enfortumab Vedotin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Enfortumab Vedotin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Enfortumab Vedotin with the 
 
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Japan Clears Perioperative Enfortumab Vedotin Combo in Cisplatin-Ineligible MIBC](https://news.google.com/rss/articles/CBMitgFBVV95cUxNek5OOXA4b1l0ZU5FU2ZBREpPSTZPdUdhUlJ0Rjl4TWRSMHdRRmt5NzhpU2lrUkJHUVQ4Y2NGNEJCMHF4dFpzTTZ0aDZvMDluN1pFcmE5c0RvVWNnTlJLdnR5eGQ2djhnY3psbzNqRVZFdDRoUkRvb1ZyMHpPVFlwWklham5Jc0Z6YWFKQlpfQnBlLXpWcy1CaDk5aGl2SXRteVNYUGhCaWc4NlJqWVJQT284YVl2dw?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Cisplatin</span> <span class="news-drug-tag">Enfortumab Vedotin</span>
+
+<span class="news-basis">Link: “enfortumab vedotin” → the news mentions this drug</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMitgFBVV95cUxNek5OOXA4b1l0ZU5FU2ZBREpPSTZPdUdhUlJ0Rjl4TWRSMHdRRmt5NzhpU2lrUkJHUVQ4Y2NGNEJCMHF4dFpzTTZ0aDZvMDluN1pFcmE5c0RvVWNnTlJLdnR5eGQ2djhnY3psbzNqRVZFdDRoUkRvb1ZyMHpPVFlwWklham5Jc0Z6YWFKQlpfQnBlLXpWcy1CaDk5aGl2SXRteVNYUGhCaWc4NlJqWVJQT284YVl2dw?oc=5)
+
+---
 
 ### [Niklas Klümper: Sac-TMT and Enfortumab Vedotin Target Complementary Pathways in Urothelial Cancer](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hdzhrQV8zLVQ0THZ1TE56T2FBcXlpT3VQVDdxUF9reVZfYzRyaVlMUGpoaUtfY3RVRkV6SG1tZHhBd3hBdUc5TGVRb0VQOGtwX0NMT19meGNuV3VURzNpXzBhSVpGWmZ6bzl5alNnZ0hXUWZyM2xwNg?oc=5)
 

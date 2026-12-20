@@ -3,9 +3,9 @@ layout: default
 title: "clear cell renal cell carcinoma (clear cell renal carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about clear cell renal cell carcinoma (clear cell renal carcinoma). 4 articles, 1 related drugs."
+description: "Health news about clear cell renal cell carcinoma (clear cell renal carcinoma). 5 articles, 1 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # clear cell renal cell carcinoma (clear cell renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about clear cell renal cell carcinoma (clear cell renal carcinoma)?">
-<strong>clear cell renal cell carcinoma (clear cell renal carcinoma)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>clear cell renal cell carcinoma (clear cell renal carcinoma)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “clear cell renal cell 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [TCF7L2-driven transcriptional programs integrate ferroptosis resistance and immunosuppression in clear cell renal cell carcinoma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KanpybmNHdmlVMFVBUnJIUEc3WHdyU3ZwcUJoV2h4YjJZd0NEZVdib1RSYVF1SFVuWXVqeFgwbjZEMjFsdkYtTVV6R291UTlGS2RLZGpjNTB2SlI4ZU53?oc=5)
+
+2026-12-18
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KanpybmNHdmlVMFVBUnJIUEc3WHdyU3ZwcUJoV2h4YjJZd0NEZVdib1RSYVF1SFVuWXVqeFgwbjZEMjFsdkYtTVV6R291UTlGS2RLZGpjNTB2SlI4ZU53?oc=5)
+
+---
 
 ### [When Tumours Play Hide-and-Seek: Morphological Mimicry in Synchronous Renal Pelvic Urothelial Carcinoma and Clear Cell Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMiogJBVV95cUxNM2ZGSlZEbi16TjVQXzNQVGY4VU93aUxzakktYVFtNUI4Y3ZsOGh0SEVYR29zZE1SRi1NNHE0RmNBYkZqbVJwTzNPc2R3SnYxd2NGOEMwY0taMF9IMkhad0JFcktVRm45NGQ1NHlFTDdqS285QlhSQUI0ak5MUnhfc05YVm5DbEUteFZMN2d3R1BpaDNaZW82MzZNeFBVT3JTcWpYSHpNNnJiZERJQ1F3TnZCN3QxbjA4TG13ekVLNnd6c294QWdPUHpULTlUTGlrRlJnYWdxZXJ0ejZubGZzME01WjM4NU13LW1HZ2F0X0p4aHVMbm1tUy14SjRoQ1JOTk1FcjFPdFladlZsTVVzbi1TZUhTOVlYN29sMnk2Zjh6UQ?oc=5)
 

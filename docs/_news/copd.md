@@ -3,9 +3,9 @@ layout: default
 title: "respiratory (copd) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory (copd). 36 articles, 3 related drugs."
+description: "Health news about respiratory (copd). 46 articles, 3 related drugs."
 permalink: /news/copd/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # respiratory (copd) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory (copd)?">
-<strong>respiratory (copd)</strong> currently has <strong>36 news articles</strong> and 3 related drugs.
+<strong>respiratory (copd)</strong> currently has <strong>46 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,37 @@ This page brings together the latest health news about “respiratory” and lis
 </ul>
 </div>
 
-## Related News (36)
+## Related News (46)
+
+### [Respiratory virus is circulating in Southern California this holiday season. What to know](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZEEzclpEcExPY3pMQkxpbjRtWWdnamtqMDBMdEI2MzNVVE5HTVJIeXpsRjg3OTRaSDNtVXJlTUFBeXMxS3lJdENTaVk3YXQ0SFp4Q29aYkZEaHp0WTVzb0ZtMlZPdmlKNXlJWlBfTXloNEhR0gF6QVVfeXFMTV9yVnZKc3dJenlqUFVjZXVLeEN6Qi1rS2E5T1JzTHUzV2FfTXgyeENEbGgyVEFxUmt4UlBzeExuNlh5X2JZOThpREFrc1dsRmx0Y2tVTjRGbklrNHVHNmxfc0praUJSZlVfZG9lNGVFR2JObHJQbHJEZFE?oc=5)
+
+2026-12-18
+
+Source: [KTLA](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZEEzclpEcExPY3pMQkxpbjRtWWdnamtqMDBMdEI2MzNVVE5HTVJIeXpsRjg3OTRaSDNtVXJlTUFBeXMxS3lJdENTaVk3YXQ0SFp4Q29aYkZEaHp0WTVzb0ZtMlZPdmlKNXlJWlBfTXloNEhR0gF6QVVfeXFMTV9yVnZKc3dJenlqUFVjZXVLeEN6Qi1rS2E5T1JzTHUzV2FfTXgyeENEbGgyVEFxUmt4UlBzeExuNlh5X2JZOThpREFrc1dsRmx0Y2tVTjRGbklrNHVHNmxfc0praUJSZlVfZG9lNGVFR2JObHJQbHJEZFE?oc=5)
+
+---
 
 ### [Severe respiratory virus is circulating in California. ‘There are no vaccines’ - Sacramento Bee](https://news.google.com/rss/articles/CBMibEFVX3lxTFBZQkx1UEtxdEZERVM1dzhlQTBEa244TThZRXlPS1M5Vm5MOWJRZmxzVVJZN0I0R1dNNUFHZ3RuQW81OWJqcGc2MGFFUm1VbUl4NVhnOVRHNWZZaEJmVVZzQlZxT3E4enhzdzBuMQ?oc=5)
 
 2026-12-18
 
 Source: [Sacramento Bee](https://news.google.com/rss/articles/CBMibEFVX3lxTFBZQkx1UEtxdEZERVM1dzhlQTBEa244TThZRXlPS1M5Vm5MOWJRZmxzVVJZN0I0R1dNNUFHZ3RuQW81OWJqcGc2MGFFUm1VbUl4NVhnOVRHNWZZaEJmVVZzQlZxT3E4enhzdzBuMQ?oc=5)
+
+---
+
+### [Study Identifies COPD Associations in Occupational Pneumoconiosis Patients](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWx3aERGQXdTUThzd3FNTHJ1cXJ4c29UeGpoZTMtWThsWXI1aDd4NVVON0V0Mnc0RExpOHhOWU82czRvQkpkNU1UVUJTVzJ2WC1wUDMyemdIQzFzblRnSTlfUnFGc19rR081QUptajN3Nmdsb0paM1pmQnA5TlRGQ2xjUkxyREVOaUNMMHpvYjBKNHJkTzdVREw2U0ZKdVFP?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWx3aERGQXdTUThzd3FNTHJ1cXJ4c29UeGpoZTMtWThsWXI1aDd4NVVON0V0Mnc0RExpOHhOWU82czRvQkpkNU1UVUJTVzJ2WC1wUDMyemdIQzFzblRnSTlfUnFGc19rR081QUptajN3Nmdsb0paM1pmQnA5TlRGQ2xjUkxyREVOaUNMMHpvYjBKNHJkTzdVREw2U0ZKdVFP?oc=5)
+
+---
+
+### [Association Between Acid-Base Status and Prognosis in Patients Admitted to the ICU With Acute Exacerbations of Chronic Obstructive Pulmonary Disease](https://news.google.com/rss/articles/CBMirwJBVV95cUxNR21neGFDUk5rdHpXZG1OeUJBMlFOR3RiZHU1dTUyaHhNQTVISGZRY1lsaXZ0WGhFa1RKSDJUVjJiNUdjUFA4TFJYMTZDS0dXODg5eTE3aG9uZ2tLUzdvZlpfNkRzeGRrdUhac1k0VGZBYW0wWTJHOEVyZ3BfUzJGY0p3NHhyUWNJaTMzZzNZR0M1WURPc1h1Q3hNQ1k0Rk52QXo2WnRrdlZxZnlPUHFfeHpwaTRDenVqdVJHUkVJcW9HbXFMVkxoS2I1bmg5THJVSVl0RllKd1BCbUFFd2lrZ1F6Z282RDMyOWUzV0hoYUp2NFNBTUlobHgxdWZLSWdIeDRpU2pKZ3lrYzlrSXZCVWdYUHI0SjFVVmd4THB0OUJWYkVUVmdYdXY1cHktRXc?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirwJBVV95cUxNR21neGFDUk5rdHpXZG1OeUJBMlFOR3RiZHU1dTUyaHhNQTVISGZRY1lsaXZ0WGhFa1RKSDJUVjJiNUdjUFA4TFJYMTZDS0dXODg5eTE3aG9uZ2tLUzdvZlpfNkRzeGRrdUhac1k0VGZBYW0wWTJHOEVyZ3BfUzJGY0p3NHhyUWNJaTMzZzNZR0M1WURPc1h1Q3hNQ1k0Rk52QXo2WnRrdlZxZnlPUHFfeHpwaTRDenVqdVJHUkVJcW9HbXFMVkxoS2I1bmg5THJVSVl0RllKd1BCbUFFd2lrZ1F6Z282RDMyOWUzV0hoYUp2NFNBTUlobHgxdWZLSWdIeDRpU2pKZ3lrYzlrSXZCVWdYUHI0SjFVVmd4THB0OUJWYkVUVmdYdXY1cHktRXc?oc=5)
 
 ---
 
@@ -58,6 +82,14 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUhyYlNY
 
 ---
 
+### [Anemia Frequency and Six-Month Outcomes in Chronic Obstructive Pulmonary Disease: A Prospective Cohort Study at a Bangladeshi Tertiary Hospital](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5)
+
+---
+
 ### [MHRA recalls asthma and COPD tablets over seizure 'increased risk' - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
 
 2026-12-17
@@ -66,11 +98,35 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk
 
 ---
 
+### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+---
+
+### [The Lancet Respiratory Medicine Publishes Positive Results](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
+
+2026-12-17
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
+
+---
+
 ### [Among U.S. Adults 35+, COPD–VTE Co-Recorded Death Rates Rose Overall, 1999–2024](https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlMySGs2OHZaeUhKUTh0MXV1R09aM0JvbDQ1YzBReEtfR1RUSzRyM09WLUJzZTN3NGE4RG8yNHhiVlkzT19VaWpaNW94VGEtTTdaNU9uREdWOXJKU3BURDQ3OERGa1Y0OXdCNVlqREdSYnJXM29WUDBZUkVOQ2E5QThRa2Z5bjVtTV91MURSaWx1MlYtUHM5a050T1pzZ1ZUdVE?oc=5)
 
 2026-12-17
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlMySGs2OHZaeUhKUTh0MXV1R09aM0JvbDQ1YzBReEtfR1RUSzRyM09WLUJzZTN3NGE4RG8yNHhiVlkzT19VaWpaNW94VGEtTTdaNU9uREdWOXJKU3BURDQ3OERGa1Y0OXdCNVlqREdSYnJXM29WUDBZUkVOQ2E5QThRa2Z5bjVtTV91MURSaWx1MlYtUHM5a050T1pzZ1ZUdVE?oc=5)
+
+---
+
+### [New Simple Test May Predict COPD Risk Years Before Lung Disease Develops: Study - The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
+
+2026-12-17
+
+Source: [The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
 
 ---
 
@@ -87,6 +143,14 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-16
 
 Source: [Medical Park](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT2p1MHpvSnk3Z1lDczZENEY1UVM1WC1rb0J1SXZiSDBFQXZGNEdha0ZZUEkxbGdqMUNxTlRwNTctbGxJamxUTDlodlBmaXFpc3IzbHoxbG1aYWNIYjVtbTZKWW5wRG1uYkVpMGlQcUN1U1d1R2hJbEZQWWp2ejJROXhySTM?oc=5)
+
+---
+
+### [The Year COPD Biologics Stopped Being Simple](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5)
+
+2026-12-16
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5)
 
 ---
 
@@ -122,6 +186,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY
 
 ---
 
+### [Adenovirus cases rising as Houston doctor warns of respiratory illness symptoms](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDh1U3ZYRGFGbVgtSWlfRGJMZXJyaHZqRXE2LVNPUm9zX1l3a3JHVURYMHRmejY4LTVTNEk5Mmx2ajNPcFVSSHB6dkxnVHlYMVR2RDhOR3F6OXcyazhyNlZSWDhXUTdzYnBiX3hpREpUZUpuZXpZOVRoSFFEZG1ib09PbU5FajB5M2xEYy1KWXpTQUlObTBSMHY2cC1YV0ViMmFHcTc1OUtrVnE1UFM3M0EwRGlhaEJmb1pfYVdvVEY0Y0ZhOWFTeTYxMUd2R0M3enhicGFZMzdDT0w1WlQyZ1ozcTk2Y1R0czZZ?oc=5)
+
+2026-12-16
+
+Source: [KHOU](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDh1U3ZYRGFGbVgtSWlfRGJMZXJyaHZqRXE2LVNPUm9zX1l3a3JHVURYMHRmejY4LTVTNEk5Mmx2ajNPcFVSSHB6dkxnVHlYMVR2RDhOR3F6OXcyazhyNlZSWDhXUTdzYnBiX3hpREpUZUpuZXpZOVRoSFFEZG1ib09PbU5FajB5M2xEYy1KWXpTQUlObTBSMHY2cC1YV0ViMmFHcTc1OUtrVnE1UFM3M0EwRGlhaEJmb1pfYVdvVEY0Y0ZhOWFTeTYxMUd2R0M3enhicGFZMzdDT0w1WlQyZ1ozcTk2Y1R0czZZ?oc=5)
+
+---
+
 ### [Asthma-COPD Overlap Driven by Race and Residence](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
 
 2026-12-15
@@ -151,6 +223,14 @@ Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiywFBVV95c
 2026-12-14
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDlxcDNNNkcxTk01UUpQZVYyTkZxRGlUZUM0WFExSmhZRkxWOHJGVzdJRTRiamhUV2h3dkhpSm5mYzIweWp0NUFJYUd2NU0wdWNyOTc3Y1NCRnVJOGY0VjRGVV9ad3dtc01UTEtKTXlsYnNBdjl2NThXUVpGMndFMU5xdTZUTnA2d1U0LVFSbk5OSzlfdzBOcTRTSGFDWVlUZUZiWEY0R0FrSkh2dDA4YnJkaEhCV2M?oc=5)
+
+---
+
+### [Platelet-Related Biomarkers in COPD: Associations with Systemic Inflammation and Prognosis](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
+
+2026-12-14
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
 
 ---
 

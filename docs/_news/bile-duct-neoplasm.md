@@ -3,9 +3,9 @@ layout: default
 title: "bile duct cancer (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bile duct cancer (bile duct neoplasm). 13 articles, 1 related drugs."
+description: "Health news about bile duct cancer (bile duct neoplasm). 22 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # bile duct cancer (bile duct neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about bile duct cancer (bile duct neoplasm)?">
-<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “bile duct cancer” an
 </ul>
 </div>
 
-## Related News (13)
+## Related News (22)
+
+### [Yale researchers identify drivers of three bile duct cancer subtypes — News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTBYUVRMWEx0NDBzSi03NV9aQzFLTkc1ZDIxREpkZ25qXzN0WEU1elNFYTdlc29ZbFV3amNkSkdHTzh3Tjh6SXJnWERDbnhpUTBVbG16MzJnZEJLWEhhU0p5ck5fZ3ZZSi04ZWRva2dQT3FSVTFERVJqVzM1TVk3T01ibnRqR21MQVljYjRKa1dRUmt1VnBWMnVVZmUtSnp2WHhfd05Idl9zSE92TVk2N1AxR1hWYlJnelNn?oc=5)
+
+2026-12-18
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTBYUVRMWEx0NDBzSi03NV9aQzFLTkc1ZDIxREpkZ25qXzN0WEU1elNFYTdlc29ZbFV3amNkSkdHTzh3Tjh6SXJnWERDbnhpUTBVbG16MzJnZEJLWEhhU0p5ck5fZ3ZZSi04ZWRva2dQT3FSVTFERVJqVzM1TVk3T01ibnRqR21MQVljYjRKa1dRUmt1VnBWMnVVZmUtSnp2WHhfd05Idl9zSE92TVk2N1AxR1hWYlJnelNn?oc=5)
+
+---
+
+### [Yale study reveals distinct genetic drivers of bile duct cancer](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlZNU00ydVRwWG83LUVLVVF3T25ucjRQZmRoXzl6QzkxcFRUcEFoWlZXcTZEVXFNRmRpXzlDNzZZa3pYUnZtRGZTX1dKWWNmQ21EUTNxcGs2RE9CN3I3TGNIbmpCTHBlM2pCZ2d5b09qY05ST0pBTm02OEs5NjgxbXNFUjBuNGRQMEt6TDJVb0U4VjJwbGc3aGtaRURacjBkYWI3dzFRNFJXMFNZTXZ2bQ?oc=5)
+
+2026-12-18
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlZNU00ydVRwWG83LUVLVVF3T25ucjRQZmRoXzl6QzkxcFRUcEFoWlZXcTZEVXFNRmRpXzlDNzZZa3pYUnZtRGZTX1dKWWNmQ21EUTNxcGs2RE9CN3I3TGNIbmpCTHBlM2pCZ2d5b09qY05ST0pBTm02OEs5NjgxbXNFUjBuNGRQMEt6TDJVb0U4VjJwbGc3aGtaRURacjBkYWI3dzFRNFJXMFNZTXZ2bQ?oc=5)
+
+---
+
+### [HLB’s Elevar launches bile duct cancer drug Lyrfigtu in US - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE14NTJtTVAxbmJza0pkdVZzNlAxMy0xMWpqcjdIcENzQzdJTm02QkJ0QU5PZkFpRnRkQ1c2MXl5M1R0MWxMTlhmMVBIWnRfRkRUN056LXJWeGJGMHRkMVZLa3pVX1NtdEhmQmhzVzZR0gFyQVVfeXFMUG1KbzlaSWVmY2EtbmNmQnFUNzhYa2VsMU81MXZvYkNUOHN4eVlRUVg1MXVEbG5TZkFSd054NU5GR1IwSFlnTUpwbUFkS01SajRXMmpESTcydHhWUmF4Y3EtT2w0WWJoaGZ3eHlyYnZleEZB?oc=5)
+
+2026-12-18
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE14NTJtTVAxbmJza0pkdVZzNlAxMy0xMWpqcjdIcENzQzdJTm02QkJ0QU5PZkFpRnRkQ1c2MXl5M1R0MWxMTlhmMVBIWnRfRkRUN056LXJWeGJGMHRkMVZLa3pVX1NtdEhmQmhzVzZR0gFyQVVfeXFMUG1KbzlaSWVmY2EtbmNmQnFUNzhYa2VsMU81MXZvYkNUOHN4eVlRUVg1MXVEbG5TZkFSd054NU5GR1IwSFlnTUpwbUFkS01SajRXMmpESTcydHhWUmF4Y3EtT2w0WWJoaGZ3eHlyYnZleEZB?oc=5)
+
+---
+
+### [HLB Subsidiary Elevar Launches Cholangiocarcinoma Drug LYRFIGTU in U.S.](https://news.google.com/rss/articles/CBMiS0FVX3lxTE15bkpoVGxoYjZhRXR5V3N3NDJBZWx4a0h4dzc3eFpZOU9vUjljWlk0Z0pGR2FUQW1lMDBqaUVMdHhIYjhKVmE0azBQRQ?oc=5)
+
+2026-12-17
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE15bkpoVGxoYjZhRXR5V3N3NDJBZWx4a0h4dzc3eFpZOU9vUjljWlk0Z0pGR2FUQW1lMDBqaUVMdHhIYjhKVmE0azBQRQ?oc=5) · [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCLUdablNzdGpUcW1HQUljMlJGQ0pqU1FJVi1YTjRsWG1UWkp1dnFhRklfaS1kR3VHVXQ5VXpWOUFzUjVUWERIMGVnM205TUdFS3BGUHZxRkJsendfRXlxQ3dSN04?oc=5)
+
+---
+
+### [HLB's Elevar launches cholangiocarcinoma drug Lyrfigtu in US in first direct commercialization by a Korean firm](https://news.google.com/rss/articles/CBMiV0FVX3lxTE54VGhzUkVTNjNSSFF4bTdTdmIxUkhvYjhpdEhvcjhNWGwyb2lyVUJJbG5ucGE4dE5ERkFraHhGTnFTQmRoNjMwMzBJTzhicnVGSkptUGZyZw?oc=5)
+
+2026-12-17
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE54VGhzUkVTNjNSSFF4bTdTdmIxUkhvYjhpdEhvcjhNWGwyb2lyVUJJbG5ucGE4dE5ERkFraHhGTnFTQmRoNjMwMzBJTzhicnVGSkptUGZyZw?oc=5)
+
+---
+
+### [HLB Launches Targeted Cholangiocarcinoma Therapy ‘LYRFIGTU’ in the U.S.… Proves 46% ORR and 11.3-Month mPFS](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1aExLdFRTYWlKSThNQVFsQ052VVR0NGVSYWZTaU5BVjhaVVBfcG5CYlVManVBeVBwZHRGNDJVTHh4bXFmRUtYM0c3cU01Z1BlSlFvWVFGbnY1X0lOTjBIVG1rMlBwbEk?oc=5)
+
+2026-12-17
+
+Source: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1aExLdFRTYWlKSThNQVFsQ052VVR0NGVSYWZTaU5BVjhaVVBfcG5CYlVManVBeVBwZHRGNDJVTHh4bXFmRUtYM0c3cU01Z1BlSlFvWVFGbnY1X0lOTjBIVG1rMlBwbEk?oc=5)
+
+---
+
+### [Cholangiocarcinoma Study Maps Mutation Selection Across 1,205 Tumors](https://news.google.com/rss/articles/CBMilwFBVV95cUxOclY4bmxIbnRlbnAzZFhSNjJ2aVZXTDVIX2Iybk1JUVRJVEQ5cmVQbFpFTVVsLUk4dVNxTmFNTmpKTlhPc2JVUTVFdnpQZENoVjNGSGFYTlFUOHNzODVHWE1NMGw5cGNKMGF4N3M3WXlrRWVWNjZUYkk4TTJzZFhmUzJlOHlWdnlLNGo4MHZGMWRLSG1JbnVN?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOclY4bmxIbnRlbnAzZFhSNjJ2aVZXTDVIX2Iybk1JUVRJVEQ5cmVQbFpFTVVsLUk4dVNxTmFNTmpKTlhPc2JVUTVFdnpQZENoVjNGSGFYTlFUOHNzODVHWE1NMGw5cGNKMGF4N3M3WXlrRWVWNjZUYkk4TTJzZFhmUzJlOHlWdnlLNGo4MHZGMWRLSG1JbnVN?oc=5)
+
+---
+
+### [Engineered Vesicles Carry BAY-876 in Preclinical Cholangiocarcinoma Models](https://news.google.com/rss/articles/CBMioAFBVV95cUxNd1RZWjVUcVlBSldTTEg2ZW93dUtfM3NXYXlnNV9mVEFHRGVsTHRTLXJUVTAzc3FURmRPT1Uxb1VIQjZlR2RHSno4WXlZTG1VZGVDcGp1LUN3NlczSkVmZ3lTWVdzRzRoOTN4UW9JYVFqa3hzb2NfVS1pT0lTcFVJWEZWeThxLUtKQWNqVUdWMU1QZWFDeE00LXRHQ0JKWHRT?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNd1RZWjVUcVlBSldTTEg2ZW93dUtfM3NXYXlnNV9mVEFHRGVsTHRTLXJUVTAzc3FURmRPT1Uxb1VIQjZlR2RHSno4WXlZTG1VZGVDcGp1LUN3NlczSkVmZ3lTWVdzRzRoOTN4UW9JYVFqa3hzb2NfVS1pT0lTcFVJWEZWeThxLUtKQWNqVUdWMU1QZWFDeE00LXRHQ0JKWHRT?oc=5)
+
+---
+
+### [Elevar Therapeutics Announces LYRFIGTU (lirafugratinib) Is Now Commercially Available in the U.S. for Patients With Previously Treated FGFR2-Altered Cholangiocarcinoma - The Manila Times](https://news.google.com/rss/articles/CBMi2AJBVV95cUxPQ25FTjlycW51aEQ2UHpZUVVJdGEyZUpHVjI5Nkk0Q2NSbmZaLWJOOEpBZTg4M1pVNlJ1eHhyT3JZNjRTMWhJMDVEMDFWVDNUX0cwX1VJOWVHbHhkMmE2dEM3bllXeng1Q0xyTXlwRGFwczBRV1R6Q242elhwTmVRZXowbjdNZzBuMGdLRXFzLXB6THBUbl9kWmJuV21IQVNfbzlmTWJjZUpFdTR2WXdpcDEwRWpvX2FFRVVCZUJkWThGYno0Y1piMWcwNGY3a3FPSFRuUldFUElwU0pkajJIOTRRUFpsSWNpaDJWOUU0ZUV4VXpDRmRib2ZxMFhnOTFZaTR6RWQ1RWxIMXNZcUxjbWpydWtaYXFVbDUtVGdFd2xTZk5FZUZrR2MzNXJqMTRveGJiWVZoMEptOU12NXpDR216U1c4N3hfOFAzdkJwaGVQSUNfWjlietIB3gJBVV95cUxPT2FxUzVGcDFhdXh0dTl3bG1WQ1ByZk96RFdkZ0JCQ2FSa1VTZENFQ0pqVjdXUjl1cTlvZWV6b0RGeVBxR3J2M3pqVHpjOVZmVVJXTWJVSkRNOFIxYl9IQ2hyNGJFZzg1Xy1aUTRrNjRXbVUtODhCa0FUYjVyY2JXLTV3Rk9VOWZFalNDblc0TjI1VFRUMjlHeXh6UUs3cXpHbjd0MHVWY0FLUnlqaHp3NW1OY2VSYS1aV3lZRElDRDJGeHFnZGRBczNSWlUtM0JRb1F5Um9fbFB5SjBTR1RpaS1McDBVT3pCLWdmYWZwbDVqYzVPNTY5M2M2a2tfN0JKZmlEZ205ZGMzTWh5ckdfNDllYnZiWWloRk1sSU1MNVdZTnQ0ODZUeWRpVENYSFFlNkZQd1NOckU5YnlrOS1MN1BtdjNncnVid1NpbFVYZmt6S3N6dHdOSVpkLWxDZw?oc=5)
+
+2026-12-17
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi2AJBVV95cUxPQ25FTjlycW51aEQ2UHpZUVVJdGEyZUpHVjI5Nkk0Q2NSbmZaLWJOOEpBZTg4M1pVNlJ1eHhyT3JZNjRTMWhJMDVEMDFWVDNUX0cwX1VJOWVHbHhkMmE2dEM3bllXeng1Q0xyTXlwRGFwczBRV1R6Q242elhwTmVRZXowbjdNZzBuMGdLRXFzLXB6THBUbl9kWmJuV21IQVNfbzlmTWJjZUpFdTR2WXdpcDEwRWpvX2FFRVVCZUJkWThGYno0Y1piMWcwNGY3a3FPSFRuUldFUElwU0pkajJIOTRRUFpsSWNpaDJWOUU0ZUV4VXpDRmRib2ZxMFhnOTFZaTR6RWQ1RWxIMXNZcUxjbWpydWtaYXFVbDUtVGdFd2xTZk5FZUZrR2MzNXJqMTRveGJiWVZoMEptOU12NXpDR216U1c4N3hfOFAzdkJwaGVQSUNfWjlietIB3gJBVV95cUxPT2FxUzVGcDFhdXh0dTl3bG1WQ1ByZk96RFdkZ0JCQ2FSa1VTZENFQ0pqVjdXUjl1cTlvZWV6b0RGeVBxR3J2M3pqVHpjOVZmVVJXTWJVSkRNOFIxYl9IQ2hyNGJFZzg1Xy1aUTRrNjRXbVUtODhCa0FUYjVyY2JXLTV3Rk9VOWZFalNDblc0TjI1VFRUMjlHeXh6UUs3cXpHbjd0MHVWY0FLUnlqaHp3NW1OY2VSYS1aV3lZRElDRDJGeHFnZGRBczNSWlUtM0JRb1F5Um9fbFB5SjBTR1RpaS1McDBVT3pCLWdmYWZwbDVqYzVPNTY5M2M2a2tfN0JKZmlEZ205ZGMzTWh5ckdfNDllYnZiWWloRk1sSU1MNVdZTnQ0ODZUeWRpVENYSFFlNkZQd1NOckU5YnlrOS1MN1BtdjNncnVid1NpbFVYZmt6S3N6dHdOSVpkLWxDZw?oc=5)
+
+---
 
 ### [One Patient’s Bile Duct Cancer Was Confirmed After Surgery](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
 

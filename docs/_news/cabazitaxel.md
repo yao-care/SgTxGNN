@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <li>hereditary persistence of fetal hemoglobin-sickle cell disease syndrome</li>
 <li>HIV infectious disease</li>
 <li>hyperthyroidism</li>
-<li>neuroblastoma</li>
+<li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 </ul></li>
 </ul>
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 
 ## Related News (50)
 
+### [Experimental mRNA Vaccine Shrank Neuroblastoma Tumors About 70% in Mice, but No Child Has Received It Yet - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
+
+---
+
 ### [Early-Stage, Triple-Negative Breast Cancer Patients May Benefit From Personalized Therapy Based on Their Tumor’s Immune Activity | Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -51,6 +61,26 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
+
+---
+
+### [Common symptoms of breast cancer to watch out for](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQTHM0UWFLUzNiUHU5V0paby01b01kMmtuczMzWDU4aGlUWjZkcjBYcWxpWHE1T3VySDI5S0VGU2RJS0Y5V1pxRlM3R3o1YS1lZ0tKX05DdlBMalh3R2JSZWMyWm1rbUVUakotaGJ5dnc3SmhHbUxDYmROdmFrRVY5bEJHdHZFa2tpRWJRckFUdWwycUcwamwzcGJCM3MwZEZyUnR5UTItbjlGb2gwckdwR19jdk44YThjUllfY0ZmMzRNa1hWemZ3V2FOTGZzNWRQa200ODhwZ0kxNjdEY2h3MjJjdmhVOGtVbXctRVRrb3ZTalVRLXl1VGVSOFcyWkhuUWxRT24zRVNlaDhnZ3hld1AyZFgxNVFSLW43N3Ffc0R2UGJiajRVUWE2VEptNk0tU2FrWGJfdVlEQkF3MG9qcHlidw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [www.standardmedia.co.ke](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQTHM0UWFLUzNiUHU5V0paby01b01kMmtuczMzWDU4aGlUWjZkcjBYcWxpWHE1T3VySDI5S0VGU2RJS0Y5V1pxRlM3R3o1YS1lZ0tKX05DdlBMalh3R2JSZWMyWm1rbUVUakotaGJ5dnc3SmhHbUxDYmROdmFrRVY5bEJHdHZFa2tpRWJRckFUdWwycUcwamwzcGJCM3MwZEZyUnR5UTItbjlGb2gwckdwR19jdk44YThjUllfY0ZmMzRNa1hWemZ3V2FOTGZzNWRQa200ODhwZ0kxNjdEY2h3MjJjdmhVOGtVbXctRVRrb3ZTalVRLXl1VGVSOFcyWkhuUWxRT24zRVNlaDhnZ3hld1AyZFgxNVFSLW43N3Ffc0R2UGJiajRVUWE2VEptNk0tU2FrWGJfdVlEQkF3MG9qcHlidw?oc=5)
+
+---
+
+### [AI-Grade Refines Distant Recurrence Risk in Node-Negative, ER-Positive Breast Cancer](https://news.google.com/rss/articles/CBMisgFBVV95cUxNc3FIZlBPSWtYcHNFcC1leXAzbE9LVlN4ZHZVTDRDLW9CTXIwNjdMSkdETFVGY3FPazZGNTFhRU05QmViTlpBZjdGY2Z2ODJyVVUwa0VoRl9Tdm12REJYUmNQRkd0Uk9CQTk3dGE4aFpBQkJUZkJjZFZneXdwZ09pcG5wNC03N1J6bmhIalp0NkJ6cGpvSWN1elpVSko2ZjhTQno3b1czdEMtMTNpemd4cVpB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNc3FIZlBPSWtYcHNFcC1leXAzbE9LVlN4ZHZVTDRDLW9CTXIwNjdMSkdETFVGY3FPazZGNTFhRU05QmViTlpBZjdGY2Z2ODJyVVUwa0VoRl9Tdm12REJYUmNQRkd0Uk9CQTk3dGE4aFpBQkJUZkJjZFZneXdwZ09pcG5wNC03N1J6bmhIalp0NkJ6cGpvSWN1elpVSko2ZjhTQno3b1czdEMtMTNpemd4cVpB?oc=5)
 
 ---
 
@@ -71,6 +101,16 @@ Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbXlGRWY2U09Wb3loNmRQaUtCMVRDV3UzanNrd1hYeWdkUDVnWnVtUkZWQl9FYTVLajd3cjd2ZVhRZGJJTWtzamtKYm10cF9FX1pNT2tvYV9VdXRzby1LMXZmZ0xwUHBHZUE?oc=5)
+
+---
+
+### [AI-Grade Shows Prognostic Power in NSABP B-20 Breast Cancer - Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5)
 
 ---
 
@@ -181,6 +221,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VR2s2N
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Deadline News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1VMTVloVll4ZTRhTVRXZ3Z4cjN4Q0RyZkJqMXNHaHYtaGIwTnk1MzlBbFJMVm5QcHgxdUo1ckRUclpaWXVsbHpzWUZjMmVXSU5rVkdjWmRlMEpQU25CWmVpSEk0U3p1VXVwcmdUTXMxblBzVmVCcTJVTnVqek1RZ0hlcUhiWDVwREVTT21ub3pHUjhWaEIyVFlXLV9zWWY2VHBJLWFYT2ZOaklCRjJXSFp2M04zdXdoNUHSAcIBQVVfeXFMTTZyUlBadTIxeDBCRW5zbk1DblhGYkc1cXhTbTVjTUFYNW4zQ05vbGtkejRGbEtRM0hYMzBXcmJOLWd2NlpFWGt2cUFqZHV4TGNMMEg0MWhlSUl2LUxJOGJnbWNyZFdaMUpjbWh6bmJzVkxBUHFhYWFqWmIyZjRUWkhUVmZGZGFsU2NqWXY4U29ESGsxUGN2RzRaR3cxOG44dFAzcUQ1S0JBVmdLdUZ4TmR0UDhPRWpRRjRHLWtWSVFsWlE?oc=5)
+
+---
+
+### [FDA Grants Breakthrough Therapy Designation for 18F-mFBG Neuroblastoma PET Agent - Applied Radiology](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSjRoNXpacmxfV3YtXzlFYmdXTHl6WlQxSHROX1U4UlNmYWRzN3V5TkJ6UlBXSXhraHJHLWJkV1JfaDdMNXYyc0lGOHV6dVNJeXVEWWtsZHZCMFJ5bFdDcnd5VzBNdWNVNHladmZjZU5kS1h0bUh3UlVIRGtORDRNdER3cXRUeVB4U0NOSDNGcllWb1RQdm91Qks2QnBDdU9rTV9OZEZOUVRrWUxNVjh2cmo2T08tazJXTWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Applied Radiology](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSjRoNXpacmxfV3YtXzlFYmdXTHl6WlQxSHROX1U4UlNmYWRzN3V5TkJ6UlBXSXhraHJHLWJkV1JfaDdMNXYyc0lGOHV6dVNJeXVEWWtsZHZCMFJ5bFdDcnd5VzBNdWNVNHladmZjZU5kS1h0bUh3UlVIRGtORDRNdER3cXRUeVB4U0NOSDNGcllWb1RQdm91Qks2QnBDdU9rTV9OZEZOUVRrWUxNVjh2cmo2T08tazJXTWc?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbkt
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [American Association for Cancer Research (AACR)](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ0czUVhrSENSZE1WMzVZWlFVajhUeUlSa01oNGlJX0x5SUQyWjNPUzBSVjJxRXd3MGpDZG9JS0Z4MG40X1pWaFhzWFo2Yy0zNlRyTkxQSW1vSDJHXzN1R1N5eUxuMnVmelZvYnhDZlYwcEw3TTdNQTVYVjF6anNiNVZfemRrekYwUkE?oc=5)
-
----
-
-### [Experimental breast cancer drug kept disease from progressing twice as long as chemotherapy in phase 3 trial - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZy1HenR3WkY0Qk16N29uSXdRRHkzTl9VSWpld283UkhZOXhHZ0MwVjc4N3RJSWs2TVFGUnlLUTFSNFZ5am1mQ0kxTmFkYWtTYVlZWE00QmJGcDdMOEptQnJROUJXazFPLUhudC1KbXZiUHlBaXlpbnpUTmYzcjJ6S0N5ZEFwQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZy1HenR3WkY0Qk16N29uSXdRRHkzTl9VSWpld283UkhZOXhHZ0MwVjc4N3RJSWs2TVFGUnlLUTFSNFZ5am1mQ0kxTmFkYWtTYVlZWE00QmJGcDdMOEptQnJROUJXazFPLUhudC1KbXZiUHlBaXlpbnpUTmYzcjJ6S0N5ZEFwQQ?oc=5)
-
----
-
-### [SABCS 2026: Early Study Findings Suggest Neoadjuvant T-DXd as Possible Alternative to Chemotherapy-Based Regimen for HER2-Positive Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMimwJBVV95cUxQUG5wUlZLUlhvcEhKWGhkbVVwR09NOFRKU25lcU5wQm04dThGYnhqejFVYTlkaDNlT3lwSDhHMl9FWnJ4N3hkRFpJVzY5Ym5GeVQzYWh0YU1jN1VfYnZKWnNNb1NzRmxlVjQ3OGpWZXhUcUdDaDduU3NUZGlVQWxQR0ZTb093MlY1eXlUMkhHNjNGYWlMN3RoQm5XQVFLNTZGTGx1NEhpa05XYzdfbnM4Rk1oTXE0ck8xMlhsNkJYYW5WVUtGZ3pHUzJ0dFJQaFI0MzVjZGJoNm9KNl8wemtwVzZ1TG45Y3gtTVJNNElkeXc3c2p5UC1UNlZjaHViMlBXV09jWW1Sb3VtNmVQQ1BZblRtNGh4NGhLaURZ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMimwJBVV95cUxQUG5wUlZLUlhvcEhKWGhkbVVwR09NOFRKU25lcU5wQm04dThGYnhqejFVYTlkaDNlT3lwSDhHMl9FWnJ4N3hkRFpJVzY5Ym5GeVQzYWh0YU1jN1VfYnZKWnNNb1NzRmxlVjQ3OGpWZXhUcUdDaDduU3NUZGlVQWxQR0ZTb093MlY1eXlUMkhHNjNGYWlMN3RoQm5XQVFLNTZGTGx1NEhpa05XYzdfbnM4Rk1oTXE0ck8xMlhsNkJYYW5WVUtGZ3pHUzJ0dFJQaFI0MzVjZGJoNm9KNl8wemtwVzZ1TG45Y3gtTVJNNElkeXc3c2p5UC1UNlZjaHViMlBXV09jWW1Sb3VtNmVQQ1BZblRtNGh4NGhLaURZ?oc=5)
-
----
-
-### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
-
----
-
-### [TRADE-DXd Trial: 0% Objective Response Rate With Dato-DXd After T-DXd in Breast Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
-
----
-
-### [NSABP B-51 Trial: 8-Year Results Support Radiation De-escalation in Breast Cancer](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xUEMtQjBoc3VQTlpDYW5XVVp2UnZXdDlyWEk5X3R6bXBEMlpfUjdXSWNzWk5BZldDUkdJWUg5OUdqcG1RSUIwQnNxYzF4VS0tRWFBX3h6bHFiR01EalY2WExTS3E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xUEMtQjBoc3VQTlpDYW5XVVp2UnZXdDlyWEk5X3R6bXBEMlpfUjdXSWNzWk5BZldDUkdJWUg5OUdqcG1RSUIwQnNxYzF4VS0tRWFBX3h6bHFiR01EalY2WExTS3E?oc=5)
 
 ---
 

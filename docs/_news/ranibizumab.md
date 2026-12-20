@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ranibizumab. 9 predicted indications."
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ranibizumab News
@@ -60,6 +60,16 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWX
 <span class="news-basis">Link: “retina” → original (approved) indication</span>
 
 Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPMXRzVHpROGVLNnhybGYzZWp2WlgwV1RHMlRmbnR5VjM3THZ5Q0pTbmM1UHJJWE91a2NTWWNwNUNkcVM0UHVSZ2tiZDdpS0hLOV9vdUFMVEhMNExPTjVnelBrQXptU2NMQ2NQbmNldnJRZi1ZS1ZMcTlXWGU0a2o2dGdyMUxrenJYYUFpdG1hV0RiTTFGQVk1T2tXcjRQUQ?oc=5)
+
+---
+
+### [MRSA Found in 28.5% of Cultured Diabetic SSI Cases in Jordan](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1BUWlJOOW5WVDNKbmZvdFN0WmV6TWEyUUZ5OWN5MkJ6ZlpiT2Vua0t0c0lnMmpJUS04bEtVMVNHZ2dwWElLelA0cFNVWEZ6VlpFY3gtRWpRQlZ3VnZIOU01VXBwUzk3VjR5WTk5V3ItY1lHc0ZZZ0hBb1JucUd2dzZ1bXZwSXZEMEM4Nw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1BUWlJOOW5WVDNKbmZvdFN0WmV6TWEyUUZ5OWN5MkJ6ZlpiT2Vua0t0c0lnMmpJUS04bEtVMVNHZ2dwWElLelA0cFNVWEZ6VlpFY3gtRWpRQlZ3VnZIOU01VXBwUzk3VjR5WTk5V3ItY1lHc0ZZZ0hBb1JucUd2dzZ1bXZwSXZEMEM4Nw?oc=5)
 
 ---
 
@@ -203,6 +213,16 @@ Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMie0FVX3lxT
 
 ---
 
+### [Smoking Raises Type 2 Diabetes Risk and Damages the Pancreas More Than Alcohol, Internist Says](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
+
+---
+
 ### [FDA Approves Oral GLP-1 Drug for Type 2 Diabetes​‌ - Technology Networks](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcE9wSzdfemNEM3dJRUhPVVU1V0gzVnFaVWM1M1FHMTdyenF5Y2VQQlRJV0ZZUUZnQ2Fzd09Yc2hYcXg2WlplN2ZjZGdTckVucjFMTWdLNEdqcFZrd3lFSWt4RWh6a1FYZFBuYTVmZmxwZUhjYmZEOEN1VDk3MmltaUUzZE9kc3d0WlZNN3J5ZTkyajlKZVZScHBfX3NMdGc?oc=5)
 
 2026-12-14 <span class="news-indication-tag">diabetes</span>
@@ -230,6 +250,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSW
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUG5oLW1mRDJwckJVX2hDb3JQZFhLQTdGNVkwZFNzNGZ0SDdYRUVIVWtHQ1kyVTY5bFJhSUtmZ2tJclhrZGRaTHRzRVI1Ui1XVUFqMWFIenVtay05eFRrNGU3dFF3ZkN1MEZwcHNBNkw1R29jY2ZCeVNhSThwdllNTGlKV3JvMDAxTUs4Y3hQblEzVVdNb0ptakFKX3VDVG83YnNF?oc=5)
+
+---
+
+### [Eye disease - Retinal Detachment, Symptoms, Treatment](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">retinal detachment</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “retinal detachment” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [Inkorr](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Vanuatu Daily Post](https://news.google.com/rss/articles/CBMiigJBVV95cUxOTTRjRXNtd2lzSlpRUUpQZ3pYcUcyNFZvRWwzUzRfNFU3LUlLWUlJT3NBdElDcDFGdTdkRV9oeUJqVDZ2X0ZCdHJpb1VUOU5ramZjMFBrUzNIUzZuaGVsQW9oekNsWTMyOEF6bmV1YkJMZEEycGlQemloRm9jODh5WG43ZUM0RkVhdEpLVEluOEFPSTVnSXRrSmVwTDRMZmVJbWQ0dFdxQjhWZjliUy1pVjBEZFZiTVpfVTRKemNyLUVDMkI3Z3lhcDF6aGw0YnBnOTBpTTRndzNKQkNlWjJHQ0FaWFBWOVBzU3lQamxZbkJ2T1JGYVh0TFdFTS16YUxfZmxiVDVoS2NMZw?oc=5)
-
----
-
-### [How Does Type 2 Diabetes Affect Ischemic Stroke Incidence? - Neurology Advisor](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUhOY1E5d2RteGV4MWk2TDRJVXF3MnRSVU81Sy1GUUtaQjhxdHZibGxINldEdERlQnhXUU1MQWptaGRxR0EyMzZ2LXdsbnY4X05LRXJvRGd3bFJMc19xX0FYa2d1c0x0Zk93cEFzRGFybkg5a2FGWFVtQ2tUZEwwdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUhOY1E5d2RteGV4MWk2TDRJVXF3MnRSVU81Sy1GUUtaQjhxdHZibGxINldEdERlQnhXUU1MQWptaGRxR0EyMzZ2LXdsbnY4X05LRXJvRGd3bFJMc19xX0FYa2d1c0x0Zk93cEFzRGFybkg5a2FGWFVtQ2tUZEwwdw?oc=5)
-
----
-
-### [Novo Nordisk Expands Diabetes Portfolio With Highest-Dose Ozempic Pill](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekhGNkRGOXFTN1VKWEkzeWtoSExscXhiNFAwQV9LUnJycFhiVlh5dHEwZzRKX1lJcnQ0Q1g3TTFSTDM0bTd2OVpGaktPTDhDWkIwbEJlMXVKZkdlMHd5TEp2YmJuM2FYamRsal9jS1dWVXlLd1NnV3Qxb1piRFdEeW5nVldhNlZEVk5KVUdBN095dlNnTmJSMDc5N05COE41aXI3N2RVbDhFaDhJalBsek56d18weVRPX1FR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Benzinga](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekhGNkRGOXFTN1VKWEkzeWtoSExscXhiNFAwQV9LUnJycFhiVlh5dHEwZzRKX1lJcnQ0Q1g3TTFSTDM0bTd2OVpGaktPTDhDWkIwbEJlMXVKZkdlMHd5TEp2YmJuM2FYamRsal9jS1dWVXlLd1NnV3Qxb1piRFdEeW5nVldhNlZEVk5KVUdBN095dlNnTmJSMDc5N05COE41aXI3N2RVbDhFaDhJalBsek56d18weVRPX1FR?oc=5)
-
----
-
-### [Key Drivers of the Diabetic Foot Ulcer Market: Impact of the Aging](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
 
 ---
 

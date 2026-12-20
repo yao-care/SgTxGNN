@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irbesartan. 3 predicted indications."
 permalink: /news/irbesartan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Irbesartan News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Irbesartan with the latest h
 </div>
 
 ## Related News (50)
+
+### [Beyond Initial Clinical Presentation: Neurological Recovery After a Bihemispheric, Transventricular Gunshot Wound With Refractory Intracranial Hypertension](https://news.google.com/rss/articles/CBMinAJBVV95cUxNNlFUbzk1YmxUblR5V3FIM1dxVDVqd3E4bDJ6Qk52aU9OMzdfVDNGREdWUDBROFZSMGRyMVZabk1NTktLMzBpUHRTYlEzNTJfVDhyTDRZX0JGNmx3cjhBRmtEMDhGSk5oOGpRNGhBbFN5a2s2VDgzVzRGZ1ljQlJYOEpUbkg2Y3RIMElualJrQ21oWFdaSVR3OHA2OWZzTW03Zkx1bGdaRWFtYWlFU0RfdFRwb2FjMjBzNEtDa2V1ejZfN3VaUmVXRFBid2ZYei1HUE5tZWwzX0FCMzVHamwyOXdxQVBNaGk2X0hoWXRucGFNVG9USm85X3NBUnpsQTl6QmxOLUJ6QmtOOVd1a0VTd3RSampzendOdzFkLQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinAJBVV95cUxNNlFUbzk1YmxUblR5V3FIM1dxVDVqd3E4bDJ6Qk52aU9OMzdfVDNGREdWUDBROFZSMGRyMVZabk1NTktLMzBpUHRTYlEzNTJfVDhyTDRZX0JGNmx3cjhBRmtEMDhGSk5oOGpRNGhBbFN5a2s2VDgzVzRGZ1ljQlJYOEpUbkg2Y3RIMElualJrQ21oWFdaSVR3OHA2OWZzTW03Zkx1bGdaRWFtYWlFU0RfdFRwb2FjMjBzNEtDa2V1ejZfN3VaUmVXRFBid2ZYei1HUE5tZWwzX0FCMzVHamwyOXdxQVBNaGk2X0hoWXRucGFNVG9USm85X3NBUnpsQTl6QmxOLUJ6QmtOOVd1a0VTd3RSampzendOdzFkLQ?oc=5)
+
+---
 
 ### [Food Is Love, Food Is Culture, Food Is Medicine: AstraZeneca Catalyzes Collective Action on Hypertension in New Orleans - AstraZeneca US](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQ1ViZEZGR2Y1M3BhZC1IWmFxakhfcUs3Z0FWcEhhRHVUQ1ppcmFwRGljc2FQTkNmcG5RWlVFS0s3RmZNSHl5OXhTRE82NVZQSlJ3Z3J0U05sdDcwb3k4cVY2cXBZTUxvVUEwU3JEdW5ROUFkQlVJQ19WX000Qm9ZbHowUTBwZ2FneFdGQzJYWGZISzBTOHpoUElzRmh3YjgtTzlfdG1LamhVWDFwZF82SVRzQzd5VE1GWlUyLTJKNDhSUC1EX2RPYXZVenNrZTdZWnQ2WHVwZEVTWDEzS1JOSEYwVEg2c3VuSlUyeHJyY3JuUmZvOHZmZmxFR05TbEJGVU0xNmJyZ25UbV9NSm80NQ?oc=5)
 
@@ -124,6 +134,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQd
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxPM19nd0JvZjRicnpJZ1VpNGVCUG9yeS1oTzJPRWYteG1HMGt5UzNpUzA0RGRFZ21feGl5ckxxeXp5STVGSzhQU0dDb1pfQzJBMDRRc2JzaW5sS2t0aHhvSG1pQ3p0bzRGUjY1TFhTcEs5ZjRVVW1JdXU4emk2SE9wVktGSFdzWmV6UWl6LUxGVUlTY0xZZjUtOVVuWW9BUTdvTUpV?oc=5)
+
+---
+
+### [MRSA Found in 28.5% of Cultured Diabetic SSI Cases in Jordan](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1BUWlJOOW5WVDNKbmZvdFN0WmV6TWEyUUZ5OWN5MkJ6ZlpiT2Vua0t0c0lnMmpJUS04bEtVMVNHZ2dwWElLelA0cFNVWEZ6VlpFY3gtRWpRQlZ3VnZIOU01VXBwUzk3VjR5WTk5V3ItY1lHc0ZZZ0hBb1JucUd2dzZ1bXZwSXZEMEM4Nw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1BUWlJOOW5WVDNKbmZvdFN0WmV6TWEyUUZ5OWN5MkJ6ZlpiT2Vua0t0c0lnMmpJUS04bEtVMVNHZ2dwWElLelA0cFNVWEZ6VlpFY3gtRWpRQlZ3VnZIOU01VXBwUzk3VjR5WTk5V3ItY1lHc0ZZZ0hBb1JucUd2dzZ1bXZwSXZEMEM4Nw?oc=5)
 
 ---
 
@@ -274,6 +294,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcm
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HMldLMHVHX0xpc3JFM1A0OElmdlFrX0dGQmlqSnRfbGdaS29SQXdhYU04b0I3Tmh4TTdNa2tuZV9NV0kxU3I3aG96NjVTdE00LU5HZkpHdGRCM01jeEIzaVRJaDZfQ3hqZ09Ybl9pYTI2SjBqU1hTTEVvUQ?oc=5)
+
+---
+
+### [Smoking Raises Type 2 Diabetes Risk and Damages the Pancreas More Than Alcohol, Internist Says](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
 
 ---
 
@@ -504,36 +534,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The Pharmaceutical Journal](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQakFfOUxId2pHaHpSUEp2MkdxN2lnM0lhZXRTeEtRdWpGbXhlQ1NFVzNBazE4bE83a2lmMmxtMDM4ZGpPRnZ4WFJ6OEFOVGtsVThRd1kxMEFPY3J0Y3RJZGstdkp0aXZOOU85V19DZmhSSzhHNXZJTkJHU2x0UEZiRUxNbWxGNjJVNWZLXzdWMFJ2d2hRb2hUdWhrdHk1YW1PWVAwb3A5eDZZOWdBd3hPeU9lOTJNWWIzMTJZNHBLMm8ydjhmd0E3Xw?oc=5)
-
----
-
-### [Diabetes Complications: 3 Bathroom Items That Raise the Risks of Ear Infections, Burns and Foot Ulcers](https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5)
-
----
-
-### [Dietary Exposure To Common Food Contaminants Linked To Hypertension, Diabetes, And Cardiovascular Disease - Eurasia Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOUtaSEFYLVQ5Z3RoQUhsYlQxaDFjTkVWN1hBczJzVk85TUp6UWdjV3ZieHc1RzhIVE5KS3hHUzd4Q3V1dXpnTXV0WDllM3hDZS03ODM3dDZoVkY2a1ZmVzl3V0NkNkRmQkpXazc3MlBTLTdwWDFRcDdFaHJQNk01RjJ6X3dhQWY5YVZDR29iWTRobGNWTzNaWVdDTUpBb0h0dlNBVk9STlZ5eHQ3dVRsWXl1b2FzbWhXWHA0Nm5jaHZFVVpQd3FfTXBtM09LZmhfZXJsTzU2anV0TFk?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “hypertension” → original (approved) indication</span>
-
-Source: [Eurasia Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOUtaSEFYLVQ5Z3RoQUhsYlQxaDFjTkVWN1hBczJzVk85TUp6UWdjV3ZieHc1RzhIVE5KS3hHUzd4Q3V1dXpnTXV0WDllM3hDZS03ODM3dDZoVkY2a1ZmVzl3V0NkNkRmQkpXazc3MlBTLTdwWDFRcDdFaHJQNk01RjJ6X3dhQWY5YVZDR29iWTRobGNWTzNaWVdDTUpBb0h0dlNBVk9STlZ5eHQ3dVRsWXl1b2FzbWhXWHA0Nm5jaHZFVVpQd3FfTXBtM09LZmhfZXJsTzU2anV0TFk?oc=5)
-
----
-
-### [Health Focus: Treatment for diabetic retinopathy - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">retinopathy</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
 
 ---
 

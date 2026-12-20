@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,97 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (24)
+
+### [Doctors warn of the risk of antibiotic abuse when treating sinusitis](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
+
+---
+
+### [MRSA outbreak at Welsh hospital's intensive care unit - Wales Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXdtNks5bW1zWmNMRy1JTV84WmljYzlGc0xDaFJURUhtVXM5Rm4wYXR6WXF3V09vX2FkNVA2MVhFUUN6S1lLOWRxOUJVc1BpVFFoZXpWRjRhRjktcmpkVzUzSnVwdlNwdW5BaDhmWTRDclJBcWxFZ0RKdTlYLW92ZlgybTQ0UGZYd1hnaWo4LWt5a2cx0gGaAUFVX3lxTE12ZUFTRElac2prNmtzaG1oX19vTXJEWF9Iek9KX1lfVnQtVkhfY2lZT0poai1JUUZJUWRXdjFlZVhJTk1wUkhJbllOR215cHI4SlYzaDN5QU4zUUc0OWJhQU5oemN3UjdIZ3c4SEl3WG1rN0dzbmZFQ1BSMmhPVDlUMUw0MjdMZkZ3RUZXTXlKNU00SzJ3VGktWGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXdtNks5bW1zWmNMRy1JTV84WmljYzlGc0xDaFJURUhtVXM5Rm4wYXR6WXF3V09vX2FkNVA2MVhFUUN6S1lLOWRxOUJVc1BpVFFoZXpWRjRhRjktcmpkVzUzSnVwdlNwdW5BaDhmWTRDclJBcWxFZ0RKdTlYLW92ZlgybTQ0UGZYd1hnaWo4LWt5a2cx0gGaAUFVX3lxTE12ZUFTRElac2prNmtzaG1oX19vTXJEWF9Iek9KX1lfVnQtVkhfY2lZT0poai1JUUZJUWRXdjFlZVhJTk1wUkhJbllOR215cHI4SlYzaDN5QU4zUUc0OWJhQU5oemN3UjdIZ3c4SEl3WG1rN0dzbmZFQ1BSMmhPVDlUMUw0MjdMZkZ3RUZXTXlKNU00SzJ3VGktWGc?oc=5)
+
+---
+
+### [Four babies test positive as MRSA outbreak confirmed at hospital neonatal unit - South Wales Argus](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0J2TTNpTDIyMmt1VEVMNWNNZDVjdFYyN3h3aW5yODU5eURzNGZPMXJFZElJenNPOGwzUzY3TVdUX2ZSbXprZW9YUDhuVE5XNU4talJFRnFSZ0FzLWZHeTVPM0RJcDlNbVhlRWJfbkl3U1FudWlnLS1Tc2tFSVZJZmVaRWF4aVAwZVloX2NfeUViTGNReFhFSy1tMkU4Vlc4SE8w?oc=5)
+
+2026-12-17 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [South Wales Argus](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0J2TTNpTDIyMmt1VEVMNWNNZDVjdFYyN3h3aW5yODU5eURzNGZPMXJFZElJenNPOGwzUzY3TVdUX2ZSbXprZW9YUDhuVE5XNU4talJFRnFSZ0FzLWZHeTVPM0RJcDlNbVhlRWJfbkl3U1FudWlnLS1Tc2tFSVZJZmVaRWF4aVAwZVloX2NfeUViTGNReFhFSy1tMkU4Vlc4SE8w?oc=5)
+
+---
+
+### [Upstream Bio Inc Announces Positive Results From Phase 2 VIBRANT Trial Evaluating Verekitug In Chronic Rhinosinusitis With Nasal Polyps](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+2026-12-17 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+---
+
+### [MRSA Found in 28.5% of Cultured Diabetic SSI Cases in Jordan](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1BUWlJOOW5WVDNKbmZvdFN0WmV6TWEyUUZ5OWN5MkJ6ZlpiT2Vua0t0c0lnMmpJUS04bEtVMVNHZ2dwWElLelA0cFNVWEZ6VlpFY3gtRWpRQlZ3VnZIOU01VXBwUzk3VjR5WTk5V3ItY1lHc0ZZZ0hBb1JucUd2dzZ1bXZwSXZEMEM4Nw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1BUWlJOOW5WVDNKbmZvdFN0WmV6TWEyUUZ5OWN5MkJ6ZlpiT2Vua0t0c0lnMmpJUS04bEtVMVNHZ2dwWElLelA0cFNVWEZ6VlpFY3gtRWpRQlZ3VnZIOU01VXBwUzk3VjR5WTk5V3ItY1lHc0ZZZ0hBb1JucUd2dzZ1bXZwSXZEMEM4Nw?oc=5)
+
+---
+
+### [Three infants in Kwong Wah Hospital confirmed carriers of MRSA; one in serious condition, others stable.](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTXRqQmVmakh2SHIxaG54akx0NVh6YmY2V3R5V2J3YVU0V29ScjA1cXZzbzlmZmNOZ2FNXzdVOV9qRktVcXhEZjJ4WjM5SWdvNVNYYXZ1MWFfWVByLXFhLXVBY3NMTTBBQWhpLVA0ZHpTeXNYYlV0LXkzaHNQVzVTMndwM0ItQnhRTERaZHhYendNMVZickc0X2RZTmpWRzM0YkQ3ZTBWOGJhanFnY1Eyb2RtQzFYdkE1aGRvQm85eU5Rdy1kT3k3R0hiM1ViSkpDYmQwWFBlazVxRzAwdlBnZkt2b25nYk9m?oc=5)
+
+2026-12-16 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [巴士的報](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTXRqQmVmakh2SHIxaG54akx0NVh6YmY2V3R5V2J3YVU0V29ScjA1cXZzbzlmZmNOZ2FNXzdVOV9qRktVcXhEZjJ4WjM5SWdvNVNYYXZ1MWFfWVByLXFhLXVBY3NMTTBBQWhpLVA0ZHpTeXNYYlV0LXkzaHNQVzVTMndwM0ItQnhRTERaZHhYendNMVZickc0X2RZTmpWRzM0YkQ3ZTBWOGJhanFnY1Eyb2RtQzFYdkE1aGRvQm85eU5Rdy1kT3k3R0hiM1ViSkpDYmQwWFBlazVxRzAwdlBnZkt2b25nYk9m?oc=5)
+
+---
+
+### [Report: MRSA, objects left in patients at Nashville-area hospitals - WKRN News 2](https://news.google.com/rss/articles/CBMiekFVX3lxTE5qYmJmTHRXTEJhS1pxaW93Y2VVaFVqTWhnS3lFU2FUdUVWYURSaFVVX1gtSzJ1NkRvYVdCV2F5MUVHOVlQSE9DQUc1bkI0N3B2eFBpdWF3Szk3WllPcjhFWlQtTy1wUjg1U3NHRk5DUU1vUTl3RVdzVTVn0gF_QVVfeXFMTjNEUkFJU0J3dWg1d2JJVXdTRkllNzhEWHlDak13OWI5ZmE2NUV2bHVfRGZ3Si1RZDFMZ281YVNPNkVVVV85UGFKVDFJRGdLNzFIRVNhVkpxa3cxQ1FTSnVrSkxqUVJ5WXZPZVJfNU55WHZBWVdhcGtzZEdMNWQzYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [WKRN News 2](https://news.google.com/rss/articles/CBMiekFVX3lxTE5qYmJmTHRXTEJhS1pxaW93Y2VVaFVqTWhnS3lFU2FUdUVWYURSaFVVX1gtSzJ1NkRvYVdCV2F5MUVHOVlQSE9DQUc1bkI0N3B2eFBpdWF3Szk3WllPcjhFWlQtTy1wUjg1U3NHRk5DUU1vUTl3RVdzVTVn0gF_QVVfeXFMTjNEUkFJU0J3dWg1d2JJVXdTRkllNzhEWHlDak13OWI5ZmE2NUV2bHVfRGZ3Si1RZDFMZ281YVNPNkVVVV85UGFKVDFJRGdLNzFIRVNhVkpxa3cxQ1FTSnVrSkxqUVJ5WXZPZVJfNU55WHZBWVdhcGtzZEdMNWQzYw?oc=5)
+
+---
+
+### [Universal MRSA Screening Was Not Linked to Faster Resistance Decline](https://news.google.com/rss/articles/CBMimAFBVV95cUxNN2dKMkcyZFRna3g3YkE4bWFLWWJqMG9fd2w0OTFfRExvV3d5TE1VMTRWcVloOGJxWXF4SnIyOVNMZWZna3pDRnNIcVJEQUFma1UwcDEwdlo1YmtmTThYMzZCSUZJS0xIOVhpMDNpem9Sb1A5MlJjMUl6MGdSTHZsaDI4RWlIWGp0MXk0VUo4RVNrb1NzSEhrUw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNN2dKMkcyZFRna3g3YkE4bWFLWWJqMG9fd2w0OTFfRExvV3d5TE1VMTRWcVloOGJxWXF4SnIyOVNMZWZna3pDRnNIcVJEQUFma1UwcDEwdlo1YmtmTThYMzZCSUZJS0xIOVhpMDNpem9Sb1A5MlJjMUl6MGdSTHZsaDI4RWlIWGp0MXk0VUo4RVNrb1NzSEhrUw?oc=5)
+
+---
+
+### [The Methicillin-Resistant Staphylococcus Aureus (MRSA) Drugs Market is projected to grow to $3.25 billion by 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUm04c2pQa2k5SGVhMEVBQ0ZJQ2pqZmtUUW9qNjQ4NV9SUU5SaVE5djNWdGthSXdGUVpOb2RZWXdwZFNZNmVtdk11VzhMblU4bjlGNDFVS3d3WUNGTXJTeUgzYjc0LXVBcGljaE5IZ2Y5S1YtUWU0aGtlbUJfdXM0LWJlM3RqMEV3MW5VQXQ2QnRfVC1STE1HQ2JUUFppSHR4c2ppRE0xVllnUFVtOHhlLVhaRHVHM2RNUjBQanFDY2V2bEVvWDAtSXU4bzNEQWZ4a3JJcDFuSlh4ZkhsRGoxSGotUHNMSF9rcUgxY3F3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUm04c2pQa2k5SGVhMEVBQ0ZJQ2pqZmtUUW9qNjQ4NV9SUU5SaVE5djNWdGthSXdGUVpOb2RZWXdwZFNZNmVtdk11VzhMblU4bjlGNDFVS3d3WUNGTXJTeUgzYjc0LXVBcGljaE5IZ2Y5S1YtUWU0aGtlbUJfdXM0LWJlM3RqMEV3MW5VQXQ2QnRfVC1STE1HQ2JUUFppSHR4c2ppRE0xVllnUFVtOHhlLVhaRHVHM2RNUjBQanFDY2V2bEVvWDAtSXU4bzNEQWZ4a3JJcDFuSlh4ZkhsRGoxSGotUHNMSF9rcUgxY3F3?oc=5)
+
+---
 
 ### [Sinusitis Treatment Market Growth, Demand and Forecast - SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
 
@@ -50,6 +140,26 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
 
 Source: [SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
+
+---
+
+### [DC Phek graces opening ceremony of MRSA Games and Sports Meet 2026 - Nagaland Post](https://news.google.com/rss/articles/CBMilwFBVV95cUxPc1RRUkkyMlp2RGhhR0NacXh0NkVnVmNsWk1KQ3U5MW9lNTRBY3ZiRFdEUFZ1d0pLR01qTExpNzEtN2I5aTVvMVE1YkVhNDBVNmI3SUFJdDlVMWpJNFBMeHo0S3B5NnFJajl6RXF3U0x1dm9fSjZXRDNJZ05nZVRaZEYzS3VZUGNWQ1VWZkUyRFlUTkl4QzZr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [Nagaland Post](https://news.google.com/rss/articles/CBMilwFBVV95cUxPc1RRUkkyMlp2RGhhR0NacXh0NkVnVmNsWk1KQ3U5MW9lNTRBY3ZiRFdEUFZ1d0pLR01qTExpNzEtN2I5aTVvMVE1YkVhNDBVNmI3SUFJdDlVMWpJNFBMeHo0S3B5NnFJajl6RXF3U0x1dm9fSjZXRDNJZ05nZVRaZEYzS3VZUGNWQ1VWZkUyRFlUTkl4QzZr?oc=5)
+
+---
+
+### [Man with MRSA experiences chest pains at Castle Inn, Castleton On Hudson NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRG9Xckg2a1dpYkQ3Y2k5TExpZnF6V2VZSjdRRmpkWTBqa1BzOWpzVnRVdjVWT0JNRGtKUHIxR2dWR1EzbEtsR290MXZPLXk5bUtxaWRUY1M5OGIzaUtyazM0Y2NMS1N3dm9xS2Y4V3UwcXBMQTJMcXV2UTVqU1ZOUTRYbGo5cEcxMFF6Z2NDZERtYk0xNFl6LV9PTlNWakRtejl4NDh3Uk5aU00zTkwybW5jZ0tQQVhtaGc4cGhmYlpobmZRMjlmODgwRTFXV0VhcVE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRG9Xckg2a1dpYkQ3Y2k5TExpZnF6V2VZSjdRRmpkWTBqa1BzOWpzVnRVdjVWT0JNRGtKUHIxR2dWR1EzbEtsR290MXZPLXk5bUtxaWRUY1M5OGIzaUtyazM0Y2NMS1N3dm9xS2Y4V3UwcXBMQTJMcXV2UTVqU1ZOUTRYbGo5cEcxMFF6Z2NDZERtYk0xNFl6LV9PTlNWakRtejl4NDh3Uk5aU00zTkwybW5jZ0tQQVhtaGc4cGhmYlpobmZRMjlmODgwRTFXV0VhcVE?oc=5)
 
 ---
 

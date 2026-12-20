@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Zanubrutinib?">
-<strong>Zanubrutinib</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
+<strong>Zanubrutinib</strong> currently has <strong>20 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,23 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <li>ganglioneuroblastoma (disease)</li>
 <li>retroperitoneal neoplasm</li>
 <li>Ewing sarcoma</li>
-<li>neuroblastoma</li>
+<li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (20)
+
+### [Experimental mRNA Vaccine Shrank Neuroblastoma Tumors About 70% in Mice, but No Child Has Received It Yet - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
+
+---
 
 ### [Prognostic factors associated with overall survival among Malaysian adults with chronic myeloid leukaemia treated with tyrosine kinase inhibitors | PLOS One](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVMRTF1S01ZOWxSSkZkOVU5Tl8tMDludjEzSmhFN2ZCRGFubDJMc0dCUjJlaDZXUEJoQ1E0bS1LVHlORWszRUtiYWhaMEVHSGsxTnlTN0M2cHFoNk1yUTkxLUUzQmdPTUdNOTVSNVZaTDlwcWZTek9XU0NWYWpXVVdEalBOQy03?oc=5)
 
@@ -97,6 +107,16 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMi3gJBVV95cUxP
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GT0dmNjh3dXdvb3dHbFhPZ1l4WTFOLTZaZEE1aFZnYTRJMGZHUmlDMVEzQjZBT1A4Mzd1OFlXTTFUUzdPZ3V4NXBHbEk2TDZISEF1bTRGYw?oc=5)
+
+---
+
+### [FDA Grants Breakthrough Therapy Designation for 18F-mFBG Neuroblastoma PET Agent - Applied Radiology](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSjRoNXpacmxfV3YtXzlFYmdXTHl6WlQxSHROX1U4UlNmYWRzN3V5TkJ6UlBXSXhraHJHLWJkV1JfaDdMNXYyc0lGOHV6dVNJeXVEWWtsZHZCMFJ5bFdDcnd5VzBNdWNVNHladmZjZU5kS1h0bUh3UlVIRGtORDRNdER3cXRUeVB4U0NOSDNGcllWb1RQdm91Qks2QnBDdU9rTV9OZEZOUVRrWUxNVjh2cmo2T08tazJXTWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Applied Radiology](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSjRoNXpacmxfV3YtXzlFYmdXTHl6WlQxSHROX1U4UlNmYWRzN3V5TkJ6UlBXSXhraHJHLWJkV1JfaDdMNXYyc0lGOHV6dVNJeXVEWWtsZHZCMFJ5bFdDcnd5VzBNdWNVNHladmZjZU5kS1h0bUh3UlVIRGtORDRNdER3cXRUeVB4U0NOSDNGcllWb1RQdm91Qks2QnBDdU9rTV9OZEZOUVRrWUxNVjh2cmo2T08tazJXTWc?oc=5)
 
 ---
 

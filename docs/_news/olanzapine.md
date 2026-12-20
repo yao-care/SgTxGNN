@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>44 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>45 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
 
 ### [Gene-expression patterns align with cortical differences in adult bipolar disorder](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
 
@@ -103,6 +103,16 @@ Source: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb
 <span class="news-basis">Link: “major depressive disorder” → original (approved) indication</span>
 
 Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96RXo0eTh5Y3JpZlYxNWF3WlhndG9rTThpRTU2LUtMbVdrclpScWJCMmgxRWw3aTQ5SXIyVkZHc2tlVGgyTDdIWVlkeVhWNktPckFB?oc=5)
+
+---
+
+### [This Mental Health Condition Is on the Rise—But It Takes an Average of 12 Years to Get a Diagnosis - Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzdHQWozQnMzbmh0S3VNQ3Y0RVhPMjM0QjNuUFcxa244bWNKenJkYm1Tdk41WHdZSlVTaDE2RG1VWWRLeTMzSGwta1p6bzRKNkM5cnhPLXBFTnNwWWpRMXpkb3FIcWRHdEhKUHNuM0tFNmZZZjg5ZGtUVjVBUnJVbmtoMmxhWHJ0Uy1fNGNfU2Y5UHAxTlhpbUZKV0VSdVNRS0M0ckIzSFBnY0hobE5sNktB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzdHQWozQnMzbmh0S3VNQ3Y0RVhPMjM0QjNuUFcxa244bWNKenJkYm1Tdk41WHdZSlVTaDE2RG1VWWRLeTMzSGwta1p6bzRKNkM5cnhPLXBFTnNwWWpRMXpkb3FIcWRHdEhKUHNuM0tFNmZZZjg5ZGtUVjVBUnJVbmtoMmxhWHJ0Uy1fNGNfU2Y5UHAxTlhpbUZKV0VSdVNRS0M0ckIzSFBnY0hobE5sNktB?oc=5)
 
 ---
 

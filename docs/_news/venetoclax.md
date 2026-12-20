@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>16 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Malini Garg: New 3 Important Frontline Treatment Updates in Classical Hodgkin Lymphoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2VjRUdGeklSZ01palpJR1pBQ3A1RVFIbHBiNVcyTzVsT1NMZjJsc2t1eFJrSERrNVJtQWYtNzlGRjdzcGwwekxuMFRwYjgwazhIS3lndUswNGljUi03cklnaDJmTXh3QzR3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2VjRUdGeklSZ01palpJR1pBQ3A1RVFIbHBiNVcyTzVsT1NMZjJsc2t1eFJrSERrNVJtQWYtNzlGRjdzcGwwekxuMFRwYjgwazhIS3lndUswNGljUi03cklnaDJmTXh3QzR3?oc=5)
+
+---
 
 ### [Prognostic factors associated with overall survival among Malaysian adults with chronic myeloid leukaemia treated with tyrosine kinase inhibitors | PLOS One](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVMRTF1S01ZOWxSSkZkOVU5Tl8tMDludjEzSmhFN2ZCRGFubDJMc0dCUjJlaDZXUEJoQ1E0bS1LVHlORWszRUtiYWhaMEVHSGsxTnlTN0M2cHFoNk1yUTkxLUUzQmdPTUdNOTVSNVZaTDlwcWZTek9XU0NWYWpXVVdEalBOQy03?oc=5)
 

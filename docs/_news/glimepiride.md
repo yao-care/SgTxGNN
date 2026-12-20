@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Glimepiride News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Glimepiride?">
-<strong>Glimepiride</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
+<strong>Glimepiride</strong> currently has <strong>47 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (47)
 
 ### [Food Contaminants Tied to Diabetes, Hypertension, and CVD Risk - Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXB5TnA3NHZaRUFFZDNaQUhNM2s4ZHFOU2lTdk5pNmxPMF9mc2FhQW92d0pXejFSMUt2Rmx5NFgtVnltWnRHUDBqOFlBZXdWUWtMZ1NRWUtmZENnYzdGZW02d3NvTEM4ZWZRTU52YnNKb0RjaE5MdkM1Y3lZRmpLZHlUcUlydzdFVDI2MU1rbFBWcXZvc2NzTlIzNA?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXB5TnA3NHZaRUFFZDNaQUhNM2s4ZHFOU2lTdk5pNmxPMF9mc2FhQW92d0pXejFSMUt2Rmx5NFgtVnltWnRHUDBqOFlBZXdWUWtMZ1NRWUtmZENnYzdGZW02d3NvTEM4ZWZRTU52YnNKb0RjaE5MdkM1Y3lZRmpLZHlUcUlydzdFVDI2MU1rbFBWcXZvc2NzTlIzNA?oc=5)
+
+---
+
+### [MRSA Found in 28.5% of Cultured Diabetic SSI Cases in Jordan](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1BUWlJOOW5WVDNKbmZvdFN0WmV6TWEyUUZ5OWN5MkJ6ZlpiT2Vua0t0c0lnMmpJUS04bEtVMVNHZ2dwWElLelA0cFNVWEZ6VlpFY3gtRWpRQlZ3VnZIOU01VXBwUzk3VjR5WTk5V3ItY1lHc0ZZZ0hBb1JucUd2dzZ1bXZwSXZEMEM4Nw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1BUWlJOOW5WVDNKbmZvdFN0WmV6TWEyUUZ5OWN5MkJ6ZlpiT2Vua0t0c0lnMmpJUS04bEtVMVNHZ2dwWElLelA0cFNVWEZ6VlpFY3gtRWpRQlZ3VnZIOU01VXBwUzk3VjR5WTk5V3ItY1lHc0ZZZ0hBb1JucUd2dzZ1bXZwSXZEMEM4Nw?oc=5)
 
 ---
 
@@ -150,6 +160,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcm
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HMldLMHVHX0xpc3JFM1A0OElmdlFrX0dGQmlqSnRfbGdaS29SQXdhYU04b0I3Tmh4TTdNa2tuZV9NV0kxU3I3aG96NjVTdE00LU5HZkpHdGRCM01jeEIzaVRJaDZfQ3hqZ09Ybl9pYTI2SjBqU1hTTEVvUQ?oc=5)
+
+---
+
+### [Smoking Raises Type 2 Diabetes Risk and Damages the Pancreas More Than Alcohol, Internist Says](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
 
 ---
 

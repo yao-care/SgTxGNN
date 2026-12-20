@@ -3,9 +3,9 @@ layout: default
 title: "eye diseases (eye disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye diseases (eye disease). 12 articles, 2 related drugs."
+description: "Health news about eye diseases (eye disease). 13 articles, 2 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # eye diseases (eye disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about eye diseases (eye disease)?">
-<strong>eye diseases (eye disease)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>eye diseases (eye disease)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “eye diseases” and li
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [Review Maps Senescence Pathways Across Four Age-Related Eye Diseases](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDZmeS1MaDVEMXFqMFJ3THdjWkdETlNKSER5Qm9jTlFaaV9XRXJhYVJDOWlKNXJ0US1va1lNUXcxZ0R0NEdqSWUzQWNpVmIyM29GcGpLOHR6cmFFNXVvSkQ2MzlzdkQ0bTRUTzdEODhlbEhFa2M4MWg5WFJ5dFRsT3kyMG92cV85N2F5Q0xsa0pidGZNeEtwZw?oc=5)
 
 2026-12-15
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDZmeS1MaDVEMXFqMFJ3THdjWkdETlNKSER5Qm9jTlFaaV9XRXJhYVJDOWlKNXJ0US1va1lNUXcxZ0R0NEdqSWUzQWNpVmIyM29GcGpLOHR6cmFFNXVvSkQ2MzlzdkQ0bTRUTzdEODhlbEhFa2M4MWg5WFJ5dFRsT3kyMG92cV85N2F5Q0xsa0pidGZNeEtwZw?oc=5)
+
+---
+
+### [Eye disease - Retinal Detachment, Symptoms, Treatment](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
+
+2026-12-14
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
 
 ---
 

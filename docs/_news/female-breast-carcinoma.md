@@ -47,6 +47,22 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQ
 
 ---
 
+### [Common symptoms of breast cancer to watch out for](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQTHM0UWFLUzNiUHU5V0paby01b01kMmtuczMzWDU4aGlUWjZkcjBYcWxpWHE1T3VySDI5S0VGU2RJS0Y5V1pxRlM3R3o1YS1lZ0tKX05DdlBMalh3R2JSZWMyWm1rbUVUakotaGJ5dnc3SmhHbUxDYmROdmFrRVY5bEJHdHZFa2tpRWJRckFUdWwycUcwamwzcGJCM3MwZEZyUnR5UTItbjlGb2gwckdwR19jdk44YThjUllfY0ZmMzRNa1hWemZ3V2FOTGZzNWRQa200ODhwZ0kxNjdEY2h3MjJjdmhVOGtVbXctRVRrb3ZTalVRLXl1VGVSOFcyWkhuUWxRT24zRVNlaDhnZ3hld1AyZFgxNVFSLW43N3Ffc0R2UGJiajRVUWE2VEptNk0tU2FrWGJfdVlEQkF3MG9qcHlidw?oc=5)
+
+2026-12-18
+
+Source: [www.standardmedia.co.ke](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQTHM0UWFLUzNiUHU5V0paby01b01kMmtuczMzWDU4aGlUWjZkcjBYcWxpWHE1T3VySDI5S0VGU2RJS0Y5V1pxRlM3R3o1YS1lZ0tKX05DdlBMalh3R2JSZWMyWm1rbUVUakotaGJ5dnc3SmhHbUxDYmROdmFrRVY5bEJHdHZFa2tpRWJRckFUdWwycUcwamwzcGJCM3MwZEZyUnR5UTItbjlGb2gwckdwR19jdk44YThjUllfY0ZmMzRNa1hWemZ3V2FOTGZzNWRQa200ODhwZ0kxNjdEY2h3MjJjdmhVOGtVbXctRVRrb3ZTalVRLXl1VGVSOFcyWkhuUWxRT24zRVNlaDhnZ3hld1AyZFgxNVFSLW43N3Ffc0R2UGJiajRVUWE2VEptNk0tU2FrWGJfdVlEQkF3MG9qcHlidw?oc=5)
+
+---
+
+### [AI-Grade Refines Distant Recurrence Risk in Node-Negative, ER-Positive Breast Cancer](https://news.google.com/rss/articles/CBMisgFBVV95cUxNc3FIZlBPSWtYcHNFcC1leXAzbE9LVlN4ZHZVTDRDLW9CTXIwNjdMSkdETFVGY3FPazZGNTFhRU05QmViTlpBZjdGY2Z2ODJyVVUwa0VoRl9Tdm12REJYUmNQRkd0Uk9CQTk3dGE4aFpBQkJUZkJjZFZneXdwZ09pcG5wNC03N1J6bmhIalp0NkJ6cGpvSWN1elpVSko2ZjhTQno3b1czdEMtMTNpemd4cVpB?oc=5)
+
+2026-12-18
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNc3FIZlBPSWtYcHNFcC1leXAzbE9LVlN4ZHZVTDRDLW9CTXIwNjdMSkdETFVGY3FPazZGNTFhRU05QmViTlpBZjdGY2Z2ODJyVVUwa0VoRl9Tdm12REJYUmNQRkd0Uk9CQTk3dGE4aFpBQkJUZkJjZFZneXdwZ09pcG5wNC03N1J6bmhIalp0NkJ6cGpvSWN1elpVSko2ZjhTQno3b1czdEMtMTNpemd4cVpB?oc=5)
+
+---
+
 ### [SABCS 2026: Big doings in breast cancer research - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGN0cFh2akNIU2djYmN4NS0xdXhQTThiZkxqY2NiWUQ5Y3BvYVptSWlrekEwdlhLMW1aMjY0MS1jTkNweGRvS3JDc01fNG80NVh1dEg3YW9GNGtHbWdCdWtuZFdHNEdhZWJacHRqNFJBWG5Rc0YwM1JvUE93clBxM1NfXzhRRHVTQTdsOU12UkwzUFFScEVtZHB5S1VNaGFreWlNOTBR?oc=5)
 
 2026-12-18
@@ -60,6 +76,14 @@ Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBM
 2026-12-18
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbXlGRWY2U09Wb3loNmRQaUtCMVRDV3UzanNrd1hYeWdkUDVnWnVtUkZWQl9FYTVLajd3cjd2ZVhRZGJJTWtzamtKYm10cF9FX1pNT2tvYV9VdXRzby1LMXZmZ0xwUHBHZUE?oc=5)
+
+---
+
+### [AI-Grade Shows Prognostic Power in NSABP B-20 Breast Cancer - Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5)
+
+2026-12-18
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5)
 
 ---
 
@@ -412,30 +436,6 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMimwJBVV95cUxQUG5
 2026-12-11
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
-
----
-
-### [TRADE-DXd Trial: 0% Objective Response Rate With Dato-DXd After T-DXd in Breast Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
-
-2026-12-11
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
-
----
-
-### [NSABP B-51 Trial: 8-Year Results Support Radiation De-escalation in Breast Cancer](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xUEMtQjBoc3VQTlpDYW5XVVp2UnZXdDlyWEk5X3R6bXBEMlpfUjdXSWNzWk5BZldDUkdJWUg5OUdqcG1RSUIwQnNxYzF4VS0tRWFBX3h6bHFiR01EalY2WExTS3E?oc=5)
-
-2026-12-11
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xUEMtQjBoc3VQTlpDYW5XVVp2UnZXdDlyWEk5X3R6bXBEMlpfUjdXSWNzWk5BZldDUkdJWUg5OUdqcG1RSUIwQnNxYzF4VS0tRWFBX3h6bHFiR01EalY2WExTS3E?oc=5)
-
----
-
-### [What breast cancer in the family means for men and prostate cancer screening - Local 3 News](https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGxhUHBzVjRseGlSRno0MUJoT2FIeHZ0Nm1OSnZNYlJqOFotV2l3TmRTVFM1MHhMTjdHZVl0blNabVQ4REFaQTRfcXE3UTVhdXV1c0ZoRmQzMEliMDNodEtHTmRUTzdFWUlvSnRIQWdHV2JwcVRsc29aSUotZHZyWU9rU2kxQUpXeHF0MVl3MW9FbC1TY29WTzFwWkFUWDRLczdpUDhoWGQtMHQzbWMxNE9KV2Z5VEZGVF9kZWZBcVh1dEUtRzVKdEU4VDQ2cHJYUkpoWDdnb0s5dEl4RjNldFVBVktrdnBaRVYweGYzUC1QcThCdUtSUlZpZDRSNXBVTVpiazNscTQ2UQ?oc=5)
-
-2026-12-11
-
-Source: [Local 3 News](https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGxhUHBzVjRseGlSRno0MUJoT2FIeHZ0Nm1OSnZNYlJqOFotV2l3TmRTVFM1MHhMTjdHZVl0blNabVQ4REFaQTRfcXE3UTVhdXV1c0ZoRmQzMEliMDNodEtHTmRUTzdFWUlvSnRIQWdHV2JwcVRsc29aSUotZHZyWU9rU2kxQUpXeHF0MVl3MW9FbC1TY29WTzFwWkFUWDRLczdpUDhoWGQtMHQzbWMxNE9KV2Z5VEZGVF9kZWZBcVh1dEUtRzVKdEU4VDQ2cHJYUkpoWDdnb0s5dEl4RjNldFVBVktrdnBaRVYweGYzUC1QcThCdUtSUlZpZDRSNXBVTVpiazNscTQ2UQ?oc=5)
 
 ---
 

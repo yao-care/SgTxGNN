@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Propafenone News
@@ -60,6 +60,26 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi1AFBVV95cU
 
 ---
 
+### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+---
+
+### [63-year-old woman with congestive heart failure at Mellon Rd, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+---
+
 ### [Cardiac Arrest Warning Signs: Fatigue, Chest Pain and Dizziness Often Go Unrecognized](https://news.google.com/rss/articles/CBMiigFBVV95cUxQVV9RM2hIYXBsa2dOcTFTbTJXUk1WRXZKYnYwUklwRVdQeWxUQ2RfUVRwUjdZcXl0RFdocW9ENmRNZWZ1YmFxZ3dOM2JtSW1aNTRjUV84TGE5ZjBQYUFKZVlJQ0R3NVdwb1lzMEF3aTJ4OXNIQWg2LWlNeE1Ldnp5YThNSHI1VUV6QUE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cardiac</span>
@@ -77,6 +97,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQVV9R
 <span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Mass General Brigham](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUpId3k3ZGxYam1tX1h2LUNMeWZjTW5qMllZYkE4ZEVaOG94NkVSRnk0V3Z3c09jQXJTTlFKVTFlUkp1SzcwWXFvZDdZRlFEa3JuWmVLWmVyemlqUmM4TXB6ZFhhT3JXUnBablBTcVFFQ0h2bW9qaWRYQlBJcGJDejBMaVVRcC0tTzFheXJmWUlITEJYbDZuVQ?oc=5)
+
+---
+
+### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUx
 <span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [www.heart.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeURtcHl4U1ZsRGgweUU5Y21TQnZEYmVYZ1kwc3R1dGg3WE5FUzhxMTRBUzlTWHNVSWlLX0JpY2lIX21kTnc2YXdqSlhxZUhuLVBmUkxRUUtZdzhPbHdiREYtUFdxaWR5UHhSbUZUbGFJel9vMEh1SW9uZkQ1TzVtRFVJbVZrem9hdFE?oc=5)
-
----
-
-### [Study: Food colouring linked to high blood pressure, heart disease - TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
-
----
-
-### [Oura heart failure AI: what ARPA-H's CONDUIT-HF project plans to build](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [NeoTeo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5)
-
----
-
-### [From conventional procedures to newer techniques: How technology is changing the future of heart disease treatment](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZjdhYmc5eVBkSlppV2xkYmtrdzFuZE01VTV3RUc4SmxjMTJsV2NhV0NiYS1ERDdpa0ZiWHJPeFdGdURZTU1YcmFvN0piYXg0cEVUcW03T2xJN1M5WDlnSEtTSjR0TDJuQmo2SXk0WldvRGRyM1pGVzNlZ0NhZFdLYjhRcWJQVXRkWGtUbWRSS2g4YlA5WWhLV19SUVF2MmhlX2wyRXVxWDFRem02Q3JhRUNXMXNBRjZUMDRnVmxTYVZsZ3FmX1RHTkxha3IwcFQ4aVlSUDBEVE11Wk1NbUNiZTNCc1BzeVhtSFFyVDI1QlrSAfYBQVVfeXFMT0JReTBYM0lBQXlycFYzR2JxX3ZMVkVJVTVZZW5GR3BvbnZPUDdzbkVNekhVNlRQZmd3bzZPYkFrWlo3ZmlsczdzaVNaS0Zjai1mNzJmX2tZQXhqai1jakdKODlGcmRuaDBSU1NDUGFXeThiRzhkeVBMWnBPVkxGRW9HTF9ZR3p5X0loNjZGaFdmWXFsOU0yMWhxZGF1bU14Vm9nNFBjV0FIV1NqX1NIbW5NT0F3NXNuWjEwWVJMbkVuSnhGamxpazdxQzhoX3lkTG9YVWN1NXJhY2dBOWVmYzNVQWdJRC1EclNtamhva0E4OHVnRHFR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [WION](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZjdhYmc5eVBkSlppV2xkYmtrdzFuZE01VTV3RUc4SmxjMTJsV2NhV0NiYS1ERDdpa0ZiWHJPeFdGdURZTU1YcmFvN0piYXg0cEVUcW03T2xJN1M5WDlnSEtTSjR0TDJuQmo2SXk0WldvRGRyM1pGVzNlZ0NhZFdLYjhRcWJQVXRkWGtUbWRSS2g4YlA5WWhLV19SUVF2MmhlX2wyRXVxWDFRem02Q3JhRUNXMXNBRjZUMDRnVmxTYVZsZ3FmX1RHTkxha3IwcFQ4aVlSUDBEVE11Wk1NbUNiZTNCc1BzeVhtSFFyVDI1QlrSAfYBQVVfeXFMT0JReTBYM0lBQXlycFYzR2JxX3ZMVkVJVTVZZW5GR3BvbnZPUDdzbkVNekhVNlRQZmd3bzZPYkFrWlo3ZmlsczdzaVNaS0Zjai1mNzJmX2tZQXhqai1jakdKODlGcmRuaDBSU1NDUGFXeThiRzhkeVBMWnBPVkxGRW9HTF9ZR3p5X0loNjZGaFdmWXFsOU0yMWhxZGF1bU14Vm9nNFBjV0FIV1NqX1NIbW5NT0F3NXNuWjEwWVJMbkVuSnhGamxpazdxQzhoX3lkTG9YVWN1NXJhY2dBOWVmYzNVQWdJRC1EclNtamhva0E4OHVnRHFR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # heart failure (heart disease) News
@@ -48,6 +48,22 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi1AFBVV95cU
 
 ---
 
+### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+---
+
+### [63-year-old woman with congestive heart failure at Mellon Rd, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+2026-12-16
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+---
+
 ### [Cardiac Arrest Warning Signs: Fatigue, Chest Pain and Dizziness Often Go Unrecognized](https://news.google.com/rss/articles/CBMiigFBVV95cUxQVV9RM2hIYXBsa2dOcTFTbTJXUk1WRXZKYnYwUklwRVdQeWxUQ2RfUVRwUjdZcXl0RFdocW9ENmRNZWZ1YmFxZ3dOM2JtSW1aNTRjUV84TGE5ZjBQYUFKZVlJQ0R3NVdwb1lzMEF3aTJ4OXNIQWg2LWlNeE1Ldnp5YThNSHI1VUV6QUE?oc=5)
 
 2026-12-16
@@ -61,6 +77,14 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQVV9R
 2026-12-16
 
 Source: [Mass General Brigham](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUpId3k3ZGxYam1tX1h2LUNMeWZjTW5qMllZYkE4ZEVaOG94NkVSRnk0V3Z3c09jQXJTTlFKVTFlUkp1SzcwWXFvZDdZRlFEa3JuWmVLWmVyemlqUmM4TXB6ZFhhT3JXUnBablBTcVFFQ0h2bW9qaWRYQlBJcGJDejBMaVVRcC0tTzFheXJmWUlITEJYbDZuVQ?oc=5)
+
+---
+
+### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+2026-12-16
+
+Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [www.heart.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeUR
 2026-12-10
 
 Source: [TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
-
----
-
-### [Oura heart failure AI: what ARPA-H's CONDUIT-HF project plans to build](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5)
-
-2026-12-09
-
-Source: [NeoTeo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5)
-
----
-
-### [From conventional procedures to newer techniques: How technology is changing the future of heart disease treatment](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZjdhYmc5eVBkSlppV2xkYmtrdzFuZE01VTV3RUc4SmxjMTJsV2NhV0NiYS1ERDdpa0ZiWHJPeFdGdURZTU1YcmFvN0piYXg0cEVUcW03T2xJN1M5WDlnSEtTSjR0TDJuQmo2SXk0WldvRGRyM1pGVzNlZ0NhZFdLYjhRcWJQVXRkWGtUbWRSS2g4YlA5WWhLV19SUVF2MmhlX2wyRXVxWDFRem02Q3JhRUNXMXNBRjZUMDRnVmxTYVZsZ3FmX1RHTkxha3IwcFQ4aVlSUDBEVE11Wk1NbUNiZTNCc1BzeVhtSFFyVDI1QlrSAfYBQVVfeXFMT0JReTBYM0lBQXlycFYzR2JxX3ZMVkVJVTVZZW5GR3BvbnZPUDdzbkVNekhVNlRQZmd3bzZPYkFrWlo3ZmlsczdzaVNaS0Zjai1mNzJmX2tZQXhqai1jakdKODlGcmRuaDBSU1NDUGFXeThiRzhkeVBMWnBPVkxGRW9HTF9ZR3p5X0loNjZGaFdmWXFsOU0yMWhxZGF1bU14Vm9nNFBjV0FIV1NqX1NIbW5NT0F3NXNuWjEwWVJMbkVuSnhGamxpazdxQzhoX3lkTG9YVWN1NXJhY2dBOWVmYzNVQWdJRC1EclNtamhva0E4OHVnRHFR?oc=5)
-
-2026-12-09
-
-Source: [WION](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZjdhYmc5eVBkSlppV2xkYmtrdzFuZE01VTV3RUc4SmxjMTJsV2NhV0NiYS1ERDdpa0ZiWHJPeFdGdURZTU1YcmFvN0piYXg0cEVUcW03T2xJN1M5WDlnSEtTSjR0TDJuQmo2SXk0WldvRGRyM1pGVzNlZ0NhZFdLYjhRcWJQVXRkWGtUbWRSS2g4YlA5WWhLV19SUVF2MmhlX2wyRXVxWDFRem02Q3JhRUNXMXNBRjZUMDRnVmxTYVZsZ3FmX1RHTkxha3IwcFQ4aVlSUDBEVE11Wk1NbUNiZTNCc1BzeVhtSFFyVDI1QlrSAfYBQVVfeXFMT0JReTBYM0lBQXlycFYzR2JxX3ZMVkVJVTVZZW5GR3BvbnZPUDdzbkVNekhVNlRQZmd3bzZPYkFrWlo3ZmlsczdzaVNaS0Zjai1mNzJmX2tZQXhqai1jakdKODlGcmRuaDBSU1NDUGFXeThiRzhkeVBMWnBPVkxGRW9HTF9ZR3p5X0loNjZGaFdmWXFsOU0yMWhxZGF1bU14Vm9nNFBjV0FIV1NqX1NIbW5NT0F3NXNuWjEwWVJMbkVuSnhGamxpazdxQzhoX3lkTG9YVWN1NXJhY2dBOWVmYzNVQWdJRC1EclNtamhva0E4OHVnRHFR?oc=5)
-
----
-
-### [BNP fell and frailty grades shifted in 100 older heart failure patients](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb05VZm4wOHVJNkx2RkNQVlJleXRiUkdmSnNhM2Q5dWJ5cEFYdUJRMm5WU0VBX0lwanQzS181ZHhsTngtQXFoX2N3SjVwS0pnWWpuQjhjRXBrUHNKR3JoMF84OUtaeEVnazlpSS1Yb1plc1ozZ2FSUlhLdUxEMlgzcmhKNVRwSWc5TXFwRm5naHdxQ0ZDZDlxVGp2SXc?oc=5)
-
-2026-12-09
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb05VZm4wOHVJNkx2RkNQVlJleXRiUkdmSnNhM2Q5dWJ5cEFYdUJRMm5WU0VBX0lwanQzS181ZHhsTngtQXFoX2N3SjVwS0pnWWpuQjhjRXBrUHNKR3JoMF84OUtaeEVnazlpSS1Yb1plc1ozZ2FSUlhLdUxEMlgzcmhKNVRwSWc5TXFwRm5naHdxQ0ZDZDlxVGp2SXc?oc=5)
 
 ---
 

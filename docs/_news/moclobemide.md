@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Moclobemide?">
-<strong>Moclobemide</strong> currently has <strong>26 news articles</strong>, with 2 predicted indications.
+<strong>Moclobemide</strong> currently has <strong>32 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,57 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 <p><a href="{{ '/drugs/moclobemide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (32)
+
+### [Neurosis already looking towards their next album following 2026 comeback](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdXYV9rWklLTVFVMVlZNmtFRHZTTHg4S3U0ZjFRZXF4Y1I0bUNZbGpiR2RKRzlENUtnbzlpaXBNY0ZhRVIxeTBOVDZMTld6ZWtwbS1ram16dENFS0IzQjlGbkt3Wk5iWGVuOXRMbTJlWTZPWXB4VXI2ZlVYdlJpTVBwV2J2SElaUjF3Sk1KR2VJZEdXbzFvd2k4WHk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Chaoszine](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdXYV9rWklLTVFVMVlZNmtFRHZTTHg4S3U0ZjFRZXF4Y1I0bUNZbGpiR2RKRzlENUtnbzlpaXBNY0ZhRVIxeTBOVDZMTld6ZWtwbS1ram16dENFS0IzQjlGbkt3Wk5iWGVuOXRMbTJlWTZPWXB4VXI2ZlVYdlJpTVBwV2J2SElaUjF3Sk1KR2VJZEdXbzFvd2k4WHk?oc=5)
+
+---
+
+### [How Neurosis returned from the darkest period of their career to make 2026’s greatest comeback album](https://news.google.com/rss/articles/CBMi1gJBVV95cUxObFNHMnNSN1pCbVEyQ0lJTHlLazB5b29XREpaR1JWVFB1MklrdFhDaUI0Q3lMNHZScUxqZ3lmWXR4Y0czWUUwb0w0aXBySXA3YlhKYlNOYldyMXIyRDd4RU9TdVJ4Nm5fTGRLVGRONXZCM3J3Y084bS1NMmNmQkFDdmNIOWtTVUMzTHdPSUdOdjZWTU5HbXNydmNPb3ZrQlk2bmNDY2NqMlVSMDZFbHE4M202N2tJY1Jnemg2Q2g5aEZQU0Y0QUlPSlozTmZIRWlNczIyRXJhS3JENnFTd1BJYU9EOVBMZ2FMU0Y5Mlk0cGNITm4ybTl1UDhtY0RYVVB6b1NEQnp6STBhaExVN29CaWJkUE55aHNpZUFkeTJLQkdSTmNJaUtwSHRkVXJ2SUdwN3lwQWtNUzJqMnkzb202LUdYaVJscE5sN08wRExIclltS0lNUGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Louder](https://news.google.com/rss/articles/CBMi1gJBVV95cUxObFNHMnNSN1pCbVEyQ0lJTHlLazB5b29XREpaR1JWVFB1MklrdFhDaUI0Q3lMNHZScUxqZ3lmWXR4Y0czWUUwb0w0aXBySXA3YlhKYlNOYldyMXIyRDd4RU9TdVJ4Nm5fTGRLVGRONXZCM3J3Y084bS1NMmNmQkFDdmNIOWtTVUMzTHdPSUdOdjZWTU5HbXNydmNPb3ZrQlk2bmNDY2NqMlVSMDZFbHE4M202N2tJY1Jnemg2Q2g5aEZQU0Y0QUlPSlozTmZIRWlNczIyRXJhS3JENnFTd1BJYU9EOVBMZ2FMU0Y5Mlk0cGNITm4ybTl1UDhtY0RYVVB6b1NEQnp6STBhaExVN29CaWJkUE55aHNpZUFkeTJLQkdSTmNJaUtwSHRkVXJ2SUdwN3lwQWtNUzJqMnkzb202LUdYaVJscE5sN08wRExIclltS0lNUGc?oc=5)
+
+---
+
+### [NEUROSIS feel inspired to continue writing new material](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZDBJMzlfYUF3blc5WUVhNTlKejZiMmgwanQ5cXVoWGFxQlhZdmZicm12R2duRVZZRGhoQ0VnYWJVeGRiVmY3c01WRGpzbGs2STNiaDFYS3EyeGhNYnhaanJxQ1lqZ1dzU3c3bzRNY3c1UlhvdXpKVlVjOXZhb2gyUFdhZGd6T20yWGV5c0NLQXRzdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Lambgoat](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZDBJMzlfYUF3blc5WUVhNTlKejZiMmgwanQ5cXVoWGFxQlhZdmZicm12R2duRVZZRGhoQ0VnYWJVeGRiVmY3c01WRGpzbGs2STNiaDFYS3EyeGhNYnhaanJxQ1lqZ1dzU3c3bzRNY3c1UlhvdXpKVlVjOXZhb2gyUFdhZGd6T20yWGV5c0NLQXRzdw?oc=5)
+
+---
+
+### [Neurosis Are "Itching" To Make More New Music: "We're Super Inspired"](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkV3QWNzR2Q0SGhyUkpNRWhCbG1wRExyLWRyUnBMVHl2Tnh4MVhIUzdKRlRMUnM1a3RtTlcxTFlWa3VKVUhOXzF3QlRrLXRWVUt1WjFmanNLSUI4TDFxZmhpM1NJM21wWWNvT3lKTml0VGlybFBWOHpnOXRMVllLc1QzME82MUwwVmI3X3RBTU5oOUYycXRyTHg0QVVTdUdtTUg2bDhR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Theprp.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkV3QWNzR2Q0SGhyUkpNRWhCbG1wRExyLWRyUnBMVHl2Tnh4MVhIUzdKRlRMUnM1a3RtTlcxTFlWa3VKVUhOXzF3QlRrLXRWVUt1WjFmanNLSUI4TDFxZmhpM1NJM21wWWNvT3lKTml0VGlybFBWOHpnOXRMVllLc1QzME82MUwwVmI3X3RBTU5oOUYycXRyTHg0QVVTdUdtTUg2bDhR?oc=5)
+
+---
+
+### [How Neurosis Made the Year’s Heaviest Album and Reclaimed Their Legacy - Rolling Stone](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXBDekhiazFwTU1RekRRdWxNSlJEZUNOSTVyVFZjLWc4TnU1MU4tX2lTYTFYTlRseXJQSWc3dUJxSW1JcDZKaTlRWWRZS2JObzJIVXFkLWt3UUpGYTNhdEJidko4VG1DUWJPaFFiNkVIRTRzajlXcmgxbE5oeHRxaDM3REIzSDBCa3JIUjVxNVlPYUlYQnFnY1A5ZXlVR0t1WjUtT28wclFobEUtdDNYWGpvMnJRSkZMNXJJMQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Rolling Stone](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXBDekhiazFwTU1RekRRdWxNSlJEZUNOSTVyVFZjLWc4TnU1MU4tX2lTYTFYTlRseXJQSWc3dUJxSW1JcDZKaTlRWWRZS2JObzJIVXFkLWt3UUpGYTNhdEJidko4VG1DUWJPaFFiNkVIRTRzajlXcmgxbE5oeHRxaDM3REIzSDBCa3JIUjVxNVlPYUlYQnFnY1A5ZXlVR0t1WjUtT28wclFobEUtdDNYWGpvMnJRSkZMNXJJMQ?oc=5)
+
+---
 
 ### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
 
@@ -43,6 +93,16 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+---
+
+### [AI anxiety moves from layoff worries to existential fears - The Economic Times](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHpMMTAzVWNUaGJ5ekwtZ2dIYzZsRHpZcUI0QTVNVW9IUE53Z3d1V1lveXJWTnNCcXgzejFnSktQVzYzcFR4dGhiS1RSWVJoU3NPeU1uZTl0ODBQaWdCSjZhMTYzVjVxanJOaTlReFNldlg1Ym5MNzVRdUhhZ1pYSnFmcW82MDZWN0ZMLUdZVDB4ZGRJR2tKSl9JOFRLM3dENTRIS3UxNVo4ZWJuRHYwSHhDYllyMXlIN1l4TVliMEN6WllxTDBEYVRYZllPUklUUTlEaHJMMNIB3AFBVV95cUxPTHE2VVdiV1RjQl9ZNVUwT1l4bE5MSzVZS0wwdW9QVWFPbHRqZkpqZVcyZnlxSFZhV3IzSHhJYXNxanV1ejZTeDc3UUVNeXd5VWlQalVhbTZRXzRBTTZFakZkZDdCUUVIYy1fOWNKVHdkdzYtZnlxUzFmcHVaLWdnT29nVExPMk5fQl9DMHZFaWtselZ4WDl4SDl2WkVNR3RiQTJJWUpKREs5TzlHSnk4OG9fdUQ3ZWU2aGdKVXRkN3JKMWM3RHB5TDhjU19seTUwODdTYUwxNXNrSHVh?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHpMMTAzVWNUaGJ5ekwtZ2dIYzZsRHpZcUI0QTVNVW9IUE53Z3d1V1lveXJWTnNCcXgzejFnSktQVzYzcFR4dGhiS1RSWVJoU3NPeU1uZTl0ODBQaWdCSjZhMTYzVjVxanJOaTlReFNldlg1Ym5MNzVRdUhhZ1pYSnFmcW82MDZWN0ZMLUdZVDB4ZGRJR2tKSl9JOFRLM3dENTRIS3UxNVo4ZWJuRHYwSHhDYllyMXlIN1l4TVliMEN6WllxTDBEYVRYZllPUklUUTlEaHJMMNIB3AFBVV95cUxPTHE2VVdiV1RjQl9ZNVUwT1l4bE5MSzVZS0wwdW9QVWFPbHRqZkpqZVcyZnlxSFZhV3IzSHhJYXNxanV1ejZTeDc3UUVNeXd5VWlQalVhbTZRXzRBTTZFakZkZDdCUUVIYy1fOWNKVHdkdzYtZnlxUzFmcHVaLWdnT29nVExPMk5fQl9DMHZFaWtselZ4WDl4SDl2WkVNR3RiQTJJWUpKREs5TzlHSnk4OG9fdUQ3ZWU2aGdKVXRkN3JKMWM3RHB5TDhjU19seTUwODdTYUwxNXNrSHVh?oc=5)
 
 ---
 

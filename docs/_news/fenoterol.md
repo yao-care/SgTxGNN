@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenoterol. 8 predicted indications."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Fenoterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Fenoterol?">
-<strong>Fenoterol</strong> currently has <strong>38 news articles</strong>, with 8 predicted indications.
+<strong>Fenoterol</strong> currently has <strong>46 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,87 @@ This page combines the AI-predicted indications for Fenoterol with the latest he
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (46)
+
+### [Predators' Aiden Fink: Pots pair in AHL shootout loss - CBS Sports](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2ctVG5Xa2lXbjUwSkUzZDVGVUl2c29YaVFOZ2ZSUUxreVNiYktiN0xnQ3ZINUdDZjllblczZXc0YWhraTQwdjh2R2V2SUhWT1JOYW9oS05ObUxnMGZrQklVMEhfVVJOQ3VTRUZVUk9HWENzd2xKTkoydk13LXNQc0xDa0tFTHFaQ29XcnVCdE1oOVhxeWtiSl9nUU5UOTg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2ctVG5Xa2lXbjUwSkUzZDVGVUl2c29YaVFOZ2ZSUUxreVNiYktiN0xnQ3ZINUdDZjllblczZXc0YWhraTQwdjh2R2V2SUhWT1JOYW9oS05ObUxnMGZrQklVMEhfVVJOQ3VTRUZVUk9HWENzd2xKTkoydk13LXNQc0xDa0tFTHFaQ29XcnVCdE1oOVhxeWtiSl9nUU5UOTg?oc=5)
+
+---
+
+### [Petals and Pots: Plant Shop Simulator](https://news.google.com/rss/articles/CBMibkFVX3lxTE40X0FiajRWaWRNdW1pYWhTODBhcDczVFJBUHRPdHFYR2pva2FUZ2dYSnBBdm9SaV9qYkl1NG1ESnJGdUJjSk02VjFwQnZrejYwTTk4eV9wU2w1SmRaWkhFcGRUWDRoZjN3SFVZOXFn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Kotaku](https://news.google.com/rss/articles/CBMibkFVX3lxTE40X0FiajRWaWRNdW1pYWhTODBhcDczVFJBUHRPdHFYR2pva2FUZ2dYSnBBdm9SaV9qYkl1NG1ESnJGdUJjSk02VjFwQnZrejYwTTk4eV9wU2w1SmRaWkhFcGRUWDRoZjN3SFVZOXFn?oc=5)
+
+---
+
+### [What 2 Pots Of Collards Taught Me About Southern Cooking - Southern Living](https://news.google.com/rss/articles/CBMif0FVX3lxTE5tZ1dSRmJjZ1RqZGJ3UzhUODJXc21Db0YtaDB5Q19nUHRhaW1wSGh1U0ZKRE40WUpHTmc0SFNCU0tjOHVrZmFqcmgxYUFDWk9XWmp5MURkRklhS0dxRVdoMW9zYVhZeFcxYlU0U242YXp2YzBWb0xTdHlrRzc0ZWs?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Southern Living](https://news.google.com/rss/articles/CBMif0FVX3lxTE5tZ1dSRmJjZ1RqZGJ3UzhUODJXc21Db0YtaDB5Q19nUHRhaW1wSGh1U0ZKRE40WUpHTmc0SFNCU0tjOHVrZmFqcmgxYUFDWk9XWmp5MURkRklhS0dxRVdoMW9zYVhZeFcxYlU0U242YXp2YzBWb0xTdHlrRzc0ZWs?oc=5)
+
+---
+
+### [Bangladesh: Jamaat Supporters March In Dhaka With Pots And Pans Over Rising Prices #shorts #shorts #shortvideo](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aNkthM0NTVWJnTW41OXlLV2txV005SzU4X3NxYnJ1TFRvRXMyT3hiWEtDSVdQejl3Z1FTdEJBdGlJZDRhOXBXX1U4LWJOYU1HaFAzdFFubTA1S3FtYXhLUkZnWkU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Hindustan](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aNkthM0NTVWJnTW41OXlLV2txV005SzU4X3NxYnJ1TFRvRXMyT3hiWEtDSVdQejl3Z1FTdEJBdGlJZDRhOXBXX1U4LWJOYU1HaFAzdFFubTA1S3FtYXhLUkZnWkU?oc=5)
+
+---
+
+### [Coral branches glued into rock pots were set on the seafloor of Monterey Bay by a robot, with hundreds more planned for 2027](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYWRZbllZVktxTUo0QlF1UWQ0NV9ELUtweHZmdDNhdWV4NWxONTZIaUpzNVA4QWx3WGRVZGhEQWIwYTFBQzgwa19XNWpvLWhfczJYQTR2OVdZaGRyTVNjbjEwQ19Ua0RiSHdoZlAtTmt2SGh2ZzU5bHpwaG1QNklFS2hDME9kYzVTMkdzRm4ycXNGbGpHRWtBdnBJWWRSa09kTW5Rag?oc=5)
+
+2026-12-19 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [ECOticias.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYWRZbllZVktxTUo0QlF1UWQ0NV9ELUtweHZmdDNhdWV4NWxONTZIaUpzNVA4QWx3WGRVZGhEQWIwYTFBQzgwa19XNWpvLWhfczJYQTR2OVdZaGRyTVNjbjEwQ19Ua0RiSHdoZlAtTmt2SGh2ZzU5bHpwaG1QNklFS2hDME9kYzVTMkdzRm4ycXNGbGpHRWtBdnBJWWRSa09kTW5Rag?oc=5)
+
+---
+
+### [Flyers' Trevor Zegras: Pots goal in Friday's win - CBS Sports](https://news.google.com/rss/articles/CBMilwFBVV95cUxOMnpMV3FMdS1wdkdzbVk1cmpWNFRMRVZzYWNIcUNaa3hLQXgzLWZzdF9hQ3VwakhaQ3p5YU9YaUVyYkdqYlp1RHo2NFUyYTdkdXdpOXlBSXh2Q0ViSnpoTm5tSHluSkpibklHRk5IU2o5T3FmMlBLNTk1emNOZ0NSYmdaWVI0RnNUWG5VVkkwcHM1SWctRFA0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMilwFBVV95cUxOMnpMV3FMdS1wdkdzbVk1cmpWNFRMRVZzYWNIcUNaa3hLQXgzLWZzdF9hQ3VwakhaQ3p5YU9YaUVyYkdqYlp1RHo2NFUyYTdkdXdpOXlBSXh2Q0ViSnpoTm5tSHluSkpibklHRk5IU2o5T3FmMlBLNTk1emNOZ0NSYmdaWVI0RnNUWG5VVkkwcHM1SWctRFA0?oc=5)
+
+---
+
+### [Trevor Zegras News: Pots goal in Friday's win](https://news.google.com/rss/articles/CBMilwFBVV95cUxNei1kV3d0ZlRsRGR1bU1yZnlTaHNqQWw3cm11UXlVRkdvaUExOUQ4OWdJSkdFX1Q1eFZiRVUycVN4NWRBSFAtbkJaZnB5TU5JSmlGanpkT283V3RBbDZwTmlqd01PeU9zTmpmUnoyeGhhdGFhMXd3LW0zaUJhNHFfSmRsdTdjc1dTV2pMclVTZXlpV3owNURF?oc=5)
+
+2026-12-19 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [RotoWire](https://news.google.com/rss/articles/CBMilwFBVV95cUxNei1kV3d0ZlRsRGR1bU1yZnlTaHNqQWw3cm11UXlVRkdvaUExOUQ4OWdJSkdFX1Q1eFZiRVUycVN4NWRBSFAtbkJaZnB5TU5JSmlGanpkT283V3RBbDZwTmlqd01PeU9zTmpmUnoyeGhhdGFhMXd3LW0zaUJhNHFfSmRsdTdjc1dTV2pMclVTZXlpV3owNURF?oc=5)
+
+---
+
+### ["One game at a time, enjoying every bit of it": POTS Rohit after topping run charts in India-Sri Lanka ODI series - India's News.Net](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOemJham00OGJqam1zYTN2TGpHUkQ0OF85SkxZWVAycm43MGlrTnBQVmFNTWxzQm1RUnVBbHVIeGRzX1ZLMlVUSFRPOUZzRHFkY2lLejhtM3E3R3F5aFZlUzZPRDR3N0tLaHhOS1ZoLVJTU0hfcWV5TDNPaTBzRmR4bWhlOUdnOXJjVXYzckhURmRhTTRjZXg2dVJzY2xTMzRpWnhfX3hkd1ZqcTVhdldVcERNbDVVVHJVWmJFS0tfQ2F2TExHX0hKY3VoVkF0TktNdm5JUVhHaUx4d3lFdWI1RGcxX0s3Zw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [India's News.Net](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOemJham00OGJqam1zYTN2TGpHUkQ0OF85SkxZWVAycm43MGlrTnBQVmFNTWxzQm1RUnVBbHVIeGRzX1ZLMlVUSFRPOUZzRHFkY2lLejhtM3E3R3F5aFZlUzZPRDR3N0tLaHhOS1ZoLVJTU0hfcWV5TDNPaTBzRmR4bWhlOUdnOXJjVXYzckhURmRhTTRjZXg2dVJzY2xTMzRpWnhfX3hkd1ZqcTVhdldVcERNbDVVVHJVWmJFS0tfQ2F2TExHX0hKY3VoVkF0TktNdm5JUVhHaUx4d3lFdWI1RGcxX0s3Zw?oc=5) · [Dailyhunt](https://news.google.com/rss/articles/CBMingJBVV95cUxQOFBwcnB2c2NMUUpUTmdmZTBOenVpTGUyMGNmZ19IMkZKcGNYc0lFVjlPalBTU1RyUVctcVl1UHY2cU1kODJoeWZTQW9EYURZWF9NUVlfZ1NLeFJDM25XQW5aemxlODBFUVlEQmwwa2UtVzdBTlFHdzhQR1h2Z1B0eGdONlNfNFVoR2lMckFaaTl0R1ktcFZWbUlVQjBzMEdXQm93aS1lVHgxc3BzdEwtU18wM1pLcWdUVWR5aEVUM0cydDRQOW80ZnFWNTF4T0wzS3JJVnVfV092STJpQ2lBRzhfQU1HLWNhNlF0SHlRZl9xelVaT3RaN3YyMGdyVU9OdWNQUUVUSWlzaktEU3BXajg1a3lBWFJtUFJMTFJR?oc=5) · [The Tribune](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcGxLS2ZTeVFhUlFlMDdOOG1MWHNzeXJZTnNEajltVnQyZXpFRjR1bllvaFgyRjQyMm5QQzFlZ0xFOUxHaFFrUC1ud09EMTJxam0zSUkwWnVyNWFJYThaWUZTV0dYUXJiMUFEUkpoMEV6MkFDeHlueExGaThRcVp4RFBjb3NuQ0c0SG1uaUV1MjhxYUs1OF9ZM1pLWkNIdnl4Z0pkTzI5NmtCWS1wT0txUzA2UVZPTS1NSHg3b2NqY2VGd3k4aTdpOE9tV0dDUnBldGJSVE01V0xERlFxZnAyeFllcUpqNlpYSzdTUHRDQ25LRGpVcTFJVG04dXk2SmtrcThfeG130gGGAkFVX3lxTE1wbEtLZlN5UWFSUWUwN044bUxYc3N5cllOc0RqOW1WdDJlekVGNHVuWW9oWDJGNDIyblBDMWVnTEU5TEdoUWtQLW53T0QxMnFqbTNJSTBadXI1YUlhOFpZRlNXR1hRcmIxQURSSmgwRXoyQUN4eW54TEZpOFFxWnhEUGNvc25DRzRIbW5pRXUyOHFhSzU4X1kzWktaQ0h2eXhnSmRPMjk2a0JZLXBPS3FTMDZRVk9NLU1IeDdvY2pjZUZ3eThpN2k4T21XR0NScGV0YlJUTTVXTERGUXFmcDJ4WWVxSmo2WlhLN1NQdENDbktEalVxMUlUbTh1eTZKa2txOF94bXc?oc=5)
+
+---
 
 ### [HMRC clarifies more detail on IHT on pension pots - Business & Accountancy Daily](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDR2YzZJcWJHbVNiR1ZkTS1YRGdUUzg5ckx6OUxXLWR5RzBhbEdtakhHemt2MUFfcGxhU2IzM3dxNFQ5ZVhRQURvQXJkZDdpWWV6Ujd5eXJQNkhPTzVPcTh3b0l6VGtVeGxwVjd2NnptRDZkR1hjVDZsSVFhS2pyaw?oc=5)
 
