@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ebastine. 2 predicted indications."
 permalink: /news/ebastine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Ebastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Ebastine?">
-<strong>Ebastine</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Ebastine</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,14 +27,24 @@ This page combines the AI-predicted indications for Ebastine with the latest hea
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (2)</strong>:<ul>
-<li>coronary artery disease</li>
+<li class="indication-matched">coronary artery disease<span class="indication-tag">📰 coronary artery disease</span></li>
 <li>myocardial ischemia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+
+---
 
 ### [Vasomotor rhinitis](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ipratropium. 9 predicted indications."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Ipratropium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Ipratropium?">
-<strong>Ipratropium</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Ipratropium</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,35 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Joanne was banging on her bedroom floor because she could not breathe before doctors finally took her symptoms seriously. 💔😢
+
+The mum-of-four first went to the doctor over the summer with a scratchy, sore throat that made swallowing harder and harder.
+
+She was told it was just a combination of anxiety and stomach acid travelling up into her throat.
+
+Yet her symptoms kept getting worse until she began struggling to breathe.
+
+Her partner, Edwin, 51, said they went back and forth to hospital five times over a couple of weeks, only to be sent home each time after normal blood tests and blood pressure checks.
+
+Everything came to a head when Edwin heard a noise from upstairs.
+
+"I thought Joanne had fallen out of bed, so I rushed upstairs and she was banging on the floor because she couldn't breathe."
+
+They returned to hospital, and when a doctor told Edwin to calm down, he refused to leave without tests.
+
+An ear, throat and neck specialist put a camera down her throat and found no acid.
+
+But](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXVBNHdFc3pscHBBNmNueEFlT0pZZW9oTXpGZnBkTzZMa0IwM0kwT1NRTS1VLWJIdF9FeHlURDc3UWkxVjVXLWJqNm8wb3pDYks4YkVQVmpuRlJKcXZDRURBcFhtNDdtR2QtVzdENUNSNkM1SllDbzFTWWdabENGUUhsZ2s5UC1Vck8ydXpRaHowWG1rNXpVbExRUDA0MXdnNVE3N0RIQkxTUU40LW1GNUE5ZjRCNHNaNGZPR042UU1IU3htVm5mUDF1dGJsMUdEVzJCVWF0TkI5WWlVQ0FPXw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXVBNHdFc3pscHBBNmNueEFlT0pZZW9oTXpGZnBkTzZMa0IwM0kwT1NRTS1VLWJIdF9FeHlURDc3UWkxVjVXLWJqNm8wb3pDYks4YkVQVmpuRlJKcXZDRURBcFhtNDdtR2QtVzdENUNSNkM1SllDbzFTWWdabENGUUhsZ2s5UC1Vck8ydXpRaHowWG1rNXpVbExRUDA0MXdnNVE3N0RIQkxTUU40LW1GNUE5ZjRCNHNaNGZPR042UU1IU3htVm5mUDF1dGJsMUdEVzJCVWF0TkI5WWlVQ0FPXw?oc=5)
+
+---
 
 ### [Elderly man suffers severe anaphylactic shock after being stung by a bee.](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ifosfamide. 10 predicted indications."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ifosfamide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 </div>
 
 ## Related News (50)
+
+### [SABRINA Meta-Analysis Evaluates Stereotactic Ablative Radiotherapy in Oligometastatic Breast Cancer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
+
+---
 
 ### [Early-Stage, Triple-Negative Breast Cancer Patients May Benefit From Personalized Therapy Based on Their Tumor’s Immune Activity | Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3B0aUV
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbktXY3VDcmNhSUQ1aDhfWVpjdVdrdmpZMlBwSFVSUVFGMWNwSzRJVEFaQTlRUUxBS0VpOW5UbVc0RHhMeDVYYWhPelFmdHlQcnNuSllOQW1pTHQzQ3dZTkt5US1GUEVsVUE5Q182VW1DMGd5RHFSbFhnWURkR3pwYlY3NXFYU3FmRzJTY1VFTGs5RDNTX2xkVkd4blh3MHI5bXlRV3pydU00N0JGMllxSHhLc0U2N3N2X2F6MVdoTU5nRFp0TEJaamZRM3VqbDROZFJtLUtIOXppZVdybXZEZVcyQ1NWN04zM0xqc0hmbHlsR2x3U2c?oc=5)
-
----
-
-### [Fine-tuning HER2 Treatment for Breast Cancer - American Association for Cancer Research (AACR)](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ0czUVhrSENSZE1WMzVZWlFVajhUeUlSa01oNGlJX0x5SUQyWjNPUzBSVjJxRXd3MGpDZG9JS0Z4MG40X1pWaFhzWFo2Yy0zNlRyTkxQSW1vSDJHXzN1R1N5eUxuMnVmelZvYnhDZlYwcEw3TTdNQTVYVjF6anNiNVZfemRrekYwUkE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [American Association for Cancer Research (AACR)](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ0czUVhrSENSZE1WMzVZWlFVajhUeUlSa01oNGlJX0x5SUQyWjNPUzBSVjJxRXd3MGpDZG9JS0Z4MG40X1pWaFhzWFo2Yy0zNlRyTkxQSW1vSDJHXzN1R1N5eUxuMnVmelZvYnhDZlYwcEw3TTdNQTVYVjF6anNiNVZfemRrekYwUkE?oc=5)
 
 ---
 

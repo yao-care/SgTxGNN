@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Melphalan. 6 predicted indications."
 permalink: /news/melphalan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Melphalan News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Melphalan with the latest he
 </div>
 
 ## Related News (50)
+
+### [SABRINA Meta-Analysis Evaluates Stereotactic Ablative Radiotherapy in Oligometastatic Breast Cancer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
+
+---
 
 ### [Early-Stage, Triple-Negative Breast Cancer Patients May Benefit From Personalized Therapy Based on Their Tumor’s Immune Activity | Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZy1
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMimwJBVV95cUxQUG5wUlZLUlhvcEhKWGhkbVVwR09NOFRKU25lcU5wQm04dThGYnhqejFVYTlkaDNlT3lwSDhHMl9FWnJ4N3hkRFpJVzY5Ym5GeVQzYWh0YU1jN1VfYnZKWnNNb1NzRmxlVjQ3OGpWZXhUcUdDaDduU3NUZGlVQWxQR0ZTb093MlY1eXlUMkhHNjNGYWlMN3RoQm5XQVFLNTZGTGx1NEhpa05XYzdfbnM4Rk1oTXE0ck8xMlhsNkJYYW5WVUtGZ3pHUzJ0dFJQaFI0MzVjZGJoNm9KNl8wemtwVzZ1TG45Y3gtTVJNNElkeXc3c2p5UC1UNlZjaHViMlBXV09jWW1Sb3VtNmVQQ1BZblRtNGh4NGhLaURZ?oc=5)
-
----
-
-### [Does ethnicity affect the type of breast cancer you develop and how easily it's detected?](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/breast-cancer-ethnicity-singapore-6474356)
 
 ---
 

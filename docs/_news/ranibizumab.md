@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ranibizumab with the latest 
 
 ## Related News (50)
 
+### [How higher blood sugar and placental growth could increase the risk of preeclampsia - Daily Nation](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaXl4MFlhWnRRdHBzY0VEcHdSSm5mSXZPNU5rSHhmeXJ0WklLcTUzUENfYjlzXzZuV0l3ZFc1TUpPbmxXVUdlR0ZKLUptcFhTaUV4NDljTUx6cGJzSHpYX3FXWjNDY1hURkdGRDBzOHAwQnA3d3lkbEh4a2FjSk5Wc0JVSVRGSTJjNnpsajJkTy1SZmVmYzhCRTY4X19RSUN5bGloalQ1QzkxeDNiZVdJREsxMUNHeUpyYXB3UUdUSUl5TjQ5Z1E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood sugar</span> <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
+
+Source: [Daily Nation](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaXl4MFlhWnRRdHBzY0VEcHdSSm5mSXZPNU5rSHhmeXJ0WklLcTUzUENfYjlzXzZuV0l3ZFc1TUpPbmxXVUdlR0ZKLUptcFhTaUV4NDljTUx6cGJzSHpYX3FXWjNDY1hURkdGRDBzOHAwQnA3d3lkbEh4a2FjSk5Wc0JVSVRGSTJjNnpsajJkTy1SZmVmYzhCRTY4X19RSUN5bGloalQ1QzkxeDNiZVdJREsxMUNHeUpyYXB3UUdUSUl5TjQ5Z1E?oc=5)
+
+---
+
 ### [First participant dosed in phase 3 trial of OPGx-LCA5 gene therapy for LCA5-associated inherited retinal disease - Ophthalmology Times](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbkZlU1R0WUV3NjRDbFdZcEFvRUtWODVhVTRNMUxUcnNwTjdWazdqazBmZnIyUTlCVHBxWjBVZFZwRy1kUnFyaFJVdHF6Qk9fOVd4N2FWdndVUTZLd0ZodFEtRUgyRkJrdGNUdU9CZ19qZ0RpOENlSE9mNzJnNEl4S1l6TUQ0bEp6NF9JNUxoVmhsR2VvSjVxVGRVYW84cDVwWm83Q0lNSVp4S2ZJRk5sNjlaVXctekJ6TVozakRtNTFLSzVaenB3T0I5b3lJdkpPWVQyNDVNNmpxYkFxUVlLVDdKMTdiUFU?oc=5)
 
 2026-12-18 <span class="news-indication-tag">retinal disease</span>
@@ -530,16 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
-
----
-
-### [How Diabetes and Blood Lipids Influence the Alzheimer's Marker p-tau217 in Native American Populations](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2hUdk80ZnNhSG9rWHM5T3F0T3Qxb1dOZnkyRGQxeUFGZ3NCNXZFVFFyZWQzbUE1d0Z2b1VIYkloLWlleGhXVVphajRjWnhLQVFRYWJQbEt0cTdNN2o4OUtBRmx1SDNTcUYtWlFWQk5MV2QxeEpfemRHY2o3YXduRU52X3luanRQOElxdmE4V2NWZlBTVmlleW1CbU1jd1poVE1iV1JmeDlWLW9MZmEwOE9keklwN0JkNmt1aWNYZU9ER25tc2HSAcwBQVVfeXFMTmFDRG1tOWNoVHZPNGZzYUhva1hzOU9xdE90MW9XTmZ5MkRkMXlBRmdzQjV2RVRRcmVkM21BNXdGdm9VSGJJaC1pZXhoV1VaYWo0Y1p4S0FRUWFiUGxLdHE3TTdqODlLQUZsdUgzU3FGLVpRVkJOTFdkMXhKX3pkR2NqN2F3bkVOdl95bmp0UDhJcXZhOFdjVmZQU1ZpZXltQm1NY3daaFRNYldSZng5Vi1vTGZhMDhPZHpJcDdCZDZrdWljWGVPREdubXNh?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Inkorr](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2hUdk80ZnNhSG9rWHM5T3F0T3Qxb1dOZnkyRGQxeUFGZ3NCNXZFVFFyZWQzbUE1d0Z2b1VIYkloLWlleGhXVVphajRjWnhLQVFRYWJQbEt0cTdNN2o4OUtBRmx1SDNTcUYtWlFWQk5MV2QxeEpfemRHY2o3YXduRU52X3luanRQOElxdmE4V2NWZlBTVmlleW1CbU1jd1poVE1iV1JmeDlWLW9MZmEwOE9keklwN0JkNmt1aWNYZU9ER25tc2HSAcwBQVVfeXFMTmFDRG1tOWNoVHZPNGZzYUhva1hzOU9xdE90MW9XTmZ5MkRkMXlBRmdzQjV2RVRRcmVkM21BNXdGdm9VSGJJaC1pZXhoV1VaYWo0Y1p4S0FRUWFiUGxLdHE3TTdqODlLQUZsdUgzU3FGLVpRVkJOTFdkMXhKX3pkR2NqN2F3bkVOdl95bmp0UDhJcXZhOFdjVmZQU1ZpZXltQm1NY3daaFRNYldSZng5Vi1vTGZhMDhPZHpJcDdCZDZrdWljWGVPREdubXNh?oc=5)
 
 ---
 

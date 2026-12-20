@@ -40,6 +40,34 @@ This page combines the AI-predicted indications for Theophylline with the latest
 
 ## Related News (50)
 
+### [Joanne was banging on her bedroom floor because she could not breathe before doctors finally took her symptoms seriously. 💔😢
+
+The mum-of-four first went to the doctor over the summer with a scratchy, sore throat that made swallowing harder and harder.
+
+She was told it was just a combination of anxiety and stomach acid travelling up into her throat.
+
+Yet her symptoms kept getting worse until she began struggling to breathe.
+
+Her partner, Edwin, 51, said they went back and forth to hospital five times over a couple of weeks, only to be sent home each time after normal blood tests and blood pressure checks.
+
+Everything came to a head when Edwin heard a noise from upstairs.
+
+"I thought Joanne had fallen out of bed, so I rushed upstairs and she was banging on the floor because she couldn't breathe."
+
+They returned to hospital, and when a doctor told Edwin to calm down, he refused to leave without tests.
+
+An ear, throat and neck specialist put a camera down her throat and found no acid.
+
+But](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXVBNHdFc3pscHBBNmNueEFlT0pZZW9oTXpGZnBkTzZMa0IwM0kwT1NRTS1VLWJIdF9FeHlURDc3UWkxVjVXLWJqNm8wb3pDYks4YkVQVmpuRlJKcXZDRURBcFhtNDdtR2QtVzdENUNSNkM1SllDbzFTWWdabENGUUhsZ2s5UC1Vck8ydXpRaHowWG1rNXpVbExRUDA0MXdnNVE3N0RIQkxTUU40LW1GNUE5ZjRCNHNaNGZPR042UU1IU3htVm5mUDF1dGJsMUdEVzJCVWF0TkI5WWlVQ0FPXw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXVBNHdFc3pscHBBNmNueEFlT0pZZW9oTXpGZnBkTzZMa0IwM0kwT1NRTS1VLWJIdF9FeHlURDc3UWkxVjVXLWJqNm8wb3pDYks4YkVQVmpuRlJKcXZDRURBcFhtNDdtR2QtVzdENUNSNkM1SllDbzFTWWdabENGUUhsZ2s5UC1Vck8ydXpRaHowWG1rNXpVbExRUDA0MXdnNVE3N0RIQkxTUU40LW1GNUE5ZjRCNHNaNGZPR042UU1IU3htVm5mUDF1dGJsMUdEVzJCVWF0TkI5WWlVQ0FPXw?oc=5)
+
+---
+
 ### [Why skipping this simple step after using a steroid inhaler can increase your risk of oral thrush - The Indian Express](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRG11bUlQQ2JFUzJtaW1TRlRsaDFDTGRRUmJ5eEZlTVJ0ZXJ4UUFqSGpFbkExeFFJWFR6RGdzdHpyNmdUQXY0QUlTS0lBenVCLU5jQjFPUHBrUERETzhGNVBDQXAwVlFIclBpcVVCSEdQYllPclFQWk94V1FiVTNOMkE1VWNuVkFNRFBMTVlJYUkyRU9BdldUaUZiU3ZCcHBfX3VMMUFGaXp3d2xaOW15dkZtbjhPNkN3ZTFVS0paQTFhMHJEcmk1Q1Z6dXFFWnZZakQ1YTBqT3BQTE81dzc0Ty03ZzNQSWQ4U2FzTFZkTdIB9gFBVV95cUxNTkphWW1NdWNUNGFsY2x6T05ZQjU0d21uclpDTjVwSkN4ZHZVRFlSM25ib0dDS01KN0lyakxfUlNmSEVCaTFNdjIzVlVvcTZrVG9ZSTdZa25fYl91NUdsWGh0MHg2S2ZiWV8wZFVPUlIwWGlsajZZR3FRcEVDUEF5cWkyRHpwMkRwbkFVYUw2dHhLcjdaTlhDcVA3azVwSVFHV3RFY01paXZKYzh6dmdJX0w0UUNZcy1hVjU2MDBpSmF2Y3BQWVdWR0toTW9QTmFlMHlkZzFoZ0JZbVRyaFVTQ3UtTFdfOXNvOFFJN0t2cWpaNWNPT1E?oc=5)
 
 2026-12-19 <span class="news-indication-tag">inhaler</span> <span class="news-indication-tag">thrush</span> <span class="news-indication-tag">oral thrush</span>
@@ -527,16 +555,6 @@ Source: [American College of Allergy Asthma and Immunology](https://news.google.
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Cville Right Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWRFYjdpM0FCRUVlUUlWNmNzLWlmRG1yanZVSURKRERDUDhTY3YwT1phUkFxc1JaemEzU1lOUTBkeER5SGFJZ3RJNmxPN2oyWUhnUlFRRnlyQXhjTlBuSmJUY21LQzlFNlppcERzX2VVLXpjczRvR2RXOEZKQzNmWUV4aXd4cVVhcXNGbVVfbVRIOGphWXNqam5VWHVxRTBqaVZwUg?oc=5)
-
----
-
-### [Flu: Respiratory Infections on the Rise. Perijove, the New COVID Variant, Is Spreading in Italy - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUF9CQUJNcm9NS25Pc0NNMlNNNi1tVy14d25ZMDJXTENOMmpNcFBZTnBjSFduZzQycjh2aXZSSFo5ZjJ3cDZVSlAzVTF5cDhsbURuY3FURnQxTUNOeGFHbFE5T0hWVzhXOXQ4XzdLRTdsR0hRN05JVFdaY1pyTDB6WEd0NmQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUF9CQUJNcm9NS25Pc0NNMlNNNi1tVy14d25ZMDJXTENOMmpNcFBZTnBjSFduZzQycjh2aXZSSFo5ZjJ3cDZVSlAzVTF5cDhsbURuY3FURnQxTUNOeGFHbFE5T0hWVzhXOXQ4XzdLRTdsR0hRN05JVFdaY1pyTDB6WEd0NmQ?oc=5)
 
 ---
 

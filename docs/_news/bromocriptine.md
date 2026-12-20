@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromocriptine. 10 predicted indications."
 permalink: /news/bromocriptine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Bromocriptine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Bromocriptine?">
-<strong>Bromocriptine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Bromocriptine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bromocriptine with the lates
 <p><a href="{{ '/drugs/bromocriptine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+---
 
 ### [Data Trends: Schizophrenia Trends in the US: Burden, Care Gaps, and Treatment Advances](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGZMT0xHM3k2bzFZay11T0ljM2Z0SjBMWl9NTVowY1JSYjlyLUkybDdqWmp5cjdjMjVKcE1WT2w1SGRGbVFxWGlhN3pIaUJDVl9UWjRVZnVBZm5IU0lueUJ4SmZ0WXBLcHVkd2pIOVA0aTl0c29nVlVLRGRETWRrTXh0cGRwQXFtXzZ3WGZQaHpnT19DN1hGdnJmQ1pxZTdLLUd0S0NQaEI?oc=5)
 

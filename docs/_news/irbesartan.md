@@ -47,6 +47,66 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMinAJBVV95cUxNNlFUbzk1Ym
 
 ---
 
+### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
+
+---
+
+### [Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Riociguat</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
+
+---
+
+### [How higher blood sugar and placental growth could increase the risk of preeclampsia - Daily Nation](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaXl4MFlhWnRRdHBzY0VEcHdSSm5mSXZPNU5rSHhmeXJ0WklLcTUzUENfYjlzXzZuV0l3ZFc1TUpPbmxXVUdlR0ZKLUptcFhTaUV4NDljTUx6cGJzSHpYX3FXWjNDY1hURkdGRDBzOHAwQnA3d3lkbEh4a2FjSk5Wc0JVSVRGSTJjNnpsajJkTy1SZmVmYzhCRTY4X19RSUN5bGloalQ1QzkxeDNiZVdJREsxMUNHeUpyYXB3UUdUSUl5TjQ5Z1E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood sugar</span> <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
+
+Source: [Daily Nation](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaXl4MFlhWnRRdHBzY0VEcHdSSm5mSXZPNU5rSHhmeXJ0WklLcTUzUENfYjlzXzZuV0l3ZFc1TUpPbmxXVUdlR0ZKLUptcFhTaUV4NDljTUx6cGJzSHpYX3FXWjNDY1hURkdGRDBzOHAwQnA3d3lkbEh4a2FjSk5Wc0JVSVRGSTJjNnpsajJkTy1SZmVmYzhCRTY4X19RSUN5bGloalQ1QzkxeDNiZVdJREsxMUNHeUpyYXB3UUdUSUl5TjQ5Z1E?oc=5)
+
+---
+
+### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+---
+
+### [Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+---
+
+### [Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
+
+---
+
 ### [Woman with hypertension and eye pressure near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
 
 2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">eye pressure</span>
@@ -64,6 +124,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [AstraZeneca US](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQ1ViZEZGR2Y1M3BhZC1IWmFxakhfcUs3Z0FWcEhhRHVUQ1ppcmFwRGljc2FQTkNmcG5RWlVFS0s3RmZNSHl5OXhTRE82NVZQSlJ3Z3J0U05sdDcwb3k4cVY2cXBZTUxvVUEwU3JEdW5ROUFkQlVJQ19WX000Qm9ZbHowUTBwZ2FneFdGQzJYWGZISzBTOHpoUElzRmh3YjgtTzlfdG1LamhVWDFwZF82SVRzQzd5VE1GWlUyLTJKNDhSUC1EX2RPYXZVenNrZTdZWnQ2WHVwZEVTWDEzS1JOSEYwVEg2c3VuSlUyeHJyY3JuUmZvOHZmZmxFR05TbEJGVU0xNmJyZ25UbV9NSm80NQ?oc=5)
+
+---
+
+### [Link Between Hypertensive Disorders of Pregnancy, Long-Term CV Risk Varies by Ethnicity](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQlZiaEs3LUZUY0g2bTF5NHZiVkItTGNYbmRTek5MU3FQWXo5U2lQNnBUWVJBaGQzOUJmU2RBbUk3a3ZTeDU3V2JhVTBhdnVHTHEwd1NESHZNSlJ6MVlybXR1Vi1jX2NjNHkxclJPOE93VklYTzFtX19sQkx6d2VwWS14bzI1V21iYVdlcmRxMnlxY0wzdk0wZzNqRFlnYkVVSkJNenZvQmRMbllveTQzWTdXVW8yX25xbFI5eDM4QUpQLW9Za1V2Y2M3RmZRRDhnbUV1VDFhUHJDZFIxSGlBbmZMYWNHQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertensive</span>
+
+<span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQlZiaEs3LUZUY0g2bTF5NHZiVkItTGNYbmRTek5MU3FQWXo5U2lQNnBUWVJBaGQzOUJmU2RBbUk3a3ZTeDU3V2JhVTBhdnVHTHEwd1NESHZNSlJ6MVlybXR1Vi1jX2NjNHkxclJPOE93VklYTzFtX19sQkx6d2VwWS14bzI1V21iYVdlcmRxMnlxY0wzdk0wZzNqRFlnYkVVSkJNenZvQmRMbllveTQzWTdXVW8yX25xbFI5eDM4QUpQLW9Za1V2Y2M3RmZRRDhnbUV1VDFhUHJDZFIxSGlBbmZMYWNHQQ?oc=5)
 
 ---
 
@@ -464,76 +534,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPR
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkJRNVBiU0IxRXNxYWswU01XME9VWmxmbXNYZVI0SE53aHU4bnpDcWl5WDhYalE4dG40THVsX3Z4ZlFrcGFiaXo0Wi1Nd2dQbldERTlNVm5HeDZ2Mm51TTBFZGNOOHpCc3V3UHN5UkVDSXlGRTUxVmdJYVg4NkdJaHc4RXdRc1E1eG5WRkY2WnNMdXdjLXRRODd3?oc=5)
-
----
-
-### [Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug - Endpoints News](https://news.google.com/rss/articles/CBMingFBVV95cUxPbF8yUkhJZC1GOTM0UlFkZndZanlET0pHRHRkRk8wUFREbmNWMGcyeF9nMkNaMktFZVlHSG5kOFNhUEM4RG9zcjYyOGN6REVISmJIZ3p5aTNmQzQ4WUlIQ2dFZjA5R0thU0VEaDRQXy1RZWZqRXJ4aWFSNmhtM2twVTg5Ml9vQlBVY3BLM1pjMEJlWnhNV1NLSVFzS3Rkdw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Endpoints News](https://news.google.com/rss/articles/CBMingFBVV95cUxPbF8yUkhJZC1GOTM0UlFkZndZanlET0pHRHRkRk8wUFREbmNWMGcyeF9nMkNaMktFZVlHSG5kOFNhUEM4RG9zcjYyOGN6REVISmJIZ3p5aTNmQzQ4WUlIQ2dFZjA5R0thU0VEaDRQXy1RZWZqRXJ4aWFSNmhtM2twVTg5Ml9vQlBVY3BLM1pjMEJlWnhNV1NLSVFzS3Rkdw?oc=5)
-
----
-
-### [In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yd2xoS2d4aGxXeUZXV0swQWxaWi0yYThpUDUwaFVLMHFVcW0zaDJvdFd1eEgxRjdfUWwwVVNocHRoTW9WZ3RLYWROZWNTRDZMVWZ5Y0ZvV0F5Q3psUnJF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">autoimmune</span> <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yd2xoS2d4aGxXeUZXV0swQWxaWi0yYThpUDUwaFVLMHFVcW0zaDJvdFd1eEgxRjdfUWwwVVNocHRoTW9WZ3RLYWROZWNTRDZMVWZ5Y0ZvV0F5Q3psUnJF?oc=5)
-
----
-
-### [Going keto works well in diabetic mice—with a risk of kidney stones, however - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDZrNVpFRW5LR1NzOXhtTy13OWFMak5jVlM3ZEQ3WHZWN1hxczFZTUVLUFVhUnQtUkROcENZRmk5U2I2X1l6c1ktZXBWaWJGQ0p0QjVjal9QVGxwdUhudkNWSXpBMEZ5ZkZTdmZjT3JNdHhMNVFWNFJTMHZXYWI1R0h3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">kidney stones</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDZrNVpFRW5LR1NzOXhtTy13OWFMak5jVlM3ZEQ3WHZWN1hxczFZTUVLUFVhUnQtUkROcENZRmk5U2I2X1l6c1ktZXBWaWJGQ0p0QjVjal9QVGxwdUhudkNWSXpBMEZ5ZkZTdmZjT3JNdHhMNVFWNFJTMHZXYWI1R0h3?oc=5)
-
----
-
-### [Study: Food colouring linked to high blood pressure, heart disease - TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
-
----
-
-### [Stroke awareness and prevention - Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
----
-
-### [Know about nonviral human hepatocyte growth factor gene therapy injections to treat diabetic neuropathy](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3Jud01RbnFkSGpvaFBpTEJ2dkgteTVmejBJLUFUbFRpZGVKbkRjRzBSNjlSRHhRZE1iRk03N1lwVUdCZlllYUNyNHNtNU5MWVNSMUVPMERKRXlZSkl4YUk5RDFvXzM3VFVYVHhGTGhRSlBuU29Vd3lueDJuZGtjelhjbUtndXp2Q1JzMFpoT01kWm1sSlQ0aUFjY0Y?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3Jud01RbnFkSGpvaFBpTEJ2dkgteTVmejBJLUFUbFRpZGVKbkRjRzBSNjlSRHhRZE1iRk03N1lwVUdCZlllYUNyNHNtNU5MWVNSMUVPMERKRXlZSkl4YUk5RDFvXzM3VFVYVHhGTGhRSlBuU29Vd3lueDJuZGtjelhjbUtndXp2Q1JzMFpoT01kWm1sSlQ0aUFjY0Y?oc=5)
-
----
-
-### [Half of pregnant women at one Abuja hospital accepted universal gestational diabetes screening](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPblNMSzFhWDZweTlwQk5xYlgtX3dDOTRYZEp6a0NHdHFSZldDMDhfOU9Ic3NQMU9XTkJfMm1JVm5XZFpHaC00VFR1YWRPVVZWNl8tUEJwbXpPYkVQM2ktSmpVZTdnUnU1SXV1b1FjV01ORW11OTlSV09FMTVqRUFDUHA4NU9nSWZySjU2SmJuaUdpeTh0UEFMT1NWd0tSMDRLVjVaazkzOHZBdTBYVG5DZkVZZjBFQUpCeGdj?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPblNMSzFhWDZweTlwQk5xYlgtX3dDOTRYZEp6a0NHdHFSZldDMDhfOU9Ic3NQMU9XTkJfMm1JVm5XZFpHaC00VFR1YWRPVVZWNl8tUEJwbXpPYkVQM2ktSmpVZTdnUnU1SXV1b1FjV01ORW11OTlSV09FMTVqRUFDUHA4NU9nSWZySjU2SmJuaUdpeTh0UEFMT1NWd0tSMDRLVjVaazkzOHZBdTBYVG5DZkVZZjBFQUpCeGdj?oc=5)
 
 ---
 

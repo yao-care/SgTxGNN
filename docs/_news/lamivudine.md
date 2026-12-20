@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamivudine. 5 predicted indications."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Lamivudine News
@@ -149,6 +149,16 @@ Source: [U.S. Government Accountability Office (.gov)](https://news.google.com/r
 
 ---
 
+### [Liver Disease Often Diagnosed At Advanced Stage - The National Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [The National Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5)
+
+---
+
 ### [Cirrhosis Complications Track Higher Odds of Same-Hospital Readmission](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjRGSldscjJobGlvRFZwM3M3Y2puR2NrMEFublpWYUtGTUpBWmZURnpUUlhqZW41YmU4dlJRa0NPUGZwNmtjTmctdTBtcjdLeHJiSHVkNDBYRVZnTmFtLTYwSm51SzhxQjVhX3ZCcXNuZm9XR3AyWVA5dkVjalg0Q0xnTDNJZU44SzhYWTNjYkJlNElybVZEcWdyNA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cirrhosis</span>
@@ -186,6 +196,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bj
 <span class="news-basis">Link: “hepatitis” → original (approved) indication; “chronic hepatitis B” → original (approved) indication</span>
 
 Source: [De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
+
+---
+
+### [IBAT Inhibitor Market Set to Expand as Cholestatic Liver Disease Pipeline Matures - DelveInsight](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdURpa0RoWDFpWlV5SmZhTC1Va1p1c2t6NDQ5bndlZWVIYTczVXN3V0ZwdnhSdTB4OWZmN1E3dnFuWVB1RDdVSDMtUU1kamJsaU1HUVlkYlZQVjVTd0VHek52UzFxYldGZzBGZTBmdkZkTU9jLXFIWnVKa2hJLW1uYXE1Q2s3VDlKQThIMnVkb1JmMlNwbUhmcndqX2J0SzJBRHc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdURpa0RoWDFpWlV5SmZhTC1Va1p1c2t6NDQ5bndlZWVIYTczVXN3V0ZwdnhSdTB4OWZmN1E3dnFuWVB1RDdVSDMtUU1kamJsaU1HUVlkYlZQVjVTd0VHek52UzFxYldGZzBGZTBmdkZkTU9jLXFIWnVKa2hJLW1uYXE1Q2s3VDlKQThIMnVkb1JmMlNwbUhmcndqX2J0SzJBRHc?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSE1TX2E4
 <span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUxuWFBrandxSjJnelZxZFJRSnY1T2YzLUdEMXZqc2VUZmtfOEd2Z1ZyNHUzWVBsS1Q2NXpUNnNPVVNYNnh3STZCR2Q4VXdGbGNVNEtIeFBxODBpUUZ2alhqYTdmbE1BdjEzZEZYZjZHLU5Bd0xVNEpIVmdJdUROeVpjM0d3bGZMdlZ1S1JKY2k3aC16WE4tZHNPU0QwaFg1eTJmclg4Q2t1TDdxTmlmdk9iY3pLbExFakhsMEJFcjhGQmNvek1NVXV3ZHY1WkZ0UXVXVnpaRlJwNkNFY3ZpcUFtVFhWQQ?oc=5)
-
----
-
-### [Elixir Trust Foundation leads Integrated Medical Outreach on hepatitis, HIV, others](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE5xVEc5TGxjTzlOUURMUWFQMlY1dHFYLUIxeVRzRlFodWwtY3Z1YTJ0cVZfazdqU0FXdml6VHh5V1RCN3VLVU5mUkhIUG43Tk9PSlBkQ1B5T0N5OWFDZGtTMHBZSWQtYUZBRW9SLWxZeEstMUxVWmlqSDhNaFQwMXpyejlnRTJneDB1OXZvTlpLYVFBemhSN0wwZWFYaFBQM2w2QkdhbEFZWXNDUXZkd3NTS3hCYnEtb2xqcg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">hiv</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [https://www.thevoicenewspapers.com.ng/](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE5xVEc5TGxjTzlOUURMUWFQMlY1dHFYLUIxeVRzRlFodWwtY3Z1YTJ0cVZfazdqU0FXdml6VHh5V1RCN3VLVU5mUkhIUG43Tk9PSlBkQ1B5T0N5OWFDZGtTMHBZSWQtYUZBRW9SLWxZeEstMUxVWmlqSDhNaFQwMXpyejlnRTJneDB1OXZvTlpLYVFBemhSN0wwZWFYaFBQM2w2QkdhbEFZWXNDUXZkd3NTS3hCYnEtb2xqcg?oc=5)
-
----
-
-### [Record number of people diagnosed with hepatitis B last year - The Pharmacist](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3lsTUhJeG5sZ3RzLWczYnFrR0I1c1BwZ1F5ekZndVlSWUdfTXJLcGhoSWJsSlE4QW93VHhHdEtFWndiejh4UFRCeU5aS1ZYRlFuNGktR1Bjb0tLdnVjZkJTWVVUZlpMaUhtVVN3OWdiTi1pUk9xNXZCYzVFUWZqN2dPQmpKQkc3Ti0wV2lXbzdaQkJRcnY4SGJvbzZjMVI2TWMySWg0enlWMlY0TDRnekFSaDBfclE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [The Pharmacist](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3lsTUhJeG5sZ3RzLWczYnFrR0I1c1BwZ1F5ekZndVlSWUdfTXJLcGhoSWJsSlE4QW93VHhHdEtFWndiejh4UFRCeU5aS1ZYRlFuNGktR1Bjb0tLdnVjZkJTWVVUZlpMaUhtVVN3OWdiTi1pUk9xNXZCYzVFUWZqN2dPQmpKQkc3Ti0wV2lXbzdaQkJRcnY4SGJvbzZjMVI2TWMySWg0enlWMlY0TDRnekFSaDBfclE?oc=5)
 
 ---
 

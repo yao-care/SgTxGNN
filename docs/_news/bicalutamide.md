@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bicalutamide. 10 predicted indications."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Bicalutamide News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 
 ## Related News (50)
 
+### [SABRINA Meta-Analysis Evaluates Stereotactic Ablative Radiotherapy in Oligometastatic Breast Cancer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
+
+---
+
 ### [Early-Stage, Triple-Negative Breast Cancer Patients May Benefit From Personalized Therapy Based on Their Tumor’s Immune Activity | Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -64,6 +74,16 @@ Source: [www.standardmedia.co.ke](https://news.google.com/rss/articles/CBMiwwJBV
 
 ---
 
+### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+---
+
 ### [AI-Grade Refines Distant Recurrence Risk in Node-Negative, ER-Positive Breast Cancer](https://news.google.com/rss/articles/CBMisgFBVV95cUxNc3FIZlBPSWtYcHNFcC1leXAzbE9LVlN4ZHZVTDRDLW9CTXIwNjdMSkdETFVGY3FPazZGNTFhRU05QmViTlpBZjdGY2Z2ODJyVVUwa0VoRl9Tdm12REJYUmNQRkd0Uk9CQTk3dGE4aFpBQkJUZkJjZFZneXdwZ09pcG5wNC03N1J6bmhIalp0NkJ6cGpvSWN1elpVSko2ZjhTQno3b1czdEMtMTNpemd4cVpB?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -71,6 +91,16 @@ Source: [www.standardmedia.co.ke](https://news.google.com/rss/articles/CBMiwwJBV
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNc3FIZlBPSWtYcHNFcC1leXAzbE9LVlN4ZHZVTDRDLW9CTXIwNjdMSkdETFVGY3FPazZGNTFhRU05QmViTlpBZjdGY2Z2ODJyVVUwa0VoRl9Tdm12REJYUmNQRkd0Uk9CQTk3dGE4aFpBQkJUZkJjZFZneXdwZ09pcG5wNC03N1J6bmhIalp0NkJ6cGpvSWN1elpVSko2ZjhTQno3b1czdEMtMTNpemd4cVpB?oc=5)
+
+---
+
+### [Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
 
 ---
 
@@ -141,6 +171,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bloomberg](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmZHdlpqSm1SVUNvNTFWbXF4a2s5WVJGTzU4c3E3SlJTNkNEbXlpOTM0aTRlTnNNazBGZkN3Mjl4Zm1EVlVrTXhfUGUzeW5MdEtEa2NSVFFBY2htZlllQzlrblV2M1p6UTFwaFFtbEUzcWlhNW9Ra2JQSlJSd1Y2cWItZG1odTkwRTg5T0VlZWJBUFFyM3BVNlhkQ3VHbDFpODZhZ0RSMUlJRlJJQUc3YnA3X2FxMFpLejhUdU9GbThOdDYxWGhCLV9B?oc=5)
+
+---
+
+### [Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXB
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWR4ZktJamlxWjZSMnAwWDAtRGhiNUFCVTdoRGN2UnJwOUpNUXJuMUJMVkRaYzFpVG9WN3M5S0YzNDNyekI0N0F4VXRFNHIzek92T2NZLWdaaktreFdUUEIzMTFWU2pfd3ZHRWxTY1kxWVYwQkVYclUtT0FVbmR2azhwM3dEbUZheElQclBtdWNpeXVLMU5UaXhWN1haX1Nnd3c?oc=5)
-
----
-
-### [Dr Fujisawa on Omitting Breast Surgery in HER2+ Breast Cancer With cCR](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGl1UnBRbFBNdWNfeUdyLWcxVHZCYUR1ZlFJellJR09JMzZVb2l2eVQtUEpXZmFFS3daNkZMRGZvS3Jkak01Z0R2UDlCOVdKNW15c0VZTklxUGJqN0VDRmpfS0Zid2h3UXFfb0ZXLU5sV25vYkZ2ZXV4Q3M1NzFfeG1zd01LTTZPM3ZuVV82enFpcFFUUjNiUGt4R3IwTHc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGl1UnBRbFBNdWNfeUdyLWcxVHZCYUR1ZlFJellJR09JMzZVb2l2eVQtUEpXZmFFS3daNkZMRGZvS3Jkak01Z0R2UDlCOVdKNW15c0VZTklxUGJqN0VDRmpfS0Zid2h3UXFfb0ZXLU5sV25vYkZ2ZXV4Q3M1NzFfeG1zd01LTTZPM3ZuVV82enFpcFFUUjNiUGt4R3IwTHc?oc=5)
-
----
-
-### [Study Questions Neoadjuvant T-DXd Alone in Early HER2-Positive Breast Cancer - MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvWVBZVHRkYnI1dkstejJlcHhpVldpWW9sOFQxcTRYMkpiLVNXQ3ZYaDVHbUs5SEJqaEROeHRZM3lEX25uWlNVenRGMTFKQzhiRURKZVBfaXZRS1VFdGJUQnJzRzhjRWhX?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvWVBZVHRkYnI1dkstejJlcHhpVldpWW9sOFQxcTRYMkpiLVNXQ3ZYaDVHbUs5SEJqaEROeHRZM3lEX25uWlNVenRGMTFKQzhiRURKZVBfaXZRS1VFdGJUQnJzRzhjRWhX?oc=5)
-
----
-
-### [Imlunestrant Yields 11-Month OS Gain in ESR1-Mutated Advanced Breast Cancer](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUXdjOEhTR09LdUhheV90MkJ0M0pzdFlBejR3OFUxUzE1SzZLM21ta2Y2a0ozMjg4WjNvaEVpN2l6aEJVOTZxUXJ6cXc4VHZWUUJ0U1JBNllBSllvUmpabV95V2JLRUdvYXFDNzVjV0xkRFJHRWcwTTAwT1pzVTlSUnhyN3BQWElEbXc3cVJQRGk1Q2pIQkUtVzJDakpFZHNuQTJBWVZwTHpOel92Tjg0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUXdjOEhTR09LdUhheV90MkJ0M0pzdFlBejR3OFUxUzE1SzZLM21ta2Y2a0ozMjg4WjNvaEVpN2l6aEJVOTZxUXJ6cXc4VHZWUUJ0U1JBNllBSllvUmpabV95V2JLRUdvYXFDNzVjV0xkRFJHRWcwTTAwT1pzVTlSUnhyN3BQWElEbXc3cVJQRGk1Q2pIQkUtVzJDakpFZHNuQTJBWVZwTHpOel92Tjg0?oc=5)
-
----
-
-### [Swapping Payloads Needed for Sequential Antibody-Drug Conjugate Use in Breast Cancer, Study Suggests](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3B0aUVkQnpyVEhFbkZDdkZIVUNJOFdlTEFLX2NKMXhmc2dael9xVGVxeDR1UDgzSnBJMjhuc2tLZTVVcU9LTzBxUEI4cEZxYUxUVThGSWRXWFJrWEdEVnFaS0djcmhMWnFJWENVN3MyWlJhSDVid3huNU8xcXluTnlrUGFHNTZBQ1pSbjl6b2F0cmx5QklfTmRNcnVacjNRdEFHQg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3B0aUVkQnpyVEhFbkZDdkZIVUNJOFdlTEFLX2NKMXhmc2dael9xVGVxeDR1UDgzSnBJMjhuc2tLZTVVcU9LTzBxUEI4cEZxYUxUVThGSWRXWFJrWEdEVnFaS0djcmhMWnFJWENVN3MyWlJhSDVid3huNU8xcXluTnlrUGFHNTZBQ1pSbjl6b2F0cmx5QklfTmRNcnVacjNRdEFHQg?oc=5)
 
 ---
 

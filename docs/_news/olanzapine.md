@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Olanzapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>45 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>48 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (48)
+
+### [Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+---
 
 ### [Gene-expression patterns align with cortical differences in adult bipolar disorder](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
 
@@ -93,6 +103,26 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
+
+---
+
+### [Azetukalner Meets Primary Endpoint in Phase 3 Major Depression Trial](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmpZd0VXVDNZNVVDSml3TG9YZTVWZ3hveERDZ2NaLVpOMjhYV0J1aVd1THdrTTZOWFhkczQ4am1fZld4VWVZeUlmSUdGOU45bHNIYTczVlNWbnNvSXZYLW9PSlA0cXQyNWlGYTE4b1lQMFVBQ25yYTZ3emxrbHBaODJpSEMzQ3h4TmdUUm1FV3cwUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmpZd0VXVDNZNVVDSml3TG9YZTVWZ3hveERDZ2NaLVpOMjhYV0J1aVd1THdrTTZOWFhkczQ4am1fZld4VWVZeUlmSUdGOU45bHNIYTczVlNWbnNvSXZYLW9PSlA0cXQyNWlGYTE4b1lQMFVBQ25yYTZ3emxrbHBaODJpSEMzQ3h4TmdUUm1FV3cwUQ?oc=5)
+
+---
+
+### [Xenon’s phase 3 win for depression drug soothes analysts’ safety concerns after enrollment pause - Fierce Biotech](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjRhTXNSQjNXV1AwSFEyby1XdlVrYmhFS1ZOeVRCZnRicTNFOG0zOGx6QXZua053WGtWbkVqQnV5N21OUTZQWENCaUxCY2ZTZlBkOFh6N3hTU2lvRFZMTTVzU0V1NFBJbjA3NE1zbXVFWl9xa1dlQ0E4X3FZUXU0clhRYlpmUk1WNlpMaE5aRUxNamNVVFpKTnFmTndJaG5peFBLZ0pkNnc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjRhTXNSQjNXV1AwSFEyby1XdlVrYmhFS1ZOeVRCZnRicTNFOG0zOGx6QXZua053WGtWbkVqQnV5N21OUTZQWENCaUxCY2ZTZlBkOFh6N3hTU2lvRFZMTTVzU0V1NFBJbjA3NE1zbXVFWl9xa1dlQ0E4X3FZUXU0clhRYlpmUk1WNlpMaE5aRUxNamNVVFpKTnFmTndJaG5peFBLZ0pkNnc?oc=5)
 
 ---
 

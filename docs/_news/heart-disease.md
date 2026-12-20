@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # heart failure (heart disease) News
@@ -37,6 +37,14 @@ This page brings together the latest health news about “heart failure” and l
 2026-12-17
 
 Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+---
+
+### [Erectile dysfunction, endometriosis linked to heart disease risk, new guidelines say](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEtORlJnem96YzdNUl9tb0FkbWRKVUdPa3l4bkpkYlJ2Qmh1RS01S0JXR3ZXOHpDTjNmRmsxOTFtUXNVOTh0Vks4M2dqVEdRRUVLTkV2MHU4dlhLdDZJNzRrcW82eHBzVnA3T1ZPWjMzT1dnNmVTNXRwSW5jdG1XSFpwNlpDakpwYUVwSmg2U1Q5UUxjak1HQQ?oc=5)
+
+2026-12-17
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEtORlJnem96YzdNUl9tb0FkbWRKVUdPa3l4bkpkYlJ2Qmh1RS01S0JXR3ZXOHpDTjNmRmsxOTFtUXNVOTh0Vks4M2dqVEdRRUVLTkV2MHU4dlhLdDZJNzRrcW82eHBzVnA3T1ZPWjMzT1dnNmVTNXRwSW5jdG1XSFpwNlpDakpwYUVwSmg2U1Q5UUxjak1HQQ?oc=5)
 
 ---
 
@@ -109,6 +117,14 @@ Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMiggFBVV95cUxPYm
 2026-12-14
 
 Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQODEybHJCVVYtWDBiQVNQSDV1ZTB4akRPdEswUm1ka3h5Ql9aTEZBZFdWZTE4aGlrclNmckhZN2ZyYkNDQ0V0V3J4N0NVYlBoOG54MnZZbk56RGlHRXFrVjV3dzNPR2tPMnNFR0ppRkVEd3Jaa3ZaV3BHcmFsUG4yMU1DR2hjdDdQaG53RzYyXy1KSGdrTjNrLUNhYmhCRTNRY0tPMnlTTGd2LXkxX3RtVnhrUzFIRXFWS1B5UjBBTTJmRldoWXYyNWU5a2lYajcwTEdEd2tqUFRyTHJmUzY0?oc=5)
+
+---
+
+### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+
+2026-12-14
+
+Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [The Union Star](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTU
 2026-12-10
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
-
----
-
-### [Vanquish vices to prevent heart disease and stroke](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeURtcHl4U1ZsRGgweUU5Y21TQnZEYmVYZ1kwc3R1dGg3WE5FUzhxMTRBUzlTWHNVSWlLX0JpY2lIX21kTnc2YXdqSlhxZUhuLVBmUkxRUUtZdzhPbHdiREYtUFdxaWR5UHhSbUZUbGFJel9vMEh1SW9uZkQ1TzVtRFVJbVZrem9hdFE?oc=5)
-
-2026-12-10
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeURtcHl4U1ZsRGgweUU5Y21TQnZEYmVYZ1kwc3R1dGg3WE5FUzhxMTRBUzlTWHNVSWlLX0JpY2lIX21kTnc2YXdqSlhxZUhuLVBmUkxRUUtZdzhPbHdiREYtUFdxaWR5UHhSbUZUbGFJel9vMEh1SW9uZkQ1TzVtRFVJbVZrem9hdFE?oc=5)
-
----
-
-### [Study: Food colouring linked to high blood pressure, heart disease - TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
-
-2026-12-10
-
-Source: [TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifaximin. 6 predicted indications."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Rifaximin News
@@ -200,6 +200,16 @@ Source: [U.S. Government Accountability Office (.gov)](https://news.google.com/r
 
 ---
 
+### [Liver Disease Often Diagnosed At Advanced Stage - The National Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [The National Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5)
+
+---
+
 ### [Cirrhosis Complications Track Higher Odds of Same-Hospital Readmission](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjRGSldscjJobGlvRFZwM3M3Y2puR2NrMEFublpWYUtGTUpBWmZURnpUUlhqZW41YmU4dlJRa0NPUGZwNmtjTmctdTBtcjdLeHJiSHVkNDBYRVZnTmFtLTYwSm51SzhxQjVhX3ZCcXNuZm9XR3AyWVA5dkVjalg0Q0xnTDNJZU44SzhYWTNjYkJlNElybVZEcWdyNA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cirrhosis</span>
@@ -237,6 +247,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bj
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
+
+---
+
+### [IBAT Inhibitor Market Set to Expand as Cholestatic Liver Disease Pipeline Matures - DelveInsight](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdURpa0RoWDFpWlV5SmZhTC1Va1p1c2t6NDQ5bndlZWVIYTczVXN3V0ZwdnhSdTB4OWZmN1E3dnFuWVB1RDdVSDMtUU1kamJsaU1HUVlkYlZQVjVTd0VHek52UzFxYldGZzBGZTBmdkZkTU9jLXFIWnVKa2hJLW1uYXE1Q2s3VDlKQThIMnVkb1JmMlNwbUhmcndqX2J0SzJBRHc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdURpa0RoWDFpWlV5SmZhTC1Va1p1c2t6NDQ5bndlZWVIYTczVXN3V0ZwdnhSdTB4OWZmN1E3dnFuWVB1RDdVSDMtUU1kamJsaU1HUVlkYlZQVjVTd0VHek52UzFxYldGZzBGZTBmdkZkTU9jLXFIWnVKa2hJLW1uYXE1Q2s3VDlKQThIMnVkb1JmMlNwbUhmcndqX2J0SzJBRHc?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMi3gFBVV9
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [TipRanks](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5)
-
----
-
-### [Quest Diagnostics adds hepatitis B companion diagnostic at 2,000 centers](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjhJYmpldmxscEpub2Rpdmc2ZkJaN3hHQ1A1azFGTzdJU2lzQkY0U0JlVTg3NDBLTjJJVzNlbjNqMGZ0QnlGT19xRXF0VE5xVVdpRHZIZnRXVEMyYU1BMFVqN0M3bUsyekdTa0JES01NQ0xhay1tNWF6ZnIxci0wcnpSN1E2RjQ4Mkg1VE52MkZ0ZmpHdWVrWjRvcmdlbmpJQkY5ODNTX2ZkZ2doUkZWS0dSOVE5MTFOei1pWWtMZVFNdWlCNUpUOUxzVENDUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [StreetInsider](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjhJYmpldmxscEpub2Rpdmc2ZkJaN3hHQ1A1azFGTzdJU2lzQkY0U0JlVTg3NDBLTjJJVzNlbjNqMGZ0QnlGT19xRXF0VE5xVVdpRHZIZnRXVEMyYU1BMFVqN0M3bUsyekdTa0JES01NQ0xhay1tNWF6ZnIxci0wcnpSN1E2RjQ4Mkg1VE52MkZ0ZmpHdWVrWjRvcmdlbmpJQkY5ODNTX2ZkZ2doUkZWS0dSOVE5MTFOei1pWWtMZVFNdWlCNUpUOUxzVENDUQ?oc=5)
-
----
-
-### [Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B - PR Newswire](https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5)
 
 ---
 

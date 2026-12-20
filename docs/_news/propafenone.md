@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Propafenone News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
-<li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
+<li>manic bipolar affective disorder</li>
 <li>periodic paralysis with transient compartment-like syndrome</li>
 <li>Prinzmetal angina</li>
 <li>arrhythmogenic right ventricular cardiomyopathy</li>
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+---
+
+### [Erectile dysfunction, endometriosis linked to heart disease risk, new guidelines say](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEtORlJnem96YzdNUl9tb0FkbWRKVUdPa3l4bkpkYlJ2Qmh1RS01S0JXR3ZXOHpDTjNmRmsxOTFtUXNVOTh0Vks4M2dqVEdRRUVLTkV2MHU4dlhLdDZJNzRrcW82eHBzVnA3T1ZPWjMzT1dnNmVTNXRwSW5jdG1XSFpwNlpDakpwYUVwSmg2U1Q5UUxjak1HQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEtORlJnem96YzdNUl9tb0FkbWRKVUdPa3l4bkpkYlJ2Qmh1RS01S0JXR3ZXOHpDTjNmRmsxOTFtUXNVOTh0Vks4M2dqVEdRRUVLTkV2MHU4dlhLdDZJNzRrcW82eHBzVnA3T1ZPWjMzT1dnNmVTNXRwSW5jdG1XSFpwNlpDakpwYUVwSmg2U1Q5UUxjak1HQQ?oc=5)
 
 ---
 
@@ -137,6 +147,16 @@ Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMiggFBVV95cUxPYm
 <span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQODEybHJCVVYtWDBiQVNQSDV1ZTB4akRPdEswUm1ka3h5Ql9aTEZBZFdWZTE4aGlrclNmckhZN2ZyYkNDQ0V0V3J4N0NVYlBoOG54MnZZbk56RGlHRXFrVjV3dzNPR2tPMnNFR0ppRkVEd3Jaa3ZaV3BHcmFsUG4yMU1DR2hjdDdQaG53RzYyXy1KSGdrTjNrLUNhYmhCRTNRY0tPMnlTTGd2LXkxX3RtVnhrUzFIRXFWS1B5UjBBTTJmRldoWXYyNWU5a2lYajcwTEdEd2tqUFRyTHJmUzY0?oc=5)
+
+---
+
+### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4); “coronary artery disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [The Union Star](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTU
 <span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
-
----
-
-### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">bipolar mania</span> <span class="news-indication-tag">bipolar</span>
-
-<span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L5)</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
-
----
-
-### [Vanquish vices to prevent heart disease and stroke](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeURtcHl4U1ZsRGgweUU5Y21TQnZEYmVYZ1kwc3R1dGg3WE5FUzhxMTRBUzlTWHNVSWlLX0JpY2lIX21kTnc2YXdqSlhxZUhuLVBmUkxRUUtZdzhPbHdiREYtUFdxaWR5UHhSbUZUbGFJel9vMEh1SW9uZkQ1TzVtRFVJbVZrem9hdFE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeURtcHl4U1ZsRGgweUU5Y21TQnZEYmVYZ1kwc3R1dGg3WE5FUzhxMTRBUzlTWHNVSWlLX0JpY2lIX21kTnc2YXdqSlhxZUhuLVBmUkxRUUtZdzhPbHdiREYtUFdxaWR5UHhSbUZUbGFJel9vMEh1SW9uZkQ1TzVtRFVJbVZrem9hdFE?oc=5)
 
 ---
 

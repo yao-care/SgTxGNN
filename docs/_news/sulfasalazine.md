@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfasalazine. 8 predicted indications."
 permalink: /news/sulfasalazine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Sulfasalazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Sulfasalazine?">
-<strong>Sulfasalazine</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
+<strong>Sulfasalazine</strong> currently has <strong>47 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Sulfasalazine with the lates
 <p><a href="{{ '/drugs/sulfasalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (47)
 
 ### [A Widely Used Arthritis Drug Failed Its Biggest Test for Knee Pain Relief - Yahoo News UK](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZ0h4VEJSN2pKMUVJVGd0ZHJEUFE1cUV3eUZ1RXpYNF9fUGNHYUk2c0tzendZR01PNDNiWEZ4SG40Zm16QVVQbkd1QUlNZ3MydktGQTN2bUYxekE3MXdHSmpNT1haNDAxcnY1Q2VvRG5sMGViamFMeGxjaDZUN0k?oc=5)
 
@@ -59,6 +59,16 @@ Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZ0h
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObUZ5Nk9SM2cxR25reE44eWQxU2x6MDVwXzZGUjNmc2o0TTZTU1hJWndPU1RvSWE3T3R6NU1CbUlnWTY3OFVVNnNoQXpOUjNtbVNpWk95eEZoZXp0WHRVZWJrODhTeWR4N1N3NXI4MXI5bWY0NUt5UUV5WFNiZEp1MEJXZk5Hd0ZUYlMwVFQxbTY3eEdseWMzRE9PbGN6S2Q3ZjBFQTJwdnVhclMxTG4zOTM5dzkxUXA1dHVTZmQ2QlZKdXphemY5WlpSRS16cGpTM3RiQ3lPUE5XZw?oc=5)
+
+---
+
+### [Psoriatic Arthritis: Cardiovascular Ownership and Biologic-First Care - Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVJ1eUpYTktVY01SMWhGM3FUcXJnVlRxUGRJVzdJdFBUaVowYXpPcVFkTy1ST1JLVGtHZTN0RFFZOGd5ZVgyUEpmM3J0NnVzQ3ZkYWNCTExhRFBPVWphNWd0SVU2ZDN4cUVSMFlWYk9ta21HaEMwbkptRTBqcFRIbDZadXlJZFUxSDBQOVJIV2NMLUFKRzdGSjJ4QVdNdEpmNEtEdkVWN0wzUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriatic</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVJ1eUpYTktVY01SMWhGM3FUcXJnVlRxUGRJVzdJdFBUaVowYXpPcVFkTy1ST1JLVGtHZTN0RFFZOGd5ZVgyUEpmM3J0NnVzQ3ZkYWNCTExhRFBPVWphNWd0SVU2ZDN4cUVSMFlWYk9ta21HaEMwbkptRTBqcFRIbDZadXlJZFUxSDBQOVJIV2NMLUFKRzdGSjJ4QVdNdEpmNEtEdkVWN0wzUQ?oc=5)
 
 ---
 
@@ -179,6 +189,16 @@ Source: [FarmingUK](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlZpdVh
 <span class="news-basis">Link: “joint pain” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEx2dkRwU0FGbnhNVk1wZEtfQ3lxRm42ekxKaEl6czdyVjU4aTkxNExGUGstbGFYUlNsc0RRRFdvTzVFZUpKZmJaUnp0cm83c0c1REcwOWh2OGdaMjRWSGlzME5kS0ZNUnlmR1RtdkdEM2ZrS3lCNlVzRk9GUlZLYW1Pd1M5NWJPTmFTUXRuUWRsRWc5MnpudHJxYU1vSmk2U09vQzJpWQ?oc=5)
+
+---
+
+### [Psoriatic Arthritis Can Affect Your Joints, Nails, and Feet—Here’s How](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV3ZKbmlqSF9XV3dpM3NMUDYyaUZSUmVyaFFHTEFSOVlYWUx6NHlvM1VCMDdnYVlEdzloOVBQR21tcHVoMjNYV2F0ZUM1NU1wRWE3MTh1bndvMS15Ym1mb0YtZkw1MHZTZGJGN1RNYzBrclNfcTRYUDNJOU1CUzlMNllzamd3VnJX?oc=5)
+
+2026-12-15 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriatic</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV3ZKbmlqSF9XV3dpM3NMUDYyaUZSUmVyaFFHTEFSOVlYWUx6NHlvM1VCMDdnYVlEdzloOVBQR21tcHVoMjNYV2F0ZUM1NU1wRWE3MTh1bndvMS15Ym1mb0YtZkw1MHZTZGJGN1RNYzBrclNfcTRYUDNJOU1CUzlMNllzamd3VnJX?oc=5)
 
 ---
 

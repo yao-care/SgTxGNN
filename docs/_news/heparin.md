@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Heparin. 2 predicted indications."
 permalink: /news/heparin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Heparin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Heparin?">
-<strong>Heparin</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
+<strong>Heparin</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ This page combines the AI-predicted indications for Heparin with the latest heal
 <p><a href="{{ '/drugs/heparin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (10)
+
+### [Dialysis, blood transfusion, and pulmonary embolism.. unsettling...](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMjFERUdPQmpKU3VCTTFrS0MweHF3akFmSXgzNUtzZGlqQWZwYVpvdUkyYWR4UHd5UVlUdVdIY1BMUXU5MXVqSEdka19GOHdGRkctTGI5bmpmVGdmU2RNbkI2Z2I0aGFRbF91S0VmSHFwUk4yWDAxQjFickwzUjhYTm9FY3luREZuOVRnX0JQdWg3ZV9FVEl3NjkwNlcyb3I4azNKMkNmRGdHc28tQTVCUTFERURfUmdlNzlpcDh3X2d3VXR6bVhDS2NSSnpJN0U3WTdJLWtBcTdZUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [aljadeed](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMjFERUdPQmpKU3VCTTFrS0MweHF3akFmSXgzNUtzZGlqQWZwYVpvdUkyYWR4UHd5UVlUdVdIY1BMUXU5MXVqSEdka19GOHdGRkctTGI5bmpmVGdmU2RNbkI2Z2I0aGFRbF91S0VmSHFwUk4yWDAxQjFickwzUjhYTm9FY3luREZuOVRnX0JQdWg3ZV9FVEl3NjkwNlcyb3I4azNKMkNmRGdHc28tQTVCUTFERURfUmdlNzlpcDh3X2d3VXR6bVhDS2NSSnpJN0U3WTdJLWtBcTdZUQ?oc=5)
+
+---
+
+### [62-year-old man with pulmonary embolism and breathing issues, Ypsilanti MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZXVEdUppdjBhY1lZd3QyU3RRVktNSDNPTHZsa0tRbHV5TTd4alIybjVQUEtJZGhrS0JSLWlJdUN2YnY4OHBMaHpmMGF0cjZuaExKdTVianVLWmlrNERfRWJjSmtLaGk2d0xrNmNjWjA1elhWaVYzSHpaU3hBX1F6dXJiYUgtOWR3MUluYVg5aHdYNHlYYkVZaEZpMGQ2eW1ucnVCX1A1blFfR2hXRzZhYktjZmdaQ1BiZVg1QUh5eXZtQWNrZU9LS1NwRU5qcGhu?oc=5)
+
+2026-12-20 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZXVEdUppdjBhY1lZd3QyU3RRVktNSDNPTHZsa0tRbHV5TTd4alIybjVQUEtJZGhrS0JSLWlJdUN2YnY4OHBMaHpmMGF0cjZuaExKdTVianVLWmlrNERfRWJjSmtLaGk2d0xrNmNjWjA1elhWaVYzSHpaU3hBX1F6dXJiYUgtOWR3MUluYVg5aHdYNHlYYkVZaEZpMGQ2eW1ucnVCX1A1blFfR2hXRzZhYktjZmdaQ1BiZVg1QUh5eXZtQWNrZU9LS1NwRU5qcGhu?oc=5)
+
+---
+
+### [Abrazo facilities establish specialized pulmonary embolism response teams - AZ Big Media](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRF9TcnRKMjI5bjRqV0JURW9CbjFBaFUzdzlCNWlwNjBpV1dJbTRsTDlXQ0xNVmd3Qi1xYl85alFLMHpsU3RtemR2TlFVT1ZCS3B6c25UczJUaUVHTlI3bkNWZU9qYnB1R1NyMVBKSUJmdzBhZmxPcGNrVl9pVVk5Q05UTFNoM2FCUWpiRXVnY2FSaDBXWXhTbmE3VTFJbVA3Wm9fLVRGYmpRVDd0WTg2T2RDcXZFbGxiMHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [AZ Big Media](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRF9TcnRKMjI5bjRqV0JURW9CbjFBaFUzdzlCNWlwNjBpV1dJbTRsTDlXQ0xNVmd3Qi1xYl85alFLMHpsU3RtemR2TlFVT1ZCS3B6c25UczJUaUVHTlI3bkNWZU9qYnB1R1NyMVBKSUJmdzBhZmxPcGNrVl9pVVk5Q05UTFNoM2FCUWpiRXVnY2FSaDBXWXhTbmE3VTFJbVA3Wm9fLVRGYmpRVDd0WTg2T2RDcXZFbGxiMHc?oc=5)
+
+---
+
+### [Man treated for pulmonary embolism and shortness of breath, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT1lGQW15UlJfY28yQ2pqNTFyOHBBekVqVEdsVzU5b3FxblNkU2lwb1JXZXhPRFNub3REU3F5cGpzT0lkZUJVX290WU1KdF9yMVJRU1dKTTNndHZHQlFwMHprTFNoaWV0UDVqLXJCUnUyQ3RYQW1uZzREZGZSVXRYcWhNLUgzeVYweXBHZzYtUWhJTjRieFM0NTViWTR4NzJvV2g1TGZwYkJ0b3ZlV1dFOWZPdEp3N213bDctTENQMUJXNnJEcGhvZTBNUmE4b0U1?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT1lGQW15UlJfY28yQ2pqNTFyOHBBekVqVEdsVzU5b3FxblNkU2lwb1JXZXhPRFNub3REU3F5cGpzT0lkZUJVX290WU1KdF9yMVJRU1dKTTNndHZHQlFwMHprTFNoaWV0UDVqLXJCUnUyQ3RYQW1uZzREZGZSVXRYcWhNLUgzeVYweXBHZzYtUWhJTjRieFM0NTViWTR4NzJvV2g1TGZwYkJ0b3ZlV1dFOWZPdEp3N213bDctTENQMUJXNnJEcGhvZTBNUmE4b0U1?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkNBOVQwZTY0cnpzM3dtQUpzWXFWa1ktdE14Z1RLcXpaSnZYSGhNQTFDYkdZaTRtUU1VVi1zM2JxWllDTVplWktIMkNpZksyMnZjelFQZk5BcUxERC1veGQ3UDctMUVsVllhTFE3bGxMVWdWNmtlNU9jTF9yaTRCdmdVLW5sb2hVQ2haN0FRR0dsS2NpQ0dNRlBPVDV5OTQtZGlhNDdXcWltdm9hQnFCLXFBcDNGNlBGMVFzbEV6U1l0Mkp1WUNHUkpCZjc?oc=5)
+
+---
 
 ### [85-year-old man has pulmonary embolism at Stamford center, Stamford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzVDOW1jNUdqWUp1dTdleHJRQnZpLXVCR1NqRTFwRi1ybW1tTnJDVndRYi1BZUFsbnM0a19jYlpvM2t2YjZCa2pmOF9Qc011SC1EaW82R3NXWjBpWlRCUkp4YWJnTzR6UXRLUV9WYVItU3o3SFB2Y0oyWTl1UDhMcWNqaHFzNXA4LTBkX3hhZHB6TTN5dHBPa05RZENLRVpYdmlQaVliYzV4TExscXYxZUlNV2loM0NMbzFNckJIbzRSX3NBUEE?oc=5)
 

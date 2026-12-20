@@ -32,6 +32,14 @@ This page brings together the latest health news about “cerebrovascular” and
 
 ## Related News (50)
 
+### [Memoir Traces Survival and Purpose After Maternal Stroke - The Des Moines Register](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdERWbUY0UlNDR0RCTE9ESUNHR3NlOWhyWm5meHdvMmF2c0UxLURRMTE5d0NSTW9GM1N5QXJqN3BjM045Vjc2V0hfdTB1bHVfbjV4THd4blA0VzRuNEFhejFKQ0RTRDV5bGlVLXFoYlJFdXdNVHF0SWNmbm9zSHZQRS1pWEwxNDlYVUxLdXMzQXdTR0FhWk1UQ3AwTHdTR3VLVUkwalR0aERLZjhDRzVlU2RoNENpUGkxdlE?oc=5)
+
+2026-12-19
+
+Source: [The Des Moines Register](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdERWbUY0UlNDR0RCTE9ESUNHR3NlOWhyWm5meHdvMmF2c0UxLURRMTE5d0NSTW9GM1N5QXJqN3BjM045Vjc2V0hfdTB1bHVfbjV4THd4blA0VzRuNEFhejFKQ0RTRDV5bGlVLXFoYlJFdXdNVHF0SWNmbm9zSHZQRS1pWEwxNDlYVUxLdXMzQXdTR0FhWk1UQ3AwTHdTR3VLVUkwalR0aERLZjhDRzVlU2RoNENpUGkxdlE?oc=5)
+
+---
+
 ### [A medical prior-guided multimodal fusion framework for predicting early neurological deterioration after acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTmVubGxNYjZvaURpTks5YUI5RHQ4TlRGMG1ubDlENlhBNks0bi1aSTNTN1hCZUFaYVd2NHpJS0hxVEliQk9mNUp0ZFhlNEg4NnZiVjVBX1FwU01XQ2dZ?oc=5)
 
 2026-12-19
@@ -45,6 +53,14 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTmVubGxNYj
 2026-12-19
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFNzbWJFWUdRRE5vUTRJaVFLelNfZmhHRVBldXBCTWl1VXdLTjAzNHNXdlVJTmRCb2FfOHQwRk53Z09USzg5UnM2aHZ6QXJoS05lVnNhWXlmSXFxOTJGX2wwS01PNDltd1BOV293RVVWVEhrVnJJSFkydmFDZHdfUVF2Qm16NjVaeU5PUTRIcDM5bDZJeGkzMjN0NDNybmZPOF93SHV3?oc=5)
+
+---
+
+### [Stroke Volume Index Better Tracks Functional Impairment in CHD-PAH](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXNJMjhyeThjYXIxMnczWi1BNFNuRWlfbzV2ZjJpMEJ0S0tFcEd6T1pSLWFBamJzNWFodkx4MGtYaG9pRGhOclc5SWVtZXhYdEtmSTZLTnM3aVkxemtWUmVCa3U2b0R6NTQ0REx1WGVlNFpCWXNhMUtrNG5ibXRsSUN5NVY5Ny1WSTZUZjhnZjRBbTdDNWc?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXNJMjhyeThjYXIxMnczWi1BNFNuRWlfbzV2ZjJpMEJ0S0tFcEd6T1pSLWFBamJzNWFodkx4MGtYaG9pRGhOclc5SWVtZXhYdEtmSTZLTnM3aVkxemtWUmVCa3U2b0R6NTQ0REx1WGVlNFpCWXNhMUtrNG5ibXRsSUN5NVY5Ny1WSTZUZjhnZjRBbTdDNWc?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMihgFBVV95cUxPSlRxOFpyNkh
 2026-12-07
 
 Source: [News 12 - Hudson Valley](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSVM5NWZmdkFmVk51Mm5CLW96MDRGZnZCcDhMRmhPZHdkYVFwWGYyYWFXeXJrVWJHV0pyeU5LeUN0cV96VTE5aVU3SVVBdktJamkxMWdfSGV2ekZ1WEtiMW1wVmVKMk52aGEtS01HaUJDZ2oweFZfUTZ5STVMNkhwZ3RSeUJqdVF1WExTZXQ1Ylc4bVpSN19QVkJSa1g?oc=5)
-
----
-
-### [Chris Murphy Health Update: Senator to Be Released From Rehab After Stroke](https://news.google.com/rss/articles/CBMifkFVX3lxTE1oZVhUVWJIWXdIZmhQdnBoZVBMaGo4VDQtTUp3RTRucS1MalNfUDlOVmpfYkVYMW5sRTNJdjBXa2R1Z2NQTHZmNlFVN05xWWtHcTZVb3NwZ3gtU0hVUHlHS2FXM3lzMklWUEhqNEFKYlp1MkpGdnNITkFocDNlZw?oc=5)
-
-2026-12-07
-
-Source: [Newsweek](https://news.google.com/rss/articles/CBMifkFVX3lxTE1oZVhUVWJIWXdIZmhQdnBoZVBMaGo4VDQtTUp3RTRucS1MalNfUDlOVmpfYkVYMW5sRTNJdjBXa2R1Z2NQTHZmNlFVN05xWWtHcTZVb3NwZ3gtU0hVUHlHS2FXM3lzMklWUEhqNEFKYlp1MkpGdnNITkFocDNlZw?oc=5)
-
----
-
-### [Chris Murphy shares first video since stroke - The Hill](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRTY1OUNQTmtSLWNudmpjbDZSLWRUdzc3R00xZ3d1dlVQMElnUjlMdXVNX0tHbl9NV0JXbGlnVEJObXh1bUxGVTctYTMxM0JJcGNzSjNIREFDelhucjdwcWdqYWFCNFhmSzBNdEVsLVU2Zld0UnVSVld0V2FvQ3BCRdIBhgFBVV95cUxNbkowbFo3U1JKSV82TzlLSEJEandmMUt3NENEVVppenFkbm9OTUVrZS13NkpXSHZwQjd3UUMyTklYN2lXWlFra2JiRkNkNFNLdlVVajVab3diSWg3NUVhYUprNnUwZkJfcjBlT0NxYzdfbERHQkhTRkc5d2p1TzFEa2Iwbm1oUQ?oc=5)
-
-2026-12-07
-
-Source: [The Hill](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRTY1OUNQTmtSLWNudmpjbDZSLWRUdzc3R00xZ3d1dlVQMElnUjlMdXVNX0tHbl9NV0JXbGlnVEJObXh1bUxGVTctYTMxM0JJcGNzSjNIREFDelhucjdwcWdqYWFCNFhmSzBNdEVsLVU2Zld0UnVSVld0V2FvQ3BCRdIBhgFBVV95cUxNbkowbFo3U1JKSV82TzlLSEJEandmMUt3NENEVVppenFkbm9OTUVrZS13NkpXSHZwQjd3UUMyTklYN2lXWlFra2JiRkNkNFNLdlVVajVab3diSWg3NUVhYUprNnUwZkJfcjBlT0NxYzdfbERHQkhTRkc5d2p1TzFEa2Iwbm1oUQ?oc=5)
 
 ---
 
