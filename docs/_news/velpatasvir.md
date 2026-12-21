@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Velpatasvir. 10 predicted indications."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Velpatasvir News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Velpatasvir with the latest 
 </div>
 
 ## Related News (50)
+
+### [Association of nonselective β blockers with the development of hepatocellular carcinoma in liver cirrhosis: a meta-analysis](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzk5MG1xLVdmc1k5OXZ2YmcwbF9TRWIzMzVLejVoQVBRQjJpdkpwMmY1Vk4xdWppaU1mbVlzTEZ0N2VvWkFrdlk4S3JndTBHMUFhd0xBc0JFS1Z5bWZ0b1BOcjdJaXB5OVFucE1GU21sa3V0YmFINDYya1ZOYlVtbkpnY09xdHNKLVM2Ym90Z1ZpdlNySFpfSVhQZldqTnpDX1Z5MFNJQTB5b2duRlhvVzBXQ2k1Q19TNWhqcUdR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">cirrhosis</span>
+
+<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzk5MG1xLVdmc1k5OXZ2YmcwbF9TRWIzMzVLejVoQVBRQjJpdkpwMmY1Vk4xdWppaU1mbVlzTEZ0N2VvWkFrdlk4S3JndTBHMUFhd0xBc0JFS1Z5bWZ0b1BOcjdJaXB5OVFucE1GU21sa3V0YmFINDYya1ZOYlVtbkpnY09xdHNKLVM2Ym90Z1ZpdlNySFpfSVhQZldqTnpDX1Z5MFNJQTB5b2duRlhvVzBXQ2k1Q19TNWhqcUdR?oc=5)
+
+---
 
 ### [Many people require liver transplants because they underestimate the risks of hepatitis B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2FhVjN2T2xqdFkya2xLNDBwcDROVXZFMkNPeHF3aUxWY3RiVkdtc2hXUExVek9HQ0Jhakp1eFlLT0dldmNFNWtxNmdUYXk4V3Z2UmI2c2Y4V3c0YkRjY0QtWnVxSzBYX3lIMnNZa0Rnazc5dEVpWms4ZFpITFdGWTRKTF8?oc=5)
 
@@ -531,16 +541,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWM
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
-
----
-
-### [Hepatitis C Antibody Screening Kits Market To 2035: Elimination Programs Drive Growth - News and Statistics](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSE1TX2E4c0NTay1zMFpxWDdWS2ZoV19ocUEtOTU2UzVvTHh1WDM3elB0Q1FZZlJaRlhaVmN6MWhWanZNQ0ZaTUdVbjJZOTNNNXdNbnhJSDFvMDB5a2VhRlBuRFJsZnpncDdWTW40dC03ZVV2YXYzeFhiV2JWekFKd2c3eDQ4a0JGQ2tuT3J3bm10ZllCLUVkb1UxWnBLczVVT1R3OXdqUTdmbWgzRWh4UUhZSWNFZ1N3UU9EZ25Ua0dyQWhLbTM4Zg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSE1TX2E4c0NTay1zMFpxWDdWS2ZoV19ocUEtOTU2UzVvTHh1WDM3elB0Q1FZZlJaRlhaVmN6MWhWanZNQ0ZaTUdVbjJZOTNNNXdNbnhJSDFvMDB5a2VhRlBuRFJsZnpncDdWTW40dC03ZVV2YXYzeFhiV2JWekFKd2c3eDQ4a0JGQ2tuT3J3bm10ZllCLUVkb1UxWnBLczVVT1R3OXdqUTdmbWgzRWh4UUhZSWNFZ1N3UU9EZ25Ua0dyQWhLbTM4Zg?oc=5)
 
 ---
 

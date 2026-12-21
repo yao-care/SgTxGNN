@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about cirrhosis (hepatitis). 50 articles, 7 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # cirrhosis (hepatitis) News
@@ -35,6 +35,14 @@ This page brings together the latest health news about “cirrhosis” and lists
 </div>
 
 ## Related News (50)
+
+### [Association of nonselective β blockers with the development of hepatocellular carcinoma in liver cirrhosis: a meta-analysis](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzk5MG1xLVdmc1k5OXZ2YmcwbF9TRWIzMzVLejVoQVBRQjJpdkpwMmY1Vk4xdWppaU1mbVlzTEZ0N2VvWkFrdlk4S3JndTBHMUFhd0xBc0JFS1Z5bWZ0b1BOcjdJaXB5OVFucE1GU21sa3V0YmFINDYya1ZOYlVtbkpnY09xdHNKLVM2Ym90Z1ZpdlNySFpfSVhQZldqTnpDX1Z5MFNJQTB5b2duRlhvVzBXQ2k1Q19TNWhqcUdR?oc=5)
+
+2026-12-20
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzk5MG1xLVdmc1k5OXZ2YmcwbF9TRWIzMzVLejVoQVBRQjJpdkpwMmY1Vk4xdWppaU1mbVlzTEZ0N2VvWkFrdlk4S3JndTBHMUFhd0xBc0JFS1Z5bWZ0b1BOcjdJaXB5OVFucE1GU21sa3V0YmFINDYya1ZOYlVtbkpnY09xdHNKLVM2Ym90Z1ZpdlNySFpfSVhQZldqTnpDX1Z5MFNJQTB5b2duRlhvVzBXQ2k1Q19TNWhqcUdR?oc=5)
+
+---
 
 ### [Many people require liver transplants because they underestimate the risks of hepatitis B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2FhVjN2T2xqdFkya2xLNDBwcDROVXZFMkNPeHF3aUxWY3RiVkdtc2hXUExVek9HQ0Jhakp1eFlLT0dldmNFNWtxNmdUYXk4V3Z2UmI2c2Y4V3c0YkRjY0QtWnVxSzBYX3lIMnNZa0Rnazc5dEVpWms4ZFpITFdGWTRKTF8?oc=5)
 
@@ -425,14 +433,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcF
 2026-12-08
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSE1TX2E4c0NTay1zMFpxWDdWS2ZoV19ocUEtOTU2UzVvTHh1WDM3elB0Q1FZZlJaRlhaVmN6MWhWanZNQ0ZaTUdVbjJZOTNNNXdNbnhJSDFvMDB5a2VhRlBuRFJsZnpncDdWTW40dC03ZVV2YXYzeFhiV2JWekFKd2c3eDQ4a0JGQ2tuT3J3bm10ZllCLUVkb1UxWnBLczVVT1R3OXdqUTdmbWgzRWh4UUhZSWNFZ1N3UU9EZ25Ua0dyQWhLbTM4Zg?oc=5)
-
----
-
-### [A soldier was diagnosed twice with liver cirrhosis, but the military medical commission did not change the fitness conclusion: the court intervened - Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUxuWFBrandxSjJnelZxZFJRSnY1T2YzLUdEMXZqc2VUZmtfOEd2Z1ZyNHUzWVBsS1Q2NXpUNnNPVVNYNnh3STZCR2Q4VXdGbGNVNEtIeFBxODBpUUZ2alhqYTdmbE1BdjEzZEZYZjZHLU5Bd0xVNEpIVmdJdUROeVpjM0d3bGZMdlZ1S1JKY2k3aC16WE4tZHNPU0QwaFg1eTJmclg4Q2t1TDdxTmlmdk9iY3pLbExFakhsMEJFcjhGQmNvek1NVXV3ZHY1WkZ0UXVXVnpaRlJwNkNFY3ZpcUFtVFhWQQ?oc=5)
-
-2026-12-08
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUxuWFBrandxSjJnelZxZFJRSnY1T2YzLUdEMXZqc2VUZmtfOEd2Z1ZyNHUzWVBsS1Q2NXpUNnNPVVNYNnh3STZCR2Q4VXdGbGNVNEtIeFBxODBpUUZ2alhqYTdmbE1BdjEzZEZYZjZHLU5Bd0xVNEpIVmdJdUROeVpjM0d3bGZMdlZ1S1JKY2k3aC16WE4tZHNPU0QwaFg1eTJmclg4Q2t1TDdxTmlmdk9iY3pLbExFakhsMEJFcjhGQmNvek1NVXV3ZHY1WkZ0UXVXVnpaRlJwNkNFY3ZpcUFtVFhWQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about dementia (alzheimer disease). 19 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # dementia (alzheimer disease) News
@@ -34,7 +34,7 @@ This page brings together the latest health news about “dementia” and lists 
 
 ### [All Saints Home marks 40 years with shift to more personalised eldercare, expanded dementia care](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
 
-2026-12-20
+2026-12-21
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
 

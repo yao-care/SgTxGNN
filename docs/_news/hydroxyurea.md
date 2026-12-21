@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Hydroxyurea News
@@ -39,6 +39,46 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 </div>
 
 ## Related News (50)
+
+### [New Data Inform About Breast Cancer Locoregional Recurrence - Cleveland Clinic](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2ZLMG1ZamIwUmRuMkdiS19ZSTFXMEo3bVc1cWlXb05IYXVlTG93MEZBOGNoUzFrbndxNmdCTWxKeExjbXMxeHdiZUlLV0drajRCMEtHdDdldmNLZU95NFcxaEVIUDJCckJac09samVTMDJqVHcyNG9RSGNaS0stamhFdVBmWGpNQkVXQm8yY2xJSFZHUGo3SllzYlE3Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2ZLMG1ZamIwUmRuMkdiS19ZSTFXMEo3bVc1cWlXb05IYXVlTG93MEZBOGNoUzFrbndxNmdCTWxKeExjbXMxeHdiZUlLV0drajRCMEtHdDdldmNLZU95NFcxaEVIUDJCckJac09samVTMDJqVHcyNG9RSGNaS0stamhFdVBmWGpNQkVXQm8yY2xJSFZHUGo3SllzYlE3Zw?oc=5)
+
+---
+
+### [Jason R. Williams: Chemotherapy Linked to Accelerated Cellular Aging in Breast Cancer Survivors](https://news.google.com/rss/articles/CBMidkFVX3lxTE96VTlxc0RnOXZENWFBTWRKcWpFaUxXSDh4UWJuSkRTOVQ3NGZEeGd2T0Z1WVdsSTZiYUdYRlNvbTVta1B2cXJDcmdZQkxGZl9RaUFoMFlDRDU2cDZwb0VXc0NOQXB3em5mQUVLbkcwSzhlQjBHT1E?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE96VTlxc0RnOXZENWFBTWRKcWpFaUxXSDh4UWJuSkRTOVQ3NGZEeGd2T0Z1WVdsSTZiYUdYRlNvbTVta1B2cXJDcmdZQkxGZl9RaUFoMFlDRDU2cDZwb0VXc0NOQXB3em5mQUVLbkcwSzhlQjBHT1E?oc=5)
+
+---
+
+### [“I'm thankful,” says this triple negative breast cancer patient in remission](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDJTaGxxVUxQZ0plTVRWejNYaDlMYlBfV1MzQnNfUEwzT0tRZ3FpSUUyaFE5eFd0QW9YTDdqbnF2M2pGb0RrUjNoNXctMFFzMC15QUZIclRmeVlaOTYybmVnbXFIT1l0Ul9JTUFJVWV1M3I3TTJ0S1dFUTFQQ3dnWkJ0Q3hFQjh4M1lGMjhyZTY?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDJTaGxxVUxQZ0plTVRWejNYaDlMYlBfV1MzQnNfUEwzT0tRZ3FpSUUyaFE5eFd0QW9YTDdqbnF2M2pGb0RrUjNoNXctMFFzMC15QUZIclRmeVlaOTYybmVnbXFIT1l0Ul9JTUFJVWV1M3I3TTJ0S1dFUTFQQ3dnWkJ0Q3hFQjh4M1lGMjhyZTY?oc=5)
+
+---
+
+### [ctDNA, Oral Therapies and Cost in Breast Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzNaRTBuWjY0aWZYNW1lZlpFMHczdkw1TnpIbnBPWmJSTkhndFVxeEJhamhIWGh4THBIc2xzX19FMVBTbTlISzhWNGc5SG53UTB5N21YNmE3MmxpSVZpdUpZb19Yb3RRNDliWlhTVlBIQlVkVXUyOXlkUHZFRXBGZlRiRGVHSWVwbVE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzNaRTBuWjY0aWZYNW1lZlpFMHczdkw1TnpIbnBPWmJSTkhndFVxeEJhamhIWGh4THBIc2xzX19FMVBTbTlISzhWNGc5SG53UTB5N21YNmE3MmxpSVZpdUpZb19Yb3RRNDliWlhTVlBIQlVkVXUyOXlkUHZFRXBGZlRiRGVHSWVwbVE?oc=5)
+
+---
 
 ### [SABRINA Meta-Analysis Evaluates Stereotactic Ablative Radiotherapy in Oligometastatic Breast Cancer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
 
@@ -497,46 +537,6 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUl
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTFA1VGl6ZC1GelNvV0hTTGxHaW1yU1NZOWwtYjdrYWxUeDZYTUI1Zk13YVB5MDFOY3ZienBpelFMWGVBRnVlZ0ZDeUNyYXVtSm1CbFpCSXZJTzJDN0dUSkdWSWlkUHQ5aDdrYnB6UFU1andYbW00?oc=5)
-
----
-
-### [What Changes After SABCS 2026? Top 10 Major Insights Reshaping Breast Cancer Treatment](https://news.google.com/rss/articles/CBMiZEFVX3lxTE11djFCWFpFNC0xOXZlN2twdHBKRXpqWmFWTGVNUHJodFdhSVJwVi1qWHhYNF9iNnB4cHB6TXpGSGRfU0NoUEhJMVJZbkdScEFmYV9DTklYblVzNFVJdEFGLTVjejk?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE11djFCWFpFNC0xOXZlN2twdHBKRXpqWmFWTGVNUHJodFdhSVJwVi1qWHhYNF9iNnB4cHB6TXpGSGRfU0NoUEhJMVJZbkdScEFmYV9DTklYblVzNFVJdEFGLTVjejk?oc=5)
-
----
-
-### [She stopped treatment for Stage 4 breast cancer. She’s still okay. - The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
-
----
-
-### [Ovarian Cancer Review Links Tumor Histotypes to Targeted Therapy Evidence](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0E1M2s3aEZqYTBQM3RoY25CNDZKT1lnbFJuSFNoTkpnM3lXQ3FmYUFZY2lHZndHZEx5ajFWNWVwTjFBWnZQSTBud094cVJaSTBwLTU3QTZWQjBGcUZZbE1VcGc4Qmg1MEp5em1seFVSX2tmbFBiUVFKRnNNMldTMTFsQWhNRDVaTjB3UDdNXzB0NnBRdmNNOGtmdy1XOUk?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0E1M2s3aEZqYTBQM3RoY25CNDZKT1lnbFJuSFNoTkpnM3lXQ3FmYUFZY2lHZndHZEx5ajFWNWVwTjFBWnZQSTBud094cVJaSTBwLTU3QTZWQjBGcUZZbE1VcGc4Qmg1MEp5em1seFVSX2tmbFBiUVFKRnNNMldTMTFsQWhNRDVaTjB3UDdNXzB0NnBRdmNNOGtmdy1XOUk?oc=5)
-
----
-
-### [Dr Bachelot on AI-Based Risk Stratification in High-Risk, Node-Positive, HR+/HER2– Breast Cancer](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnk0STVMYW83UkluRC1hbDNmbzJCbjRvNU83Nzh3a3U1d0ozMm1ZTkVRLS16Uk9rYjJ0TnBKZDl2OHhzc29yM2VJTVJEMlRTSEd3UVJKV0dhYWcxOGFIeDhVUlAtTTJFZzhNUUtXb2JmU2xOYTBXZERXTkRzR08tNDM2U2ZyaUVlZF9lQ1Yya1R6UTFMTXJYVkFDRlRHcjNOMVpub1Fld3QwcHp1SXllWS1RU0M3aHFpU2xiT3hB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnk0STVMYW83UkluRC1hbDNmbzJCbjRvNU83Nzh3a3U1d0ozMm1ZTkVRLS16Uk9rYjJ0TnBKZDl2OHhzc29yM2VJTVJEMlRTSEd3UVJKV0dhYWcxOGFIeDhVUlAtTTJFZzhNUUtXb2JmU2xOYTBXZERXTkRzR08tNDM2U2ZyaUVlZF9lQ1Yya1R6UTFMTXJYVkFDRlRHcjNOMVpub1Fld3QwcHp1SXllWS1RU0M3aHFpU2xiT3hB?oc=5)
 
 ---
 

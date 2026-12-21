@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Baclofen News
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
-2026-12-20 <span class="news-indication-tag">ADHD</span>
+2026-12-21 <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 

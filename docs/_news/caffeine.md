@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>46 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>49 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (49)
 
 ### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
 
@@ -132,6 +132,16 @@ Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Severe Headache at 20 Leads to Stroke From Rare Cerebral Venous Sinus Thrombosis](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">headache</span>
+
+<span class="news-basis">Link: “headache” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
+
+---
+
 ### [When Nerve Pain Won't Go Away: A Look at Advanced Treatments - Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">nerve pain</span>
@@ -139,6 +149,26 @@ Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L4)</span>
 
 Source: [Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
+
+---
+
+### [Recurrent Thunderclap Headache, Visual Loss, and Multifocal Intracranial Stenoses](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQemcwQm9YMHM5MHRGeEFuaDQtT19GNjY5c1hCVXluTVVoelFXV3hBbGg1WFhEMnd2dldXXzZSN3pNUGVPWnJZWU5ETmNFZzJremlKdWktUlVBN0J2OEtSek5GaHgzNmg0RDlLMFplLUhDTjl3ZGpIVXNCY1o3ZXdyOFFwcUtBNkdlU3k3MW1mcFJqbFhsTi1BbGpMclZWeFJoNFNreE81UVZPU0M0QzJJZHRhUDhST216MHJZZG1JOHhXUjRFd2RXdWFBUmhWcm5uZlBuM1RmbTRqSTg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">headache</span>
+
+<span class="news-basis">Link: “headache” → original (approved) indication</span>
+
+Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQemcwQm9YMHM5MHRGeEFuaDQtT19GNjY5c1hCVXluTVVoelFXV3hBbGg1WFhEMnd2dldXXzZSN3pNUGVPWnJZWU5ETmNFZzJremlKdWktUlVBN0J2OEtSek5GaHgzNmg0RDlLMFplLUhDTjl3ZGpIVXNCY1o3ZXdyOFFwcUtBNkdlU3k3MW1mcFJqbFhsTi1BbGpMclZWeFJoNFNreE81UVZPU0M0QzJJZHRhUDhST216MHJZZG1JOHhXUjRFd2RXdWFBUmhWcm5uZlBuM1RmbTRqSTg?oc=5)
+
+---
+
+### [Severe headache, fainting: Beware of complications from a ruptured cerebral aneurysm.](https://news.google.com/rss/articles/CBMingFBVV95cUxQX0Jjd0JvamIzdEJNb3dHVXRFX2pRejNfOXpfSDk1ald0d1Q0ZFowWGZIYjFPX0l1aGFPUi1SWXNULUN4bUZRV2Q2UGhqaEMxQTFrenhRMTI2dFhDeS1LNWFrR1FZa1NSR3FSSksweTMtT2V5Qkh4Z2VnZC1FazdrZkd4Rm1weHJlTDlmNHJEY0x1UU9RZU9vaThsczQ5Zw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">headache</span> <span class="news-indication-tag">cerebral aneurysm</span>
+
+<span class="news-basis">Link: “headache” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQX0Jjd0JvamIzdEJNb3dHVXRFX2pRejNfOXpfSDk1ald0d1Q0ZFowWGZIYjFPX0l1aGFPUi1SWXNULUN4bUZRV2Q2UGhqaEMxQTFrenhRMTI2dFhDeS1LNWFrR1FZa1NSR3FSSksweTMtT2V5Qkh4Z2VnZC1FazdrZkd4Rm1weHJlTDlmNHJEY0x1UU9RZU9vaThsczQ5Zw?oc=5)
 
 ---
 

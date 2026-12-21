@@ -3,9 +3,9 @@ layout: default
 title: "headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about headache (migraine). 37 articles, 1 related drugs."
+description: "Health news about headache (migraine). 40 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about headache (migraine)?">
-<strong>headache (migraine)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
+<strong>headache (migraine)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “headache” and lists 
 </ul>
 </div>
 
-## Related News (37)
+## Related News (40)
 
 ### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
 
@@ -93,6 +93,30 @@ Source: [Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUx
 2026-12-17
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdDg0YVBZMXVNWHQ4SUh0RXVWRjRUTkpGR1N5Um1IRmQ3WXBkd3I4ZnhieVZDS0FWYkx1eVdtY3dldWRUeEhwN2IxNkpWSGhRUG5FVXp4LXNGc3k1MEpfVDFtTF9VQjlvd2F5dkY5Nkg1TDdTMzFkVFVrV2VKRlhMVmNXUHFWZjNYRF9PZTNzOENsZGtna3IwdE43NjdaZHBOblVDWDZjcTZ6X0lIQlhVZ0M3OGxZTUp1RXF2Y193?oc=5)
+
+---
+
+### [Severe Headache at 20 Leads to Stroke From Rare Cerebral Venous Sinus Thrombosis](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
+
+2026-12-16
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
+
+---
+
+### [Recurrent Thunderclap Headache, Visual Loss, and Multifocal Intracranial Stenoses](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQemcwQm9YMHM5MHRGeEFuaDQtT19GNjY5c1hCVXluTVVoelFXV3hBbGg1WFhEMnd2dldXXzZSN3pNUGVPWnJZWU5ETmNFZzJremlKdWktUlVBN0J2OEtSek5GaHgzNmg0RDlLMFplLUhDTjl3ZGpIVXNCY1o3ZXdyOFFwcUtBNkdlU3k3MW1mcFJqbFhsTi1BbGpMclZWeFJoNFNreE81UVZPU0M0QzJJZHRhUDhST216MHJZZG1JOHhXUjRFd2RXdWFBUmhWcm5uZlBuM1RmbTRqSTg?oc=5)
+
+2026-12-14
+
+Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQemcwQm9YMHM5MHRGeEFuaDQtT19GNjY5c1hCVXluTVVoelFXV3hBbGg1WFhEMnd2dldXXzZSN3pNUGVPWnJZWU5ETmNFZzJremlKdWktUlVBN0J2OEtSek5GaHgzNmg0RDlLMFplLUhDTjl3ZGpIVXNCY1o3ZXdyOFFwcUtBNkdlU3k3MW1mcFJqbFhsTi1BbGpMclZWeFJoNFNreE81UVZPU0M0QzJJZHRhUDhST216MHJZZG1JOHhXUjRFd2RXdWFBUmhWcm5uZlBuM1RmbTRqSTg?oc=5)
+
+---
+
+### [Severe headache, fainting: Beware of complications from a ruptured cerebral aneurysm.](https://news.google.com/rss/articles/CBMingFBVV95cUxQX0Jjd0JvamIzdEJNb3dHVXRFX2pRejNfOXpfSDk1ald0d1Q0ZFowWGZIYjFPX0l1aGFPUi1SWXNULUN4bUZRV2Q2UGhqaEMxQTFrenhRMTI2dFhDeS1LNWFrR1FZa1NSR3FSSksweTMtT2V5Qkh4Z2VnZC1FazdrZkd4Rm1weHJlTDlmNHJEY0x1UU9RZU9vaThsczQ5Zw?oc=5)
+
+2026-12-14
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQX0Jjd0JvamIzdEJNb3dHVXRFX2pRejNfOXpfSDk1ald0d1Q0ZFowWGZIYjFPX0l1aGFPUi1SWXNULUN4bUZRV2Q2UGhqaEMxQTFrenhRMTI2dFhDeS1LNWFrR1FZa1NSR3FSSksweTMtT2V5Qkh4Z2VnZC1FazdrZkd4Rm1weHJlTDlmNHJEY0x1UU9RZU9vaThsczQ5Zw?oc=5)
 
 ---
 

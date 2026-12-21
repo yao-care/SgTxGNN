@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>15 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [Bilateral Epididymo-Orchitis and Red Urine After Cyclosporine Initiation in Psoriasis: A Case Report With Positive Re-exposure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
 
@@ -128,6 +128,16 @@ Source: [Stomp Singapore](https://news.google.com/rss/articles/CBMivgFBVV95cUxNT
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMlpDbVpsWkJOenRET25za0lUeWJJQl80cTdDbFJXYlkyUXNRbE9MZjdYZUFrTks3S1JfSjVidzUyMmtmdnNheDdqMGxqa2t5OVY2VDhRS1Y4dVRkNjNwZGM4Smh5S2xieDhDcGdVMmhuZWN5dTJVRGx2S0ZEanBQRF84MWdmd0JDUTJ0LWYyNA?oc=5) · [KDVR](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUjZQZkhsODZpanF2a2pQdTFNeHZTclFaVWM0by1LbWZ2bldLY1hpWDVlV0tMM2R4LXVvNmpvVEhZYzRTcDU3NjlSR1ZpS1NfSl9QMGdWZkFmaFlkdFNMbGNXV1NSWkVFRkxFVENlaU4yNWo5dlQ3dGNNWkpQUUZBd0ctQ3BkdW9VcW1wbmUxOWR2cTFMaHhVektiTjFMVFdUd003Q1hQSXZ2eUZ6Vk9GSm5IaXFxaVpkREJqaEhIaGc?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5gFBVV95cUxObXhFYml5STVhV1AxWEV5LUE2Y0czdTJFdmFab1NRdEJiWVUxWlk5Qmh4eHpjdDg3azlfS0dhWHUzbktvNy1kMGZPNU1BRjgxeEY1MmNPeDh6VzNuajJWMGNsdklUYWx1SVdxV292YjNBRldKSk9JV3hPZmYyMUM3eWd2RU01cU83QUhYNWlEZkZobi1pU1pnLXJQRWJmMkZZa3ZpX1oyekdBeUQ2aHBLc2R2SVk0UGl0UjVMb2xfaXNCXzh3eVMtOGwwOGQxUzRGQnY1Yl8xY25JQWltZ3RoWk0tcW9yZw?oc=5)
+
+---
+
+### [Severe headache, fainting: Beware of complications from a ruptured cerebral aneurysm.](https://news.google.com/rss/articles/CBMingFBVV95cUxQX0Jjd0JvamIzdEJNb3dHVXRFX2pRejNfOXpfSDk1ald0d1Q0ZFowWGZIYjFPX0l1aGFPUi1SWXNULUN4bUZRV2Q2UGhqaEMxQTFrenhRMTI2dFhDeS1LNWFrR1FZa1NSR3FSSksweTMtT2V5Qkh4Z2VnZC1FazdrZkd4Rm1weHJlTDlmNHJEY0x1UU9RZU9vaThsczQ5Zw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">headache</span> <span class="news-indication-tag">cerebral aneurysm</span>
+
+<span class="news-basis">Link: “cerebral aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQX0Jjd0JvamIzdEJNb3dHVXRFX2pRejNfOXpfSDk1ald0d1Q0ZFowWGZIYjFPX0l1aGFPUi1SWXNULUN4bUZRV2Q2UGhqaEMxQTFrenhRMTI2dFhDeS1LNWFrR1FZa1NSR3FSSksweTMtT2V5Qkh4Z2VnZC1FazdrZkd4Rm1weHJlTDlmNHJEY0x1UU9RZU9vaThsczQ5Zw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "cardiomyopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiomyopathy. 12 articles, 1 related drugs."
+description: "Health news about cardiomyopathy. 14 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # cardiomyopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about cardiomyopathy?">
-<strong>cardiomyopathy</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>cardiomyopathy</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “cardiomyopathy” and 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Top 5 Most Read Cardiomyopathy Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMifEFVX3lxTE1VRUlOS1BJNVRpbHZDQW9hWlItTjM1dlByTjlWcTByQThtR0ZsUHAzeEFSOWlOQzlsU1hGaTRLSk82M1Z2VzVrOFM0VUdjeHhqcm9DeEZVTVhWSnBzM1RTWmxIQTdxQmtUdkFKTlJHZVU1ckRyNUplTUFGOGI?oc=5)
+
+2026-12-19
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMifEFVX3lxTE1VRUlOS1BJNVRpbHZDQW9hWlItTjM1dlByTjlWcTByQThtR0ZsUHAzeEFSOWlOQzlsU1hGaTRLSk82M1Z2VzVrOFM0VUdjeHhqcm9DeEZVTVhWSnBzM1RTWmxIQTdxQmtUdkFKTlJHZVU1ckRyNUplTUFGOGI?oc=5)
+
+---
+
+### [Role of Cardiovascular Magnetic Resonance in Differentiating Takotsubo Cardiomyopathy From Myocarditis: A Narrative Review](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT21BSW51RHF0MDN6RWd4c1Y0SXMyN01fTjI4NU1LcHVuVVVMbHdBd0JhbnFHSW9GTFhZMjBra2o2Nl9Ud3ZIUzRaSGtHSWwxYktydE9zQWNPbDlZbGloRlRmOU9INlpjWW10Y0FhSHdjLS1LYWNxTHg1YU9kWHIyZDRJc0NRbDBibWdDYk5PSjRzMkduR19EV1lRVi1XRlhJUXlodFpvaXZVam9VY0tuRU9HVWRyZ1dCQlVEMjRaUU5TMk5aX3UzZS1wSG5rQlMtUF83dTBCMW5DS2FWMzAtYl9BMTNMQWpqcUZrbnBMMUV1QQ?oc=5)
+
+2026-12-19
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT21BSW51RHF0MDN6RWd4c1Y0SXMyN01fTjI4NU1LcHVuVVVMbHdBd0JhbnFHSW9GTFhZMjBra2o2Nl9Ud3ZIUzRaSGtHSWwxYktydE9zQWNPbDlZbGloRlRmOU9INlpjWW10Y0FhSHdjLS1LYWNxTHg1YU9kWHIyZDRJc0NRbDBibWdDYk5PSjRzMkduR19EV1lRVi1XRlhJUXlodFpvaXZVam9VY0tuRU9HVWRyZ1dCQlVEMjRaUU5TMk5aX3UzZS1wSG5rQlMtUF83dTBCMW5DS2FWMzAtYl9BMTNMQWpqcUZrbnBMMUV1QQ?oc=5)
+
+---
 
 ### [Genetic Study Maps Opposing and Shared Cardiomyopathy Risks](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFZ4NkZhclJNZjl0azlZbDdsX09SV1ZUVjVBalpzZUxoNVlkTGtyN0V4cGJmNWh4WjY4X0tWUk9LNEFlQ2dVcVRfYThsZ3d2X202RXNxSXBDWGRuaVZBMnQydmZDNlFrNWlKRVFkX3ZRNEtBdHo1aGdhMGJnZlFPNWU0V19DNDBuZkFMZg?oc=5)
 

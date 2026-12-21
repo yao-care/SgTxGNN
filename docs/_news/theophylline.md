@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Theophylline News
@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Theophylline with the latest
 </div>
 
 ## Related News (50)
+
+### [Integrated Diagnostic Approach Identifies Undiagnosed Cardiovascular Conditions in 31.4 Percent of COPD Patients](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR3g1eGFRb0tNdG5qUmc4amVPSENuT1pvTHEzU0FGSVBpNTVoLW9CZUlENDNtdU9nRy1CaXNMaEx0Q0xuWUQ2VGFEZEhGYUdBV3hvbmJXbWpGX3FfRThhaHR1dmNtay0wV0o5UVRtUkxlbFB0WUlyWjAyaDZIN1A1UVFRbHRwLWppSnRPeVlzWmp4UVFDcEl1WXVXX2poVk1hYTIwUnZwS1Fla1o1WnIxVEhNZ3NPZ3d1cWpLV0lMQ2w1REgwVC11Qkl5U0FvRGJtdTRrUzRtNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [www.geneonline.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR3g1eGFRb0tNdG5qUmc4amVPSENuT1pvTHEzU0FGSVBpNTVoLW9CZUlENDNtdU9nRy1CaXNMaEx0Q0xuWUQ2VGFEZEhGYUdBV3hvbmJXbWpGX3FfRThhaHR1dmNtay0wV0o5UVRtUkxlbFB0WUlyWjAyaDZIN1A1UVFRbHRwLWppSnRPeVlzWmp4UVFDcEl1WXVXX2poVk1hYTIwUnZwS1Fla1o1WnIxVEhNZ3NPZ3d1cWpLV0lMQ2w1REgwVC11Qkl5U0FvRGJtdTRrUzRtNA?oc=5)
+
+---
+
+### [Multi-omics insights on the disease trajectory linking COPD and lung cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wUzJleUxJMU9HanFOMzIxdFVBUGw1SjlQcmxnT0ZHS0JHSDVfR3ZsWEFvN2g1U3Q2WjVzZEozTDQ3d25zcEZZdGxOWG5pbjJleUJUaWdPTXo5ZlRxUUpF?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wUzJleUxJMU9HanFOMzIxdFVBUGw1SjlQcmxnT0ZHS0JHSDVfR3ZsWEFvN2g1U3Q2WjVzZEozTDQ3d25zcEZZdGxOWG5pbjJleUJUaWdPTXo5ZlRxUUpF?oc=5)
+
+---
 
 ### [Joanne was banging on her bedroom floor because she could not breathe before doctors finally took her symptoms seriously. 💔😢
 
@@ -535,26 +555,6 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTH
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMkdFZF81VE1ZSjFqUFVOcDIwRmtneE1NSzVBOWVsbkJnZ3cxaS0tSHJFWUxuQmVsdmY5VXBmTTNSYk9vWDFENEtuR09rVXd6YzN0cWQ2ZWI1ZWFsX284cXRyYm1EUGNPbUxzVjVKMDRGWi1vaEkzLUp0cTQ5YlR5b2Fnd0NWWmhmZjRDdi03RWpSdGNoZ2VkM0FNMlFKV1R3cUxBOXlWc043ekRRdmfSAbMBQVVfeXFMTi0zMmJoLWk2YW5EcUYzcEhRVk5oUmtDdW1lYkZGcm50Y2RDd2x4TllTZmVYV2RNSEd5b202S3ZoRGp1VC1WODlxVHFnQk9XRDI0bk5XeHMyTmd2NHc5QjdCblE0Z1pZQ1pWeG0xR3ZFeG9LWXEydTQ0cndLZmI5VXVqVC1TaUxwSFoxTjFiZVNRV1J1NFU5QzM1VVV6bmRhNGEzTGstQXA3eFltd285U0dxbHc?oc=5)
-
----
-
-### [Is Christmas Tree Allergy a real thing? - American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcWZxdmhJTFBqRFNpLVM0OWs2d04ycE5PS21JOUhpOVljZURwT0VvOWZCNWpzYjA4TXVrTlZPRm9wMUZxQnc5QWk5OFlVVlBtSi00SUYxZlRtX2VUUnpvZDE4NnR1ZE9QZWlNa2R1WEx0N28?oc=5)
-
-2026-12-11 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcWZxdmhJTFBqRFNpLVM0OWs2d04ycE5PS21JOUhpOVljZURwT0VvOWZCNWpzYjA4TXVrTlZPRm9wMUZxQnc5QWk5OFlVVlBtSi00SUYxZlRtX2VUUnpvZDE4NnR1ZE9QZWlNa2R1WEx0N28?oc=5)
-
----
-
-### [Flu and respiratory illnesses: What to know this holiday season - Cville Right Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWRFYjdpM0FCRUVlUUlWNmNzLWlmRG1yanZVSURKRERDUDhTY3YwT1phUkFxc1JaemEzU1lOUTBkeER5SGFJZ3RJNmxPN2oyWUhnUlFRRnlyQXhjTlBuSmJUY21LQzlFNlppcERzX2VVLXpjczRvR2RXOEZKQzNmWUV4aXd4cVVhcXNGbVVfbVRIOGphWXNqam5VWHVxRTBqaVZwUg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Cville Right Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWRFYjdpM0FCRUVlUUlWNmNzLWlmRG1yanZVSURKRERDUDhTY3YwT1phUkFxc1JaemEzU1lOUTBkeER5SGFJZ3RJNmxPN2oyWUhnUlFRRnlyQXhjTlBuSmJUY21LQzlFNlppcERzX2VVLXpjczRvR2RXOEZKQzNmWUV4aXd4cVVhcXNGbVVfbVRIOGphWXNqam5VWHVxRTBqaVZwUg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prednisone. 9 predicted indications."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Prednisone News
@@ -193,6 +193,16 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXF
 
 ---
 
+### [Seven-Patient Series Maps GAD65 Antibody Findings in Neurological Autoimmunity](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYlFaa0phRzVHOTF6M2FHZGNIdnY3WURTMlhGRVFEd0Jlc3YzUVREQ21lMUxfUHdxRmlUejBfZl9IMFpXZnljaTRJZjFOVFdCNFg1d0sxSXFmSkEyZVNkUF91b2RTMWd2YjFtY0I4NzUxLXpKWi1IT0pPTVhmUnc1Vm5VRWlnVGRtYllhUDctcExENnVDZ1VWSldSNWJkeVlweUUwN1BB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYlFaa0phRzVHOTF6M2FHZGNIdnY3WURTMlhGRVFEd0Jlc3YzUVREQ21lMUxfUHdxRmlUejBfZl9IMFpXZnljaTRJZjFOVFdCNFg1d0sxSXFmSkEyZVNkUF91b2RTMWd2YjFtY0I4NzUxLXpKWi1IT0pPTVhmUnc1Vm5VRWlnVGRtYllhUDctcExENnVDZ1VWSldSNWJkeVlweUUwN1BB?oc=5)
+
+---
+
 ### [St. Luke’s launches autoimmune neurology program to diagnose, treat complex neurological disorders - WRNJ Radio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVdqYXhtNkwxNFI0VGtuWG5YN0tlckE5ZVExNDVNZms2RjJtWXdOQXk5ektQQjk2azVQVkFSbUFUUzB3dzJKYnRYdFBFd1diNWJYOWNRZGFvT0wxNzM2U0tscWpDcFhwOFVqRFZBRVUtOFYwY0EzSDhjdFdfOVVsM3IydC04bVByY3FQVHA3SExBa1cxYUJsd1B2VkNvVTc1T0NyRHVYQ1NWWFpMenAwNVRkVWc0S3pmTWc?oc=5)
 
 2026-12-17 <span class="news-indication-tag">autoimmune</span>
@@ -240,6 +250,16 @@ Source: [The Conversation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxP
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeG9ndl8wUy1oMUNVTmE5SC1GaFdHM2xYUUpJdlVkTDZlSUM5cFIyeGd2N05QaHozMUg2czV4UTR0dGh2SWR5dGc1WC1xWW01bDg2dHlWd3k2Z0hNWDYwTXZVZmJOYjFJQlp0eWQyUnpzZnV2OHJnbnExQUotczd4cmpvbldpeGdvYUt5RnFyQmNUQVZJWGdqeG5QdzRTZFlhajNrZkt1eDNha1AwQm5icWp3QUhEOGN3a0NNVXhCTTR1S2lmRWx0Y0pfdjQ?oc=5)
+
+---
+
+### [The Mysterious Jerks: Unmasking the Neurological Masquerade of Hypomagnesemia](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcUllbzViVjQwdnhKZ1hqaURmRFp5b3lOS1l2aVdEU3lZX1Y5eWF3Y0dhWmFlZUFsbUFldnJoRFhBY3k0YUM4cnl5eEJDN2FkVTFYcDRYbFBreDJseGk2REdrbUNLcWd4MDVQRjRuT0p0ZDhFOC0xMzd3ZjJJMHZaWF96YUNFWVl5ZzJ0elpzZE9qbjhXeUNjeWxBdFhCQjRFb2xDajVVNDVQbEpEbEN5UQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcUllbzViVjQwdnhKZ1hqaURmRFp5b3lOS1l2aVdEU3lZX1Y5eWF3Y0dhWmFlZUFsbUFldnJoRFhBY3k0YUM4cnl5eEJDN2FkVTFYcDRYbFBreDJseGk2REdrbUNLcWd4MDVQRjRuT0p0ZDhFOC0xMzd3ZjJJMHZaWF96YUNFWVl5ZzJ0elpzZE9qbjhXeUNjeWxBdFhCQjRFb2xDajVVNDVQbEpEbEN5UQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
-
----
-
-### ["I work with very sweaty men" - Female WWE Star Reveals Why She Turned Down Treatment Gor Her Autoimmune Condition](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVXFndUNpUGhIRDFuWGZvU24yN3JVbGVkczEyUlVQTVIwaE1xRW1VbW1EenVrUk44cmhmRy1rV1FuSEY4M3Bob09qV25yem5FbVRYb3NyRXVaUm9vOVlrYUNNdnQzZkVhLW5NY3lIUENpTHljNmw5dzk0U0thN0ZFTV9NSmYzaFRMbW1oc3NRZ1N0QUNCTC1pcFFqN0liXzVJZVByeFE1SDJKM21kaVhUdWl2Y2k3cEVrMklfWjF1T3FydlNRTnVEVDBmUm0zUW5EV3RB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVXFndUNpUGhIRDFuWGZvU24yN3JVbGVkczEyUlVQTVIwaE1xRW1VbW1EenVrUk44cmhmRy1rV1FuSEY4M3Bob09qV25yem5FbVRYb3NyRXVaUm9vOVlrYUNNdnQzZkVhLW5NY3lIUENpTHljNmw5dzk0U0thN0ZFTV9NSmYzaFRMbW1oc3NRZ1N0QUNCTC1pcFFqN0liXzVJZVByeFE1SDJKM21kaVhUdWl2Y2k3cEVrMklfWjF1T3FydlNRTnVEVDBmUm0zUW5EV3RB?oc=5)
-
----
-
-### [US programme declines to advance 14 petitions on autoimmune conditions - London Daily News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2FpVkYtMVl2RjE4Z25rQmJpWXVTbFZFOENvX0pvU2hZNXU0ek0wbWY4UnQybzd6am50cUlza0tyRGtoMENRS1VnMHhPeG9nc1BhdnNDQVFIWHdLTUlhNUdud0xFQmYzWU9oVVlpSkFnVTJJejl4dnR3QzgyV0oyT2gweHdEdEVUYTdIMjRIa2dpU01lZE1DUTFjUDgtNGo5YlE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [London Daily News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2FpVkYtMVl2RjE4Z25rQmJpWXVTbFZFOENvX0pvU2hZNXU0ek0wbWY4UnQybzd6am50cUlza0tyRGtoMENRS1VnMHhPeG9nc1BhdnNDQVFIWHdLTUlhNUdud0xFQmYzWU9oVVlpSkFnVTJJejl4dnR3QzgyV0oyT2gweHdEdEVUYTdIMjRIa2dpU01lZE1DUTFjUDgtNGo5YlE?oc=5)
 
 ---
 
