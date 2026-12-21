@@ -132,6 +132,16 @@ Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CB
 
 ---
 
+### [When Nerve Pain Won't Go Away: A Look at Advanced Treatments - Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L4)</span>
+
+Source: [Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
+
+---
+
 ### [Severe Headache at 20 Leads to Stroke From Rare Cerebral Venous Sinus Thrombosis](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
 
 2026-12-16 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">headache</span>
@@ -139,16 +149,6 @@ Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “headache” → original (approved) indication</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
-
----
-
-### [When Nerve Pain Won't Go Away: A Look at Advanced Treatments - Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">nerve pain</span>
-
-<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L4)</span>
-
-Source: [Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
 
 ---
 

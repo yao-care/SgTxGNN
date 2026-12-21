@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Trabectedin with the latest 
 
 ## Related News (50)
 
+### [T-DXd, ADCs and Trial Access in Breast Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0hpSkdnd3pxRDJtSnZ4TkgtdDVXSTZXVHJ6em93dzhGdEpqMHRkTDFNVV9GRHU4eFZDWnh3YmlqM2xMQmM5OHFFUzdjcFJpanlUcGlEYVIwSzJMUjZVaEtBcVRBYi03dWdQZm13UFJENUhRRzluVnEta29PQ2U1VExKUWkzOGc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0hpSkdnd3pxRDJtSnZ4TkgtdDVXSTZXVHJ6em93dzhGdEpqMHRkTDFNVV9GRHU4eFZDWnh3YmlqM2xMQmM5OHFFUzdjcFJpanlUcGlEYVIwSzJMUjZVaEtBcVRBYi03dWdQZm13UFJENUhRRzluVnEta29PQ2U1VExKUWkzOGc?oc=5)
+
+---
+
 ### [New Data Inform About Breast Cancer Locoregional Recurrence - Cleveland Clinic](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2ZLMG1ZamIwUmRuMkdiS19ZSTFXMEo3bVc1cWlXb05IYXVlTG93MEZBOGNoUzFrbndxNmdCTWxKeExjbXMxeHdiZUlLV0drajRCMEtHdDdldmNLZU95NFcxaEVIUDJCckJac09samVTMDJqVHcyNG9RSGNaS0stamhFdVBmWGpNQkVXQm8yY2xJSFZHUGo3SllzYlE3Zw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -522,16 +532,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvWVB
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUXdjOEhTR09LdUhheV90MkJ0M0pzdFlBejR3OFUxUzE1SzZLM21ta2Y2a0ozMjg4WjNvaEVpN2l6aEJVOTZxUXJ6cXc4VHZWUUJ0U1JBNllBSllvUmpabV95V2JLRUdvYXFDNzVjV0xkRFJHRWcwTTAwT1pzVTlSUnhyN3BQWElEbXc3cVJQRGk1Q2pIQkUtVzJDakpFZHNuQTJBWVZwTHpOel92Tjg0?oc=5)
-
----
-
-### [Swapping Payloads Needed for Sequential Antibody-Drug Conjugate Use in Breast Cancer, Study Suggests](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3B0aUVkQnpyVEhFbkZDdkZIVUNJOFdlTEFLX2NKMXhmc2dael9xVGVxeDR1UDgzSnBJMjhuc2tLZTVVcU9LTzBxUEI4cEZxYUxUVThGSWRXWFJrWEdEVnFaS0djcmhMWnFJWENVN3MyWlJhSDVid3huNU8xcXluTnlrUGFHNTZBQ1pSbjl6b2F0cmx5QklfTmRNcnVacjNRdEFHQg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3B0aUVkQnpyVEhFbkZDdkZIVUNJOFdlTEFLX2NKMXhmc2dael9xVGVxeDR1UDgzSnBJMjhuc2tLZTVVcU9LTzBxUEI4cEZxYUxUVThGSWRXWFJrWEdEVnFaS0djcmhMWnFJWENVN3MyWlJhSDVid3huNU8xcXluTnlrUGFHNTZBQ1pSbjl6b2F0cmx5QklfTmRNcnVacjNRdEFHQg?oc=5)
 
 ---
 

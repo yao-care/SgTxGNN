@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 24 articles, 2 related drugs."
+description: "Health news about ovarian cancer. 32 articles, 2 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (32)
+
+### [ERNA Files IND for ERNA-101 Ovarian Cancer Cell Therapy](https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0l4Qm1zelZ0OTJMdU9reGlUSjJ2NUJCT0xqS2JOTkJpVlhFVkZQWGN1QTJORXV0UVBwU0hZaHc1MFJmWUh3emdsVzZEZTQ3WWJaaW8tcjZ3eXo0emNqLWFkN2JwdVNPRnNVR2U0WldoWlNXel90LUdGMmMyNjFFVFdnR3pFMWo2Yl9WQ3BiejVLLU10eFJQYw?oc=5)
+
+2026-12-21
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0l4Qm1zelZ0OTJMdU9reGlUSjJ2NUJCT0xqS2JOTkJpVlhFVkZQWGN1QTJORXV0UVBwU0hZaHc1MFJmWUh3emdsVzZEZTQ3WWJaaW8tcjZ3eXo0emNqLWFkN2JwdVNPRnNVR2U0WldoWlNXel90LUdGMmMyNjFFVFdnR3pFMWo2Yl9WQ3BiejVLLU10eFJQYw?oc=5)
+
+---
+
+### [Ernexa files IND for ovarian cancer cell therapy ERNA-101 By Investing.com - Investing.com India](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQjgxUTRnZUpHUEVjVUV5ekthU1F0bEwyZk1mazlfVUlqMVVWa3J0MVl6U281cnowSFlCbUl6ZUE3TVU4aTdyaWdDbFFSNDZkRTRHeDQ0OUkxTk9qcVhpTlhKRmhMRHJ0TC0tcEtPMWttc1RoQTFSbFhKRFRPSEs0WGdnR2d4NldoQWRnM2p6c3RQOFFkTTFFYmJObXNKQ2hpZDFrT3pKRU9zMDUzWGY3VVhPX3l4UVhF?oc=5)
+
+2026-12-21
+
+Source: [Investing.com India](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQjgxUTRnZUpHUEVjVUV5ekthU1F0bEwyZk1mazlfVUlqMVVWa3J0MVl6U281cnowSFlCbUl6ZUE3TVU4aTdyaWdDbFFSNDZkRTRHeDQ0OUkxTk9qcVhpTlhKRmhMRHJ0TC0tcEtPMWttc1RoQTFSbFhKRFRPSEs0WGdnR2d4NldoQWRnM2p6c3RQOFFkTTFFYmJObXNKQ2hpZDFrT3pKRU9zMDUzWGY3VVhPX3l4UVhF?oc=5)
+
+---
+
+### [Ernexa Therapeutics files IND for ovarian cancer cell therapy](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUWtDajZFUlBoaWlEVE5QZDFZR0lJd1drdTFuaHdEWnJoNkJqSFRGOUlLUDZpQ3hnbjFYbnRUQ1hjY0kyTm9nYlZidVFuRDFhUUQ0d2ZEeHZwMmR0azlOdHZyNWVRVWJZaEhpaXYwbkhjS1hyMURQNFVYNHJrcVNWaWtraWhWUF9OeHAtUlg5S2p2MENER2JUQU5lNVA0LU5McEh4Nk1EdnRRQ3VVWDNVYnJPNnV0Wkd4V1U1Yw?oc=5)
+
+2026-12-21
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUWtDajZFUlBoaWlEVE5QZDFZR0lJd1drdTFuaHdEWnJoNkJqSFRGOUlLUDZpQ3hnbjFYbnRUQ1hjY0kyTm9nYlZidVFuRDFhUUQ0d2ZEeHZwMmR0azlOdHZyNWVRVWJZaEhpaXYwbkhjS1hyMURQNFVYNHJrcVNWaWtraWhWUF9OeHAtUlg5S2p2MENER2JUQU5lNVA0LU5McEh4Nk1EdnRRQ3VVWDNVYnJPNnV0Wkd4V1U1Yw?oc=5)
+
+---
+
+### [Ernexa Therapeutics - Submits Ind Application To FDA For Erna-101 For Ovarian Cancer](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVnNqbmVzbVdGVk55b3lwbFgtNTlidDVqQkx0V3BBZklWR0x0UzdZV2tQeVNGZXhrWlg1cGxIbnY4Wkp2RlMzQ1VkMkhmVml5NmFHS3FwdUxhazVad1dITjN2V0REZmN3X3FiRTVVVmZMdzRPZUxNblNudHZ3RTlldUpEc3N6MkNucy1zSXR3eUx0NXVpNE5GQy1RZnNLR0RWdk1pOHJid1hEZEhiM3I0Q2xqWTFvQ2prX1ZjWWpqNW82SkJQazNncE5jTzAxNmM4NmJudWhLeGRtLVhHVmZ5UnY4U1ktM00?oc=5)
+
+2026-12-21
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVnNqbmVzbVdGVk55b3lwbFgtNTlidDVqQkx0V3BBZklWR0x0UzdZV2tQeVNGZXhrWlg1cGxIbnY4Wkp2RlMzQ1VkMkhmVml5NmFHS3FwdUxhazVad1dITjN2V0REZmN3X3FiRTVVVmZMdzRPZUxNblNudHZ3RTlldUpEc3N6MkNucy1zSXR3eUx0NXVpNE5GQy1RZnNLR0RWdk1pOHJid1hEZEhiM3I0Q2xqWTFvQ2prX1ZjWWpqNW82SkJQazNncE5jTzAxNmM4NmJudWhLeGRtLVhHVmZ5UnY4U1ktM00?oc=5)
+
+---
+
+### [She was diagnosed with ovarian cancer at 14 and recovered without chemotherapy. Then, at 17, she identified a material that cleans water using sunlight - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwJBVV95cUxORFpjbGRzbzVveGJOQlhGZ1VBVVdQX3lTQkZnZ1V4YzZMNFA5TmF5REp6aW16UGpUNDlTcG8yUEJnY1FnTkJPZlpJd3NtYzV6Ym9CbEdkZGp3VVZfc19qRXBOXzljRjBiQXF4NWxkeHpYb0VwSFNUc1pMTWFURG5EenVVSWRkVXNUSFFvTUhYRF9kVnd5dF9QZ0hfcWJaeHBCeHJzb2dVR0JNMGV5SnplbkhvdmRqbTQ5WXdnUmRpcU8tZlBvMzR0emtHcGo3a05pLVlTa19YM1I5ZDdzU3dNaURUUXg2aXphWmZaMGkwVXdibzVFT210S0pOYVhEUnJRVjQ0NnlfT25lN1l5RWVyZ0o1Z1Z1Y3dkQVhGRHZxQjVVSU5KV2ZiWE5palpDZHpXWGVTWGhMVQ?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwJBVV95cUxORFpjbGRzbzVveGJOQlhGZ1VBVVdQX3lTQkZnZ1V4YzZMNFA5TmF5REp6aW16UGpUNDlTcG8yUEJnY1FnTkJPZlpJd3NtYzV6Ym9CbEdkZGp3VVZfc19qRXBOXzljRjBiQXF4NWxkeHpYb0VwSFNUc1pMTWFURG5EenVVSWRkVXNUSFFvTUhYRF9kVnd5dF9QZ0hfcWJaeHBCeHJzb2dVR0JNMGV5SnplbkhvdmRqbTQ5WXdnUmRpcU8tZlBvMzR0emtHcGo3a05pLVlTa19YM1I5ZDdzU3dNaURUUXg2aXphWmZaMGkwVXdibzVFT210S0pOYVhEUnJRVjQ0NnlfT25lN1l5RWVyZ0o1Z1Z1Y3dkQVhGRHZxQjVVSU5KV2ZiWE5palpDZHpXWGVTWGhMVQ?oc=5)
+
+---
+
+### [Detecting ovarian cancer early](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51WUhLRnlWaEt6VnQyNTFFUS1ZUFBkUFB6dHJiek15RURUMVJieE5yVzFpVXE2RDRZR1M4bjZqOVZlanJqSFUzbDdtV3RyMkJwU0RMNlVFbFFnOVNPWE9F?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51WUhLRnlWaEt6VnQyNTFFUS1ZUFBkUFB6dHJiek15RURUMVJieE5yVzFpVXE2RDRZR1M4bjZqOVZlanJqSFUzbDdtV3RyMkJwU0RMNlVFbFFnOVNPWE9F?oc=5)
+
+---
+
+### [Majority of ovarian cancer cases in Malaysia detected at stage 3 or above - NST Online](https://news.google.com/rss/articles/CBMi6wFBVV95cUxORGJOaExvdFQxY3RNZjJycC1XbHVaYmJLemlRcktTaUdhUVV5LU1GNTRkbUZUdnB2bnJjdS0tcERLVDZqZkoydzY4UjluaGRLaHlES185elotdWhxSUNYWG13TWxBLWlkUjRkUWV5Mzl1Wk9jdlM3T1Q5b015M1JsbHJ6alNrVEUwejNaVHJnUlp5ejdWZ29qQU5nNjNTbTV3bHlxcl9YaldjWmpWaG9uSjludmh4cVB1a3hDb2hTOHp0QlRHb04zR3RqSl92OHFUVExObWpLY2ZPY1hnNmowTzdXRG5YNEQ1S19j0gG6AUFVX3lxTE9yZTRJWC11X2RsdkJ2S24tNzdxem95V0N1U2l4bFNXdlZTZUFxQy1GRHN0UXZ3NmVTcEhWMEFTbW5Cd2Z3dF94My1CVVF5U2czRE9lWWNwMU9Zbkd5bXdaeHJhT0h6UXg0SGdidnhrMy04REphVVhpZll3eFNjMVJfX2ZOdTBkNE9zZkcyTHFnRjRZWVNvMm1mU0FkNVhCLW9sNWk0czVpaGRTY2RNVndpa1lQWVBzLWwyUQ?oc=5)
+
+2026-12-21
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMi6wFBVV95cUxORGJOaExvdFQxY3RNZjJycC1XbHVaYmJLemlRcktTaUdhUVV5LU1GNTRkbUZUdnB2bnJjdS0tcERLVDZqZkoydzY4UjluaGRLaHlES185elotdWhxSUNYWG13TWxBLWlkUjRkUWV5Mzl1Wk9jdlM3T1Q5b015M1JsbHJ6alNrVEUwejNaVHJnUlp5ejdWZ29qQU5nNjNTbTV3bHlxcl9YaldjWmpWaG9uSjludmh4cVB1a3hDb2hTOHp0QlRHb04zR3RqSl92OHFUVExObWpLY2ZPY1hnNmowTzdXRG5YNEQ1S19j0gG6AUFVX3lxTE9yZTRJWC11X2RsdkJ2S24tNzdxem95V0N1U2l4bFNXdlZTZUFxQy1GRHN0UXZ3NmVTcEhWMEFTbW5Cd2Z3dF94My1CVVF5U2czRE9lWWNwMU9Zbkd5bXdaeHJhT0h6UXg0SGdidnhrMy04REphVVhpZll3eFNjMVJfX2ZOdTBkNE9zZkcyTHFnRjRZWVNvMm1mU0FkNVhCLW9sNWk0czVpaGRTY2RNVndpa1lQWVBzLWwyUQ?oc=5)
+
+---
+
+### [Ovarian cancer symptoms: 4 warning signs women should never ignore - The Week](https://news.google.com/rss/articles/CBMitwFBVV95cUxORWkteTNWV1hfNHpQc05QcFhQRk5fdm5xd2xib0RqYkF2SHZGN0lua2RSWGwtSWV4MUxNMDdXSFpOLTE2ZFlpMHNETTZLY3NSM0JUeXVIRWo5MUR3N3FYVmt6bnlNZ1IyNVZ1M0hDeEhWUGFwM0FRN0lCWWVtWUZTeUdSTzZZbVpMMUNwRWtkak54TV9TcXdWSzlmb093R1h4TTJubWRyMEpIajJWWDVPLXhza2hCWUHSAbwBQVVfeXFMT0NiWDUydEtwRjlxRUpaRjdVU21oUkUxMERXZ2ZFNW1tZnNCVjFUUW9UMjR4eGFlc3h2UXRGWHhxN3hDX3Z1VzJnaGx6bjBtRHl1WmVYdk1keUgzOVNVQ0Z2LVoyYnFQSW9VenBGMVpHX0hqUm92TFhVSWh6TWhRX1M5OU15NzFrU1lQT1FHWkJUcjB3Y1F5MnJ6RU56blI0RngxVzEwN3dueE1URGxvTVc1Z0RqRmhRbDItdDI?oc=5)
+
+2026-12-20
+
+Source: [The Week](https://news.google.com/rss/articles/CBMitwFBVV95cUxORWkteTNWV1hfNHpQc05QcFhQRk5fdm5xd2xib0RqYkF2SHZGN0lua2RSWGwtSWV4MUxNMDdXSFpOLTE2ZFlpMHNETTZLY3NSM0JUeXVIRWo5MUR3N3FYVmt6bnlNZ1IyNVZ1M0hDeEhWUGFwM0FRN0lCWWVtWUZTeUdSTzZZbVpMMUNwRWtkak54TV9TcXdWSzlmb093R1h4TTJubWRyMEpIajJWWDVPLXhza2hCWUHSAbwBQVVfeXFMT0NiWDUydEtwRjlxRUpaRjdVU21oUkUxMERXZ2ZFNW1tZnNCVjFUUW9UMjR4eGFlc3h2UXRGWHhxN3hDX3Z1VzJnaGx6bjBtRHl1WmVYdk1keUgzOVNVQ0Z2LVoyYnFQSW9VenBGMVpHX0hqUm92TFhVSWh6TWhRX1M5OU15NzFrU1lQT1FHWkJUcjB3Y1F5MnJ6RU56blI0RngxVzEwN3dueE1URGxvTVc1Z0RqRmhRbDItdDI?oc=5)
+
+---
 
 ### [She Survived Ovarian Cancer at 14—Grew up To Make Scientific Breakthrough](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnlCRGM3TlRhem1SMDU4am5fbEtsMFNsR1Y4aXZHd25Oc1BkU1VaRGVmSmlfU3ZmT0JFR3RXWktMZmF5enJTVGtEV21oRkV4SGx3ZWdpU0kyZFVpTHJ5dlZsZWFSaG82S1F6TEQ5b1BYZ25yRzdLQkVkNF9BeGFIQWlWUU9DeG9aRERXV05iUGx6ZFQwa2dzNFNVRE0?oc=5)
 
