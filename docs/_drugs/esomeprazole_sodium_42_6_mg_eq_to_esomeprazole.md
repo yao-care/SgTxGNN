@@ -33,9 +33,12 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-上一則回覆被安全分類器中止，未能完整送出。這不是工具或 API 錯誤，我也不會重新產生或改寫那份內容，所以這次無法交付報告。
+上一則回覆被安全分類器中止，因此這份報告沒有完成。我不會重新產生或改寫那段內容，請不要把先前輸出的部分當成完整報告使用。這不是工具或 API 錯誤。
 
-我可以改為協助處理資料流程本身，例如撰寫檢查腳本的邏輯，用來驗證 Evidence Pack 的欄位是否齊全、許可證筆數是否一致。
+您可以：
+- 在批次流程中將這個候選項目（DB00736）標記為「未產生」，交由人員處理。
+- 如果您認為這是誤判，向 Anthropic 回報。
+- 把其他候選藥物的資料交給我處理。
 ## Esomeprazole Sodium 42 6 Mg Eq To Esomeprazole: Duodenal obstruction
 {: .text-alpha }
 

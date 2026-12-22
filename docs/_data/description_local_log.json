@@ -186,6 +186,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-12-22"
     },
+    "anhydrous_meropenem": {
+      "tail": "In Singapore: 19 HSA registrations (19 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "anhydrous_tacrolimus": {
       "tail": "In Singapore: 26 HSA registrations (26 valid)",
       "original": "Approved use: Not recorded in the local data",
@@ -1626,6 +1631,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-12-22"
     },
+    "l-isoleucine": {
+      "tail": "In Singapore: 18 HSA registrations (18 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "l-lysine": {
       "tail": "In Singapore: 19 HSA registrations (19 valid)",
       "original": "Approved use: Not recorded in the local data",
@@ -2046,6 +2056,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "minocycline_hcl": {
+      "tail": "In Singapore: 5 HSA registrations (5 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "mirtazapine": {
       "tail": "In Singapore: 5 HSA registrations (5 valid)",
       "original": "Approved use: Not recorded in the local data",
@@ -2165,6 +2180,11 @@
       "tail": "In Singapore: 7 HSA registrations (7 valid)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "olopatadine_base": {
+      "tail": "In Singapore: 7 HSA registrations (7 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "omalizumab": {
       "tail": "In Singapore: 7 HSA registrations (7 valid)",
@@ -49983,6 +50003,34 @@
       "date": "2026-12-22",
       "from": "\"Thiamine Hcl: predicted new indication Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (evidence level L5). Approved use: Not recorded in the local data\"",
       "to": "\"Thiamine Hcl: predicted new indication Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/anhydrous_meropenem.md",
+      "date": "2026-12-22",
+      "from": "\"Anhydrous Meropenem: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Anhydrous Meropenem: predicted new indication Bacterial arthritis (evidence level L5). In Singapore: 19 HSA registrations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-isoleucine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Isoleucine: predicted new indication Gastroparesis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Isoleucine: predicted new indication Gastroparesis (disease) (evidence level L5). In Singapore: 18 HSA registrations (18 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/minocycline_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Minocycline Hcl: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Minocycline Hcl: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). In Singapore: 5 HSA registrations (5 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/olopatadine_base.md",
+      "date": "2026-12-22",
+      "from": "\"Olopatadine Base: predicted new indication Rosacea conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Olopatadine Base: predicted new indication Rosacea conjunctivitis (evidence level L5). In Singapore: 7 HSA registrations (7 valid)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
