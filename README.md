@@ -24,18 +24,18 @@ Drug repurposing predictions for Singapore HSA-approved drugs using the TxGNN mo
 | **Unique Drugs** | 1,041 |
 | **Unique Indications** | 17,184 |
 | **DDI Data** | 160,235 |
-| **FHIR Resources** | 966 MK / 4,189 CUD |
+| **FHIR Resources** | 1,093 MK / 4,189 CUD |
 
 ### Evidence Level Distribution
 
 | Evidence Level | Report Count | Description |
 |---------|-------|------|
-| **L1** | 11 | Multiple Phase 3 RCTs |
-| **L2** | 34 | Single RCT or multiple Phase 2 |
-| **L3** | 22 | Observational studies |
-| **L4** | 54 | Preclinical / mechanistic studies |
-| **L5** | 602 | Computational prediction only |
-| **N/A** | 243 | Known uses only (no new prediction) |
+| **L1** | 12 | Multiple Phase 3 RCTs |
+| **L2** | 36 | Single RCT or multiple Phase 2 |
+| **L3** | 26 | Observational studies |
+| **L4** | 61 | Preclinical / mechanistic studies |
+| **L5** | 713 | Computational prediction only |
+| **N/A** | 245 | Known uses only (no new prediction) |
 
 ### By Source
 
