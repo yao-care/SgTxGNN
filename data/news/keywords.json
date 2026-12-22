@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-04T09:24:20.833186",
-  "drug_count": 1093,
+  "drug_count": 1091,
   "drugs": [
     {
       "slug": "abacavir",
@@ -2896,17 +2896,6 @@
       "url": "/drugs/cytarabine/"
     },
     {
-      "slug": "d-biotin",
-      "name": "D-Biotin",
-      "keywords": {
-        "en": [
-          "d-biotin"
-        ],
-        "local": []
-      },
-      "url": "/drugs/d-biotin/"
-    },
-    {
       "slug": "d-glucose",
       "name": "D-Glucose",
       "keywords": {
@@ -4104,17 +4093,6 @@
         "local": []
       },
       "url": "/drugs/esomeprazole/"
-    },
-    {
-      "slug": "esomeprazole-sodium-42-6-mg-eq-to-esomeprazole",
-      "name": "Esomeprazole Sodium 42 6 Mg Eq To Esomeprazole",
-      "keywords": {
-        "en": [
-          "esomeprazole sodium 42 6 mg eq to esomeprazole"
-        ],
-        "local": []
-      },
-      "url": "/drugs/esomeprazole-sodium-42-6-mg-eq-to-esomeprazole/"
     },
     {
       "slug": "estradiol",
@@ -38188,7 +38166,6 @@
       ],
       "related_drugs": [
         "biotin",
-        "d-biotin",
         "sodium-acetate",
         "sodium-lactate",
         "sodium-sulfate",
@@ -38196,12 +38173,6 @@
       ],
       "related_basis": {
         "biotin": [
-          {
-            "name": "dyspepsia",
-            "level": "L5"
-          }
-        ],
-        "d-biotin": [
           {
             "name": "dyspepsia",
             "level": "L5"
@@ -44751,7 +44722,6 @@
         "digoxin",
         "dronedarone",
         "esomeprazole",
-        "esomeprazole-sodium-42-6-mg-eq-to-esomeprazole",
         "famotidine",
         "flecainide",
         "magnesium-carbonate",
@@ -44789,12 +44759,6 @@
           }
         ],
         "esomeprazole": [
-          {
-            "name": "duodenal obstruction",
-            "level": "L5"
-          }
-        ],
-        "esomeprazole-sodium-42-6-mg-eq-to-esomeprazole": [
           {
             "name": "duodenal obstruction",
             "level": "L5"

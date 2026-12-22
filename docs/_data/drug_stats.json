@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-22",
-  "total_drugs": 1093,
+  "total_drugs": 1091,
   "level_counts": {
     "L1": 12,
     "L2": 36,
     "L3": 26,
     "L4": 61,
-    "L5": 713
+    "L5": 711
   },
   "all_drugs": [
     {
@@ -1588,12 +1588,6 @@
       "indication_count": 9
     },
     {
-      "name": "D-Biotin",
-      "slug": "d-biotin",
-      "level": "L5",
-      "indication_count": 2
-    },
-    {
       "name": "D-Glucose",
       "slug": "d-glucose",
       "level": "N/A",
@@ -2244,12 +2238,6 @@
     {
       "name": "Esomeprazole",
       "slug": "esomeprazole",
-      "level": "L5",
-      "indication_count": 1
-    },
-    {
-      "name": "Esomeprazole Sodium 42 6 Mg Eq To Esomeprazole",
-      "slug": "esomeprazole_sodium_42_6_mg_eq_to_esomeprazole",
       "level": "L5",
       "indication_count": 1
     },

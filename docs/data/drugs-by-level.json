@@ -2,16 +2,16 @@
   "generated": "2026-12-22",
   "note": "Built from the public drug pages of this site (noindex and redirect pages excluded). levels: drugs grouped by the evidence level shown at the top of each drug page. Pairs: the predicted new indications listed on those pages (docs/data/search-index.json), scored by the TxGNN deep learning model (source DL); known uses are excluded on the drug pages, so this file has no KG or KG+DL rows. high_score: the 100 highest-scoring pairs with score > 0.99 (total in counts.high_score). Scores are ranking values, not probabilities. Research use only; predictions require clinical validation.",
   "counts": {
-    "drugs": 1093,
+    "drugs": 1091,
     "L1": 12,
     "L2": 36,
     "L3": 26,
     "L4": 61,
-    "L5": 713,
+    "L5": 711,
     "N/A": 245,
-    "total": 4880,
-    "dl": 4880,
-    "high_score": 4869
+    "total": 4877,
+    "dl": 4877,
+    "high_score": 4866
   },
   "levels": {
     "L1": [
@@ -2814,15 +2814,6 @@
         "url": "/drugs/cyproheptadine/"
       },
       {
-        "drug_name": "D-Biotin",
-        "drugbank_id": "",
-        "evidence_level": "L5",
-        "indication_count": 2,
-        "top_indication": "dyspepsia",
-        "top_score": 0.9943,
-        "url": "/drugs/d-biotin/"
-      },
-      {
         "drug_name": "Dabigatran Etexilate",
         "drugbank_id": "",
         "evidence_level": "L5",
@@ -3469,15 +3460,6 @@
         "top_indication": "duodenal obstruction",
         "top_score": 0.9945,
         "url": "/drugs/esomeprazole/"
-      },
-      {
-        "drug_name": "Esomeprazole Sodium 42 6 Mg Eq To Esomeprazole",
-        "drugbank_id": "",
-        "evidence_level": "L5",
-        "indication_count": 1,
-        "top_indication": "duodenal obstruction",
-        "top_score": 0.9945,
-        "url": "/drugs/esomeprazole-sodium-42-6-mg-eq-to-esomeprazole/"
       },
       {
         "drug_name": "Estradiol Valerate",

@@ -2,7 +2,7 @@
 layout: default
 title: Low Evidence (L5)
 nav_order: 7
-description: "713 medicines at evidence level L5 on this site (Singapore), e.g. Amlodipine, Amlodipine Base, Metformin, with the main predicted new indication, local HSA registrations and review-log entries for each."
+description: "711 medicines at evidence level L5 on this site (Singapore), e.g. Amlodipine, Amlodipine Base, Metformin, with the main predicted new indication, local HSA registrations and review-log entries for each."
 permalink: /evidence-low/
 ---
 

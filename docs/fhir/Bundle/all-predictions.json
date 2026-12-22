@@ -2,8 +2,8 @@
   "resourceType": "Bundle",
   "id": "all-predictions",
   "type": "collection",
-  "timestamp": "2026-12-22T08:41:25.280391",
-  "total": 1093,
+  "timestamp": "2026-12-22T16:55:19.488837",
+  "total": 1091,
   "link": [
     {
       "relation": "self",
@@ -33386,8 +33386,8 @@
           "coding": [
             {
               "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "cetuximab",
-              "display": "DB00002"
+              "code": "DB00002",
+              "display": "Cetuximab"
             }
           ],
           "text": "cetuximab"
@@ -34066,8 +34066,8 @@
           "coding": [
             {
               "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "dichlorobenzyl-alcohol",
-              "display": "DB13269"
+              "code": "DB13269",
+              "display": "Dichlorobenzyl Alcohol"
             }
           ],
           "text": "dichlorobenzyl alcohol"
@@ -35626,8 +35626,8 @@
           "coding": [
             {
               "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "isosorbide-mononitrate",
-              "display": "DB01020"
+              "code": "DB01020",
+              "display": "Isosorbide Mononitrate"
             }
           ],
           "text": "isosorbide mononitrate"
@@ -35706,8 +35706,8 @@
           "coding": [
             {
               "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "ketorolac",
-              "display": "DB00465"
+              "code": "DB00465",
+              "display": "Ketorolac"
             }
           ],
           "text": "ketorolac"
@@ -36346,8 +36346,8 @@
           "coding": [
             {
               "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "mometasone",
-              "display": "DB00764"
+              "code": "DB00764",
+              "display": "Mometasone"
             }
           ],
           "text": "mometasone"
@@ -37306,8 +37306,8 @@
           "coding": [
             {
               "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "selenium",
-              "display": "DB11135"
+              "code": "DB11135",
+              "display": "Selenium"
             }
           ],
           "text": "selenium"
@@ -39892,46 +39892,6 @@
       }
     },
     {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/d-biotin",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "d-biotin",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "d-biotin",
-              "display": "D-BIOTIN"
-            }
-          ],
-          "text": "D-BIOTIN"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/dalteparin-sodium",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -40231,46 +40191,6 @@
             }
           ],
           "text": "ERYTHROMYCIN BASE"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "SG",
-                "display": "Singapore"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/esomeprazole-sodium-42-6-mg-eq-to-esomeprazole",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "esomeprazole-sodium-42-6-mg-eq-to-esomeprazole",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://sgtxgnn.yao.care/drugs",
-              "code": "esomeprazole-sodium-42-6-mg-eq-to-esomeprazole",
-              "display": "ESOMEPRAZOLE SODIUM 42 6 MG EQ TO ESOMEPRAZOLE"
-            }
-          ],
-          "text": "ESOMEPRAZOLE SODIUM 42 6 MG EQ TO ESOMEPRAZOLE"
         },
         "intendedJurisdiction": [
           {

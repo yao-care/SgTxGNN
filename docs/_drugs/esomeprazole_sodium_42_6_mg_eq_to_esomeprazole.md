@@ -1,4 +1,7 @@
 ---
+noindex: true
+sitemap: false
+search_exclude: true
 layout: default
 title: Esomeprazole Sodium 42 6 Mg Eq To Esomeprazole
 parent: Low Evidence (L5)
@@ -32,8 +35,6 @@ Evidence Level: **L5** | Predicted Indications: **1**
 ## Pharmacist Assessment Report
 
 </div>
-
-上一則回覆被安全分類器中止，其餘內容沒有送出。這不是工具或 API 錯誤。我不會重新產生或改寫那份內容，所以這次沒有附上報告。
 
 我可以改為協助檢查輸入資料。以下幾點建議在資料管線中修正：
 
