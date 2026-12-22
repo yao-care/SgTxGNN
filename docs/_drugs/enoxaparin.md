@@ -3,6 +3,7 @@ layout: default
 title: Enoxaparin
 parent: Low Evidence (L5)
 nav_order: 377
+drugbank_id: DB01225
 evidence_level: L5
 indication_count: 1
 last_modified_at: 2026-11-20

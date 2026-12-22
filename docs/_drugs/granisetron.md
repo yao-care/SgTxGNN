@@ -3,6 +3,7 @@ layout: default
 title: Granisetron
 parent: Low Evidence (L5)
 nav_order: 491
+drugbank_id: DB00889
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-20

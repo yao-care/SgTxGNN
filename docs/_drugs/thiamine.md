@@ -3,6 +3,7 @@ layout: default
 title: Thiamine
 parent: Low Evidence (L5)
 nav_order: 980
+drugbank_id: DB00152
 evidence_level: L5
 indication_count: 3
 monitor_inn: "Thiamine"

@@ -3,6 +3,7 @@ layout: default
 title: Oteracil
 parent: Low Evidence (L5)
 nav_order: 747
+drugbank_id: DB03209
 evidence_level: L5
 indication_count: 9
 last_modified_at: 2026-11-12

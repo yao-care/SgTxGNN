@@ -3,6 +3,7 @@ layout: default
 title: Dalteparin
 parent: Low Evidence (L5)
 nav_order: 298
+drugbank_id: DB06779
 evidence_level: L5
 indication_count: 5
 monitor_inn: "Dalteparin"

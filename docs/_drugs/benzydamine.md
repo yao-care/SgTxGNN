@@ -3,6 +3,7 @@ layout: default
 title: Benzydamine
 parent: Low Evidence (L5)
 nav_order: 149
+drugbank_id: DB09084
 evidence_level: L5
 indication_count: 1
 monitor_inn: "Benzydamine"

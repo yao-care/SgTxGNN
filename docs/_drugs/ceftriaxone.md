@@ -3,6 +3,7 @@ layout: default
 title: Ceftriaxone
 parent: Low Evidence (L5)
 nav_order: 226
+drugbank_id: DB01212
 evidence_level: L5
 indication_count: 5
 monitor_inn: "Ceftriaxone"

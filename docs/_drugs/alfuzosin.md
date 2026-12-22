@@ -3,6 +3,7 @@ layout: default
 title: Alfuzosin
 parent: Low Evidence (L5)
 nav_order: 61
+drugbank_id: DB00346
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-20

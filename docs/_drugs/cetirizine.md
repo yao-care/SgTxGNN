@@ -3,6 +3,7 @@ layout: default
 title: Cetirizine
 parent: Low Evidence (L5)
 nav_order: 231
+drugbank_id: DB00341
 evidence_level: L5
 indication_count: 3
 monitor_inn: "Cetirizine"

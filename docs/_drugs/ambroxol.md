@@ -3,6 +3,7 @@ layout: default
 title: Ambroxol
 parent: Low Evidence (L5)
 nav_order: 79
+drugbank_id: DB06742
 evidence_level: L5
 indication_count: 4
 monitor_inn: "Ambroxol"

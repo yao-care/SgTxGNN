@@ -3,6 +3,7 @@ layout: default
 title: Chlorpromazine
 parent: Low Evidence (L5)
 nav_order: 242
+drugbank_id: DB00477
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Chlorpromazine"

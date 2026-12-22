@@ -3,6 +3,7 @@ layout: default
 title: Citric Acid
 parent: Low Evidence (L5)
 nav_order: 257
+drugbank_id: DB04272
 evidence_level: L5
 indication_count: 8
 monitor_inn: "Citric acid"

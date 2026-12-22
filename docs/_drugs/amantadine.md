@@ -3,6 +3,7 @@ layout: default
 title: Amantadine
 parent: Low Evidence (L5)
 nav_order: 76
+drugbank_id: DB00915
 evidence_level: L5
 indication_count: 4
 monitor_inn: "Amantadine"

@@ -3,6 +3,7 @@ layout: default
 title: Sodium Sulfate
 parent: Low Evidence (L5)
 nav_order: 923
+drugbank_id: DB09472
 evidence_level: L5
 indication_count: 1
 last_modified_at: 2026-12-01

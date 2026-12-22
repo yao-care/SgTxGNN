@@ -3,6 +3,7 @@ layout: default
 title: Heparin
 parent: Low Evidence (L5)
 nav_order: 496
+drugbank_id: DB01109
 evidence_level: L5
 indication_count: 2
 last_modified_at: 2026-11-20

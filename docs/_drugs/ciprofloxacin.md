@@ -3,6 +3,7 @@ layout: default
 title: Ciprofloxacin
 parent: Low Evidence (L5)
 nav_order: 254
+drugbank_id: DB00537
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Ciprofloxacin"

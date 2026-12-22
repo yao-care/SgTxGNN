@@ -3,6 +3,7 @@ layout: default
 title: Amiloride
 parent: Low Evidence (L5)
 nav_order: 83
+drugbank_id: DB00594
 evidence_level: L5
 indication_count: 5
 monitor_inn: "Amiloride"

@@ -3,6 +3,7 @@ layout: default
 title: Framycetin
 parent: Low Evidence (L5)
 nav_order: 456
+drugbank_id: DB00452
 evidence_level: L5
 indication_count: 7
 last_modified_at: 2026-11-12

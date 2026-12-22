@@ -3,6 +3,7 @@ layout: default
 title: Tenofovir Disoproxil
 parent: Medium Evidence (L3-L4)
 nav_order: 964
+drugbank_id: DB00300
 evidence_level: L4
 indication_count: 4
 last_modified_at: 2026-11-20

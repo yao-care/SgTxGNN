@@ -3,6 +3,7 @@ layout: default
 title: Articaine
 parent: Low Evidence (L5)
 nav_order: 111
+drugbank_id: DB09009
 evidence_level: L5
 indication_count: 4
 last_modified_at: 2026-11-12

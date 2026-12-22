@@ -3,6 +3,7 @@ layout: default
 title: Trifluoperazine
 parent: Low Evidence (L5)
 nav_order: 1024
+drugbank_id: DB00831
 evidence_level: L5
 indication_count: 1
 last_modified_at: 2026-11-12

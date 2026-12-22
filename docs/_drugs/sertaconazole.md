@@ -3,6 +3,7 @@ layout: default
 title: Sertaconazole
 parent: Low Evidence (L5)
 nav_order: 908
+drugbank_id: DB01153
 evidence_level: L5
 indication_count: 2
 monitor_inn: "Sertaconazole"

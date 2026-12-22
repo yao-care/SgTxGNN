@@ -3,6 +3,7 @@ layout: default
 title: Clindamycin
 parent: Low Evidence (L5)
 nav_order: 263
+drugbank_id: DB01190
 evidence_level: L5
 indication_count: 6
 last_modified_at: 2026-11-20

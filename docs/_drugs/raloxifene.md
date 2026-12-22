@@ -3,6 +3,7 @@ layout: default
 title: Raloxifene
 parent: Low Evidence (L5)
 nav_order: 848
+drugbank_id: DB00481
 evidence_level: L5
 indication_count: 4
 last_modified_at: 2026-11-20
