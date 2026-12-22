@@ -55,7 +55,7 @@ L-Methionine is an essential amino acid used in parenteral nutrition products. T
 
 <!-- review:begin sg-fix-20261222-l_methionine-1 -->
 
-> **Review correction (2026-12-22)**: Originally stated: "Predicted New Indication / Acne (acne (disease))" 快速總覽的預測名稱照證據包原文寫（acne (disease)），不另加首字大寫的重複寫法；搜尋索引與 FHIR 讀這一列，寫法不同會對不上。預測內容、分數與等級不動。. Source: [TxGNN 證據包（本站 data/bundles/l-methionine）](https://sgtxgnn.yao.care/drugs/l-methionine/).
+> **Review correction (2026-12-22)**: Originally stated: "Predicted New Indication / Acne (acne (disease))" Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged. Source: [TxGNN pharmacist report generation (page on this site)](https://sgtxgnn.yao.care/drugs/l-methionine/).
 
 <!-- review:end sg-fix-20261222-l_methionine-1 -->
 
@@ -119,7 +119,7 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-22 | 預測名稱照證據包原文 | Corrected | [TxGNN 證據包（本站 data/bundles/l-methionine）](https://sgtxgnn.yao.care/drugs/l-methionine/) |
+| 2026-12-22 | Duplicate report title removed | Corrected | [TxGNN pharmacist report generation (page on this site)](https://sgtxgnn.yao.care/drugs/l-methionine/) |
 
 <!-- review:end log -->
 

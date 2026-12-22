@@ -39,13 +39,13 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 <!-- review:begin sg-fix-20261222-pemetrexed_disodium-1 -->
 
-> **Review correction (2026-12-22)**: Originally stated: "## Pemetrexed Disodium: Pleural adenomatoid tumor {: .text-alpha } Note on the title: the page language is English, so the main prediction name is written once, without parentheses, as required: pericardium cancer. Corrected H1:" 刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。. Source: [TxGNN 藥師報告產線（本站頁面）](https://sgtxgnn.yao.care/drugs/pemetrexed-disodium/).
+> **Review correction (2026-12-22)**: Originally stated: "## Pemetrexed Disodium: Pleural adenomatoid tumor {: .text-alpha } Note on the title: the page language is English, so the main prediction name is written once, without parentheses, as required: pericardium cancer. Corrected H1:" Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged. Source: [TxGNN pharmacist report generation (page on this site)](https://sgtxgnn.yao.care/drugs/pemetrexed-disodium/).
 
 <!-- review:end sg-fix-20261222-pemetrexed_disodium-1 -->
 
 <!-- review:begin sg-fix-20261222-pemetrexed_disodium-2 -->
 
-> **Review correction (2026-12-22)**: Originally stated: "## Pemetrexed Disodium: Multitargeted antifolate → pericardium cancer" 報告標題寫的是第二順位預測；依本站規則，標題要用主預測（證據包排名第一、分數最高的 pleural adenomatoid tumor）。只改標題的適應症名稱，預測內容、分數與等級不動。. Source: [TxGNN 證據包（本站 data/bundles/pemetrexed_disodium）](https://sgtxgnn.yao.care/drugs/pemetrexed-disodium/).
+> **Review correction (2026-12-22)**: Originally stated: "## Pemetrexed Disodium: Multitargeted antifolate → pericardium cancer" Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged. Source: [TxGNN pharmacist report generation (page on this site)](https://sgtxgnn.yao.care/drugs/pemetrexed-disodium/).
 
 <!-- review:end sg-fix-20261222-pemetrexed_disodium-2 -->
 
@@ -151,8 +151,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
-| 2026-12-22 | 刪除重複的報告標題 | Corrected | [TxGNN 藥師報告產線（本站頁面）](https://sgtxgnn.yao.care/drugs/pemetrexed-disodium/) |
-| 2026-12-22 | 標題改成主預測 | Corrected | [TxGNN 證據包（本站 data/bundles/pemetrexed_disodium）](https://sgtxgnn.yao.care/drugs/pemetrexed-disodium/) |
+| 2026-12-22 | Duplicate report title removed | Corrected | [TxGNN pharmacist report generation (page on this site)](https://sgtxgnn.yao.care/drugs/pemetrexed-disodium/) |
+| 2026-12-22 | Duplicate report title removed | Corrected | [TxGNN pharmacist report generation (page on this site)](https://sgtxgnn.yao.care/drugs/pemetrexed-disodium/) |
 
 <!-- review:end log -->
 

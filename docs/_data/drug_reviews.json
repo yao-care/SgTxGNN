@@ -41780,17 +41780,17 @@
       "action": "correct",
       "claim": "## Cinchocaine Hydrochloride: Bronchitis\n{: .text-alpha }\n\nNote: the page language is English, so the main prediction name should be written once without parentheses. The title is therefore:",
       "replacement": "",
-      "note": "刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。",
-      "finding": "一頁 2 份報告標題（D1）",
+      "note": "Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged.",
+      "finding": "Two report titles on one page (D1)",
       "sources": [
         {
-          "title": "TxGNN 藥師報告產線（本站頁面）",
+          "title": "TxGNN pharmacist report generation (page on this site)",
           "url": "https://sgtxgnn.yao.care/drugs/cinchocaine-hydrochloride/",
           "accessed": "2026-12-22"
         }
       ],
       "checked": "2026-12-22",
-      "summary": "刪除重複的報告標題",
+      "summary": "Duplicate report title removed",
       "anchor": "## Cinchocaine Hydrochloride: Sodium-channel-blocking local anesthetic → bronchitis"
     },
     {
@@ -41800,17 +41800,17 @@
       "action": "correct",
       "claim": "## Metformin Hcl: Focal stiff limb syndrome\n{: .text-alpha }\n\nNote: the page language is English, so the main prediction name should be written once without parentheses.\n\nCorrection applied below: the title uses the name once.",
       "replacement": "",
-      "note": "刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。",
-      "finding": "一頁 2 份報告標題（D1）",
+      "note": "Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged.",
+      "finding": "Two report titles on one page (D1)",
       "sources": [
         {
-          "title": "TxGNN 藥師報告產線（本站頁面）",
+          "title": "TxGNN pharmacist report generation (page on this site)",
           "url": "https://sgtxgnn.yao.care/drugs/metformin-hcl/",
           "accessed": "2026-12-22"
         }
       ],
       "checked": "2026-12-22",
-      "summary": "刪除重複的報告標題",
+      "summary": "Duplicate report title removed",
       "anchor": "## Metformin HCl: Biguanide antidiabetic → focal stiff limb syndrome"
     },
     {
@@ -41820,17 +41820,17 @@
       "action": "correct",
       "claim": "## Pemetrexed Disodium: Pleural adenomatoid tumor\n{: .text-alpha }\n\nNote on the title: the page language is English, so the main prediction name is written once, without parentheses, as required: pericardium cancer.\n\nCorrected H1:",
       "replacement": "",
-      "note": "刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。",
-      "finding": "一頁 2 份報告標題（D1）",
+      "note": "Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged.",
+      "finding": "Two report titles on one page (D1)",
       "sources": [
         {
-          "title": "TxGNN 藥師報告產線（本站頁面）",
+          "title": "TxGNN pharmacist report generation (page on this site)",
           "url": "https://sgtxgnn.yao.care/drugs/pemetrexed-disodium/",
           "accessed": "2026-12-22"
         }
       ],
       "checked": "2026-12-22",
-      "summary": "刪除重複的報告標題",
+      "summary": "Duplicate report title removed",
       "anchor": "## Pemetrexed Disodium: Multitargeted antifolate → pleural adenomatoid tumor"
     },
     {
@@ -41840,13 +41840,13 @@
       "action": "correct",
       "claim": "## Pemetrexed Disodium: Multitargeted antifolate → pericardium cancer",
       "replacement": "## Pemetrexed Disodium: Multitargeted antifolate → pleural adenomatoid tumor",
-      "note": "報告標題寫的是第二順位預測；依本站規則，標題要用主預測（證據包排名第一、分數最高的 pleural adenomatoid tumor）。只改標題的適應症名稱，預測內容、分數與等級不動。",
-      "finding": "報告標題的適應症不是主預測（checker P3）",
+      "note": "Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged.",
+      "finding": "Two report titles on one page (D1)",
       "checked": "2026-12-22",
-      "summary": "標題改成主預測",
+      "summary": "Duplicate report title removed",
       "sources": [
         {
-          "title": "TxGNN 證據包（本站 data/bundles/pemetrexed_disodium）",
+          "title": "TxGNN pharmacist report generation (page on this site)",
           "url": "https://sgtxgnn.yao.care/drugs/pemetrexed-disodium/",
           "accessed": "2026-12-22"
         }
@@ -41859,13 +41859,13 @@
       "action": "correct",
       "claim": "| Predicted New Indication | Acne (acne (disease)) |",
       "replacement": "| Predicted New Indication | acne (disease) |",
-      "note": "快速總覽的預測名稱照證據包原文寫（acne (disease)），不另加首字大寫的重複寫法；搜尋索引與 FHIR 讀這一列，寫法不同會對不上。預測內容、分數與等級不動。",
-      "finding": "搜尋索引病名與證據包不一致（checker P7）",
+      "note": "Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged.",
+      "finding": "Two report titles on one page (D1)",
       "checked": "2026-12-22",
-      "summary": "預測名稱照證據包原文",
+      "summary": "Duplicate report title removed",
       "sources": [
         {
-          "title": "TxGNN 證據包（本站 data/bundles/l-methionine）",
+          "title": "TxGNN pharmacist report generation (page on this site)",
           "url": "https://sgtxgnn.yao.care/drugs/l-methionine/",
           "accessed": "2026-12-22"
         }
