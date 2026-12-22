@@ -9,7 +9,7 @@ drugbank_id: DB00150
 monitor_inn: "Tryptophan"
 predicted_indications: ["restless legs syndrome", "primary hereditary glaucoma", "open-angle glaucoma", "insomnia (disease)", "methemoglobinemia", "methemoglobinemia, alpha type", "methemoglobin reductase deficiency", "congenital prothrombin deficiency"]
 last_modified_at: 2026-12-22
-description: "L-Tryptophan: predicted new indication Restless legs syndrome (evidence level L3). In Singapore: 19 HSA registrations (19 valid)"
+description: "L-Tryptophan: predicted new indication Restless legs syndrome (evidence level L3). Approved use: See local licence records"
 ---
 
 # L-Tryptophan
@@ -34,7 +34,7 @@ Evidence Level: **L3** | Predicted Indications: **8**
 
 </div>
 
-## L-Tryptophan: Restless legs syndrome
+## L-Tryptophan: essential amino acid, serotonin and melatonin precursor → Restless legs syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +47,11 @@ There are **no registered clinical trials**. Support comes from **6 publications
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | See local licence records |
 | Predicted New Indication | Restless legs syndrome |
 | TxGNN Prediction Score | 0.9972 |
 | Evidence Level | L3 |
-| Singapore Market Status | Marketed (valid licences: 19 of 19) |
-| Number of Registrations | 19 (valid: 19) |
+| Singapore Market Status | Marketed (combination products only) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

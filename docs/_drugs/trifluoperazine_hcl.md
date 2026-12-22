@@ -9,7 +9,7 @@ drugbank_id: DB00831
 monitor_inn: "Trifluoperazine"
 predicted_indications: ["manic bipolar affective disorder"]
 last_modified_at: 2026-12-22
-description: "Trifluoperazine Hcl: predicted new indication Manic bipolar affective disorder (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
+description: "Trifluoperazine Hcl: predicted new indication manic bipolar affective disorder (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Trifluoperazine Hcl
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Trifluoperazine Hcl: Manic bipolar affective disorder
+## Trifluoperazine HCl: phenothiazine antipsychotic (dopamine D2 antagonist) → manic bipolar affective disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,16 +48,15 @@ However, **no clinical trials** and **no publications that directly study this d
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Manic bipolar affective disorder |
+| Predicted New Indication | manic bipolar affective disorder |
 | TxGNN Prediction Score | 0.9951 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 1 of 1) |
-| Number of Registrations | 1 (valid: 1) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-ChEMBL (EMBL-EBI) records the mechanism of action of trifluoperazine hcl as: Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist ([ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040), CC BY-SA 3.0; accessed 2026-12-22.) The following is therefore general pharmacological knowledge, not drawn from the supplied data. Trifluoperazine is a high-potency phenothiazine antipsychotic whose main action is dopamine D2 receptor antagonism.
+Detailed mechanism-of-action data for trifluoperazine is not available in the data compiled for this report. The following is therefore general pharmacological knowledge, not drawn from the supplied data. Trifluoperazine is a high-potency phenothiazine antipsychotic whose main action is dopamine D2 receptor antagonism.
 
 Blocking D2 receptors is an established antimanic mechanism among antipsychotics, so an effect in manic episodes of bipolar disorder is plausible. This is a class-based inference. It does not show that trifluoperazine itself is effective or safe in bipolar mania.
 
@@ -108,19 +107,6 @@ The prediction score is high (0.9951), but no clinical trial or publication dire
 - The package insert warnings and contraindications, which are needed before any safety screening
 - Direct clinical evidence, such as trials or comparative studies of trifluoperazine in bipolar mania
 - Review of the older, abstract-less publications for any relevant clinical data
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism-of-action data for trifluoperazine is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

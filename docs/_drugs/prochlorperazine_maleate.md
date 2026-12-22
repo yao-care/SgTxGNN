@@ -9,7 +9,7 @@ drugbank_id: DB00433
 monitor_inn: "Prochlorperazine"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "myopia X-linked", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "syndromic myopia", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy", "manic bipolar affective disorder"]
 last_modified_at: 2026-12-22
-description: "Prochlorperazine Maleate: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
+description: "Prochlorperazine Maleate: predicted new indication retinal dystrophy with or without extraocular anomalies (evidence level L5)."
 ---
 
 # Prochlorperazine Maleate
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Prochlorperazine Maleate: Retinal dystrophy with or without extraocular anomalies
+## Prochlorperazine Maleate: phenothiazine dopamine D2 antagonist → retinal dystrophy with or without extraocular anomalies
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,19 +48,18 @@ The TxGNN model predicts it may be relevant to **retinal dystrophy with or witho
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Retinal dystrophy with or without extraocular anomalies |
-| TxGNN Prediction Score | 1.0000 |
+| Original Indication | (filled by the program from local licence records) |
+| Predicted New Indication | retinal dystrophy with or without extraocular anomalies |
+| TxGNN Prediction Score | 1.0000 (0.999982 before rounding to four decimals) |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 1 of 1) |
-| Number of Registrations | 1 (valid: 1) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-ChEMBL (EMBL-EBI) records the mechanism of action of prochlorperazine maleate as: Dopamine D2 receptor antagonist ([ChEMBL CHEMBL728 (prochlorperazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL728), CC BY-SA 3.0; accessed 2026-12-22.) Prochlorperazine is known to be a phenothiazine that blocks dopamine D2 receptors.
+Detailed mechanism-of-action data for this drug is not available in the data compiled for this report. Prochlorperazine is known to be a phenothiazine that blocks dopamine D2 receptors.
 
 No mechanistic link to this prediction has been established. Inherited retinal dystrophies are driven by gene defects that affect the structure and function of the retina. No known pathway connects D2 receptor antagonism to these genetic mechanisms. The high score is a computational output only, and no trial, publication or mechanistic study supports it. Without further evidence, this prediction should be treated as a hypothesis rather than a lead for clinical use.
 
@@ -110,19 +109,6 @@ The prediction has a very high model score but no supporting clinical trials, no
 - Detailed mechanism-of-action data
 - A literature and preclinical search for any biological link between dopaminergic signalling and the specific retinal dystrophy genes or pathways involved
 - Any direct preclinical or clinical study of the drug in this disease, since none currently exists
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism-of-action data for this drug is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL728 (prochlorperazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL728) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

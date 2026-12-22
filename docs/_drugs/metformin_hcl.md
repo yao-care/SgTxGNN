@@ -9,7 +9,7 @@ drugbank_id: DB00331
 monitor_inn: "Metformin"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy"]
 last_modified_at: 2026-12-22
-description: "Metformin Hcl: predicted new indication Focal stiff limb syndrome (evidence level L5). In Singapore: 65 HSA registrations (65 valid)"
+description: "Metformin Hcl: predicted new indication focal stiff limb syndrome (evidence level L5). Approved use: Not recorded"
 ---
 
 # Metformin Hcl
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 </div>
 
-## Metformin Hcl: Focal stiff limb syndrome
+## Metformin HCl: Biguanide antidiabetic → Focal Stiff Limb Syndrome (focal stiff limb syndrome)
 {: .text-alpha }
 
 Note: the page language is English, so the main prediction name should be written once without parentheses.
@@ -52,17 +52,16 @@ Metformin HCl is a biguanide drug widely marketed in Singapore as an oral antidi
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Focal stiff limb syndrome |
+| Original Indication | Not recorded |
+| Predicted New Indication | focal stiff limb syndrome |
 | TxGNN Prediction Score | 0.9945 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 65 of 65) |
-| Number of Registrations | 65 (valid: 65) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for metformin hcl: "Metformin is an antihyperglycemic agent which improves glucose tolerance in patients with type 2 diabetes mellitus, lowering both basal and postprandial plasma glucose. Metformin decreases hepatic glucose production, decreases intestinal absorption of glucose, and improves insulin sensitivity by increasing peripheral glucose uptake and utilization." ([DailyMed: Metformin Hydrochloride Extended Release (metformin hydrochloride) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14f3091c-f243-4364-b433-727c7d4ef8d5), label version 2026-07-07; accessed 2026-12-22.) Metformin is generally known to activate AMPK and suppress hepatic glucose production, but no established pathway links these actions to focal stiff limb syndrome.
+Detailed mechanism of action data for metformin is not available in the data compiled for this report. Metformin is generally known to activate AMPK and suppress hepatic glucose production, but no established pathway links these actions to focal stiff limb syndrome.
 
 Focal stiff limb syndrome belongs to the stiff-person spectrum, a neuro-immunological group of disorders marked by impaired GABAergic inhibition. Any connection to metformin would be speculative, for example through immunomodulation via AMPK/mTOR signalling. The high score is best read as a model output, not as evidence of therapeutic benefit.
 
@@ -78,7 +77,7 @@ Currently no related literature available.
 
 ## Singapore Market Information
 
-Main single-ingredient authorizations are listed below. Approved indication text is not recorded in the local data.
+Metformin is marketed in Singapore, with 42 valid single-ingredient licences and 23 valid combination-product licences. Main single-ingredient authorizations are listed below. Approved indication text is not recorded in the local data.
 
 <!-- licenses:begin -->
 
@@ -110,19 +109,6 @@ The prediction rests on a model score alone. No trials or publications study foc
 - Preclinical or case-level evidence in focal stiff limb syndrome
 - Package insert warnings and contraindications from the HSA records for a safety review
 - Assessment of whether the oral formulations available in Singapore suit the target population
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data for metformin is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metformin Hydrochloride Extended Release (metformin hydrochloride) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14f3091c-f243-4364-b433-727c7d4ef8d5) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chloroquine. 4 predicted indications."
 permalink: /news/chloroquine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Chloroquine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Chloroquine?">
-<strong>Chloroquine</strong> currently has <strong>45 news articles</strong>, with 4 predicted indications.
+<strong>Chloroquine</strong> currently has <strong>50 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,87 @@ This page combines the AI-predicted indications for Chloroquine with the latest 
 <p><a href="{{ '/drugs/chloroquine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (50)
+
+### [Single Injection Shows Promise in Reversing Osteoarthritis in Animal Tests](https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3RqTzNPTUt4OGw4dnlHU3h1UUpYcHpSWDhxWS1RaU40bUdBSXV3MG9pSHdKcDZHQmJnSVFxWUU5V3M2NkEwaVRsdTRZZHQzeDFOTWdwdGVTMEs3MGZWWGZwTFZWMGp1TnpxZi0wZzFYSGFhOE9NUkQxVXRJWlRXeElFRVJqU21DdGp1SzJ0aUJlVjNFRm1XUy0tMktuZHBLcEFv?oc=5)
+
+2026-12-21 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3RqTzNPTUt4OGw4dnlHU3h1UUpYcHpSWDhxWS1RaU40bUdBSXV3MG9pSHdKcDZHQmJnSVFxWUU5V3M2NkEwaVRsdTRZZHQzeDFOTWdwdGVTMEs3MGZWWGZwTFZWMGp1TnpxZi0wZzFYSGFhOE9NUkQxVXRJWlRXeElFRVJqU21DdGp1SzJ0aUJlVjNFRm1XUy0tMktuZHBLcEFv?oc=5)
+
+---
+
+### [TV Chosun Examines Arthritis Risks and Joint Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWERnOVpmZXQwdHdueTdoY2dyRFVPb1oyR2t0Rk91aF96dktZRllwSXdWbjRUVi1EUnVraVdSQkR4OTBpLUhpbnNTbU45NE9yVDZnaFFrVFNXLVh3bi1hRVpfeFc2dFhSTTYtOHBDc3BydzBjSVVSWDc2ek9ESm1mVjBLRU1oUkRrVU1KSlFn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWERnOVpmZXQwdHdueTdoY2dyRFVPb1oyR2t0Rk91aF96dktZRllwSXdWbjRUVi1EUnVraVdSQkR4OTBpLUhpbnNTbU45NE9yVDZnaFFrVFNXLVh3bi1hRVpfeFc2dFhSTTYtOHBDc3BydzBjSVVSWDc2ek9ESm1mVjBLRU1oUkRrVU1KSlFn?oc=5)
+
+---
+
+### [DKK-1 Adds Little to Knee Osteoarthritis Flare Estimates](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1JzRVpnT0pFTTBFZHpaMllhS1IxRnJOQ1VLdWItSWZsUmo5Vnl6OHdGZ3ZfdUVSbGF3YkpVMUo5OUVFMFhodDU3aTczVkRIcFkwSjBrVmFlMmhiV2VnVVdDa1FkMTZqbEdRdXQzMUlyWTdLb0wtU3prdDVFTnBTcjF4eTNCaUJm?oc=5)
+
+2026-12-21 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1JzRVpnT0pFTTBFZHpaMllhS1IxRnJOQ1VLdWItSWZsUmo5Vnl6OHdGZ3ZfdUVSbGF3YkpVMUo5OUVFMFhodDU3aTczVkRIcFkwSjBrVmFlMmhiV2VnVVdDa1FkMTZqbEdRdXQzMUlyWTdLb0wtU3prdDVFTnBTcjF4eTNCaUJm?oc=5)
+
+---
+
+### [Experimental injection reversed osteoarthritis in animals in four to eight weeks](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRXlQenM2eERxeGJnd3J1c2tkMlRQcjZNaXExOHVTdmVSQ0ZxX2JSalV4UmJIa2tUR1Q5cHRGZGprU1Q0aHZjaFBQRDlZMHV3Qm5MX1liQnp2dy1ONHVJT3UyYlBpMlVMb2VHZzRZRUVaZEdVY3VNQlk1RmpCZnpQV2JzR0J5a05LZjl4bS1ISlB2a3N0c0JhRw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Periskopi](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRXlQenM2eERxeGJnd3J1c2tkMlRQcjZNaXExOHVTdmVSQ0ZxX2JSalV4UmJIa2tUR1Q5cHRGZGprU1Q0aHZjaFBQRDlZMHV3Qm5MX1liQnp2dy1ONHVJT3UyYlBpMlVMb2VHZzRZRUVaZEdVY3VNQlk1RmpCZnpQV2JzR0J5a05LZjl4bS1ISlB2a3N0c0JhRw?oc=5)
+
+---
+
+### [Single Injection Reverses Osteoarthritis in Animals in as Little as 4 Weeks](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkpPMTdjemRLSVpCbnc4cGhmaWFSbTBkc1JkcTBFZERoQ1p1T0VZekxVVTcydVgtQnIwU2g1VHAtQWNRaGtRb1N4V1BrekVDZEJ3TG91ZC13TTRrSjI1cVlXX3hPdjFWbGRTajVlSXRrTXpDdFI2bFRWWjVwbVFmSkFkNE9fMWZsVFJoR0RwS1JKTk9OTUZHR21ZYVhmQV9DeFZyMGZrSQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkpPMTdjemRLSVpCbnc4cGhmaWFSbTBkc1JkcTBFZERoQ1p1T0VZekxVVTcydVgtQnIwU2g1VHAtQWNRaGtRb1N4V1BrekVDZEJ3TG91ZC13TTRrSjI1cVlXX3hPdjFWbGRTajVlSXRrTXpDdFI2bFRWWjVwbVFmSkFkNE9fMWZsVFJoR0RwS1JKTk9OTUZHR21ZYVhmQV9DeFZyMGZrSQ?oc=5)
+
+---
+
+### [Neochlorogenic acid protected cartilage in cell and mouse osteoarthritis models](https://news.google.com/rss/articles/CBMipwFBVV95cUxQckd6aVhBNjF0OWJTZk1KRFNWUkFEUHdxVVQtaTk2SlhzUm9pdVQ1WDVrS1JDZ1NESm5EN3hCMnpIalloTk0zcEdsVjAyMzRZZEJ2Rjk0OG5KWEw5akN3Z05aeFN5RVo4NmdkSU5BR3hYWlpWdWx2bFpiaEpIbTVFVGRmQzVLVkxNeDZSbHRQeG5iQmJSUlZscTZTLWljTmIzM1dmdVNUOA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQckd6aVhBNjF0OWJTZk1KRFNWUkFEUHdxVVQtaTk2SlhzUm9pdVQ1WDVrS1JDZ1NESm5EN3hCMnpIalloTk0zcEdsVjAyMzRZZEJ2Rjk0OG5KWEw5akN3Z05aeFN5RVo4NmdkSU5BR3hYWlpWdWx2bFpiaEpIbTVFVGRmQzVLVkxNeDZSbHRQeG5iQmJSUlZscTZTLWljTmIzM1dmdVNUOA?oc=5)
+
+---
+
+### [Tri-Encoder MoPoE-VAE for knee osteoarthritis severity grading with partial-input robustness](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtdlNRYm5ra3dJazZFZW1WTzNsM3FHMFVDNWtxekVycUQ2X1ZZU3VwOGZxbUNHOWR6Y1VVdWhucmFfdnFaNDJ1bFV4bERsaTg0WlZleV9wd1dqTENmQVFj?oc=5)
+
+2026-12-21 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtdlNRYm5ra3dJazZFZW1WTzNsM3FHMFVDNWtxekVycUQ2X1ZZU3VwOGZxbUNHOWR6Y1VVdWhucmFfdnFaNDJ1bFV4bERsaTg0WlZleV9wd1dqTENmQVFj?oc=5)
+
+---
+
+### [Alcohol Consumption Linked to Increased Risk of Osteoarthritis, suggests study - Medical Dialogues](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWJMUzVWb1UtUlBQV1lmTHRBMUliaVg5aEk3Ry1CeFBlbHJjOXhpdE9sV21ONllwTGpFVzU2a1NOTnZJaXRLYi15YlplU094MGlUT1A5eHFscnE4b2pEclVWUDhDYVZfdEdsME1oU0ttZHk3bjJ6MDAzVlBZMDh4M3Y4ZWJkbkp2eDhNdXRsaXlvNDhMOXhfQUdZZzdQN29ydmtPUFMyMXZPZlZCSnlDLTdyU3A0ZnE3UkJJZVVVM1FSWUREaE0zLU9B0gHPAUFVX3lxTE01enlkUWVBUVVPdWdzNzlxMjNTTHp3bG9ZdkVzSDN2ekhyVU9ZMnpfVVZwdzN0YnNtVFpKSENRbTdrSFlveWRzZThsWFhlaWdpODFmY2FCTl9uU21uX3ZqSEtNZktvQm5kbEFIRUVnT1RwX1RJUlFKSWx4Y3ZXYS1ROEdJaE04WlNYeDNvSVZNQzdBajJ2MXIwS2U2Umh1YXhVTE5PMURlMjVwMGNWd01MTmRHXzRkTG9wakNXLWVCY2pfRlFISDZIYkVzR2xnYw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWJMUzVWb1UtUlBQV1lmTHRBMUliaVg5aEk3Ry1CeFBlbHJjOXhpdE9sV21ONllwTGpFVzU2a1NOTnZJaXRLYi15YlplU094MGlUT1A5eHFscnE4b2pEclVWUDhDYVZfdEdsME1oU0ttZHk3bjJ6MDAzVlBZMDh4M3Y4ZWJkbkp2eDhNdXRsaXlvNDhMOXhfQUdZZzdQN29ydmtPUFMyMXZPZlZCSnlDLTdyU3A0ZnE3UkJJZVVVM1FSWUREaE0zLU9B0gHPAUFVX3lxTE01enlkUWVBUVVPdWdzNzlxMjNTTHp3bG9ZdkVzSDN2ekhyVU9ZMnpfVVZwdzN0YnNtVFpKSENRbTdrSFlveWRzZThsWFhlaWdpODFmY2FCTl9uU21uX3ZqSEtNZktvQm5kbEFIRUVnT1RwX1RJUlFKSWx4Y3ZXYS1ROEdJaE04WlNYeDNvSVZNQzdBajJ2MXIwS2U2Umh1YXhVTE5PMURlMjVwMGNWd01MTmRHXzRkTG9wakNXLWVCY2pfRlFISDZIYkVzR2xnYw?oc=5)
+
+---
 
 ### [A Widely Used Arthritis Drug Failed Its Biggest Test for Knee Pain Relief - Yahoo News UK](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZ0h4VEJSN2pKMUVJVGd0ZHJEUFE1cUV3eUZ1RXpYNF9fUGNHYUk2c0tzendZR01PNDNiWEZ4SG40Zm16QVVQbkd1QUlNZ3MydktGQTN2bUYxekE3MXdHSmpNT1haNDAxcnY1Q2VvRG5sMGViamFMeGxjaDZUN0k?oc=5)
 
@@ -55,6 +135,16 @@ Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZ0h
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObUZ5Nk9SM2cxR25reE44eWQxU2x6MDVwXzZGUjNmc2o0TTZTU1hJWndPU1RvSWE3T3R6NU1CbUlnWTY3OFVVNnNoQXpOUjNtbVNpWk95eEZoZXp0WHRVZWJrODhTeWR4N1N3NXI4MXI5bWY0NUt5UUV5WFNiZEp1MEJXZk5Hd0ZUYlMwVFQxbTY3eEdseWMzRE9PbGN6S2Q3ZjBFQTJwdnVhclMxTG4zOTM5dzkxUXA1dHVTZmQ2QlZKdXphemY5WlpSRS16cGpTM3RiQ3lPUE5XZw?oc=5)
+
+---
+
+### [Psoriatic Arthritis: Cardiovascular Ownership and Biologic-First Care - Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVJ1eUpYTktVY01SMWhGM3FUcXJnVlRxUGRJVzdJdFBUaVowYXpPcVFkTy1ST1JLVGtHZTN0RFFZOGd5ZVgyUEpmM3J0NnVzQ3ZkYWNCTExhRFBPVWphNWd0SVU2ZDN4cUVSMFlWYk9ta21HaEMwbkptRTBqcFRIbDZadXlJZFUxSDBQOVJIV2NMLUFKRzdGSjJ4QVdNdEpmNEtEdkVWN0wzUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriatic</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVJ1eUpYTktVY01SMWhGM3FUcXJnVlRxUGRJVzdJdFBUaVowYXpPcVFkTy1ST1JLVGtHZTN0RFFZOGd5ZVgyUEpmM3J0NnVzQ3ZkYWNCTExhRFBPVWphNWd0SVU2ZDN4cUVSMFlWYk9ta21HaEMwbkptRTBqcFRIbDZadXlJZFUxSDBQOVJIV2NMLUFKRzdGSjJ4QVdNdEpmNEtEdkVWN0wzUQ?oc=5)
 
 ---
 
@@ -175,6 +265,16 @@ Source: [FarmingUK](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlZpdVh
 <span class="news-basis">Link: “joint pain” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEx2dkRwU0FGbnhNVk1wZEtfQ3lxRm42ekxKaEl6czdyVjU4aTkxNExGUGstbGFYUlNsc0RRRFdvTzVFZUpKZmJaUnp0cm83c0c1REcwOWh2OGdaMjRWSGlzME5kS0ZNUnlmR1RtdkdEM2ZrS3lCNlVzRk9GUlZLYW1Pd1M5NWJPTmFTUXRuUWRsRWc5MnpudHJxYU1vSmk2U09vQzJpWQ?oc=5)
+
+---
+
+### [Psoriatic Arthritis Can Affect Your Joints, Nails, and Feet—Here’s How](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV3ZKbmlqSF9XV3dpM3NMUDYyaUZSUmVyaFFHTEFSOVlYWUx6NHlvM1VCMDdnYVlEdzloOVBQR21tcHVoMjNYV2F0ZUM1NU1wRWE3MTh1bndvMS15Ym1mb0YtZkw1MHZTZGJGN1RNYzBrclNfcTRYUDNJOU1CUzlMNllzamd3VnJX?oc=5)
+
+2026-12-15 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriatic</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV3ZKbmlqSF9XV3dpM3NMUDYyaUZSUmVyaFFHTEFSOVlYWUx6NHlvM1VCMDdnYVlEdzloOVBQR21tcHVoMjNYV2F0ZUM1NU1wRWE3MTh1bndvMS15Ym1mb0YtZkw1MHZTZGJGN1RNYzBrclNfcTRYUDNJOU1CUzlMNllzamd3VnJX?oc=5)
 
 ---
 
@@ -435,56 +535,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01Tzkyc
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbEdWejdNcUNSUFhNRVp5ZDBNNXVCSE02Zlh1N1JYbzdrZTUwY05XVmNGOXZVVFB5N09ERFRWd0ZXSzFzc21qRzRNdkpBVlViNmNVc1FiWVF0cTA5R2pPVF92dWJWU2dmam5BcVF0NG9kcXJ1YlA5SjVXNlZFUGNxelFqeUh4SXNRaVYxQ0VkXzJPX1B5UVVkWWpobUF5ZmVJVHozM2lCUmlWdnRSYVZvaWs5Y3lURU9DWEs1NUdRLTFJTVlfTkh1MUk5MWZmblFsdDQzeDdWY2xjaFdlY0VCUUNxbkVsclNxYld5OGw4bGJUU3ltM1VNUkNXS3Q?oc=5)
-
----
-
-### [Why cold weather makes joint pain, muscle aches and migraines feel worse - India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtUzlqS1RpZ3JlQlBoZnhVVnlJZEEzWnN3eUVjMGZRZE1fNTk4VnZfWVRtcU9TVnd4S2d4dkR5eDQwTXhEbHYzSlRIUzZlUUNvSzI2ekQtWkw4MmRMR2ZvV2xCV3UwOUVNVHV5cGZIWnlpSWZ6eThEdTdxMGVTeXR3WG8yTUxYUDNZaXRWYVZnWmlFbnlGSVRWWjc3NzNnSXRSQW9vXzJIRldJYnhZN05ieFpEbjNrZmVIRnphaHpDQVFNRXluUtIBzgFBVV95cUxQbGZXSl9FS0dHLXF6YTVScF9RTWEySDFMRUt5Rnd5RG02MXp6ZTFYTGNDNW1oT1Z2S0dFc0NTc3pKb3Zibl91ZGZ2V2xIQmZiR3NBRDdIWjVRNEk1TnRKSENhUmNlVFVqbktnUjNRSE93ZDFOV0phT1FWWjRrdk0wb1JQNUY5REZDSW1XTHI2ekZORDVBR2dkNWIxLTJPN3diNzR6dlpjdlgwY195UHBDRDVhWFBDME05dllXVHU5ZjVYeFdGeFM0RlRvb1lUQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtUzlqS1RpZ3JlQlBoZnhVVnlJZEEzWnN3eUVjMGZRZE1fNTk4VnZfWVRtcU9TVnd4S2d4dkR5eDQwTXhEbHYzSlRIUzZlUUNvSzI2ekQtWkw4MmRMR2ZvV2xCV3UwOUVNVHV5cGZIWnlpSWZ6eThEdTdxMGVTeXR3WG8yTUxYUDNZaXRWYVZnWmlFbnlGSVRWWjc3NzNnSXRSQW9vXzJIRldJYnhZN05ieFpEbjNrZmVIRnphaHpDQVFNRXluUtIBzgFBVV95cUxQbGZXSl9FS0dHLXF6YTVScF9RTWEySDFMRUt5Rnd5RG02MXp6ZTFYTGNDNW1oT1Z2S0dFc0NTc3pKb3Zibl91ZGZ2V2xIQmZiR3NBRDdIWjVRNEk1TnRKSENhUmNlVFVqbktnUjNRSE93ZDFOV0phT1FWWjRrdk0wb1JQNUY5REZDSW1XTHI2ekZORDVBR2dkNWIxLTJPN3diNzR6dlpjdlgwY195UHBDRDVhWFBDME05dllXVHU5ZjVYeFdGeFM0RlRvb1lUQQ?oc=5)
-
----
-
-### [Korea expands coverage of UCB’s Bimzelx to treat psoriatic arthritis and ankylosing spondylitis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriatic</span> <span class="news-indication-tag">ankylosing spondylitis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
-
----
-
-### [Pain and Quality-of-Life Outcomes Following Botulinum Toxin Injection in Patients With Bruxism-Associated Temporomandibular Joint Pain](https://news.google.com/rss/articles/CBMigwJBVV95cUxNX1BvN0NMSXBnZXdOVUpRajhKY0Z4ZjNQUExOekNNT2pZalBKNFY1ZFFHZlNIeTItNzVEb0ZCbm1CXzVMalFCQXNZMGxtei1HVmZWUmtEblFfNEhNRVVWVmZvM2pqSEY2dDFETVh3b0c3RGJJQldweENpUHlaWGNSZmJ5NVdMN1NrX0NEQ013LTR0MjVRMW1keVpTMVRFVnIwTXhQalJjcExXMmZrdHBHZTJkSXZZcWIxUmxIS0NWdndPS01iZDVYNUs1UklRb24tWlNIT3l4Y3FiOVZUU0o1UTZRMGNsbkdVQU9WT25MMFB5cmVfckdQa3FQa0xRQ2RtRFdR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxNX1BvN0NMSXBnZXdOVUpRajhKY0Z4ZjNQUExOekNNT2pZalBKNFY1ZFFHZlNIeTItNzVEb0ZCbm1CXzVMalFCQXNZMGxtei1HVmZWUmtEblFfNEhNRVVWVmZvM2pqSEY2dDFETVh3b0c3RGJJQldweENpUHlaWGNSZmJ5NVdMN1NrX0NEQ013LTR0MjVRMW1keVpTMVRFVnIwTXhQalJjcExXMmZrdHBHZTJkSXZZcWIxUmxIS0NWdndPS01iZDVYNUs1UklRb24tWlNIT3l4Y3FiOVZUU0o1UTZRMGNsbkdVQU9WT25MMFB5cmVfckdQa3FQa0xRQ2RtRFdR?oc=5)
-
----
-
-### [Jingle Bell Run returns to Columbus Saturday to raise funds and awareness for arthritis - The Lantern](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemI5WDBZUjNHUm5WUlRNSXJ0UkpxX2dqWU1DT1RSR0kycXA0Yy1IaW9xbFpFQVZKOHFPU0pQelVCazFOZVRrVGpLcnF5MXpOUXZfMV9rRERsYUJDcXNTNHE2UHNacUxNMHZPWUJwWnMxbkwzRkl6cmgxSG5jYXhBSVZfa09CaVg1N3JydUF5dEVFZUZBTWE3R2taUHJxeW02TmxHcGVTR1d1d05HSW5qcTdPeF9GQVJSWldpVm9BaTY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [The Lantern](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemI5WDBZUjNHUm5WUlRNSXJ0UkpxX2dqWU1DT1RSR0kycXA0Yy1IaW9xbFpFQVZKOHFPU0pQelVCazFOZVRrVGpLcnF5MXpOUXZfMV9rRERsYUJDcXNTNHE2UHNacUxNMHZPWUJwWnMxbkwzRkl6cmgxSG5jYXhBSVZfa09CaVg1N3JydUF5dEVFZUZBTWE3R2taUHJxeW02TmxHcGVTR1d1d05HSW5qcTdPeF9GQVJSWldpVm9BaTY?oc=5)
-
----
-
-### [Swansea boy Ryan, 13, has lived with arthritis since he was six - Swansea Bay News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWZPcTRraS1jZ1ZTTXdneGtMRVRSanpOV2dJa1p3X3owYXlfX2x4OWZQUzZtMG9JRUhPMi16a2EzdjJkVHNFbzJGVFJtXzJaTWcyRUNMRjIycURQZXdhdmxpWHVjRkFrSlJoZjF5QjNKYzdIVUpKNDVTR2M4c2stdE9zSXdjd0VGdzBidU9NTW9NWVdTM1NjNUp6Yw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [Swansea Bay News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWZPcTRraS1jZ1ZTTXdneGtMRVRSanpOV2dJa1p3X3owYXlfX2x4OWZQUzZtMG9JRUhPMi16a2EzdjJkVHNFbzJGVFJtXzJaTWcyRUNMRjIycURQZXdhdmxpWHVjRkFrSlJoZjF5QjNKYzdIVUpKNDVTR2M4c2stdE9zSXdjd0VGdzBidU9NTW9NWVdTM1NjNUp6Yw?oc=5)
 
 ---
 

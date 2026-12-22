@@ -39,22 +39,6 @@ Evidence Level: **L5** | Predicted Indications: **3**
 ## Cetirizine Hcl: Nasal cavity disease
 {: .text-alpha }
 
-## Singapore Market Information
-
-<!-- licenses:begin -->
-
-| Licence | Product | Dosage form | Status |
-|------|------|------|------|
-| SIN11565P | ALLERTEC TABLET 10 mg | TABLET, FILM COATED | Valid |
-| SIN12197P | ADEZIO TABLET 10 mg | TABLET, FILM COATED | Valid |
-| SIN12518P | ADEZIO ORAL SOLUTION 1 mg/ml | SOLUTION | Valid |
-| SIN13068P | ATRIZIN SYRUP | SYRUP | Valid |
-| SIN13069P | ATRIZIN TABLET 10 MG | TABLET | Valid |
-
-Showing 5 of 11 HSA registrations.
-
-<!-- licenses:end -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

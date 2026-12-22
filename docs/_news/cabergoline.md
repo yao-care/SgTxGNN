@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabergoline. 4 predicted indications."
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Cabergoline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Cabergoline?">
-<strong>Cabergoline</strong> currently has <strong>36 news articles</strong>, with 4 predicted indications.
+<strong>Cabergoline</strong> currently has <strong>48 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,57 @@ This page combines the AI-predicted indications for Cabergoline with the latest 
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (48)
+
+### [Anterior segment changes and intraocular pressure 12 months after phac | OPTH - Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWkFmc1MzeW9ZOG9YUzlyQnpsbUdxT0hNQjEyMTV3UFZncDhjcmJnOWlKa05vRUdIeWZLbmxBb1p1YnRaQW5IVFRaOUQxaFFFZlh5MmViQy1iMlNtQTlMNmVfT1p4OXgzNE9hcjBlem85VVBuUWJTMzlzelpZYk1SNnhIMGRKTTFxVldXZlRPal9Id3VZMDZGR0tQU2xqOGhobFViUlRXT1VhbVU1V1RNc2V5ZVA5dWhORk5NVmVkdFVtalJ6RUFlUmJKODU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">intraocular pressure</span>
+
+<span class="news-basis">Link: “intraocular pressure” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWkFmc1MzeW9ZOG9YUzlyQnpsbUdxT0hNQjEyMTV3UFZncDhjcmJnOWlKa05vRUdIeWZLbmxBb1p1YnRaQW5IVFRaOUQxaFFFZlh5MmViQy1iMlNtQTlMNmVfT1p4OXgzNE9hcjBlem85VVBuUWJTMzlzelpZYk1SNnhIMGRKTTFxVldXZlRPal9Id3VZMDZGR0tQU2xqOGhobFViUlRXT1VhbVU1V1RNc2V5ZVA5dWhORk5NVmVkdFVtalJ6RUFlUmJKODU?oc=5)
+
+---
+
+### [The Early Signs of Glaucoma May be Hard to Notice](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [NewYork-Presbyterian](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5)
+
+---
+
+### [Bausch + Lomb Receives FDA Clearance for Elios System for Implant-Free Glaucoma Intervention](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Eyewire+](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
+
+---
+
+### [FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
+
+---
+
+### [Bausch + Lomb Receives U.S. FDA 510(k) Clearance for the ELIOS™ System for Treatment of Glaucoma - Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
+
+---
 
 ### [K-Celeb Yook Joong-wan’s Inversion Table Exercise May Raise Eye Pressure and Risk Spinal Injury](https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0ptM2FhQWhuaEFzR1RETFBTWVVZYXk0ZUVqeDByWjJoRkxENTh6YU5YRjh0di14bjl3eXNhd21mb2JxMTljeFlUbk5wSEYwT1FDWjdtOFJqdC1WTHROY3lMWFd1NEVxd1I4aFBRa1ZoaHc0Q1JaZHRIblAyakhUUHE0UVhMcFZJT3c?oc=5)
 
@@ -58,6 +108,46 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUx
 
 ---
 
+### [Why did Sean Dilley have his eyes removed? Glaucoma pain, and new prosthetic eyes due next year](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
+
+---
+
+### [How a New Contactless Glaucoma Laser in the UK Treats Eyes in Under a Minute Without Eye Drops](https://news.google.com/rss/articles/CBMicEFVX3lxTE93Wm5GRml0cTlkTEVoLVd0MXNTZF9acFJQMVJuWmRLdW44Mm5EREE2ZFBQdnpmc2NSdWM4TS1oajBWcUNpd205eDZPdElfTGVCLW1rcG5MeHZFdjZUWGkzc1JkOEV3N050aGFESnUxTXg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMicEFVX3lxTE93Wm5GRml0cTlkTEVoLVd0MXNTZF9acFJQMVJuWmRLdW44Mm5EREE2ZFBQdnpmc2NSdWM4TS1oajBWcUNpd205eDZPdElfTGVCLW1rcG5MeHZFdjZUWGkzc1JkOEV3N050aGFESnUxTXg?oc=5)
+
+---
+
+### [Woman with hypertension and eye pressure near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">eye pressure</span>
+
+<span class="news-basis">Link: “eye pressure” → predicted indication “glaucoma” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
+
+---
+
+### [Glaucoma: Understanding the disease - Bowie News -](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCSWppdFpNTHhhVTNvVUN2RHRGTGlDWGx0aGg2ZFpnUnhHOHBsQWdFOVpRX0dka3JFRGlDejd3MVdCSlJGUWR5ejVOVmRpeHpzbFVSS29LNDIyLVhtMHJuT3ZJSXczcFRYa0F2bXBtZVl2STduSy1xY21PSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Bowie News -](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCSWppdFpNTHhhVTNvVUN2RHRGTGlDWGx0aGg2ZFpnUnhHOHBsQWdFOVpRX0dka3JFRGlDejd3MVdCSlJGUWR5ejVOVmRpeHpzbFVSS29LNDIyLVhtMHJuT3ZJSXczcFRYa0F2bXBtZVl2STduSy1xY21PSQ?oc=5)
+
+---
+
 ### [Moorfields Performs First Open-Clinic Glaucoma Treatment With Lumibird’s Astral Laser](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBwZHBjaTNtZFd1bDZjMFgxNTgzci1xR0VCV2Y1bkhqX3JnUGVlbWd6N0RoeDZQZ2FwLUtrRkJXYk1RNTRkR2hDd05YcWZNQ1hxTkRpeEk4OTQ2ZFN2WmNwTktybC1tcTFpNF85OUJHbTFwUkxNX3Z0X1BKUkFXRzVqOGRrRWNTbnl2a3lGbnYwZ3JWazRaSGpIb0Z1ZWJYTGVKbi05YlhhWkMtRVo4aDRlYWNt?oc=5)
 
 2026-12-17 <span class="news-indication-tag">glaucoma</span>
@@ -68,6 +158,26 @@ Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBw
 
 ---
 
+### [Insilico AI platform repurposes glaucoma drug as eye drop - Drug Target Review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxON01Da1NpM2N3MU9SNlZkYk1EbG56TVRzUVE2dHQzS3h0WHViRU9XNXhIRVdUek1sdGJiTllvdll1bmEzMWg4akJOMExkaEVOYW5va2pSamQ5MVdhbHF1QVJqTkRocW04VkpIbTZiaTFfSGc3dVRwaXgyT2xnN0E5Yi1BYXF5MWNvWjJUQXB0Z1pXcFlFMGpTaWVXemlwbWlGMGJrQWd5LURYQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Drug Target Review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxON01Da1NpM2N3MU9SNlZkYk1EbG56TVRzUVE2dHQzS3h0WHViRU9XNXhIRVdUek1sdGJiTllvdll1bmEzMWg4akJOMExkaEVOYW5va2pSamQ5MVdhbHF1QVJqTkRocW04VkpIbTZiaTFfSGc3dVRwaXgyT2xnN0E5Yi1BYXF5MWNvWjJUQXB0Z1pXcFlFMGpTaWVXemlwbWlGMGJrQWd5LURYQQ?oc=5)
+
+---
+
+### [Turning 40? 5 Eye Health Warning Signs You Should Never Ignore, From Glaucoma To Cataracts](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVkJEdjkxLTV5STFUNXdicElLLXk1QThyLVRBU0pKOFZPdFRSUTNPQ1cweUFSZGdNQ2JTMWhGNmJ0Y1F5Z0NCOFdpcHRQZlVyTE5lRlczd04weWFEdlNZUG0zdU52U2JPYVFZQkFLVUtVXzVDT0xSd1RDZlVna0UyYkJtbjV2MXdKQU9XQU1NMHRIcUFaUkNJY0s5VVR0VmpDYlRUMks2QmZXa09TRFlwWk1mbERSMWRLaEhVWG90NFdYbmhhOU51TDJDNHhQV2lfTVgtVk0wVDFQZGtGOXBRSV85Mjg4Q0Z3UUHSAe8BQVVfeXFMUHdXTjJuRVUwOURMeW1PMVhGb1RPQXJBM3MyWnlNZzl4UkQxSW4wcEYzS0dOa01TUGF6MlNULVliV1NucU1zT0txYXZBcFJjb250Vm9xUDNSSVUzUVkxaUotczkwSk9iX28wVktCTFJJUlp2bDNnWlRvU0NHMlM4a0xjU21jS3FZWkwzRDBJQXAySWMxVV9ybnkyenE0WWM3eXZZVHNTa2RHOGxOMkh0Mk9uWjhxMml1M29HS1Bfbi13S3FuM3Rsd1o0YThyblh5a3JTc2NnbUVVSHRzY1JMRE1FbjM4MXhUZGo2cHFtUjQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVkJEdjkxLTV5STFUNXdicElLLXk1QThyLVRBU0pKOFZPdFRSUTNPQ1cweUFSZGdNQ2JTMWhGNmJ0Y1F5Z0NCOFdpcHRQZlVyTE5lRlczd04weWFEdlNZUG0zdU52U2JPYVFZQkFLVUtVXzVDT0xSd1RDZlVna0UyYkJtbjV2MXdKQU9XQU1NMHRIcUFaUkNJY0s5VVR0VmpDYlRUMks2QmZXa09TRFlwWk1mbERSMWRLaEhVWG90NFdYbmhhOU51TDJDNHhQV2lfTVgtVk0wVDFQZGtGOXBRSV85Mjg4Q0Z3UUHSAe8BQVVfeXFMUHdXTjJuRVUwOURMeW1PMVhGb1RPQXJBM3MyWnlNZzl4UkQxSW4wcEYzS0dOa01TUGF6MlNULVliV1NucU1zT0txYXZBcFJjb250Vm9xUDNSSVUzUVkxaUotczkwSk9iX28wVktCTFJJUlp2bDNnWlRvU0NHMlM4a0xjU21jS3FZWkwzRDBJQXAySWMxVV9ybnkyenE0WWM3eXZZVHNTa2RHOGxOMkh0Mk9uWjhxMml1M29HS1Bfbi13S3FuM3Rsd1o0YThyblh5a3JTc2NnbUVVSHRzY1JMRE1FbjM4MXhUZGo2cHFtUjQ?oc=5)
+
+---
+
 ### [The Silent Nature of Glaucoma - Why Most Patients Don’t Notice It Early - The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkRyekEzWWZrQkpXLUpLTnVvbkg4ZkZUcGJ0ZVNrUGw5R2lZUEhzMUZoT0U1RjhVZl9JNUYtVlpTa3I1bUEzazVyLUVvWVF5Q2Q2QXV0VDhjdTA2ZUp6U19hX2F4ZXFrYTV0a2tTTUxSN2JlQlZXV3pGX25xcVA0WjNEb01ZSGFyRXQzbzdveDZWZ3c4cUg5SE0zS2hSWnd6YklBQm1DaXdKQ0Rxa3QzV3U5R1h3Z0tZenBNRkI0ZmvSAcYBQVVfeXFMTkJLOVpsNW1TOWl6VUc0RHFhRjN0Nko2MmMtVW9KWjhSRnNwQXY2c2VUVzEyd3FyNlVfR2JGdmhuUWVHMXVMSEdpVllOTmtQakpVSE9RYzZBVVoxa1NpaWZGUi0zWmROZkJyazhqZ1dPcVoxYkNTdGNyQmRnT3hhRFgtaTY5b01PVm9wdWVZVjYwNUQ3TTRZeDVVNlgyZkNzUGhibmMwZGZSTlg2SkdXUXBKTkpOOFc5d2lRQVIwR3hRSEozR3RB?oc=5)
 
 2026-12-17 <span class="news-indication-tag">glaucoma</span>
@@ -75,6 +185,16 @@ Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBw
 <span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
 
 Source: [The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkRyekEzWWZrQkpXLUpLTnVvbkg4ZkZUcGJ0ZVNrUGw5R2lZUEhzMUZoT0U1RjhVZl9JNUYtVlpTa3I1bUEzazVyLUVvWVF5Q2Q2QXV0VDhjdTA2ZUp6U19hX2F4ZXFrYTV0a2tTTUxSN2JlQlZXV3pGX25xcVA0WjNEb01ZSGFyRXQzbzdveDZWZ3c4cUg5SE0zS2hSWnd6YklBQm1DaXdKQ0Rxa3QzV3U5R1h3Z0tZenBNRkI0ZmvSAcYBQVVfeXFMTkJLOVpsNW1TOWl6VUc0RHFhRjN0Nko2MmMtVW9KWjhSRnNwQXY2c2VUVzEyd3FyNlVfR2JGdmhuUWVHMXVMSEdpVllOTmtQakpVSE9RYzZBVVoxa1NpaWZGUi0zWmROZkJyazhqZ1dPcVoxYkNTdGNyQmRnT3hhRFgtaTY5b01PVm9wdWVZVjYwNUQ3TTRZeDVVNlgyZkNzUGhibmMwZGZSTlg2SkdXUXBKTkpOOFc5d2lRQVIwR3hRSEozR3RB?oc=5)
+
+---
+
+### [First UK patients given laser procedure that could slash glaucoma treatment time - Barking and Dagenham Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQdVFmbFdNNmVycjZfQW1yOWplM1BocThlZ3FYYTJNSjdhbXVZQTBTa1VHdHI5VFJKcFFUMWIyeW94ZVVSZjNWQ1AyQUp1NnBZbG9QSkFoVW56cUplWGozNVNMVENaaEhlcHRyTTVUTHlGTVFSUkZzN1RmUHZXS3hZRlZxci13cU9PRGtsVHpIb0hiNnQ3UmtzaUUxV2RqNDNnNWdIdFZJQW81VXN4a1IwUVl3YXFCV3dIVFJsaXMwTVFkQm95RjdEbXZ3ZXpGNVE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Barking and Dagenham Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQdVFmbFdNNmVycjZfQW1yOWplM1BocThlZ3FYYTJNSjdhbXVZQTBTa1VHdHI5VFJKcFFUMWIyeW94ZVVSZjNWQ1AyQUp1NnBZbG9QSkFoVW56cUplWGozNVNMVENaaEhlcHRyTTVUTHlGTVFSUkZzN1RmUHZXS3hZRlZxci13cU9PRGtsVHpIb0hiNnQ3UmtzaUUxV2RqNDNnNWdIdFZJQW81VXN4a1IwUVl3YXFCV3dIVFJsaXMwTVFkQm95RjdEbXZ3ZXpGNVE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "swimmer's ear (otitis externa) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about swimmer's ear (otitis externa). 2 articles, 9 related drugs."
+description: "Health news about swimmer's ear (otitis externa). 3 articles, 9 related drugs."
 permalink: /news/otitis-externa/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # swimmer's ear (otitis externa) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about swimmer's ear (otitis externa)?">
-<strong>swimmer's ear (otitis externa)</strong> currently has <strong>2 news articles</strong> and 9 related drugs.
+<strong>swimmer's ear (otitis externa)</strong> currently has <strong>3 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “swimmer's ear” and l
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+2026-12-16
+
+Source: [nwitimes.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+---
 
 ### [Otitis externa ear drop suspension back in stock - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
 

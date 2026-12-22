@@ -37,22 +37,6 @@ I stopped partway through the Cefuroxime Sodium evaluation report, and I won't b
 ## Cefuroxime Sodium: Polyclonal hyperviscosity syndrome
 {: .text-alpha }
 
-## Singapore Market Information
-
-<!-- licenses:begin -->
-
-| Licence | Product | Dosage form | Status |
-|------|------|------|------|
-| SIN10946P | SHINCEF FOR INJECTION 750 mg/ vial | INJECTION, POWDER, FOR SOLUTION | Valid |
-| SIN10947P | SHINCEF FOR INJECTION 1.5 g/ vial | INJECTION, POWDER, FOR SOLUTION | Valid |
-| SIN15154P | CEFUROXIME-AFT POWDER FOR INJECTION 1.5G/VIAL | INJECTION, POWDER, FOR SOLUTION | Valid |
-| SIN15155P | CEFUROXIME-AFT POWDER FOR INJECTION 750MG/VIAL | INJECTION, POWDER, FOR SOLUTION | Valid |
-| SIN15156P | CEFUROXIME-AFT POWDER FOR INJECTION 250MG/VIAL | INJECTION, POWDER, FOR SOLUTION | Valid |
-
-Showing 5 of 6 HSA registrations.
-
-<!-- licenses:end -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

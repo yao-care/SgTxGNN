@@ -3,9 +3,9 @@ layout: default
 title: "respiratory (copd) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory (copd). 46 articles, 3 related drugs."
+description: "Health news about respiratory (copd). 48 articles, 3 related drugs."
 permalink: /news/copd/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # respiratory (copd) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory (copd)?">
-<strong>respiratory (copd)</strong> currently has <strong>46 news articles</strong> and 3 related drugs.
+<strong>respiratory (copd)</strong> currently has <strong>48 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ This page brings together the latest health news about “respiratory” and lis
 </ul>
 </div>
 
-## Related News (46)
+## Related News (48)
+
+### [Integrated Diagnostic Approach Identifies Undiagnosed Cardiovascular Conditions in 31.4 Percent of COPD Patients](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR3g1eGFRb0tNdG5qUmc4amVPSENuT1pvTHEzU0FGSVBpNTVoLW9CZUlENDNtdU9nRy1CaXNMaEx0Q0xuWUQ2VGFEZEhGYUdBV3hvbmJXbWpGX3FfRThhaHR1dmNtay0wV0o5UVRtUkxlbFB0WUlyWjAyaDZIN1A1UVFRbHRwLWppSnRPeVlzWmp4UVFDcEl1WXVXX2poVk1hYTIwUnZwS1Fla1o1WnIxVEhNZ3NPZ3d1cWpLV0lMQ2w1REgwVC11Qkl5U0FvRGJtdTRrUzRtNA?oc=5)
+
+2026-12-21
+
+Source: [www.geneonline.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR3g1eGFRb0tNdG5qUmc4amVPSENuT1pvTHEzU0FGSVBpNTVoLW9CZUlENDNtdU9nRy1CaXNMaEx0Q0xuWUQ2VGFEZEhGYUdBV3hvbmJXbWpGX3FfRThhaHR1dmNtay0wV0o5UVRtUkxlbFB0WUlyWjAyaDZIN1A1UVFRbHRwLWppSnRPeVlzWmp4UVFDcEl1WXVXX2poVk1hYTIwUnZwS1Fla1o1WnIxVEhNZ3NPZ3d1cWpLV0lMQ2w1REgwVC11Qkl5U0FvRGJtdTRrUzRtNA?oc=5)
+
+---
+
+### [Multi-omics insights on the disease trajectory linking COPD and lung cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wUzJleUxJMU9HanFOMzIxdFVBUGw1SjlQcmxnT0ZHS0JHSDVfR3ZsWEFvN2g1U3Q2WjVzZEozTDQ3d25zcEZZdGxOWG5pbjJleUJUaWdPTXo5ZlRxUUpF?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wUzJleUxJMU9HanFOMzIxdFVBUGw1SjlQcmxnT0ZHS0JHSDVfR3ZsWEFvN2g1U3Q2WjVzZEozTDQ3d25zcEZZdGxOWG5pbjJleUJUaWdPTXo5ZlRxUUpF?oc=5)
+
+---
 
 ### [Respiratory virus is circulating in Southern California this holiday season. What to know](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZEEzclpEcExPY3pMQkxpbjRtWWdnamtqMDBMdEI2MzNVVE5HTVJIeXpsRjg3OTRaSDNtVXJlTUFBeXMxS3lJdENTaVk3YXQ0SFp4Q29aYkZEaHp0WTVzb0ZtMlZPdmlKNXlJWlBfTXloNEhR0gF6QVVfeXFMTV9yVnZKc3dJenlqUFVjZXVLeEN6Qi1rS2E5T1JzTHUzV2FfTXgyeENEbGgyVEFxUmt4UlBzeExuNlh5X2JZOThpREFrc1dsRmx0Y2tVTjRGbklrNHVHNmxfc0praUJSZlVfZG9lNGVFR2JObHJQbHJEZFE?oc=5)
 

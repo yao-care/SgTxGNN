@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Trazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <li>schizotypal personality disorder</li>
 <li>schizoid personality disorder</li>
 <li>benign paroxysmal torticollis of infancy</li>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobias</span></li>
 <li>Ohdo syndrome and variants</li>
 </ul></li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (40)
+
+### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+---
 
 ### [Xenon’s azetukalner meets primary endpoint in Phase 3 depression trial](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
 
@@ -50,6 +60,26 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
+
+---
+
+### [Azetukalner Meets Primary Endpoint in Phase 3 Major Depression Trial](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmpZd0VXVDNZNVVDSml3TG9YZTVWZ3hveERDZ2NaLVpOMjhYV0J1aVd1THdrTTZOWFhkczQ4am1fZld4VWVZeUlmSUdGOU45bHNIYTczVlNWbnNvSXZYLW9PSlA0cXQyNWlGYTE4b1lQMFVBQ25yYTZ3emxrbHBaODJpSEMzQ3h4TmdUUm1FV3cwUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmpZd0VXVDNZNVVDSml3TG9YZTVWZ3hveERDZ2NaLVpOMjhYV0J1aVd1THdrTTZOWFhkczQ4am1fZld4VWVZeUlmSUdGOU45bHNIYTczVlNWbnNvSXZYLW9PSlA0cXQyNWlGYTE4b1lQMFVBQ25yYTZ3emxrbHBaODJpSEMzQ3h4TmdUUm1FV3cwUQ?oc=5)
+
+---
+
+### [Xenon’s phase 3 win for depression drug soothes analysts’ safety concerns after enrollment pause - Fierce Biotech](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjRhTXNSQjNXV1AwSFEyby1XdlVrYmhFS1ZOeVRCZnRicTNFOG0zOGx6QXZua053WGtWbkVqQnV5N21OUTZQWENCaUxCY2ZTZlBkOFh6N3hTU2lvRFZMTTVzU0V1NFBJbjA3NE1zbXVFWl9xa1dlQ0E4X3FZUXU0clhRYlpmUk1WNlpMaE5aRUxNamNVVFpKTnFmTndJaG5peFBLZ0pkNnc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjRhTXNSQjNXV1AwSFEyby1XdlVrYmhFS1ZOeVRCZnRicTNFOG0zOGx6QXZua053WGtWbkVqQnV5N21OUTZQWENCaUxCY2ZTZlBkOFh6N3hTU2lvRFZMTTVzU0V1NFBJbjA3NE1zbXVFWl9xa1dlQ0E4X3FZUXU0clhRYlpmUk1WNlpMaE5aRUxNamNVVFpKTnFmTndJaG5peFBLZ0pkNnc?oc=5)
 
 ---
 

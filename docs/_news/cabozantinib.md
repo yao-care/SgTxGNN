@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabozantinib. 5 predicted indications."
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Cabozantinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Cabozantinib?">
-<strong>Cabozantinib</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
+<strong>Cabozantinib</strong> currently has <strong>6 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Cabozantinib with the latest
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Amyotrophic lateral sclerosis market expected to reach $2.1bn across the 8MM by 2035 - Clinical Trials Arena](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUNxODVVbTk0YmJiQmRkLTZhdzNtWENaZ2syZ1RhRElRNFZwdlVxcEFjWHNUSEtZX1gxajNEQXZfZDdJbHdyWllsalF5MHlVWS1hZjU0dFNUVm9tRWZiajFqaXJxQV9RSG1iTUlkbUpHQ3lEVklkeGEwd1luUmNZOA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">amyotrophic lateral sclerosis</span>
+
+<span class="news-basis">Link: “amyotrophic lateral sclerosis” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUNxODVVbTk0YmJiQmRkLTZhdzNtWENaZ2syZ1RhRElRNFZwdlVxcEFjWHNUSEtZX1gxajNEQXZfZDdJbHdyWllsalF5MHlVWS1hZjU0dFNUVm9tRWZiajFqaXJxQV9RSG1iTUlkbUpHQ3lEVklkeGEwd1luUmNZOA?oc=5)
+
+---
 
 ### [The new TV ads about motor neurone disease are brutal. They need to be: take it from me, that’s the reality | Nick Varley - The Guardian](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkRmVTlHQS1oOUFZN3A2aHlpSTI4OFpZZ3hOWXBURnVLMTBwYk1vU1NveXQtby00Yjg4alpWeDA1cTVvdHV4eXBSTW1Pd09VREVTS3Y4dFNnRkd0Z0lhWno0elJPNVhLZlhrbGdyV2ZDbk5DZ2plSlJhTVMza2UwZFFCWk92UGV5TjVGWjBxVGRuRXg1MTVucTFreVpGdTRHRDdwNE81elJPQ21EOTk3T0FSRUNPenM?oc=5)
 

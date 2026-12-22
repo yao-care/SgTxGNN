@@ -9,7 +9,7 @@ drugbank_id: DB00864
 monitor_inn: "Tacrolimus"
 predicted_indications: ["seborrheic dermatitis", "parapsoriasis"]
 last_modified_at: 2026-12-22
-description: "Anhydrous Tacrolimus: predicted new indication Seborrheic dermatitis (evidence level L1). In Singapore: 26 HSA registrations (26 valid)"
+description: "Anhydrous Tacrolimus: predicted new indication Seborrheic dermatitis (evidence level L1). Approved use: Not recorded in the local data"
 ---
 
 # Anhydrous Tacrolimus
@@ -57,7 +57,7 @@ with **2 clinical trials** (one completed Phase 3 and one completed Phase 4) and
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for anhydrous tacrolimus: "Tacrolimus binds to an intracellular protein, FKBP-12. A complex of tacrolimus-FKBP-12, calcium, calmodulin, and calcineurin (an ubiquitous mammalian intracellular enzyme) is then formed and the phosphatase activity of calcineurin inhibited." ([DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7), label version 2025-02-26; accessed 2026-12-22.) Based on known tacrolimus pharmacology, it is a calcineurin inhibitor. It blocks calcineurin-mediated activation of NFAT in T cells, which lowers the production of IL-2 and other pro-inflammatory cytokines.
+Detailed mechanism of action data is not available in the data compiled for this report. Based on known tacrolimus pharmacology, it is a calcineurin inhibitor. It blocks calcineurin-mediated activation of NFAT in T cells, which lowers the production of IL-2 and other pro-inflammatory cytokines.
 
 Seborrheic dermatitis is a chronic inflammatory skin disease with a T-cell-mediated inflammatory response to Malassezia yeast colonisation. Suppressing this inflammatory component is the plausible route by which topical tacrolimus could help. Some antifungal activity against Malassezia has also been proposed. Topical tacrolimus is already used off-label for this condition, according to a recent systematic review.
 
@@ -122,19 +122,6 @@ A completed Phase 3 trial and a completed Phase 4 study test tacrolimus ointment
 - Package insert warnings and contraindications from the HSA
 - Detailed mechanism of action data
 - A plan for limiting duration of use and monitoring in long-term facial maintenance therapy
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

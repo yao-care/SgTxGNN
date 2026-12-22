@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Busulfan. 10 predicted indications."
 permalink: /news/busulfan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Busulfan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Busulfan?">
-<strong>Busulfan</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Busulfan</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Busulfan with the latest hea
 <li>severe congenital hypochromic anemia with ringed sideroblasts</li>
 <li>HIV infectious disease</li>
 <li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
-<li>seborrheic keratosis</li>
+<li class="indication-matched">seborrheic keratosis<span class="indication-tag">📰 age spots</span></li>
 <li>simian immunodeficiency virus infection</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Women over 50 rave about this anti-aging neck serum: 'Age spots, crepey skin, and lines are gone!'](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xsbFVEY0V0ZzFES21jTjdMWkZ6RndrU1Z5Qzllem00R3QxRXNlY3NJT2FuZlk4Vjd0RXVCMW5USFdTX1Z4SHpLOE52UnJXcDVBVlU5SUx3VXgtQlh2U1VjZW1IWmVFOVladEp0eUZPUHVONE9qWUwzMFcybXNDdzNod2hPTW96Ym10MVFvZTFEcC13OGJ1T05TV29HcmZJeU51c1YtX29yemZ6dVNXVFg2UFVsOUFNWkM3YVJnMmpoZXdzZ2dBZEdsdzlmYzlnYlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xsbFVEY0V0ZzFES21jTjdMWkZ6RndrU1Z5Qzllem00R3QxRXNlY3NJT2FuZlk4Vjd0RXVCMW5USFdTX1Z4SHpLOE52UnJXcDVBVlU5SUx3VXgtQlh2U1VjZW1IWmVFOVladEp0eUZPUHVONE9qWUwzMFcybXNDdzNod2hPTW96Ym10MVFvZTFEcC13OGJ1T05TV29HcmZJeU51c1YtX29yemZ6dVNXVFg2UFVsOUFNWkM3YVJnMmpoZXdzZ2dBZEdsdzlmYzlnYlE?oc=5)
+
+---
 
 ### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
 
@@ -61,6 +71,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOS
 <span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L1)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcndiN3VDNFJfSDRMTGs5Y191OTBvcm9FVWJ6R1R2VkZ4ZjJfU1A0SERTOVBoSGJvOU83YUZoSllSQVZBT2huam5wUW54ei1vcTZjVmh1STNpWHZCRjQ0WEhmM3k3ZXpFWV9UbEc1eEVvUEdJbFRSekk2bXVMVl9EOWhYWS1sbWhvU0NjWGtMUzJ2YkJhdmlUNXFUNzdJZm8?oc=5)
+
+---
+
+### [Shoppers Look Younger Than Their Little Siblings Thanks to This $12 “Magic Potion” for Skin That Fades Age Spots - Real Simple](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFBiUkVvSl9SZFNTeTRoQjJ3WkNUU1VaY2ZCd0twWFRxbHViMVF1NVMxQXBzaXRKcnBmN0h6RFpqMnZ3T3JWUzlCZzgwNVJJSXBCdF90MEx1N0E4NGY0N3VHQ0tuV2lkMzFXZDlESFpWUzRVX01udHhydHFHX0lHazNDYTc1WkgyOUR2VmFNMmdtM2JIYUFZV1RLQzlUcHFNY0hzVQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [Real Simple](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFBiUkVvSl9SZFNTeTRoQjJ3WkNUU1VaY2ZCd0twWFRxbHViMVF1NVMxQXBzaXRKcnBmN0h6RFpqMnZ3T3JWUzlCZzgwNVJJSXBCdF90MEx1N0E4NGY0N3VHQ0tuV2lkMzFXZDlESFpWUzRVX01udHhydHFHX0lHazNDYTc1WkgyOUR2VmFNMmdtM2JIYUFZV1RLQzlUcHFNY0hzVQ?oc=5)
 
 ---
 

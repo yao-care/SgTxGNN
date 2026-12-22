@@ -9,7 +9,7 @@ drugbank_id: DB00142
 monitor_inn: "Glutamic acid"
 predicted_indications: ["postmenopausal osteoporosis", "pregnancy associated osteoporosis", "primary hereditary glaucoma", "gastroparesis (disease)"]
 last_modified_at: 2026-12-22
-description: "L-Glutamic Acid: predicted new indication Postmenopausal osteoporosis (evidence level L5). In Singapore: 8 HSA registrations (8 valid)"
+description: "L-Glutamic Acid: predicted new indication postmenopausal osteoporosis (evidence level L5). Approved use: —"
 ---
 
 # L-Glutamic Acid
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## L-Glutamic Acid: Postmenopausal osteoporosis
+## L-Glutamic Acid: amino acid (nutrient and neurotransmitter precursor) → postmenopausal osteoporosis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +47,11 @@ The TxGNN model predicts it may be relevant to **postmenopausal osteoporosis**.
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Postmenopausal osteoporosis |
+| Original Indication | — |
+| Predicted New Indication | postmenopausal osteoporosis |
 | TxGNN Prediction Score | 0.9934 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 8 of 8) |
-| Number of Registrations | 8 (valid: 8) |
+| Singapore Market Status | Marketed (only as part of combination products; no single-ingredient licence recorded) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

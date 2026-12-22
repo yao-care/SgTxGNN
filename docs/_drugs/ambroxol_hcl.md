@@ -9,7 +9,7 @@ drugbank_id: DB06742
 monitor_inn: "Ambroxol"
 predicted_indications: ["nasal cavity disease", "vulvovaginal candidiasis", "faucial diphtheria", "cervical disc degenerative disorder"]
 last_modified_at: 2026-12-22
-description: "Ambroxol Hcl: predicted new indication Nasal cavity disease (evidence level L5). In Singapore: 8 HSA registrations (8 valid)"
+description: "Ambroxol Hcl: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Ambroxol Hcl

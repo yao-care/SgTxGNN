@@ -9,7 +9,7 @@ drugbank_id: DB01110
 monitor_inn: "Miconazole"
 predicted_indications: ["acne (disease)"]
 last_modified_at: 2026-12-22
-description: "Miconazole Nitrate: predicted new indication Acne (disease) (evidence level L4). In Singapore: 18 HSA registrations (18 valid)"
+description: "Miconazole Nitrate: predicted new indication Acne (evidence level L4). Approved use: —"
 ---
 
 # Miconazole Nitrate
@@ -34,7 +34,7 @@ Evidence Level: **L4** | Predicted Indications: **1**
 
 </div>
 
-## Miconazole Nitrate: Acne (disease)
+## Miconazole Nitrate: imidazole antifungal → Acne
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,19 +47,18 @@ Miconazole nitrate is an imidazole antifungal that is marketed in Singapore, mai
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Acne (disease) |
+| Original Indication | — |
+| Predicted New Indication | Acne |
 | TxGNN Prediction Score | 0.9954 |
 | Evidence Level | L4 |
-| Singapore Market Status | Marketed (valid licences: 18 of 18) |
-| Number of Registrations | 18 (valid: 18) |
+| Singapore Market Status | ✓ Marketed |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-ChEMBL (EMBL-EBI) records the mechanism of action of miconazole nitrate as: Cytochrome P450 51 inhibitor ([ChEMBL CHEMBL91 (miconazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL91), CC BY-SA 3.0; accessed 2026-12-22.) From general pharmacological knowledge, miconazole is an imidazole antifungal that inhibits lanosterol 14-alpha-demethylase (CYP51), an enzyme needed to make fungal cell membranes. It is also reported to have activity against some Gram-positive bacteria.
+Currently, detailed mechanism of action data is not available in the data compiled for this report. From general pharmacological knowledge, miconazole is an imidazole antifungal that inhibits lanosterol 14-alpha-demethylase (CYP51), an enzyme needed to make fungal cell membranes. It is also reported to have activity against some Gram-positive bacteria.
 
 Two observations make the prediction plausible, though neither establishes it:
 
@@ -125,19 +124,6 @@ The prediction score is high (0.9954), but the only acne-specific work is a labo
 - Confirmed mechanism of action data for miconazole
 - Clinical evidence in acne itself, such as a controlled trial or a full-text check of the split-face study (PMID 15536660) to see which treatment was tested
 - A comparison against standard acne treatments, plus a check that an approved topical product suits the intended use
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL91 (miconazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL91) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

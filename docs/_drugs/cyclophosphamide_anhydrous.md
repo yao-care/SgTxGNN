@@ -9,7 +9,7 @@ drugbank_id: DB00531
 monitor_inn: "Cyclophosphamide"
 predicted_indications: ["vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm"]
 last_modified_at: 2026-12-22
-description: "Cyclophosphamide Anhydrous: predicted new indication Vertebral anomalies and variable endocrine and T-cell dysfunction (evidence level L5). In Singapore: 5 HSA registrations (5 valid)"
+description: "Cyclophosphamide Anhydrous: predicted new indication Vertebral anomalies and variable endocrine and T-cell dysfunction (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Cyclophosphamide Anhydrous
@@ -61,7 +61,7 @@ However, there are **0 clinical trials** and **0 publications** for this disease
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for cyclophosphamide anhydrous: "The mechanism of action has not been fully characterized. However, cross-linking of tumor cell DNA may be involved. The active alkylating metabolites of cyclophosphamide interfere with the growth of susceptible rapidly proliferating malignant cells." ([DailyMed: Frindovyx (cyclophosphamide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ad8ea65-4c98-487a-9c8d-df778765ec5e), label version 2026-08-26; accessed 2026-12-22.) Cyclophosphamide is an alkylating prodrug. It is activated by CYP2B6 to phosphoramide mustard, which crosslinks DNA and gives the drug both cytotoxic and immunosuppressive activity.
+Detailed mechanism of action data are not available in the data compiled for this report. Cyclophosphamide is an alkylating prodrug. It is activated by CYP2B6 to phosphoramide mustard, which crosslinks DNA and gives the drug both cytotoxic and immunosuppressive activity.
 
 Because the predicted condition involves T-cell dysfunction, a link through immune modulation is theoretically conceivable. The same immunosuppression could also worsen an existing T-cell defect. The predicted condition also includes vertebral and endocrine features, and no cytotoxic or immunosuppressive mechanism is known to address them.
 
@@ -133,19 +133,6 @@ The prediction is supported only by a high TxGNN score. No clinical trial or pub
 - Mechanism of action data and a clear, disease-specific mechanistic rationale
 - Package insert warnings and contraindications from the HSA records, followed by a safety review that considers existing immune defects
 - Specialist clinical review of whether the predicted link is biologically and clinically plausible
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Frindovyx (cyclophosphamide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ad8ea65-4c98-487a-9c8d-df778765ec5e) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

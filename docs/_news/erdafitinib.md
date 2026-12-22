@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Erdafitinib. 6 predicted indications."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Erdafitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Erdafitinib?">
-<strong>Erdafitinib</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
+<strong>Erdafitinib</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ This page combines the AI-predicted indications for Erdafitinib with the latest 
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (15)
+
+### [Amyotrophic lateral sclerosis market expected to reach $2.1bn across the 8MM by 2035 - Clinical Trials Arena](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUNxODVVbTk0YmJiQmRkLTZhdzNtWENaZ2syZ1RhRElRNFZwdlVxcEFjWHNUSEtZX1gxajNEQXZfZDdJbHdyWllsalF5MHlVWS1hZjU0dFNUVm9tRWZiajFqaXJxQV9RSG1iTUlkbUpHQ3lEVklkeGEwd1luUmNZOA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">amyotrophic lateral sclerosis</span>
+
+<span class="news-basis">Link: “amyotrophic lateral sclerosis” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUNxODVVbTk0YmJiQmRkLTZhdzNtWENaZ2syZ1RhRElRNFZwdlVxcEFjWHNUSEtZX1gxajNEQXZfZDdJbHdyWllsalF5MHlVWS1hZjU0dFNUVm9tRWZiajFqaXJxQV9RSG1iTUlkbUpHQ3lEVklkeGEwd1luUmNZOA?oc=5)
+
+---
+
+### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+---
+
+### [Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+---
 
 ### [The new TV ads about motor neurone disease are brutal. They need to be: take it from me, that’s the reality | Nick Varley - The Guardian](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkRmVTlHQS1oOUFZN3A2aHlpSTI4OFpZZ3hOWXBURnVLMTBwYk1vU1NveXQtby00Yjg4alpWeDA1cTVvdHV4eXBSTW1Pd09VREVTS3Y4dFNnRkd0Z0lhWno0elJPNVhLZlhrbGdyV2ZDbk5DZ2plSlJhTVMza2UwZFFCWk92UGV5TjVGWjBxVGRuRXg1MTVucTFreVpGdTRHRDdwNE81elJPQ21EOTk3T0FSRUNPenM?oc=5)
 
@@ -57,6 +87,16 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkRm
 <span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
 
 Source: [The Naked Scientists](https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmZ1eHE0TzRNby1nbGxwLVpYRV93ekhuLWNTb2xOYzc0VExYQWtsSWdCVDhtNzFMRmVaZnJZT1U2ZEFDcE1OY3RNMEh3LXozVDRZd1JWLW1iRjdWaWUwTEFOZU1BSmFMNEdSVXdGOUZlOTh4RXlJR0ZEQnVtVG5pbjJKazZ6QXppWk9KR2VSVlNLSnF1Q2NDQUhjckJZM3FvYnhxZ2w5dw?oc=5)
+
+---
+
+### [Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
 
 ---
 

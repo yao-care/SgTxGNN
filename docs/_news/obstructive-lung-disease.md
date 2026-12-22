@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 21 articles, 3 related drugs."
+description: "Health news about COPD (obstructive lung disease). 23 articles, 3 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>23 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [Integrated Diagnostic Approach Identifies Undiagnosed Cardiovascular Conditions in 31.4 Percent of COPD Patients](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR3g1eGFRb0tNdG5qUmc4amVPSENuT1pvTHEzU0FGSVBpNTVoLW9CZUlENDNtdU9nRy1CaXNMaEx0Q0xuWUQ2VGFEZEhGYUdBV3hvbmJXbWpGX3FfRThhaHR1dmNtay0wV0o5UVRtUkxlbFB0WUlyWjAyaDZIN1A1UVFRbHRwLWppSnRPeVlzWmp4UVFDcEl1WXVXX2poVk1hYTIwUnZwS1Fla1o1WnIxVEhNZ3NPZ3d1cWpLV0lMQ2w1REgwVC11Qkl5U0FvRGJtdTRrUzRtNA?oc=5)
+
+2026-12-21
+
+Source: [www.geneonline.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR3g1eGFRb0tNdG5qUmc4amVPSENuT1pvTHEzU0FGSVBpNTVoLW9CZUlENDNtdU9nRy1CaXNMaEx0Q0xuWUQ2VGFEZEhGYUdBV3hvbmJXbWpGX3FfRThhaHR1dmNtay0wV0o5UVRtUkxlbFB0WUlyWjAyaDZIN1A1UVFRbHRwLWppSnRPeVlzWmp4UVFDcEl1WXVXX2poVk1hYTIwUnZwS1Fla1o1WnIxVEhNZ3NPZ3d1cWpLV0lMQ2w1REgwVC11Qkl5U0FvRGJtdTRrUzRtNA?oc=5)
+
+---
+
+### [Multi-omics insights on the disease trajectory linking COPD and lung cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wUzJleUxJMU9HanFOMzIxdFVBUGw1SjlQcmxnT0ZHS0JHSDVfR3ZsWEFvN2g1U3Q2WjVzZEozTDQ3d25zcEZZdGxOWG5pbjJleUJUaWdPTXo5ZlRxUUpF?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wUzJleUxJMU9HanFOMzIxdFVBUGw1SjlQcmxnT0ZHS0JHSDVfR3ZsWEFvN2g1U3Q2WjVzZEozTDQ3d25zcEZZdGxOWG5pbjJleUJUaWdPTXo5ZlRxUUpF?oc=5)
+
+---
 
 ### [Study Identifies COPD Associations in Occupational Pneumoconiosis Patients](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWx3aERGQXdTUThzd3FNTHJ1cXJ4c29UeGpoZTMtWThsWXI1aDd4NVVON0V0Mnc0RExpOHhOWU82czRvQkpkNU1UVUJTVzJ2WC1wUDMyemdIQzFzblRnSTlfUnFGc19rR081QUptajN3Nmdsb0paM1pmQnA5TlRGQ2xjUkxyREVOaUNMMHpvYjBKNHJkTzdVREw2U0ZKdVFP?oc=5)
 

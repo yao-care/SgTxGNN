@@ -9,7 +9,7 @@ drugbank_id: DB00977
 monitor_inn: "Ethinylestradiol"
 predicted_indications: ["zinc, elevated plasma"]
 last_modified_at: 2026-12-22
-description: "Ethinylestradiol Micronized: predicted new indication Zinc, elevated plasma (evidence level L5). In Singapore: 9 HSA registrations (9 valid)"
+description: "Ethinylestradiol Micronized: predicted new indication Zinc, elevated plasma (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Ethinylestradiol Micronized
@@ -57,7 +57,7 @@ This is a model-only prediction.
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for norelgestromin and ethinyl estradiol (a combination product containing ethinylestradiol micronized): "NGMN is the active progestin largely responsible for the progestational activity that occurs in women following application of norelgestromin and ethinyl estradiol transdermal system." ([DailyMed: norelgestromin and ethinyl estradiol prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10fa1458-c8ed-4197-922a-1ba7271d2b02), label version 2026-04-16; accessed 2026-12-22.) No mechanism has been established for this prediction. The only support is the TxGNN score of 0.9963, which is a model output and not clinical evidence.
+Currently, detailed mechanism of action data is not available, so no mechanism has been established for this prediction. The only support is the TxGNN score of 0.9963, which is a model output and not clinical evidence.
 
 Estrogens are known to influence circulating zinc and zinc-binding proteins, for example through effects on albumin and other binding proteins in the liver. This is general background knowledge and is not backed by the data compiled for this report.
 
@@ -105,19 +105,6 @@ The prediction rests on a model score alone, with no clinical trials or publicat
 - Studies that directly examine ethinylestradiol and plasma zinc, distinguishing a therapeutic effect from a drug-induced laboratory change
 - Package insert warnings and contraindications from the HSA, which are needed for safety screening
 - Clarification of whether elevated plasma zinc is a clinically meaningful treatment target
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Currently, detailed mechanism of action data is not available, so n" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: norelgestromin and ethinyl estradiol prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10fa1458-c8ed-4197-922a-1ba7271d2b02) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Etravirine. 8 predicted indications."
 permalink: /news/etravirine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Etravirine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Etravirine?">
-<strong>Etravirine</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
+<strong>Etravirine</strong> currently has <strong>31 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Etravirine with the latest h
 <p><a href="{{ '/drugs/etravirine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Ten-Year Case Tracks Persistent Psychosis During HIV Suppression](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmp0ZktzVlFGeDlNb2t3QjA3ai1rbmpDcVBzeEdzUnZIcEVhM25jU1JhYXR6cG9mR2h1R1U0Y3B0OVl1a3V0UnVyWjZzejJRSHBSaXExeW5YVF9Rd2JGdFZlMzdUWHdTcjJCS2JJMnJtclBoMlJuLWYtQ2JkQ0hBVFM5WUJBTHVKV09qVGNZSHJSWW8?oc=5)
 
@@ -109,6 +109,16 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “hiv” → original (approved) indication</span>
 
 Source: [allAfrica.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZT3AteC1QalNuY0RYWHFiTHJRT0ZxbDlRQ2cxVjlENE4wWUt1aUx4bmdwMUdmaXM5ZEFsMERVS2hHWGkzemVTYURpOTZaUFlMazJXRE1zaWNkclE?oc=5)
+
+---
+
+### [Spain Lifts Ban on Transplants Between Individuals With HIV](https://news.google.com/rss/articles/CBMiowFBVV95cUxOOTRiUmVVUU5KeWNuRVV4SXE1YkJ1VjhuMksxbnpNdXRXV3VuOXdLRVFFUl9LekJwVFVUdVIwVDhwOGdQMklKUTU2QXctZFE3cGhRQWd0dmt0RUljaGtXQVZpTHBxRjFfaHlnZ0tmZmhRYTFXTUxOUC1EazJNdHN0cmdHMUVVbHA4bGh4bUxoOWcwQ09oZXVkOFFTSk96d1ZZQTBV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxOOTRiUmVVUU5KeWNuRVV4SXE1YkJ1VjhuMksxbnpNdXRXV3VuOXdLRVFFUl9LekJwVFVUdVIwVDhwOGdQMklKUTU2QXctZFE3cGhRQWd0dmt0RUljaGtXQVZpTHBxRjFfaHlnZ0tmZmhRYTFXTUxOUC1EazJNdHN0cmdHMUVVbHA4bGh4bUxoOWcwQ09oZXVkOFFTSk96d1ZZQTBV?oc=5)
 
 ---
 

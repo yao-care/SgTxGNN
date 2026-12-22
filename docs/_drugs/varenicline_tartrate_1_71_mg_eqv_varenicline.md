@@ -9,7 +9,7 @@ drugbank_id: DB01273
 monitor_inn: "Varenicline"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "congenital hypotrichosis milia", "hypotrichosis simplex of the scalp", "diffuse alopecia areata", "alopecia", "open-angle glaucoma", "primary hereditary glaucoma", "headache disorder", "pulmonary hypertension"]
 last_modified_at: 2026-12-22
-description: "Varenicline Tartrate 1 71 Mg Eqv Varenicline: predicted new indication Migraine disorder (evidence level L5). In Singapore: not in the current HSA register"
+description: "Varenicline Tartrate 1 71 Mg Eqv Varenicline: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Varenicline Tartrate 1 71 Mg Eqv Varenicline
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Varenicline Tartrate 1 71 Mg Eqv Varenicline: Migraine disorder
+## Varenicline: nicotinic receptor partial agonist → Migraine disorder (migraine disorder)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,13 +49,12 @@ Varenicline is a nicotinic acetylcholine receptor partial agonist. The TxGNN mod
 | Predicted New Indication | Migraine disorder |
 | TxGNN Prediction Score | 0.9992 |
 | Evidence Level | L5 |
-| Singapore Market Status | Not in the current HSA register of therapeutic products (data.gov.sg listing) – registrations no longer listed are not included in this data |
-| Number of Registrations | 0 (valid: 0) |
+| Singapore Market Status | Not marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-Varenicline is a partial agonist of alpha4beta2 nicotinic acetylcholine receptors and a full agonist at alpha7 receptors. This description relies on the mechanistic notes attached to the prediction. According to the Mechanism of Action section of the US FDA-approved prescribing information for varenicline tartrate 1 71 mg eqv varenicline: "Varenicline binds with high affinity and selectivity at α4β2 neuronal nicotinic acetylcholine receptors. The efficacy of CHANTIX in smoking cessation is believed to be the result of varenicline's activity at α4β2 sub-type of the nicotinic receptor where its binding produces agonist activity, while simultaneously preventing nicotine binding to these receptors." ([DailyMed: Chantix (varenicline tartrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ff4f27-5185-4881-a749-c6b7a0ca5696), label version 2026-01-23; accessed 2026-12-22.)
+Varenicline is a partial agonist of alpha4beta2 nicotinic acetylcholine receptors and a full agonist at alpha7 receptors. Detailed mechanism-of-action data were not available in the data compiled for this report, so this description relies on the mechanistic notes attached to the prediction.
 
 Nicotinic cholinergic signalling may influence the trigeminovascular system and cortical spreading depression, both of which are involved in migraine. A mechanistic link is therefore plausible, but it remains unproven. The only retrieved publication is a case report of cardiac arrest with varenicline. It is a safety signal and says nothing about whether the drug helps migraine.
 
@@ -99,19 +98,6 @@ The prediction rests on a model score alone. No trial or publication studies var
 - Package insert warnings and contraindications, which are currently missing
 - Preclinical or clinical studies that test varenicline directly in migraine
 - Confirmation of Singapore registration and market status
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description relies on the mechanistic notes attached to the prediction" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Chantix (varenicline tartrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ff4f27-5185-4881-a749-c6b7a0ca5696) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

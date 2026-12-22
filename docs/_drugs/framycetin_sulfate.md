@@ -9,7 +9,7 @@ drugbank_id: DB00452
 monitor_inn: "Framycetin"
 predicted_indications: ["sclerosing cholangitis", "urinary tract infection (disease)", "congenital prothrombin deficiency", "gonococcal urethritis", "Ureaplasma urethritis", "uterine inflammatory disease", "xanthogranulomatous pyelonephritis"]
 last_modified_at: 2026-12-22
-description: "Framycetin Sulfate: predicted new indication Sclerosing cholangitis (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
+description: "Framycetin Sulfate: predicted new indication 硬化性膽管炎 (sclerosing cholangitis) (evidence level L5). Approved use: Not recorded"
 ---
 
 # Framycetin Sulfate
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Framycetin Sulfate: Sclerosing cholangitis
+## Framycetin Sulfate: Aminoglycoside antibiotic → 硬化性膽管炎 (sclerosing cholangitis)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +47,11 @@ but **no clinical trials and no publications** were found to support this predic
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Sclerosing cholangitis |
+| Original Indication | Not recorded |
+| Predicted New Indication | 硬化性膽管炎 (sclerosing cholangitis) |
 | TxGNN Prediction Score | 0.9966 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 1 of 1) |
-| Number of Registrations | 1 (valid: 1) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

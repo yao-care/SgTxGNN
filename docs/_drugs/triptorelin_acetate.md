@@ -9,7 +9,7 @@ drugbank_id: DB06825
 monitor_inn: "Triptorelin"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "allergic urticaria", "familial male-limited precocious puberty", "familial isolated trichomegaly", "aromatase excess syndrome"]
 last_modified_at: 2026-12-22
-description: "Triptorelin Acetate: predicted new indication Hypertrichosis (disease) (evidence level L5). In Singapore: 3 HSA registrations (3 valid)"
+description: "Triptorelin Acetate: predicted new indication hypertrichosis (disease) (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Triptorelin Acetate
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Triptorelin Acetate: Hypertrichosis (disease)
+## Triptorelin Acetate: GnRH agonist → hypertrichosis (hypertrichosis (disease))
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,16 +47,15 @@ The TxGNN model predicts it may be relevant to **hypertrichosis (disease)**, but
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Hypertrichosis (disease) |
-| TxGNN Prediction Score | 1.0000 |
+| Predicted New Indication | hypertrichosis (disease) |
+| TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 3 of 3) |
-| Number of Registrations | 3 (valid: 3) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for triptorelin acetate: "Triptorelin is a synthetic decapeptide agonist analog of gonadotropin releasing hormone (GnRH). Comparative in vitro studies showed that triptorelin was 100-fold more active than native GnRH in stimulating luteinizing hormone release from monolayers of dispersed rat pituitary cells in culture and 20-fold more active than native GnRH in displacing 125 I-GnRH from pituitary receptor sites." ([DailyMed: Trelstar (triptorelin pamoate) prescribing information, Verity Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b84d62-a369-a4b7-5c41-dd1f553a18f3), label version 2026-06-30; accessed 2026-12-22.) Based on general knowledge, triptorelin is a GnRH agonist: it desensitizes the pituitary and lowers sex steroid levels.
+Detailed mechanism of action data is not available in the data compiled for this report. Based on general knowledge, triptorelin is a GnRH agonist: it desensitizes the pituitary and lowers sex steroid levels.
 
 The mechanistic rationale for hypertrichosis is weak. Hypertrichosis is excess hair growth that is not androgen-driven (unlike hirsutism), so suppressing the pituitary-gonadal axis would not be expected to treat it. The single publication retrieved describes ciclosporin-induced hypertrichosis in a transgender woman who was receiving a testosterone blocker, including triptorelin alongside estradiol. In that report hypertrichosis appeared despite androgen suppression. It does not show that triptorelin treats hypertrichosis, and it may even point the other way. The high model score therefore remains a computational prediction without supporting clinical evidence.
 
@@ -98,19 +97,6 @@ The only supporting publication is a case report that does not test triptorelin 
 - Mechanism of action data (for example from DrugBank)
 - Any clinical or preclinical study that directly tests triptorelin or other GnRH agonists in hypertrichosis
 - Clarification of whether the case report's anti-androgen therapy is relevant to triptorelin at all
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trelstar (triptorelin pamoate) prescribing information, Verity Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b84d62-a369-a4b7-5c41-dd1f553a18f3) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

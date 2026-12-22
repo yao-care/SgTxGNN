@@ -9,7 +9,7 @@ drugbank_id: DB00429
 monitor_inn: "Carboprost tromethamine"
 predicted_indications: ["atypical coarctation of aorta", "aortic malformation", "migraine with brainstem aura", "migraine disorder", "pulmonary hypertension", "non-syndromic esophageal malformation", "kyphoscoliotic heart disease", "amenorrhea (disease)", "esophageal disease", "primary hereditary glaucoma"]
 last_modified_at: 2026-12-22
-description: "Carboprost: predicted new indication Atypical coarctation of aorta (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
+description: "Carboprost: predicted new indication Atypical coarctation of aorta (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Carboprost
@@ -55,7 +55,7 @@ Carboprost is an injectable prostaglandin F2α analogue. The TxGNN model predict
 
 ## Why is This Prediction Reasonable?
 
-According to the Clinical Pharmacology section of the US FDA-approved prescribing information for carboprost: "Carboprost tromethamine administered intramuscularly stimulates in the gravid uterus myometrial contractions similar to labor contractions at the end of a full term pregnancy. Whether or not these contractions result from a direct effect of carboprost on the myometrium has not been determined." ([DailyMed: Hemabate (carboprost tromethamine) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d282998-ff0c-480a-bd80-155606ef0a65), label version 2026-03-30; accessed 2026-12-22.) Based on general pharmacology, carboprost is a prostaglandin F2α analogue that activates the FP receptor, stimulating uterine smooth muscle and causing vasoconstriction.
+Detailed mechanism-of-action data for carboprost is not available in the data compiled for this report. Based on general pharmacology, carboprost is a prostaglandin F2α analogue that activates the FP receptor, stimulating uterine smooth muscle and causing vasoconstriction.
 
 For atypical coarctation of aorta, no established mechanistic link exists. Coarctation is a structural vascular malformation that requires surgical or interventional correction. An FP receptor agonist is not expected to correct it.
 
@@ -97,19 +97,6 @@ The prediction has a very high model score but no supporting trials or publicati
 - Detailed mechanism-of-action data
 - Any preclinical or clinical evidence that directly studies carboprost in atypical coarctation of aorta
 - A clear biological rationale showing why an FP receptor agonist could affect this structural condition
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism-of-action data for carboprost is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hemabate (carboprost tromethamine) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d282998-ff0c-480a-bd80-155606ef0a65) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

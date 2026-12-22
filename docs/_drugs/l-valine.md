@@ -9,7 +9,7 @@ drugbank_id: DB00161
 monitor_inn: "Valine"
 predicted_indications: ["sclerosing cholangitis", "angle-closure glaucoma", "hyperthyroidism", "aqueous misdirection", "traumatic glaucoma", "neovascular glaucoma", "glaucomatous atrophy of optic disc", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "obsolete bundle branch block", "hyperthyroxinemia"]
 last_modified_at: 2026-12-22
-description: "L-Valine: predicted new indication Sclerosing cholangitis (evidence level L4). In Singapore: 18 HSA registrations (18 valid)"
+description: "L-Valine: predicted new indication sclerosing cholangitis (evidence level L4). Approved use: (filled by the program)"
 ---
 
 # L-Valine
@@ -34,7 +34,7 @@ Evidence Level: **L4** | Predicted Indications: **10**
 
 </div>
 
-## L-Valine: Sclerosing cholangitis
+## L-Valine: essential branched-chain amino acid → sclerosing cholangitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,12 +48,11 @@ The TxGNN model predicts it may be relevant to **sclerosing cholangitis**, but t
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Sclerosing cholangitis |
+| Original Indication | (filled by the program) |
+| Predicted New Indication | sclerosing cholangitis |
 | TxGNN Prediction Score | 0.9942 |
 | Evidence Level | L4 |
-| Singapore Market Status | Marketed (valid licences: 18 of 18) |
-| Number of Registrations | 18 (valid: 18) |
+| Singapore Market Status | Marketed; all valid licences are for combination products |
 | Recommended Decision | Hold |
 
 ---

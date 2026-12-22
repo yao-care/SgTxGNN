@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ranibizumab. 9 predicted indications."
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Ranibizumab News
@@ -42,6 +42,46 @@ This page combines the AI-predicted indications for Ranibizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Metformin Downgraded In New US Guidelines For Type 2 Diabetes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWJHVWRLX1dNbzRucGRZZGxkLXFydnVCbl9zRUw2RjBNdjIxMDg3TV9ZYUNnTmwyT0oyQWY0WTQ4ZjdIWW5QQkIxVkl1UHhJb3V5dm9rUEZCWTVYSjY4QTlwVzNSSGR6VFVRMmRKSURsMFg5bERyUGFhZlFoMURJN3Bhd2M0cnRUcHhlMTdWQXk2QTVoWDNjcFFudEhxcVQ5bWppZkpn?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [CodeBlue](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWJHVWRLX1dNbzRucGRZZGxkLXFydnVCbl9zRUw2RjBNdjIxMDg3TV9ZYUNnTmwyT0oyQWY0WTQ4ZjdIWW5QQkIxVkl1UHhJb3V5dm9rUEZCWTVYSjY4QTlwVzNSSGR6VFVRMmRKSURsMFg5bERyUGFhZlFoMURJN3Bhd2M0cnRUcHhlMTdWQXk2QTVoWDNjcFFudEhxcVQ5bWppZkpn?oc=5)
+
+---
+
+### [How higher blood sugar and placental growth could increase the risk of preeclampsia - Daily Nation](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaXl4MFlhWnRRdHBzY0VEcHdSSm5mSXZPNU5rSHhmeXJ0WklLcTUzUENfYjlzXzZuV0l3ZFc1TUpPbmxXVUdlR0ZKLUptcFhTaUV4NDljTUx6cGJzSHpYX3FXWjNDY1hURkdGRDBzOHAwQnA3d3lkbEh4a2FjSk5Wc0JVSVRGSTJjNnpsajJkTy1SZmVmYzhCRTY4X19RSUN5bGloalQ1QzkxeDNiZVdJREsxMUNHeUpyYXB3UUdUSUl5TjQ5Z1E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood sugar</span> <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
+
+Source: [Daily Nation](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaXl4MFlhWnRRdHBzY0VEcHdSSm5mSXZPNU5rSHhmeXJ0WklLcTUzUENfYjlzXzZuV0l3ZFc1TUpPbmxXVUdlR0ZKLUptcFhTaUV4NDljTUx6cGJzSHpYX3FXWjNDY1hURkdGRDBzOHAwQnA3d3lkbEh4a2FjSk5Wc0JVSVRGSTJjNnpsajJkTy1SZmVmYzhCRTY4X19RSUN5bGloalQ1QzkxeDNiZVdJREsxMUNHeUpyYXB3UUdUSUl5TjQ5Z1E?oc=5)
+
+---
+
+### [8 Skin Changes That Can Signal Diabetes, From Dark Patches to Slow-Healing Sores](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [GreaterGood](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
+
+---
+
+### [First participant dosed in phase 3 trial of OPGx-LCA5 gene therapy for LCA5-associated inherited retinal disease - Ophthalmology Times](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbkZlU1R0WUV3NjRDbFdZcEFvRUtWODVhVTRNMUxUcnNwTjdWazdqazBmZnIyUTlCVHBxWjBVZFZwRy1kUnFyaFJVdHF6Qk9fOVd4N2FWdndVUTZLd0ZodFEtRUgyRkJrdGNUdU9CZ19qZ0RpOENlSE9mNzJnNEl4S1l6TUQ0bEp6NF9JNUxoVmhsR2VvSjVxVGRVYW84cDVwWm83Q0lNSVp4S2ZJRk5sNjlaVXctekJ6TVozakRtNTFLSzVaenB3T0I5b3lJdkpPWVQyNDVNNmpxYkFxUVlLVDdKMTdiUFU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">retinal disease</span>
+
+<span class="news-basis">Link: “retinal disease” → original (approved) indication</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbkZlU1R0WUV3NjRDbFdZcEFvRUtWODVhVTRNMUxUcnNwTjdWazdqazBmZnIyUTlCVHBxWjBVZFZwRy1kUnFyaFJVdHF6Qk9fOVd4N2FWdndVUTZLd0ZodFEtRUgyRkJrdGNUdU9CZ19qZ0RpOENlSE9mNzJnNEl4S1l6TUQ0bEp6NF9JNUxoVmhsR2VvSjVxVGRVYW84cDVwWm83Q0lNSVp4S2ZJRk5sNjlaVXctekJ6TVozakRtNTFLSzVaenB3T0I5b3lJdkpPWVQyNDVNNmpxYkFxUVlLVDdKMTdiUFU?oc=5)
+
+---
 
 ### [Food Contaminants Tied to Diabetes, Hypertension, and CVD Risk - Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXB5TnA3NHZaRUFFZDNaQUhNM2s4ZHFOU2lTdk5pNmxPMF9mc2FhQW92d0pXejFSMUt2Rmx5NFgtVnltWnRHUDBqOFlBZXdWUWtMZ1NRWUtmZENnYzdGZW02d3NvTEM4ZWZRTU52YnNKb0RjaE5MdkM1Y3lZRmpLZHlUcUlydzdFVDI2MU1rbFBWcXZvc2NzTlIzNA?oc=5)
 
@@ -500,46 +540,6 @@ Source: [NZ Optics](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUNKRUR
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHZTeHBVUWVPSElVMDN4THhpbnZwM3diSllLMG5kRmRkM3JMX25ST0dYY2xaQUJkV3NKQVRoTnZjWTkwZmxwM2lqOEdQUmhNcVZPTmtqTUktX0tva29MeTkzUlFuQTk3X0FkWG15S2l3U203SGgyR1dQOWc0YkF1aFJOMkVkT3h1OWEycnlKMFp0V0k0SWFzcVM5RnotOHBVWEE?oc=5)
-
----
-
-### [Females show stronger type 2 diabetes comorbidity odds in Austrian claims data](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSV9JRVhfTGQ3bTJ2bFVQUzN2TUN0b2NGN1dBcVlzazhkZmxyUUV6MGNPOG9LZ25PSjM4dGpQV3lkbkcwRXdHaExPZUtXX05LdkhpU3lCLUZMNkRldWxwUnJ1U0NPREpocDl0cGlMMnVKY3c4cU52di02NWVmekhiMmRfMU0xa1ZkV2RQQThWMzBTLThTUmhFby1ZbjVLa011ZzI5WFRB?oc=5)
-
-2026-12-06 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSV9JRVhfTGQ3bTJ2bFVQUzN2TUN0b2NGN1dBcVlzazhkZmxyUUV6MGNPOG9LZ25PSjM4dGpQV3lkbkcwRXdHaExPZUtXX05LdkhpU3lCLUZMNkRldWxwUnJ1U0NPREpocDl0cGlMMnVKY3c4cU52di02NWVmekhiMmRfMU0xa1ZkV2RQQThWMzBTLThTUmhFby1ZbjVLa011ZzI5WFRB?oc=5)
-
----
-
-### [Diabetes-Related Vision Difficulty in US Adults Stalls After 2006 - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
-
----
-
-### [How Diabetes and Blood Lipids Influence the Alzheimer's Marker p-tau217 in Native American Populations](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2hUdk80ZnNhSG9rWHM5T3F0T3Qxb1dOZnkyRGQxeUFGZ3NCNXZFVFFyZWQzbUE1d0Z2b1VIYkloLWlleGhXVVphajRjWnhLQVFRYWJQbEt0cTdNN2o4OUtBRmx1SDNTcUYtWlFWQk5MV2QxeEpfemRHY2o3YXduRU52X3luanRQOElxdmE4V2NWZlBTVmlleW1CbU1jd1poVE1iV1JmeDlWLW9MZmEwOE9keklwN0JkNmt1aWNYZU9ER25tc2HSAcwBQVVfeXFMTmFDRG1tOWNoVHZPNGZzYUhva1hzOU9xdE90MW9XTmZ5MkRkMXlBRmdzQjV2RVRRcmVkM21BNXdGdm9VSGJJaC1pZXhoV1VaYWo0Y1p4S0FRUWFiUGxLdHE3TTdqODlLQUZsdUgzU3FGLVpRVkJOTFdkMXhKX3pkR2NqN2F3bkVOdl95bmp0UDhJcXZhOFdjVmZQU1ZpZXltQm1NY3daaFRNYldSZng5Vi1vTGZhMDhPZHpJcDdCZDZrdWljWGVPREdubXNh?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Inkorr](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2hUdk80ZnNhSG9rWHM5T3F0T3Qxb1dOZnkyRGQxeUFGZ3NCNXZFVFFyZWQzbUE1d0Z2b1VIYkloLWlleGhXVVphajRjWnhLQVFRYWJQbEt0cTdNN2o4OUtBRmx1SDNTcUYtWlFWQk5MV2QxeEpfemRHY2o3YXduRU52X3luanRQOElxdmE4V2NWZlBTVmlleW1CbU1jd1poVE1iV1JmeDlWLW9MZmEwOE9keklwN0JkNmt1aWNYZU9ER25tc2HSAcwBQVVfeXFMTmFDRG1tOWNoVHZPNGZzYUhva1hzOU9xdE90MW9XTmZ5MkRkMXlBRmdzQjV2RVRRcmVkM21BNXdGdm9VSGJJaC1pZXhoV1VaYWo0Y1p4S0FRUWFiUGxLdHE3TTdqODlLQUZsdUgzU3FGLVpRVkJOTFdkMXhKX3pkR2NqN2F3bkVOdl95bmp0UDhJcXZhOFdjVmZQU1ZpZXltQm1NY3daaFRNYldSZng5Vi1vTGZhMDhPZHpJcDdCZDZrdWljWGVPREdubXNh?oc=5)
-
----
-
-### [Chinese doctors raise concerns over late diabetes cases, kidney risks and surgical supply shortages - Vanuatu Daily Post](https://news.google.com/rss/articles/CBMiigJBVV95cUxOTTRjRXNtd2lzSlpRUUpQZ3pYcUcyNFZvRWwzUzRfNFU3LUlLWUlJT3NBdElDcDFGdTdkRV9oeUJqVDZ2X0ZCdHJpb1VUOU5ramZjMFBrUzNIUzZuaGVsQW9oekNsWTMyOEF6bmV1YkJMZEEycGlQemloRm9jODh5WG43ZUM0RkVhdEpLVEluOEFPSTVnSXRrSmVwTDRMZmVJbWQ0dFdxQjhWZjliUy1pVjBEZFZiTVpfVTRKemNyLUVDMkI3Z3lhcDF6aGw0YnBnOTBpTTRndzNKQkNlWjJHQ0FaWFBWOVBzU3lQamxZbkJ2T1JGYVh0TFdFTS16YUxfZmxiVDVoS2NMZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Vanuatu Daily Post](https://news.google.com/rss/articles/CBMiigJBVV95cUxOTTRjRXNtd2lzSlpRUUpQZ3pYcUcyNFZvRWwzUzRfNFU3LUlLWUlJT3NBdElDcDFGdTdkRV9oeUJqVDZ2X0ZCdHJpb1VUOU5ramZjMFBrUzNIUzZuaGVsQW9oekNsWTMyOEF6bmV1YkJMZEEycGlQemloRm9jODh5WG43ZUM0RkVhdEpLVEluOEFPSTVnSXRrSmVwTDRMZmVJbWQ0dFdxQjhWZjliUy1pVjBEZFZiTVpfVTRKemNyLUVDMkI3Z3lhcDF6aGw0YnBnOTBpTTRndzNKQkNlWjJHQ0FaWFBWOVBzU3lQamxZbkJ2T1JGYVh0TFdFTS16YUxfZmxiVDVoS2NMZw?oc=5)
 
 ---
 

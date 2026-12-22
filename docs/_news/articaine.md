@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Articaine. 4 predicted indications."
 permalink: /news/articaine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Articaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Articaine?">
-<strong>Articaine</strong> currently has <strong>32 news articles</strong>, with 4 predicted indications.
+<strong>Articaine</strong> currently has <strong>33 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,14 +29,24 @@ This page combines the AI-predicted indications for Articaine with the latest he
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li class="indication-matched">gout<span class="indication-tag">📰 uric acid</span></li>
 <li>exostosis</li>
-<li>allergic asthma</li>
+<li class="indication-matched">allergic asthma<span class="indication-tag">📰 allergic asthma</span></li>
 <li>intrinsic asthma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/articaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">allergic asthma</span>
+
+<span class="news-basis">Link: “allergic asthma” → predicted indication “allergic asthma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+---
 
 ### [PFAS Mixtures Linked to Hyperuricemia in a U.S. Adult Survey](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2liMG5wek5tUnZpLTkwdmNzbHNOU010dU5IVWE4elVxN3NCRkR0bTZxVFhvX2t6MUw2Y0xhWGVSMWlqYmd3UE01YWpOX2F5cnNUN1k1aURSLTA0MEpGeDFOdVVvQ1B6b0NyVEhjTnF2Q084N2NydDVRdDZZOXQwenE0WF9NZW9jRWY1Wg?oc=5)
 

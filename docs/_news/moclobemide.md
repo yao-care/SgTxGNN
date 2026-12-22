@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moclobemide. 2 predicted indications."
 permalink: /news/moclobemide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Moclobemide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Moclobemide?">
-<strong>Moclobemide</strong> currently has <strong>32 news articles</strong>, with 2 predicted indications.
+<strong>Moclobemide</strong> currently has <strong>34 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,14 +27,42 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (2)</strong>:<ul>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/moclobemide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
+
+### [Joanne was banging on her bedroom floor because she could not breathe before doctors finally took her symptoms seriously. 💔😢
+
+The mum-of-four first went to the doctor over the summer with a scratchy, sore throat that made swallowing harder and harder.
+
+She was told it was just a combination of anxiety and stomach acid travelling up into her throat.
+
+Yet her symptoms kept getting worse until she began struggling to breathe.
+
+Her partner, Edwin, 51, said they went back and forth to hospital five times over a couple of weeks, only to be sent home each time after normal blood tests and blood pressure checks.
+
+Everything came to a head when Edwin heard a noise from upstairs.
+
+"I thought Joanne had fallen out of bed, so I rushed upstairs and she was banging on the floor because she couldn't breathe."
+
+They returned to hospital, and when a doctor told Edwin to calm down, he refused to leave without tests.
+
+An ear, throat and neck specialist put a camera down her throat and found no acid.
+
+But](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXVBNHdFc3pscHBBNmNueEFlT0pZZW9oTXpGZnBkTzZMa0IwM0kwT1NRTS1VLWJIdF9FeHlURDc3UWkxVjVXLWJqNm8wb3pDYks4YkVQVmpuRlJKcXZDRURBcFhtNDdtR2QtVzdENUNSNkM1SllDbzFTWWdabENGUUhsZ2s5UC1Vck8ydXpRaHowWG1rNXpVbExRUDA0MXdnNVE3N0RIQkxTUU40LW1GNUE5ZjRCNHNaNGZPR042UU1IU3htVm5mUDF1dGJsMUdEVzJCVWF0TkI5WWlVQ0FPXw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXVBNHdFc3pscHBBNmNueEFlT0pZZW9oTXpGZnBkTzZMa0IwM0kwT1NRTS1VLWJIdF9FeHlURDc3UWkxVjVXLWJqNm8wb3pDYks4YkVQVmpuRlJKcXZDRURBcFhtNDdtR2QtVzdENUNSNkM1SllDbzFTWWdabENGUUhsZ2s5UC1Vck8ydXpRaHowWG1rNXpVbExRUDA0MXdnNVE3N0RIQkxTUU40LW1GNUE5ZjRCNHNaNGZPR042UU1IU3htVm5mUDF1dGJsMUdEVzJCVWF0TkI5WWlVQ0FPXw?oc=5)
+
+---
 
 ### [Neurosis already looking towards their next album following 2026 comeback](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdXYV9rWklLTVFVMVlZNmtFRHZTTHg4S3U0ZjFRZXF4Y1I0bUNZbGpiR2RKRzlENUtnbzlpaXBNY0ZhRVIxeTBOVDZMTld6ZWtwbS1ram16dENFS0IzQjlGbkt3Wk5iWGVuOXRMbTJlWTZPWXB4VXI2ZlVYdlJpTVBwV2J2SElaUjF3Sk1KR2VJZEdXbzFvd2k4WHk?oc=5)
 
@@ -43,6 +71,16 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 <span class="news-basis">Link: “neurosis” → original (approved) indication</span>
 
 Source: [Chaoszine](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdXYV9rWklLTVFVMVlZNmtFRHZTTHg4S3U0ZjFRZXF4Y1I0bUNZbGpiR2RKRzlENUtnbzlpaXBNY0ZhRVIxeTBOVDZMTld6ZWtwbS1ram16dENFS0IzQjlGbkt3Wk5iWGVuOXRMbTJlWTZPWXB4VXI2ZlVYdlJpTVBwV2J2SElaUjF3Sk1KR2VJZEdXbzFvd2k4WHk?oc=5)
+
+---
+
+### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L2)</span>
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
 
 ---
 

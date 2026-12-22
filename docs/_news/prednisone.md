@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prednisone. 9 predicted indications."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Prednisone News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>alopecia areata</li>
+<li class="indication-matched">alopecia areata<span class="indication-tag">📰 alopecia areata</span></li>
 <li>alopecia mucinosa</li>
 <li class="indication-matched">telogen effluvium<span class="indication-tag">📰 hair shedding</span></li>
 <li>Quinquaud's folliculitis decalvans</li>
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 <span class="news-basis">Link: “neurological” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMinAJBVV95cUxNNlFUbzk1YmxUblR5V3FIM1dxVDVqd3E4bDJ6Qk52aU9OMzdfVDNGREdWUDBROFZSMGRyMVZabk1NTktLMzBpUHRTYlEzNTJfVDhyTDRZX0JGNmx3cjhBRmtEMDhGSk5oOGpRNGhBbFN5a2s2VDgzVzRGZ1ljQlJYOEpUbkg2Y3RIMElualJrQ21oWFdaSVR3OHA2OWZzTW03Zkx1bGdaRWFtYWlFU0RfdFRwb2FjMjBzNEtDa2V1ejZfN3VaUmVXRFBid2ZYei1HUE5tZWwzX0FCMzVHamwyOXdxQVBNaGk2X0hoWXRucGFNVG9USm85X3NBUnpsQTl6QmxOLUJ6QmtOOVd1a0VTd3RSampzendOdzFkLQ?oc=5)
+
+---
+
+### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 
 ---
 
@@ -80,6 +90,16 @@ Source: [ABC7 Chicago](https://news.google.com/rss/articles/CBMiowFBVV95cUxPeGhW
 <span class="news-basis">Link: “neurological” → original (approved) indication</span>
 
 Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xZWhlem53MVRyNmJDRnpjN2FVS2FESlhDRTNJc2ZoM3I0NmVncjlfWkRUYjZTM3ZmNXVFeXR6bVJFbnBVN1h6eUNsX0RZN0VSZ280MnFGRUxHeFlTUGc?oc=5)
+
+---
+
+### [Exploring self-initiated health-related activities among people with multiple sclerosis: a survey study in Sweden](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5velBKZEpKMUpjcHFnLVJpa1RReWkxajJtbzRkUnVKMl9mVzhacnJsT19nQXdQbkFjYVA2WE9tVjB5TWVIdjNLYWVKbGhTeEEyWF83ZGFuR1dzNGtLcWFF?oc=5)
+
+2026-12-19 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5velBKZEpKMUpjcHFnLVJpa1RReWkxajJtbzRkUnVKMl9mVzhacnJsT19nQXdQbkFjYVA2WE9tVjB5TWVIdjNLYWVKbGhTeEEyWF83ZGFuR1dzNGtLcWFF?oc=5)
 
 ---
 
@@ -183,6 +203,16 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXF
 
 ---
 
+### [Seven-Patient Series Maps GAD65 Antibody Findings in Neurological Autoimmunity](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYlFaa0phRzVHOTF6M2FHZGNIdnY3WURTMlhGRVFEd0Jlc3YzUVREQ21lMUxfUHdxRmlUejBfZl9IMFpXZnljaTRJZjFOVFdCNFg1d0sxSXFmSkEyZVNkUF91b2RTMWd2YjFtY0I4NzUxLXpKWi1IT0pPTVhmUnc1Vm5VRWlnVGRtYllhUDctcExENnVDZ1VWSldSNWJkeVlweUUwN1BB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYlFaa0phRzVHOTF6M2FHZGNIdnY3WURTMlhGRVFEd0Jlc3YzUVREQ21lMUxfUHdxRmlUejBfZl9IMFpXZnljaTRJZjFOVFdCNFg1d0sxSXFmSkEyZVNkUF91b2RTMWd2YjFtY0I4NzUxLXpKWi1IT0pPTVhmUnc1Vm5VRWlnVGRtYllhUDctcExENnVDZ1VWSldSNWJkeVlweUUwN1BB?oc=5)
+
+---
+
 ### [St. Luke’s launches autoimmune neurology program to diagnose, treat complex neurological disorders - WRNJ Radio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVdqYXhtNkwxNFI0VGtuWG5YN0tlckE5ZVExNDVNZms2RjJtWXdOQXk5ektQQjk2azVQVkFSbUFUUzB3dzJKYnRYdFBFd1diNWJYOWNRZGFvT0wxNzM2U0tscWpDcFhwOFVqRFZBRVUtOFYwY0EzSDhjdFdfOVVsM3IydC04bVByY3FQVHA3SExBa1cxYUJsd1B2VkNvVTc1T0NyRHVYQ1NWWFpMenAwNVRkVWc0S3pmTWc?oc=5)
 
 2026-12-17 <span class="news-indication-tag">autoimmune</span>
@@ -190,6 +220,16 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXF
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVdqYXhtNkwxNFI0VGtuWG5YN0tlckE5ZVExNDVNZms2RjJtWXdOQXk5ektQQjk2azVQVkFSbUFUUzB3dzJKYnRYdFBFd1diNWJYOWNRZGFvT0wxNzM2U0tscWpDcFhwOFVqRFZBRVUtOFYwY0EzSDhjdFdfOVVsM3IydC04bVByY3FQVHA3SExBa1cxYUJsd1B2VkNvVTc1T0NyRHVYQ1NWWFpMenAwNVRkVWc0S3pmTWc?oc=5)
+
+---
+
+### [Learning to give myself grace as my symptoms follow changes in weather - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0V1czdqOEJMLTllUnJrejlxYWs0WUU3MjRHc1pSLTNQazhnQWNpS1NsQWJmWVFYNUdfdEFMeVZySTBCTGFXYjc1UW1uN3NZOThrWGpNSG5mWTlpcUN4ZmFaTVFKa2gxbXZzNWJ5bTdnTEdFNTFqQkRzZ052NnBINjRxWWc1RkxPdmRMYjgzRFV2dXY5VmxpUTgxWDNjUFB1SVI2cVpKSndjZVI3OXg3WkVVMm5JRzdX?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0V1czdqOEJMLTllUnJrejlxYWs0WUU3MjRHc1pSLTNQazhnQWNpS1NsQWJmWVFYNUdfdEFMeVZySTBCTGFXYjc1UW1uN3NZOThrWGpNSG5mWTlpcUN4ZmFaTVFKa2gxbXZzNWJ5bTdnTEdFNTFqQkRzZ052NnBINjRxWWc1RkxPdmRMYjgzRFV2dXY5VmxpUTgxWDNjUFB1SVI2cVpKSndjZVI3OXg3WkVVMm5JRzdX?oc=5)
 
 ---
 
@@ -223,6 +263,26 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 
 ---
 
+### [The Mysterious Jerks: Unmasking the Neurological Masquerade of Hypomagnesemia](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcUllbzViVjQwdnhKZ1hqaURmRFp5b3lOS1l2aVdEU3lZX1Y5eWF3Y0dhWmFlZUFsbUFldnJoRFhBY3k0YUM4cnl5eEJDN2FkVTFYcDRYbFBreDJseGk2REdrbUNLcWd4MDVQRjRuT0p0ZDhFOC0xMzd3ZjJJMHZaWF96YUNFWVl5ZzJ0elpzZE9qbjhXeUNjeWxBdFhCQjRFb2xDajVVNDVQbEpEbEN5UQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcUllbzViVjQwdnhKZ1hqaURmRFp5b3lOS1l2aVdEU3lZX1Y5eWF3Y0dhWmFlZUFsbUFldnJoRFhBY3k0YUM4cnl5eEJDN2FkVTFYcDRYbFBreDJseGk2REdrbUNLcWd4MDVQRjRuT0p0ZDhFOC0xMzd3ZjJJMHZaWF96YUNFWVl5ZzJ0elpzZE9qbjhXeUNjeWxBdFhCQjRFb2xDajVVNDVQbEpEbEN5UQ?oc=5)
+
+---
+
+### [Christina Applegate Shares Daily Pain After MS Misdiagnosis: Can Multiple Sclerosis Be Misdiagnosed?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVJSWU5EWVhBemhOeTQ0T01QbFdfVjlVeHpmYUVzNEtMSnlEeFZMNjc4RWpGMGFQZWhWTEJEbFpNdk93dlNaYkZ6Ti1MV3h5bWpmRE5oUXc1ZkRPQlJzVWhMX055Um43Tm1jNV83NTBrTkVwdWppVmg0M1A5UmltTWtDcE1Bb3dHUGVKY3h6UXdlYVpVSFV2QW90SDVtbWg4QkhmdF9OWkFrdGVGNnFpSlpMVjREdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVJSWU5EWVhBemhOeTQ0T01QbFdfVjlVeHpmYUVzNEtMSnlEeFZMNjc4RWpGMGFQZWhWTEJEbFpNdk93dlNaYkZ6Ti1MV3h5bWpmRE5oUXc1ZkRPQlJzVWhMX055Um43Tm1jNV83NTBrTkVwdWppVmg0M1A5UmltTWtDcE1Bb3dHUGVKY3h6UXdlYVpVSFV2QW90SDVtbWg4QkhmdF9OWkFrdGVGNnFpSlpMVjREdw?oc=5)
+
+---
+
 ### [Autoimmune Hepatitis Followed by Cholestatic Liver Injury in an Older Adult: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
 
 2026-12-15 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
@@ -230,6 +290,36 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+---
+
+### [How Long to Wait Before Switching JAK Inhibitors in Alopecia Areata](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
+
+---
+
+### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata - HCP Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+
+---
+
+### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
 
 ---
 
@@ -270,6 +360,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZDVUT1FJ
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHFWakx5QW92SlU0MEhiMFZqNlA5cjJwbXB3MHZTYXdwQmlzeS02S1dEZUFPWmdySHVycjVuRDd5dDMxdnY4UzNrWS1tdjZLRERyZzdva3g4bjd4Qy1JaDRLVURSTGR5UURMWEdzVi1CbUR5Z3BWZzNpbHp1RVVxNUFvYW1KWnNlM0VLOUtJU3ZNV3R3Q2xvS1Q3RQ?oc=5)
+
+---
+
+### [my Functional Neurological Disorder starterpack | /r/starterpacks - Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">neurological</span> <span class="news-indication-tag">functional neurological disorder</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
 
 ---
 
@@ -440,106 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ
 <span class="news-basis">Link: “neurological” → original (approved) indication</span>
 
 Source: [Penn Medicine](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVE5wakFTTERlenhlYm9yNDVrU1A1US1Sd2JkTVczc2RuSjU2T0xvYl9lZ3J1T1MtdExNSENmVUFkbEx6OTNlMUJHYk5OTUtTeXAyZU1hLUtiM2JHX25YZXZESmw2bGJ1RlRzNnNRaE40VnUySzd4UjNoTTU4OTFtYnhtelZjeTZkZWM4amJaNzBqU0hucEIxRmNvRQ?oc=5)
-
----
-
-### [Multiple Sclerosis and Secondary Psychosis: Case Report and Literature Review - Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
-
----
-
-### [Infection Risk Varies Across Multiple Sclerosis Therapies](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWlPQkRtSFFfSFY2Zld5TEZjNW9Gbl9qNjNPWEJVME9JY1BlUDFGZUd2RWlSa3ppY1lYRkdyUG80Z1R0aGJuMUdFWHRSMTByaUFXUzhzRjI4bGxxZTFTeWRObmpObHozZUt0TkZPWGozV0I0R0lOckcxVjJFazN1OVg0ci1GeFl1aXJjU1ZtRTJvaS1ySHlqemFwcGtUWGhVd3c?oc=5)
-
-2026-12-06 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWlPQkRtSFFfSFY2Zld5TEZjNW9Gbl9qNjNPWEJVME9JY1BlUDFGZUd2RWlSa3ppY1lYRkdyUG80Z1R0aGJuMUdFWHRSMTByaUFXUzhzRjI4bGxxZTFTeWRObmpObHozZUt0TkZPWGozV0I0R0lOckcxVjJFazN1OVg0ci1GeFl1aXJjU1ZtRTJvaS1ySHlqemFwcGtUWGhVd3c?oc=5)
-
----
-
-### [Multi-center validation of a machine learning powered FIB-6 index for ruling out advanced fibrosis in autoimmune hepatitis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW8wOU9VZGlPbmgzODNtMUQyZVJyVFZSanBLRHJuR2VHd1VXOHB2YXZjbEk5WW1ablYwOXB0QlE4eW5VcmRCQ2VZaXhEejk3ZEtIMUdORS1n?oc=5)
-
-2026-12-06 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW8wOU9VZGlPbmgzODNtMUQyZVJyVFZSanBLRHJuR2VHd1VXOHB2YXZjbEk5WW1ablYwOXB0QlE4eW5VcmRCQ2VZaXhEejk3ZEtIMUdORS1n?oc=5)
-
----
-
-### [Autoimmune Hepatitis Clinical Trials: What You Need to Know - Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
-
----
-
-### ["I work with very sweaty men" - Female WWE Star Reveals Why She Turned Down Treatment Gor Her Autoimmune Condition](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVXFndUNpUGhIRDFuWGZvU24yN3JVbGVkczEyUlVQTVIwaE1xRW1VbW1EenVrUk44cmhmRy1rV1FuSEY4M3Bob09qV25yem5FbVRYb3NyRXVaUm9vOVlrYUNNdnQzZkVhLW5NY3lIUENpTHljNmw5dzk0U0thN0ZFTV9NSmYzaFRMbW1oc3NRZ1N0QUNCTC1pcFFqN0liXzVJZVByeFE1SDJKM21kaVhUdWl2Y2k3cEVrMklfWjF1T3FydlNRTnVEVDBmUm0zUW5EV3RB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVXFndUNpUGhIRDFuWGZvU24yN3JVbGVkczEyUlVQTVIwaE1xRW1VbW1EenVrUk44cmhmRy1rV1FuSEY4M3Bob09qV25yem5FbVRYb3NyRXVaUm9vOVlrYUNNdnQzZkVhLW5NY3lIUENpTHljNmw5dzk0U0thN0ZFTV9NSmYzaFRMbW1oc3NRZ1N0QUNCTC1pcFFqN0liXzVJZVByeFE1SDJKM21kaVhUdWl2Y2k3cEVrMklfWjF1T3FydlNRTnVEVDBmUm0zUW5EV3RB?oc=5)
-
----
-
-### [US programme declines to advance 14 petitions on autoimmune conditions - London Daily News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2FpVkYtMVl2RjE4Z25rQmJpWXVTbFZFOENvX0pvU2hZNXU0ek0wbWY4UnQybzd6am50cUlza0tyRGtoMENRS1VnMHhPeG9nc1BhdnNDQVFIWHdLTUlhNUdud0xFQmYzWU9oVVlpSkFnVTJJejl4dnR3QzgyV0oyT2gweHdEdEVUYTdIMjRIa2dpU01lZE1DUTFjUDgtNGo5YlE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [London Daily News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2FpVkYtMVl2RjE4Z25rQmJpWXVTbFZFOENvX0pvU2hZNXU0ek0wbWY4UnQybzd6am50cUlza0tyRGtoMENRS1VnMHhPeG9nc1BhdnNDQVFIWHdLTUlhNUdud0xFQmYzWU9oVVlpSkFnVTJJejl4dnR3QzgyV0oyT2gweHdEdEVUYTdIMjRIa2dpU01lZE1DUTFjUDgtNGo5YlE?oc=5)
-
----
-
-### [Recurrent Fluctuating Encephalopathy With Focal Neurological Deficits and Coexisting Cerebrovascular Abnormalities: A Case Report](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdWZ0MnBQdVRqaHF5c2tuT2wxeUJfUGVwV21fcVAwbzRHc3JjRVdneUFfQlpCQ0dEUlp3dlYzWE1QRnRFdDVGaGd0eEFNX0ktVk55TTdxZEpFT1RTQ1VtODVQRzBSNkI0djJ4Q2t4YzZjTXZReWp2MU5rb0xNeERCajM4S0NWOWQ1YU02N3VNa1dNZWhWR181bjZjZFFqVU5VN05kUEx2X2ZoLTFpU3U0bVUwQjVMRTM5Mk1CMzBBZ0NEcWxIekV1QTZRSUNVWmJCb1VBRzJRb3JMaWRlbk5UdWRDWVM0MmNXcXY3b0E0MG9JeTRRRXUxUXZ2VQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cerebrovascular</span> <span class="news-indication-tag">neurological</span>
-
-<span class="news-basis">Link: “neurological” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdWZ0MnBQdVRqaHF5c2tuT2wxeUJfUGVwV21fcVAwbzRHc3JjRVdneUFfQlpCQ0dEUlp3dlYzWE1QRnRFdDVGaGd0eEFNX0ktVk55TTdxZEpFT1RTQ1VtODVQRzBSNkI0djJ4Q2t4YzZjTXZReWp2MU5rb0xNeERCajM4S0NWOWQ1YU02N3VNa1dNZWhWR181bjZjZFFqVU5VN05kUEx2X2ZoLTFpU3U0bVUwQjVMRTM5Mk1CMzBBZ0NEcWxIekV1QTZRSUNVWmJCb1VBRzJRb3JMaWRlbk5UdWRDWVM0MmNXcXY3b0E0MG9JeTRRRXUxUXZ2VQ?oc=5)
-
----
-
-### [Off-label drug equally effective in MS with 6-month or 1-year dosing - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
-
----
-
-### [Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus - Fierce Pharma](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5)
-
----
-
-### [Changes in blood stem cells may raise risk of autoimmune hemolytic anemia - Cold Agglutinin Disease News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVNmOUVwUVlIQndPbTN6YWFwV2lZMVJNb1J2ak9vRE1YTnE0eWppM2VUU0xKcGxnQk9jY3Y4dmpMel94aGFUWGtZV1FVTVhMeTRnYWRDOW5kLURMbWRPeF9UOGZkUjYzN3UtaUh5UnVxd0M0S2VvZW5WQjdfNV9PT2xXQ1ZKbWRqeU5ZbUpxeGlXRk0xOWFJ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Cold Agglutinin Disease News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVNmOUVwUVlIQndPbTN6YWFwV2lZMVJNb1J2ak9vRE1YTnE0eWppM2VUU0xKcGxnQk9jY3Y4dmpMel94aGFUWGtZV1FVTVhMeTRnYWRDOW5kLURMbWRPeF9UOGZkUjYzN3UtaUh5UnVxd0M0S2VvZW5WQjdfNV9PT2xXQ1ZKbWRqeU5ZbUpxeGlXRk0xOWFJ?oc=5)
 
 ---
 

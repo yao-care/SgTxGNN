@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dactinomycin. 4 predicted indications."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Dactinomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>6 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>8 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [California Confirms Ewing Sarcoma Cancer Cluster in Ladera Ranch, With Cases 7.5 Times Higher Than Expected](https://news.google.com/rss/articles/CBMidkFVX3lxTE54RWpYTGZHVEhJTUdEOU5jNzFSSHB1ZzZOYnJrZXFHRDdBVzU0WnhmdFhHOWRDeWZETnM1TndhUy02MC1rcmd5RHE1RFRDY3ZXcjFpTFFWQjJUTmtFSUhZamsyYmNVZk1LWDFmQm8tNWdScEgzZFE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE54RWpYTGZHVEhJTUdEOU5jNzFSSHB1ZzZOYnJrZXFHRDdBVzU0WnhmdFhHOWRDeWZETnM1TndhUy02MC1rcmd5RHE1RFRDY3ZXcjFpTFFWQjJUTmtFSUhZamsyYmNVZk1LWDFmQm8tNWdScEgzZFE?oc=5)
+
+---
+
+### [Oregon youth with Ewing sarcoma wrote journal to help other kids live - The Register](https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1pKQXVUY2s3WTg2aHEzTkJwWVU3bHdZaGRwWUJMNU1sOGhEZWZwSFZ0VjQ1ekQzMHJObkN5amVWQmJ4QVhBYzZpYWMxNkZtUWdUX3hEb25zVVM1ZTZfMWtGVG80SDNESjZiWjYyM0dXaWJzRWZQSXBEYURPMTJlVlBCd3l0NFBKeEg3REhla2xFUHdBWEZOVG1kVWNfNVpacVpKcXRJWGJmdi1NQUlN?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → original (approved) indication</span>
+
+Source: [The Register-Guard](https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1pKQXVUY2s3WTg2aHEzTkJwWVU3bHdZaGRwWUJMNU1sOGhEZWZwSFZ0VjQ1ekQzMHJObkN5amVWQmJ4QVhBYzZpYWMxNkZtUWdUX3hEb25zVVM1ZTZfMWtGVG80SDNESjZiWjYyM0dXaWJzRWZQSXBEYURPMTJlVlBCd3l0NFBKeEg3REhla2xFUHdBWEZOVG1kVWNfNVpacVpKcXRJWGJmdi1NQUlN?oc=5)
+
+---
 
 ### [Serum Biomarkers Were Associated With Disability Severity in Cross-Sectional RRMS Study](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzZaQTU0WXVreV9PdFNkdnAyMWZfeGJURk9sdXVtN1JPOHN6clhLWV9zLWpGQkoxZTlYNWJuczJ4OXlCeWM0NTA1M29hMDdVdFhDaksxd1ZfY1R2UEdqNzRROWJHWjNFMm03MmhXODFkM01ROFY0RFEwdTlTalhwbHROb3ktam56UjFMRHNra3JfZ2g5RjA2TC1pWFhEbUhyR0RvMkxiNjhyWWV1anQxTWxB?oc=5)
 

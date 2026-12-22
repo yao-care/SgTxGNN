@@ -9,7 +9,7 @@ drugbank_id: DB01234
 monitor_inn: "Dexamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo", "prolapse of lacrimal gland"]
 last_modified_at: 2026-12-22
-description: "Dexamethasone Phosphate: predicted new indication Alopecia mucinosa (evidence level L5). In Singapore: 8 HSA registrations (8 valid)"
+description: "Dexamethasone Phosphate: predicted new indication Alopecia mucinosa (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Dexamethasone Phosphate
@@ -55,7 +55,7 @@ Dexamethasone phosphate is a corticosteroid sold in Singapore as injections and 
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for dexamethasone phosphate: "Dexamethasone, a corticosteroid, has been shown to suppress inflammation by inhibiting multiple inflammatory cytokines resulting in decreased edema, fibrin deposition, capillary leakage and migration of inflammatory cells." ([DailyMed: Ozurdex (dexamethasone) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f), label version 2026-03-11; accessed 2026-12-22.) Dexamethasone is a glucocorticoid, and drugs of this class are generally anti-inflammatory and immunosuppressive.
+Detailed mechanism of action data is not currently available for this drug. Dexamethasone is a glucocorticoid, and drugs of this class are generally anti-inflammatory and immunosuppressive.
 
 Alopecia mucinosa is an inflammatory follicular skin condition, so an anti-inflammatory mechanism is plausible. This link is an inference only. None of the data compiled for this report tests dexamethasone in this disease.
 
@@ -101,19 +101,6 @@ The prediction score is very high, but there is no trial or literature evidence 
 - Mechanism of action data for dexamethasone phosphate
 - Package insert warnings and contraindications from HSA
 - A review of the route of administration (topical, intralesional or systemic) and of long-term steroid safety for this condition
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data is not currently available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ozurdex (dexamethasone) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

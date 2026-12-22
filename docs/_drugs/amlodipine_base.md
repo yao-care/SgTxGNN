@@ -9,7 +9,7 @@ drugbank_id: DB00381
 monitor_inn: "Amlodipine"
 predicted_indications: ["brain stem infarction", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "cerebral artery occlusion", "Braddock syndrome", "MRI defined brain infarct", "ABri amyloidosis", "intracerebral hemorrhage"]
 last_modified_at: 2026-12-22
-description: "Amlodipine Base: predicted new indication Brain stem infarction (evidence level L5). In Singapore: 84 HSA registrations (84 valid)"
+description: "Amlodipine Base: predicted new indication Brain stem infarction (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Amlodipine Base
@@ -55,7 +55,7 @@ Amlodipine is a dihydropyridine L-type calcium channel blocker, and the approved
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for amlodipine base: "Amlodipine is a dihydropyridine calcium antagonist (calcium ion antagonist or slow-channel blocker) that inhibits the transmembrane influx of calcium ions into vascular smooth muscle and cardiac muscle. Experimental data suggest that amlodipine binds to both dihydropyridine and nondihydropyridine binding sites." ([DailyMed: Amlodipine Besylate 2.5 Mg (amlodipine besylate) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1080fcea-a5da-499d-a855-690c13559071), label version 2026-07-17; accessed 2026-12-22.) Amlodipine is known as a dihydropyridine L-type calcium channel blocker. It relaxes vascular smooth muscle and lowers blood pressure. This could plausibly support secondary stroke prevention, because blood pressure control is a major modifiable risk factor for cerebrovascular events.
+Detailed mechanism of action data is not available in the data compiled for this report. Amlodipine is known as a dihydropyridine L-type calcium channel blocker. It relaxes vascular smooth muscle and lowers blood pressure. This could plausibly support secondary stroke prevention, because blood pressure control is a major modifiable risk factor for cerebrovascular events.
 
 This reasoning is general. No study retrieved for this report examines amlodipine in brain stem infarction. The link to the posterior circulation is a hypothesis, not a demonstrated effect. The prediction should be treated as a research question until disease-specific data exist.
 
@@ -103,19 +103,6 @@ Other diseases on the prediction list, such as intracerebral hemorrhage and cere
 - Detailed mechanism of action data
 - Package insert warnings and contraindications from the Singapore regulator, for a formal safety screen
 - A clinical assessment of whether blood pressure lowering in the acute and subacute phase of brainstem stroke is appropriate
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Amlodipine Besylate 2.5 Mg (amlodipine besylate) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1080fcea-a5da-499d-a855-690c13559071) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

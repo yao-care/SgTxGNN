@@ -9,7 +9,7 @@ drugbank_id: DB01043
 monitor_inn: "Memantine"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
 last_modified_at: 2026-12-22
-description: "Memantine Hcl: predicted new indication Pulmonary hypertension (evidence level L5). In Singapore: 8 HSA registrations (8 valid)"
+description: "Memantine Hcl: predicted new indication Pulmonary hypertension (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Memantine Hcl
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Memantine Hcl: Pulmonary hypertension
+## Memantine: NMDA receptor antagonist → Pulmonary hypertension
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -51,13 +51,12 @@ This prediction is based on the model alone.
 | Predicted New Indication | Pulmonary hypertension |
 | TxGNN Prediction Score | 0.9954 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 8 of 8) |
-| Number of Registrations | 8 (valid: 8) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for memantine hcl: "Persistent activation of central nervous system N-methyl-D-aspartate (NMDA) receptors by the excitatory amino acid glutamate has been hypothesized to contribute to the symptomatology of Alzheimer’s disease. Memantine is postulated to exert its therapeutic effect through its action as a low to moderate affinity uncompetitive (open-channel) NMDA receptor antagonist which binds preferentially to the NMDA receptor-operated cation channels." ([DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e), label version 2026-11-20; accessed 2026-12-22.) Memantine is generally known as an NMDA receptor antagonist, meaning it reduces signalling through glutamate-activated NMDA receptors.
+Detailed mechanism-of-action data is not available in the data compiled for this report. Memantine is generally known as an NMDA receptor antagonist, meaning it reduces signalling through glutamate-activated NMDA receptors.
 
 One preclinical paper (PMID 33500723) reports that the glutamate/NMDA receptor axis has been linked to acute lung injury, pulmonary arterial hypertension and diabetes. However, that study focuses on insulin sensitivity and lipid metabolism. It is a distant link and not direct evidence for memantine in pulmonary hypertension.
 
@@ -108,19 +107,6 @@ The TxGNN score is very high (0.9954), but no clinical trial or publication stud
 - Mechanism-of-action data and a mechanistic analysis for pulmonary vascular disease
 - Package insert warnings and contraindications, to complete safety screening
 - A review of how the MN-08 development programme relates to memantine, including whether its findings carry over
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

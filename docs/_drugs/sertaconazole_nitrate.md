@@ -9,7 +9,7 @@ drugbank_id: DB01153
 monitor_inn: "Sertaconazole"
 predicted_indications: ["ectothrix infectious disease", "endothrix infectious disease"]
 last_modified_at: 2026-12-22
-description: "Sertaconazole Nitrate: predicted new indication Ectothrix infectious disease (evidence level L5). In Singapore: 2 HSA registrations (2 valid)"
+description: "Sertaconazole Nitrate: predicted new indication ectothrix infectious disease (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Sertaconazole Nitrate
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Sertaconazole Nitrate: Ectothrix infectious disease
+## Sertaconazole Nitrate: Azole antifungal → ectothrix infectious disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,16 +47,15 @@ The TxGNN model predicts it may be useful for **ectothrix infectious disease**, 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Ectothrix infectious disease |
+| Predicted New Indication | ectothrix infectious disease |
 | TxGNN Prediction Score | 0.9959 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 2 of 2) |
-| Number of Registrations | 2 (valid: 2) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action and Microbiology sections of the US FDA-approved prescribing information for sertaconazole nitrate: "Sertaconazole nitrate is an azole antifungal. […] Sertaconazole, an azole antifungal agent, inhibits fungal cytochrome P-450-mediated 14 alpha-lanosterol demethylase enzyme. This enzyme functions to convert lanosterol to ergosterol. Ergosterol is a key component of fungal cell membranes and lack of this component leads to fungal cell injury by leakage of key constituents in the cytoplasm from the cell." ([DailyMed: Ertaczo (sertaconazole nitrate) prescribing information, Coral Way Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6fa8dc4-2620-474e-a9b4-6657d9cbfa96), label version 2026-11-17; accessed 2026-12-22.) Based on the product forms registered in Singapore (a cream and a vaginal suppository), sertaconazole nitrate is used as a locally applied antifungal product.
+Currently, detailed mechanism of action data is not available. Based on the product forms registered in Singapore (a cream and a vaginal suppository), sertaconazole nitrate is used as a locally applied antifungal product.
 
 Ectothrix infection is a fungal infection of the hair in which fungal spores form on the outside of the hair shaft. A topical antifungal agent could plausibly be relevant to a superficial fungal infection of this kind. This is an inference only: no mechanistic analysis or similarity assessment was available for this prediction, so it should be treated as a hypothesis rather than as established support.
 
@@ -97,19 +96,6 @@ The prediction has a high model score (0.9959), but no clinical trials or public
 - Mechanism of action data for sertaconazole nitrate
 - Literature or trial evidence on sertaconazole or related azole antifungals in ectothrix (hair-shaft) fungal infection
 - An assessment of whether the registered topical and vaginal forms can reach the site of infection
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ertaczo (sertaconazole nitrate) prescribing information, Coral Way Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6fa8dc4-2620-474e-a9b4-6657d9cbfa96) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

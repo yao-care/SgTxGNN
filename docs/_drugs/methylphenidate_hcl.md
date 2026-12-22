@@ -9,7 +9,7 @@ drugbank_id: DB00422
 monitor_inn: "Methylphenidate"
 predicted_indications: ["faciodigitogenital syndrome", "chondromyxoid fibroma", "specific developmental disorder", "dysthymic disorder"]
 last_modified_at: 2026-12-22
-description: "Methylphenidate Hcl: predicted new indication Faciodigitogenital syndrome (evidence level L5). In Singapore: 15 HSA registrations (15 valid)"
+description: "Methylphenidate Hcl: predicted new indication faciodigitogenital syndrome (evidence level L5). Approved use: Not recorded"
 ---
 
 # Methylphenidate Hcl
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Methylphenidate Hcl: Faciodigitogenital syndrome
+## Methylphenidate HCl: dopamine/norepinephrine reuptake inhibitor → faciodigitogenital syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,17 +46,16 @@ The TxGNN model predicts it may be effective for **faciodigitogenital syndrome**
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Faciodigitogenital syndrome |
-| TxGNN Prediction Score | 1.0000 |
+| Original Indication | Not recorded |
+| Predicted New Indication | faciodigitogenital syndrome |
+| TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 15 of 15) |
-| Number of Registrations | 15 (valid: 15) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for methylphenidate hcl: "Methylphenidate hydrochloride is a central nervous system (CNS) stimulant. The mode of therapeutic action of Methylphenidate HCl Extended-Release Capsules CD in the treatment of ADHD in pediatric patients 6 years of age and older is not known." ([DailyMed: Methylphenidate Hydrochloride Cd (methylphenidate hydrochloride) prescribing information, Lannett Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e45c75dc-d381-475b-b649-a871c8a36e60), label version 2026-11-09; accessed 2026-12-22.) Methylphenidate is generally known to inhibit dopamine and norepinephrine transporters, which increases catecholamine signalling in brain circuits involved in attention and executive function.
+Detailed mechanism of action data is not available in the data compiled for this report. Methylphenidate is generally known to inhibit dopamine and norepinephrine transporters, which increases catecholamine signalling in brain circuits involved in attention and executive function.
 
 Faciodigitogenital syndrome (also called Aarskog-Scott syndrome) is a rare genetic developmental disorder. No mechanistic link to methylphenidate could be established from the data. The only conceivable rationale is symptomatic treatment of associated attention or behavioural features, and that is speculative and not supported by any evidence provided. The very high model score should therefore be treated as a computational signal only, not as evidence of benefit.
 
@@ -102,19 +101,6 @@ The prediction has a very high model score but no clinical trials, no publicatio
 - Any case reports, preclinical work or clinical studies in faciodigitogenital syndrome
 - Package insert warnings and contraindications from the Singapore regulator, required before any safety screening
 - Clarification of whether any target symptoms (for example attention or behavioural problems) could justify a study
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Methylphenidate Hydrochloride Cd (methylphenidate hydrochloride) prescribing information, Lannett Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e45c75dc-d381-475b-b649-a871c8a36e60) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

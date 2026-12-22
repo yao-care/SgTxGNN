@@ -9,7 +9,7 @@ drugbank_id: DB00303
 monitor_inn: "Ertapenem"
 predicted_indications: ["bacterial arthritis"]
 last_modified_at: 2026-12-22
-description: "Ertapenem Sodium: predicted new indication Bacterial arthritis (evidence level L5). In Singapore: 4 HSA registrations (4 valid)"
+description: "Ertapenem Sodium: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Ertapenem Sodium
@@ -57,7 +57,7 @@ The data compiled for this report contain **no clinical trials** for this use, a
 
 ## Why is This Prediction Reasonable?
 
-The explanation below rests on general pharmacological knowledge. According to the Mechanism of Action and Microbiology sections of the US FDA-approved prescribing information for ertapenem sodium: "Ertapenem sodium is a carbapenem antibiotic. […] Ertapenem has in vitro activity against Gram-positive and Gram-negative aerobic and anaerobic bacteria. The bactericidal activity of ertapenem results from the inhibition of cell wall synthesis and is mediated through ertapenem binding to penicillin binding proteins (PBPs)." ([DailyMed: Invanz (ertapenem sodium) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33f3b99b-fa82-42e0-26bf-f49891ae3d22), label version 2026-02-04; accessed 2026-12-22.) Ertapenem is a carbapenem that binds penicillin-binding proteins and blocks bacterial cell wall synthesis.
+Detailed mechanism of action data was not available in the data compiled for this report. The explanation below rests on general pharmacological knowledge. Ertapenem is a carbapenem that binds penicillin-binding proteins and blocks bacterial cell wall synthesis.
 
 Bacterial (septic) arthritis is an infection inside a joint, so the link is a direct antibacterial one. Whether ertapenem would work depends on which organism is causing the infection:
 
@@ -118,19 +118,6 @@ The antibacterial logic is sound for susceptible organisms, but direct evidence 
 - Search specifically for septic arthritis outcomes with ertapenem, including the full text of the two cohort studies
 - Collect local susceptibility data for organisms causing septic arthritis
 - If later pursued, limit use to culture-confirmed susceptible infections, with infectious disease specialist input, appropriate joint drainage and a safety monitoring plan for long courses
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data was not available in the data compiled for this report. The explanation below rests on general pharmacological knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Invanz (ertapenem sodium) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33f3b99b-fa82-42e0-26bf-f49891ae3d22) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

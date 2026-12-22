@@ -9,7 +9,7 @@ drugbank_id: DB00642
 monitor_inn: "Pemetrexed"
 predicted_indications: ["pleural adenomatoid tumor", "pericardium cancer", "iminoglycinuria"]
 last_modified_at: 2026-12-22
-description: "Pemetrexed Disodium: predicted new indication Pleural adenomatoid tumor (evidence level L5). In Singapore: 15 HSA registrations (15 valid)"
+description: "Pemetrexed Disodium: predicted new indication pericardium cancer (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Pemetrexed Disodium
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Pemetrexed Disodium: Pleural adenomatoid tumor
+## Pemetrexed Disodium: Multitargeted antifolate → pericardium cancer (pericardium cancer)
 {: .text-alpha }
 
 Note on the title: the page language is English, so the main prediction name is written once, without parentheses, as required: pericardium cancer.
@@ -55,16 +55,15 @@ The evidence is indirect, so this remains a research question rather than a read
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Pleural adenomatoid tumor |
+| Predicted New Indication | pericardium cancer |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 15 of 15) |
-| Number of Registrations | 15 (valid: 15) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for pemetrexed disodium: "Pemetrexed is a folate analog metabolic inhibitor that disrupts folate-dependent metabolic processes essential for cell replication. In vitro studies show that pemetrexed inhibits thymidylate synthase (TS), dihydrofolate reductase (DHFR), and glycinamide ribonucleotide formyltransferase (GARFT), which are folate-dependent enzymes involved in the de novo biosynthesis of thymidine and purine nucleotides." ([DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0), label version 2026-06-18; accessed 2026-12-22.) Based on general pharmacological knowledge, pemetrexed is a multitargeted antifolate that inhibits thymidylate synthase and other folate-pathway enzymes, and it is used as a cytotoxic chemotherapy.
+Detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacological knowledge, pemetrexed is a multitargeted antifolate that inhibits thymidylate synthase and other folate-pathway enzymes, and it is used as a cytotoxic chemotherapy.
 
 Primary pericardial mesothelioma shares histology and biology with pleural mesothelioma, in which pemetrexed combined with cisplatin is an established standard treatment. This is external knowledge that is not part of the data compiled for this report. It offers plausible, but only indirect, support through folate-pathway inhibition in mesothelial tumour cells.
 
@@ -136,19 +135,6 @@ The prediction score is very high, but there are no registered trials in pericar
 - Mechanism of action data from a curated source
 - Package insert warnings and contraindications from the HSA, which are needed before any safety screening
 - Clinical expert input on use in this rare site, including a prospective or registry-based evidence plan
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -9,7 +9,7 @@ drugbank_id: DB00721
 monitor_inn: "Procaine"
 predicted_indications: ["methemoglobinemia", "methemoglobinemia, alpha type", "Tourette syndrome", "anaphylaxis", "methemoglobin reductase deficiency", "hyperthyroidism", "fibromyalgia", "tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis"]
 last_modified_at: 2026-12-22
-description: "Procaine Hcl: predicted new indication Methemoglobinemia (evidence level L4). In Singapore: 1 HSA registration (1 valid)"
+description: "Procaine Hcl: predicted new indication Methemoglobinemia (evidence level L4). Approved use: Not recorded in local data"
 ---
 
 # Procaine Hcl
@@ -34,7 +34,7 @@ Evidence Level: **L4** | Predicted Indications: **10**
 
 </div>
 
-## Procaine Hcl: Methemoglobinemia
+## Procaine HCl: Local anesthetic → Methemoglobinemia
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,19 +47,18 @@ Procaine HCl is an ester-type local anesthetic, and its approved indication is n
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | Not recorded in local data |
 | Predicted New Indication | Methemoglobinemia |
 | TxGNN Prediction Score | 0.9950 |
 | Evidence Level | L4 |
-| Singapore Market Status | Marketed (valid licences: 1 of 1) |
-| Number of Registrations | 1 (valid: 1) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-ChEMBL (EMBL-EBI) records the mechanism of action of procaine hcl as: Sodium channel alpha subunit blocker ([ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841), CC BY-SA 3.0; accessed 2026-12-22.) Procaine is a local anesthetic of the ester type, and local anesthetics act mainly by blocking sodium channels in nerves.
+Detailed mechanism-of-action data are not available in the data compiled for this report. Procaine is a local anesthetic of the ester type, and local anesthetics act mainly by blocking sodium channels in nerves.
 
 The studies found for methemoglobinemia point to an adverse effect. Case reports describe methemoglobinemia after intravenous procaine (1970) and after the related anesthetic lignocaine (1965). A 1987 clinical observational study examined how intravenous procaine anesthesia affects methemoglobin levels. The likely mechanism is oxidation of hemoglobin by aniline-type metabolites of these anesthetics, which is the opposite of a therapeutic effect.
 
@@ -122,19 +121,6 @@ The only studies that directly address methemoglobinemia describe it as a harm c
 - Mechanism of action data
 - Confirmation that the prediction reflects an adverse-effect association, with methemoglobinemia risk added to the safety review
 - Any therapeutic hypothesis would need new mechanistic evidence and controlled studies before reconsideration
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -41,25 +41,6 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 - **回報可能的誤判**：附上這次請求與發生時間（2026-12-22），交由平台管理者查看。
 - **改由人工撰寫**：由團隊成員依您的範本與原始資料完成並審閱這份報告。
-## Olopatadine Base: Rosacea conjunctivitis
-{: .text-alpha }
-
-## Singapore Market Information
-
-<!-- licenses:begin -->
-
-| Licence | Product | Dosage form | Status |
-|------|------|------|------|
-| SIN10485P | PATANOL STERILE OPHTHALMIC SOLUTION 0.1% | SOLUTION | Valid |
-| SIN13961P | Pataday® Sterile Ophthalmic Solution 0.2% | SOLUTION, STERILE | Valid |
-| SIN15242P | PAZEO OPHTHALMIC SOLUTION 0.7% | SOLUTION, STERILE | Valid |
-| SIN15526P | ALERCHEK OPHTHALMIC SOLUTION 0.2% | SOLUTION, STERILE | Valid |
-| SIN15527P | ALERCHEK OPHTHALMIC SOLUTION 0.1% | SOLUTION, STERILE | Valid |
-
-Showing 5 of 7 HSA registrations.
-
-<!-- licenses:end -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

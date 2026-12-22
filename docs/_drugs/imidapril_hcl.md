@@ -9,7 +9,7 @@ drugbank_id: DB11783
 monitor_inn: "Imidapril"
 predicted_indications: ["pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "Braddock syndrome"]
 last_modified_at: 2026-12-22
-description: "Imidapril Hcl: predicted new indication Pulmonary hypertension with unclear multifactorial mechanism (evidence level L5). In Singapore: 2 HSA registrations (2 valid)"
+description: "Imidapril Hcl: predicted new indication pulmonary hypertension with unclear multifactorial mechanism (evidence level L5). Approved use: Not recorded"
 ---
 
 # Imidapril Hcl
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Imidapril Hcl: Pulmonary hypertension with unclear multifactorial mechanism
+## IMIDAPRIL HCL: ACE inhibitor (angiotensin-converting enzyme inhibitor prodrug) → pulmonary hypertension with unclear multifactorial mechanism
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +47,11 @@ No clinical trials and no publications were found for this prediction, so the ev
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Pulmonary hypertension with unclear multifactorial mechanism |
+| Original Indication | Not recorded |
+| Predicted New Indication | pulmonary hypertension with unclear multifactorial mechanism |
 | TxGNN Prediction Score | 0.9978 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 2 of 2) |
-| Number of Registrations | 2 (valid: 2) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -61,7 +60,7 @@ Imidapril is a prodrug. Its active metabolite, imidaprilat, inhibits angiotensin
 
 However, ACE inhibitors as a class have not shown consistent benefit in pulmonary arterial hypertension, and this group of conditions is mechanistically very varied. The link is therefore speculative. It rests only on the high TxGNN score, with no supporting clinical or literature data compiled for this report.
 
-The description above is based on general knowledge of the drug class. ChEMBL (EMBL-EBI) records the mechanism of action of imidapril hcl as: Angiotensin-converting enzyme inhibitor ([ChEMBL CHEMBL317094 (imidapril): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL317094), CC BY-SA 3.0; accessed 2026-12-22.)
+Detailed mechanism of action data is not available in the data compiled for this report. The description above is based on general knowledge of the drug class.
 
 ## Clinical Trial Evidence
 
@@ -104,19 +103,6 @@ The prediction has a very high model score, but no clinical trials or publicatio
 - Detailed mechanism of action data
 - Package insert warnings and contraindications from the Singapore regulator
 - Review of safety in patients with low oxygen levels from lung disease before any further consideration
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report. The description above is based on general knowledge of the drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL317094 (imidapril): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL317094) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

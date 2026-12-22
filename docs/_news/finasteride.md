@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Finasteride. 6 predicted indications."
 permalink: /news/finasteride/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-21
 ---
 
 # Finasteride News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Finasteride?">
-<strong>Finasteride</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Finasteride</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Finasteride with the latest 
 <p><a href="{{ '/drugs/finasteride/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Study: most finasteride-linked cerebral venous thrombosis cases in Japan occurred in men under 50 - Новости GxP](https://news.google.com/rss/articles/CBMixwFBVV95cUxNcG4xX2RNaGJqZ0kyQnI4cFRFd3ZHMGtnc08tUC1XaEZZeC1uSnF5VlNUOUY2eVRjT0l5OUNnby1fRmhtTGRiYXpZNGJ5d0RURnRDY2VqYTVRLTFRQ2tPajNHSTQ1YXRVOVlXUTh1eW1kaTA1WllwSVpwMDZIUWVfcEZ1NmlWQVkxd1NuTmxWY2UydzUzMTE4M0dVLTd3cW9zWkpZN0piNzNvT2FucmJQcDFSU0xnUmJub2Zfb1pGNWxOS3hSRUlj0gHHAUFVX3lxTE1wbjFfZE1oYmpnSTJCcjhwVEV3dkcwa2dzTy1QLVdoRll4LW5KcXlWU1Q5RjZ5VGNPSXk5Q2dvLV9GaG1MZGJhelk0Ynl3RFRGdENjZWphNVEtMVFDa09qM0dJNDVhdFU5WVdROHV5bWRpMDVaWXBJWnAwNkhRZV9wRnU2aVZBWTF3U25ObFZjZTJ3NTMxMTgzR1UtN3dxb3NaSlk3SmI3M29PYW5yYlBwMVJTTGdSYm5vZl9vWkY1bE5LeFJFSWM?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Finasteride</span>
+
+<span class="news-basis">Link: “finasteride” → the news mentions this drug</span>
+
+Source: [Новости GxP](https://news.google.com/rss/articles/CBMixwFBVV95cUxNcG4xX2RNaGJqZ0kyQnI4cFRFd3ZHMGtnc08tUC1XaEZZeC1uSnF5VlNUOUY2eVRjT0l5OUNnby1fRmhtTGRiYXpZNGJ5d0RURnRDY2VqYTVRLTFRQ2tPajNHSTQ1YXRVOVlXUTh1eW1kaTA1WllwSVpwMDZIUWVfcEZ1NmlWQVkxd1NuTmxWY2UydzUzMTE4M0dVLTd3cW9zWkpZN0piNzNvT2FucmJQcDFSU0xnUmJub2Zfb1pGNWxOS3hSRUlj0gHHAUFVX3lxTE1wbjFfZE1oYmpnSTJCcjhwVEV3dkcwa2dzTy1QLVdoRll4LW5KcXlWU1Q5RjZ5VGNPSXk5Q2dvLV9GaG1MZGJhelk0Ynl3RFRGdENjZWphNVEtMVFDa09qM0dJNDVhdFU5WVdROHV5bWRpMDVaWXBJWnAwNkhRZV9wRnU2aVZBWTF3U25ObFZjZTJ3NTMxMTgzR1UtN3dxb3NaSlk3SmI3M29PYW5yYlBwMVJTTGdSYm5vZl9vWkY1bE5LeFJFSWM?oc=5)
+
+---
 
 ### [Suicide warning for men’s baldness, prostate medications: finasteride and dutasteride](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5)
 

@@ -9,7 +9,7 @@ drugbank_id: DB09154
 monitor_inn: "Sodium citrate"
 predicted_indications: ["papillary conjunctivitis", "nasal cavity disease", "stomach disease", "postgastrectomy syndrome", "gastroduodenitis", "familial visceral myopathy", "rosacea conjunctivitis", "allergic urticaria"]
 last_modified_at: 2026-12-22
-description: "Sodium Citrate Anhydrous: predicted new indication Papillary conjunctivitis (evidence level L5). In Singapore: 5 HSA registrations (5 valid)"
+description: "Sodium Citrate Anhydrous: predicted new indication Papillary conjunctivitis (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Sodium Citrate Anhydrous
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 </div>
 
-## Sodium Citrate Anhydrous: Papillary conjunctivitis
+## Sodium Citrate Anhydrous: Buffering agent and anticoagulant (calcium chelation) → papillary conjunctivitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,8 +50,7 @@ The TxGNN model predicts it may be relevant to **papillary conjunctivitis**, but
 | Predicted New Indication | Papillary conjunctivitis |
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 5 of 5) |
-| Number of Registrations | 5 (valid: 5) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

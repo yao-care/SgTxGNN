@@ -9,7 +9,7 @@ drugbank_id: DB00950
 monitor_inn: "Fexofenadine"
 predicted_indications: ["rosacea conjunctivitis"]
 last_modified_at: 2026-12-22
-description: "Fexofenadine Hcl: predicted new indication Rosacea conjunctivitis (evidence level L5). In Singapore: 7 HSA registrations (7 valid)"
+description: "Fexofenadine Hcl: predicted new indication 酒糟性結膜炎 (rosacea conjunctivitis) (evidence level L5). Approved use: (filled in by the program)"
 ---
 
 # Fexofenadine Hcl
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Fexofenadine Hcl: Rosacea conjunctivitis
+## Fexofenadine HCl: Second-generation H1 antihistamine → 酒糟性結膜炎 (rosacea conjunctivitis)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,19 +49,18 @@ The data compiled for this report contain **no clinical trials and no publicatio
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Rosacea conjunctivitis |
+| Original Indication | (filled in by the program) |
+| Predicted New Indication | 酒糟性結膜炎 (rosacea conjunctivitis) |
 | TxGNN Prediction Score | 0.9985 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 7 of 7) |
-| Number of Registrations | 7 (valid: 7) |
+| Singapore Market Status | ✓ Marketed |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-ChEMBL (EMBL-EBI) records the mechanism of action of fexofenadine hcl as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; accessed 2026-12-22.) Fexofenadine is generally known as a second-generation H1-receptor antagonist. Histamine-mediated inflammation is a plausible pathway in inflammatory conditions of the ocular surface, so a mechanistic connection to rosacea conjunctivitis can be hypothesised.
+Detailed mechanism-of-action data for fexofenadine HCl are not available in the data compiled for this report. Fexofenadine is generally known as a second-generation H1-receptor antagonist. Histamine-mediated inflammation is a plausible pathway in inflammatory conditions of the ocular surface, so a mechanistic connection to rosacea conjunctivitis can be hypothesised.
 
 This reasoning is a hypothesis only. No mechanistic or comparative analysis has been completed for this drug and disease pair. The route question also remains open: the registered Singapore products are oral tablets and an oral suspension, and no ocular formulation appears among them. Route compatibility with an eye condition has not been assessed.
 
@@ -117,19 +116,6 @@ The prediction score is high, but no clinical trial or publication in the compil
 - Package insert warnings and contraindications from HSA
 - A literature and trial search specific to rosacea conjunctivitis or ocular rosacea
 - Assessment of whether an oral product is suitable for this condition, or whether an ocular formulation would be required
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism-of-action data for fexofenadine HCl are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

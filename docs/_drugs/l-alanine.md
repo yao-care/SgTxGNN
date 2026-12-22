@@ -9,7 +9,7 @@ drugbank_id: DB00160
 monitor_inn: "Alanine"
 predicted_indications: ["gastroparesis (disease)"]
 last_modified_at: 2026-12-22
-description: "L-Alanine: predicted new indication Gastroparesis (disease) (evidence level L5). In Singapore: 18 HSA registrations (18 valid)"
+description: "L-Alanine: predicted new indication Gastroparesis (evidence level L5). Approved use: —"
 ---
 
 # L-Alanine
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## L-Alanine: Gastroparesis (disease)
+## L-Alanine: non-essential amino acid → Gastroparesis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +49,11 @@ The TxGNN model predicts it may be relevant to **gastroparesis**, with a score o
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Gastroparesis (disease) |
+| Original Indication | — |
+| Predicted New Indication | Gastroparesis |
 | TxGNN Prediction Score | 0.9937 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 18 of 18) |
-| Number of Registrations | 18 (valid: 18) |
+| Singapore Market Status | Marketed (all valid licences are for multi-ingredient products; no single-ingredient licence is recorded) |
 | Recommended Decision | Hold |
 
 ---

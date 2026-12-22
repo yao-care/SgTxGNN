@@ -9,7 +9,7 @@ drugbank_id: DB00193
 monitor_inn: "Tramadol"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "juvenile idiopathic arthritis", "juvenile arthritis due to defect in LACC1", "rheumatoid nodulosis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis"]
 last_modified_at: 2026-12-22
-description: "Tramadol Hcl: predicted new indication Acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). In Singapore: 13 HSA registrations (13 valid)"
+description: "Tramadol Hcl: predicted new indication acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Tramadol Hcl
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Tramadol Hcl: Acromesomelic dysplasia, Hunter-Thompson type
+## Tramadol HCl: opioid analgesic → acromesomelic dysplasia, Hunter-Thompson type
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,16 +47,15 @@ The TxGNN model predicts it may be effective for **acromesomelic dysplasia, Hunt
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Acromesomelic dysplasia, Hunter-Thompson type |
+| Predicted New Indication | acromesomelic dysplasia, Hunter-Thompson type |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 13 of 13) |
-| Number of Registrations | 13 (valid: 13) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for tramadol hcl: "Tramadol Hydrochloride Extended-Release Capsules contain tramadol, an opioid agonist, and an inhibitor of reuptake of norepinephrine and serotonin. Although its mode of action is not completely understood, from animal tests, at least two complementary mechanisms appear applicable: binding of parent and M1 metabolite to mu-opioid receptors and weak inhibition of reuptake of norepinephrine and serotonin." ([DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9), label version 2026-01-23; accessed 2026-12-22.) Tramadol is known as a mu-opioid receptor agonist that also inhibits serotonin and norepinephrine reuptake, which makes it a centrally acting pain medicine.
+Currently, detailed mechanism of action data is not available in the data compiled for this report. Tramadol is known as a mu-opioid receptor agonist that also inhibits serotonin and norepinephrine reuptake, which makes it a centrally acting pain medicine.
 
 Acromesomelic dysplasia, Hunter-Thompson type, is a rare inherited skeletal disorder. It is caused by loss-of-function variants in the *CDMP1/GDF5* gene, which impair cartilage and bone formation. Tramadol has no known action on the GDF5/BMP signalling pathway, so no credible mechanistic link was identified between the drug and this disease.
 
@@ -86,7 +85,7 @@ Showing 5 of 13 HSA registrations.
 
 <!-- licenses:end -->
 
-Tramadol HCl is marketed in Singapore. The single-ingredient products come as oral capsules and tablets and as injections. The approved indication text is not recorded in the local data.
+Tramadol HCl is marketed in Singapore. The local registrations include both single-ingredient products and combination products. The single-ingredient products come as oral capsules and tablets and as injections. The approved indication text is not recorded in the local data.
 
 ## Safety Considerations
 
@@ -106,19 +105,6 @@ The prediction has no supporting clinical trials or publications and no plausibl
 - Package insert warnings and contraindications from the local regulator, which are required before any safety screening
 - Preclinical or clinical evidence showing that tramadol acts on the disease itself and not only on pain symptoms
 - A clear statement of the intended purpose (disease modification or symptom relief), since only the latter has any conceivable rationale
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

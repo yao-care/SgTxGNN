@@ -39,22 +39,6 @@ Evidence Level: **L5** | Predicted Indications: **7**
 ## Anhydrous Meropenem: Bacterial arthritis
 {: .text-alpha }
 
-## Singapore Market Information
-
-<!-- licenses:begin -->
-
-| Licence | Product | Dosage form | Status |
-|------|------|------|------|
-| SIN09033P | Meronem Powder for Solution for Intravenous Injection or Infusion 1 g/ | INJECTION, POWDER, FOR SOLUTION | Valid |
-| SIN14014P | Meropenem Mevon Powder for Solution for Injection or Infusion 1 g/vial | INJECTION, POWDER, FOR SOLUTION | Valid |
-| SIN14039P | Meropenem Mevon Powder for Solution for Injection or Infusion 500 mg/v | INJECTION, POWDER, FOR SOLUTION | Valid |
-| SIN14445P | ARCHIFAR POWDER FOR SOLUTION FOR INJECTION/INFUSION 500MG/VIAL | INJECTION, POWDER, FOR SOLUTION | Valid |
-| SIN14471P | Meronem Powder for Solution for Intravenous Injection or Infusion 500m | INJECTION, POWDER, FOR SOLUTION | Valid |
-
-Showing 5 of 19 HSA registrations.
-
-<!-- licenses:end -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

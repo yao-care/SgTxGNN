@@ -9,7 +9,7 @@ drugbank_id: DB00983
 monitor_inn: "Formoterol"
 predicted_indications: ["respiratory malformation", "Rienhoff syndrome"]
 last_modified_at: 2026-12-22
-description: "Formoterol Fumarate Dihydrate: predicted new indication Respiratory malformation (evidence level L5). In Singapore: 17 HSA registrations (17 valid)"
+description: "Formoterol Fumarate Dihydrate: predicted new indication respiratory malformation (evidence level L5)."
 ---
 
 # Formoterol Fumarate Dihydrate
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Formoterol Fumarate Dihydrate: Respiratory malformation
+## Formoterol Fumarate Dihydrate: long-acting beta-2 adrenergic agonist → respiratory malformation
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,17 +46,16 @@ The TxGNN model predicts it may be relevant to **respiratory malformation**, but
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Respiratory malformation |
+| Original Indication | (filled in by the program from local licence records) |
+| Predicted New Indication | respiratory malformation |
 | TxGNN Prediction Score | 0.9992 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 17 of 17) |
-| Number of Registrations | 17 (valid: 17) |
+| Singapore Market Status | Marketed (combination products only) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for formoterol fumarate dihydrate: "Formoterol fumarate is a long-acting, beta 2 -adrenergic receptor agonist (beta 2 -agonist). Inhaled formoterol fumarate acts locally in the lung as a bronchodilator. In vitro studies have shown that formoterol has more than 200-fold greater agonist activity at beta 2 -receptors than at beta 1 -receptors." ([DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79), label version 2025-12-10; accessed 2026-12-22.) Based on what is known about the drug class, formoterol is a long-acting beta-2 agonist. It relaxes airway smooth muscle and can relieve airflow obstruction, which is a plausible symptomatic benefit.
+Detailed mechanism-of-action data for this drug is not available in the data compiled for this report. Based on what is known about the drug class, formoterol is a long-acting beta-2 agonist. It relaxes airway smooth muscle and can relieve airflow obstruction, which is a plausible symptomatic benefit.
 
 That mechanism does not show that the drug affects how the airways and lungs develop, or that it can correct a congenital structural defect. The retrieved literature covers acquired airway diseases (asthma, COPD, post-COVID small airway disease, allergic bronchopulmonary mycosis), so the link to respiratory malformation is indirect at best. The score of 0.9992 is a computational prediction and is not backed by disease-specific clinical data.
 
@@ -114,19 +113,6 @@ The prediction rests on a model score alone. No clinical trial or publication di
 - Disease-specific preclinical or clinical studies in respiratory malformation
 - Package insert warnings and contraindications, to complete the safety review
 - Clarification of whether a single-ingredient formoterol product is available locally
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism-of-action data for this drug is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

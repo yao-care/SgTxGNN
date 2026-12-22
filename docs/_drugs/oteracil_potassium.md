@@ -9,7 +9,7 @@ drugbank_id: DB03209
 monitor_inn: "Oteracil"
 predicted_indications: ["cecum villous adenoma", "cecum neuroendocrine tumor G1", "lipoma of colon", "cecal disease", "rectosigmoid junction neoplasm", "benign neoplasm of cecum", "colonic lymphangioma", "colon leiomyoma", "cavernous hemangioma of colon"]
 last_modified_at: 2026-12-22
-description: "Oteracil Potassium: predicted new indication Cecum villous adenoma (evidence level L5). In Singapore: 2 HSA registrations (2 valid)"
+description: "Oteracil Potassium: predicted new indication cecum villous adenoma (evidence level L5). Approved use: (filled in by the program)"
 ---
 
 # Oteracil Potassium
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Oteracil Potassium: Cecum villous adenoma
+## Oteracil Potassium: orotate phosphoribosyltransferase inhibitor, component of S-1 → cecum villous adenoma
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +47,11 @@ Oteracil potassium is a component of the S-1 combination (with tegafur and gimer
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Cecum villous adenoma |
+| Original Indication | (filled in by the program) |
+| Predicted New Indication | cecum villous adenoma |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 2 of 2) |
-| Number of Registrations | 2 (valid: 2) |
+| Singapore Market Status | Marketed (only as part of combination products) |
 | Recommended Decision | Hold |
 
 ---

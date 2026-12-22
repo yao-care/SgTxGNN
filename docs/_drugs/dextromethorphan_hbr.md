@@ -9,7 +9,7 @@ drugbank_id: DB00514
 monitor_inn: "Dextromethorphan"
 predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigeminal autonomic cephalalgia", "cervical disc degenerative disorder", "allergic urticaria"]
 last_modified_at: 2026-12-22
-description: "Dextromethorphan Hbr: predicted new indication Nasal cavity disease (evidence level L5). In Singapore: 16 HSA registrations (16 valid)"
+description: "Dextromethorphan Hbr: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Dextromethorphan Hbr
@@ -57,7 +57,7 @@ The data compiled for this report contain **no clinical trials and no publicatio
 
 ## Why is This Prediction Reasonable?
 
-ChEMBL (EMBL-EBI) records the mechanism of action of dextromethorphan hbr as: Sigma opioid receptor agonist; Glutamate [NMDA] receptor subunit epsilon 1 antagonist ([ChEMBL CHEMBL1201461 (dextromethorphan polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201461), CC BY-SA 3.0; accessed 2026-12-22.) From general pharmacology, dextromethorphan is an NMDA receptor antagonist and sigma-1 receptor agonist that suppresses cough through central pathways.
+Detailed mechanism of action data for this drug are not available in the data compiled for this report. From general pharmacology, dextromethorphan is an NMDA receptor antagonist and sigma-1 receptor agonist that suppresses cough through central pathways.
 
 No plausible mechanistic path from these actions to a nasal cavity disease can be established from the data supplied. "Nasal cavity disease" is also a very broad term, covering many different conditions, which makes the prediction hard to interpret. It should be treated as a hypothesis, not as evidence of benefit.
 
@@ -103,19 +103,6 @@ The prediction has no supporting clinical trials or publications, no mechanistic
 - Mechanism of action data (for example from DrugBank) to support a mechanistic-link analysis
 - A literature and trial search that specifies which nasal cavity condition is meant
 - Route and formulation compatibility assessment for any proposed nasal indication
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data for this drug are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201461 (dextromethorphan polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201461) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Scopolamine. 6 predicted indications."
 permalink: /news/scopolamine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Scopolamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Scopolamine?">
-<strong>Scopolamine</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Scopolamine</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Scopolamine with the latest 
 <p><a href="{{ '/drugs/scopolamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Vernal Keratoconjunctivitis Market Forecast to Reach US$ 671.7 Million, Supported by 5.2% Annual Growth - Market.us Media](https://news.google.com/rss/articles/CBMickFVX3lxTE0tWUFSQV9GWXlWYlBMWm5XaVYxUi1fcGdMeXAzTnpnX0lqRDVqYnlPQnp1SUtmUV95cGtkYWlpYWZ2ZUI4eVVzR3RiTEVUcjR5R0RsRnpUclNWMzJxVGNQSS1mLTB0b2FxOW40c2JYUm5ndw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">vernal keratoconjunctivitis</span>
+
+<span class="news-basis">Link: “vernal keratoconjunctivitis” → predicted indication “vernal conjunctivitis” (L5)</span>
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMickFVX3lxTE0tWUFSQV9GWXlWYlBMWm5XaVYxUi1fcGdMeXAzTnpnX0lqRDVqYnlPQnp1SUtmUV95cGtkYWlpYWZ2ZUI4eVVzR3RiTEVUcjR5R0RsRnpUclNWMzJxVGNQSS1mLTB0b2FxOW40c2JYUm5ndw?oc=5)
+
+---
 
 ### [Meta-Analysis Links Lower Vitamin D Levels to Pediatric Vernal Keratoconjunctivitis](https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3kxMlQ0QlprTEdhVXRZazJRb0V3bExua1JnWWFWU2phbEwwc0NCWkxFNzVIeE1HSUVNVnhlWjBMNjNkMmNPMVR5TWUzZDY3bEY2a3dPUGV1d1V3ZnJyMkx6NG9VNS1mUlF5c1A3b3ZWbGFfSDJycWFEd3EzYzkwZWlKbVVwZ0x0MUltcGp2MGM3ZU94bm15b3preXphczRVZzR2el9wUW03YnhO?oc=5)
 

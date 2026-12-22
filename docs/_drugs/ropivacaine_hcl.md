@@ -9,7 +9,7 @@ drugbank_id: DB00296
 monitor_inn: "Ropivacaine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "nephrogenic syndrome of inappropriate antidiuresis", "dysthymic disorder"]
 last_modified_at: 2026-12-22
-description: "Ropivacaine Hcl: predicted new indication Migraine disorder (evidence level L3). In Singapore: 7 HSA registrations (7 valid)"
+description: "Ropivacaine Hcl: predicted new indication 偏頭痛 (migraine disorder) (evidence level L3). Approved use: Not recorded"
 ---
 
 # Ropivacaine Hcl
@@ -34,7 +34,7 @@ Evidence Level: **L3** | Predicted Indications: **4**
 
 </div>
 
-## Ropivacaine Hcl: Migraine disorder
+## Ropivacaine HCl: Long-acting amide local anesthetic (sodium channel blocker) → 偏頭痛 (migraine disorder)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,19 +49,18 @@ with **2 clinical trials** and **3 publications** currently touching on this dir
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Migraine disorder |
+| Original Indication | Not recorded |
+| Predicted New Indication | 偏頭痛 (migraine disorder) |
 | TxGNN Prediction Score | 0.9965 |
 | Evidence Level | L3 |
-| Singapore Market Status | Marketed (valid licences: 7 of 7) |
-| Number of Registrations | 7 (valid: 7) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Proceed with Guardrails |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-Ropivacaine blocks voltage-gated sodium channels and reduces the conduction of pain signals along nerves. This description reflects general pharmacology of the drug class. According to the Mechanism of Action section of the US FDA-approved prescribing information for ropivacaine hcl: "Ropivacaine is a member of the amino amide class of local anesthetics and is supplied as the pure S-(-)-enantiomer. Local anesthetics block the generation and the conduction of nerve impulses, presumably by increasing the threshold for electrical excitation in the nerve, by slowing the propagation of the nerve impulse, and by reducing the rate of rise of the action potential." ([DailyMed: Naropin (ropivacaine hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb6583ff-cde4-4280-aa5b-0bea2b844792), label version 2026-07-17; accessed 2026-12-22.)
+Ropivacaine blocks voltage-gated sodium channels and reduces the conduction of pain signals along nerves. Detailed mechanism of action data is not available in the data compiled for this report, so this description reflects general pharmacology of the drug class.
 
 In migraine, local anesthetics are used in procedures such as sphenopalatine ganglion blocks, stellate ganglion blocks and trigger point injections. These may interrupt trigeminovascular and parasympathetic pain pathways and reduce peripheral and central sensitization. The mechanism is biologically plausible, but the use is procedural and local, not systemic.
 
@@ -125,19 +124,6 @@ Ropivacaine is already marketed in Singapore, and a few trials and observational
 - Confirmation of whether ropivacaine was the active agent in NCT03666663
 - Larger randomized, migraine-specific trials of ropivacaine nerve blocks or trigger point injections
 - A clear procedural plan (route, dose, operator expertise), since the use is local and not systemic
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report, so this description reflects general pharmacology of the drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Naropin (ropivacaine hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb6583ff-cde4-4280-aa5b-0bea2b844792) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

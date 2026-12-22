@@ -9,7 +9,7 @@ drugbank_id: DB01233
 monitor_inn: "Metoclopramide"
 predicted_indications: ["gastroduodenitis", "peptic ulcer perforation"]
 last_modified_at: 2026-12-22
-description: "Metoclopramide Hcl: predicted new indication Gastroduodenitis (evidence level L5). In Singapore: 5 HSA registrations (5 valid)"
+description: "Metoclopramide Hcl: predicted new indication gastroduodenitis (evidence level L5). Approved use: (filled in by the program)"
 ---
 
 # Metoclopramide Hcl
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Metoclopramide Hcl: Gastroduodenitis
+## Metoclopramide: dopamine D2 antagonist prokinetic → gastroduodenitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,19 +49,18 @@ The 19 publications found mostly concern stomach and duodenal motility, so this 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Gastroduodenitis |
+| Original Indication | (filled in by the program) |
+| Predicted New Indication | gastroduodenitis |
 | TxGNN Prediction Score | 0.9990 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 5 of 5) |
-| Number of Registrations | 5 (valid: 5) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for metoclopramide hcl: "Metoclopramide stimulates motility of the upper gastrointestinal tract without stimulating gastric, biliary, or pancreatic secretions. The exact mechanism of action of metoclopramide in the treatment of gastroesophageal reflux and acute and recurrent diabetic gastroparesis has not been fully established." ([DailyMed: Reglan (metoclopramide hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397), label version 2026-02-09; accessed 2026-12-22.) The following is based on general pharmacology knowledge. Metoclopramide blocks dopamine D2 receptors and has 5-HT4 agonist activity. It increases gastric emptying, improves antroduodenal coordination and has antiemetic effects.
+Detailed mechanism-of-action data were not available in the data compiled for this report. The following is based on general pharmacology knowledge. Metoclopramide blocks dopamine D2 receptors and has 5-HT4 agonist activity. It increases gastric emptying, improves antroduodenal coordination and has antiemetic effects.
 
 In gastroduodenitis, these actions could plausibly ease symptoms linked to poor motility, such as nausea, early satiety or bile reflux. Metoclopramide has no established anti-inflammatory, acid-suppressing or anti-*Helicobacter pylori* effect. Any benefit would therefore most likely be symptomatic rather than disease-modifying.
 
@@ -132,19 +131,6 @@ The prediction score is high (0.9990), but no registered trial and no publicatio
 - Mechanism of action data (MOA) from a curated source
 - Package insert warnings and contraindications from the HSA, to complete safety screening
 - A clear definition of the target population and symptom endpoints, since only symptomatic benefit is plausible
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Reglan (metoclopramide hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -9,7 +9,7 @@ drugbank_id: DB09009
 monitor_inn: "Articaine"
 predicted_indications: ["gout", "exostosis", "allergic asthma", "intrinsic asthma"]
 last_modified_at: 2026-12-22
-description: "Articaine Hcl: predicted new indication Gout (evidence level L5). In Singapore: 5 HSA registrations (5 valid)"
+description: "Articaine Hcl: predicted new indication Gout (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Articaine Hcl
@@ -55,7 +55,7 @@ Articaine HCL is an amide-type local anesthetic, used in dental and minor surgic
 
 ## Why is This Prediction Reasonable?
 
-ChEMBL (EMBL-EBI) records the mechanism of action of articaine hcl as: Sodium channel alpha subunit blocker ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819), CC BY-SA 3.0; accessed 2026-12-22.) Articaine belongs to the amide local anesthetics, which generally act by blocking voltage-gated sodium channels in nerve fibres, interrupting pain signal conduction.
+Currently, detailed mechanism of action data is not available in the data compiled for this report. Articaine belongs to the amide local anesthetics, which generally act by blocking voltage-gated sodium channels in nerve fibres, interrupting pain signal conduction.
 
 No plausible link to the pathophysiology of gout is evident. Gout is driven by hyperuricemia, urate crystal deposition and NLRP3 inflammasome activation, none of which a sodium-channel blocker is known to address. The high score (0.9958) is a computational output only; it may reflect network-proximity artifacts, especially since the original indication and mechanism data are missing from the input. At most, local anesthetics might be used for procedural pain control in a gouty joint, which is not a disease-modifying repurposing indication.
 
@@ -101,19 +101,6 @@ The prediction for gout rests solely on a model score. There are no clinical tri
 - Package insert warnings and contraindications from the HSA to enable safety screening
 - Any preclinical or clinical study directly addressing articaine in gout
 - Confirmation of the original approved indication from local licence text
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -3,9 +3,9 @@ layout: default
 title: "retina (retinal disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about retina (retinal disease). 12 articles, 1 related drugs."
+description: "Health news about retina (retinal disease). 13 articles, 1 related drugs."
 permalink: /news/retinal-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # retina (retinal disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about retina (retinal disease)?">
-<strong>retina (retinal disease)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>retina (retinal disease)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “retina” and lists th
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [First participant dosed in phase 3 trial of OPGx-LCA5 gene therapy for LCA5-associated inherited retinal disease - Ophthalmology Times](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbkZlU1R0WUV3NjRDbFdZcEFvRUtWODVhVTRNMUxUcnNwTjdWazdqazBmZnIyUTlCVHBxWjBVZFZwRy1kUnFyaFJVdHF6Qk9fOVd4N2FWdndVUTZLd0ZodFEtRUgyRkJrdGNUdU9CZ19qZ0RpOENlSE9mNzJnNEl4S1l6TUQ0bEp6NF9JNUxoVmhsR2VvSjVxVGRVYW84cDVwWm83Q0lNSVp4S2ZJRk5sNjlaVXctekJ6TVozakRtNTFLSzVaenB3T0I5b3lJdkpPWVQyNDVNNmpxYkFxUVlLVDdKMTdiUFU?oc=5)
+
+2026-12-18
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbkZlU1R0WUV3NjRDbFdZcEFvRUtWODVhVTRNMUxUcnNwTjdWazdqazBmZnIyUTlCVHBxWjBVZFZwRy1kUnFyaFJVdHF6Qk9fOVd4N2FWdndVUTZLd0ZodFEtRUgyRkJrdGNUdU9CZ19qZ0RpOENlSE9mNzJnNEl4S1l6TUQ0bEp6NF9JNUxoVmhsR2VvSjVxVGRVYW84cDVwWm83Q0lNSVp4S2ZJRk5sNjlaVXctekJ6TVozakRtNTFLSzVaenB3T0I5b3lJdkpPWVQyNDVNNmpxYkFxUVlLVDdKMTdiUFU?oc=5)
+
+---
 
 ### [AAVB-081 gene therapy yields acuity gains in some with Usher type 1B | Eye Care Network - Modern Retina - Ophthalmology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPMXRzVHpROGVLNnhybGYzZWp2WlgwV1RHMlRmbnR5VjM3THZ5Q0pTbmM1UHJJWE91a2NTWWNwNUNkcVM0UHVSZ2tiZDdpS0hLOV9vdUFMVEhMNExPTjVnelBrQXptU2NMQ2NQbmNldnJRZi1ZS1ZMcTlXWGU0a2o2dGdyMUxrenJYYUFpdG1hV0RiTTFGQVk1T2tXcjRQUQ?oc=5)
 

@@ -9,7 +9,7 @@ drugbank_id: DB01616
 monitor_inn: "Alverine"
 predicted_indications: ["dysthymic disorder", "neurotic disorder", "anxiety disorder", "migraine disorder", "neurotic depression", "melancholia", "benign paroxysmal torticollis of infancy", "agoraphobia", "congenital isolated adrenocorticotropic hormone deficiency (disease)"]
 last_modified_at: 2026-12-22
-description: "Alverine Citrate: predicted new indication Dysthymic disorder (evidence level L5). In Singapore: 2 HSA registrations (2 valid)"
+description: "Alverine Citrate: predicted new indication Dysthymic disorder (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Alverine Citrate
@@ -75,6 +75,7 @@ Without a completed TxGNN prediction run, no new indication has been identified.
 | SIN17214P | ALMET CAPSULES | CAPSULE, LIQUID FILLED | Valid |
 
 <!-- licenses:end -->
+
 
 ---
 

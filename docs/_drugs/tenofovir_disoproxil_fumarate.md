@@ -9,7 +9,7 @@ drugbank_id: DB00300
 monitor_inn: "Tenofovir disoproxil"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
 last_modified_at: 2026-12-22
-description: "Tenofovir Disoproxil Fumarate: predicted new indication Simian immunodeficiency virus infection (evidence level L4). In Singapore: 6 HSA registrations (6 valid)"
+description: "Tenofovir Disoproxil Fumarate: predicted new indication simian immunodeficiency virus infection (evidence level L4). Approved use: Not recorded"
 ---
 
 # Tenofovir Disoproxil Fumarate
@@ -34,7 +34,7 @@ Evidence Level: **L4** | Predicted Indications: **4**
 
 </div>
 
-## Tenofovir Disoproxil Fumarate: Simian immunodeficiency virus infection
+## Tenofovir Disoproxil Fumarate: Nucleotide reverse transcriptase inhibitor → simian immunodeficiency virus infection
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,19 +49,18 @@ Support comes from **0 clinical trials** and **19 publications**, nearly all of 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Simian immunodeficiency virus infection |
+| Original Indication | Not recorded |
+| Predicted New Indication | simian immunodeficiency virus infection |
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L4 |
-| Singapore Market Status | Marketed (valid licences: 6 of 6) |
-| Number of Registrations | 6 (valid: 6) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action and Microbiology sections of the US FDA-approved prescribing information for tenofovir disoproxil fumarate: "Tenofovir disoproxil fumarate is an antiviral drug. […] Tenofovir disoproxil fumarate is an acyclic nucleoside phosphonate diester analog of adenosine monophosphate. Tenofovir disoproxil fumarate requires initial diester hydrolysis for conversion to tenofovir and subsequent phosphorylations by cellular enzymes to form tenofovir diphosphate (TFV-DP), an obligate chain terminator." ([DailyMed: Viread (tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418), label version 2026-12-08; accessed 2026-12-22.) Based on what is known, tenofovir disoproxil fumarate is converted in the body to tenofovir, a nucleotide analogue that terminates viral DNA chain elongation by inhibiting reverse transcriptase.
+Detailed mechanism of action data is not available in the data compiled for this report. Based on what is known, tenofovir disoproxil fumarate is converted in the body to tenofovir, a nucleotide analogue that terminates viral DNA chain elongation by inhibiting reverse transcriptase.
 
 Simian immunodeficiency virus (SIV) is a lentivirus whose reverse transcriptase is closely related to that of HIV-1, so inhibition by tenofovir is mechanistically plausible. Macaque studies of SIV and SHIV (a simian-human hybrid virus) are a standard preclinical model for testing HIV drugs and prevention strategies.
 
@@ -124,19 +123,6 @@ The evidence comes only from animal and preclinical studies, with no clinical tr
 - Mechanism of action data
 - Confirmation against the approved HIV label that this is a genuine repurposing finding
 - Clarification of whether any human clinical question remains beyond the existing HIV use
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Viread (tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

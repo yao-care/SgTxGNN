@@ -9,7 +9,7 @@ drugbank_id: DB00959
 monitor_inn: "Methylprednisolone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
 last_modified_at: 2026-12-22
-description: "Methylprednisolone Sodium Succinate 633 60Mg Equv: predicted new indication Alopecia mucinosa (evidence level L5). In Singapore: 6 HSA registrations (6 valid)"
+description: "Methylprednisolone Sodium Succinate 633 60Mg Equv: predicted new indication Alopecia mucinosa (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Methylprednisolone Sodium Succinate 633 60Mg Equv 
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 </div>
 
-## Methylprednisolone Sodium Succinate 633 60Mg Equv: Alopecia mucinosa
+## Methylprednisolone Sodium Succinate: Systemic corticosteroid → Alopecia mucinosa
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -51,13 +51,12 @@ The TxGNN model predicts it may be relevant for **alopecia mucinosa**.
 | Predicted New Indication | Alopecia mucinosa |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 6 of 6) |
-| Number of Registrations | 6 (valid: 6) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for methylprednisolone sodium succinate 633 60mg equv: "Naturally occurring glucocorticoids (hydrocortisone and cortisone), which also have salt-retaining properties, are used as replacement therapy in adrenocortical deficiency states. Their synthetic analogs are primarily used for their potent anti-inflammatory effects in disorders of many organ systems." ([DailyMed: methylprednisolone prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97256c7e-5694-4148-926f-594b9d5c34f4), label version 2026-07-01; accessed 2026-12-22.) In general, methylprednisolone is a glucocorticoid. Drugs in this class have anti-inflammatory and immunosuppressive effects and are widely used in inflammatory skin conditions.
+Detailed mechanism of action data is not available for this drug in the data compiled for this report. In general, methylprednisolone is a glucocorticoid. Drugs in this class have anti-inflammatory and immunosuppressive effects and are widely used in inflammatory skin conditions.
 
 Alopecia mucinosa is an inflammatory condition that affects hair follicles. Anti-inflammatory corticosteroid activity is therefore biologically plausible. This is a general class-level argument. No study in the compiled data tests this drug in alopecia mucinosa, so the link is unconfirmed and is not backed by clinical data.
 
@@ -106,19 +105,6 @@ The prediction has a high model score but no clinical trials or publications tha
 - Package insert warnings and contraindications from the HSA, for safety screening
 - Assessment of route and dosing suitability, since the local products are injectable only
 - Expert dermatology review of whether systemic corticosteroid use is clinically sensible for this condition
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data is not available for this drug in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: methylprednisolone prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97256c7e-5694-4148-926f-594b9d5c34f4) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

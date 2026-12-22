@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Copper. 0 predicted indications."
 permalink: /news/copper/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Copper News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Copper?">
-<strong>Copper</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
+<strong>Copper</strong> currently has <strong>5 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Copper with the latest healt
 <p><a href="{{ '/drugs/copper/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Higher Early Pregnancy Copper Linked With Preeclampsia in Single-Center Study](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcWRkYjZuZFBXTjhKQTZ0YW9IWVFfLXktS3hTT0hiT3lNSkR2ZkZrUDU3MkZsUFZ5aW1CZ3RNdlJWbkZoRkRFMDg4aGhXZUJ6b082ZXRRRC02VFJRWnV2ekI2N2RwOGk5d3dYZEJwbXZVR0VOdXVTOE5kTllpNXpXa2FPUFREdnVCMHY0TjIyLWxkSkRBNVdhQ1Vwd1lTRVNCUTcxdw?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Copper</span> <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “copper” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcWRkYjZuZFBXTjhKQTZ0YW9IWVFfLXktS3hTT0hiT3lNSkR2ZkZrUDU3MkZsUFZ5aW1CZ3RNdlJWbkZoRkRFMDg4aGhXZUJ6b082ZXRRRC02VFJRWnV2ekI2N2RwOGk5d3dYZEJwbXZVR0VOdXVTOE5kTllpNXpXa2FPUFREdnVCMHY0TjIyLWxkSkRBNVdhQ1Vwd1lTRVNCUTcxdw?oc=5)
+
+---
 
 ### [RareX homes in on potential copper traps - The Australian](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdExzSWo1RERDU3VNd3VKNmtDMkhON3NyOVA4eWpIWFZMcXVuWEs2OVplbEd3MGFMSEVKbUhEU1N3aEVmRWU3YkRHZU4wYXpGQ1V5Y2pESE8ybGtrMUdsaVpQMFlpZ0xJYnlHamQyLTVVRTdmcUw5WHdsRS1IUTAyc3pnSHE0STN6VHNDSjY4T0dsZVVIeXBIQjFkc3lhVlBqRVdzVGpTckt5YXhLT1FxYU56OFlfN3l2WmczRGI5bnhPT0kxQVBESlZ6Z21WX2hUWklzT25PRlFpSjc3aXVn?oc=5)
 

@@ -9,7 +9,7 @@ drugbank_id: DB01109
 monitor_inn: "Heparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive", "primary release disorder of platelets"]
 last_modified_at: 2026-12-22
-description: "Heparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). In Singapore: 6 HSA registrations (6 valid)"
+description: "Heparin Sodium: predicted new indication thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). Approved use: Placeholder"
 ---
 
 # Heparin Sodium
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Heparin Sodium: Thrombophilia due to protein C deficiency, autosomal recessive
+## Heparin Sodium: Anticoagulant (antithrombin-potentiating) → thrombophilia due to protein C deficiency, autosomal recessive
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,17 +46,16 @@ The TxGNN model predicts it may be useful for **thrombophilia due to protein C d
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Thrombophilia due to protein C deficiency, autosomal recessive |
+| Original Indication | Placeholder (filled by the program from the local licence records) |
+| Predicted New Indication | thrombophilia due to protein C deficiency, autosomal recessive |
 | TxGNN Prediction Score | 0.9929 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 6 of 6) |
-| Number of Registrations | 6 (valid: 6) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for heparin sodium: "Heparin interacts with the naturally occurring plasma protein, antithrombin III, to induce a conformational change, which markedly enhances the serine protease activity of antithrombin III, thereby inhibiting the activated coagulation factors involved in the closing sequence, particularly Xa and IIa. Small amounts of heparin inhibit Factor Xa, and larger amounts inhibit thrombin (Factor IIa)." ([DailyMed: Heparin Sodium And Dextrose (heparin sodium) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eede8a0c-5ae6-4166-84b3-12081405f08e), label version 2026-11-24; accessed 2026-12-22.) From general pharmacology, heparin enhances antithrombin activity, which inhibits thrombin and factor Xa. This is a broad anticoagulant effect.
+Detailed mechanism-of-action data are not available in the data compiled for this report. From general pharmacology, heparin enhances antithrombin activity, which inhibits thrombin and factor Xa. This is a broad anticoagulant effect.
 
 Protein C deficiency removes a natural anticoagulant brake and leads to a hypercoagulable state. In principle, a drug that dampens coagulation through a different route (antithrombin) could offset part of that tendency. This reasoning is plausible but theoretical.
 
@@ -102,19 +101,6 @@ The prediction is supported only by a model score (0.9929). There are no clinica
 - Mechanism-of-action data from a drug database
 - Package insert warnings and contraindications from the HSA, which are currently missing and block safety screening
 - Clinical expert review of risk and benefit in this rare population, including bleeding risk
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Heparin Sodium And Dextrose (heparin sodium) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eede8a0c-5ae6-4166-84b3-12081405f08e) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

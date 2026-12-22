@@ -37,22 +37,6 @@ The response was stopped by a safety classifier before the report was finished, 
 ## Esomeprazole Sodium 42 6 Mg Eq To Esomeprazole: Duodenal obstruction
 {: .text-alpha }
 
-## Singapore Market Information
-
-<!-- licenses:begin -->
-
-| Licence | Product | Dosage form | Status |
-|------|------|------|------|
-| SIN11498P | NEXIUM MUPS TABLET 20 mg | TABLET, FILM COATED | Valid |
-| SIN11499P | NEXIUM MUPS TABLET 40 mg | TABLET, FILM COATED | Valid |
-| SIN12616P | NEXIUM POWDER FOR SOLUTION FOR INJECTION AND INFUSION 40 mg | INJECTION, POWDER, FOR SOLUTION | Valid |
-| SIN14632P | ESOZ TABLETS 20MG | TABLET, ENTERIC COATED | Valid |
-| SIN14633P | ESOZ TABLETS 40MG | TABLET, ENTERIC COATED | Valid |
-
-Showing 5 of 18 HSA registrations.
-
-<!-- licenses:end -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -9,7 +9,7 @@ drugbank_id: DB04398
 monitor_inn: "Lactic acid"
 predicted_indications: ["atypical coarctation of aorta", "aortic malformation", "non-syndromic esophageal malformation", "amenorrhea (disease)", "dry eye syndrome"]
 last_modified_at: 2026-12-22
-description: "Lactic Acid Anhydrous: predicted new indication Atypical coarctation of aorta (evidence level L5). In Singapore: 3 HSA registrations (3 valid)"
+description: "Lactic Acid Anhydrous: predicted new indication atypical coarctation of aorta (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Lactic Acid Anhydrous
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 </div>
 
-## Lactic Acid Anhydrous: Atypical coarctation of aorta
+## Lactic Acid Anhydrous: endogenous organic acid (mechanism data not available) → atypical coarctation of aorta
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,18 +50,17 @@ The prediction rests on model output alone and should be treated as a hypothesis
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Atypical coarctation of aorta |
+| Predicted New Indication | atypical coarctation of aorta |
 | TxGNN Prediction Score | 0.9959 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 3 of 3) |
-| Number of Registrations | 3 (valid: 3) |
+| Singapore Market Status | Marketed (valid licences cover combination products only; no valid single-ingredient licence) |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-ChEMBL (EMBL-EBI) records the mechanism of action of lactic acid anhydrous as: pH lowering agent ([ChEMBL CHEMBL1200559 (lactic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200559), CC BY-SA 3.0; accessed 2026-12-22.) Lactic acid is a normal metabolite in the body and a common excipient. The data compiled for this report show no pharmacological rationale linking it to the predicted condition.
+Currently, detailed mechanism of action data is not available for lactic acid anhydrous. Lactic acid is a normal metabolite in the body and a common excipient. The data compiled for this report show no pharmacological rationale linking it to the predicted condition.
 
 Atypical coarctation of aorta is a structural congenital narrowing of the aorta. Such anomalies are managed surgically or with interventional devices, not with a drug that acts on a biochemical pathway. No mechanistic link between lactic acid and this condition was identified, and the high score reflects a model-based association only. A high score is not evidence of efficacy.
 
@@ -91,7 +90,7 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-Lactic acid anhydrous is marketed in Singapore, but every valid licence is for a combination product. The licence records contain no approved-indication text.
+Lactic acid anhydrous is marketed in Singapore, but every valid licence is for a combination product. No valid single-ingredient licence exists, so these combination licences do not describe how lactic acid anhydrous alone is approved or marketed. The licence records contain no approved-indication text.
 
 ---
 
@@ -112,19 +111,6 @@ The prediction has no supporting clinical trials or publications for this diseas
 - Mechanism of action data for lactic acid anhydrous and a credible biological rationale for this condition
 - Package insert warnings and contraindications for a safety screen
 - At least one preclinical or clinical study that directly examines lactic acid in atypical coarctation of aorta
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Currently, detailed mechanism of action data is not available for lactic acid anhydrous" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200559 (lactic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200559) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

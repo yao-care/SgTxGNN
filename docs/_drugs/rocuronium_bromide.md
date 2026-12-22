@@ -9,7 +9,7 @@ drugbank_id: DB00728
 monitor_inn: "Rocuronium"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "cauda equina syndrome", "atrophoderma vermiculata", "ulerythema ophryogenesis", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome", "sciatic neuropathy", "headache disorder"]
 last_modified_at: 2026-12-22
-description: "Rocuronium Bromide: predicted new indication Migraine disorder (evidence level L5). In Singapore: 4 HSA registrations (4 valid)"
+description: "Rocuronium Bromide: predicted new indication 偏頭痛 (migraine disorder) (evidence level L5). Approved use: Not recorded in the local data"
 ---
 
 # Rocuronium Bromide
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Rocuronium Bromide: Migraine disorder
+## Rocuronium Bromide: neuromuscular blocker (nicotinic receptor antagonist) → 偏頭痛 (migraine disorder)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,16 +47,15 @@ The TxGNN model predicts it may be relevant to **偏頭痛 (migraine disorder)**
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Migraine disorder |
+| Predicted New Indication | 偏頭痛 (migraine disorder) |
 | TxGNN Prediction Score | 0.9990 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (valid licences: 4 of 4) |
-| Number of Registrations | 4 (valid: 4) |
+| Singapore Market Status | Marketed |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for rocuronium bromide: "Rocuronium bromide is a nondepolarizing neuromuscular blocking agent with a rapid to intermediate onset depending on dose and intermediate duration. It acts by competing for cholinergic receptors at the motor end-plate. This action is antagonized by acetylcholinesterase inhibitors, such as neostigmine and edrophonium." ([DailyMed: rocuronium bromide prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c), label version 2026-12-04; accessed 2026-12-22.) Rocuronium is known pharmacologically as a competitive antagonist at nicotinic acetylcholine receptors at the neuromuscular junction, producing temporary skeletal muscle relaxation. It is given by injection, typically under ventilatory support.
+Detailed mechanism of action data is not available in the data compiled for this report. Rocuronium is known pharmacologically as a competitive antagonist at nicotinic acetylcholine receptors at the neuromuscular junction, producing temporary skeletal muscle relaxation. It is given by injection, typically under ventilatory support.
 
 No established mechanism links this action to migraine pathophysiology, such as CGRP signalling, trigeminovascular activation or cortical spreading depression. The high TxGNN score is a model-based prediction only. It is not supported by mechanistic or clinical evidence, and the prediction should be treated as a hypothesis at best.
 
@@ -95,19 +94,6 @@ The prediction rests on a model score alone. The single linked trial does not st
 - Migraine-specific preclinical or clinical studies
 - Package insert warnings and contraindications, which are required for any safety screening
 - Assessment of route suitability, since rocuronium is available only as an injection used under ventilatory support
-
-<!-- review:begin log -->
-
-## Review Log
-
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
-
-| Review date | Item | Action | Source |
-|------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: rocuronium bromide prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c) |
-
-<!-- review:end log -->
-
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.
