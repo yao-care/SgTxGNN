@@ -3,7 +3,7 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 27 articles, 2 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 29 articles, 2 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>29 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (27)
+## Related News (29)
+
+### [BSV to market ImmunoACT’s blood cancer CAR-T in Philippines](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnhnVzltTU16dlBmQlRzT19TMk42MGRERGtYdUdmalhVYW5qMXlVSWlscnlhdVBnR3pYeTJfQmJ0UTlmM3ZVdmY3Z1JjV1NVVnl3Q19jWkE1aUNhT3dVM2thb0pRZW56dHZNZjNRRWppQWlNcTYwVk0yRWdFZHF4NURlVk9TMW54MHYwcVBnd3NxcU8ya1M1N2ZmQjhUMjlqUUtRcFkycVFZOU5kREtlZUVLUFBMczYyT0pwMERDUUR0dmZVV2FIanRQVkdRQdIB0wFBVV95cUxOS1dLTzNHblFINlhEMmtCeE1tcGlTYzNVU1p5amhmbGVXWHJrd19PTkJvRnRSZUVkVVhUYXVhcHdUQ2JKUktLOFUzNVFBeTktaXZzNTFCZi0zNFdCb3ktcmQ1Vl8zWkRZV1ZQTUxJUHpkSHh3VzBqZUJSbWNabTh1Wk5tU2RPNWM0WXB3Z09CcFh2aE5TcWVNMlNOaEFoclQ0dUZYTnpfMzBfRTFRdEU2MlREeUVoYlFKeXd5QkVZdmlSV01VclgyRjRDYS1YbU1WY0lV?oc=5)
+
+2026-12-22
+
+Source: [ETPharma](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnhnVzltTU16dlBmQlRzT19TMk42MGRERGtYdUdmalhVYW5qMXlVSWlscnlhdVBnR3pYeTJfQmJ0UTlmM3ZVdmY3Z1JjV1NVVnl3Q19jWkE1aUNhT3dVM2thb0pRZW56dHZNZjNRRWppQWlNcTYwVk0yRWdFZHF4NURlVk9TMW54MHYwcVBnd3NxcU8ya1M1N2ZmQjhUMjlqUUtRcFkycVFZOU5kREtlZUVLUFBMczYyT0pwMERDUUR0dmZVV2FIanRQVkdRQdIB0wFBVV95cUxOS1dLTzNHblFINlhEMmtCeE1tcGlTYzNVU1p5amhmbGVXWHJrd19PTkJvRnRSZUVkVVhUYXVhcHdUQ2JKUktLOFUzNVFBeTktaXZzNTFCZi0zNFdCb3ktcmQ1Vl8zWkRZV1ZQTUxJUHpkSHh3VzBqZUJSbWNabTh1Wk5tU2RPNWM0WXB3Z09CcFh2aE5TcWVNMlNOaEFoclQ0dUZYTnpfMzBfRTFRdEU2MlREeUVoYlFKeXd5QkVZdmlSV01VclgyRjRDYS1YbU1WY0lV?oc=5)
+
+---
+
+### [UChicago Medicine experts present research and clinical updates in blood cancer at ASH 2026 - UChicago Medicine](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UMWQ0ejdsemZVYzZ5SkJEVjRYNmhOZTVrd2ZNbGJRRXdRbE9JVWJJMTk0MURrVlNuR1ZlX3kwUm9CSVVxbjdyYk1NZkg2Ry1mQlZJczZIbkFLdUFLenY1anRaNmlCWVVhbFZwUUlKYnlDa0xMV0E?oc=5)
+
+2026-12-22
+
+Source: [UChicago Medicine](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UMWQ0ejdsemZVYzZ5SkJEVjRYNmhOZTVrd2ZNbGJRRXdRbE9JVWJJMTk0MURrVlNuR1ZlX3kwUm9CSVVxbjdyYk1NZkg2Ry1mQlZJczZIbkFLdUFLenY1anRaNmlCWVVhbFZwUUlKYnlDa0xMV0E?oc=5)
+
+---
 
 ### [Blood cancer in young people, many cases are detected when the disease has progressed](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkc5TC11aXZBU2dZY1NFNzdleHV1dE5ZRy1ZU1N6eWEtbUtiaWE4dE5PVEkxUzlkZGN1WnZOSW1XZ0JYRnRMNEIzVmFBY2JlZDFqMjRZNXlFOWoxUHdkaDJuZkpKTDI4c1JJNGxkc3F4NXI0UmJ4Yjd5eXo3ODhRZWJ6QmxVTTNRWHNheFlLZ2tFUGZiX19fb1Fqd3lmbU5zdE02bWV5a0ZCT0NDcjZOS0FhcElNeHQ2N3c?oc=5)
 

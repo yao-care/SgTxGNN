@@ -3,7 +3,7 @@ layout: default
 title: "inhaler (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about inhaler (asthma). 22 articles, 3 related drugs."
+description: "Health news about inhaler (asthma). 22 articles, 2 related drugs."
 permalink: /news/asthma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about inhaler (asthma)?">
-<strong>inhaler (asthma)</strong> currently has <strong>22 news articles</strong> and 3 related drugs.
+<strong>inhaler (asthma)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,6 @@ This page brings together the latest health news about “inhaler” and lists t
 <p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
 <ul>
 <li><a href="{{ '/drugs/salbutamol/' | relative_url }}">Salbutamol</a></li>
-<li><a href="{{ '/drugs/theophylline/' | relative_url }}">Theophylline</a></li>
 </ul>
 </div>
 

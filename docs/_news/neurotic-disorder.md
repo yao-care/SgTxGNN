@@ -3,7 +3,7 @@ layout: default
 title: "neurosis (neurotic disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about neurosis (neurotic disorder). 5 articles, 5 related drugs."
+description: "Health news about neurosis (neurotic disorder). 5 articles, 4 related drugs."
 permalink: /news/neurotic-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about neurosis (neurotic disorder)?">
-<strong>neurosis (neurotic disorder)</strong> currently has <strong>5 news articles</strong> and 5 related drugs.
+<strong>neurosis (neurotic disorder)</strong> currently has <strong>5 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

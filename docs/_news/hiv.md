@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "AIDS (hiv) News"
+title: "antiretroviral (hiv) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv). 31 articles, 12 related drugs."
+description: "Health news about antiretroviral (hiv). 32 articles, 12 related drugs."
 permalink: /news/hiv/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
-# AIDS (hiv) News
+# antiretroviral (hiv) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about AIDS (hiv)?">
-<strong>AIDS (hiv)</strong> currently has <strong>31 news articles</strong> and 12 related drugs.
+<p class="key-answer" data-question="What news is there about antiretroviral (hiv)?">
+<strong>antiretroviral (hiv)</strong> currently has <strong>32 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “AIDS” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “antiretroviral” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Antiretroviral Therapy Reduces HML-2 Levels in ALS | Rare Diseases Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0FrRDNOTWtLUlgtZkNsVEh4c1poWExHc3dQejhCeHJKUnhyZmJoeDRxZjlsWjJlUjBFTzVUTHdBaklETDl6OWdlWE55eTI3YjJWeHFhN1VYWlFYeUFNaVRUZlhWS2kxNjl3TGFNOXRiSzlnYmszOVZnZkFRbUxVSkR3?oc=5)
+
+2026-12-22
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0FrRDNOTWtLUlgtZkNsVEh4c1poWExHc3dQejhCeHJKUnhyZmJoeDRxZjlsWjJlUjBFTzVUTHdBaklETDl6OWdlWE55eTI3YjJWeHFhN1VYWlFYeUFNaVRUZlhWS2kxNjl3TGFNOXRiSzlnYmszOVZnZkFRbUxVSkR3?oc=5)
+
+---
 
 ### [Ten-Year Case Tracks Persistent Psychosis During HIV Suppression](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmp0ZktzVlFGeDlNb2t3QjA3ai1rbmpDcVBzeEdzUnZIcEVhM25jU1JhYXR6cG9mR2h1R1U0Y3B0OVl1a3V0UnVyWjZzejJRSHBSaXExeW5YVF9Rd2JGdFZlMzdUWHdTcjJCS2JJMnJtclBoMlJuLWYtQ2JkQ0hBVFM5WUJBTHVKV09qVGNZSHJSWW8?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "respiratory (copd) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory (copd). 48 articles, 3 related drugs."
+description: "Health news about respiratory (copd). 48 articles, 2 related drugs."
 permalink: /news/copd/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # respiratory (copd) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory (copd)?">
-<strong>respiratory (copd)</strong> currently has <strong>48 news articles</strong> and 3 related drugs.
+<strong>respiratory (copd)</strong> currently has <strong>48 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,6 @@ This page brings together the latest health news about “respiratory” and lis
 <ul>
 <li><a href="{{ '/drugs/carbocisteine/' | relative_url }}">Carbocisteine</a></li>
 <li><a href="{{ '/drugs/revefenacin/' | relative_url }}">Revefenacin</a></li>
-<li><a href="{{ '/drugs/theophylline/' | relative_url }}">Theophylline</a></li>
 </ul>
 </div>
 

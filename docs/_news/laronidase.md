@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Laronidase News
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 
 ### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
 
-2026-12-16 <span class="news-indication-tag">neurological</span> <span class="news-indication-tag">sanfilippo syndrome</span>
+2026-12-16 <span class="news-drug-tag">Peptide</span> <span class="news-indication-tag">neurological</span> <span class="news-indication-tag">sanfilippo syndrome</span>
 
 <span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
 

@@ -26,6 +26,7 @@ This page brings together the latest health news about â€œdiabetic eye diseaseâ€
 <strong>Drugs with a related predicted indication</strong>
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
+<li><a href="{{ '/drugs/alpha-tocopherol/' | relative_url }}">Alpha-Tocopherol</a></li>
 <li><a href="{{ '/drugs/denosumab/' | relative_url }}">Denosumab</a></li>
 <li><a href="{{ '/drugs/felypressin/' | relative_url }}">Felypressin</a></li>
 <li><a href="{{ '/drugs/guselkumab/' | relative_url }}">Guselkumab</a></li>

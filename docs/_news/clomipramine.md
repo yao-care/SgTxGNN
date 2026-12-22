@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Clomipramine?">
-<strong>Clomipramine</strong> currently has <strong>29 news articles</strong>, with 8 predicted indications.
+<strong>Clomipramine</strong> currently has <strong>31 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (31)
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
@@ -49,6 +49,26 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
+
+---
+
+### [Acute Social Anxiety Disorder Market Set for Steady Growth Through 2036 as Awareness Rises - DelveInsight](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkFYUUo2XzZKVTlQcGxHN2JSN005Wng1SFFRb1ZuTlItejNEVVUxSVhtRnlkcXV3RTVwdS1nM2RraUhfd1ZiMC05ak5JaDdtWHcwUFdWalBObGJWNHZLYS0xUTF0Vk9JOExSZTREVDFrYWNqcXFrTFlDWlh0eWlXUDUyd2lZVnBnclM1YmJLZ2FVUnFiV3FWNnBR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">anxiety disorder</span>
+
+<span class="news-basis">Link: “anxiety disorder” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkFYUUo2XzZKVTlQcGxHN2JSN005Wng1SFFRb1ZuTlItejNEVVUxSVhtRnlkcXV3RTVwdS1nM2RraUhfd1ZiMC05ak5JaDdtWHcwUFdWalBObGJWNHZLYS0xUTF0Vk9JOExSZTREVDFrYWNqcXFrTFlDWlh0eWlXUDUyd2lZVnBnclM1YmJLZ2FVUnFiV3FWNnBR?oc=5)
+
+---
+
+### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">anxiety disorders</span>
+
+<span class="news-basis">Link: “anxiety disorders” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "skin tags (fibroepithelial polyp) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin tags (fibroepithelial polyp). 1 articles, 2 related drugs."
+description: "Health news about skin tags (fibroepithelial polyp). 1 articles, 3 related drugs."
 permalink: /news/fibroepithelial-polyp/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 ---
 
 # skin tags (fibroepithelial polyp) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about skin tags (fibroepithelial polyp)?">
-<strong>skin tags (fibroepithelial polyp)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>skin tags (fibroepithelial polyp)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
