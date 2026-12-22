@@ -9,6 +9,7 @@ drugbank_id: DB14487
 monitor_inn: "Zinc acetate"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "bronchitis", "diabetic retinopathy", "acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "acne keloid", "hydroa vacciniforme, familial", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "amyopathic dermatomyositis", "urinary tract infection (disease)"]
 last_modified_at: 2026-12-23
+description: "Zinc Acetate Dihydrate: predicted new indication Severe nonproliferative diabetic retinopathy (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
 ---
 
 # Zinc Acetate Dihydrate
@@ -33,11 +34,38 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-這份報告我沒有產出完成。前一次回覆被安全分類器中途攔下（不是工具或 API 故障），被攔下的內容我不會重新產生，換個寫法也一樣，所以目前沒有可用的報告，請不要把任何部分當作完成稿發布。
-
-如果您認為這是誤判，建議保留這次的輸入資料與請求紀錄，交給管理此流程的人員複核。在那之前，我可以協助與這份報告內容無關的工作，例如檢查產生報告的程式流程，或規劃被攔截項目的標記與人工審查機制。
 ## Zinc Acetate Dihydrate: Severe nonproliferative diabetic retinopathy
 {: .text-alpha }
+
+## One-Sentence Summary
+
+Zinc acetate dihydrate is a zinc salt. The TxGNN model predicts it may be relevant to **severe nonproliferative diabetic retinopathy**, but the data compiled for this report contain **0 clinical trials** and **0 publications** that directly study this use. The prediction is therefore supported by the model alone.
+
+## Quick Overview
+
+| Item | Content |
+|------|------|
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Severe nonproliferative diabetic retinopathy |
+| TxGNN Prediction Score | 0.9997 |
+| Evidence Level | L5 |
+| Singapore Market Status | Marketed (valid licences: 1 of 1) |
+| Number of Registrations | 1 (valid: 1) |
+| Recommended Decision | Hold |
+
+## Why is This Prediction Reasonable?
+
+Detailed mechanism of action data are not available for this drug. Zinc is a known cofactor for antioxidant enzymes such as copper/zinc superoxide dismutase. It could therefore plausibly influence oxidative stress and inflammation in the retina, which are processes linked to diabetic retinal damage.
+
+This reasoning is speculative. No data compiled for this report show that zinc acetate affects the course of diabetic retinopathy. The high TxGNN score (0.9997) is a computational output only. It does not replace clinical or laboratory evidence. The route of administration and dose that would be relevant to retinal disease have also not been assessed.
+
+## Clinical Trial Evidence
+
+Currently no related clinical trials registered.
+
+## Literature Evidence
+
+Currently no related literature available.
 
 ## Singapore Market Information
 
@@ -49,6 +77,24 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 <!-- licenses:end -->
 
+The only valid Singapore licence recorded for this drug belongs to a multi-component product, a parenteral nutrition emulsion for infusion (B. Braun Singapore). No licence for a single-ingredient zinc acetate product is recorded. This combination licence says nothing about how zinc acetate alone could be approved or used, and it carries no recorded indication text relevant to the predicted disease.
+
+## Safety Considerations
+
+Please refer to the package insert for safety information.
+
+## Conclusion and Next Steps
+
+**Decision: Hold**
+
+**Rationale:**
+The prediction rests only on a model score. No clinical trial or publication directly studies zinc acetate in severe nonproliferative diabetic retinopathy, which places it at evidence level L5. Safety and mechanism data are also missing.
+
+**To proceed, the following is needed:**
+- Mechanism of action data for zinc acetate, and a mechanistic case for retinal disease specifically
+- A literature and trial search targeted at zinc and diabetic retinopathy, including preclinical studies
+- Package insert warnings and contraindications from the HSA, so a safety screen can be done
+- An assessment of which route and dose would be needed for this indication, and whether a suitable product is available in Singapore
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -33,12 +33,17 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-上一則回覆被安全分類器中止，因此這份報告沒有完成。我不會重新產生或改寫那段內容，請不要把先前輸出的部分當成完整報告使用。這不是工具或 API 錯誤。
+上一則回覆被安全分類器中止，其餘內容沒有送出。這不是工具或 API 錯誤。我不會重新產生或改寫那份內容，所以這次沒有附上報告。
 
-您可以：
-- 在批次流程中將這個候選項目（DB00736）標記為「未產生」，交由人員處理。
-- 如果您認為這是誤判，向 Anthropic 回報。
-- 把其他候選藥物的資料交給我處理。
+我可以改為協助檢查輸入資料。以下幾點建議在資料管線中修正：
+
+1. **藥名欄位**：`drug.inn` 混入了鹽類與含量（`ESOMEPRAZOLE SODIUM 42.6 MG EQ. TO ESOMEPRAZOLE`），應正規化為 `ESOMEPRAZOLE`，鹽類與含量另存欄位。
+2. **核准適應症**：18 張許可證的 `approved_indication_text` 全部空白，建議確認是來源本身沒有這項資料，還是擷取時漏掉了。
+3. **給藥途徑分類**：`POWDER, FOR SOLUTION` 被歸為 `Other`，但對應的 SIN15500P 品名明示為注射或輸注用，應歸為注射劑。
+4. **途徑清單重複**：`dosage_forms_by_route` 中 `Oral` 和 `Injectable` 重複出現，建議依途徑合併。
+5. **安全性資料**：仿單警語、禁忌症與作用機轉仍缺，需從仿單及 DrugBank 補齊。
+
+如果需要，我可以說明這些欄位的清理規則，或草擬對應的資料處理程式碼。
 ## Esomeprazole Sodium 42 6 Mg Eq To Esomeprazole: Duodenal obstruction
 {: .text-alpha }
 
