@@ -2,10 +2,9 @@
 layout: default
 title: Tazobactam Sodium 0 537G Eqv Tazobactam
 parent: Known Uses Only (No New Predictions)
-nav_order: 1066
+nav_order: 1086
 drugbank_id: DB01606
-last_modified_at: 2026-12-22
-description: "Tazobactam Sodium 0 537G Eqv Tazobactam: known uses and market status in Singapore; currently no new candidate indication"
+last_modified_at: 2026-12-23
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A

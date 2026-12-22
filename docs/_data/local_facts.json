@@ -1,37 +1,37 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 1091,
+ "drugs_total": 1119,
  "level_counts": {
   "L1": 12,
-  "L2": 36,
-  "L3": 26,
-  "L4": 61,
-  "L5": 711
+  "L2": 39,
+  "L3": 27,
+  "L4": 63,
+  "L5": 733
  },
  "level_na": 245,
- "public_pages": 1093,
+ "public_pages": 1119,
  "licence_snapshot": "sg_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 1073,
-  "drugs_with_current": 1073,
+  "drugs_with_data": 1099,
+  "drugs_with_current": 1099,
   "drugs_none_current": 0,
   "drugs_without_data": 20,
   "drugs_partial": 0,
-  "items_total": 7221,
-  "items_current": 7221
+  "items_total": 7453,
+  "items_current": 7453
  },
  "reviews": {
-  "records": 1420,
-  "pages": 858,
-  "public_pages_with_records": 802,
+  "records": 1481,
+  "pages": 907,
+  "public_pages_with_records": 840,
   "by_action": {
-   "correct": 678,
-   "mechanism": 742
+   "correct": 683,
+   "mechanism": 798
   }
  },
  "fhir": {
-  "medication_knowledge": 1091,
-  "clinical_use_definition": 4189
+  "medication_knowledge": 1100,
+  "clinical_use_definition": 4931
  },
  "top_licensed": [
   {
@@ -85,7 +85,7 @@
    "l": "L5",
    "lt": 65,
    "lv": 65,
-   "r": 1,
+   "r": 2,
    "i": "focal stiff limb syndrome"
   },
   {
@@ -126,7 +126,7 @@
    "lt": 1,
    "lv": 1,
    "r": 4,
-   "i": ""
+   "i": "drug-induced osteoporosis"
   },
   {
    "t": "Cabergoline",
@@ -175,6 +175,30 @@
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
+  {
+   "t": "Pemetrexed Disodium",
+   "u": "/drugs/pemetrexed-disodium/",
+   "s": "標題改成主預測",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Metformin Hcl",
+   "u": "/drugs/metformin-hcl/",
+   "s": "刪除重複的報告標題",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "L-Methionine",
+   "u": "/drugs/l-methionine/",
+   "s": "預測名稱照證據包原文",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Cinchocaine Hydrochloride",
+   "u": "/drugs/cinchocaine-hydrochloride/",
+   "s": "刪除重複的報告標題",
+   "d": "2026-12-22"
+  },
   {
    "t": "Zinc Gluconate",
    "u": "/drugs/zinc-gluconate/",
@@ -294,30 +318,6 @@
    "u": "/drugs/tipiracil/",
    "s": "\"Both authorizations are currently valid, are held by Taiho Pharmaceutical Co., Ltd.\" → The products in the…",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Tiotropium",
-   "u": "/drugs/tiotropium/",
-   "s": "\"Both licences are currently valid.\" → The Quick Overview and the table above show the current number and…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tildrakizumab",
-   "u": "/drugs/tildrakizumab/",
-   "s": "\"The product is an injectable only, and the licence is valid.\" → The product is an injectable. The Quick…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Thyrotropin Alfa",
-   "u": "/drugs/thyrotropin-alfa/",
-   "s": "\"Thyrotropin alfa is a recombinant human thyroid-stimulating hormone (TSH), marketed in …\" → Thyrotropin alfa…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Thiamine",
-   "u": "/drugs/thiamine/",
-   "s": "\"Five of the ten valid licences are shown.\" → The Quick Overview and the table above show the current number…",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
@@ -371,8 +371,8 @@
   }
  ],
  "files": {
-  "search_index": 1091,
-  "drugs_json": 1091
+  "search_index": 1119,
+  "drugs_json": 1119
  },
  "by_level": {
   "L1": {
@@ -380,20 +380,20 @@
    "current": 12
   },
   "L2": {
-   "n": 36,
-   "current": 35
+   "n": 39,
+   "current": 38
   },
   "L3": {
-   "n": 26,
-   "current": 26
+   "n": 27,
+   "current": 27
   },
   "L4": {
-   "n": 61,
-   "current": 60
+   "n": 63,
+   "current": 62
   },
   "L5": {
-   "n": 713,
-   "current": 700
+   "n": 733,
+   "current": 720
   }
  },
  "cross": {

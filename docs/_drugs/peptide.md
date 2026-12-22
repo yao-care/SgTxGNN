@@ -2,17 +2,20 @@
 layout: default
 title: Peptide
 parent: Low Evidence (L5)
-nav_order: 864
+nav_order: 880
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Peptide: predicted new indication amenorrhea (disease) (evidence level L5). Approved use: Not recorded"
+indication_count: 3
+drugbank_id: DB00014
+monitor_inn: "Goserelin"
+predicted_indications: ["amenorrhea (disease)", "renal hypoplasia (disease)", "renal hypoplasia, bilateral"]
+last_modified_at: 2026-12-23
+description: "Peptide: predicted new indication Amenorrhea (disease) (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
 ---
 
 # Peptide
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **3** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## PEPTIDE: GnRH agonist (goserelin-type) → amenorrhea (disease)
+## Peptide: Amenorrhea (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -43,8 +46,8 @@ The TxGNN model predicts it may be associated with **amenorrhea (disease)**, wit
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
-| Predicted New Indication | amenorrhea (disease) |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Amenorrhea (disease) |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Singapore Market Status | Marketed (valid licences: 1 of 1) |
@@ -53,7 +56,7 @@ The TxGNN model predicts it may be associated with **amenorrhea (disease)**, wit
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available for this drug record, and the drug identity in the input is ambiguous. The trial and literature content points to goserelin, a GnRH agonist. Continuous GnRH agonist exposure desensitises pituitary GnRH receptors, lowers LH and FSH, and reduces ovarian estradiol production. The result is reversible ovarian suppression and amenorrhea.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for peptide: "ZOLADEX is a synthetic decapeptide analogue of GnRH. ZOLADEX acts as an inhibitor of pituitary gonadotropin secretion when administered in the biodegradable formulation. In animal and in vitro studies, administration of goserelin resulted in the regression or inhibition of growth of the hormonally sensitive dimethylbenzanthracene (DMBA)-induced rat mammary tumor and Dunning R3327 prostate tumor." ([DailyMed: Zoladex (goserelin) prescribing information, TerSera Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=294b168b-6e5f-4db9-bf70-d599271458b3), label version 2026-03-24; accessed 2026-12-22.) The drug identity in the input is ambiguous. The trial and literature content points to goserelin, a GnRH agonist. Continuous GnRH agonist exposure desensitises pituitary GnRH receptors, lowers LH and FSH, and reduces ovarian estradiol production. The result is reversible ovarian suppression and amenorrhea.
 
 This mechanism is biologically coherent with the prediction, but in a specific sense: amenorrhea is an induced, intended effect in settings such as premenopausal breast cancer, endometriosis and fertility preservation. It is not a treatment for pathological amenorrhea, so the prediction may reflect a pharmacodynamic effect rather than a true therapeutic indication.
 
@@ -106,6 +109,19 @@ The high TxGNN score is not backed by any study that directly examines amenorrhe
 - Mechanism of action data from a drug database
 - Package insert warnings and contraindications from the HSA
 - A clear clinical question: whether the aim is therapeutic amenorrhea (e.g. menstrual suppression) or treatment of pathological amenorrhea, and studies directly addressing that question
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data is not available for this drug record, and t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zoladex (goserelin) prescribing information, TerSera Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=294b168b-6e5f-4db9-bf70-d599271458b3) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

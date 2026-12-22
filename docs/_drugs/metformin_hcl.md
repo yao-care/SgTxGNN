@@ -34,15 +34,14 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 </div>
 
-## Metformin Hcl: Focal stiff limb syndrome
-{: .text-alpha }
-
-Note: the page language is English, so the main prediction name should be written once without parentheses.
-
-Correction applied below: the title uses the name once.
-
 ## Metformin HCl: Biguanide antidiabetic → focal stiff limb syndrome
 {: .text-alpha }
+
+<!-- review:begin sg-fix-20261222-metformin_hcl-1 -->
+
+> **Review correction (2026-12-22)**: Originally stated: "## Metformin Hcl: Focal stiff limb syndrome {: .text-alpha } Note: the page language is English, so the main prediction name should be written once without parentheses. Correction applied below: the title uses the name once." 刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。. Source: [TxGNN 藥師報告產線（本站頁面）](https://sgtxgnn.yao.care/drugs/metformin-hcl/).
+
+<!-- review:end sg-fix-20261222-metformin_hcl-1 -->
 
 ## One-Sentence Summary
 
@@ -115,11 +114,12 @@ The prediction rests on a model score alone. No trials or publications study foc
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-22 | "Detailed mechanism of action data for metformin is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metformin Hydrochloride Extended Release (metformin hydrochloride) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14f3091c-f243-4364-b433-727c7d4ef8d5) |
+| 2026-12-22 | 刪除重複的報告標題 | Corrected | [TxGNN 藥師報告產線（本站頁面）](https://sgtxgnn.yao.care/drugs/metformin-hcl/) |
 
 <!-- review:end log -->
 

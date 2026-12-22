@@ -34,13 +34,14 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Cinchocaine Hydrochloride: Bronchitis
-{: .text-alpha }
-
-Note: the page language is English, so the main prediction name should be written once without parentheses. The title is therefore:
-
 ## Cinchocaine Hydrochloride: Sodium-channel-blocking local anesthetic → bronchitis
 {: .text-alpha }
+
+<!-- review:begin sg-fix-20261222-cinchocaine_hydrochloride-1 -->
+
+> **Review correction (2026-12-22)**: Originally stated: "## Cinchocaine Hydrochloride: Bronchitis {: .text-alpha } Note: the page language is English, so the main prediction name should be written once without parentheses. The title is therefore:" 刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。. Source: [TxGNN 藥師報告產線（本站頁面）](https://sgtxgnn.yao.care/drugs/cinchocaine-hydrochloride/).
+
+<!-- review:end sg-fix-20261222-cinchocaine_hydrochloride-1 -->
 
 ## One-Sentence Summary
 
@@ -105,6 +106,19 @@ The prediction has no supporting clinical trials or literature (evidence level L
 - Package insert warnings and contraindications from HSA
 - Preclinical or clinical studies that directly examine cinchocaine in bronchitis
 - An assessment of route compatibility and airway safety (cardiotoxicity, neurotoxicity)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | 刪除重複的報告標題 | Corrected | [TxGNN 藥師報告產線（本站頁面）](https://sgtxgnn.yao.care/drugs/cinchocaine-hydrochloride/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -2,9 +2,9 @@
 layout: default
 title: Sumatriptan Succinate 70Mg Eqv Sumatriptan
 parent: Known Uses Only (No New Predictions)
-nav_order: 1053
+nav_order: 1073
 drugbank_id: DB00669
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Sumatriptan Succinate 70Mg Eqv Sumatriptan: known uses and market status in Singapore; currently no new candidate indication"
 predicted_indications: []
 indication_count: 0

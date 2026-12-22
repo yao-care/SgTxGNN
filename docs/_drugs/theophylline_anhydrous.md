@@ -8,7 +8,7 @@ indication_count: 6
 drugbank_id: DB00277
 monitor_inn: "Theophylline"
 predicted_indications: ["thrombotic disease", "nasal cavity disease", "laryngotracheitis", "tracheal disease", "pharyngitis", "acute laryngopharyngitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Theophylline Anhydrous: predicted new indication Thrombotic disease (evidence level L5). In Singapore: 9 HSA registrations (9 valid)"
 ---
 

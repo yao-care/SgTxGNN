@@ -2,8 +2,8 @@
   "resourceType": "Bundle",
   "id": "all-predictions",
   "type": "collection",
-  "timestamp": "2026-12-22T16:55:19.488837",
-  "total": 1091,
+  "timestamp": "2026-12-22T18:49:05.583119",
+  "total": 1100,
   "link": [
     {
       "relation": "self",
@@ -43647,6 +43647,366 @@
           {
             "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
             "valueCode": "L5"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/alpha-tocopherol",
+      "resource": {
+        "resourceType": "MedicationKnowledge",
+        "id": "alpha-tocopherol",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
+          ]
+        },
+        "status": "active",
+        "code": {
+          "coding": [
+            {
+              "system": "https://sgtxgnn.yao.care/drugs",
+              "code": "alpha-tocopherol",
+              "display": "ALPHA-TOCOPHEROL"
+            }
+          ],
+          "text": "ALPHA-TOCOPHEROL"
+        },
+        "intendedJurisdiction": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "SG",
+                "display": "Singapore"
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+            "valueCode": "L5"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/galantamine-base",
+      "resource": {
+        "resourceType": "MedicationKnowledge",
+        "id": "galantamine-base",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
+          ]
+        },
+        "status": "active",
+        "code": {
+          "coding": [
+            {
+              "system": "https://sgtxgnn.yao.care/drugs",
+              "code": "galantamine-base",
+              "display": "GALANTAMINE BASE"
+            }
+          ],
+          "text": "GALANTAMINE BASE"
+        },
+        "intendedJurisdiction": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "SG",
+                "display": "Singapore"
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+            "valueCode": "L5"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/indacaterol-micronized",
+      "resource": {
+        "resourceType": "MedicationKnowledge",
+        "id": "indacaterol-micronized",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
+          ]
+        },
+        "status": "active",
+        "code": {
+          "coding": [
+            {
+              "system": "https://sgtxgnn.yao.care/drugs",
+              "code": "indacaterol-micronized",
+              "display": "INDACATEROL MICRONIZED"
+            }
+          ],
+          "text": "INDACATEROL MICRONIZED"
+        },
+        "intendedJurisdiction": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "SG",
+                "display": "Singapore"
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+            "valueCode": "L5"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/leuprorelin-acetate",
+      "resource": {
+        "resourceType": "MedicationKnowledge",
+        "id": "leuprorelin-acetate",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
+          ]
+        },
+        "status": "active",
+        "code": {
+          "coding": [
+            {
+              "system": "https://sgtxgnn.yao.care/drugs",
+              "code": "leuprorelin-acetate",
+              "display": "LEUPRORELIN ACETATE"
+            }
+          ],
+          "text": "LEUPRORELIN ACETATE"
+        },
+        "intendedJurisdiction": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "SG",
+                "display": "Singapore"
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+            "valueCode": "L5"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/lisdexamfetamine-dimesylate",
+      "resource": {
+        "resourceType": "MedicationKnowledge",
+        "id": "lisdexamfetamine-dimesylate",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
+          ]
+        },
+        "status": "active",
+        "code": {
+          "coding": [
+            {
+              "system": "https://sgtxgnn.yao.care/drugs",
+              "code": "lisdexamfetamine-dimesylate",
+              "display": "LISDEXAMFETAMINE DIMESYLATE"
+            }
+          ],
+          "text": "LISDEXAMFETAMINE DIMESYLATE"
+        },
+        "intendedJurisdiction": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "SG",
+                "display": "Singapore"
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+            "valueCode": "L5"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/olmesartan-medoxomil",
+      "resource": {
+        "resourceType": "MedicationKnowledge",
+        "id": "olmesartan-medoxomil",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
+          ]
+        },
+        "status": "active",
+        "code": {
+          "coding": [
+            {
+              "system": "https://sgtxgnn.yao.care/drugs",
+              "code": "olmesartan-medoxomil",
+              "display": "OLMESARTAN MEDOXOMIL"
+            }
+          ],
+          "text": "OLMESARTAN MEDOXOMIL"
+        },
+        "intendedJurisdiction": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "SG",
+                "display": "Singapore"
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+            "valueCode": "L5"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/scopolamine-butylbromide",
+      "resource": {
+        "resourceType": "MedicationKnowledge",
+        "id": "scopolamine-butylbromide",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
+          ]
+        },
+        "status": "active",
+        "code": {
+          "coding": [
+            {
+              "system": "https://sgtxgnn.yao.care/drugs",
+              "code": "scopolamine-butylbromide",
+              "display": "SCOPOLAMINE BUTYLBROMIDE"
+            }
+          ],
+          "text": "SCOPOLAMINE BUTYLBROMIDE"
+        },
+        "intendedJurisdiction": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "SG",
+                "display": "Singapore"
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+            "valueCode": "L4"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/sodium-valproate",
+      "resource": {
+        "resourceType": "MedicationKnowledge",
+        "id": "sodium-valproate",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
+          ]
+        },
+        "status": "active",
+        "code": {
+          "coding": [
+            {
+              "system": "https://sgtxgnn.yao.care/drugs",
+              "code": "sodium-valproate",
+              "display": "SODIUM VALPROATE"
+            }
+          ],
+          "text": "SODIUM VALPROATE"
+        },
+        "intendedJurisdiction": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "SG",
+                "display": "Singapore"
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+            "valueCode": "L5"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://sgtxgnn.yao.care/fhir/MedicationKnowledge/to-ketamine",
+      "resource": {
+        "resourceType": "MedicationKnowledge",
+        "id": "to-ketamine",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
+          ]
+        },
+        "status": "active",
+        "code": {
+          "coding": [
+            {
+              "system": "https://sgtxgnn.yao.care/drugs",
+              "code": "to-ketamine",
+              "display": "TO KETAMINE"
+            }
+          ],
+          "text": "TO KETAMINE"
+        },
+        "intendedJurisdiction": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "SG",
+                "display": "Singapore"
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+            "valueCode": "L2"
           }
         ]
       }

@@ -4,15 +4,18 @@ title: Alpha-Tocopherol
 parent: Low Evidence (L5)
 nav_order: 67
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Alpha-Tocopherol: predicted new indication Drug-induced osteoporosis (evidence level L5). Approved use: (filled by the program)"
+indication_count: 10
+drugbank_id: DB14003
+monitor_inn: "alpha-Tocopherol acetate"
+predicted_indications: ["drug-induced osteoporosis", "diabetic cataract", "diabetes mellitus type 2 associated cataract", "immature cataract", "craniostenosis cataract", "tetanic cataract", "mature cataract", "nuclear senile cataract", "cortical cataract", "diabetic retinopathy"]
+last_modified_at: 2026-12-23
+description: "Alpha-Tocopherol: predicted new indication Drug-induced osteoporosis (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
 ---
 
 # Alpha-Tocopherol
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **10** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,13 +34,12 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Alpha-tocopherol: Vitamin E (lipid-soluble antioxidant) → Drug-induced osteoporosis
+## Alpha-Tocopherol: Drug-induced osteoporosis
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Alpha-tocopherol is the most common form of vitamin E, a lipid-soluble antioxidant.
-The TxGNN model predicts it may be relevant to **drug-induced osteoporosis**, but the data compiled for this report contain **0 clinical trials** and **0 publications** that study this disease directly. The prediction is therefore a computational hypothesis only.
+Alpha-tocopherol is the main biologically active form of vitamin E, a fat-soluble antioxidant. The TxGNN model predicts it may be relevant for **drug-induced osteoporosis**, with a prediction score of 0.9999. However, **no clinical trials and no publications** directly studying this disease were found in the data compiled for this report, so the prediction rests on the model alone.
 
 ---
 
@@ -45,10 +47,10 @@ The TxGNN model predicts it may be relevant to **drug-induced osteoporosis**, bu
 
 | Item | Content |
 |------|------|
-| Original Indication | (filled by the program) |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | Drug-induced osteoporosis |
 | TxGNN Prediction Score | 0.9999 |
-| Evidence Level | L5 |
+| Evidence Level | L5 (model prediction only) |
 | Singapore Market Status | Marketed (valid licences: 1 of 1) |
 | Number of Registrations | 1 (valid: 1) |
 | Recommended Decision | Hold |
@@ -57,9 +59,11 @@ The TxGNN model predicts it may be relevant to **drug-induced osteoporosis**, bu
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data for alpha-tocopherol are not available in the data compiled for this report. Alpha-tocopherol is a fat-soluble antioxidant that protects cell membranes from lipid peroxidation.
+Detailed mechanism-of-action data for alpha-tocopherol is not available in the data compiled for this report, so the mechanistic link cannot be assessed from the evidence provided.
 
-The mechanistic link to drug-induced osteoporosis is **speculative**. Oxidative stress is thought to contribute to some forms of bone loss, including glucocorticoid-induced bone loss, so an antioxidant effect on bone is conceivable. However, nothing in the compiled data shows that alpha-tocopherol protects bone in this setting. The high model score reflects a statistical pattern, not demonstrated efficacy.
+In general terms, alpha-tocopherol is a lipid-soluble antioxidant that protects cell membranes from oxidative damage. Oxidative stress has been proposed as one contributor to bone loss. This is a general hypothesis, not a finding from this dataset. The TxGNN score reflects a pattern-based computational prediction. It does not show that the drug protects bone in people receiving osteoporosis-inducing medicines.
+
+No study in the compiled data examines alpha-tocopherol in drug-induced osteoporosis. The mechanistic rationale therefore remains unverified.
 
 ---
 
@@ -85,13 +89,13 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-This is the only licence found, and it covers a combination product. It says nothing about how alpha-tocopherol alone is approved or marketed. No indication text is recorded for it in the local data.
+The only local registration on record is a multivitamin combination product for injection (powder for solution). It is currently valid. No single-ingredient alpha-tocopherol registration is recorded, and the combination licence does not establish how alpha-tocopherol alone would be approved or marketed. No approved indication text is recorded for this registration.
 
 ---
 
 ## Safety Considerations
 
-Please refer to the package insert for safety information. No drug-interaction records were found in the data compiled for this report.
+Please refer to the package insert for safety information.
 
 ---
 
@@ -100,13 +104,13 @@ Please refer to the package insert for safety information. No drug-interaction r
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests on model output alone. No trial or publication studies alpha-tocopherol in drug-induced osteoporosis, and the proposed mechanism is speculative. Safety data are also incomplete, which blocks progression to safety screening.
+The prediction is supported only by the TxGNN model. No trial or publication in the compiled data directly studies alpha-tocopherol in drug-induced osteoporosis, and mechanism and safety data are missing. The evidence level is therefore L5.
 
 **To proceed, the following is needed:**
-- Package insert warnings and contraindications from the HSA, which is a blocking gap for safety screening
-- Mechanism-of-action data (for example from DrugBank) to allow a proper mechanistic-link analysis
-- Direct evidence in drug-induced osteoporosis, such as preclinical bone studies or clinical studies of vitamin E in glucocorticoid-treated or other drug-exposed patients
-- A review of whether any single-ingredient product with a suitable dosage form and route exists in Singapore, since the only valid licence is a combination injectable
+- A literature and trial search specifically on alpha-tocopherol/vitamin E and drug-induced (e.g., glucocorticoid-related) bone loss
+- Mechanism-of-action data (e.g., from DrugBank) to assess the biological link to bone metabolism
+- Package insert warnings and contraindications from the HSA website, so that safety screening can begin
+- Clarification of whether a single-ingredient product with a suitable route and dose would be available locally
 
 <!-- review:begin log -->
 
@@ -116,10 +120,10 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "and there are no registration data in the Singapore market or safety data" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
-| 2026-11-24 | Removed: "three" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
-| 2026-11-24 | Removed: "2. **No Singapore market registration**: `total_licenses = 0`, unable to confirm approved indications or current therapeutic positioning, Qu" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
-| 2026-11-24 | Removed: "**Obtain Singapore HSA registration data**: Query the HSA drug database ([https://eservice.hsa.gov.sg/](https://eservice.hsa.gov.sg/)) to co" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-11-24 | Removed: "and there are no registration data in the Singapore market or safety data" | No longer present after the report was regenerated (2026-12-22: 頁面 2026-12-22 重產，原句已不在頁面; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-11-24 | Removed: "three" | No longer present after the report was regenerated (2026-12-22: 頁面 2026-12-22 重產，原句已不在頁面; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-11-24 | Removed: "2. **No Singapore market registration**: `total_licenses = 0`, unable to confirm approved indications or current therapeutic positioning, Qu" | No longer present after the report was regenerated (2026-12-22: 頁面 2026-12-22 重產，原句已不在頁面; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
+| 2026-11-24 | Removed: "**Obtain Singapore HSA registration data**: Query the HSA drug database ([https://eservice.hsa.gov.sg/](https://eservice.hsa.gov.sg/)) to co" | No longer present after the report was regenerated (2026-12-22: 頁面 2026-12-22 重產，原句已不在頁面; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 
 <!-- review:end log -->
 

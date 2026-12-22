@@ -46,12 +46,18 @@ L-Methionine is an essential amino acid used in parenteral nutrition products. T
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Acne (acne (disease)) |
+| Predicted New Indication | acne (disease) |
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L5 |
 | Singapore Market Status | Marketed (valid licences: 18 of 18) |
 | Number of Registrations | 18 (valid: 18) |
 | Recommended Decision | Hold |
+
+<!-- review:begin sg-fix-20261222-l_methionine-1 -->
+
+> **Review correction (2026-12-22)**: Originally stated: "Predicted New Indication / Acne (acne (disease))" 快速總覽的預測名稱照證據包原文寫（acne (disease)），不另加首字大寫的重複寫法；搜尋索引與 FHIR 讀這一列，寫法不同會對不上。預測內容、分數與等級不動。. Source: [TxGNN 證據包（本站 data/bundles/l-methionine）](https://sgtxgnn.yao.care/drugs/l-methionine/).
+
+<!-- review:end sg-fix-20261222-l_methionine-1 -->
 
 ## Why is This Prediction Reasonable?
 
@@ -104,6 +110,19 @@ The prediction rests on the TxGNN score alone. No trial studies methionine in ac
 - Package insert warnings and contraindications
 - Preclinical or observational evidence directly testing methionine in acne
 - Assessment of homocysteine-related safety if any use beyond nutrition support is considered
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | 預測名稱照證據包原文 | Corrected | [TxGNN 證據包（本站 data/bundles/l-methionine）](https://sgtxgnn.yao.care/drugs/l-methionine/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

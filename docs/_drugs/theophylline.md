@@ -2,13 +2,14 @@
 layout: default
 title: Theophylline
 parent: Low Evidence (L5)
-nav_order: 979
+nav_order: 1114
 evidence_level: L5
 indication_count: 6
+drugbank_id: DB00277
 monitor_inn: "Theophylline"
 predicted_indications: ["thrombotic disease", "nasal cavity disease", "laryngotracheitis", "tracheal disease", "pharyngitis", "acute laryngopharyngitis"]
-last_modified_at: 2026-11-20
-description: "Theophylline: predicted new indication Thrombotic disease (evidence level L5). Approved use: Asthma, bronchitis, pulmonary emphysema and related airway diseases"
+last_modified_at: 2026-12-23
+description: "Theophylline: predicted new indication Thrombotic disease (evidence level L5). In Singapore: 9 HSA registrations (9 valid)"
 ---
 
 # Theophylline
@@ -33,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Theophylline: From Asthma to Thrombotic Disease
+## Theophylline: Thrombotic disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,7 +47,7 @@ The prediction is therefore supported by the model score alone.
 
 | Item | Content |
 |------|------|
-| Original Indication | Asthma, bronchitis, pulmonary emphysema and related airway diseases (relations recorded in the knowledge graph; the Singapore licence records contain no indication text) |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | Thrombotic disease |
 | TxGNN Prediction Score | 0.9962 |
 | Evidence Level | L5 |
