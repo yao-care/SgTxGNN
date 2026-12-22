@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB06742
 monitor_inn: "Ambroxol"
 predicted_indications: ["nasal cavity disease", "vulvovaginal candidiasis", "faucial diphtheria", "cervical disc degenerative disorder"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Ambroxol Hcl: predicted new indication Nasal cavity disease (evidence level L5). In Singapore: 8 HSA registrations (8 valid)"
 ---
 
@@ -39,37 +39,45 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Ambroxol HCL is a widely used mucolytic agent for respiratory tract disorders, with established safety in clinical practice.
-A full repurposing evaluation cannot be completed until critical data gaps are resolved.
+Ambroxol HCL is a mucolytic and secretolytic agent that helps loosen and clear airway mucus. The TxGNN model predicts it may be useful for **nasal cavity disease**. Evidence is thin: **no clinical trials** and **1 publication** (a narrative review on acute cough) were found, and that publication does not directly study this disease.
 
 ---
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
+|------|------|
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | Nasal cavity disease |
 | TxGNN Prediction Score | 0.9991 |
-| Evidence Level | L5 — Prediction pipeline returned no results |
+| Evidence Level | L5 |
 | Singapore Market Status | Marketed (valid licences: 8 of 8) |
 | Number of Registrations | 8 (valid: 8) |
-| Recommended Decision | **Hold** |
+| Recommended Decision | Hold |
 
 ---
 
-## Why No Prediction Was Generated
+## Why is This Prediction Reasonable?
 
-The TxGNN pipeline requires a valid **DrugBank ID** to anchor the drug node within the knowledge graph. For this run, the DrugBank ID for Ambroxol HCL was not successfully mapped (returned `null`), even though the DrugBank query reported a successful response.
+Detailed mechanism-of-action data is not available in the data compiled for this report. Ambroxol is generally described as a mucolytic and secretolytic agent. It increases mucus clearance, stimulates surfactant production, and has mild local anaesthetic and anti-inflammatory properties.
 
-Additionally, the two blocking data gaps below compound the problem:
+These actions could plausibly relate to diseases of the upper airway mucosa, including the nasal cavity. The only linked publication concerns acute cough, which is a general or lower airway symptom, so the connection to nasal cavity disease is indirect.
 
-| Data Gap | Severity | Impact |
-|----------|----------|--------|
-| TFDA/HSA package insert warnings & contraindications | Blocking | Cannot complete S1 safety screen |
-| Mechanism of action (MOA) | High | Cannot perform mechanistic plausibility analysis |
+The TxGNN score of 0.9991 is a model output, not clinical evidence. It should be read as a hypothesis worth investigating, not as proof of benefit.
 
-Without resolved data, any indication scores or evidence tables produced would be unreliable and should not be acted upon.
+---
+
+## Clinical Trial Evidence
+
+Currently no related clinical trials registered.
+
+---
+
+## Literature Evidence
+
+| PMID | Year | Type | Journal | Key Findings |
+|------|-----|------|------|---------|
+| [26525480](https://pubmed.ncbi.nlm.nih.gov/26525480/) | 2015 | Review (narrative, inferred from title) | Vestnik otorinolaringologii | Discusses acute cough in influenza and acute respiratory viral infection. It is usually dry and resolves within 2–3 weeks, but can become productive with abnormal sputum. The available abstract is truncated, and the paper does not directly study nasal cavity disease. |
 
 ---
 
@@ -89,17 +97,13 @@ Showing 5 of 8 HSA registrations.
 
 <!-- licenses:end -->
 
-Ambroxol HCL is **not registered** under HSA in Singapore based on current data (0 licences found). No product table can be generated.
-
-> Note: Ambroxol is registered and widely marketed in many Asia-Pacific markets (Taiwan, Japan, Thailand, EU) under brand names such as Mucosolvan, Ambrox, and Lysopain. The absence of an HSA record should be verified against the HSA PRISM database directly before concluding market absence.
+Ambroxol HCL is currently marketed in Singapore as a single-ingredient product, with all registered licences valid. The registered forms include tablets, oral liquids (elixir and solution), a lozenge, and a delayed-release capsule. The local licence records do not carry indication text.
 
 ---
 
 ## Safety Considerations
 
-All safety fields in this Evidence Pack are marked as data gaps. No drug-drug interaction records were found.
-
-> Please refer to the package insert and HSA/DrugBank records directly for safety information before proceeding.
+Please refer to the package insert for safety information.
 
 ---
 
@@ -108,15 +112,13 @@ All safety fields in this Evidence Pack are marked as data gaps. No drug-drug in
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN prediction pipeline produced no output for Ambroxol HCL due to a failed DrugBank ID mapping, and both safety and MOA data are absent. There is currently no evidence base from which to evaluate a repurposing hypothesis.
+The prediction rests on a model score alone. No clinical trial and no study directly addressing nasal cavity disease was found, so the evidence level is L5. The only linked publication is a narrative review on acute cough.
 
 **To proceed, the following is needed:**
-
-1. **Resolve DrugBank ID** — Query DrugBank by INN `ambroxol` (not salt form `ambroxol HCl`) and confirm the canonical ID (expected: DB06742). Verify the mapping normalizer handles salt-stripped names.
-2. **Obtain MOA data** — Pull pharmacology, mechanism, and target data from DrugBank API once the ID is confirmed.
-3. **Source HSA / TFDA package insert** — Download the PDF and parse warnings, contraindications, and approved indications to clear the Blocking data gap (DG001).
-4. **Re-run TxGNN prediction pipeline** — With a valid DrugBank ID and complete drug profile, re-execute `run_kg_prediction.py` and the DL model to generate ranked repurposing candidates.
-6. **Re-issue Evidence Pack** — Once the above are complete, generate a v5 Evidence Pack and produce a full evaluation report.
+- Studies or trials that directly evaluate ambroxol in nasal cavity disease
+- Detailed mechanism-of-action data to test the upper-airway rationale
+- Package insert warnings and contraindications from the Singapore regulator, for safety screening
+- Clarification of the route and formulation suited to nasal or upper airway use
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

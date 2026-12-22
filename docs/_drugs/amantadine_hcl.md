@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB00915
 monitor_inn: "Amantadine"
 predicted_indications: ["Rasmussen subacute encephalitis", "transaldolase deficiency", "myelitis", "PLA2G6-associated neurodegeneration"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Amantadine Hcl: predicted new indication Rasmussen subacute encephalitis (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
 ---
 
@@ -37,49 +37,36 @@ Evidence Level: **L5** | Predicted Indications: **4**
 ## Amantadine Hcl: Rasmussen subacute encephalitis
 {: .text-alpha }
 
----
-
 ## One-Sentence Summary
 
-Amantadine HCl is a well-known antiviral and antiparkinsonian agent used clinically for influenza A prophylaxis and Parkinson's disease management. However, this Evidence Pack contains **no predicted repurposing indications** from TxGNN, and key data items — including the mechanism of action, Singapore market registration, and safety warnings — are all unresolved gaps. **A meaningful repurposing evaluation cannot be completed until these gaps are addressed.**
-
----
+Amantadine HCl is an oral medicine marketed in Singapore as a single-ingredient capsule.
+The TxGNN model predicts it may be relevant to **Rasmussen subacute encephalitis (Rasmussen subacute encephalitis)**, but **no clinical trials and no publications** were found for this disease, so the prediction rests on the model alone.
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
+|------|------|
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | Rasmussen subacute encephalitis |
 | TxGNN Prediction Score | 0.9948 |
-| Evidence Level | L5 (model prediction unavailable; no supporting studies retrievable) |
+| Evidence Level | L5 |
 | Singapore Market Status | Marketed (valid licences: 1 of 1) |
 | Number of Registrations | 1 (valid: 1) |
-| Recommended Decision | **Hold** |
-
----
+| Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-This section cannot be completed as written because the Evidence Pack contains **no predicted indication** (`predicted_indications: []`). There is therefore no mechanistic link to evaluate between a source and target disease.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for amantadine hcl: "The mechanism by which amantadine exerts efficacy in the treatment of dyskinesia in patients with Parkinson's disease or as adjunctive treatment to levodopa/carbidopa in patients with Parkinson's disease experiencing 'off' episodes is unknown. Amantadine is a weak uncompetitive antagonist of the NMDA receptor." ([DailyMed: Gocovri (amantadine) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2bee0631-0028-1314-e063-6394a90aaaed), label version 2026-10-05; accessed 2026-12-22.) Amantadine is generally known to block NMDA-type glutamate receptors and to modulate dopaminergic signalling.
 
-From publicly available pharmacological knowledge, Amantadine HCl is understood to act as an NMDA receptor antagonist and dopamine-releasing agent. It has established use in influenza A prophylaxis and Parkinson's disease. These mechanisms have led researchers to investigate it in conditions such as fatigue syndromes, traumatic brain injury, and multiple sclerosis — but **none of these directions is reflected in this Evidence Pack**, and none can be formally evaluated here without TxGNN predictions and supporting evidence data.
-
-Until a complete Evidence Pack with `predicted_indications` is generated, mechanistic reasoning for repurposing cannot be substantiated.
-
----
+Rasmussen encephalitis is a rare, inflammatory brain disease in which immune-mediated injury to neurons, possibly involving glutamate receptors, is thought to play a role. A link through reduced glutamate-driven excitotoxicity is plausible, but it is a hypothesis only. None of the data compiled for this report tests it directly, and the high model score should not be read as clinical support.
 
 ## Clinical Trial Evidence
 
-Currently no related clinical trials are registered in this Evidence Pack.
-
----
+Currently no related clinical trials registered.
 
 ## Literature Evidence
 
-Currently no related literature is available in this Evidence Pack.
-
----
+Currently no related literature available.
 
 ## Singapore Market Information
 
@@ -91,32 +78,35 @@ Currently no related literature is available in this Evidence Pack.
 
 <!-- licenses:end -->
 
-Amantadine HCl holds **zero active product licences** in Singapore.
-
----
-
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
-
-> All safety fields in this Evidence Pack — including key warnings, contraindications, and drug–drug interactions — returned no data. The DDI query status is `not_found` with zero interactions recorded. The TFDA package insert has not been parsed (Data Gap DG001, severity: Blocking).
-
----
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-Proceeding to any repurposing evaluation stage is not possible in this state.
+The prediction has a high model score but no trials or publications for Rasmussen subacute encephalitis, so it stays at evidence level L5. The mechanistic link is speculative.
 
 **To proceed, the following is needed:**
+- Searches for, and review of, any studies directly addressing amantadine in Rasmussen encephalitis
+- Mechanism of action data to test the glutamate-related hypothesis
+- Package insert warnings and contraindications from the local regulator, needed before any safety screening
+- Assessment of whether the oral capsule form suits the clinical setting for this rare condition
 
-- **[DG001 — Blocking]** Obtain and parse the package insert (仿單) from the TFDA website to extract warnings and contraindications. Without this, the safety screening step (S1) cannot begin.
-- **[DG002 — High]** Retrieve the mechanism of action via the DrugBank API using the DrugBank ID. The ID field is currently `null` — a successful DrugBank query was logged (Query ID 2, status: success), but the result was not written back into the pack.
-- **Re-run TxGNN prediction pipeline** — the `predicted_indications` array is empty, which means either the drug was not matched to a DrugBank node or the pipeline did not execute. Confirm DrugBank ID resolution and rerun repurposing scoring.
-- **Confirm INN standardisation** — the drug is listed as `AMANTADINE HCL` (salt form). Verify that the mapping pipeline is correctly resolving this to the base INN `amantadine` before querying DrugBank and TxGNN.
-- Once predictions are available, re-generate a full Evidence Pack and re-evaluate using the standard L1–L5 evidence framework.
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data for amantadine is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gocovri (amantadine) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2bee0631-0028-1314-e063-6394a90aaaed) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.
