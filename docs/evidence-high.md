@@ -2,7 +2,7 @@
 layout: default
 title: High Evidence (L1-L2)
 nav_order: 5
-description: "45 medicines at evidence level L1–L2 on this site (Singapore), e.g. Bendamustine, Busulfan, Clofarabine, with the main predicted new indication, local HSA registrations and review-log entries for each."
+description: "48 medicines at evidence level L1–L2 on this site (Singapore), e.g. Anhydrous Tacrolimus, Bendamustine, Busulfan, with the main predicted new indication, local HSA registrations and review-log entries for each."
 permalink: /evidence-high/
 ---
 

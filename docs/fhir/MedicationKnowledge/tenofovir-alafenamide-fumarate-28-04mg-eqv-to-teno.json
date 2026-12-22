@@ -1,0 +1,37 @@
+{
+  "resourceType": "MedicationKnowledge",
+  "id": "tenofovir-alafenamide-fumarate-28-04mg-eqv-to-teno",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
+    ]
+  },
+  "status": "active",
+  "code": {
+    "coding": [
+      {
+        "system": "https://sgtxgnn.yao.care/drugs",
+        "code": "tenofovir-alafenamide-fumarate-28-04mg-eqv-to-teno",
+        "display": "TENOFOVIR ALAFENAMIDE FUMARATE 28 04MG EQV TO TENO"
+      }
+    ],
+    "text": "TENOFOVIR ALAFENAMIDE FUMARATE 28 04MG EQV TO TENO"
+  },
+  "intendedJurisdiction": [
+    {
+      "coding": [
+        {
+          "system": "urn:iso:std:iso:3166",
+          "code": "SG",
+          "display": "Singapore"
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "https://sgtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}

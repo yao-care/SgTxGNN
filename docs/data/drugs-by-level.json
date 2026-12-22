@@ -1,20 +1,29 @@
 {
-  "generated": "2026-11-06",
+  "generated": "2026-12-22",
   "note": "Built from the public drug pages of this site (noindex and redirect pages excluded). levels: drugs grouped by the evidence level shown at the top of each drug page. Pairs: the predicted new indications listed on those pages (docs/data/search-index.json), scored by the TxGNN deep learning model (source DL); known uses are excluded on the drug pages, so this file has no KG or KG+DL rows. high_score: the 100 highest-scoring pairs with score > 0.99 (total in counts.high_score). Scores are ranking values, not probabilities. Research use only; predictions require clinical validation.",
   "counts": {
-    "drugs": 966,
-    "L1": 11,
-    "L2": 34,
-    "L3": 22,
-    "L4": 54,
-    "L5": 602,
-    "N/A": 243,
-    "total": 4189,
-    "dl": 4189,
-    "high_score": 4181
+    "drugs": 1093,
+    "L1": 12,
+    "L2": 36,
+    "L3": 26,
+    "L4": 61,
+    "L5": 713,
+    "N/A": 245,
+    "total": 4880,
+    "dl": 4880,
+    "high_score": 4869
   },
   "levels": {
     "L1": [
+      {
+        "drug_name": "Anhydrous Tacrolimus",
+        "drugbank_id": "",
+        "evidence_level": "L1",
+        "indication_count": 2,
+        "top_indication": "Seborrheic dermatitis",
+        "top_score": 0.9926,
+        "url": "/drugs/anhydrous-tacrolimus/"
+      },
       {
         "drug_name": "Bendamustine",
         "drugbank_id": "",
@@ -135,6 +144,15 @@
         "url": "/drugs/atorvastatin/"
       },
       {
+        "drug_name": "Atorvastatin Calcium",
+        "drugbank_id": "",
+        "evidence_level": "L2",
+        "indication_count": 4,
+        "top_indication": "HIV infectious disease",
+        "top_score": 0.9931,
+        "url": "/drugs/atorvastatin-calcium/"
+      },
+      {
         "drug_name": "Bupropion",
         "drugbank_id": "",
         "evidence_level": "L2",
@@ -142,6 +160,15 @@
         "top_indication": "attention deficit-hyperactivity disorder",
         "top_score": 0.9999,
         "url": "/drugs/bupropion/"
+      },
+      {
+        "drug_name": "Bupropion Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L2",
+        "indication_count": 10,
+        "top_indication": "Attention deficit-hyperactivity disorder",
+        "top_score": 0.9999,
+        "url": "/drugs/bupropion-hcl/"
       },
       {
         "drug_name": "Clozapine",
@@ -506,6 +533,15 @@
         "url": "/drugs/dupilumab/"
       },
       {
+        "drug_name": "Fludarabine Phosphate",
+        "drugbank_id": "",
+        "evidence_level": "L3",
+        "indication_count": 10,
+        "top_indication": "Plasma cell myeloma",
+        "top_score": 0.9982,
+        "url": "/drugs/fludarabine-phosphate/"
+      },
+      {
         "drug_name": "Fluoxetine",
         "drugbank_id": "DB00472",
         "evidence_level": "L3",
@@ -522,6 +558,15 @@
         "top_indication": "attention deficit-hyperactivity disorder",
         "top_score": 0.999,
         "url": "/drugs/imipramine/"
+      },
+      {
+        "drug_name": "L-Tryptophan",
+        "drugbank_id": "",
+        "evidence_level": "L3",
+        "indication_count": 8,
+        "top_indication": "Restless legs syndrome",
+        "top_score": 0.9972,
+        "url": "/drugs/l-tryptophan/"
       },
       {
         "drug_name": "Lenvatinib",
@@ -569,6 +614,15 @@
         "url": "/drugs/micafungin/"
       },
       {
+        "drug_name": "Midazolam Maleate 20 40 Mg Eqv To Midazolam",
+        "drugbank_id": "",
+        "evidence_level": "L3",
+        "indication_count": 1,
+        "top_indication": "Insomnia (disease)",
+        "top_score": 0.9974,
+        "url": "/drugs/midazolam-maleate-20-40-mg-eqv-to-midazolam/"
+      },
+      {
         "drug_name": "Nitroglycerin",
         "drugbank_id": "DB00727",
         "evidence_level": "L3",
@@ -594,6 +648,15 @@
         "top_indication": "attention deficit-hyperactivity disorder",
         "top_score": 0.9999,
         "url": "/drugs/ropinirole/"
+      },
+      {
+        "drug_name": "Ropivacaine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L3",
+        "indication_count": 4,
+        "top_indication": "Migraine disorder",
+        "top_score": 0.9965,
+        "url": "/drugs/ropivacaine-hcl/"
       },
       {
         "drug_name": "Trazodone",
@@ -841,6 +904,24 @@
         "url": "/drugs/ketoconazole/"
       },
       {
+        "drug_name": "L-Phenylalanine",
+        "drugbank_id": "",
+        "evidence_level": "L4",
+        "indication_count": 2,
+        "top_indication": "Sclerosing cholangitis",
+        "top_score": 0.9943,
+        "url": "/drugs/l-phenylalanine/"
+      },
+      {
+        "drug_name": "L-Valine",
+        "drugbank_id": "",
+        "evidence_level": "L4",
+        "indication_count": 10,
+        "top_indication": "Sclerosing cholangitis",
+        "top_score": 0.9942,
+        "url": "/drugs/l-valine/"
+      },
+      {
         "drug_name": "Losartan",
         "drugbank_id": "DB00678",
         "evidence_level": "L4",
@@ -868,6 +949,15 @@
         "url": "/drugs/miconazole/"
       },
       {
+        "drug_name": "Miconazole Nitrate",
+        "drugbank_id": "",
+        "evidence_level": "L4",
+        "indication_count": 1,
+        "top_indication": "Acne (disease)",
+        "top_score": 0.9954,
+        "url": "/drugs/miconazole-nitrate/"
+      },
+      {
         "drug_name": "Minoxidil",
         "drugbank_id": "DB00350",
         "evidence_level": "L4",
@@ -875,6 +965,15 @@
         "top_indication": "hypotrichosis simplex of the scalp",
         "top_score": 1.0,
         "url": "/drugs/minoxidil/"
+      },
+      {
+        "drug_name": "Montelukast Core Tablet",
+        "drugbank_id": "",
+        "evidence_level": "L4",
+        "indication_count": 2,
+        "top_indication": "Bronchitis",
+        "top_score": 0.9995,
+        "url": "/drugs/montelukast-core-tablet/"
       },
       {
         "drug_name": "Norepinephrine",
@@ -967,6 +1066,15 @@
         "url": "/drugs/procaine/"
       },
       {
+        "drug_name": "Procaine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L4",
+        "indication_count": 10,
+        "top_indication": "Methemoglobinemia",
+        "top_score": 0.995,
+        "url": "/drugs/procaine-hcl/"
+      },
+      {
         "drug_name": "Progesterone",
         "drugbank_id": "DB00396",
         "evidence_level": "L4",
@@ -1012,6 +1120,15 @@
         "url": "/drugs/rilpivirine/"
       },
       {
+        "drug_name": "Rilpivirine Hcl 27 5Mg Eqv To Rilpivirine",
+        "drugbank_id": "",
+        "evidence_level": "L4",
+        "indication_count": 3,
+        "top_indication": "Simian immunodeficiency virus infection",
+        "top_score": 0.9997,
+        "url": "/drugs/rilpivirine-hcl-27-5mg-eqv-to-rilpivirine/"
+      },
+      {
         "drug_name": "Ritonavir",
         "drugbank_id": "DB00503",
         "evidence_level": "L4",
@@ -1037,6 +1154,15 @@
         "top_indication": "simian immunodeficiency virus infection",
         "top_score": 0.9995,
         "url": "/drugs/tenofovir-disoproxil/"
+      },
+      {
+        "drug_name": "Tenofovir Disoproxil Fumarate",
+        "drugbank_id": "",
+        "evidence_level": "L4",
+        "indication_count": 4,
+        "top_indication": "Simian immunodeficiency virus infection",
+        "top_score": 0.9995,
+        "url": "/drugs/tenofovir-disoproxil-fumarate/"
       },
       {
         "drug_name": "Tobramycin",
@@ -1293,6 +1419,15 @@
         "url": "/drugs/alfuzosin/"
       },
       {
+        "drug_name": "Alfuzosin Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Ambras type hypertrichosis universalis congenita",
+        "top_score": 1.0,
+        "url": "/drugs/alfuzosin-hcl/"
+      },
+      {
         "drug_name": "Alglucosidase Alfa",
         "drugbank_id": "DB01272",
         "evidence_level": "L5",
@@ -1365,6 +1500,15 @@
         "url": "/drugs/alverine/"
       },
       {
+        "drug_name": "Alverine Citrate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Dysthymic disorder",
+        "top_score": 0.9983,
+        "url": "/drugs/alverine-citrate/"
+      },
+      {
         "drug_name": "Amantadine",
         "drugbank_id": "DB00915",
         "evidence_level": "L5",
@@ -1372,6 +1516,15 @@
         "top_indication": "Rasmussen subacute encephalitis",
         "top_score": 0.9948,
         "url": "/drugs/amantadine/"
+      },
+      {
+        "drug_name": "Amantadine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 4,
+        "top_indication": "Rasmussen subacute encephalitis",
+        "top_score": 0.9948,
+        "url": "/drugs/amantadine-hcl/"
       },
       {
         "drug_name": "Ambrisentan",
@@ -1392,6 +1545,15 @@
         "url": "/drugs/ambroxol/"
       },
       {
+        "drug_name": "Ambroxol Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 4,
+        "top_indication": "Nasal cavity disease",
+        "top_score": 0.9991,
+        "url": "/drugs/ambroxol-hcl/"
+      },
+      {
         "drug_name": "Amikacin",
         "drugbank_id": "DB00479",
         "evidence_level": "L5",
@@ -1410,6 +1572,15 @@
         "url": "/drugs/amiloride/"
       },
       {
+        "drug_name": "Amiloride Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 5,
+        "top_indication": "Malignant hypertensive renal disease",
+        "top_score": 0.9982,
+        "url": "/drugs/amiloride-hcl/"
+      },
+      {
         "drug_name": "Amiodarone",
         "drugbank_id": "DB01118",
         "evidence_level": "L5",
@@ -1419,6 +1590,15 @@
         "url": "/drugs/amiodarone/"
       },
       {
+        "drug_name": "Amiodarone Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Catecholaminergic polymorphic ventricular tachycardia",
+        "top_score": 0.9978,
+        "url": "/drugs/amiodarone-hcl/"
+      },
+      {
         "drug_name": "Amlodipine",
         "drugbank_id": "DB00381",
         "evidence_level": "L5",
@@ -1426,6 +1606,15 @@
         "top_indication": "brain stem infarction",
         "top_score": 0.9994,
         "url": "/drugs/amlodipine/"
+      },
+      {
+        "drug_name": "Amlodipine Base",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Brain stem infarction",
+        "top_score": 0.9994,
+        "url": "/drugs/amlodipine-base/"
       },
       {
         "drug_name": "Ammonium Chloride",
@@ -1453,6 +1642,15 @@
         "top_indication": "hyperamylasemia",
         "top_score": 0.9963,
         "url": "/drugs/amoxicillin/"
+      },
+      {
+        "drug_name": "Amoxicillin Free Acid",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 8,
+        "top_indication": "Hyperamylasemia",
+        "top_score": 0.9963,
+        "url": "/drugs/amoxicillin-free-acid/"
       },
       {
         "drug_name": "Ampicillin",
@@ -1489,6 +1687,33 @@
         "top_indication": "neuroblastoma",
         "top_score": 0.9953,
         "url": "/drugs/anastrozole/"
+      },
+      {
+        "drug_name": "Anhydrous Azithromycin",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Hyperamylasemia",
+        "top_score": 0.9981,
+        "url": "/drugs/anhydrous-azithromycin/"
+      },
+      {
+        "drug_name": "Anhydrous Clarithromycin",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 5,
+        "top_indication": "Polyclonal hyperviscosity syndrome",
+        "top_score": 0.9935,
+        "url": "/drugs/anhydrous-clarithromycin/"
+      },
+      {
+        "drug_name": "Anhydrous Meropenem",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 7,
+        "top_indication": "bacterial arthritis",
+        "top_score": 0.9992,
+        "url": "/drugs/anhydrous-meropenem/"
       },
       {
         "drug_name": "Apixaban",
@@ -1534,6 +1759,15 @@
         "top_indication": "gout",
         "top_score": 0.9958,
         "url": "/drugs/articaine/"
+      },
+      {
+        "drug_name": "Articaine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 4,
+        "top_indication": "Gout",
+        "top_score": 0.9958,
+        "url": "/drugs/articaine-hcl/"
       },
       {
         "drug_name": "Ascorbic Acid",
@@ -1752,6 +1986,15 @@
         "url": "/drugs/benzydamine/"
       },
       {
+        "drug_name": "Benzydamine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "Benign prostatic hyperplasia (disease)",
+        "top_score": 0.9926,
+        "url": "/drugs/benzydamine-hcl/"
+      },
+      {
         "drug_name": "Benzylpenicillin",
         "drugbank_id": "DB01053",
         "evidence_level": "L5",
@@ -1813,6 +2056,15 @@
         "top_indication": "cauda equina neoplasm",
         "top_score": 0.993,
         "url": "/drugs/bleomycin/"
+      },
+      {
+        "drug_name": "Bosentan Monohydrate 64 541Mg Eqv To Bosentan",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 8,
+        "top_indication": "Rheumatoid arthritis",
+        "top_score": 0.998,
+        "url": "/drugs/bosentan-monohydrate-64-541mg-eqv-to-bosentan/"
       },
       {
         "drug_name": "Brentuximab Vedotin",
@@ -1923,6 +2175,15 @@
         "url": "/drugs/caffeine/"
       },
       {
+        "drug_name": "Caffeine Citrate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 8,
+        "top_indication": "Nasal cavity disease",
+        "top_score": 0.9991,
+        "url": "/drugs/caffeine-citrate/"
+      },
+      {
         "drug_name": "Calcitriol",
         "drugbank_id": "DB00136",
         "evidence_level": "L5",
@@ -2031,6 +2292,15 @@
         "url": "/drugs/carboplatin/"
       },
       {
+        "drug_name": "Carboprost",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Atypical coarctation of aorta",
+        "top_score": 0.9999,
+        "url": "/drugs/carboprost/"
+      },
+      {
         "drug_name": "Carboprost Tromethamine",
         "drugbank_id": "",
         "evidence_level": "L5",
@@ -2076,6 +2346,15 @@
         "url": "/drugs/cefazolin/"
       },
       {
+        "drug_name": "Cefazolin Base",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 8,
+        "top_indication": "Infectious otitis media",
+        "top_score": 0.9944,
+        "url": "/drugs/cefazolin-base/"
+      },
+      {
         "drug_name": "Ceftazidime",
         "drugbank_id": "DB00438",
         "evidence_level": "L5",
@@ -2103,6 +2382,15 @@
         "url": "/drugs/ceftriaxone/"
       },
       {
+        "drug_name": "Ceftriaxone Sodium",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 5,
+        "top_indication": "hyperamylasemia",
+        "top_score": 0.9939,
+        "url": "/drugs/ceftriaxone-sodium/"
+      },
+      {
         "drug_name": "Cefuroxime",
         "drugbank_id": "DB01112",
         "evidence_level": "L5",
@@ -2110,6 +2398,15 @@
         "top_indication": "hyperamylasemia",
         "top_score": 0.9976,
         "url": "/drugs/cefuroxime/"
+      },
+      {
+        "drug_name": "Cefuroxime Sodium",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 8,
+        "top_indication": "polyclonal hyperviscosity syndrome",
+        "top_score": 0.9976,
+        "url": "/drugs/cefuroxime-sodium/"
       },
       {
         "drug_name": "Celecoxib",
@@ -2137,6 +2434,15 @@
         "top_indication": "nasal cavity disease",
         "top_score": 0.9977,
         "url": "/drugs/cetirizine/"
+      },
+      {
+        "drug_name": "Cetirizine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 3,
+        "top_indication": "nasal cavity disease",
+        "top_score": 0.9977,
+        "url": "/drugs/cetirizine-hcl/"
       },
       {
         "drug_name": "Cetrorelix",
@@ -2175,6 +2481,15 @@
         "url": "/drugs/chlordiazepoxide/"
       },
       {
+        "drug_name": "Chlordiazepoxide Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Insomnia (disease)",
+        "top_score": 1.0,
+        "url": "/drugs/chlordiazepoxide-hcl/"
+      },
+      {
         "drug_name": "Chloroquine",
         "drugbank_id": "DB00608",
         "evidence_level": "L5",
@@ -2200,6 +2515,15 @@
         "top_indication": "retinal dystrophy with or without extraocular anomalies",
         "top_score": 0.9995,
         "url": "/drugs/chlorpromazine/"
+      },
+      {
+        "drug_name": "Chlorpromazine Hydrochloride",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Retinal dystrophy with or without extraocular anomalies",
+        "top_score": 0.9995,
+        "url": "/drugs/chlorpromazine-hydrochloride/"
       },
       {
         "drug_name": "Chlortetracycline",
@@ -2238,6 +2562,15 @@
         "url": "/drugs/cinchocaine/"
       },
       {
+        "drug_name": "Cinchocaine Hydrochloride",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 7,
+        "top_indication": "Bronchitis",
+        "top_score": 0.9977,
+        "url": "/drugs/cinchocaine-hydrochloride/"
+      },
+      {
         "drug_name": "Ciprofloxacin",
         "drugbank_id": "DB00537",
         "evidence_level": "L5",
@@ -2245,6 +2578,15 @@
         "top_indication": "diffuse scleroderma",
         "top_score": 0.9987,
         "url": "/drugs/ciprofloxacin/"
+      },
+      {
+        "drug_name": "Ciprofloxacin Hydrochloride",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Diffuse scleroderma",
+        "top_score": 0.9987,
+        "url": "/drugs/ciprofloxacin-hydrochloride/"
       },
       {
         "drug_name": "Cisatracurium",
@@ -2263,6 +2605,15 @@
         "top_indication": "stomach disease",
         "top_score": 0.9974,
         "url": "/drugs/citric-acid/"
+      },
+      {
+        "drug_name": "Citric Acid Anhydrous",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 8,
+        "top_indication": "Stomach disease",
+        "top_score": 0.9974,
+        "url": "/drugs/citric-acid-anhydrous/"
       },
       {
         "drug_name": "Cladribine",
@@ -2310,6 +2661,15 @@
         "url": "/drugs/clindamycin/"
       },
       {
+        "drug_name": "Clindamycin Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 6,
+        "top_indication": "Punctate epithelial keratoconjunctivitis",
+        "top_score": 0.9997,
+        "url": "/drugs/clindamycin-hcl/"
+      },
+      {
         "drug_name": "Clioquinol",
         "drugbank_id": "",
         "evidence_level": "L5",
@@ -2353,6 +2713,15 @@
         "top_indication": "nasal cavity disease",
         "top_score": 0.9993,
         "url": "/drugs/codeine/"
+      },
+      {
+        "drug_name": "Codeine Base",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 3,
+        "top_indication": "Nasal cavity disease",
+        "top_score": 0.9993,
+        "url": "/drugs/codeine-base/"
       },
       {
         "drug_name": "Colchicine",
@@ -2418,6 +2787,15 @@
         "url": "/drugs/cyclophosphamide/"
       },
       {
+        "drug_name": "Cyclophosphamide Anhydrous",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "Vertebral anomalies and variable endocrine and T-cell dysfunction",
+        "top_score": 0.9938,
+        "url": "/drugs/cyclophosphamide-anhydrous/"
+      },
+      {
         "drug_name": "Cyclosporine",
         "drugbank_id": "DB00091",
         "evidence_level": "L5",
@@ -2434,6 +2812,15 @@
         "top_indication": "nasal cavity disease",
         "top_score": 0.9921,
         "url": "/drugs/cyproheptadine/"
+      },
+      {
+        "drug_name": "D-Biotin",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "dyspepsia",
+        "top_score": 0.9943,
+        "url": "/drugs/d-biotin/"
       },
       {
         "drug_name": "Dabigatran Etexilate",
@@ -2470,6 +2857,15 @@
         "top_indication": "thrombophilia due to protein C deficiency, autosomal recessive",
         "top_score": 0.9988,
         "url": "/drugs/dalteparin/"
+      },
+      {
+        "drug_name": "Dalteparin Sodium",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 5,
+        "top_indication": "Thrombophilia due to protein C deficiency, autosomal recessive",
+        "top_score": 0.9988,
+        "url": "/drugs/dalteparin-sodium/"
       },
       {
         "drug_name": "Danazol",
@@ -2580,6 +2976,15 @@
         "url": "/drugs/dexamethasone/"
       },
       {
+        "drug_name": "Dexamethasone Phosphate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Alopecia mucinosa",
+        "top_score": 0.9999,
+        "url": "/drugs/dexamethasone-phosphate/"
+      },
+      {
         "drug_name": "Dexchlorpheniramine Maleate",
         "drugbank_id": "DB09555",
         "evidence_level": "L5",
@@ -2616,6 +3021,15 @@
         "url": "/drugs/dexmedetomidine/"
       },
       {
+        "drug_name": "Dexmedetomidine Base",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 5,
+        "top_indication": "Nephrogenic syndrome of inappropriate antidiuresis",
+        "top_score": 0.996,
+        "url": "/drugs/dexmedetomidine-base/"
+      },
+      {
         "drug_name": "Dextromethorphan",
         "drugbank_id": "DB00514",
         "evidence_level": "L5",
@@ -2623,6 +3037,15 @@
         "top_indication": "nasal cavity disease",
         "top_score": 0.9998,
         "url": "/drugs/dextromethorphan/"
+      },
+      {
+        "drug_name": "Dextromethorphan Hbr",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 5,
+        "top_indication": "Nasal cavity disease",
+        "top_score": 0.9998,
+        "url": "/drugs/dextromethorphan-hbr/"
       },
       {
         "drug_name": "Diclofenac",
@@ -2704,6 +3127,15 @@
         "top_indication": "autoimmune disease of peripheral nervous system",
         "top_score": 1.0,
         "url": "/drugs/distigmine/"
+      },
+      {
+        "drug_name": "Distigmine Bromide",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 7,
+        "top_indication": "Autoimmune disease of peripheral nervous system",
+        "top_score": 1.0,
+        "url": "/drugs/distigmine-bromide/"
       },
       {
         "drug_name": "Dobutamine",
@@ -2913,6 +3345,15 @@
         "url": "/drugs/enoxaparin/"
       },
       {
+        "drug_name": "Enoxaparin Sodium",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "Thrombophilia due to protein C deficiency, autosomal recessive",
+        "top_score": 0.9958,
+        "url": "/drugs/enoxaparin-sodium/"
+      },
+      {
         "drug_name": "Entacapone",
         "drugbank_id": "DB00494",
         "evidence_level": "L5",
@@ -2985,6 +3426,15 @@
         "url": "/drugs/ertapenem/"
       },
       {
+        "drug_name": "Ertapenem Sodium",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "Bacterial arthritis",
+        "top_score": 0.9972,
+        "url": "/drugs/ertapenem-sodium/"
+      },
+      {
         "drug_name": "Erythromycin",
         "drugbank_id": "DB00199",
         "evidence_level": "L5",
@@ -2992,6 +3442,15 @@
         "top_indication": "punctate epithelial keratoconjunctivitis",
         "top_score": 0.9989,
         "url": "/drugs/erythromycin/"
+      },
+      {
+        "drug_name": "Erythromycin Base",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 4,
+        "top_indication": "punctate epithelial keratoconjunctivitis",
+        "top_score": 0.9989,
+        "url": "/drugs/erythromycin-base/"
       },
       {
         "drug_name": "Esketamine",
@@ -3010,6 +3469,15 @@
         "top_indication": "duodenal obstruction",
         "top_score": 0.9945,
         "url": "/drugs/esomeprazole/"
+      },
+      {
+        "drug_name": "Esomeprazole Sodium 42 6 Mg Eq To Esomeprazole",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "duodenal obstruction",
+        "top_score": 0.9945,
+        "url": "/drugs/esomeprazole-sodium-42-6-mg-eq-to-esomeprazole/"
       },
       {
         "drug_name": "Estradiol Valerate",
@@ -3039,6 +3507,15 @@
         "url": "/drugs/ethambutol/"
       },
       {
+        "drug_name": "Ethambutol Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 5,
+        "top_indication": "Epiglottitis",
+        "top_score": 0.999,
+        "url": "/drugs/ethambutol-hcl/"
+      },
+      {
         "drug_name": "Ethinylestradiol",
         "drugbank_id": "",
         "evidence_level": "L5",
@@ -3046,6 +3523,15 @@
         "top_indication": "zinc, elevated plasma",
         "top_score": 0.9963,
         "url": "/drugs/ethinylestradiol/"
+      },
+      {
+        "drug_name": "Ethinylestradiol Micronized",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "Zinc, elevated plasma",
+        "top_score": 0.9963,
+        "url": "/drugs/ethinylestradiol-micronized/"
       },
       {
         "drug_name": "Etoposide",
@@ -3156,6 +3642,15 @@
         "url": "/drugs/fenoterol/"
       },
       {
+        "drug_name": "Fenoterol Hbr",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 8,
+        "top_indication": "Multiple system atrophy",
+        "top_score": 0.997,
+        "url": "/drugs/fenoterol-hbr/"
+      },
+      {
         "drug_name": "Fentanyl",
         "drugbank_id": "DB00813",
         "evidence_level": "L5",
@@ -3165,6 +3660,15 @@
         "url": "/drugs/fentanyl/"
       },
       {
+        "drug_name": "Fentanyl Citrate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "Nephrogenic syndrome of inappropriate antidiuresis",
+        "top_score": 0.9946,
+        "url": "/drugs/fentanyl-citrate/"
+      },
+      {
         "drug_name": "Fexofenadine",
         "drugbank_id": "",
         "evidence_level": "L5",
@@ -3172,6 +3676,15 @@
         "top_indication": "rosacea conjunctivitis",
         "top_score": 0.9985,
         "url": "/drugs/fexofenadine/"
+      },
+      {
+        "drug_name": "Fexofenadine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "Rosacea conjunctivitis",
+        "top_score": 0.9985,
+        "url": "/drugs/fexofenadine-hcl/"
       },
       {
         "drug_name": "Filgrastim",
@@ -3309,6 +3822,15 @@
         "url": "/drugs/formoterol/"
       },
       {
+        "drug_name": "Formoterol Fumarate Dihydrate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "Respiratory malformation",
+        "top_score": 0.9992,
+        "url": "/drugs/formoterol-fumarate-dihydrate/"
+      },
+      {
         "drug_name": "Fosaprepitant",
         "drugbank_id": "DB06717",
         "evidence_level": "L5",
@@ -3334,6 +3856,15 @@
         "top_indication": "sclerosing cholangitis",
         "top_score": 0.9966,
         "url": "/drugs/framycetin/"
+      },
+      {
+        "drug_name": "Framycetin Sulfate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 7,
+        "top_indication": "Sclerosing cholangitis",
+        "top_score": 0.9966,
+        "url": "/drugs/framycetin-sulfate/"
       },
       {
         "drug_name": "Fremanezumab",
@@ -3498,6 +4029,15 @@
         "url": "/drugs/granisetron/"
       },
       {
+        "drug_name": "Granisetron Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Manic bipolar affective disorder",
+        "top_score": 0.9962,
+        "url": "/drugs/granisetron-hcl/"
+      },
+      {
         "drug_name": "Griseofulvin",
         "drugbank_id": "DB00400",
         "evidence_level": "L5",
@@ -3541,6 +4081,15 @@
         "top_indication": "thrombophilia due to protein C deficiency, autosomal recessive",
         "top_score": 0.9929,
         "url": "/drugs/heparin/"
+      },
+      {
+        "drug_name": "Heparin Sodium",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "Thrombophilia due to protein C deficiency, autosomal recessive",
+        "top_score": 0.9929,
+        "url": "/drugs/heparin-sodium/"
       },
       {
         "drug_name": "Hesperidin",
@@ -3651,6 +4200,15 @@
         "url": "/drugs/imatinib/"
       },
       {
+        "drug_name": "Imatinib Base",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Heart fibrosarcoma",
+        "top_score": 0.9994,
+        "url": "/drugs/imatinib-base/"
+      },
+      {
         "drug_name": "Imidapril",
         "drugbank_id": "DB11783",
         "evidence_level": "L5",
@@ -3658,6 +4216,15 @@
         "top_indication": "pulmonary hypertension with unclear multifactorial mechanism",
         "top_score": 0.9978,
         "url": "/drugs/imidapril/"
+      },
+      {
+        "drug_name": "Imidapril Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 4,
+        "top_indication": "Pulmonary hypertension with unclear multifactorial mechanism",
+        "top_score": 0.9978,
+        "url": "/drugs/imidapril-hcl/"
       },
       {
         "drug_name": "Imiglucerase",
@@ -3676,6 +4243,15 @@
         "top_indication": "diffuse scleroderma",
         "top_score": 0.9999,
         "url": "/drugs/imipenem/"
+      },
+      {
+        "drug_name": "Imipenem Monohydrate 530Mg Corresponding To Imipen",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Diffuse scleroderma",
+        "top_score": 0.9999,
+        "url": "/drugs/imipenem-monohydrate-530mg-corresponding-to-imipen/"
       },
       {
         "drug_name": "Imiquimod",
@@ -3831,6 +4407,15 @@
         "url": "/drugs/irinotecan/"
       },
       {
+        "drug_name": "Irinotecan Hydrochloride",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "Female breast carcinoma",
+        "top_score": 0.9908,
+        "url": "/drugs/irinotecan-hydrochloride/"
+      },
+      {
         "drug_name": "Iron",
         "drugbank_id": "DB01592",
         "evidence_level": "L5",
@@ -3838,6 +4423,15 @@
         "top_indication": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
         "top_score": 0.9989,
         "url": "/drugs/iron/"
+      },
+      {
+        "drug_name": "Iron Iii",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 5,
+        "top_indication": "Vitamin B12- and folate-independent constitutional megaloblastic anemia",
+        "top_score": 0.9989,
+        "url": "/drugs/iron-iii/"
       },
       {
         "drug_name": "Isoflurane",
@@ -3921,6 +4515,78 @@
         "url": "/drugs/ketoprofen/"
       },
       {
+        "drug_name": "L-Alanine",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "Gastroparesis (disease)",
+        "top_score": 0.9937,
+        "url": "/drugs/l-alanine/"
+      },
+      {
+        "drug_name": "L-Arginine",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "Gastroparesis (disease)",
+        "top_score": 0.9942,
+        "url": "/drugs/l-arginine/"
+      },
+      {
+        "drug_name": "L-Aspartic Acid",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "Renal tubular acidosis",
+        "top_score": 0.9947,
+        "url": "/drugs/l-aspartic-acid/"
+      },
+      {
+        "drug_name": "L-Cysteine",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 7,
+        "top_indication": "Dry eye syndrome",
+        "top_score": 0.9998,
+        "url": "/drugs/l-cysteine/"
+      },
+      {
+        "drug_name": "L-Epinephrine",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 3,
+        "top_indication": "Obstructive lung disease",
+        "top_score": 0.9971,
+        "url": "/drugs/l-epinephrine/"
+      },
+      {
+        "drug_name": "L-Glutamic Acid",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 4,
+        "top_indication": "Postmenopausal osteoporosis",
+        "top_score": 0.9934,
+        "url": "/drugs/l-glutamic-acid/"
+      },
+      {
+        "drug_name": "L-Histidine",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "Gastroparesis (disease)",
+        "top_score": 0.9955,
+        "url": "/drugs/l-histidine/"
+      },
+      {
+        "drug_name": "L-Isoleucine",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "gastroparesis (disease)",
+        "top_score": 0.9932,
+        "url": "/drugs/l-isoleucine/"
+      },
+      {
         "drug_name": "L-Lysine",
         "drugbank_id": "",
         "evidence_level": "L5",
@@ -3928,6 +4594,51 @@
         "top_indication": "gastroparesis (disease)",
         "top_score": 0.9977,
         "url": "/drugs/l-lysine/"
+      },
+      {
+        "drug_name": "L-Lysine Hydrochloride",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 3,
+        "top_indication": "Gastroparesis (disease)",
+        "top_score": 0.9977,
+        "url": "/drugs/l-lysine-hydrochloride/"
+      },
+      {
+        "drug_name": "L-Methionine",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Acne (acne (disease))",
+        "top_score": 1.0,
+        "url": "/drugs/l-methionine/"
+      },
+      {
+        "drug_name": "L-Serine",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 8,
+        "top_indication": "Familial visceral myopathy",
+        "top_score": 0.9999,
+        "url": "/drugs/l-serine/"
+      },
+      {
+        "drug_name": "L-Threonine",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "gastroparesis (disease)",
+        "top_score": 0.9932,
+        "url": "/drugs/l-threonine/"
+      },
+      {
+        "drug_name": "L-Tyrosine",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Cauda equina syndrome",
+        "top_score": 0.9977,
+        "url": "/drugs/l-tyrosine/"
       },
       {
         "drug_name": "Labetalol",
@@ -3939,6 +4650,15 @@
         "url": "/drugs/labetalol/"
       },
       {
+        "drug_name": "Labetalol Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 3,
+        "top_indication": "Malignant hypertensive renal disease",
+        "top_score": 0.9908,
+        "url": "/drugs/labetalol-hcl/"
+      },
+      {
         "drug_name": "Lactic Acid",
         "drugbank_id": "",
         "evidence_level": "L5",
@@ -3946,6 +4666,15 @@
         "top_indication": "atypical coarctation of aorta",
         "top_score": 0.9959,
         "url": "/drugs/lactic-acid/"
+      },
+      {
+        "drug_name": "Lactic Acid Anhydrous",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 5,
+        "top_indication": "Atypical coarctation of aorta",
+        "top_score": 0.9959,
+        "url": "/drugs/lactic-acid-anhydrous/"
       },
       {
         "drug_name": "Lactulose",
@@ -4099,6 +4828,15 @@
         "top_indication": "rheumatoid arthritis",
         "top_score": 0.9973,
         "url": "/drugs/levocetirizine/"
+      },
+      {
+        "drug_name": "Levocetirizine 2Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 3,
+        "top_indication": "Rheumatoid arthritis",
+        "top_score": 0.9973,
+        "url": "/drugs/levocetirizine-2hcl/"
       },
       {
         "drug_name": "Levodopa",
@@ -4272,6 +5010,15 @@
         "url": "/drugs/lurasidone/"
       },
       {
+        "drug_name": "Lurasidone Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Retinal dystrophy with or without extraocular anomalies",
+        "top_score": 0.9995,
+        "url": "/drugs/lurasidone-hcl/"
+      },
+      {
         "drug_name": "Lurbinectedin",
         "drugbank_id": "",
         "evidence_level": "L5",
@@ -4371,6 +5118,15 @@
         "url": "/drugs/memantine/"
       },
       {
+        "drug_name": "Memantine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 4,
+        "top_indication": "Pulmonary hypertension",
+        "top_score": 0.9954,
+        "url": "/drugs/memantine-hcl/"
+      },
+      {
         "drug_name": "Meperidine",
         "drugbank_id": "DB00454",
         "evidence_level": "L5",
@@ -4387,6 +5143,15 @@
         "top_indication": "gastroduodenitis",
         "top_score": 0.9949,
         "url": "/drugs/mepivacaine/"
+      },
+      {
+        "drug_name": "Mepivacaine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "Gastroduodenitis",
+        "top_score": 0.9949,
+        "url": "/drugs/mepivacaine-hcl/"
       },
       {
         "drug_name": "Mepolizumab",
@@ -4414,6 +5179,15 @@
         "top_indication": "focal stiff limb syndrome",
         "top_score": 0.9945,
         "url": "/drugs/metformin/"
+      },
+      {
+        "drug_name": "Metformin Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 5,
+        "top_indication": "Focal stiff limb syndrome",
+        "top_score": 0.9945,
+        "url": "/drugs/metformin-hcl/"
       },
       {
         "drug_name": "Methionine",
@@ -4452,6 +5226,15 @@
         "url": "/drugs/methylphenidate/"
       },
       {
+        "drug_name": "Methylphenidate Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 4,
+        "top_indication": "Faciodigitogenital syndrome",
+        "top_score": 1.0,
+        "url": "/drugs/methylphenidate-hcl/"
+      },
+      {
         "drug_name": "Methylprednisolone",
         "drugbank_id": "DB00959",
         "evidence_level": "L5",
@@ -4461,6 +5244,15 @@
         "url": "/drugs/methylprednisolone/"
       },
       {
+        "drug_name": "Methylprednisolone Sodium Succinate 633 60Mg Equv",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 8,
+        "top_indication": "Alopecia mucinosa",
+        "top_score": 0.9999,
+        "url": "/drugs/methylprednisolone-sodium-succinate-633-60mg-equv/"
+      },
+      {
         "drug_name": "Metoclopramide",
         "drugbank_id": "DB01233",
         "evidence_level": "L5",
@@ -4468,6 +5260,15 @@
         "top_indication": "gastroduodenitis",
         "top_score": 0.999,
         "url": "/drugs/metoclopramide/"
+      },
+      {
+        "drug_name": "Metoclopramide Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "Gastroduodenitis",
+        "top_score": 0.999,
+        "url": "/drugs/metoclopramide-hcl/"
       },
       {
         "drug_name": "Metoprolol",
@@ -4513,6 +5314,15 @@
         "top_indication": "punctate epithelial keratoconjunctivitis",
         "top_score": 0.9963,
         "url": "/drugs/minocycline/"
+      },
+      {
+        "drug_name": "Minocycline Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "punctate epithelial keratoconjunctivitis",
+        "top_score": 0.9963,
+        "url": "/drugs/minocycline-hcl/"
       },
       {
         "drug_name": "Mirtazapine",
@@ -4569,6 +5379,15 @@
         "url": "/drugs/moxifloxacin/"
       },
       {
+        "drug_name": "Moxifloxacin Hydrochloride 436 3Mg Eqv To Moxiflox",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Hyperamylasemia",
+        "top_score": 0.9998,
+        "url": "/drugs/moxifloxacin-hydrochloride-436-3mg-eqv-to-moxiflox/"
+      },
+      {
         "drug_name": "Mupirocin",
         "drugbank_id": "DB00410",
         "evidence_level": "L5",
@@ -4603,6 +5422,15 @@
         "top_indication": "brachydactyly-syndactyly syndrome",
         "top_score": 0.9935,
         "url": "/drugs/naproxen/"
+      },
+      {
+        "drug_name": "Naproxen Sodium",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 4,
+        "top_indication": "Brachydactyly-syndactyly syndrome",
+        "top_score": 0.9935,
+        "url": "/drugs/naproxen-sodium/"
       },
       {
         "drug_name": "Naratriptan",
@@ -4749,6 +5577,15 @@
         "url": "/drugs/olanzapine/"
       },
       {
+        "drug_name": "Olanzapine Micronized",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "benign paroxysmal torticollis of infancy",
+        "top_score": 0.9954,
+        "url": "/drugs/olanzapine-micronized/"
+      },
+      {
         "drug_name": "Olmesartan",
         "drugbank_id": "",
         "evidence_level": "L5",
@@ -4765,6 +5602,15 @@
         "top_indication": "rosacea conjunctivitis",
         "top_score": 0.9941,
         "url": "/drugs/olopatadine/"
+      },
+      {
+        "drug_name": "Olopatadine Base",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "rosacea conjunctivitis",
+        "top_score": 0.9941,
+        "url": "/drugs/olopatadine-base/"
       },
       {
         "drug_name": "Omalizumab",
@@ -4812,6 +5658,15 @@
         "url": "/drugs/orphenadrine/"
       },
       {
+        "drug_name": "Orphenadrine Citrate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 7,
+        "top_indication": "Retinal dystrophy with or without extraocular anomalies",
+        "top_score": 0.9929,
+        "url": "/drugs/orphenadrine-citrate/"
+      },
+      {
         "drug_name": "Oteracil",
         "drugbank_id": "",
         "evidence_level": "L5",
@@ -4819,6 +5674,15 @@
         "top_indication": "cecum villous adenoma",
         "top_score": 0.9998,
         "url": "/drugs/oteracil/"
+      },
+      {
+        "drug_name": "Oteracil Potassium",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Cecum villous adenoma",
+        "top_score": 0.9998,
+        "url": "/drugs/oteracil-potassium/"
       },
       {
         "drug_name": "Oxybutynin",
@@ -4974,6 +5838,15 @@
         "url": "/drugs/pemetrexed/"
       },
       {
+        "drug_name": "Pemetrexed Disodium",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 3,
+        "top_indication": "Pleural adenomatoid tumor",
+        "top_score": 0.9999,
+        "url": "/drugs/pemetrexed-disodium/"
+      },
+      {
         "drug_name": "Pemigatinib",
         "drugbank_id": "DB15102",
         "evidence_level": "L5",
@@ -5008,6 +5881,15 @@
         "top_indication": "malignant hypertensive renal disease",
         "top_score": 0.9977,
         "url": "/drugs/perindopril/"
+      },
+      {
+        "drug_name": "Perindopril Arginine",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 4,
+        "top_indication": "Malignant hypertensive renal disease",
+        "top_score": 0.9977,
+        "url": "/drugs/perindopril-arginine/"
       },
       {
         "drug_name": "Perphenazine",
@@ -5118,6 +6000,15 @@
         "url": "/drugs/piperacillin/"
       },
       {
+        "drug_name": "Piperacillin Sodium 4 170G Eqv Piperacillin",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 8,
+        "top_indication": "Rheumatoid arthritis",
+        "top_score": 0.9994,
+        "url": "/drugs/piperacillin-sodium-4-170g-eqv-piperacillin/"
+      },
+      {
         "drug_name": "Pirfenidone",
         "drugbank_id": "DB04951",
         "evidence_level": "L5",
@@ -5217,6 +6108,15 @@
         "url": "/drugs/potassium-citrate/"
       },
       {
+        "drug_name": "Pramipexole Dihydrochloride Monohydrate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Attention deficit-hyperactivity disorder",
+        "top_score": 1.0,
+        "url": "/drugs/pramipexole-dihydrochloride-monohydrate/"
+      },
+      {
         "drug_name": "Prednisolone Acetate",
         "drugbank_id": "DB15566",
         "evidence_level": "L5",
@@ -5244,6 +6144,15 @@
         "url": "/drugs/prilocaine/"
       },
       {
+        "drug_name": "Prilocaine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Papillary conjunctivitis",
+        "top_score": 0.9978,
+        "url": "/drugs/prilocaine-hcl/"
+      },
+      {
         "drug_name": "Prochlorperazine",
         "drugbank_id": "DB00433",
         "evidence_level": "L5",
@@ -5251,6 +6160,15 @@
         "top_indication": "retinal dystrophy with or without extraocular anomalies",
         "top_score": 1.0,
         "url": "/drugs/prochlorperazine/"
+      },
+      {
+        "drug_name": "Prochlorperazine Maleate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Retinal dystrophy with or without extraocular anomalies",
+        "top_score": 1.0,
+        "url": "/drugs/prochlorperazine-maleate/"
       },
       {
         "drug_name": "Propafenone",
@@ -5289,6 +6207,15 @@
         "url": "/drugs/pseudoephedrine/"
       },
       {
+        "drug_name": "Pseudoephedrine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "Nasal cavity disease",
+        "top_score": 0.9975,
+        "url": "/drugs/pseudoephedrine-hcl/"
+      },
+      {
         "drug_name": "Pyrazinamide",
         "drugbank_id": "DB00339",
         "evidence_level": "L5",
@@ -5316,6 +6243,15 @@
         "url": "/drugs/quetiapine/"
       },
       {
+        "drug_name": "Quetiapine Core",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Retinal dystrophy with or without extraocular anomalies",
+        "top_score": 0.9957,
+        "url": "/drugs/quetiapine-core/"
+      },
+      {
         "drug_name": "Raloxifene",
         "drugbank_id": "DB00481",
         "evidence_level": "L5",
@@ -5323,6 +6259,15 @@
         "top_indication": "duodenal ulcer (disease)",
         "top_score": 0.9972,
         "url": "/drugs/raloxifene/"
+      },
+      {
+        "drug_name": "Raloxifene Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 4,
+        "top_indication": "Duodenal ulcer (disease)",
+        "top_score": 0.9972,
+        "url": "/drugs/raloxifene-hcl/"
       },
       {
         "drug_name": "Raltegravir",
@@ -5424,6 +6369,15 @@
         "url": "/drugs/resorcinol/"
       },
       {
+        "drug_name": "Retinol",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Congenital prothrombin deficiency",
+        "top_score": 0.9997,
+        "url": "/drugs/retinol/"
+      },
+      {
         "drug_name": "Revefenacin",
         "drugbank_id": "DB11855",
         "evidence_level": "L5",
@@ -5505,6 +6459,15 @@
         "url": "/drugs/rocuronium/"
       },
       {
+        "drug_name": "Rocuronium Bromide",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Migraine disorder",
+        "top_score": 0.999,
+        "url": "/drugs/rocuronium-bromide/"
+      },
+      {
         "drug_name": "Ropeginterferon Alfa-2B",
         "drugbank_id": "DB15119",
         "evidence_level": "L5",
@@ -5521,6 +6484,15 @@
         "top_indication": "cholesterol-ester transfer protein deficiency",
         "top_score": 0.9954,
         "url": "/drugs/rosuvastatin/"
+      },
+      {
+        "drug_name": "Rosuvastatin Calcium 10 6 Mg Equivalent Rosuvastat",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 6,
+        "top_indication": "Cholesterol-ester transfer protein deficiency",
+        "top_score": 0.9954,
+        "url": "/drugs/rosuvastatin-calcium-10-6-mg-equivalent-rosuvastat/"
       },
       {
         "drug_name": "Roxithromycin",
@@ -5685,6 +6657,15 @@
         "url": "/drugs/sertaconazole/"
       },
       {
+        "drug_name": "Sertaconazole Nitrate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "Ectothrix infectious disease",
+        "top_score": 0.9959,
+        "url": "/drugs/sertaconazole-nitrate/"
+      },
+      {
         "drug_name": "Sertraline",
         "drugbank_id": "DB01104",
         "evidence_level": "L5",
@@ -5748,6 +6729,15 @@
         "url": "/drugs/sodium-citrate/"
       },
       {
+        "drug_name": "Sodium Citrate Anhydrous",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 8,
+        "top_indication": "Papillary conjunctivitis",
+        "top_score": 0.9995,
+        "url": "/drugs/sodium-citrate-anhydrous/"
+      },
+      {
         "drug_name": "Sodium Fluoride",
         "drugbank_id": "DB09325",
         "evidence_level": "L5",
@@ -5757,6 +6747,24 @@
         "url": "/drugs/sodium-fluoride/"
       },
       {
+        "drug_name": "Sodium Fusidate Micronized",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "exposure keratitis",
+        "top_score": 0.9995,
+        "url": "/drugs/sodium-fusidate-micronized/"
+      },
+      {
+        "drug_name": "Sodium Lactate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Congenital prothrombin deficiency",
+        "top_score": 0.9998,
+        "url": "/drugs/sodium-lactate/"
+      },
+      {
         "drug_name": "Sodium Sulfate",
         "drugbank_id": "",
         "evidence_level": "L5",
@@ -5764,6 +6772,15 @@
         "top_indication": "dyspepsia",
         "top_score": 0.9909,
         "url": "/drugs/sodium-sulfate/"
+      },
+      {
+        "drug_name": "Sodium Sulfate Anhydrous",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "dyspepsia",
+        "top_score": 0.9909,
+        "url": "/drugs/sodium-sulfate-anhydrous/"
       },
       {
         "drug_name": "Sorafenib",
@@ -5964,6 +6981,15 @@
         "url": "/drugs/tenofovir-alafenamide/"
       },
       {
+        "drug_name": "Tenofovir Alafenamide Fumarate 28 04Mg Eqv To Teno",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 3,
+        "top_indication": "Feline acquired immunodeficiency syndrome",
+        "top_score": 0.9989,
+        "url": "/drugs/tenofovir-alafenamide-fumarate-28-04mg-eqv-to-teno/"
+      },
+      {
         "drug_name": "Terazosin",
         "drugbank_id": "DB01162",
         "evidence_level": "L5",
@@ -5980,6 +7006,15 @@
         "top_indication": "respiratory malformation",
         "top_score": 0.9952,
         "url": "/drugs/terbutaline/"
+      },
+      {
+        "drug_name": "Terbutaline Sulfate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 2,
+        "top_indication": "Respiratory malformation",
+        "top_score": 0.9952,
+        "url": "/drugs/terbutaline-sulfate/"
       },
       {
         "drug_name": "Teriparatide",
@@ -6000,6 +7035,15 @@
         "url": "/drugs/terlipressin/"
       },
       {
+        "drug_name": "Terlipressin Acetate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 7,
+        "top_indication": "Open-angle glaucoma",
+        "top_score": 0.9978,
+        "url": "/drugs/terlipressin-acetate/"
+      },
+      {
         "drug_name": "Tetracaine",
         "drugbank_id": "DB09085",
         "evidence_level": "L5",
@@ -6007,6 +7051,15 @@
         "top_indication": "acrodermatitis chronica atrophicans",
         "top_score": 0.9993,
         "url": "/drugs/tetracaine/"
+      },
+      {
+        "drug_name": "Tetracaine Hydrochloride",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Acrodermatitis chronica atrophicans",
+        "top_score": 0.9993,
+        "url": "/drugs/tetracaine-hydrochloride/"
       },
       {
         "drug_name": "Tetracycline",
@@ -6027,6 +7080,15 @@
         "url": "/drugs/theophylline/"
       },
       {
+        "drug_name": "Theophylline Anhydrous",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 6,
+        "top_indication": "Thrombotic disease",
+        "top_score": 0.9962,
+        "url": "/drugs/theophylline-anhydrous/"
+      },
+      {
         "drug_name": "Thiamine",
         "drugbank_id": "",
         "evidence_level": "L5",
@@ -6034,6 +7096,15 @@
         "top_indication": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
         "top_score": 0.9943,
         "url": "/drugs/thiamine/"
+      },
+      {
+        "drug_name": "Thiamine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 3,
+        "top_indication": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
+        "top_score": 0.9943,
+        "url": "/drugs/thiamine-hcl/"
       },
       {
         "drug_name": "Threonine",
@@ -6135,6 +7206,15 @@
         "url": "/drugs/tramadol/"
       },
       {
+        "drug_name": "Tramadol Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Acromesomelic dysplasia, Hunter-Thompson type",
+        "top_score": 0.9999,
+        "url": "/drugs/tramadol-hcl/"
+      },
+      {
         "drug_name": "Trametinib",
         "drugbank_id": "DB08911",
         "evidence_level": "L5",
@@ -6225,6 +7305,15 @@
         "url": "/drugs/trifluoperazine/"
       },
       {
+        "drug_name": "Trifluoperazine Hcl",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 1,
+        "top_indication": "Manic bipolar affective disorder",
+        "top_score": 0.9951,
+        "url": "/drugs/trifluoperazine-hcl/"
+      },
+      {
         "drug_name": "Trihexyphenidyl",
         "drugbank_id": "DB00376",
         "evidence_level": "L5",
@@ -6259,6 +7348,15 @@
         "top_indication": "hypertrichosis (disease)",
         "top_score": 1.0,
         "url": "/drugs/triptorelin/"
+      },
+      {
+        "drug_name": "Triptorelin Acetate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 9,
+        "top_indication": "Hypertrichosis (disease)",
+        "top_score": 1.0,
+        "url": "/drugs/triptorelin-acetate/"
       },
       {
         "drug_name": "Tropicamide",
@@ -6358,6 +7456,15 @@
         "top_indication": "migraine disorder",
         "top_score": 0.9992,
         "url": "/drugs/varenicline/"
+      },
+      {
+        "drug_name": "Varenicline Tartrate 1 71 Mg Eqv Varenicline",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "Migraine disorder",
+        "top_score": 0.9992,
+        "url": "/drugs/varenicline-tartrate-1-71-mg-eqv-varenicline/"
       },
       {
         "drug_name": "Vasopressin",
@@ -6477,6 +7584,15 @@
         "url": "/drugs/warfarin/"
       },
       {
+        "drug_name": "Warfarin Sodium",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 7,
+        "top_indication": "Heparin cofactor 2 deficiency",
+        "top_score": 0.9987,
+        "url": "/drugs/warfarin-sodium/"
+      },
+      {
         "drug_name": "Zanamivir",
         "drugbank_id": "DB00558",
         "evidence_level": "L5",
@@ -6502,6 +7618,15 @@
         "top_indication": "severe nonproliferative diabetic retinopathy",
         "top_score": 0.9997,
         "url": "/drugs/zinc-acetate/"
+      },
+      {
+        "drug_name": "Zinc Acetate Dihydrate",
+        "drugbank_id": "",
+        "evidence_level": "L5",
+        "indication_count": 10,
+        "top_indication": "severe nonproliferative diabetic retinopathy",
+        "top_score": 0.9997,
+        "url": "/drugs/zinc-acetate-dihydrate/"
       },
       {
         "drug_name": "Zinc Chloride",
@@ -8360,6 +9485,15 @@
         "url": "/drugs/sumatriptan/"
       },
       {
+        "drug_name": "Sumatriptan Succinate 70Mg Eqv Sumatriptan",
+        "drugbank_id": "",
+        "evidence_level": "N/A",
+        "indication_count": 0,
+        "top_indication": "",
+        "top_score": null,
+        "url": "/drugs/sumatriptan-succinate-70mg-eqv-sumatriptan/"
+      },
+      {
         "drug_name": "Tafamidis",
         "drugbank_id": "DB11644",
         "evidence_level": "N/A",
@@ -8394,6 +9528,15 @@
         "top_indication": "",
         "top_score": null,
         "url": "/drugs/tazobactam/"
+      },
+      {
+        "drug_name": "Tazobactam Sodium 0 537G Eqv Tazobactam",
+        "drugbank_id": "",
+        "evidence_level": "N/A",
+        "indication_count": 0,
+        "top_indication": "",
+        "top_score": null,
+        "url": "/drugs/tazobactam-sodium-0-537g-eqv-tazobactam/"
       },
       {
         "drug_name": "Terbinafine",
@@ -8763,6 +9906,46 @@
       "url": "/drugs/alfuzosin/"
     },
     {
+      "drugbank_id": "",
+      "drug_name": "Alfuzosin Hcl",
+      "disease_name": "Ambras type hypertrichosis universalis congenita",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/alfuzosin-hcl/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "Alfuzosin Hcl",
+      "disease_name": "hypertrichosis (disease)",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/alfuzosin-hcl/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "Alfuzosin Hcl",
+      "disease_name": "isolated genetic hair shaft abnormality",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/alfuzosin-hcl/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "Alfuzosin Hcl",
+      "disease_name": "malformation syndrome with odontal and/or periodontal component",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/alfuzosin-hcl/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "Alfuzosin Hcl",
+      "disease_name": "syndrome with a Dandy-Walker malformation as major feature",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/alfuzosin-hcl/"
+    },
+    {
       "drugbank_id": "DB09056",
       "drug_name": "Amorolfine",
       "disease_name": "abdominal cystic lymphangioma",
@@ -8931,6 +10114,22 @@
       "url": "/drugs/chlordiazepoxide/"
     },
     {
+      "drugbank_id": "",
+      "drug_name": "Chlordiazepoxide Hcl",
+      "disease_name": "cauda equina syndrome",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/chlordiazepoxide-hcl/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "Chlordiazepoxide Hcl",
+      "disease_name": "Insomnia (disease)",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/chlordiazepoxide-hcl/"
+    },
+    {
       "drugbank_id": "DB01406",
       "drug_name": "Danazol",
       "disease_name": "amenorrhea (disease)",
@@ -9009,6 +10208,22 @@
       "score": 1.0,
       "source": "DL",
       "url": "/drugs/distigmine/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "Distigmine Bromide",
+      "disease_name": "Autoimmune disease of peripheral nervous system",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/distigmine-bromide/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "Distigmine Bromide",
+      "disease_name": "disease of receptor activity",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/distigmine-bromide/"
     },
     {
       "drugbank_id": "DB01126",
@@ -9105,6 +10320,86 @@
       "score": 1.0,
       "source": "DL",
       "url": "/drugs/fluvoxamine/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "L-Methionine",
+      "disease_name": "Acne (acne (disease))",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/l-methionine/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "L-Methionine",
+      "disease_name": "cortical cataract",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/l-methionine/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "L-Methionine",
+      "disease_name": "craniostenosis cataract",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/l-methionine/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "L-Methionine",
+      "disease_name": "diabetes mellitus type 2 associated cataract",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/l-methionine/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "L-Methionine",
+      "disease_name": "diabetic cataract",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/l-methionine/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "L-Methionine",
+      "disease_name": "immature cataract",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/l-methionine/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "L-Methionine",
+      "disease_name": "mature cataract",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/l-methionine/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "L-Methionine",
+      "disease_name": "nuclear senile cataract",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/l-methionine/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "L-Methionine",
+      "disease_name": "severe nonproliferative diabetic retinopathy",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/l-methionine/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "L-Methionine",
+      "disease_name": "tetanic cataract",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/l-methionine/"
     },
     {
       "drugbank_id": "",
@@ -9219,6 +10514,14 @@
       "url": "/drugs/methylphenidate/"
     },
     {
+      "drugbank_id": "",
+      "drug_name": "Methylphenidate Hcl",
+      "disease_name": "Faciodigitogenital syndrome",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/methylphenidate-hcl/"
+    },
+    {
       "drugbank_id": "DB00350",
       "drug_name": "Minoxidil",
       "disease_name": "congenital hypotrichosis milia",
@@ -9299,6 +10602,22 @@
       "url": "/drugs/pramipexole/"
     },
     {
+      "drugbank_id": "",
+      "drug_name": "Pramipexole Dihydrochloride Monohydrate",
+      "disease_name": "Attention deficit-hyperactivity disorder",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/pramipexole-dihydrochloride-monohydrate/"
+    },
+    {
+      "drugbank_id": "",
+      "drug_name": "Pramipexole Dihydrochloride Monohydrate",
+      "disease_name": "faciodigitogenital syndrome",
+      "score": 1.0,
+      "source": "DL",
+      "url": "/drugs/pramipexole-dihydrochloride-monohydrate/"
+    },
+    {
       "drugbank_id": "DB00433",
       "drug_name": "Prochlorperazine",
       "disease_name": "atypical glycine encephalopathy",
@@ -9345,182 +10664,6 @@
       "score": 1.0,
       "source": "DL",
       "url": "/drugs/prochlorperazine/"
-    },
-    {
-      "drugbank_id": "DB00433",
-      "drug_name": "Prochlorperazine",
-      "disease_name": "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/prochlorperazine/"
-    },
-    {
-      "drugbank_id": "DB00433",
-      "drug_name": "Prochlorperazine",
-      "disease_name": "retinal dystrophy with or without extraocular anomalies",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/prochlorperazine/"
-    },
-    {
-      "drugbank_id": "DB00433",
-      "drug_name": "Prochlorperazine",
-      "disease_name": "syndromic myopia",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/prochlorperazine/"
-    },
-    {
-      "drugbank_id": "DB01001",
-      "drug_name": "Salbutamol",
-      "disease_name": "papillary conjunctivitis",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/salbutamol/"
-    },
-    {
-      "drugbank_id": "DB00706",
-      "drug_name": "Tamsulosin",
-      "disease_name": "Ambras type hypertrichosis universalis congenita",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/tamsulosin/"
-    },
-    {
-      "drugbank_id": "",
-      "drug_name": "Titanium Dioxide",
-      "disease_name": "craniostenosis cataract",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/titanium-dioxide/"
-    },
-    {
-      "drugbank_id": "",
-      "drug_name": "Titanium Dioxide",
-      "disease_name": "diabetes mellitus type 2 associated cataract",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/titanium-dioxide/"
-    },
-    {
-      "drugbank_id": "",
-      "drug_name": "Titanium Dioxide",
-      "disease_name": "diabetic cataract",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/titanium-dioxide/"
-    },
-    {
-      "drugbank_id": "",
-      "drug_name": "Titanium Dioxide",
-      "disease_name": "diabetic retinopathy",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/titanium-dioxide/"
-    },
-    {
-      "drugbank_id": "",
-      "drug_name": "Titanium Dioxide",
-      "disease_name": "drug-induced osteoporosis",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/titanium-dioxide/"
-    },
-    {
-      "drugbank_id": "",
-      "drug_name": "Titanium Dioxide",
-      "disease_name": "immature cataract",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/titanium-dioxide/"
-    },
-    {
-      "drugbank_id": "",
-      "drug_name": "Titanium Dioxide",
-      "disease_name": "mature cataract",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/titanium-dioxide/"
-    },
-    {
-      "drugbank_id": "",
-      "drug_name": "Titanium Dioxide",
-      "disease_name": "nuclear senile cataract",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/titanium-dioxide/"
-    },
-    {
-      "drugbank_id": "",
-      "drug_name": "Titanium Dioxide",
-      "disease_name": "severe nonproliferative diabetic retinopathy",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/titanium-dioxide/"
-    },
-    {
-      "drugbank_id": "",
-      "drug_name": "Titanium Dioxide",
-      "disease_name": "tetanic cataract",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/titanium-dioxide/"
-    },
-    {
-      "drugbank_id": "DB00287",
-      "drug_name": "Travoprost",
-      "disease_name": "angiodysplasia of stomach",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/travoprost/"
-    },
-    {
-      "drugbank_id": "DB00287",
-      "drug_name": "Travoprost",
-      "disease_name": "arterial thoracic outlet syndrome",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/travoprost/"
-    },
-    {
-      "drugbank_id": "DB00287",
-      "drug_name": "Travoprost",
-      "disease_name": "blue toe syndrome",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/travoprost/"
-    },
-    {
-      "drugbank_id": "DB00287",
-      "drug_name": "Travoprost",
-      "disease_name": "hemangioendothelioma",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/travoprost/"
-    },
-    {
-      "drugbank_id": "DB00287",
-      "drug_name": "Travoprost",
-      "disease_name": "idiopathic spontaneous coronary artery dissection",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/travoprost/"
-    },
-    {
-      "drugbank_id": "DB00287",
-      "drug_name": "Travoprost",
-      "disease_name": "lymphangiectasis",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/travoprost/"
-    },
-    {
-      "drugbank_id": "DB00287",
-      "drug_name": "Travoprost",
-      "disease_name": "neurogenic thoracic outlet syndrome",
-      "score": 1.0,
-      "source": "DL",
-      "url": "/drugs/travoprost/"
     }
   ]
 }

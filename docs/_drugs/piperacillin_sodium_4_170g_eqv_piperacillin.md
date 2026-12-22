@@ -1,0 +1,156 @@
+---
+layout: default
+title: Piperacillin Sodium 4 170G Eqv Piperacillin
+parent: Low Evidence (L5)
+nav_order: 884
+evidence_level: L5
+indication_count: 8
+drugbank_id: DB00319
+monitor_inn: "Piperacillin"
+predicted_indications: ["rheumatoid arthritis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "sclerosing cholangitis", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies", "diabetic nephropathy", "WHIM syndrome"]
+last_modified_at: 2026-12-22
+description: "Piperacillin Sodium 4 170G Eqv Piperacillin: predicted new indication Rheumatoid arthritis (evidence level L5). In Singapore: 6 HSA registrations (6 valid)"
+---
+
+# Piperacillin Sodium 4 170G Eqv Piperacillin
+{: .fs-9 }
+
+Evidence Level: **L5** | Predicted Indications: **8** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Table of Contents
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Pharmacist Assessment Report
+
+</div>
+
+## Piperacillin Sodium 4 170G Eqv Piperacillin: Rheumatoid arthritis
+{: .text-alpha }
+
+## One-Sentence Summary
+
+Piperacillin is a beta-lactam antibiotic that works by blocking bacterial cell wall synthesis.
+The TxGNN model predicts it may be useful for **rheumatoid arthritis**, with a high score of 0.9994.
+However, the data compiled for this report contain **no clinical trials** and **15 publications**, and none of those publications shows a treatment benefit in rheumatoid arthritis.
+
+---
+
+## Quick Overview
+
+| Item | Content |
+|------|------|
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Rheumatoid arthritis |
+| TxGNN Prediction Score | 0.9994 |
+| Evidence Level | L5 |
+| Singapore Market Status | Marketed (valid licences: 6 of 6) |
+| Number of Registrations | 6 (valid: 6) |
+| Recommended Decision | Hold |
+
+---
+
+## Why is This Prediction Reasonable?
+
+ChEMBL (EMBL-EBI) records the mechanism of action of piperacillin sodium 4 170g eqv piperacillin as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; accessed 2026-12-22.) From general pharmacology, piperacillin is a beta-lactam antibiotic that inhibits bacterial cell wall synthesis. It has no established anti-inflammatory or immunomodulatory action that would be relevant to rheumatoid arthritis, an autoimmune joint disease.
+
+The high TxGNN score (0.9994) is a computational prediction, and no supporting mechanism has been identified. The publications retrieved for this prediction mostly describe:
+
+- Infections in patients who happen to have rheumatoid arthritis or another autoimmune disease, such as septic shock, bacteremia, prosthetic joint infection and purulent pericarditis.
+- Toxicity of other drugs, such as methotrexate-related pancytopenia.
+
+At most, piperacillin may be used to treat infectious complications in immunosuppressed patients with rheumatoid arthritis. That is a different clinical purpose from treating the arthritis itself.
+
+---
+
+## Clinical Trial Evidence
+
+Currently no related clinical trials registered.
+
+---
+
+## Literature Evidence
+
+No randomized trials or systematic reviews were found. The papers below are mostly case reports in which rheumatoid arthritis or an autoimmune condition is the patient background. None evaluates piperacillin as a treatment for rheumatoid arthritis.
+
+| PMID | Year | Type | Journal | Key Findings |
+|------|-----|------|------|---------|
+| [33987340](https://pubmed.ncbi.nlm.nih.gov/33987340/) | 2021 | Cohort | Ann Transl Med | Proportion and clinical characteristics of antibiotic-associated drug-induced liver injury |
+| [41257433](https://pubmed.ncbi.nlm.nih.gov/41257433/) | 2026 | Predictive model study | Br J Clin Pharmacol | Risk-prediction model for eosinophilia in patients treated with ampicillin/sulbactam or piperacillin/tazobactam |
+| [40119266](https://pubmed.ncbi.nlm.nih.gov/40119266/) | 2025 | Case report / Review | BMC Infect Dis | Septic shock caused by drug-resistant *Edwardsiella tarda*, with literature review |
+| [41268563](https://pubmed.ncbi.nlm.nih.gov/41268563/) | 2025 | Case report | Front Immunol | Severe atypical bullous erysipelas from *E. coli* in an immunosuppressed patient with long-standing rheumatoid arthritis |
+| [37599303](https://pubmed.ncbi.nlm.nih.gov/37599303/) | 2023 | Case report | Orthopadie (Heidelberg) | *Haemophilus influenzae* infection of a prosthetic knee in a patient with rheumatoid arthritis; piperacillin/tazobactam was given for pneumonia |
+| [22605835](https://pubmed.ncbi.nlm.nih.gov/22605835/) | 2012 | Case report | BMJ Case Rep | Purulent pericarditis in a patient on etanercept and methotrexate for rheumatoid arthritis; empirical piperacillin-tazobactam was started |
+| [36945293](https://pubmed.ncbi.nlm.nih.gov/36945293/) | 2023 | Case report | Cureus | Recurrent pleural effusions in a patient with rheumatoid arthritis in long-term remission |
+| [34178513](https://pubmed.ncbi.nlm.nih.gov/34178513/) | 2021 | Case report | Cureus | Pancytopenia caused by low-dose methotrexate in rheumatoid arthritis |
+| [38343452](https://pubmed.ncbi.nlm.nih.gov/38343452/) | 2024 | Case report | Proc (Baylor Univ Med Cent) | Low-dose methotrexate toxicity with pancytopenia, treated with leucovorin rescue |
+| [19621776](https://pubmed.ncbi.nlm.nih.gov/19621776/) | 2009 | Case report | No Shinkei Geka | Hypertrophic pachymeningitis treated with antibiotics, including minocycline |
+
+---
+
+## Singapore Market Information
+
+<!-- licenses:begin -->
+
+| Licence | Product | Dosage form | Status |
+|------|------|------|------|
+| SIN08362P | TAZOCIN FOR INJECTION 4.5 g/vial | INJECTION, POWDER, FOR SOLUTION | Valid |
+| SIN13758P | TAZPEN FOR INJECTION 4.5g/VIAL | INJECTION, POWDER, FOR SOLUTION | Valid |
+| SIN13985P | Piperacillin/Tazobactam Sandoz Powder for solution for Injection/Infus | POWDER, FOR SOLUTION | Valid |
+| SIN15299P | SALATAZ POWDER FOR SOLUTION FOR INJECTION/INFUSION 4.5G/VIAL | INJECTION, POWDER, FOR SOLUTION | Valid |
+| SIN15308P | PIPERACILLIN/TAZOBACTAM KABI POWDER FOR SOLUTION FOR INFUSION 4G/0.5G | INJECTION, POWDER, FOR SOLUTION | Valid |
+
+Showing 5 of 6 HSA registrations.
+
+<!-- licenses:end -->
+
+All six valid local licences are piperacillin/tazobactam combination products, and no single-ingredient piperacillin licence is recorded. The combination licences therefore do not describe how piperacillin alone is approved. The full licence table is added by the site program.
+
+---
+
+## Safety Considerations
+
+Please refer to the package insert for safety information.
+
+---
+
+## Conclusion and Next Steps
+
+**Decision: Hold**
+
+**Rationale:**
+The prediction rests only on a model score. There are no clinical trials, no study testing piperacillin as a treatment for rheumatoid arthritis, and no plausible mechanism linking a bacterial cell wall inhibitor to this autoimmune disease. The retrieved literature concerns infections and drug toxicity in patients who happen to have rheumatoid arthritis.
+
+**To proceed, the following is needed:**
+- Package insert warnings and contraindications from the HSA, which are currently missing.
+- Mechanism of action data, to test whether any immunomodulatory or anti-inflammatory link exists.
+- Preclinical or clinical studies that directly examine piperacillin in rheumatoid arthritis.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
+
+<!-- review:end log -->
+
+## Disclaimer
+
+This content is for research purposes only and does not constitute medical advice.
+Clinical validation is required before any clinical application.
+
+---
+

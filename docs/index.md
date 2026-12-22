@@ -2,7 +2,7 @@
 layout: default
 title: Drug Repurposing Reports
 nav_order: 1
-description: "AI-powered drug repurposing predictions for Singapore HSA-approved medications. 966 drugs with clinical trial and literature evidence validation. L1-L5 evidence classification."
+description: "AI-powered drug repurposing predictions for Singapore HSA-approved medications. 1,093 drugs with clinical trial and literature evidence validation. L1-L5 evidence classification."
 permalink: /
 image: /assets/images/og-default.png
 ---

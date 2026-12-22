@@ -2,7 +2,7 @@
 layout: default
 title: Medium Evidence (L3-L4)
 nav_order: 6
-description: "76 medicines at evidence level L3–L4 on this site (Singapore), e.g. Acitretin, Alprazolam, Calcipotriol, with the main predicted new indication, local HSA registrations and review-log entries for each."
+description: "87 medicines at evidence level L3–L4 on this site (Singapore), e.g. Acitretin, Alprazolam, Calcipotriol, with the main predicted new indication, local HSA registrations and review-log entries for each."
 permalink: /evidence-medium/
 ---
 
