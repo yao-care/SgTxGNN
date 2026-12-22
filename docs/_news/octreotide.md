@@ -1,16 +1,103 @@
 ---
-layout: id_redirect
-permalink: /news/octreotide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Octreotide News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Octreotide. 2 predicted indications."
+permalink: /news/octreotide/
+last_modified_at: 2026-12-22
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/octreotide/">
-<meta http-equiv="refresh" content="0; url=/drugs/octreotide/">
-<script>location="/drugs/octreotide/"</script>
-<a href="/drugs/octreotide/">/drugs/octreotide/</a>
-</html>
+
+# Octreotide News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Octreotide?">
+<strong>Octreotide</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Octreotide with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (2)</strong>:<ul>
+<li>vulvar inverted follicular keratosis</li>
+<li class="indication-matched">seborrheic keratosis<span class="indication-tag">📰 age spots</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/octreotide/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (2)
+
+### [Women over 50 rave about this anti-aging neck serum: 'Age spots, crepey skin, and lines are gone!'](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xsbFVEY0V0ZzFES21jTjdMWkZ6RndrU1Z5Qzllem00R3QxRXNlY3NJT2FuZlk4Vjd0RXVCMW5USFdTX1Z4SHpLOE52UnJXcDVBVlU5SUx3VXgtQlh2U1VjZW1IWmVFOVladEp0eUZPUHVONE9qWUwzMFcybXNDdzNod2hPTW96Ym10MVFvZTFEcC13OGJ1T05TV29HcmZJeU51c1YtX29yemZ6dVNXVFg2UFVsOUFNWkM3YVJnMmpoZXdzZ2dBZEdsdzlmYzlnYlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xsbFVEY0V0ZzFES21jTjdMWkZ6RndrU1Z5Qzllem00R3QxRXNlY3NJT2FuZlk4Vjd0RXVCMW5USFdTX1Z4SHpLOE52UnJXcDVBVlU5SUx3VXgtQlh2U1VjZW1IWmVFOVladEp0eUZPUHVONE9qWUwzMFcybXNDdzNod2hPTW96Ym10MVFvZTFEcC13OGJ1T05TV29HcmZJeU51c1YtX29yemZ6dVNXVFg2UFVsOUFNWkM3YVJnMmpoZXdzZ2dBZEdsdzlmYzlnYlE?oc=5)
+
+---
+
+### [Shoppers Look Younger Than Their Little Siblings Thanks to This $12 “Magic Potion” for Skin That Fades Age Spots - Real Simple](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFBiUkVvSl9SZFNTeTRoQjJ3WkNUU1VaY2ZCd0twWFRxbHViMVF1NVMxQXBzaXRKcnBmN0h6RFpqMnZ3T3JWUzlCZzgwNVJJSXBCdF90MEx1N0E4NGY0N3VHQ0tuV2lkMzFXZDlESFpWUzRVX01udHhydHFHX0lHazNDYTc1WkgyOUR2VmFNMmdtM2JIYUFZV1RLQzlUcHFNY0hzVQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [Real Simple](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFBiUkVvSl9SZFNTeTRoQjJ3WkNUU1VaY2ZCd0twWFRxbHViMVF1NVMxQXBzaXRKcnBmN0h6RFpqMnZ3T3JWUzlCZzgwNVJJSXBCdF90MEx1N0E4NGY0N3VHQ0tuV2lkMzFXZDlESFpWUzRVX01udHhydHFHX0lHazNDYTc1WkgyOUR2VmFNMmdtM2JIYUFZV1RLQzlUcHFNY0hzVQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about oncology (cancer). 50 articles, 22 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # oncology (cancer) News
@@ -55,7 +55,7 @@ This page brings together the latest health news about “oncology” and lists 
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-21
+2026-12-22
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
@@ -63,7 +63,7 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 
 ### [New AI-assisted cancer scan cuts radiation exposure for pregnant women](https://www.straitstimes.com/singapore/health/new-method-cuts-radiation-exposure-for-pregnant-women-with-cancer)
 
-2026-12-21
+2026-12-22
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/new-method-cuts-radiation-exposure-for-pregnant-women-with-cancer)
 
@@ -71,7 +71,7 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/new-method
 
 ### [Adding immunotherapy to chemotherapy improves outcomes for operable gastric cancer patients](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
 
-2026-12-21
+2026-12-22
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <li class="indication-matched">eye disease<span class="indication-tag">📰 eye diseases</span></li>
 <li>optic papillitis</li>
 <li>hypotrichosis simplex of the scalp</li>
-<li>seborrheic keratosis</li>
+<li class="indication-matched">seborrheic keratosis<span class="indication-tag">📰 age spots</span></li>
 <li>von Hippel anomaly</li>
 <li>congenital hypotrichosis milia</li>
 <li>mcpherson robertson cammarano syndrome</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (23)
+
+### [Women over 50 rave about this anti-aging neck serum: 'Age spots, crepey skin, and lines are gone!'](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xsbFVEY0V0ZzFES21jTjdMWkZ6RndrU1Z5Qzllem00R3QxRXNlY3NJT2FuZlk4Vjd0RXVCMW5USFdTX1Z4SHpLOE52UnJXcDVBVlU5SUx3VXgtQlh2U1VjZW1IWmVFOVladEp0eUZPUHVONE9qWUwzMFcybXNDdzNod2hPTW96Ym10MVFvZTFEcC13OGJ1T05TV29HcmZJeU51c1YtX29yemZ6dVNXVFg2UFVsOUFNWkM3YVJnMmpoZXdzZ2dBZEdsdzlmYzlnYlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xsbFVEY0V0ZzFES21jTjdMWkZ6RndrU1Z5Qzllem00R3QxRXNlY3NJT2FuZlk4Vjd0RXVCMW5USFdTX1Z4SHpLOE52UnJXcDVBVlU5SUx3VXgtQlh2U1VjZW1IWmVFOVladEp0eUZPUHVONE9qWUwzMFcybXNDdzNod2hPTW96Ym10MVFvZTFEcC13OGJ1T05TV29HcmZJeU51c1YtX29yemZ6dVNXVFg2UFVsOUFNWkM3YVJnMmpoZXdzZ2dBZEdsdzlmYzlnYlE?oc=5)
+
+---
+
+### [The FDA is fast-tracking an Italian drug for a rare eye condition - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L1)</span>
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
+
+---
 
 ### [Atsena Will Test Gene Therapy for Rare Eye Disease in Phase III Trial](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
 
@@ -111,6 +131,16 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
 
 Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjJHUy1NYnduNTQ3QmVWbmpZdjNrZl94eW1JUmlVaDVMS1JIN0c2bUlTU2xybUN5d0Zpa3gxa21NRkNEcy1Db191bmhMZVZ0VVdURGpJU196QnN2Z3Q3TGttdExpc1R0NWctRFphbTAwb2NxWG0tR21qbkRhYUNHUNIBlAFBVV95cUxOTnRPdENZRjBOM2EwYkx3TU9IT2djTXFlWWVCRDRjeWZUSVdxb2g4dkV2RjROSGhwQWtmTVRQRmRBVWlpQVFXRnBVRTNqSVN3ekFOS1BqbkszU2poZGhlZ3I5MGJnTjZGSlJXMWJSc08zNDdRNW1YUWdIMlNTS0NQcHpJaVFueGcxMTZzWGVQb0R6MV9N?oc=5)
+
+---
+
+### [Shoppers Look Younger Than Their Little Siblings Thanks to This $12 “Magic Potion” for Skin That Fades Age Spots - Real Simple](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFBiUkVvSl9SZFNTeTRoQjJ3WkNUU1VaY2ZCd0twWFRxbHViMVF1NVMxQXBzaXRKcnBmN0h6RFpqMnZ3T3JWUzlCZzgwNVJJSXBCdF90MEx1N0E4NGY0N3VHQ0tuV2lkMzFXZDlESFpWUzRVX01udHhydHFHX0lHazNDYTc1WkgyOUR2VmFNMmdtM2JIYUFZV1RLQzlUcHFNY0hzVQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [Real Simple](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFBiUkVvSl9SZFNTeTRoQjJ3WkNUU1VaY2ZCd0twWFRxbHViMVF1NVMxQXBzaXRKcnBmN0h6RFpqMnZ3T3JWUzlCZzgwNVJJSXBCdF90MEx1N0E4NGY0N3VHQ0tuV2lkMzFXZDlESFpWUzRVX01udHhydHFHX0lHazNDYTc1WkgyOUR2VmFNMmdtM2JIYUFZV1RLQzlUcHFNY0hzVQ?oc=5)
 
 ---
 

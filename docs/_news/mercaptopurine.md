@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Mercaptopurine News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li>myeloid leukemia</li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li>chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation</li>
 <li>pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma</li>
 <li>pulmonary blastoma</li>
@@ -44,7 +44,7 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-21 <span class="news-indication-tag">cancer</span>
+2026-12-22 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
@@ -54,7 +54,7 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 
 ### [New AI-assisted cancer scan cuts radiation exposure for pregnant women](https://www.straitstimes.com/singapore/health/new-method-cuts-radiation-exposure-for-pregnant-women-with-cancer)
 
-2026-12-21 <span class="news-indication-tag">cancer</span>
+2026-12-22 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
@@ -64,11 +64,21 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/new-method
 
 ### [Adding immunotherapy to chemotherapy improves outcomes for operable gastric cancer patients](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
 
-2026-12-21 <span class="news-indication-tag">cancer</span>
+2026-12-22 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
+
+---
+
+### [Acute Myeloid Leukemia Pipeline 2026: Inside the Clinical Trial](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjBiMXFLWU53U0twYnZfbXJwOWUtSjdlaVFsOUt3a29TdFFKWnNjeW5TN2pRcDZBUDh0bENUc0N1QnpZQ05nNFlleC1WOXZqRnZaWlhrOGlURzY0ejYtOENhSzdEUW9IVWd0S2xkRmRqWnYxdGtqeDZGSkFhZGN3TmZxRTZyYUgwSWhHT1hsY3REdDAxQjJrYnZ3V1hXLUE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjBiMXFLWU53U0twYnZfbXJwOWUtSjdlaVFsOUt3a29TdFFKWnNjeW5TN2pRcDZBUDh0bENUc0N1QnpZQ05nNFlleC1WOXZqRnZaWlhrOGlURzY0ejYtOENhSzdEUW9IVWd0S2xkRmRqWnYxdGtqeDZGSkFhZGN3TmZxRTZyYUgwSWhHT1hsY3REdDAxQjJrYnZ3V1hXLUE?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [International Atomic Energy Agency](https://news.google.com/rss/article
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [KTLA](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5)
-
----
-
-### [A prospective cohort validation study of a multivariable algorithm ASAP for risk stratification of hepatocellular carcinoma surveillance](https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjNtSlFqUTgtWlBPSUU5RS1rQUZHSFo1bG9Mcmw4TS1VSFpSTWc4TC15SWVDcF9HajZlbWhKVmNUN09sa1pZdXFKMk52ZDdiRElwY1NhSnJkdFRDUFFsYW5lWktnLWs1bmZ0c3Zza2lzajZISks5TzR6NURscmtGUnJyZWVsQ3RvNl94Ry1xZWwyRWtucm1SOXU1RGgteEJ0cHFmN2d5TEg2WDJmcnJXdENTVkpFaTl4N2xjcw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjNtSlFqUTgtWlBPSUU5RS1rQUZHSFo1bG9Mcmw4TS1VSFpSTWc4TC15SWVDcF9HajZlbWhKVmNUN09sa1pZdXFKMk52ZDdiRElwY1NhSnJkdFRDUFFsYW5lWktnLWs1bmZ0c3Zza2lzajZISks5TzR6NURscmtGUnJyZWVsQ3RvNl94Ry1xZWwyRWtucm1SOXU1RGgteEJ0cHFmN2d5TEg2WDJmcnJXdENTVkpFaTl4N2xjcw?oc=5)
 
 ---
 

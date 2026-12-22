@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prednisone. 9 predicted indications."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Prednisone News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>alopecia areata</li>
+<li class="indication-matched">alopecia areata<span class="indication-tag">📰 alopecia areata</span></li>
 <li>alopecia mucinosa</li>
 <li class="indication-matched">telogen effluvium<span class="indication-tag">📰 hair shedding</span></li>
 <li>Quinquaud's folliculitis decalvans</li>
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 <span class="news-basis">Link: “neurological” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMinAJBVV95cUxNNlFUbzk1YmxUblR5V3FIM1dxVDVqd3E4bDJ6Qk52aU9OMzdfVDNGREdWUDBROFZSMGRyMVZabk1NTktLMzBpUHRTYlEzNTJfVDhyTDRZX0JGNmx3cjhBRmtEMDhGSk5oOGpRNGhBbFN5a2s2VDgzVzRGZ1ljQlJYOEpUbkg2Y3RIMElualJrQ21oWFdaSVR3OHA2OWZzTW03Zkx1bGdaRWFtYWlFU0RfdFRwb2FjMjBzNEtDa2V1ejZfN3VaUmVXRFBid2ZYei1HUE5tZWwzX0FCMzVHamwyOXdxQVBNaGk2X0hoWXRucGFNVG9USm85X3NBUnpsQTl6QmxOLUJ6QmtOOVd1a0VTd3RSampzendOdzFkLQ?oc=5)
+
+---
+
+### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 
 ---
 
@@ -283,6 +293,36 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bj
 
 ---
 
+### [How Long to Wait Before Switching JAK Inhibitors in Alopecia Areata](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
+
+---
+
+### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata - HCP Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+
+---
+
+### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
+
+---
+
 ### [Roche gains experimental MS myelin repair treatment in Progentos deal - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0dMUzFWOGlhdjV5S2lDZkx6dnNvamc3Q2J2XzhTMlMwNzdmdGI0TDZtT1dxaWhUeVlZT1RZNGV1YWNCSDE0bWVsOF91OGk0Q0xXRnk4WmNzWjd1YW9OX1Q0ZS1tLXhjZG4xUl9KeEg3ZFNqaWZPTDVHcTFtY2hlS0EwWnVnalFiNFBScURtWmgybWZ5VWlYeGNwRHdFRmplRlRxT3BtaVkyV0xuRjB5Tmoyb2w?oc=5)
 
 2026-12-14 <span class="news-indication-tag">multiple sclerosis</span>
@@ -500,46 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ
 <span class="news-basis">Link: “neurological” → original (approved) indication</span>
 
 Source: [Penn Medicine](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVE5wakFTTERlenhlYm9yNDVrU1A1US1Sd2JkTVczc2RuSjU2T0xvYl9lZ3J1T1MtdExNSENmVUFkbEx6OTNlMUJHYk5OTUtTeXAyZU1hLUtiM2JHX25YZXZESmw2bGJ1RlRzNnNRaE40VnUySzd4UjNoTTU4OTFtYnhtelZjeTZkZWM4amJaNzBqU0hucEIxRmNvRQ?oc=5)
-
----
-
-### [Multiple Sclerosis and Secondary Psychosis: Case Report and Literature Review - Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
-
----
-
-### [Infection Risk Varies Across Multiple Sclerosis Therapies](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWlPQkRtSFFfSFY2Zld5TEZjNW9Gbl9qNjNPWEJVME9JY1BlUDFGZUd2RWlSa3ppY1lYRkdyUG80Z1R0aGJuMUdFWHRSMTByaUFXUzhzRjI4bGxxZTFTeWRObmpObHozZUt0TkZPWGozV0I0R0lOckcxVjJFazN1OVg0ci1GeFl1aXJjU1ZtRTJvaS1ySHlqemFwcGtUWGhVd3c?oc=5)
-
-2026-12-06 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWlPQkRtSFFfSFY2Zld5TEZjNW9Gbl9qNjNPWEJVME9JY1BlUDFGZUd2RWlSa3ppY1lYRkdyUG80Z1R0aGJuMUdFWHRSMTByaUFXUzhzRjI4bGxxZTFTeWRObmpObHozZUt0TkZPWGozV0I0R0lOckcxVjJFazN1OVg0ci1GeFl1aXJjU1ZtRTJvaS1ySHlqemFwcGtUWGhVd3c?oc=5)
-
----
-
-### [Multi-center validation of a machine learning powered FIB-6 index for ruling out advanced fibrosis in autoimmune hepatitis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW8wOU9VZGlPbmgzODNtMUQyZVJyVFZSanBLRHJuR2VHd1VXOHB2YXZjbEk5WW1ablYwOXB0QlE4eW5VcmRCQ2VZaXhEejk3ZEtIMUdORS1n?oc=5)
-
-2026-12-06 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW8wOU9VZGlPbmgzODNtMUQyZVJyVFZSanBLRHJuR2VHd1VXOHB2YXZjbEk5WW1ablYwOXB0QlE4eW5VcmRCQ2VZaXhEejk3ZEtIMUdORS1n?oc=5)
-
----
-
-### [Autoimmune Hepatitis Clinical Trials: What You Need to Know - Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
 
 ---
 

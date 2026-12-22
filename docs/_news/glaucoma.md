@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "eye pressure (glaucoma) News"
+title: "intraocular pressure (glaucoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye pressure (glaucoma). 46 articles, 4 related drugs."
+description: "Health news about intraocular pressure (glaucoma). 48 articles, 4 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
-# eye pressure (glaucoma) News
+# intraocular pressure (glaucoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about eye pressure (glaucoma)?">
-<strong>eye pressure (glaucoma)</strong> currently has <strong>46 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about intraocular pressure (glaucoma)?">
+<strong>intraocular pressure (glaucoma)</strong> currently has <strong>48 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “eye pressure” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “intraocular pressure” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “eye pressure” and li
 </ul>
 </div>
 
-## Related News (46)
+## Related News (48)
+
+### [Anterior segment changes and intraocular pressure 12 months after phac | OPTH - Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWkFmc1MzeW9ZOG9YUzlyQnpsbUdxT0hNQjEyMTV3UFZncDhjcmJnOWlKa05vRUdIeWZLbmxBb1p1YnRaQW5IVFRaOUQxaFFFZlh5MmViQy1iMlNtQTlMNmVfT1p4OXgzNE9hcjBlem85VVBuUWJTMzlzelpZYk1SNnhIMGRKTTFxVldXZlRPal9Id3VZMDZGR0tQU2xqOGhobFViUlRXT1VhbVU1V1RNc2V5ZVA5dWhORk5NVmVkdFVtalJ6RUFlUmJKODU?oc=5)
+
+2026-12-21
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWkFmc1MzeW9ZOG9YUzlyQnpsbUdxT0hNQjEyMTV3UFZncDhjcmJnOWlKa05vRUdIeWZLbmxBb1p1YnRaQW5IVFRaOUQxaFFFZlh5MmViQy1iMlNtQTlMNmVfT1p4OXgzNE9hcjBlem85VVBuUWJTMzlzelpZYk1SNnhIMGRKTTFxVldXZlRPal9Id3VZMDZGR0tQU2xqOGhobFViUlRXT1VhbVU1V1RNc2V5ZVA5dWhORk5NVmVkdFVtalJ6RUFlUmJKODU?oc=5)
+
+---
 
 ### [The Early Signs of Glaucoma May be Hard to Notice](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5)
 
@@ -87,6 +95,14 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0pt
 2026-12-19
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVUNJZU14M24xaXplQUZZbXZDbzdMYVh5VndwR1NNYzR0bkEwM2pGek5SQkg2eV9jTDNLSkNDMVd1TWJFOHFaUE9JRU1GOTQ1dHRXa2MwQlhnMU5pNDZvMVV2T3hZOG5xUzdIbDVsMHFZVHdqSHEtMWdfNzJjV3NNdS1GRjZPNVZTOVNabzhiZmxRLWtHLTlIZExRdEFkV2N3V1FJNmRLMlBFMnpJUXE0c2s2RWNJQWE3UEtmOTlMWDNvSHNkQVN1ZUxuT1JQZ9IB0wFBVV95cUxNa0QxVjdXQldkY1VXN3JvbFVoU3BQUVEzMW9ybWZxLTBVWWQ5YTE0ckF5a2YtRER2dHVEY3YxeW85STZuNm5XWjFBQnAxRUVEZ2VzeFBpNDVFR0ROWGQwRlF0QkNLQkxXUHk2YmpzaV9CRzdEV2J3WWpuM2lMcUVTakVsclBGbGJQbEsxVVdoSWFwSVFFTXpsSzVZakNOWHRYa2hhOVZzZlQ1OTQ1UnpnZEd1TlJsQlAwSllJUXp2RlNqalhYM2E3YWxva21aUEM4cFNJ?oc=5)
+
+---
+
+### [Why did Sean Dilley have his eyes removed? Glaucoma pain, and new prosthetic eyes due next year](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
+
+2026-12-18
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
 
 ---
 

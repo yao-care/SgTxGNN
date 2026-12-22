@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ustekinumab. 10 predicted indications."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Ustekinumab News
@@ -91,6 +91,16 @@ Source: [Periskopi](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRXlQenM
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkpPMTdjemRLSVpCbnc4cGhmaWFSbTBkc1JkcTBFZERoQ1p1T0VZekxVVTcydVgtQnIwU2g1VHAtQWNRaGtRb1N4V1BrekVDZEJ3TG91ZC13TTRrSjI1cVlXX3hPdjFWbGRTajVlSXRrTXpDdFI2bFRWWjVwbVFmSkFkNE9fMWZsVFJoR0RwS1JKTk9OTUZHR21ZYVhmQV9DeFZyMGZrSQ?oc=5)
+
+---
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [K24 Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzhtN
 <span class="news-basis">Link: “joint pain” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEx2dkRwU0FGbnhNVk1wZEtfQ3lxRm42ekxKaEl6czdyVjU4aTkxNExGUGstbGFYUlNsc0RRRFdvTzVFZUpKZmJaUnp0cm83c0c1REcwOWh2OGdaMjRWSGlzME5kS0ZNUnlmR1RtdkdEM2ZrS3lCNlVzRk9GUlZLYW1Pd1M5NWJPTmFTUXRuUWRsRWc5MnpudHJxYU1vSmk2U09vQzJpWQ?oc=5)
-
----
-
-### [Eric Omondi turns attention to another man with severe skin condition after Bryson’s remarkable recovery - K24 Digital](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVG8wYk8yS2s0UmZ1eTNHbWE5a1g2a3hiQlZrZTFYTmsxdnQ0MVhjdVc5UW01dXdUTGYtdUJQdjFfb2ZIMnBuRXQzcU9LakN6ZEp2WGxvVm5waEFpRldPZTZZam1GX1RmYWhZMkVQTEdqS25MV2NNQ3FDVWVNNy05ejhPYnIxS3ljUEV3bjhqWTRvRmQ0SjgxUVI0QkxfVVJaSWNSUkgydkRzQnhaemtoRXJmdFNUZml1a0FPQTh4dzh1Umtkd2dWazNZODFfYUxaOTB4dXhGNjdScUVWSXA3eQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">skin condition</span>
-
-<span class="news-basis">Link: “skin condition” → original (approved) indication</span>
-
-Source: [K24 Digital](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVG8wYk8yS2s0UmZ1eTNHbWE5a1g2a3hiQlZrZTFYTmsxdnQ0MVhjdVc5UW01dXdUTGYtdUJQdjFfb2ZIMnBuRXQzcU9LakN6ZEp2WGxvVm5waEFpRldPZTZZam1GX1RmYWhZMkVQTEdqS25MV2NNQ3FDVWVNNy05ejhPYnIxS3ljUEV3bjhqWTRvRmQ0SjgxUVI0QkxfVVJaSWNSUkgydkRzQnhaemtoRXJmdFNUZml1a0FPQTh4dzh1Umtkd2dWazNZODFfYUxaOTB4dXhGNjdScUVWSXA3eQ?oc=5)
 
 ---
 

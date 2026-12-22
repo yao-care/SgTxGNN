@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ipratropium. 9 predicted indications."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Ipratropium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Ipratropium?">
-<strong>Ipratropium</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
+<strong>Ipratropium</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (16)
+
+### [Food Triggers Most Infant and Toddler Anaphylaxis Cases, Usually Requiring One Epinephrine Dose: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlHSAfsBQVVfeXFMUENmYlc4RkQwQ0J1aWdQcG1zSWtMMFh3M3NzRDA2dVBjc000aWdSZllEWXVqS3RDNHluTHY5cHBpMTVPTUZjaGdGVHRmZ0Z5Y3RSQzJQZmxKWUEzRENENi1NRk9CT0pQVVFzXy10Q0pWZUR1N0ZZWklRVzFPYkpmMmw5eHZobm9MQ3FDX1oyWWZoTFJyc2V2YzhBWjA2Z0g0SWlOSk8tRm9hTno3bmdzNUpmWEFHMUt2cS1xLXk5QWRKUTg1Rk52ZC1zYkwyUlVNOVYyZFRfeXN5SEZYSXJIdUp6OEd5UmxOLUUySHdsMFZwMVhxYjZLS01ESDA?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Epinephrine</span> <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlHSAfsBQVVfeXFMUENmYlc4RkQwQ0J1aWdQcG1zSWtMMFh3M3NzRDA2dVBjc000aWdSZllEWXVqS3RDNHluTHY5cHBpMTVPTUZjaGdGVHRmZ0Z5Y3RSQzJQZmxKWUEzRENENi1NRk9CT0pQVVFzXy10Q0pWZUR1N0ZZWklRVzFPYkpmMmw5eHZobm9MQ3FDX1oyWWZoTFJyc2V2YzhBWjA2Z0g0SWlOSk8tRm9hTno3bmdzNUpmWEFHMUt2cS1xLXk5QWRKUTg1Rk52ZC1zYkwyUlVNOVYyZFRfeXN5SEZYSXJIdUp6OEd5UmxOLUUySHdsMFZwMVhxYjZLS01ESDA?oc=5)
+
+---
 
 ### [Joanne was banging on her bedroom floor because she could not breathe before doctors finally took her symptoms seriously. 💔😢
 
@@ -68,6 +78,56 @@ But](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXVBNHdFc3pscHBBNmNueE
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXVBNHdFc3pscHBBNmNueEFlT0pZZW9oTXpGZnBkTzZMa0IwM0kwT1NRTS1VLWJIdF9FeHlURDc3UWkxVjVXLWJqNm8wb3pDYks4YkVQVmpuRlJKcXZDRURBcFhtNDdtR2QtVzdENUNSNkM1SllDbzFTWWdabENGUUhsZ2s5UC1Vck8ydXpRaHowWG1rNXpVbExRUDA0MXdnNVE3N0RIQkxTUU40LW1GNUE5ZjRCNHNaNGZPR042UU1IU3htVm5mUDF1dGJsMUdEVzJCVWF0TkI5WWlVQ0FPXw?oc=5)
+
+---
+
+### [Person suffering anaphylaxis at W 40th St and 8th Ave, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEwxOWVyU1JsLXhuS2c4aE4zbTllbHBvZUpKcDV2OGc5SjdPeGZOUWNTbzNLNm0ySnhvUE9xbzBiVzJBc2hYYWJCYkRLQkVrQlYzQ2xQUV91UFE4TnFwdm1laWt1VDhOaFUzZHY3NFhRM3p5YmZmdHdXUjB1LWpCUEpkQ2xlVXMteTdsaGI1NmhJclF4THlhZXBHMkdzNURraVJBNERyQ3c3dThYeU8xOTk2Mzg5Zll1V0lrZ2hLUnAwRUwtZ0RYdWZBTQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEwxOWVyU1JsLXhuS2c4aE4zbTllbHBvZUpKcDV2OGc5SjdPeGZOUWNTbzNLNm0ySnhvUE9xbzBiVzJBc2hYYWJCYkRLQkVrQlYzQ2xQUV91UFE4TnFwdm1laWt1VDhOaFUzZHY3NFhRM3p5YmZmdHdXUjB1LWpCUEpkQ2xlVXMteTdsaGI1NmhJclF4THlhZXBHMkdzNURraVJBNERyQ3c3dThYeU8xOTk2Mzg5Zll1V0lrZ2hLUnAwRUwtZ0RYdWZBTQ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNelNVNURBZmZGYU9oQWR2WkczMU1VVFhGSFhKWXprY25HaHc1NWhLSFhxTzl0dEd5Nzh6SXdvQ0tDMzhkd3NicF9WQzlrdllMeG1aandJUmJsc1lpak40dUxxcHlaX1lTbmFpWU1mbGJlTkppSGRnLS04RmozTkw1d0hGVE9qYWJIWnBITDNoQ2FJSmd1QVkxT3plUmk1UFJMbEpyNG5Id2Iwemlkdlgzc0VjOFh3N1NOSEVmckZRNWEtY2l0bWhN?oc=5)
+
+---
+
+### [87-year-old woman with altered mental status and anaphylaxis, Woodcliff Lake NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdHg2YUN4eG1xa2FJbndoQXdIWmhlU0FTaXBjUnZyTWZPRktrRGpmTUpwNVdsem9OVnVHU200VHQxY01rcUVCeVRKSXd0NW1waHZlS0V1VWVjZHVNdEJrQWhQb1d0V3JoZWtsMVZYeXEyaFVyNWZWejhsbmxhbmtoYS12ZHJYT2VCOTJsSGRzQ3BaUXItcVR5a08tdHhtVnV5WmxZT3dyQ1Jzbjl1N0lSemp5ZmdLRlRWcXYzc25LWTZUQVhENnVrSG43MXlYMVJNb1E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdHg2YUN4eG1xa2FJbndoQXdIWmhlU0FTaXBjUnZyTWZPRktrRGpmTUpwNVdsem9OVnVHU200VHQxY01rcUVCeVRKSXd0NW1waHZlS0V1VWVjZHVNdEJrQWhQb1d0V3JoZWtsMVZYeXEyaFVyNWZWejhsbmxhbmtoYS12ZHJYT2VCOTJsSGRzQ3BaUXItcVR5a08tdHhtVnV5WmxZT3dyQ1Jzbjl1N0lSemp5ZmdLRlRWcXYzc25LWTZUQVhENnVrSG43MXlYMVJNb1E?oc=5)
+
+---
+
+### [Don't underestimate itching after taking medication; the risk of anaphylactic shock is life-threatening.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWNmY3JtdUxVcUUycTQ0NlVoN0hvNHpZWlBieDRpNDFHbnhHejJ6dncxeDRCWFpOby1GdTlnTmpzdjhEaGRwT3lFVnBiMUNPaUhtaWF1ZFYyZm9qOURDeWk5QmRYcHQ5STJEejBTTlpVNHN5RnVIekVGTTRQNE5Gd1drcDJaN20ya2hHdlhsZi1NM2sxTFQ0YTdKSG9GeTFB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWNmY3JtdUxVcUUycTQ0NlVoN0hvNHpZWlBieDRpNDFHbnhHejJ6dncxeDRCWFpOby1GdTlnTmpzdjhEaGRwT3lFVnBiMUNPaUhtaWF1ZFYyZm9qOURDeWk5QmRYcHQ5STJEejBTTlpVNHN5RnVIekVGTTRQNE5Gd1drcDJaN20ya2hHdlhsZi1NM2sxTFQ0YTdKSG9GeTFB?oc=5)
+
+---
+
+### [Video: Ex-WWE star Eva Maria hospitalized after 'anaphylactic shock' - Daily Mail](https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2hkY2xkZVg2emdDeVNnSHFxVlhuQllKR2ZCWUJBZ0FmalRKekJfMGg2YkZaTVptUTRKUVR4VWFLN2xxS3ROajkwOVdLbUtPQ0I4TWJPYkExU1pLMzhUUTRKWk5KWVlCWjZFRDBDeXh3ck96RnVkcVdFYXpNVEFXWXM3SUxHYnZsZlNlV05yS3Bhdno4NU41U09FRDhiMjNaXzdlZWpsOXl2WHYyenFneFh4MVhOaDJlQXo5ZQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2hkY2xkZVg2emdDeVNnSHFxVlhuQllKR2ZCWUJBZ0FmalRKekJfMGg2YkZaTVptUTRKUVR4VWFLN2xxS3ROajkwOVdLbUtPQ0I4TWJPYkExU1pLMzhUUTRKWk5KWVlCWjZFRDBDeXh3ck96RnVkcVdFYXpNVEFXWXM3SUxHYnZsZlNlV05yS3Bhdno4NU41U09FRDhiMjNaXzdlZWpsOXl2WHYyenFneFh4MVhOaDJlQXo5ZQ?oc=5)
+
+---
+
+### [A bee sting caused anaphylactic shock in a 91-year-old man.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU05qbWZ4d1VMWjFzLVBDTHJuODVtN1o5WFJ0MVNBcW9hYXR1akk1YnE3RHNwNUJfWko4ckpoZjVOU01xbXRzUmJKTm1Ibnp0c21YaFotU0ZsM29ZVWVhM2VRc0tWd2VwYVM3cG5jdlRIY2RHUkhLbF9vUUJtQUU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU05qbWZ4d1VMWjFzLVBDTHJuODVtN1o5WFJ0MVNBcW9hYXR1akk1YnE3RHNwNUJfWko4ckpoZjVOU01xbXRzUmJKTm1Ibnp0c21YaFotU0ZsM29ZVWVhM2VRc0tWd2VwYVM3cG5jdlRIY2RHUkhLbF9vUUJtQUU?oc=5)
 
 ---
 

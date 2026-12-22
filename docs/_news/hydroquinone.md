@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroquinone. 4 predicted indications."
 permalink: /news/hydroquinone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Hydroquinone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Hydroquinone?">
-<strong>Hydroquinone</strong> currently has <strong>1 news articles</strong>, with 4 predicted indications.
+<strong>Hydroquinone</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Hydroquinone with the latest
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li>seborrheic keratosis</li>
+<li class="indication-matched">seborrheic keratosis<span class="indication-tag">📰 age spots</span></li>
 <li>vulvar inverted follicular keratosis</li>
 <li>exanthem (disease)</li>
 <li>lichen disease</li>
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Hydroquinone with the latest
 <p><a href="{{ '/drugs/hydroquinone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Women over 50 rave about this anti-aging neck serum: 'Age spots, crepey skin, and lines are gone!'](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xsbFVEY0V0ZzFES21jTjdMWkZ6RndrU1Z5Qzllem00R3QxRXNlY3NJT2FuZlk4Vjd0RXVCMW5USFdTX1Z4SHpLOE52UnJXcDVBVlU5SUx3VXgtQlh2U1VjZW1IWmVFOVladEp0eUZPUHVONE9qWUwzMFcybXNDdzNod2hPTW96Ym10MVFvZTFEcC13OGJ1T05TV29HcmZJeU51c1YtX29yemZ6dVNXVFg2UFVsOUFNWkM3YVJnMmpoZXdzZ2dBZEdsdzlmYzlnYlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xsbFVEY0V0ZzFES21jTjdMWkZ6RndrU1Z5Qzllem00R3QxRXNlY3NJT2FuZlk4Vjd0RXVCMW5USFdTX1Z4SHpLOE52UnJXcDVBVlU5SUx3VXgtQlh2U1VjZW1IWmVFOVladEp0eUZPUHVONE9qWUwzMFcybXNDdzNod2hPTW96Ym10MVFvZTFEcC13OGJ1T05TV29HcmZJeU51c1YtX29yemZ6dVNXVFg2UFVsOUFNWkM3YVJnMmpoZXdzZ2dBZEdsdzlmYzlnYlE?oc=5)
+
+---
+
+### [Shoppers Look Younger Than Their Little Siblings Thanks to This $12 “Magic Potion” for Skin That Fades Age Spots - Real Simple](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFBiUkVvSl9SZFNTeTRoQjJ3WkNUU1VaY2ZCd0twWFRxbHViMVF1NVMxQXBzaXRKcnBmN0h6RFpqMnZ3T3JWUzlCZzgwNVJJSXBCdF90MEx1N0E4NGY0N3VHQ0tuV2lkMzFXZDlESFpWUzRVX01udHhydHFHX0lHazNDYTc1WkgyOUR2VmFNMmdtM2JIYUFZV1RLQzlUcHFNY0hzVQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [Real Simple](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFBiUkVvSl9SZFNTeTRoQjJ3WkNUU1VaY2ZCd0twWFRxbHViMVF1NVMxQXBzaXRKcnBmN0h6RFpqMnZ3T3JWUzlCZzgwNVJJSXBCdF90MEx1N0E4NGY0N3VHQ0tuV2lkMzFXZDlESFpWUzRVX01udHhydHFHX0lHazNDYTc1WkgyOUR2VmFNMmdtM2JIYUFZV1RLQzlUcHFNY0hzVQ?oc=5)
+
+---
 
 ### [FDA Advisory No.2026-1962 || PRODUCT RECALL OF AFFECTED BATCH OF BEAUTY&U HIKARI SKIN ESSENTIALS ULTRAFRESH REJUVENATING TONER DUE TO THE PRESENCE OF TRETINOIN AND HYDROQUINONE](https://news.google.com/rss/articles/CBMiogJBVV95cUxORkFMZmIxUkxJNk1OZE1fQXdoM2cyRVpJZjU4S1gtQnFOZTJZeGZWeTE0bXdOeWc5REtoc3JOaEVjbkhfcGxJYkNjRWcxUEloNTc0bm9MN29JemZjLU93a29SZUptYUgxaHJxWVFRQjdHU25KQUFHcWtNMnJGc0lYeHYxOWI2NzhxUl8yZEFEVjhnWDFjTnl1dU5aaTEyMnFXdjJYRFFvTWpqR0p2LVRkQkVwbDRyQVhxNnFZd1ZRQzBiMFEwcEtQYUpXb0c3Wkh6WWxpWTU0RHBwUXRhWnQzTE1USzBtRmpwYmxlOWxhQjBzZWVBaDEzcC1BTGh5aDRZM2d4WFdIaTQ5UFdGdDRDOGFFTURPWWtYajRFcWN0ZHh2dw?oc=5)
 

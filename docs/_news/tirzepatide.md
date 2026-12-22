@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tirzepatide. 0 predicted indications."
 permalink: /news/tirzepatide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Tirzepatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Tirzepatide?">
-<strong>Tirzepatide</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Tirzepatide</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Tirzepatide with the latest 
 <p><a href="{{ '/drugs/tirzepatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [What are the worst side effects of taking Tirzepatide? Endocrinologist Tells Who Should Avoid This Drug](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdGlFOEdLUHhzcldyc3BlUDYySU00RUpLU29uaHdoXy0tV2wwampfR1Z2ZTJoSE5yaUszaFV2eVZMdy1Ua2ppNjlTX2gwOTJ1THloMUMzZ0FFdi0zakc0SUMxdU56U281RzFzcWZVQ1g3MDVwcC1JRG91Wm83bkhIU2t0Z1UwS0hPd0FXb2VOejFkenAwMDdhNUdydWVCMXJraXhobHpfREM1UQ?oc=5)
 
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Tirzepatide with the latest 
 <span class="news-basis">Link: “tirzepatide” → the news mentions this drug</span>
 
 Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdGlFOEdLUHhzcldyc3BlUDYySU00RUpLU29uaHdoXy0tV2wwampfR1Z2ZTJoSE5yaUszaFV2eVZMdy1Ua2ppNjlTX2gwOTJ1THloMUMzZ0FFdi0zakc0SUMxdU56U281RzFzcWZVQ1g3MDVwcC1JRG91Wm83bkhIU2t0Z1UwS0hPd0FXb2VOejFkenAwMDdhNUdydWVCMXJraXhobHpfREM1UQ?oc=5)
+
+---
+
+### [Three Cushing’s Cases Raise Questions About Tirzepatide’s Effects](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGtRVVlWaUN4S2tFUWkwb3ZCLUFBRzlKMmh4ano2azhqNFRnOWlta0xNWTFieC1LSmVFMGgwN2JFYWF6Mm5hamNwem9seEpteVpCaS1NVmtNRldXbXBJVy1EV0FzSU1PLW5VV3Z4RnJxMk4zQjhsaUQ4VE4xU2I0cTVLQ2pvdVR0Tk1ONFQxZ1NWQQ?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Tirzepatide</span>
+
+<span class="news-basis">Link: “tirzepatide” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGtRVVlWaUN4S2tFUWkwb3ZCLUFBRzlKMmh4ano2azhqNFRnOWlta0xNWTFieC1LSmVFMGgwN2JFYWF6Mm5hamNwem9seEpteVpCaS1NVmtNRldXbXBJVy1EV0FzSU1PLW5VV3Z4RnJxMk4zQjhsaUQ4VE4xU2I0cTVLQ2pvdVR0Tk1ONFQxZ1NWQQ?oc=5)
 
 ---
 

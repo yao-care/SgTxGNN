@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Vinpocetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>27 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <li>myocardial ischemia</li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
 <li class="indication-matched">lissencephaly<span class="indication-tag">📰 smooth brain</span></li>
-<li>alexia</li>
+<li class="indication-matched">alexia<span class="indication-tag">📰 alexia</span></li>
 <li>respiratory malformation</li>
 <li>Rienhoff syndrome</li>
 </ul></li>
@@ -39,15 +39,35 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (27)
 
 ### [All Saints Home marks 40 years with shift to more personalised eldercare, expanded dementia care](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
 
-2026-12-21 <span class="news-indication-tag">dementia</span>
+2026-12-22 <span class="news-indication-tag">dementia</span>
 
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
+
+---
+
+### [Lamiss Houas vs Alexia-Shara Iancu Prediction & Odds - Tennis - OG Prediction Markets](https://news.google.com/rss/articles/CBMif0FVX3lxTE9VbHp3eGdIQXoxeVBoUDNCMXFHZU5PRUZhWmkwVkRYelllUlFpcTAwcUo1dWs4d1AzZlFtUzAzLUNWa2cwUzI5dTNpYmpxakFwNUpIZ0w1Q0tYdzdNSmIyLWl2clNMeFhPdGkxWEU3SE9XMHRxZ2VmNmRPN0hHd2s?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [OG Prediction Markets](https://news.google.com/rss/articles/CBMif0FVX3lxTE9VbHp3eGdIQXoxeVBoUDNCMXFHZU5PRUZhWmkwVkRYelllUlFpcTAwcUo1dWs4d1AzZlFtUzAzLUNWa2cwUzI5dTNpYmpxakFwNUpIZ0w1Q0tYdzdNSmIyLWl2clNMeFhPdGkxWEU3SE9XMHRxZ2VmNmRPN0hHd2s?oc=5)
+
+---
+
+### [Women's football 2026 Wrapped: From Alexia Putellas' blockbuster transfer to Jamaica stunning the USA](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcFZwUVJqQ3VuQ0VwU05CcVhPQmpsdUZJbkd1MVJnWnZGUm95QXlZYXg0Q0RkME8wVF9tX1lkaGJ0QUNoTnJyWXpsaXJnN2N5dEI5WndDYUlkUG5tNjRXZGVSdzMtVmpwQmkyRExWUmF0VUMzd0l2QTNVRlFtdTBuWHVlTU05dV9OcjQtTnlHYVpCcE1SZElBMW1jaHpvdzI4QU5nRlpOVVQwX2hyZTJHRUdZM01qdWlpbFAwb3BCUG4zUGE2QnhsbnRTbUdJdGxNYjhlSA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [FourFourTwo](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcFZwUVJqQ3VuQ0VwU05CcVhPQmpsdUZJbkd1MVJnWnZGUm95QXlZYXg0Q0RkME8wVF9tX1lkaGJ0QUNoTnJyWXpsaXJnN2N5dEI5WndDYUlkUG5tNjRXZGVSdzMtVmpwQmkyRExWUmF0VUMzd0l2QTNVRlFtdTBuWHVlTU05dV9OcjQtTnlHYVpCcE1SZElBMW1jaHpvdzI4QU5nRlpOVVQwX2hyZTJHRUdZM01qdWlpbFAwb3BCUG4zUGE2QnhsbnRTbUdJdGxNYjhlSA?oc=5)
 
 ---
 
@@ -58,6 +78,46 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-ol
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [PLOS](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTR1U2NwaVNDcV9RRk8yT0xjUXRMY0ZaYjBiSGstcmd5Skg2YlRqanNIdlhTNjdfcjhhY1g4d1U2ejVRMmhJdUloaVVfWUFJVVpKQWdrYlNOYnpBM00tcmZCTlIydkFYVktyM19RV28wek9xTW5QbUpCNUU3b2h2UVJkSDZTU1NIV25ZNUNZQQ?oc=5)
+
+---
+
+### [Alexia Gassett, Florida Gators, F - 2024-25 Game Log - NCAAW - CBS Sports](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOElVemFvOXRKTV9CS0xVNXd1UjNDR2JnbkJzRG1sWnZ1Q0JDVWstb0dyYWVxTmowVXozR0N3dkFVVkhXQ3kxYnNxSEFmQlc1QzBhbzVjMzhaVGRKM2RuNHM2TVlHTWVDdXJOcnAzRmRXREpjOUJiaHdJeDQ3RTRnb19DUmZJX3V6dEhqOUNnRjBXRHQ4ZnJJUg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOElVemFvOXRKTV9CS0xVNXd1UjNDR2JnbkJzRG1sWnZ1Q0JDVWstb0dyYWVxTmowVXozR0N3dkFVVkhXQ3kxYnNxSEFmQlc1QzBhbzVjMzhaVGRKM2RuNHM2TVlHTWVDdXJOcnAzRmRXREpjOUJiaHdJeDQ3RTRnb19DUmZJX3V6dEhqOUNnRjBXRHQ4ZnJJUg?oc=5)
+
+---
+
+### [Alexia Thomas - Sports Illustrated](https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFFybTdkY0hyVzZqQWV0MnNEN1RKYkNkQlF6aGRXWlgwSVhxYVlPUHRrVFpqMTFzMUlEOWhfNnpIVkRqVlE4ZzhxOWtFV1hYc3pHTTh3RVJ2VWpQUFN4VHF6UkZRUWNwTEI2Q1A1WE40WlJwOWJwUmdtS1o5OGp0TEd0MkN3ODRBRlRvOTYzaGdmeGtSMExCZHFoMVQ2dklzcGpIcHYwSnNwRGRvNjMzZ1d5VG9WU1k?oc=5)
+
+2026-12-20 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [Sports Illustrated](https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFFybTdkY0hyVzZqQWV0MnNEN1RKYkNkQlF6aGRXWlgwSVhxYVlPUHRrVFpqMTFzMUlEOWhfNnpIVkRqVlE4ZzhxOWtFV1hYc3pHTTh3RVJ2VWpQUFN4VHF6UkZRUWNwTEI2Q1A1WE40WlJwOWJwUmdtS1o5OGp0TEd0MkN3ODRBRlRvOTYzaGdmeGtSMExCZHFoMVQ2dklzcGpIcHYwSnNwRGRvNjMzZ1d5VG9WU1k?oc=5)
+
+---
+
+### [Alexia Umansky Weight Loss and Fitness: How Exercise and Lifestyle Changes Have Shaped the Buying Beverly Hills Star’s Physique](https://news.google.com/rss/articles/CBMixgJBVV95cUxPTk1FT0NtN18yYl9QUDZxWGZBdTNsc3R4ZFVQbjF1Q3hUMHZsc21FZGlKSEM3LTN1ZGd4S2ppMHpxSEl1V2hWTzBnMXdOQ0xiZjlIZ3hlSkZrV0VLd1NEakRjUUVUMjhWUFN5VkhmT2FsdWtQRmx5TEVxdHR1NG9ndnptTXYzcTdaX1dsV1pmaGRvbjZjcUhabkxzdUFZUWFVUXRrUUQ5UDZ1ZUV3S05MZ3Y5c181T0tiWmd2NG5hTXd0NDhPc2pnZHN3SjViLThXS25QWEthMEVfdnV3SkZLeUQ4UURseTJNRWxGaDd5blBvaHNSaFFXLW1wRFNaaG1PQkx3dU54c0RMZVVCR0d5Vkx6cWZHZENZSXNaaFkwZUdYNmk4MVYxdkNHb3g2Uk5nXy0zTktQQXNDSG9YaFY5WlM2TEZ5dw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMixgJBVV95cUxPTk1FT0NtN18yYl9QUDZxWGZBdTNsc3R4ZFVQbjF1Q3hUMHZsc21FZGlKSEM3LTN1ZGd4S2ppMHpxSEl1V2hWTzBnMXdOQ0xiZjlIZ3hlSkZrV0VLd1NEakRjUUVUMjhWUFN5VkhmT2FsdWtQRmx5TEVxdHR1NG9ndnptTXYzcTdaX1dsV1pmaGRvbjZjcUhabkxzdUFZUWFVUXRrUUQ5UDZ1ZUV3S05MZ3Y5c181T0tiWmd2NG5hTXd0NDhPc2pnZHN3SjViLThXS25QWEthMEVfdnV3SkZLeUQ4UURseTJNRWxGaDd5blBvaHNSaFFXLW1wRFNaaG1PQkx3dU54c0RMZVVCR0d5Vkx6cWZHZENZSXNaaFkwZUdYNmk4MVYxdkNHb3g2Uk5nXy0zTktQQXNDSG9YaFY5WlM2TEZ5dw?oc=5)
+
+---
+
+### [Read News and Stories about Alexia González-Sevilla](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Yd3Boem90eGZOYkVSV0FTNUoxRFdNVERDcm5KYndxY0hwenhzNjFRNU9EOU5zLTlrWjJuekVIaVRLVkMxbUpOWk9adjgybV9adUF5TVZEbXYxYWVVTnc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Yd3Boem90eGZOYkVSV0FTNUoxRFdNVERDcm5KYndxY0hwenhzNjFRNU9EOU5zLTlrWjJuekVIaVRLVkMxbUpOWk9adjgybV9adUF5TVZEbXYxYWVVTnc?oc=5)
 
 ---
 
