@@ -3,9 +3,9 @@ layout: default
 title: "postmenopausal osteoporosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about postmenopausal osteoporosis. 2 articles, 3 related drugs."
+description: "Health news about postmenopausal osteoporosis. 2 articles, 4 related drugs."
 permalink: /news/postmenopausal-osteoporosis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 ---
 
 # postmenopausal osteoporosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about postmenopausal osteoporosis?">
-<strong>postmenopausal osteoporosis</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>postmenopausal osteoporosis</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

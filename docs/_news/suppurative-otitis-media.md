@@ -3,9 +3,9 @@ layout: default
 title: "ear discharge (suppurative otitis media) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ear discharge (suppurative otitis media). 1 articles, 2 related drugs."
+description: "Health news about ear discharge (suppurative otitis media). 1 articles, 3 related drugs."
 permalink: /news/suppurative-otitis-media/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # ear discharge (suppurative otitis media) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about ear discharge (suppurative otitis media)?">
-<strong>ear discharge (suppurative otitis media)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>ear discharge (suppurative otitis media)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

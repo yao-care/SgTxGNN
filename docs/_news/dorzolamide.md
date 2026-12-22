@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">congestive heart failure<span class="indication-tag">📰 congestive heart failure</span></li>
 <li>acute pulmonary heart disease</li>
@@ -88,6 +88,16 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWwxX1IwaWR
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+---
+
+### [Dermatologist Shares Hair Loss Treatments for Men and Women](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOHFjUUJfVWpHYkRDRVRzVF9EZ0xQMFhuZGVjR3czbl8ta0w5RU5FQ3psM2I3WlpITmpUcnB5cVRlSGVIRmJQV051Z2lnSDNLR2NDYVVxZGFnV2xYNTN0TWlmNURGVUl2STFISGtFbTBVOWw3OWVZeTh0NnVTOXg3WGpxakdBT3VNcEttRGVpYVl6YXc3b1hLRmFR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [TODAY.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOHFjUUJfVWpHYkRDRVRzVF9EZ0xQMFhuZGVjR3czbl8ta0w5RU5FQ3psM2I3WlpITmpUcnB5cVRlSGVIRmJQV051Z2lnSDNLR2NDYVVxZGFnV2xYNTN0TWlmNURGVUl2STFISGtFbTBVOWw3OWVZeTh0NnVTOXg3WGpxakdBT3VNcEttRGVpYVl6YXc3b1hLRmFR?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [SMH.com.au](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOG
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SXzBXbW1sOVEzRGVOdENESjdwSjVMV1VoVEVfRUJhOEV0NmhRcWVldGZub0ZnRlpXWHdrajNmZk1sbEdXV2lmSkh0WU12NU9XTFVWWjRuWWlaZzlUVUVj?oc=5)
-
----
-
-### [The 4 Best DHT-Blocking Shampoos to Fight Hair Loss](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mWThNOEtvT3oyTkUxekZlTXJ4VUl0MklPT2w5SmZSOEJuSG02RHZxWVFRVFAzOWNhdzZGNm01S2V0aUQ1ZFZFZ19pWUs2Qi15RkxXRjA1UGdFTmI5QTVWNzYtYS1qN0prWVdv?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Healthline](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mWThNOEtvT3oyTkUxekZlTXJ4VUl0MklPT2w5SmZSOEJuSG02RHZxWVFRVFAzOWNhdzZGNm01S2V0aUQ1ZFZFZ19pWUs2Qi15RkxXRjA1UGdFTmI5QTVWNzYtYS1qN0prWVdv?oc=5)
 
 ---
 

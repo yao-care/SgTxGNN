@@ -72,6 +72,36 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/adding-imm
 
 ---
 
+### [Warning: Persistent tinnitus and hearing loss in one ear could be signs of a nerve tumor.](https://news.google.com/rss/articles/CBMiogFBVV95cUxObnFRS2x3d0ZiSTNWX0J5eDNGalJKeDVJOVVuZ2VLZTctZklrb0JSZGFkb3lDZ3VMakk0VHlLX3NGdGxlNUNVS05ySjgtZEVnZzlhZzhaSi1SdTA2NUFNNnBfaDRjNmp1UmZnektieDBVdDVobWhVMFhoU3BkODYwX0s4OXIxSTA3dHJqaHRnMmtpd1g2ejg1OGhydFpBQjZ5VFE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxObnFRS2x3d0ZiSTNWX0J5eDNGalJKeDVJOVVuZ2VLZTctZklrb0JSZGFkb3lDZ3VMakk0VHlLX3NGdGxlNUNVS05ySjgtZEVnZzlhZzhaSi1SdTA2NUFNNnBfaDRjNmp1UmZnektieDBVdDVobWhVMFhoU3BkODYwX0s4OXIxSTA3dHJqaHRnMmtpd1g2ejg1OGhydFpBQjZ5VFE?oc=5)
+
+---
+
+### [Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
+
+---
+
+### [Thinking her tinnitus was due to age, the 49-year-old woman discovered a tumor on the eighth cranial nerve.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYm1nQzlXc09qeGxmNF9CVUdkdDBsaGg5eENlcldEdlVuQlpqXzRsOW54LUpjeXlVeFozS2NSWGVuV3gzamt0OUZpNXRlZl9kSDgzSU5PWEpFUEJFREh0RFhWSGJwRk1RX0lhaUdxcWdVWmpmYjBybC1HcDhEY241ak4tT1B4bWs0cUhBUDdRUFFqWnRzU0MxMk5BUHpYaFFNTjg4LVI4NA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYm1nQzlXc09qeGxmNF9CVUdkdDBsaGg5eENlcldEdlVuQlpqXzRsOW54LUpjeXlVeFozS2NSWGVuV3gzamt0OUZpNXRlZl9kSDgzSU5PWEpFUEJFREh0RFhWSGJwRk1RX0lhaUdxcWdVWmpmYjBybC1HcDhEY241ak4tT1B4bWs0cUhBUDdRUFFqWnRzU0MxMk5BUHpYaFFNTjg4LVI4NA?oc=5)
+
+---
+
 ### [Top 5 Most-Read Evidence-Based Oncology™ Articles of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQW9LalQwMVNZMmJnR0RhWUY4OFF6Sk5MelZ2S2pMYXZKb1ozb2VDdkJEejVpZ0JROVVXUnR1X196Wk5UVTR5dmtZY1N4azBxODV2ZTNuT09TMUxnSDhMcXNiZkQzU2lUSHg4QjZDaHpMaDdtLUtkekducFZsZXZ3c2NjdE1PMHFPa0E?oc=5)
 
 2026-12-21 <span class="news-indication-tag">oncology</span>
@@ -509,36 +539,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFhNkFKO
 <span class="news-basis">Link: “carcinoma” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [TipRanks](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUHdQa0lZTXB0UXhkUnlyZHotYVlfYXlCV3B1WWVfNHM4TVcwc3hLRUFzWGRCczJIQlNhQUg5TmxZSmJkSy1PdnNJd0NLZ0xBTzl2ZEVUYVNqNzBqS0lwQUlBS251YnNWcFBKMGhuNEpJNTNlc2pVWEtLczdjTE1RSDlDT2tHdmgyY2NXYXlCODljdFJkeF9VbnRtN0JhakdqV3pxY0pwT2dtN0NNSjRnSFNLTHNJTkRuZjdrLXlrVFhaczBMay1YTXhHUDhnUHNrNmVNOXAwZC13bVZ1WVQxWk83Mk9Rczkw?oc=5)
-
----
-
-### [Sudan Restores Cancer Treatment with IAEA Support - International Atomic Energy Agency](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcG5TQ2d2TExLN0M5ZUFYZU9mSW1SLW0yWTdIZmF0Ri1mNmpsejVLTDBkM01UVm1DaG5jclVyZndXbENRS1NJREtqVDVDaXQ4VWhiLWJ1VzFEcEtfeDhMYzNnNFNJTkVUeHhVbExCemR3ZFpoeWlZclE0eldFdDk1YWR0Tng3VWV0Um54MXZnSWlCX1BNVVdWSGI0Yw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [International Atomic Energy Agency](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcG5TQ2d2TExLN0M5ZUFYZU9mSW1SLW0yWTdIZmF0Ri1mNmpsejVLTDBkM01UVm1DaG5jclVyZndXbENRS1NJREtqVDVDaXQ4VWhiLWJ1VzFEcEtfeDhMYzNnNFNJTkVUeHhVbExCemR3ZFpoeWlZclE0eldFdDk1YWR0Tng3VWV0Um54MXZnSWlCX1BNVVdWSGI0Yw?oc=5)
-
----
-
-### [Residents concerned as cases of rare cancer emerge in Riverside County](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [KTLA](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5)
-
----
-
-### [A prospective cohort validation study of a multivariable algorithm ASAP for risk stratification of hepatocellular carcinoma surveillance](https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjNtSlFqUTgtWlBPSUU5RS1rQUZHSFo1bG9Mcmw4TS1VSFpSTWc4TC15SWVDcF9HajZlbWhKVmNUN09sa1pZdXFKMk52ZDdiRElwY1NhSnJkdFRDUFFsYW5lWktnLWs1bmZ0c3Zza2lzajZISks5TzR6NURscmtGUnJyZWVsQ3RvNl94Ry1xZWwyRWtucm1SOXU1RGgteEJ0cHFmN2d5TEg2WDJmcnJXdENTVkpFaTl4N2xjcw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjNtSlFqUTgtWlBPSUU5RS1rQUZHSFo1bG9Mcmw4TS1VSFpSTWc4TC15SWVDcF9HajZlbWhKVmNUN09sa1pZdXFKMk52ZDdiRElwY1NhSnJkdFRDUFFsYW5lWktnLWs1bmZ0c3Zza2lzajZISks5TzR6NURscmtGUnJyZWVsQ3RvNl94Ry1xZWwyRWtucm1SOXU1RGgteEJ0cHFmN2d5TEg2WDJmcnJXdENTVkpFaTl4N2xjcw?oc=5)
 
 ---
 

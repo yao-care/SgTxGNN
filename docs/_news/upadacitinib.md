@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Upadacitinib. 2 predicted indications."
 permalink: /news/upadacitinib/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Upadacitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Upadacitinib?">
-<strong>Upadacitinib</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Upadacitinib</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Upadacitinib with the latest
 <p><a href="{{ '/drugs/upadacitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Upadacitinib vs Abrocitinib Acne Findings: Diego Ruiz Dasilva, MD - HCP Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTVMcExQQWVld1E5RWtCczExRVNjYzZ6UHNfUUFEUmROSERCaFliV2MzWDM0WHBzUWtDSDZkQUxyVFhmbHZrNEFmdkZKOGpJVlZoSGRFOWNEcV9SaW5mdmJHU0VlUm9EMzVnamNTakw2dlFJSUxBRnVRcHFiUlFyYWZuZ0x4Xzd6Vjdzdk1hT3UyRGxzTFZ3?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Upadacitinib</span> <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Link: “upadacitinib” → the news mentions this drug</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTVMcExQQWVld1E5RWtCczExRVNjYzZ6UHNfUUFEUmROSERCaFliV2MzWDM0WHBzUWtDSDZkQUxyVFhmbHZrNEFmdkZKOGpJVlZoSGRFOWNEcV9SaW5mdmJHU0VlUm9EMzVnamNTakw2dlFJSUxBRnVRcHFiUlFyYWZuZ0x4Xzd6Vjdzdk1hT3UyRGxzTFZ3?oc=5)
+
+---
 
 ### [AbbVie’s Upadacitinib hits week 16 endpoint in Phase 3 Hidradenitis Suppurativa trial - Indian Pharma Post](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSV9Bamc1Zy1SMEFESHhQWmRDcE9uUkg1aVR4eFZ0WjdNb0RJTEVmeEFNRi1WYkZ1REswaDV5LVdkVUpqQ3diOWpwQktRSGNJeWF1SC00bW13QUhxeEhQajBUUU1NUWkwYlZoclhtTWpwRWtaUWZmTThET1drU1E1TEdyUmFsaGNVSkVJY0NHRF94eUZ6U0p5TG5JckEzd0YtNkxnS2pwOWxKMFpFUDZneF9pM09tajktd0ZmRmtJQUVtYW5Xc1R4RDU3RTNFc0lRUFJxb1hB0gHcAUFVX3lxTE1Odk5VT1hMVTJaazBEUWJ4TG5VWU1RT3pqa012ZFZqX0FZQXozS0pqdmU0ZENrVWVLY1NHS1VkOGg1NU8zRXYwWm4wNUYxaTBlMHMxdVlmdXhqVWhzbGwzQnNqU29YeGJoMnFQenplS1JrYzlKa2NIV25HUmdIc1Jza21lb0ZWX3BSenpadlROYVRmbnR1U0N4VE91Mzk0OW0xaXFSMmN0azVFb1NwV1hQVGJKVG0wOFB1akZQaGFuT3d2UU14RGh0b1F0UGdSX1lZdTZIZVptN1RPcEM?oc=5)
 

@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Dobutamine with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -91,6 +91,16 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWwxX1IwaWR
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+---
+
+### [Dermatologist Shares Hair Loss Treatments for Men and Women](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOHFjUUJfVWpHYkRDRVRzVF9EZ0xQMFhuZGVjR3czbl8ta0w5RU5FQ3psM2I3WlpITmpUcnB5cVRlSGVIRmJQV051Z2lnSDNLR2NDYVVxZGFnV2xYNTN0TWlmNURGVUl2STFISGtFbTBVOWw3OWVZeTh0NnVTOXg3WGpxakdBT3VNcEttRGVpYVl6YXc3b1hLRmFR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [TODAY.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOHFjUUJfVWpHYkRDRVRzVF9EZ0xQMFhuZGVjR3czbl8ta0w5RU5FQ3psM2I3WlpITmpUcnB5cVRlSGVIRmJQV051Z2lnSDNLR2NDYVVxZGFnV2xYNTN0TWlmNURGVUl2STFISGtFbTBVOWw3OWVZeTh0NnVTOXg3WGpxakdBT3VNcEttRGVpYVl6YXc3b1hLRmFR?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Australian Journal of Pharmacy](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Wareable](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
-
----
-
-### [Suicide warning for men’s baldness, prostate medications: finasteride and dutasteride](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Dutasteride</span> <span class="news-drug-tag">Finasteride</span> <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [SMH.com.au](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5)
 
 ---
 

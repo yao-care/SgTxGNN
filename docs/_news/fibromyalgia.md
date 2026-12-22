@@ -3,9 +3,9 @@ layout: default
 title: "fibromyalgia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fibromyalgia. 5 articles, 3 related drugs."
+description: "Health news about fibromyalgia. 5 articles, 4 related drugs."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # fibromyalgia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about fibromyalgia?">
-<strong>fibromyalgia</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
+<strong>fibromyalgia</strong> currently has <strong>5 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

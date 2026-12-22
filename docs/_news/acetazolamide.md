@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [Top 5 Most Read Cardiomyopathy Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMifEFVX3lxTE1VRUlOS1BJNVRpbHZDQW9hWlItTjM1dlByTjlWcTByQThtR0ZsUHAzeEFSOWlOQzlsU1hGaTRLSk82M1Z2VzVrOFM0VUdjeHhqcm9DeEZVTVhWSnBzM1RTWmxIQTdxQmtUdkFKTlJHZVU1ckRyNUplTUFGOGI?oc=5)
 
@@ -71,6 +71,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnFqUj
 <span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT21BSW51RHF0MDN6RWd4c1Y0SXMyN01fTjI4NU1LcHVuVVVMbHdBd0JhbnFHSW9GTFhZMjBra2o2Nl9Ud3ZIUzRaSGtHSWwxYktydE9zQWNPbDlZbGloRlRmOU9INlpjWW10Y0FhSHdjLS1LYWNxTHg1YU9kWHIyZDRJc0NRbDBibWdDYk5PSjRzMkduR19EV1lRVi1XRlhJUXlodFpvaXZVam9VY0tuRU9HVWRyZ1dCQlVEMjRaUU5TMk5aX3UzZS1wSG5rQlMtUF83dTBCMW5DS2FWMzAtYl9BMTNMQWpqcUZrbnBMMUV1QQ?oc=5)
+
+---
+
+### [Eddie Guerrero Cause of Death: The Hotel Morning at 38, His Enlarged Heart and the Damage Sobriety Could Not Undo - The Union Star](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">enlarged heart</span>
+
+<span class="news-basis">Link: “enlarged heart” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5)
 
 ---
 

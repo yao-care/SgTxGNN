@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (29)
+
+### [Topical Treatments Shift Inflammatory Markers in Mouse Dermatitis Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjNfekhIRUpkTTJlbHFXNmFsVUNENFFxLUotWUpVajRya2ROR3ZNYUtjZmxTdDlTUTZ0ajNvMDVPMVFGaW9mcVVmeHhYV2ZiNjRHV1hfRE5FSHRRSTl1YURuOW5HU04wVzBWOHlWMHJnNnRaTUt1eU5QOXR5UFc0VnotNU5qSTRrR1VHeW9WU24zSW9VbXM0UjRjYVo?oc=5)
+
+2026-12-22 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjNfekhIRUpkTTJlbHFXNmFsVUNENFFxLUotWUpVajRya2ROR3ZNYUtjZmxTdDlTUTZ0ajNvMDVPMVFGaW9mcVVmeHhYV2ZiNjRHV1hfRE5FSHRRSTl1YURuOW5HU04wVzBWOHlWMHJnNnRaTUt1eU5QOXR5UFc0VnotNU5qSTRrR1VHeW9WU24zSW9VbXM0UjRjYVo?oc=5)
+
+---
+
+### [Active-Ingredient Emollient Improved Local Atopic Dermatitis Scores](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5)
+
+---
+
+### [How to Protect Your Vision From Atopic Dermatitis Eye Complications - Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUYyY3o1cmYwTFlkLThmampqV2pDOEZiSlhva2w3UVZTLVhmWGtuUWpjdldQcENBM0Q0ZVdTSVIwdWZ4TlFaa1VSX3BwVTJNYzAwVTA5Mkh4enh0M1lKS3hoV24yakhjNnl5bV9ldlhVWlczanQ2akJ4V1o3OGFRNDhFbw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUYyY3o1cmYwTFlkLThmampqV2pDOEZiSlhva2w3UVZTLVhmWGtuUWpjdldQcENBM0Q0ZVdTSVIwdWZ4TlFaa1VSX3BwVTJNYzAwVTA5Mkh4enh0M1lKS3hoV24yakhjNnl5bV9ldlhVWlczanQ2akJ4V1o3OGFRNDhFbw?oc=5)
+
+---
+
+### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+
+---
+
+### [Individualizing Atopic Dermatitis Treatment Across Age Groups - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktSRFVzLUR1RmZEbWIzSUdwOTh6Yk9OWkQ4TmJFNEpyVDlONEcxM2tNNDdBcUJFQTJKaG5SeGR5SHN5SWJWUHphbHNEVHpJMVZJeGZnS0lxbklJVUZpZXRuajE1NnZDVnFPSzViWVI3UHktU3JZeXY5MzZfdWxoQWFac2lxV3locU1FY3lvWE9vTXhJdDFIaDBlYkFYSGJ0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktSRFVzLUR1RmZEbWIzSUdwOTh6Yk9OWkQ4TmJFNEpyVDlONEcxM2tNNDdBcUJFQTJKaG5SeGR5SHN5SWJWUHphbHNEVHpJMVZJeGZnS0lxbklJVUZpZXRuajE1NnZDVnFPSzViWVI3UHktU3JZeXY5MzZfdWxoQWFac2lxV3locU1FY3lvWE9vTXhJdDFIaDBlYkFYSGJ0?oc=5)
+
+---
 
 ### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 
@@ -103,6 +153,16 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMimgJBVV95cUxPamdSWG
 
 ---
 
+### [The association between total IgE and treatment efficacy in atopic dermatitis: a systematic review.](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU2V1VHQwelQxc1BmRnpTeXctMTVTLVRQYnItdkU0M3VnQkIwSkE5M1hwVzJWdkRhWU16T2QyeDdrSlVzYkY4aXc1OVNoaE9lQmZrWFlNTkRGOVNqQTA4Y1F1T2Vnc3lTZHRYb0tGQTZXR3IyOG9TdUVFRVYtVW1CRXU2RThPTUFRSW1XZVRTN3pfTkJPTGdnclR5WVo0Q2RiZjRnSWc1eGsxTkZEUHo2UndCQ04zS1RMS1o2SEFIM2FoTkR4bHI0TERBdDlKOFl1UmlOZHhWTloxdWplZHdxS3NNNHo2aUpySWlHTlNsUFd1bjg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Vademecum](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU2V1VHQwelQxc1BmRnpTeXctMTVTLVRQYnItdkU0M3VnQkIwSkE5M1hwVzJWdkRhWU16T2QyeDdrSlVzYkY4aXc1OVNoaE9lQmZrWFlNTkRGOVNqQTA4Y1F1T2Vnc3lTZHRYb0tGQTZXR3IyOG9TdUVFRVYtVW1CRXU2RThPTUFRSW1XZVRTN3pfTkJPTGdnclR5WVo0Q2RiZjRnSWc1eGsxTkZEUHo2UndCQ04zS1RMS1o2SEFIM2FoTkR4bHI0TERBdDlKOFl1UmlOZHhWTloxdWplZHdxS3NNNHo2aUpySWlHTlNsUFd1bjg?oc=5)
+
+---
+
 ### [Atopic Dermatitis Patients Urged to Track Symptoms Between Visits](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sZE91X1BuaExNeDZVeDE0blhzN0VOYjNZLVJEN01zUnBGSTJOYnY3bXA0MDlZcFpUWlhBcFY5OVJTOWF6NDNCbnFNdw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
@@ -125,7 +185,7 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lI
 
 ### [Topical PDE4 Inhibition Evidence in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
 
-2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+2026-12-11 <span class="news-indication-tag">seborrheic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
 
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
@@ -135,7 +195,7 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUx
 
 ### [Topical Corticosteroid Stewardship in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
 
-2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+2026-12-11 <span class="news-indication-tag">seborrheic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
 
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
@@ -245,7 +305,7 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUx
 
 ### [Why Vehicle Design Matters for Seborrheic Dermatitis Topicals - Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3pobWhaUWJtVWZIbWZDTTlqWmtRRlJVS2pHZlZUQWZwSEdocGpucVY4NUhGME44YkJrQk5tS1hWNVUzRFlRZ1N3RnJRMzRJTkdfV0dxcUlvYVFaOC1GczUxVnFDT2tDVzFmbGcwN2llZ085eHBlN3lWOEhVODVjLWtkWmEzLVYtLUdMa29KTS1ienU1Y2tvOHJ3?oc=5)
 
-2026-12-04 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+2026-12-04 <span class="news-indication-tag">seborrheic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
 
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
@@ -255,7 +315,7 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUx
 
 ### [Differential Diagnosis and Beard Disease in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjJ6LUF6NTl0QTN4dTNBYjFrNXdPUnltejZXNEhfVmh3UHcxOVpiT0tDWXFRb1cyLXMzSW1lcDBtTkZCNUNReU9PS05oRTk0am5ONFZpbzdKUU0xRkdwdjN2OWRLVmxrZ19KNFEtbGFkckI4bjhmb1FUNGtOTXE4WEJuVEJ3WFJkOEhITldjTVd1TUN4M1BYUnZ1dmZLSEU?oc=5)
 
-2026-12-04 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+2026-12-04 <span class="news-indication-tag">seborrheic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
 
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 

@@ -3,9 +3,9 @@ layout: default
 title: "sore eyes (conjunctivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sore eyes (conjunctivitis). 4 articles, 7 related drugs."
+description: "Health news about sore eyes (conjunctivitis). 4 articles, 8 related drugs."
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # sore eyes (conjunctivitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about sore eyes (conjunctivitis)?">
-<strong>sore eyes (conjunctivitis)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
+<strong>sore eyes (conjunctivitis)</strong> currently has <strong>4 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">

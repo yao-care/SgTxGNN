@@ -68,6 +68,36 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/adding-imm
 
 ---
 
+### [Warning: Persistent tinnitus and hearing loss in one ear could be signs of a nerve tumor.](https://news.google.com/rss/articles/CBMiogFBVV95cUxObnFRS2x3d0ZiSTNWX0J5eDNGalJKeDVJOVVuZ2VLZTctZklrb0JSZGFkb3lDZ3VMakk0VHlLX3NGdGxlNUNVS05ySjgtZEVnZzlhZzhaSi1SdTA2NUFNNnBfaDRjNmp1UmZnektieDBVdDVobWhVMFhoU3BkODYwX0s4OXIxSTA3dHJqaHRnMmtpd1g2ejg1OGhydFpBQjZ5VFE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxObnFRS2x3d0ZiSTNWX0J5eDNGalJKeDVJOVVuZ2VLZTctZklrb0JSZGFkb3lDZ3VMakk0VHlLX3NGdGxlNUNVS05ySjgtZEVnZzlhZzhaSi1SdTA2NUFNNnBfaDRjNmp1UmZnektieDBVdDVobWhVMFhoU3BkODYwX0s4OXIxSTA3dHJqaHRnMmtpd1g2ejg1OGhydFpBQjZ5VFE?oc=5)
+
+---
+
+### [Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
+
+---
+
+### [Thinking her tinnitus was due to age, the 49-year-old woman discovered a tumor on the eighth cranial nerve.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYm1nQzlXc09qeGxmNF9CVUdkdDBsaGg5eENlcldEdlVuQlpqXzRsOW54LUpjeXlVeFozS2NSWGVuV3gzamt0OUZpNXRlZl9kSDgzSU5PWEpFUEJFREh0RFhWSGJwRk1RX0lhaUdxcWdVWmpmYjBybC1HcDhEY241ak4tT1B4bWs0cUhBUDdRUFFqWnRzU0MxMk5BUHpYaFFNTjg4LVI4NA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYm1nQzlXc09qeGxmNF9CVUdkdDBsaGg5eENlcldEdlVuQlpqXzRsOW54LUpjeXlVeFozS2NSWGVuV3gzamt0OUZpNXRlZl9kSDgzSU5PWEpFUEJFREh0RFhWSGJwRk1RX0lhaUdxcWdVWmpmYjBybC1HcDhEY241ak4tT1B4bWs0cUhBUDdRUFFqWnRzU0MxMk5BUHpYaFFNTjg4LVI4NA?oc=5)
+
+---
+
 ### [Acute Myeloid Leukemia Pipeline 2026: Inside the Clinical Trial](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjBiMXFLWU53U0twYnZfbXJwOWUtSjdlaVFsOUt3a29TdFFKWnNjeW5TN2pRcDZBUDh0bENUc0N1QnpZQ05nNFlleC1WOXZqRnZaWlhrOGlURzY0ejYtOENhSzdEUW9IVWd0S2xkRmRqWnYxdGtqeDZGSkFhZGN3TmZxRTZyYUgwSWhHT1hsY3REdDAxQjJrYnZ3V1hXLUE?oc=5)
 
 2026-12-21 <span class="news-indication-tag">myeloid leukemia</span>
@@ -505,36 +535,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTJwVmlJUHNwQ
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFhNkFKOHR0bVRDeEdCSVdjcVVUamlQZ044c3ZuQzNOd3dTZWFhYW9xVDlNZHNMM0V3bGFKam82TnlSaFlsQndLRjFsWERYbWJrQ1NnY2JkRXhtc1F6UHVGR0V0Y1BBTWZHV2JHMTh5NU41NV9Ob01IWGltenlYR1FvWm5qaUhaa3BmVDVGLWRGdzcwMGtTNGh0Y1NsMzJITGQ5RWZTZXA4bmUydUtXMWFFcTZ6aHBkUnhzcDNySQ?oc=5)
-
----
-
-### [FDA Grants Henlius’ HLX43 Breakthrough Therapy Designation for Advanced or Metastatic Thymic Carcinoma](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUHdQa0lZTXB0UXhkUnlyZHotYVlfYXlCV3B1WWVfNHM4TVcwc3hLRUFzWGRCczJIQlNhQUg5TmxZSmJkSy1PdnNJd0NLZ0xBTzl2ZEVUYVNqNzBqS0lwQUlBS251YnNWcFBKMGhuNEpJNTNlc2pVWEtLczdjTE1RSDlDT2tHdmgyY2NXYXlCODljdFJkeF9VbnRtN0JhakdqV3pxY0pwT2dtN0NNSjRnSFNLTHNJTkRuZjdrLXlrVFhaczBMay1YTXhHUDhnUHNrNmVNOXAwZC13bVZ1WVQxWk83Mk9Rczkw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUHdQa0lZTXB0UXhkUnlyZHotYVlfYXlCV3B1WWVfNHM4TVcwc3hLRUFzWGRCczJIQlNhQUg5TmxZSmJkSy1PdnNJd0NLZ0xBTzl2ZEVUYVNqNzBqS0lwQUlBS251YnNWcFBKMGhuNEpJNTNlc2pVWEtLczdjTE1RSDlDT2tHdmgyY2NXYXlCODljdFJkeF9VbnRtN0JhakdqV3pxY0pwT2dtN0NNSjRnSFNLTHNJTkRuZjdrLXlrVFhaczBMay1YTXhHUDhnUHNrNmVNOXAwZC13bVZ1WVQxWk83Mk9Rczkw?oc=5)
-
----
-
-### [Sudan Restores Cancer Treatment with IAEA Support - International Atomic Energy Agency](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcG5TQ2d2TExLN0M5ZUFYZU9mSW1SLW0yWTdIZmF0Ri1mNmpsejVLTDBkM01UVm1DaG5jclVyZndXbENRS1NJREtqVDVDaXQ4VWhiLWJ1VzFEcEtfeDhMYzNnNFNJTkVUeHhVbExCemR3ZFpoeWlZclE0eldFdDk1YWR0Tng3VWV0Um54MXZnSWlCX1BNVVdWSGI0Yw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [International Atomic Energy Agency](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcG5TQ2d2TExLN0M5ZUFYZU9mSW1SLW0yWTdIZmF0Ri1mNmpsejVLTDBkM01UVm1DaG5jclVyZndXbENRS1NJREtqVDVDaXQ4VWhiLWJ1VzFEcEtfeDhMYzNnNFNJTkVUeHhVbExCemR3ZFpoeWlZclE0eldFdDk1YWR0Tng3VWV0Um54MXZnSWlCX1BNVVdWSGI0Yw?oc=5)
-
----
-
-### [Residents concerned as cases of rare cancer emerge in Riverside County](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [KTLA](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5)
 
 ---
 

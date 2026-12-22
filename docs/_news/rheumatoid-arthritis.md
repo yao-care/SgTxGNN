@@ -3,9 +3,9 @@ layout: default
 title: "rheumatoid arthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rheumatoid arthritis. 1 articles, 28 related drugs."
+description: "Health news about rheumatoid arthritis. 1 articles, 33 related drugs."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # rheumatoid arthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about rheumatoid arthritis?">
-<strong>rheumatoid arthritis</strong> currently has <strong>1 news articles</strong> and 28 related drugs.
+<strong>rheumatoid arthritis</strong> currently has <strong>1 news articles</strong> and 33 related drugs.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 23 articles, 3 related drugs."
+description: "Health news about COPD (obstructive lung disease). 23 articles, 4 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>23 news articles</strong> and 3 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>23 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ This page brings together the latest health news about “COPD” and lists the 
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/epinephrine/' | relative_url }}">Epinephrine</a></li>
+<li><a href="{{ '/drugs/l-epinephrine/' | relative_url }}">L-Epinephrine</a></li>
 <li><a href="{{ '/drugs/norepinephrine/' | relative_url }}">Norepinephrine</a></li>
 </ul>
 </div>

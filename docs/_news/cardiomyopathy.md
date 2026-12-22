@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiomyopathy News"
+title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiomyopathy. 14 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 15 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
-# cardiomyopathy News
+# enlarged heart (cardiomyopathy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiomyopathy?">
-<strong>cardiomyopathy</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiomyopathy” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “enlarged heart” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cardiomyopathy” and 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Top 5 Most Read Cardiomyopathy Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMifEFVX3lxTE1VRUlOS1BJNVRpbHZDQW9hWlItTjM1dlByTjlWcTByQThtR0ZsUHAzeEFSOWlOQzlsU1hGaTRLSk82M1Z2VzVrOFM0VUdjeHhqcm9DeEZVTVhWSnBzM1RTWmxIQTdxQmtUdkFKTlJHZVU1ckRyNUplTUFGOGI?oc=5)
 
@@ -45,6 +45,14 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 2026-12-19
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT21BSW51RHF0MDN6RWd4c1Y0SXMyN01fTjI4NU1LcHVuVVVMbHdBd0JhbnFHSW9GTFhZMjBra2o2Nl9Ud3ZIUzRaSGtHSWwxYktydE9zQWNPbDlZbGloRlRmOU9INlpjWW10Y0FhSHdjLS1LYWNxTHg1YU9kWHIyZDRJc0NRbDBibWdDYk5PSjRzMkduR19EV1lRVi1XRlhJUXlodFpvaXZVam9VY0tuRU9HVWRyZ1dCQlVEMjRaUU5TMk5aX3UzZS1wSG5rQlMtUF83dTBCMW5DS2FWMzAtYl9BMTNMQWpqcUZrbnBMMUV1QQ?oc=5)
+
+---
+
+### [Eddie Guerrero Cause of Death: The Hotel Morning at 38, His Enlarged Heart and the Damage Sobriety Could Not Undo - The Union Star](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5)
+
+2026-12-18
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5)
 
 ---
 

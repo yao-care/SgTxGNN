@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Dronedarone News
@@ -170,6 +170,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMG
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkFRcUFHOFZHSnlodUh1b2s3UDE0NkJRX3Nra08wcmpqVXItOFgxQ0xnZTk2bHdObmpjM3dSU2ZSNGdVNEk4NUQzRnVta2NKYjliU081MUFQV3p1c3hJSVFNVWFTdlQ5UmdYY1g2cW9nNUV0MnVzQUtMeFBhcU94X1B1NXRLUWRtVnAtRHVTdzdLWmlk?oc=5)
+
+---
+
+### [Otago dad who had stroke, brain surgeries and paralysis takes on 55km swim - The Press](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1phTkl4bFp1Ym84emN2T2FVNWxscmVhSHlpdTB2VXRtdXJJVUJxQXh0ejZCYTlpUmFWU1hpVTdNOU13dDZnMHFLck1aenNyU3BodC1KNFhZcGtjeGl6ekw5Mk01LU1JVEh4akhEaW1faWI0dlRiSXlfRFAyZEs1UE40d3owc2F2NVFLYnY0RmNHYXE4bjVWQW1DSzBzRFpmLTdMbkdBc3YtRllOZVlpOVM4M3k5NVB0c0JON0tLVUJsV1hPR3RydjNDWmxuVWlwQU16NF8zd25fZ2xKX3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The Press](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1phTkl4bFp1Ym84emN2T2FVNWxscmVhSHlpdTB2VXRtdXJJVUJxQXh0ejZCYTlpUmFWU1hpVTdNOU13dDZnMHFLck1aenNyU3BodC1KNFhZcGtjeGl6ekw5Mk01LU1JVEh4akhEaW1faWI0dlRiSXlfRFAyZEs1UE40d3owc2F2NVFLYnY0RmNHYXE4bjVWQW1DSzBzRFpmLTdMbkdBc3YtRllOZVlpOVM4M3k5NVB0c0JON0tLVUJsV1hPR3RydjNDWmxuVWlwQU16NF8zd25fZ2xKX3c?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQk5XaDFm
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [WLOS](https://news.google.com/rss/articles/CBMimgJBVV95cUxOWl9McGwyczhlYWxxWTNDalc2d285ZjladjhTTW5acG1qT1ExcXJ6TFdsMXdnSlBURFhwcmpuTW5FUlNGaDJaSVBrTFdDcDVJalI5UVlyZWhaQ2EzRE1ZTWFfNS1rOWlObnFTUzRYM0pnYUVHdlJ0YWNOSGVnci16anVFVE9QQUxTRHljSTBWT2tScnBzY0d6NklJZ2JuS0trSG1tdkJZU2hZenBlcGZ2aFptb3otY0pRa0pQUHhrYlhPR3BaeFRMWENrbk1nWS1YSm5HbU1EZkN1VG9lMWhFTTRieVBEQmpYazhHRlZDanNaS1lJRGZJckx5SHZJUGtfQlN4azVvQUlHRmpLZHBBeEoyMFpXR2paN1E?oc=5) · [WXLV](https://news.google.com/rss/articles/CBMisAJBVV95cUxOTFg3TUVwQUJvM0w4aHRzMm90Vm5SWEU0dHdGbFBQVGp1VkxreU1uRTY4Y0ZaWmtiN0pjeUlUcnJPX1BmZlUyV0hRajlINWhYSXZNOTZCNWZtYVlfWXk0MWpJbWRPYTlOZVEzVzg3X283MXV3VEtJQTlXRzM5c3VMelJoVWFQQTN4dWFXU0lqMlY4Q0prTHVWTXlNM3BZZkxrdUpKXzV3Si1jV1pLY1Q1Rms2V29wajg4YnNYM2RyY0t2UzJWWGxZczVKaEVoZkR3WFVFUjB0YUpyVTdZQ2xYYlpLR1VRRlA0OGFUS2NLa2d6c0QtLUIwZHZ5MDRsRkdVSDdIWm05dk4wUGIzaExDWjduMi16TGJuTWd3T1VnUGpzcHZ1bDdobWlJemVQa1ho?oc=5)
-
----
-
-### [Murphy announces he will be released from rehab following stroke - News12 | Connecticut](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOajE0bm43RlFyTmJVc01OSTZlWnNXWWstbkd0VVRBcmFJVUxEUzF3clJkUEU1OHpYX0czMTVSZGxod3ZBQm1Sb2VkV0g5NUpraUZLbHRNaEZnZjNfV09VTXN0allXamdXUFVObWZBNlpSSXNLZ25YRzFNaHh2d01jTEtpQmNSQTlBdWI4bkh0N1lueE5HRndnV0Y0WmVUc2w0bW5GYkUzbVNmbTI0NmlQNmJqWlJLNGNFcnRvcjNqVjNISlpRT050Wg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [News12 | Connecticut](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOajE0bm43RlFyTmJVc01OSTZlWnNXWWstbkd0VVRBcmFJVUxEUzF3clJkUEU1OHpYX0czMTVSZGxod3ZBQm1Sb2VkV0g5NUpraUZLbHRNaEZnZjNfV09VTXN0allXamdXUFVObWZBNlpSSXNLZ25YRzFNaHh2d01jTEtpQmNSQTlBdWI4bkh0N1lueE5HRndnV0Y0WmVUc2w0bW5GYkUzbVNmbTI0NmlQNmJqWlJLNGNFcnRvcjNqVjNISlpRT050Wg?oc=5)
 
 ---
 

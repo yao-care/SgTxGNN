@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <li class="indication-matched">bacterial arthritis<span class="indication-tag">📰 septic arthritis</span></li>
 <li>epiglottitis</li>
 <li>laryngitis</li>
-<li>paratyphoid fever</li>
+<li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 paratyphoid fever</span></li>
 <li>Lyme disease</li>
 <li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhoea</span></li>
 <li>Ureaplasma urethritis</li>
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paratyphoid fever</span> <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “paratyphoid fever” → predicted indication “paratyphoid fever” (L4)</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
+
+---
 
 ### [CorMedix Therapeutics Announces Regulatory Approval of Vaborem® (Meropenem and Vaborbactam) in China - The Manila Times](https://news.google.com/rss/articles/CBMigAJBVV95cUxQbUlmVURfRmJmdHJWMWFGR2NPSHlXVFg0T1h6NlpSQlpxZDY4cGtoaEh2UW5kYkl1OWhmaGpqdkJXWXltdzEtbDJkdERiN3dCcFBYUDFOSEh2Zm10SDYxQXhJOWtOTFkxVlZfUWxwbS0yV09aYi1jaXVkWUhwUVRhT19xc0hOMlByTG9qaGVGb1JrYUNWSDJqR2tqR1d4dXpFdDZLRzNKOTBmWUdjLXhUeU02bXN1RjdNeDBaMWkyQUVPbmVQM2dYZHk1RXQzaEVpUW8yMFNWdFF1YTJveC1iSmIwSzB1NWl2SGNwVlBIYTlXaU1QamlMTjZkVzJjVzht0gGGAkFVX3lxTE8xM3hTcDJSNUpzU2N4LXpvbkpWcGdacmcwT1A5LVlkb0RkSklOMUdmV1dXY29vWnl4RzMyRkVkYmkxc0VyQTZvRThUbEdtbE9objFaZmhoMlRNdjA2YkJsNjRZZ2Z5d1UwTnQ2eFZ2M24xZEV4dDRIaFczb3ZFdzdYbVBSRHRRTUhjem0yc3dQTXJheVVwaTBjUXBUeFRWWkh6SzR0RHRXUV93UUQ4VDdlWk9oRm5tcHhJWTRWakhUVHpET29ZWUhDejhtRGlzWHltVm1zdFhmY04xLURzNFZPZTFPS2dhM2JfeWxTMUhibWxKTkVySkh2U0RVZzZaSlY4dmxydUE?oc=5)
 

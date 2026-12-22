@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "psoriatic (psoriasis) News"
+title: "dermatological (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about psoriatic (psoriasis). 50 articles, 2 related drugs."
+description: "Health news about dermatological (psoriasis). 50 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
-# psoriatic (psoriasis) News
+# dermatological (psoriasis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about psoriatic (psoriasis)?">
-<strong>psoriatic (psoriasis)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about dermatological (psoriasis)?">
+<strong>dermatological (psoriasis)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “psoriatic” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dermatological” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -48,6 +48,22 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3V5RWxMdm
 
 ---
 
+### [Neonatal-Onset Erythrodermic Psoriasis: A Case Report](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTZPaWdHQzBEczIzM0dEU1FqVl9QQlRwNExRMTJwSnFoTkFwT0xVMmhCU0d1QUdUQ0Y1YlRkelBoWjB0M2F6c3I5a3JNZ1dXNW1FcDBNQTNrTUwwSTBCSFh1M0ZXSEl4cXAzd0FnUEtjZFJVRVphX05Md2g1NV9DNWZ5UzZyRTRFeHpGTXE5UlJ1TFhQTXc?oc=5)
+
+2026-12-20
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTZPaWdHQzBEczIzM0dEU1FqVl9QQlRwNExRMTJwSnFoTkFwT0xVMmhCU0d1QUdUQ0Y1YlRkelBoWjB0M2F6c3I5a3JNZ1dXNW1FcDBNQTNrTUwwSTBCSFh1M0ZXSEl4cXAzd0FnUEtjZFJVRVphX05Md2g1NV9DNWZ5UzZyRTRFeHpGTXE5UlJ1TFhQTXc?oc=5)
+
+---
+
+### [Broadcaster Kim Soo-yong Reveals Dramatically Changed Face After Dermatological Procedures](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQU8xNTNsNG9jRnNKRW5DN09ycW5GczVVOUpZOXhwYW8wbVI5UzNBMEV4UjBxZXhtcVBkVEJGUEVidTZ1cnZHUTRFX1d0N3ltV0E1NVc1YkYxQjI5a2lIcFpjSjBLNGdNMk5wNzlOZjFPRTk3ajVwZUg0WV9JZ2NVM0JZb25YMXlFVXFWQml3?oc=5)
+
+2026-12-20
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQU8xNTNsNG9jRnNKRW5DN09ycW5GczVVOUpZOXhwYW8wbVI5UzNBMEV4UjBxZXhtcVBkVEJGUEVidTZ1cnZHUTRFX1d0N3ltV0E1NVc1YkYxQjI5a2lIcFpjSjBLNGdNMk5wNzlOZjFPRTk3ajVwZUg0WV9JZ2NVM0JZb25YMXlFVXFWQml3?oc=5)
+
+---
+
 ### [Is it dry skin or psoriasis? How to tell the difference - USA Today](https://news.google.com/rss/articles/CBMiigFBVV95cUxQVE1zRXRFd2NNbEY2M0RqQTExUUt4VDlNckN1UXZUTU9pMTg2dmlfVk5GYlVNYmR1QXMxV2ptbV9iT1pEbURHYzNLMEdTTnNxSnJPR0hRNFRnSVgtanN0UnVERUQ5VjM3Z3NTTHcwdy1oM2x6TXNqdUZHeDhHV2hDNmt5WXgwV2gwV0E?oc=5)
 
 2026-12-20
@@ -61,6 +77,14 @@ Source: [USA Today](https://news.google.com/rss/articles/CBMiigFBVV95cUxQVE1zRXR
 2026-12-19
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDhuNVYwVVZjbWhacUN4UnUwVXdWeFk3NjdoMjdOS25nZW9tOVNwdDctWDlXV1F0NDVlTVBPNFR4LXhjMFVjbno5RWhoVkFVOXZOd1NaTGtUaHE4eXhxTzBrZ2VIUlhuckJCOExDYUZtTDF5U3daazgwRDJ6OE5IRnBiOHlxTHoyOHE2SzlYN0hhNnBVbHc?oc=5)
+
+---
+
+### [Solbi Splurges on 12 Million Won Worth of Dermatological Treatments for the Manager: “You’re the Only Friend I’ll Have for Life”](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZWlyOWl5eDRnMUp1V3JFLTN2NEdBNkMteTQ2dEhKd1RtSWRxVnY2U1R0VUVTaUFSNDVYT2M5eXhBekxkUk8zZFRkdlZ4UUNNNEdnbkdSZklNVUpNQmlfTWFRV3FzSzA0dWhFbXpDMXUwVk1xbDVLd1B3aEVVS1BKcVRubw?oc=5)
+
+2026-12-18
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZWlyOWl5eDRnMUp1V3JFLTN2NEdBNkMteTQ2dEhKd1RtSWRxVnY2U1R0VUVTaUFSNDVYT2M5eXhBekxkUk8zZFRkdlZ4UUNNNEdnbkdSZklNVUpNQmlfTWFRV3FzSzA0dWhFbXpDMXUwVk1xbDVLd1B3aEVVS1BKcVRubw?oc=5)
 
 ---
 
@@ -413,30 +437,6 @@ Source: [StreetInsider](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXl
 2026-12-09
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMijwJBVV95cUxQLV9yZVFlTFNuRGdPMWFTWGtTYWRVczFsSGc5R2NyZ05OcUlTNUVaOW1qUGNvTTRXTFFmQ2VaV1FIMHQtYkw3VUlkYjVRVFMtUDB0SlhaZVRCV1dBU2hRaUtwMHhLbWZXbFZ1ejNGWm00RUwtMGc2SUNRclphN2FpNW5meU1ReEt6TllYcFRNanBkNlpXcUZRNkctWDJhS2lkTFNVVkJiQUY1WWYyVjZEa0VGYTZTcndVRjZyRzhjQVJUcnI5MEdnZF8zZzhabzQ1Smo0akZEd2VERW9Gcy1SaDBEWklxRjlTZG9mdWdvZDZLRXpjNlVBZGpVcHlVRFh4eHNDNmlGcnN4aDZwLW1z?oc=5)
-
----
-
-### [Psoriasis in 2026: Is Oral Therapy Now a Real First-Line Option?](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNDU2X2lHUDZMa19DcmczUE5rLVJpQ3B2RzVHellWb2dONHNVZ0lnX1ZaNDBJcnVXNmM4aWROUlZ4NE5WNTFHZDNXc0dmQXBFZUJCaEMxTFRMY21JVTBYaTlUcm9zaDdPeTBVY3FXS3FPOGlFekY1ZlJXVGZZeG9nZmhSS29pMkNIeDZCU0p3OUQ?oc=5)
-
-2026-12-08
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNDU2X2lHUDZMa19DcmczUE5rLVJpQ3B2RzVHellWb2dONHNVZ0lnX1ZaNDBJcnVXNmM4aWROUlZ4NE5WNTFHZDNXc0dmQXBFZUJCaEMxTFRMY21JVTBYaTlUcm9zaDdPeTBVY3FXS3FPOGlFekY1ZlJXVGZZeG9nZmhSS29pMkNIeDZCU0p3OUQ?oc=5)
-
----
-
-### [The Psoriasis Treatment Puzzle: Balancing Efficacy and Reality - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxONFZNa0VvemNSdTdBcW10ajBxX1hDRDNDaTFsLUs4MjFGZjhqZ2I0b3NfSENHeUlDdUNva3RYY21jbkhfYVc2aVVJMHZ6MkVXc3JuQmtJS1NfS2JBZHVMTW9pN05ZZHBHc1FMNzItQy1LZXhQT3ZySVE0LWF0ZHhSNDJLSzdnelZVMkpYZXJqQVFseFcwOVBsRng2VU1pZ29v?oc=5)
-
-2026-12-08
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxONFZNa0VvemNSdTdBcW10ajBxX1hDRDNDaTFsLUs4MjFGZjhqZ2I0b3NfSENHeUlDdUNva3RYY21jbkhfYVc2aVVJMHZ6MkVXc3JuQmtJS1NfS2JBZHVMTW9pN05ZZHBHc1FMNzItQy1LZXhQT3ZySVE0LWF0ZHhSNDJLSzdnelZVMkpYZXJqQVFseFcwOVBsRng2VU1pZ29v?oc=5)
-
----
-
-### [Ustekinumab Ranks Highest for Short-Term Pediatric Plaque Psoriasis Treatment](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
-
-2026-12-08
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Velpatasvir. 10 predicted indications."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Velpatasvir News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Velpatasvir with the latest 
 </div>
 
 ## Related News (50)
+
+### [Madrigal publishes two-year Rezdiffra data for MASH cirrhosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbERYYlpranppa3E1ZDhRVEZMejE5MUt2U284ZnhrQjhfT09vT2pyOEYyQ3lkT0V5WTFBY1BISE11UU1VRXAzOU84by1kZUR4QjN1UlhNc21KT25WTmZnR0M4bHVGRng4a2gtQkVfVlJxVXQ3VHhSMTJoaWFhbl8wckJWcFZoOW14ejI5T1VRWDg5TFdXMWFJLV9aOEdnVFpxbVg0LTJ6aXQ3bXNpaEVyUVZ4cDZzNnc3MzdDMg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cirrhosis</span>
+
+<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbERYYlpranppa3E1ZDhRVEZMejE5MUt2U284ZnhrQjhfT09vT2pyOEYyQ3lkT0V5WTFBY1BISE11UU1VRXAzOU84by1kZUR4QjN1UlhNc21KT25WTmZnR0M4bHVGRng4a2gtQkVfVlJxVXQ3VHhSMTJoaWFhbl8wckJWcFZoOW14ejI5T1VRWDg5TFdXMWFJLV9aOEdnVFpxbVg0LTJ6aXQ3bXNpaEVyUVZ4cDZzNnc3MzdDMg?oc=5)
+
+---
 
 ### [Association of nonselective β blockers with the development of hepatocellular carcinoma in liver cirrhosis: a meta-analysis](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzk5MG1xLVdmc1k5OXZ2YmcwbF9TRWIzMzVLejVoQVBRQjJpdkpwMmY1Vk4xdWppaU1mbVlzTEZ0N2VvWkFrdlk4S3JndTBHMUFhd0xBc0JFS1Z5bWZ0b1BOcjdJaXB5OVFucE1GU21sa3V0YmFINDYya1ZOYlVtbkpnY09xdHNKLVM2Ym90Z1ZpdlNySFpfSVhQZldqTnpDX1Z5MFNJQTB5b2duRlhvVzBXQ2k1Q19TNWhqcUdR?oc=5)
 
@@ -531,16 +541,6 @@ Source: [StreetInsider](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjh
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5)
-
----
-
-### [9 in 10 people living with HIV or hepatitis B report legal problems, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">hiv</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
 
 ---
 

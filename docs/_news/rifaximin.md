@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifaximin. 6 predicted indications."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Rifaximin News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Rifaximin with the latest he
 </div>
 
 ## Related News (50)
+
+### [Madrigal publishes two-year Rezdiffra data for MASH cirrhosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbERYYlpranppa3E1ZDhRVEZMejE5MUt2U284ZnhrQjhfT09vT2pyOEYyQ3lkT0V5WTFBY1BISE11UU1VRXAzOU84by1kZUR4QjN1UlhNc21KT25WTmZnR0M4bHVGRng4a2gtQkVfVlJxVXQ3VHhSMTJoaWFhbl8wckJWcFZoOW14ejI5T1VRWDg5TFdXMWFJLV9aOEdnVFpxbVg0LTJ6aXQ3bXNpaEVyUVZ4cDZzNnc3MzdDMg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cirrhosis</span>
+
+<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbERYYlpranppa3E1ZDhRVEZMejE5MUt2U284ZnhrQjhfT09vT2pyOEYyQ3lkT0V5WTFBY1BISE11UU1VRXAzOU84by1kZUR4QjN1UlhNc21KT25WTmZnR0M4bHVGRng4a2gtQkVfVlJxVXQ3VHhSMTJoaWFhbl8wckJWcFZoOW14ejI5T1VRWDg5TFdXMWFJLV9aOEdnVFpxbVg0LTJ6aXQ3bXNpaEVyUVZ4cDZzNnc3MzdDMg?oc=5)
+
+---
 
 ### [Association of nonselective β blockers with the development of hepatocellular carcinoma in liver cirrhosis: a meta-analysis](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzk5MG1xLVdmc1k5OXZ2YmcwbF9TRWIzMzVLejVoQVBRQjJpdkpwMmY1Vk4xdWppaU1mbVlzTEZ0N2VvWkFrdlk4S3JndTBHMUFhd0xBc0JFS1Z5bWZ0b1BOcjdJaXB5OVFucE1GU21sa3V0YmFINDYya1ZOYlVtbkpnY09xdHNKLVM2Ym90Z1ZpdlNySFpfSVhQZldqTnpDX1Z5MFNJQTB5b2duRlhvVzBXQ2k1Q19TNWhqcUdR?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk9iWG5
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [PIX11](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVdIcEwtdWU5aWtHOVFFR1c2cFBOWEtiMWxLUkY2cTI2bVN4dnVTOVBGc1p5X2p3OGpHenB2eWRMR2JVRE5kZjBjbC14cnlPd2paYXp4aUE2NHdla1BfbW9fOEF2QVdDdmVtLWJYNDJyRlhEZWxkTUlQQXdQRzlxNTNHc0RjOXBqUENZU0Zmc1dFSjB6ZGR1ZkNHQldaM2lPUi10UjZEVXlIMkHSAbABQVVfeXFMTXNwNGw0Y2dOcTQ1aXJFd0RZdWNja3R2SnNSNXk2ajhfQXBOTlJCYWFqUzI0Q1Jlb2x6SGJ6QnlKY05xUDloTmR0Nk05cjFJSGRRQUJ3RzRjaGpNQ2tlcVBBYkRfeWYxc1g2SFh4WjVCbE1WdUJyckp6RHJiZUdlVFNMLWh5REVVbFZIQWNvUEdjblBFUWd4LVhGZzVjWGVIaEREc2I1cXFObENWbmhLTFQ?oc=5)
-
----
-
-### [Quest Rolls Out Quantitative HBsAg Companion Diagnostic for Hepatitis B Treatment - Clinical Lab Products](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeDFUWmNFWW16YS1pUjJQbGFaTGQ0eHZ2c2xjemlGMXhiejlGM2tnMnRiWVFUa2o1UU5sSXdBUlhUZ0t0TmZIOE52cS1HZkFzQ0FuVDRqaXZYV0JxN0FlTzZTN3RmLVp1LUIzR01oQXVtZEszMVRESFNQWUNIRVQzdm9QcFFEaHBMZEtDcEhTVE1DLW4zWUF2OG1BbjMwMjE3b2prTUMzV3l0RnBnOUp6bTNFVEdMVzZITTgyLVdlYjBDSnRjTmhNejlPR2JkZDhKc3YwUm5nTlMxcXU5WkE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeDFUWmNFWW16YS1pUjJQbGFaTGQ0eHZ2c2xjemlGMXhiejlGM2tnMnRiWVFUa2o1UU5sSXdBUlhUZ0t0TmZIOE52cS1HZkFzQ0FuVDRqaXZYV0JxN0FlTzZTN3RmLVp1LUIzR01oQXVtZEszMVRESFNQWUNIRVQzdm9QcFFEaHBMZEtDcEhTVE1DLW4zWUF2OG1BbjMwMjE3b2prTUMzV3l0RnBnOUp6bTNFVEdMVzZITTgyLVdlYjBDSnRjTmhNejlPR2JkZDhKc3YwUm5nTlMxcXU5WkE?oc=5)
 
 ---
 

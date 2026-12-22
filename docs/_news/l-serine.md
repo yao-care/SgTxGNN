@@ -1,0 +1,189 @@
+---
+layout: default
+title: "L-Serine News"
+parent: Health News
+nav_exclude: true
+description: "Health news related to L-Serine. 8 predicted indications."
+permalink: /news/l-serine/
+last_modified_at: 2026-12-22
+---
+
+# L-Serine News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about L-Serine?">
+<strong>L-Serine</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for L-Serine with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (8)</strong>:<ul>
+<li>Familial visceral myopathy</li>
+<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 intestinal obstruction</span></li>
+<li>myopathic intestinal pseudoobstruction</li>
+<li>unclassified intestinal pseudoobstruction</li>
+<li>neuronal intestinal dysplasia, type B</li>
+<li>intestinal pseudoobstruction, neuronal, chronic idiopathic, X-linked</li>
+<li>exercise-induced malignant hyperthermia</li>
+<li>aqueous misdirection</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/l-serine/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (10)
+
+### [GLP-1 Drugs Linked to Lower Bowel Obstruction Hazard After Bariatric Surgery](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
+
+---
+
+### [Gastrointestinal Sarcoidosis With Suspected Small Bowel Obstruction: A Case Report and Literature Review](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0lNSVdfT0JsNmNGVU1aT2VLbC13REJKOVQ4Q19odUQ2SnRvVlNyUTUtcXdYejVGTjFKMWlYcnBLUy13RlQ1bTgyOVFYc3VFVkc4b042bVFpNUlKQzJwOHdjdW9PY2RIbWdMOGtPMjNNNUdEV3QwLTlqUUp2VmJmb1QtSUI4UUJsSnFXZ25lSE1NbE9WQ29ZaFNGc2NVeTlXc2llNUdReTN6Z3pzWG1vV2dVY1ctU1pvUUhfbV9zS1M5VkRwbHN2ck91SnRKSmpIc21BZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0lNSVdfT0JsNmNGVU1aT2VLbC13REJKOVQ4Q19odUQ2SnRvVlNyUTUtcXdYejVGTjFKMWlYcnBLUy13RlQ1bTgyOVFYc3VFVkc4b042bVFpNUlKQzJwOHdjdW9PY2RIbWdMOGtPMjNNNUdEV3QwLTlqUUp2VmJmb1QtSUI4UUJsSnFXZ25lSE1NbE9WQ29ZaFNGc2NVeTlXc2llNUdReTN6Z3pzWG1vV2dVY1ctU1pvUUhfbV9zS1M5VkRwbHN2ck91SnRKSmpIc21BZw?oc=5)
+
+---
+
+### [Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">intestinal obstruction</span>
+
+<span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
+
+---
+
+### [Could You Have a Bowel Obstruction? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGtnTW1OUUxxSXVFWWk2MjJ1UkE4M1pRREpmVjRFOGZMR0VoQmYweG1EWElzSEVULXJhcFlSTWF1S3FRQW1UMngxOFdqX01LZUhYWlctYmpabDlPR0Qxc1U1S1ZGdHRKYTU3cmFUN3ZjcWFva0xkQ2l1ZXFRQWpkck5CRWFZWXYxRE5FLUVFUU9yN0xadWwybmxFM1FsbUk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGtnTW1OUUxxSXVFWWk2MjJ1UkE4M1pRREpmVjRFOGZMR0VoQmYweG1EWElzSEVULXJhcFlSTWF1S3FRQW1UMngxOFdqX01LZUhYWlctYmpabDlPR0Qxc1U1S1ZGdHRKYTU3cmFUN3ZjcWFva0xkQ2l1ZXFRQWpkck5CRWFZWXYxRE5FLUVFUU9yN0xadWwybmxFM1FsbUk?oc=5)
+
+---
+
+### [Acute Small Bowel Obstruction Associated With a Benign Mesothelial-Lined Ileal Cyst in a Two-Year-Old Boy: A Case Report](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOa2VYenBxX2pVTlAwSnlkaVJfbHZSREJSMHVqQmUzb29rNzdCdXNPVEVTMFZNekFvaHNhMXRuU29SeWRQa09XTlF5d0MtbEc3ckY4Um1yazNRZ0hTeFRuM0tOazBRbTJhOUpDYVFWUGoxcmMwV21ZckE5bEwtMUt4a2g1T19Lay1ITUJ6NkhNNlkwZjJsZUtUQ0hyb284dmNsTXB1aHcyYjNmbkZVNVl5VjBNYm5rbFNkXzhoZXpiZUd1OFZUdHNvU1YyeHhpbVNxczFUak1MbHprSmZXOWZZTHA3cGt3dkxwdmRzcnZDcjR3R2JlZ0I4cllPSzktUXppRGZITk5ZN0g?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOa2VYenBxX2pVTlAwSnlkaVJfbHZSREJSMHVqQmUzb29rNzdCdXNPVEVTMFZNekFvaHNhMXRuU29SeWRQa09XTlF5d0MtbEc3ckY4Um1yazNRZ0hTeFRuM0tOazBRbTJhOUpDYVFWUGoxcmMwV21ZckE5bEwtMUt4a2g1T19Lay1ITUJ6NkhNNlkwZjJsZUtUQ0hyb284dmNsTXB1aHcyYjNmbkZVNVl5VjBNYm5rbFNkXzhoZXpiZUd1OFZUdHNvU1YyeHhpbVNxczFUak1MbHprSmZXOWZZTHA3cGt3dkxwdmRzcnZDcjR3R2JlZ0I4cllPSzktUXppRGZITk5ZN0g?oc=5)
+
+---
+
+### [Broad Ligament Internal Hernia as a Cause of Small Bowel Obstruction](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHg2dnh0Vk8xb25BU29SU1pYRUszWTN3U3kxMzJZb2hObnpFTUNzWWotRmNaRVBDY0xvQ1BXbnZxbkxjcm1fZEctNS1NVG0tRW5ZU2FPVXVkZ1VyYmxGalREbGlEQW43YWtKbU5kdFc1aW5wMl9rWTJ6RnJCRW1KMUIxM2pxQ0ZCWDVWZlh6Zzg4UFFNei05Y3FzcDg0Nk9yMFNET0VtcFFod2M?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHg2dnh0Vk8xb25BU29SU1pYRUszWTN3U3kxMzJZb2hObnpFTUNzWWotRmNaRVBDY0xvQ1BXbnZxbkxjcm1fZEctNS1NVG0tRW5ZU2FPVXVkZ1VyYmxGalREbGlEQW43YWtKbU5kdFc1aW5wMl9rWTJ6RnJCRW1KMUIxM2pxQ0ZCWDVWZlh6Zzg4UFFNei05Y3FzcDg0Nk9yMFNET0VtcFFod2M?oc=5)
+
+---
+
+### [Lisa Marie Presley Cause of Death: Small Bowel Obstruction at 54 - The Union Star](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5)
+
+---
+
+### [Person with bowel obstruction and right abdominal pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNko2VXo4YXlmVHVwbGM1YWp2Z2FlX0JRbmhKQ0EyTnZuSURqd05Xc1Fwb2dBQkt2cHhLaHNob3VYdlBnTGNydUM3RGN5SVlXbTFZdlN2eUJSNHdhTWUyQ3lrY245VU1LR3BlTXJ5SDdLd1A2ZTFtUUJIbGNuQmtIcjJHODNZelRKa0VNclVIbnk3QTUzVHZXUzFERVlBeFplYU1pZldJRDY0dERzWGNzQ3FxNnptWEJubDJVdDhZQzRXOWthYXc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNko2VXo4YXlmVHVwbGM1YWp2Z2FlX0JRbmhKQ0EyTnZuSURqd05Xc1Fwb2dBQkt2cHhLaHNob3VYdlBnTGNydUM3RGN5SVlXbTFZdlN2eUJSNHdhTWUyQ3lrY245VU1LR3BlTXJ5SDdLd1A2ZTFtUUJIbGNuQmtIcjJHODNZelRKa0VNclVIbnk3QTUzVHZXUzFERVlBeFplYU1pZldJRDY0dERzWGNzQ3FxNnptWEJubDJVdDhZQzRXOWthYXc?oc=5)
+
+---
+
+### [Bolsonaro leaves the hospital after 16 days admitted for intestinal obstruction and pneumonia](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1QwNDFuUXU0WTk4UGtHcUpJWDlfQnN3b2I0TWVCd1pzN1RvT19nQ1JGVE13a3Q5Z0tvWXFHVm80UmdDZ0ZGaUNkSkwzOWR2VEVqMjlZNS1KdGlUMU9FMkVlWnYtR3B6UGR5MWZ3R0xnWHJNbmpiTHAyVXotdHN3bHNKZEpLcmllR2FhUVhYbC1vUTlaSFpMMEZZalFCajRmM3BfRzhtVXVUOU5RY0tzT3QxazR0TlNkcklxMmI5ZHZ1ZlhoN3lFczluTzB6OEY3WGfSAdcBQVVfeXFMT0UxRE5rWnJZZng1QnhVYzZzbXgwMXVLSHNyeFkwOTJZNWEtN2cyOHU1OHV5QVpHRGV2cXhXV1RtTTdES1lZTGVhb3BFeVp4dGRjczBrdFNwVzdBT2dBcld3S0dHcF9aVEtPZHJqMThKMUFvNE1Qd29xVlVoT09OdkVSNmRhNDJPajhHWmFrQ05NNWl4VFJwUG0wTTFFRXFoTVpOa0xVNHBfejlKZWhyQ3Q5WG1yVjVHR1lTdU9xWlNBYTZSYXkzcUlUbTV6LThFV3Npdm9rdTA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">intestinal obstruction</span>
+
+<span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1QwNDFuUXU0WTk4UGtHcUpJWDlfQnN3b2I0TWVCd1pzN1RvT19nQ1JGVE13a3Q5Z0tvWXFHVm80UmdDZ0ZGaUNkSkwzOWR2VEVqMjlZNS1KdGlUMU9FMkVlWnYtR3B6UGR5MWZ3R0xnWHJNbmpiTHAyVXotdHN3bHNKZEpLcmllR2FhUVhYbC1vUTlaSFpMMEZZalFCajRmM3BfRzhtVXVUOU5RY0tzT3QxazR0TlNkcklxMmI5ZHZ1ZlhoN3lFczluTzB6OEY3WGfSAdcBQVVfeXFMT0UxRE5rWnJZZng1QnhVYzZzbXgwMXVLSHNyeFkwOTJZNWEtN2cyOHU1OHV5QVpHRGV2cXhXV1RtTTdES1lZTGVhb3BFeVp4dGRjczBrdFNwVzdBT2dBcld3S0dHcF9aVEtPZHJqMThKMUFvNE1Qd29xVlVoT09OdkVSNmRhNDJPajhHWmFrQ05NNWl4VFJwUG0wTTFFRXFoTVpOa0xVNHBfejlKZWhyQ3Q5WG1yVjVHR1lTdU9xWlNBYTZSYXkzcUlUbTV6LThFV3Npdm9rdTA?oc=5)
+
+---
+
+### [Intestinal Obstruction | Bowel Obstruction Causes and Pathophysiology #medicine #surgery #nurses](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbmkzMk53TWphTzdJQm9Fc3lGbmJuVW91OGFPbndBQW5GSFJiMFd5cjgtOFVQYkk5V2JzYXJBSnJmdw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">intestinal obstruction</span>
+
+<span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbmkzMk53TWphTzdJQm9Fc3lGbmJuVW91OGFPbndBQW5GSFJiMFd5cjgtOFVQYkk5V2JzYXJBSnJmdw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

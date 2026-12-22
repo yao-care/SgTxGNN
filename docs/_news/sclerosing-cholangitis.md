@@ -3,9 +3,9 @@ layout: default
 title: "sclerosing cholangitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sclerosing cholangitis. 2 articles, 11 related drugs."
+description: "Health news about sclerosing cholangitis. 2 articles, 17 related drugs."
 permalink: /news/sclerosing-cholangitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # sclerosing cholangitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about sclerosing cholangitis?">
-<strong>sclerosing cholangitis</strong> currently has <strong>2 news articles</strong> and 11 related drugs.
+<strong>sclerosing cholangitis</strong> currently has <strong>2 news articles</strong> and 17 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,6 +30,9 @@ This page brings together the latest health news about “sclerosing cholangitis
 <li><a href="{{ '/drugs/framycetin/' | relative_url }}">Framycetin</a></li>
 <li><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">Gemfibrozil</a></li>
 <li><a href="{{ '/drugs/histidine/' | relative_url }}">Histidine</a></li>
+<li><a href="{{ '/drugs/l-histidine/' | relative_url }}">L-Histidine</a></li>
+<li><a href="{{ '/drugs/l-phenylalanine/' | relative_url }}">L-Phenylalanine</a></li>
+<li><a href="{{ '/drugs/l-valine/' | relative_url }}">L-Valine</a></li>
 <li><a href="{{ '/drugs/mecobalamin/' | relative_url }}">Mecobalamin</a></li>
 <li><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">Nitrofurantoin</a></li>
 <li><a href="{{ '/drugs/phenylalanine/' | relative_url }}">Phenylalanine</a></li>

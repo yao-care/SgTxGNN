@@ -3,9 +3,9 @@ layout: default
 title: "gonorrhea (gonococcal urethritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gonorrhea (gonococcal urethritis). 9 articles, 9 related drugs."
+description: "Health news about gonorrhea (gonococcal urethritis). 9 articles, 12 related drugs."
 permalink: /news/gonococcal-urethritis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # gonorrhea (gonococcal urethritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about gonorrhea (gonococcal urethritis)?">
-<strong>gonorrhea (gonococcal urethritis)</strong> currently has <strong>9 news articles</strong> and 9 related drugs.
+<strong>gonorrhea (gonococcal urethritis)</strong> currently has <strong>9 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">

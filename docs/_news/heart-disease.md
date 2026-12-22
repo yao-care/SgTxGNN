@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # heart failure (heart disease) News
@@ -117,6 +117,14 @@ Source: [Nation Thailand](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xY
 2026-12-18
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3lpVGw5bGpLNkdxUGRGQXloM1FMcWpNNW9nSzF3bmVjWUFwNnNseVZrQ3p0bUFEbFlLMmlZVUFZWXI2aElvUl9mYWpRZE1tQjVuYnpaMnN4cEFzM0ZyaE1tdnhwb256MnhzclhKMXFtUTFJSk0wWGRCYzQwZlV2WDc4X0FHcmhVX2RtZ0dkdU9yQQ?oc=5)
+
+---
+
+### [Updated Heart Disease Guidelines Identify Different Risks For Men And Women - Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQT3RYVkpNWm54a3dxSVdscTBJWXFSRHM4Z2hqdk1lNVRjYlNWMlZGRHhhcER6TnlBaHh4MzdzNWQzNG5aUW52SndhX0t1X1poM0QtdEo0OHl2NDJpcEdqRVQxOUY4WjJWcG0zQnh6QTJVaEo2YTFJNW9JQ0xwOE41Q21Ia1FHQUU?oc=5)
+
+2026-12-18
+
+Source: [Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQT3RYVkpNWm54a3dxSVdscTBJWXFSRHM4Z2hqdk1lNVRjYlNWMlZGRHhhcER6TnlBaHh4MzdzNWQzNG5aUW52SndhX0t1X1poM0QtdEo0OHl2NDJpcEdqRVQxOUY4WjJWcG0zQnh6QTJVaEo2YTFJNW9JQ0xwOE41Q21Ia1FHQUU?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWpiQjhjYnJ
 2026-12-11
 
 Source: [104.1 WIKY](https://news.google.com/rss/articles/CBMif0FVX3lxTE9odUpXWlVtTUNjeXFadUxSS1lMdnpZOTV4bVFFLUtOQ0RtaTk5cnhCX3h4dzNNa2U4MDhZV3U3aDVuMXRVVTBwMV9YZXc5eFkycnJ3Nms3SzUzSlEzNEtKaFlmUnc0NTZmSXdfLUg4MldZNEpNXzFYM29ubTFuTTQ?oc=5)
-
----
-
-### [Gene Hackman Cause of Death: Heart Disease at 95 — The Alzheimer’s Factor](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWnlvNDlqd0xXSUd3S2ZDY1lwVHJRc1ZWbVV3U3FNeTdxenRKd1ZySlhGb0ZEMVp6RUYtUmFBQ0htQzZndjFNY0lIMzRkMi1oeXdBZDMycWhETkI5ZkdUaGlBNTN4MC1GTk4xN08yQ1BGam1GUklNOHpBMXNDdzVxdm9jSGVjV25TVGpvQzhsREpmcXdJbXVoYjExZw?oc=5)
-
-2026-12-11
-
-Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWnlvNDlqd0xXSUd3S2ZDY1lwVHJRc1ZWbVV3U3FNeTdxenRKd1ZySlhGb0ZEMVp6RUYtUmFBQ0htQzZndjFNY0lIMzRkMi1oeXdBZDMycWhETkI5ZkdUaGlBNTN4MC1GTk4xN08yQ1BGam1GUklNOHpBMXNDdzVxdm9jSGVjV25TVGpvQzhsREpmcXdJbXVoYjExZw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "migraines (migraine disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about migraines (migraine disorder). 5 articles, 44 related drugs."
+description: "Health news about migraines (migraine disorder). 5 articles, 52 related drugs."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # migraines (migraine disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about migraines (migraine disorder)?">
-<strong>migraines (migraine disorder)</strong> currently has <strong>5 news articles</strong> and 44 related drugs.
+<strong>migraines (migraine disorder)</strong> currently has <strong>5 news articles</strong> and 52 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,6 +32,7 @@ This page brings together the latest health news about “migraines” and lists
 <li><a href="{{ '/drugs/atropine/' | relative_url }}">Atropine</a></li>
 <li><a href="{{ '/drugs/bromazepam/' | relative_url }}">Bromazepam</a></li>
 <li><a href="{{ '/drugs/camphor/' | relative_url }}">Camphor</a></li>
+<li><a href="{{ '/drugs/carboprost/' | relative_url }}">Carboprost</a></li>
 <li><a href="{{ '/drugs/cisatracurium/' | relative_url }}">Cisatracurium</a></li>
 <li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
 <li><a href="{{ '/drugs/dapoxetine/' | relative_url }}">Dapoxetine</a></li>

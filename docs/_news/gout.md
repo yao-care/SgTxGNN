@@ -3,9 +3,9 @@ layout: default
 title: "hyperuricemia (gout) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hyperuricemia (gout). 32 articles, 11 related drugs."
+description: "Health news about hyperuricemia (gout). 32 articles, 14 related drugs."
 permalink: /news/gout/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # hyperuricemia (gout) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about hyperuricemia (gout)?">
-<strong>hyperuricemia (gout)</strong> currently has <strong>32 news articles</strong> and 11 related drugs.
+<strong>hyperuricemia (gout)</strong> currently has <strong>32 news articles</strong> and 14 related drugs.
 </p>
 
 <div class="key-takeaway">

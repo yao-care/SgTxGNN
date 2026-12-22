@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about cirrhosis (hepatitis). 50 articles, 7 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # cirrhosis (hepatitis) News
@@ -35,6 +35,14 @@ This page brings together the latest health news about “cirrhosis” and lists
 </div>
 
 ## Related News (50)
+
+### [Madrigal publishes two-year Rezdiffra data for MASH cirrhosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbERYYlpranppa3E1ZDhRVEZMejE5MUt2U284ZnhrQjhfT09vT2pyOEYyQ3lkT0V5WTFBY1BISE11UU1VRXAzOU84by1kZUR4QjN1UlhNc21KT25WTmZnR0M4bHVGRng4a2gtQkVfVlJxVXQ3VHhSMTJoaWFhbl8wckJWcFZoOW14ejI5T1VRWDg5TFdXMWFJLV9aOEdnVFpxbVg0LTJ6aXQ3bXNpaEVyUVZ4cDZzNnc3MzdDMg?oc=5)
+
+2026-12-21
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbERYYlpranppa3E1ZDhRVEZMejE5MUt2U284ZnhrQjhfT09vT2pyOEYyQ3lkT0V5WTFBY1BISE11UU1VRXAzOU84by1kZUR4QjN1UlhNc21KT25WTmZnR0M4bHVGRng4a2gtQkVfVlJxVXQ3VHhSMTJoaWFhbl8wckJWcFZoOW14ejI5T1VRWDg5TFdXMWFJLV9aOEdnVFpxbVg0LTJ6aXQ3bXNpaEVyUVZ4cDZzNnc3MzdDMg?oc=5)
+
+---
 
 ### [Association of nonselective β blockers with the development of hepatocellular carcinoma in liver cirrhosis: a meta-analysis](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzk5MG1xLVdmc1k5OXZ2YmcwbF9TRWIzMzVLejVoQVBRQjJpdkpwMmY1Vk4xdWppaU1mbVlzTEZ0N2VvWkFrdlk4S3JndTBHMUFhd0xBc0JFS1Z5bWZ0b1BOcjdJaXB5OVFucE1GU21sa3V0YmFINDYya1ZOYlVtbkpnY09xdHNKLVM2Ym90Z1ZpdlNySFpfSVhQZldqTnpDX1Z5MFNJQTB5b2duRlhvVzBXQ2k1Q19TNWhqcUdR?oc=5)
 
@@ -425,14 +433,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWM
 2026-12-08
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
-
----
-
-### [Hepatitis C Antibody Screening Kits Market To 2035: Elimination Programs Drive Growth - News and Statistics](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSE1TX2E4c0NTay1zMFpxWDdWS2ZoV19ocUEtOTU2UzVvTHh1WDM3elB0Q1FZZlJaRlhaVmN6MWhWanZNQ0ZaTUdVbjJZOTNNNXdNbnhJSDFvMDB5a2VhRlBuRFJsZnpncDdWTW40dC03ZVV2YXYzeFhiV2JWekFKd2c3eDQ4a0JGQ2tuT3J3bm10ZllCLUVkb1UxWnBLczVVT1R3OXdqUTdmbWgzRWh4UUhZSWNFZ1N3UU9EZ25Ua0dyQWhLbTM4Zg?oc=5)
-
-2026-12-08
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSE1TX2E4c0NTay1zMFpxWDdWS2ZoV19ocUEtOTU2UzVvTHh1WDM3elB0Q1FZZlJaRlhaVmN6MWhWanZNQ0ZaTUdVbjJZOTNNNXdNbnhJSDFvMDB5a2VhRlBuRFJsZnpncDdWTW40dC03ZVV2YXYzeFhiV2JWekFKd2c3eDQ4a0JGQ2tuT3J3bm10ZllCLUVkb1UxWnBLczVVT1R3OXdqUTdmbWgzRWh4UUhZSWNFZ1N3UU9EZ25Ua0dyQWhLbTM4Zg?oc=5)
 
 ---
 

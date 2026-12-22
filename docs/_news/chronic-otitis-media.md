@@ -3,9 +3,9 @@ layout: default
 title: "chronic otitis media News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic otitis media. 1 articles, 3 related drugs."
+description: "Health news about chronic otitis media. 1 articles, 5 related drugs."
 permalink: /news/chronic-otitis-media/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # chronic otitis media News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about chronic otitis media?">
-<strong>chronic otitis media</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>chronic otitis media</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary hypertension News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary hypertension. 8 articles, 22 related drugs."
+description: "Health news about pulmonary hypertension. 8 articles, 26 related drugs."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # pulmonary hypertension News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary hypertension?">
-<strong>pulmonary hypertension</strong> currently has <strong>8 news articles</strong> and 22 related drugs.
+<strong>pulmonary hypertension</strong> currently has <strong>8 news articles</strong> and 26 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,6 +31,7 @@ This page brings together the latest health news about “pulmonary hypertension
 <li><a href="{{ '/drugs/aprepitant/' | relative_url }}">Aprepitant</a></li>
 <li><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bicalutamide</a></li>
 <li><a href="{{ '/drugs/camphor/' | relative_url }}">Camphor</a></li>
+<li><a href="{{ '/drugs/carboprost/' | relative_url }}">Carboprost</a></li>
 <li><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Erdafitinib</a></li>
 <li><a href="{{ '/drugs/ergometrine/' | relative_url }}">Ergometrine</a></li>
 <li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>

@@ -3,9 +3,9 @@ layout: default
 title: "restless legs (restless legs syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about restless legs (restless legs syndrome). 6 articles, 6 related drugs."
+description: "Health news about restless legs (restless legs syndrome). 6 articles, 7 related drugs."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # restless legs (restless legs syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about restless legs (restless legs syndrome)?">
-<strong>restless legs (restless legs syndrome)</strong> currently has <strong>6 news articles</strong> and 6 related drugs.
+<strong>restless legs (restless legs syndrome)</strong> currently has <strong>6 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ This page brings together the latest health news about “restless legs” and l
 <ul>
 <li><a href="{{ '/drugs/clobazam/' | relative_url }}">Clobazam</a></li>
 <li><a href="{{ '/drugs/clonazepam/' | relative_url }}">Clonazepam</a></li>
+<li><a href="{{ '/drugs/l-tryptophan/' | relative_url }}">L-Tryptophan</a></li>
 <li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>
 <li><a href="{{ '/drugs/oxybutynin/' | relative_url }}">Oxybutynin</a></li>
 <li><a href="{{ '/drugs/tryptophan/' | relative_url }}">Tryptophan</a></li>

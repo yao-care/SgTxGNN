@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Ocrelizumab News
@@ -256,6 +256,16 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “neurological” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcUllbzViVjQwdnhKZ1hqaURmRFp5b3lOS1l2aVdEU3lZX1Y5eWF3Y0dhWmFlZUFsbUFldnJoRFhBY3k0YUM4cnl5eEJDN2FkVTFYcDRYbFBreDJseGk2REdrbUNLcWd4MDVQRjRuT0p0ZDhFOC0xMzd3ZjJJMHZaWF96YUNFWVl5ZzJ0elpzZE9qbjhXeUNjeWxBdFhCQjRFb2xDajVVNDVQbEpEbEN5UQ?oc=5)
+
+---
+
+### [Mechanisms of Primary Axonal Damage in a Viral Model of Multiple Sclerosis - Journal of Neuroscience](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jLUVfeHdBQ1k2YXkwZXFSMHRnQUN6aGxINUNqQWl1U1RTZnJJYzZWcmN5bFlaeWw2YUhvdXBHZXc4THJ0NmktQWJqWm5EVUhBTkt3Q2VKSnI5RmZE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Journal of Neuroscience](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jLUVfeHdBQ1k2YXkwZXFSMHRnQUN6aGxINUNqQWl1U1RTZnJJYzZWcmN5bFlaeWw2YUhvdXBHZXc4THJ0NmktQWJqWm5EVUhBTkt3Q2VKSnI5RmZE?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [Black Doctor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2RaRFJvanp1eE1SbFN0QmNVLUFscHlfcXlWbHMwY1Z6NkVmTV9HejNOWU01RGYxaWNoWU1teXVNd0xNYm5zajdoOG80eVd1MDVET1FGa0tFc2o3N25ZX25hUkRxRE5IUkpnd0E2YUJBUXdReUVJT3Z6TjdvR3d6Tl9Ma1QtYjdXV1pj?oc=5)
-
----
-
-### ["I work with very sweaty men" - Female WWE Star Reveals Why She Turned Down Treatment Gor Her Autoimmune Condition](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVXFndUNpUGhIRDFuWGZvU24yN3JVbGVkczEyUlVQTVIwaE1xRW1VbW1EenVrUk44cmhmRy1rV1FuSEY4M3Bob09qV25yem5FbVRYb3NyRXVaUm9vOVlrYUNNdnQzZkVhLW5NY3lIUENpTHljNmw5dzk0U0thN0ZFTV9NSmYzaFRMbW1oc3NRZ1N0QUNCTC1pcFFqN0liXzVJZVByeFE1SDJKM21kaVhUdWl2Y2k3cEVrMklfWjF1T3FydlNRTnVEVDBmUm0zUW5EV3RB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVXFndUNpUGhIRDFuWGZvU24yN3JVbGVkczEyUlVQTVIwaE1xRW1VbW1EenVrUk44cmhmRy1rV1FuSEY4M3Bob09qV25yem5FbVRYb3NyRXVaUm9vOVlrYUNNdnQzZkVhLW5NY3lIUENpTHljNmw5dzk0U0thN0ZFTV9NSmYzaFRMbW1oc3NRZ1N0QUNCTC1pcFFqN0liXzVJZVByeFE1SDJKM21kaVhUdWl2Y2k3cEVrMklfWjF1T3FydlNRTnVEVDBmUm0zUW5EV3RB?oc=5)
 
 ---
 
