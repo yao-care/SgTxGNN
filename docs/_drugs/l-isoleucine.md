@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00167
 monitor_inn: "Isoleucine"
 predicted_indications: ["gastroparesis (disease)"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # L-Isoleucine
@@ -33,9 +33,11 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-我上一則回覆被安全分類器中止，後面的內容沒有送出。這不是工具或 API 錯誤，我不會重新產生或改寫該內容，因此這次無法交付這份報告。我也不清楚觸發中止的具體原因。
+這份報告我沒有產出。我上一則回覆被安全分類器中止（不是工具或 API 錯誤），因此我不會重新產生或改寫那份內容。您目前看到的任何部分輸出都不完整，請不要當作成品使用或發布。
 
-如需後續處理，建議交由人工檢視這筆案件（TW-DB00167-multi），或向管理此流程的人員回報這次中止，以便確認原因。
+如果您的流程是批次產生報告，建議把這一筆（L-ISOLEUCINE，DB00167）標記為「未產生」，交由人工處理，以免空白或半截的內容進入網站。
+
+其他藥物的 Evidence Pack 我可以照常協助。
 ## L-Isoleucine: Gastroparesis (disease)
 {: .text-alpha }
 

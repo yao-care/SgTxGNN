@@ -501,6 +501,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "ceftriaxone_sodium": {
+      "tail": "In Singapore: 16 HSA registrations (16 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "cefuroxime": {
       "tail": "In Singapore: 12 HSA registrations (12 valid)",
       "original": "Approved use: Not recorded in the local data",
@@ -515,6 +520,11 @@
       "tail": "In Singapore: 24 HSA registrations (24 valid)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "cetirizine_hcl": {
+      "tail": "In Singapore: 11 HSA registrations (11 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "chlorambucil": {
       "tail": "In Singapore: 1 HSA registration (1 valid)",
@@ -1081,6 +1091,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "erythromycin_base": {
+      "tail": "In Singapore: 6 HSA registrations (6 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "esketamine": {
       "tail": "In Singapore: 1 HSA registration (1 valid)",
       "original": "Approved use: Not recorded in the local data",
@@ -1636,6 +1651,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-12-22"
     },
+    "l-threonine": {
+      "tail": "In Singapore: 18 HSA registrations (18 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "l-tryptophan": {
       "tail": "In Singapore: 19 HSA registrations (19 valid)",
       "original": "Approved use: Not recorded in the local data",
@@ -2135,6 +2155,11 @@
       "tail": "In Singapore: 5 HSA registrations (5 valid)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "olanzapine_micronized": {
+      "tail": "In Singapore: 21 HSA registrations (21 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "olopatadine": {
       "tail": "In Singapore: 7 HSA registrations (7 valid)",
@@ -2851,6 +2876,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "sodium_fusidate_micronized": {
+      "tail": "In Singapore: 6 HSA registrations (6 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "sodium_gluconate": {
       "tail": "In Singapore: 1 HSA registration (1 valid)",
       "original": "Approved use: Not recorded in the local data",
@@ -2858,6 +2888,11 @@
     },
     "sodium_lactate": {
       "tail": "In Singapore: 18 HSA registrations (18 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
+    "sodium_sulfate_anhydrous": {
+      "tail": "In Singapore: 1 HSA registration (1 valid)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-12-22"
     },
@@ -3018,6 +3053,11 @@
     },
     "theophylline_anhydrous": {
       "tail": "In Singapore: 9 HSA registrations (9 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
+    "thiamine_hcl": {
+      "tail": "In Singapore: 1 HSA registration (1 valid)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-12-22"
     },
@@ -49887,6 +49927,62 @@
       "date": "2026-12-22",
       "from": "\"Warfarin Sodium: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
       "to": "\"Warfarin Sodium: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). In Singapore: 6 HSA registrations (6 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftriaxone_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftriaxone Sodium: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftriaxone Sodium: predicted new indication Hyperamylasemia (evidence level L5). In Singapore: 16 HSA registrations (16 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cetirizine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Cetirizine Hcl: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cetirizine Hcl: predicted new indication Nasal cavity disease (evidence level L5). In Singapore: 11 HSA registrations (11 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/erythromycin_base.md",
+      "date": "2026-12-22",
+      "from": "\"Erythromycin Base: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Erythromycin Base: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). In Singapore: 6 HSA registrations (6 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-threonine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Threonine: predicted new indication Gastroparesis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Threonine: predicted new indication Gastroparesis (disease) (evidence level L5). In Singapore: 18 HSA registrations (18 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/olanzapine_micronized.md",
+      "date": "2026-12-22",
+      "from": "\"Olanzapine Micronized: predicted new indication Benign paroxysmal torticollis of infancy (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Olanzapine Micronized: predicted new indication Benign paroxysmal torticollis of infancy (evidence level L5). In Singapore: 21 HSA registrations (21 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium_fusidate_micronized.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium Fusidate Micronized: predicted new indication Exposure keratitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium Fusidate Micronized: predicted new indication Exposure keratitis (evidence level L5). In Singapore: 6 HSA registrations (6 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium_sulfate_anhydrous.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium Sulfate Anhydrous: predicted new indication Dyspepsia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium Sulfate Anhydrous: predicted new indication Dyspepsia (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/thiamine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Thiamine Hcl: predicted new indication Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Thiamine Hcl: predicted new indication Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

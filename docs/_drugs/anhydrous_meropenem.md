@@ -8,7 +8,7 @@ indication_count: 7
 drugbank_id: DB00760
 monitor_inn: "Meropenem"
 predicted_indications: ["bacterial arthritis", "epiglottitis", "laryngitis", "paratyphoid fever", "Lyme disease", "gonococcal urethritis", "Ureaplasma urethritis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Anhydrous Meropenem
@@ -33,9 +33,11 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-我先前的回覆被安全分類器中止了，因此這份報告我不會繼續撰寫，也不會改寫後重新輸出。這不是工具或 API 錯誤，你手上只有中止前的部分內容，請不要當作完整報告使用或發布。
+我上一則回覆被安全分類器中止，其餘內容沒有送出。這不是工具或 API 錯誤。這份 meropenem 報告我不會重新產生，換個寫法也不會，因此目前沒有可用的成品，請不要把中斷前的片段當作完整報告使用。
 
-如果這筆資料需要出報告，建議交由人工撰寫與審閱，並在流程中將此候選項目標記為「未產生」，以免網站程式把不完整的草稿當成成品。
+如果這份報告仍在您的流程中需要完成，建議交由具感染症或臨床藥學背景的人員撰寫與審閱，並在批次紀錄中將此筆（TW-DB00760-multi）標記為「未完成」。
+
+其他藥物的 Evidence Pack，我可以接著協助處理。
 ## Anhydrous Meropenem: Bacterial arthritis
 {: .text-alpha }
 

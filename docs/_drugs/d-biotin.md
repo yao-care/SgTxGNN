@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB00121
 monitor_inn: "Biotin"
 predicted_indications: ["dyspepsia", "gastroparesis (disease)"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # D-Biotin
@@ -33,9 +33,9 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-我上一則回覆被安全分類器中止，未完成的部分已被扣留。這不是工具或 API 錯誤。因此這次我不會重新產生那份報告，改寫版本也不會提供。
+這份報告沒有完成。我先前的回應被安全分類器中止（不是工具或 API 錯誤），因此我不會重新產生這份內容，改寫版本也不會。請不要把任何未完成的片段當作成品使用。
 
-如果您認為這是誤判，建議將此案例回報給負責這套報告流程的人員，並交由人工檢視或撰寫。如有其他不涉及重製該內容的工作，我可以協助。
+如果您認為這是誤判，建議交由負責審核的人員確認，這筆資料的報告在確認前先標記為「未產出」。我仍可協助與這份內容無關的其他工作。
 ## D-Biotin: Dyspepsia
 {: .text-alpha }
 

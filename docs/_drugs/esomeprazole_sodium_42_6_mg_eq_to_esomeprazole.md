@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00736
 monitor_inn: "Esomeprazole"
 predicted_indications: ["duodenal obstruction"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Esomeprazole Sodium 42 6 Mg Eq To Esomeprazole
@@ -33,7 +33,9 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-The response was stopped by a safety classifier before the report was finished, and I won't produce that content again or reword it, so I'm not delivering the evaluation report for this Evidence Pack.
+上一則回覆被安全分類器中止，未能完整送出。這不是工具或 API 錯誤，我也不會重新產生或改寫那份內容，所以這次無法交付報告。
+
+我可以改為協助處理資料流程本身，例如撰寫檢查腳本的邏輯，用來驗證 Evidence Pack 的欄位是否齊全、許可證筆數是否一致。
 ## Esomeprazole Sodium 42 6 Mg Eq To Esomeprazole: Duodenal obstruction
 {: .text-alpha }
 

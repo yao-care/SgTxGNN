@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00768
 monitor_inn: "Olopatadine"
 predicted_indications: ["rosacea conjunctivitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Olopatadine Base
@@ -33,14 +33,11 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-這份報告我不會重新產出。系統通知顯示，我上一次的回覆被安全分類器中止，並要求不得再次產生相同內容，改寫版本也不行。
+這份報告沒有完成：我上一次的回覆被安全分類器中止，內容已被扣留，我不會重新產生或改寫它。
 
-我看不到具體的觸發原因。單就請求內容來看，這是一般的藥物再利用評估，有可能是誤判，但我無法確認，也不會繞過這個限制。
+我不知道是哪一段觸發的。就您的要求本身來看，這是一般的藥物再利用評估，但我無法據此推斷中止的原因。
 
-您可以：
-
-- **回報可能的誤判**：附上這次請求與發生時間（2026-12-22），交由平台管理者查看。
-- **改由人工撰寫**：由團隊成員依您的範本與原始資料完成並審閱這份報告。
+請不要把這次的輸出當成報告發布，建議在您的流程中將 olopatadine 這一筆標記為「未產生」，改由人工撰寫或覆核。如果需要，我可以協助處理報告內文以外的工作，例如設計批次流程中偵測與記錄這類未完成項目的方式。
 ## Olopatadine Base: Rosacea conjunctivitis
 {: .text-alpha }
 

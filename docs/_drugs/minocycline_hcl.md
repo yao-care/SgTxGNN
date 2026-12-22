@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB01017
 monitor_inn: "Minocycline"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Minocycline Hcl
@@ -33,9 +33,9 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-我剛才的回覆被安全分類器中止，其餘內容沒有送出。這不是工具或 API 錯誤。我不會重新產生這份報告，也不會換個說法改寫。
+我先前的回覆被安全分類器中止，因此我不會重新產出這份報告，也不會改寫後再提供。這不是工具或 API 錯誤。
 
-因此，**這筆 minocycline 的報告目前沒有完成**。若您是批次產生報告，請將這一筆標記為未完成，不要把開頭的殘缺文字當成成品發佈，並交由人工撰寫或審閱。
+如果有幫助，我可以另外整理這個案例還缺哪些資料（例如 HSA 仿單內容和藥物作用機轉），以及建議的補件步驟。
 ## Minocycline Hcl: Punctate epithelial keratoconjunctivitis
 {: .text-alpha }
 
