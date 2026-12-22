@@ -9,7 +9,7 @@ drugbank_id: DB00762
 monitor_inn: "Irinotecan"
 predicted_indications: ["female breast carcinoma"]
 last_modified_at: 2026-12-22
-description: "Irinotecan Hydrochloride: predicted new indication Female breast carcinoma (evidence level L5). Approved use: Not recorded"
+description: "Irinotecan Hydrochloride: predicted new indication Female breast carcinoma (evidence level L5). In Singapore: 10 HSA registrations (10 valid)"
 ---
 
 # Irinotecan Hydrochloride
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Irinotecan Hydrochloride: Topoisomerase I inhibitor → female breast carcinoma
+## Irinotecan Hydrochloride: Female breast carcinoma
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,18 +48,19 @@ The TxGNN model predicts it may be effective for **female breast carcinoma**, bu
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | Female breast carcinoma |
 | TxGNN Prediction Score | 0.9908 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 10 of 10) |
+| Number of Registrations | 10 (valid: 10) |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data are not available in the data compiled for this report. Based on the literature, irinotecan is a camptothecin derivative that inhibits the nuclear enzyme topoisomerase I, causing double-stranded DNA breaks in dividing cells. Its active metabolite is SN-38.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for irinotecan hydrochloride: "Irinotecan is a derivative of camptothecin. Camptothecins interact specifically with the enzyme topoisomerase I, which relieves torsional strain in DNA by inducing reversible single-strand breaks. Irinotecan and its active metabolite SN-38 bind to the topoisomerase I-DNA complex and prevent religation of these single-strand breaks." ([DailyMed: Camptosar (irinotecan hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e518dfc6-7e93-4fee-a66c-51e1ab71c056), label version 2026-05-12; accessed 2026-12-22.) Based on the literature, irinotecan is a camptothecin derivative that inhibits the nuclear enzyme topoisomerase I, causing double-stranded DNA breaks in dividing cells. Its active metabolite is SN-38.
 
 Several cited papers describe SN-38 as the payload of sacituzumab govitecan, an antibody-drug conjugate studied in triple-negative and HR+/HER2- breast cancer. This supports the idea that the topoisomerase I pathway is relevant in breast cancer. However, that evidence concerns a different product and does not show that irinotecan itself is effective. A 1998 review and a 2003 rationale article note that irinotecan has only "marginal activity" in breast cancer as a single agent, with preclinical synergy proposed alongside mitomycin.
 
@@ -149,6 +150,19 @@ The prediction score is high (0.9908), but no cited study directly shows that ir
 - Package insert warnings, contraindications and approved indication text from the HSA records
 - Detailed mechanism-of-action data
 - A safety and monitoring plan, including myelosuppression and diarrhoea management
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Camptosar (irinotecan hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e518dfc6-7e93-4fee-a66c-51e1ab71c056) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

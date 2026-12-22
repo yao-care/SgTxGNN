@@ -9,7 +9,7 @@ drugbank_id: DB08864
 monitor_inn: "Rilpivirine"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 last_modified_at: 2026-12-22
-description: "Rilpivirine Hcl 27 5Mg Eqv To Rilpivirine: predicted new indication simian immunodeficiency virus infection (evidence level L4). Approved use: Not recorded"
+description: "Rilpivirine Hcl 27 5Mg Eqv To Rilpivirine: predicted new indication Simian immunodeficiency virus infection (evidence level L4). In Singapore: 3 HSA registrations (3 valid)"
 ---
 
 # Rilpivirine Hcl 27 5Mg Eqv To Rilpivirine
@@ -34,7 +34,7 @@ Evidence Level: **L4** | Predicted Indications: **3**
 
 </div>
 
-## Rilpivirine: NNRTI antiviral → simian immunodeficiency virus infection
+## Rilpivirine Hcl 27 5Mg Eqv To Rilpivirine: Simian immunodeficiency virus infection
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,18 +47,19 @@ Rilpivirine is a non-nucleoside reverse transcriptase inhibitor (NNRTI), and the
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
-| Predicted New Indication | simian immunodeficiency virus infection |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Simian immunodeficiency virus infection |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L4 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 3 of 3) |
+| Number of Registrations | 3 (valid: 3) |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Rilpivirine is known as an NNRTI that blocks HIV-1 reverse transcriptase, and it is marketed in Singapore as oral and long-acting injectable products.
+According to the Mechanism of Action and Microbiology sections of the US FDA-approved prescribing information for rilpivirine hcl 27 5mg eqv to rilpivirine: "Rilpivirine is an antiviral drug. […] Rilpivirine is a diarylpyrimidine non-nucleoside reverse transcriptase inhibitor (NNRTI) of human immunodeficiency virus type 1 (HIV-1) and inhibits HIV-1 replication by non-competitive inhibition of HIV-1 reverse transcriptase (RT). Rilpivirine does not inhibit the human cellular DNA polymerases α, β and γ." ([DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6), label version 2025-08-28; accessed 2026-12-22.) Rilpivirine is known as an NNRTI that blocks HIV-1 reverse transcriptase, and it is marketed in Singapore as oral and long-acting injectable products.
 
 The predicted "disease" is best read as a preclinical model of HIV-1 treatment and prevention, not as a new human indication. SIV is intrinsically resistant to NNRTIs, so the macaque studies use SHIV, a chimeric virus carrying HIV-1 reverse transcriptase. The macaque studies are therefore informative about how long-acting rilpivirine behaves against HIV-1 RT-bearing virus, but this does not open a new use in people. This is not a true repurposing opportunity.
 
@@ -114,6 +115,19 @@ The only support is preclinical macaque work with HIV-1 RT-bearing virus, and th
 - Mechanism of action data
 - Local licence indication text, to confirm the approved use
 - A clear decision on whether an animal-model "indication" belongs in the repurposing pipeline at all
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

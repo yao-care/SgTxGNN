@@ -9,7 +9,7 @@ drugbank_id: DB00559
 monitor_inn: "Bosentan"
 predicted_indications: ["rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "pseudoxanthoma elasticum, forme fruste", "kyphoscoliotic heart disease", "elastoma", "gout", "hypertrichosis (disease)"]
 last_modified_at: 2026-12-22
-description: "Bosentan Monohydrate 64 541Mg Eqv To Bosentan: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: Not recorded in the local data"
+description: "Bosentan Monohydrate 64 541Mg Eqv To Bosentan: predicted new indication Rheumatoid arthritis (evidence level L5). In Singapore: 2 HSA registrations (2 valid)"
 ---
 
 # Bosentan Monohydrate 64 541Mg Eqv To Bosentan
@@ -55,7 +55,7 @@ Bosentan is a dual endothelin receptor antagonist (ETA/ETB). The TxGNN model pre
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data for this drug are not available in the data compiled for this report. Based on the drug class, bosentan blocks both endothelin A and B receptors. Endothelin-1 has been linked to synovial inflammation, vascular changes and TNF-alpha-related pathways, which gives a plausible biological reason to test endothelin blockade in rheumatoid arthritis.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for bosentan monohydrate 64 541mg eqv to bosentan: "Bosentan is a specific and competitive antagonist at endothelin receptor types ET A and ET B. Bosentan has a slightly higher affinity for ET A receptors than for ET B receptors. The clinical impact of dual endothelin blockage is unknown." ([DailyMed: Tracleer (bosentan) prescribing information, Actelion Pharmaceuticals US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=749e42fb-2fe0-45dd-9268-b43bb3f4081c), label version 2025-11-17; accessed 2026-12-22.) Based on the drug class, bosentan blocks both endothelin A and B receptors. Endothelin-1 has been linked to synovial inflammation, vascular changes and TNF-alpha-related pathways, which gives a plausible biological reason to test endothelin blockade in rheumatoid arthritis.
 
 The preclinical literature is consistent with this idea. One mouse study (PMID 22249931) reports that bosentan reduced collagen-induced arthritis, with TNF-alpha playing a role in inducing endothelin system genes. Other animal studies show that endothelin signalling contributes to inflammatory joint responses, including zymosan-induced arthritis (PMID 18515326) and IL-15-induced hypernociception (PMID 16766656).
 
@@ -105,6 +105,19 @@ The prediction score is high, but the supporting evidence is limited to animal m
 - Mechanism of action data to support the analysis of the pathway link
 - Package insert warnings and contraindications, to allow a safety screen
 - A review of the safety profile in an inflammatory arthritis population
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism-of-action data for this drug are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tracleer (bosentan) prescribing information, Actelion Pharmaceuticals US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=749e42fb-2fe0-45dd-9268-b43bb3f4081c) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -9,7 +9,7 @@ drugbank_id: DB00527
 monitor_inn: "Cinchocaine"
 predicted_indications: ["bronchitis", "acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "acne keloid", "hydroa vacciniforme, familial", "amyopathic dermatomyositis"]
 last_modified_at: 2026-12-22
-description: "Cinchocaine Hydrochloride: predicted new indication Bronchitis (evidence level L5). Approved use: Not recorded in the local data"
+description: "Cinchocaine Hydrochloride: predicted new indication Bronchitis (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
 ---
 
 # Cinchocaine Hydrochloride

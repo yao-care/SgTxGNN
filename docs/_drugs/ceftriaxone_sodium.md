@@ -39,6 +39,22 @@ Evidence Level: **L5** | Predicted Indications: **5**
 ## Ceftriaxone Sodium: Hyperamylasemia
 {: .text-alpha }
 
+## Singapore Market Information
+
+<!-- licenses:begin -->
+
+| Licence | Product | Dosage form | Status |
+|------|------|------|------|
+| SIN10888P | CEFAXONE FOR INJECTION 500 mg/vial | INJECTION, POWDER, FOR SOLUTION | Valid |
+| SIN11104P | CEFAXONE FOR INJECTION 1 g/vial | INJECTION, POWDER, FOR SOLUTION | Valid |
+| SIN12133P | TRIAXONE INJECTION 1 g/vial | INJECTION | Valid |
+| SIN12134P | TRIAXONE INJECTION 2 g/vial | INJECTION, POWDER, FOR SOLUTION | Valid |
+| SIN12498P | CEFTRIPHINE POWDER FOR INJECTION 1 g/vial | INJECTION, POWDER, FOR SOLUTION | Valid |
+
+Showing 5 of 16 HSA registrations.
+
+<!-- licenses:end -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

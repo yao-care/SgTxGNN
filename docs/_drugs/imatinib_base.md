@@ -9,7 +9,7 @@ drugbank_id: DB00619
 monitor_inn: "Imatinib"
 predicted_indications: ["heart fibrosarcoma", "fibroblastic neoplasm", "conventional fibrosarcoma", "kidney fibrosarcoma", "low grade fibromyxoid sarcoma", "liposarcoma", "liver fibrosarcoma", "autosomal recessive familial Mediterranean fever", "ovarian myxoid liposarcoma", "familial rhabdoid tumor"]
 last_modified_at: 2026-12-22
-description: "Imatinib Base: predicted new indication heart fibrosarcoma (evidence level L5)."
+description: "Imatinib Base: predicted new indication Heart fibrosarcoma (evidence level L5). In Singapore: 16 HSA registrations (16 valid)"
 ---
 
 # Imatinib Base
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Imatinib: tyrosine kinase inhibitor (BCR-ABL, KIT, PDGFR) → Heart Fibrosarcoma
+## Imatinib Base: Heart fibrosarcoma
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,16 +47,17 @@ Evidence for this specific disease is very thin: **0 clinical trials** and **1 p
 
 | Item | Content |
 |------|------|
-| Original Indication | (filled by the program from local licence records) |
-| Predicted New Indication | heart fibrosarcoma |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Heart fibrosarcoma |
 | TxGNN Prediction Score | 0.9994 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 16 of 16) |
+| Number of Registrations | 16 (valid: 16) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Imatinib is generally known to inhibit the PDGFR, KIT and ABL kinases, which gives a plausible rationale for tumours driven by PDGF signalling, such as spindle cell tumours.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for imatinib base: "Imatinib mesylate is a protein-tyrosine kinase inhibitor that inhibits the BCR-ABL tyrosine kinase, the constitutive abnormal tyrosine kinase created by the Philadelphia chromosome abnormality in CML. Imatinib inhibits proliferation and induces apoptosis in BCR-ABL positive cell lines as well as fresh leukemic cells from Philadelphia chromosome positive chronic myeloid leukemia." ([DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b), label version 2026-12-08; accessed 2026-12-22.) Imatinib is generally known to inhibit the PDGFR, KIT and ABL kinases, which gives a plausible rationale for tumours driven by PDGF signalling, such as spindle cell tumours.
 
 However, no cardiac-specific data exist. The only linked paper is a 2008 commentary on new imatinib indications, and it explicitly describes the evidence as not robust. The very high TxGNN score (0.9994) reflects the disease's proximity to other fibrosarcoma-type entities in the model's network. It is not a sign of clinical support.
 
@@ -116,6 +117,19 @@ No clinical trial or study directly addresses heart fibrosarcoma, and the only l
 - Molecular profiling of the tumour (for example PDGFB rearrangement or KIT/PDGFR activation) to confirm an imatinib-sensitive driver
 - Detailed mechanism of action data
 - Package insert warnings, contraindications and interaction data from the HSA label for safety screening
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

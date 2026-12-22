@@ -36,6 +36,19 @@ Evidence Level: **L5** | Predicted Indications: **1**
 上一則回覆被安全分類器中止，後續內容未送出，因此我不會重新產生或改寫那份內容。這不是工具或 API 錯誤，我也不知道觸發中止的具體原因。
 
 您可以將這筆資料（候選編號 `TW-DB09472-multi`）交由人工審閱，並回頭確認產生報告的流程是否需要調整。如果有其他工作，例如檢查 Evidence Pack 的欄位完整性或規劃缺漏資料的補件方式，我可以協助。
+## Sodium Sulfate Anhydrous: Dyspepsia
+{: .text-alpha }
+
+## Singapore Market Information
+
+<!-- licenses:begin -->
+
+| Licence | Product | Dosage form | Status |
+|------|------|------|------|
+| SIN09234P | FORTRANS FOR ORAL SOLUTION | GRANULE, FOR SOLUTION | Valid |
+
+<!-- licenses:end -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

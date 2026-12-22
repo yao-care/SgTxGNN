@@ -9,7 +9,7 @@ drugbank_id: DB01118
 monitor_inn: "Amiodarone"
 predicted_indications: ["catecholaminergic polymorphic ventricular tachycardia", "incessant infant ventricular tachycardia", "obsolete bundle branch block", "rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "heparin cofactor 2 deficiency", "trichotillomania", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "gout"]
 last_modified_at: 2026-12-22
-description: "Amiodarone Hcl: predicted new indication Catecholaminergic polymorphic ventricular tachycardia (evidence level L5). Approved use: Not recorded in the local data"
+description: "Amiodarone Hcl: predicted new indication Catecholaminergic polymorphic ventricular tachycardia (evidence level L5). In Singapore: 3 HSA registrations (3 valid)"
 ---
 
 # Amiodarone Hcl
@@ -55,7 +55,7 @@ Amiodarone HCl is a multichannel antiarrhythmic drug. The TxGNN model predicts i
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data are not available in the data compiled for this report. Amiodarone is generally known as an antiarrhythmic that acts on potassium, sodium and calcium channels and also blocks beta-adrenergic signalling.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for amiodarone hcl: "Amiodarone is considered a class III antiarrhythmic drug, but it possesses electrophysiologic characteristics of all four Vaughan Williams classes. Like class I drugs, amiodarone blocks sodium channels at rapid pacing frequencies, and like class II drugs, amiodarone exerts a noncompetitive antisympathetic action." ([DailyMed: Pacerone (amiodarone hydrochloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcadce9c-d0a0-4235-8ff8-dd93c09e03b3), label version 2025-11-05; accessed 2026-12-22.) Amiodarone is generally known as an antiarrhythmic that acts on potassium, sodium and calcium channels and also blocks beta-adrenergic signalling.
 
 CPVT is a rare inherited rhythm disorder, usually caused by RYR2 or CASQ2 mutations. These mutations cause calcium leak from intracellular stores under adrenergic stress, which triggers ventricular arrhythmia. Because amiodarone has anti-adrenergic and calcium-channel effects, a benefit is biologically plausible.
 
@@ -110,6 +110,19 @@ No clinical trials and no publication directly testing amiodarone in CPVT were f
 - Mechanism-of-action data from a curated source such as DrugBank
 - Package insert warnings and contraindications from HSA, so safety screening can be completed
 - A review of safety in a young, genetically defined population (proarrhythmia, QT prolongation, thyroid, hepatic and pulmonary toxicity)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pacerone (amiodarone hydrochloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcadce9c-d0a0-4235-8ff8-dd93c09e03b3) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

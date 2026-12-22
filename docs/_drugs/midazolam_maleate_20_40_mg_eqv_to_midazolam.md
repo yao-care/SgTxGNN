@@ -9,7 +9,7 @@ drugbank_id: DB00683
 monitor_inn: "Midazolam"
 predicted_indications: ["insomnia (disease)"]
 last_modified_at: 2026-12-22
-description: "Midazolam Maleate 20 40 Mg Eqv To Midazolam: predicted new indication insomnia (disease) (evidence level L3). Approved use: Not recorded in local data"
+description: "Midazolam Maleate 20 40 Mg Eqv To Midazolam: predicted new indication Insomnia (disease) (evidence level L3). In Singapore: 7 HSA registrations (7 valid)"
 ---
 
 # Midazolam Maleate 20 40 Mg Eqv To Midazolam
@@ -34,7 +34,7 @@ Evidence Level: **L3** | Predicted Indications: **1**
 
 </div>
 
-## Midazolam: Benzodiazepine GABA-A positive modulator → Insomnia (insomnia (disease))
+## Midazolam Maleate 20 40 Mg Eqv To Midazolam: Insomnia (disease)
 {: .text-alpha }
 
 Note: the English name is written once without parentheses because the page language is English.
@@ -47,16 +47,17 @@ Midazolam is a short-acting benzodiazepine sold in Singapore as oral and injecta
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in local data |
-| Predicted New Indication | insomnia (disease) |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Insomnia (disease) |
 | TxGNN Prediction Score | 0.9974 |
 | Evidence Level | L3 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 7 of 7) |
+| Number of Registrations | 7 (valid: 7) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on established pharmacology, midazolam is a short-acting benzodiazepine that enhances GABA-A receptor-mediated inhibitory neurotransmission. This produces sedative and hypnotic effects, which is consistent with a role in insomnia, where the pathology is often described as a state of hyperarousal.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for midazolam maleate 20 40 mg eqv to midazolam: "Midazolam is a short-acting benzodiazepine central nervous system (CNS) depressant." ([DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e), label version 2025-07-31; accessed 2026-12-22.) Based on established pharmacology, midazolam is a short-acting benzodiazepine that enhances GABA-A receptor-mediated inhibitory neurotransmission. This produces sedative and hypnotic effects, which is consistent with a role in insomnia, where the pathology is often described as a state of hyperarousal.
 
 Oral midazolam has been studied as a hypnotic in older clinical studies. They enrolled patients with insomnia secondary to musculoskeletal, neuromuscular and allergic conditions, and chronic insomniacs. Midazolam is reported to be marketed as a hypnotic in some other countries, so this is not a novel signal there. The mechanistic link here is inferred from general benzodiazepine pharmacology, not from a supplied mechanism record.
 
@@ -111,6 +112,19 @@ The pharmacology fits, and older trials of oral midazolam in insomnia secondary 
 - Check of whether the Singapore tablet licence (SIN00476P) covers a hypnotic indication
 - Review of the older oral hypnotic studies against current standards, with attention to dependence, next-day sedation and respiratory depression
 - Confirmation of the oral route for any insomnia use, since most Singapore products are injectable
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

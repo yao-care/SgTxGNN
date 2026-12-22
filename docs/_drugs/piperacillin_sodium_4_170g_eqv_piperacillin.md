@@ -9,7 +9,7 @@ drugbank_id: DB00319
 monitor_inn: "Piperacillin"
 predicted_indications: ["rheumatoid arthritis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "sclerosing cholangitis", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies", "diabetic nephropathy", "WHIM syndrome"]
 last_modified_at: 2026-12-22
-description: "Piperacillin Sodium 4 170G Eqv Piperacillin: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: (filled by the program)"
+description: "Piperacillin Sodium 4 170G Eqv Piperacillin: predicted new indication Rheumatoid arthritis (evidence level L5). In Singapore: 6 HSA registrations (6 valid)"
 ---
 
 # Piperacillin Sodium 4 170G Eqv Piperacillin
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 </div>
 
-## Piperacillin: beta-lactam antibiotic (bacterial cell wall synthesis inhibitor) → Rheumatoid arthritis
+## Piperacillin Sodium 4 170G Eqv Piperacillin: Rheumatoid arthritis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,18 +49,19 @@ However, the data compiled for this report contain **no clinical trials** and **
 
 | Item | Content |
 |------|------|
-| Original Indication | (filled by the program) |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | Rheumatoid arthritis |
 | TxGNN Prediction Score | 0.9994 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (only as piperacillin/tazobactam combination products; no single-ingredient licence is recorded) |
+| Singapore Market Status | Marketed (valid licences: 6 of 6) |
+| Number of Registrations | 6 (valid: 6) |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data are not available in the data compiled for this report. From general pharmacology, piperacillin is a beta-lactam antibiotic that inhibits bacterial cell wall synthesis. It has no established anti-inflammatory or immunomodulatory action that would be relevant to rheumatoid arthritis, an autoimmune joint disease.
+ChEMBL (EMBL-EBI) records the mechanism of action of piperacillin sodium 4 170g eqv piperacillin as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; accessed 2026-12-22.) From general pharmacology, piperacillin is a beta-lactam antibiotic that inhibits bacterial cell wall synthesis. It has no established anti-inflammatory or immunomodulatory action that would be relevant to rheumatoid arthritis, an autoimmune joint disease.
 
 The high TxGNN score (0.9994) is a computational prediction, and no supporting mechanism has been identified. The publications retrieved for this prediction mostly describe:
 
@@ -133,6 +134,19 @@ The prediction rests only on a model score. There are no clinical trials, no stu
 - Package insert warnings and contraindications from the HSA, which are currently missing.
 - Mechanism of action data, to test whether any immunomodulatory or anti-inflammatory link exists.
 - Preclinical or clinical studies that directly examine piperacillin in rheumatoid arthritis.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

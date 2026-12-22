@@ -9,7 +9,7 @@ drugbank_id: DB01073
 monitor_inn: "Fludarabine"
 predicted_indications: ["plasma cell myeloma", "hyperthyroidism", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "indolent plasma cell myeloma", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "brain small vessel disease 1 with or without ocular anomalies", "myelodysplastic syndrome", "unclassified myelodysplastic syndrome", "partial deletion of the long arm of chromosome 5", "diabetic nephropathy"]
 last_modified_at: 2026-12-22
-description: "Fludarabine Phosphate: predicted new indication Plasma Cell Myeloma (evidence level L3). Approved use: Not recorded in the local data"
+description: "Fludarabine Phosphate: predicted new indication Plasma cell myeloma (evidence level L3). In Singapore: 2 HSA registrations (2 valid)"
 ---
 
 # Fludarabine Phosphate
@@ -34,7 +34,7 @@ Evidence Level: **L3** | Predicted Indications: **10**
 
 </div>
 
-## Fludarabine Phosphate: Purine analogue antimetabolite → Plasma Cell Myeloma
+## Fludarabine Phosphate: Plasma cell myeloma
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,10 +50,11 @@ The data compiled for this report include **34 registered clinical trials** and 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Plasma Cell Myeloma |
+| Predicted New Indication | Plasma cell myeloma |
 | TxGNN Prediction Score | 0.9982 |
 | Evidence Level | L3 |
-| Singapore Market Status | ✓ Marketed |
+| Singapore Market Status | Marketed (valid licences: 2 of 2) |
+| Number of Registrations | 2 (valid: 2) |
 | Recommended Decision | Proceed with Guardrails |
 
 ---
@@ -68,7 +69,7 @@ In myeloma, fludarabine is not used mainly as a direct anti-myeloma cytotoxic dr
 
 Most trials in the data fit this pattern. Fludarabine is a regimen component, not the variable being tested. Its independent efficacy in myeloma therefore cannot be separated from the rest of the regimen. The prediction is mechanistically plausible but supports a supportive, immunomodulatory role.
 
-Detailed original mechanism-of-action data were not available for this report. The mechanistic description above comes from the drug's known pharmacology.
+The mechanistic description above comes from the drug's known pharmacology. According to the Mechanism of Action section of the US FDA-approved prescribing information for fludarabine phosphate: "Fludarabine phosphate is rapidly converted to active 2-fluoro-ara-ATP, which appears to inhibit DNA synthesis through inhibition of DNA polymerase alpha, ribonucleotide reductase and DNA primase." ([DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951), label version 2026-09-20; accessed 2026-12-22.)
 
 ---
 
@@ -155,6 +156,19 @@ Fludarabine is already marketed in Singapore as an injectable. It has an establi
 - Renal dose adjustment, with monitoring for neurotoxicity, myelosuppression and infection.
 - Comparative evidence that separates fludarabine's effect from the rest of the regimen in myeloma, such as the Flu/Cy versus bendamustine lymphodepletion comparison.
 - Detailed mechanism-of-action data to strengthen the mechanistic analysis.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed original mechanism-of-action data were not available for this report. The mechanistic description above comes from the drug's known pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

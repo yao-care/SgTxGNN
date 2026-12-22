@@ -9,7 +9,7 @@ drugbank_id: DB00788
 monitor_inn: "Naproxen"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome"]
 last_modified_at: 2026-12-22
-description: "Naproxen Sodium: predicted new indication brachydactyly-syndactyly syndrome (evidence level L5). Approved use: Not recorded in the local data"
+description: "Naproxen Sodium: predicted new indication Brachydactyly-syndactyly syndrome (evidence level L5). In Singapore: 8 HSA registrations (8 valid)"
 ---
 
 # Naproxen Sodium
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Naproxen Sodium: Non-selective COX inhibitor (NSAID) → brachydactyly-syndactyly syndrome
+## Naproxen Sodium: Brachydactyly-syndactyly syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,17 +48,18 @@ Naproxen sodium is a marketed oral non-steroidal anti-inflammatory drug (NSAID) 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | brachydactyly-syndactyly syndrome |
+| Predicted New Indication | Brachydactyly-syndactyly syndrome |
 | TxGNN Prediction Score | 0.9935 |
 | Evidence Level | L5 |
-| Singapore Market Status | ✓ Marketed |
+| Singapore Market Status | Marketed (valid licences: 8 of 8) |
+| Number of Registrations | 8 (valid: 8) |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data for this drug are not available in the data compiled for this report. Naproxen sodium is generally understood as a non-selective COX-1/COX-2 inhibitor that reduces prostaglandin production.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for naproxen sodium: "Naproxen has analgesic, anti-inflammatory, and antipyretic properties. The mechanism of action of naproxen, like that of other NSAIDs, is not completely understood but involves inhibition of cyclooxygenase (COX-1 and COX-2)." ([DailyMed: naproxen prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29d98cf3-a0f2-3f89-e054-00144ff88e88), label version 2026-11-11; accessed 2026-12-22.) Naproxen sodium is generally understood as a non-selective COX-1/COX-2 inhibitor that reduces prostaglandin production.
 
 Brachydactyly-syndactyly syndromes are congenital limb malformations. They usually arise from genetic defects in limb-patterning pathways during embryonic development. Inhibiting COX would not be expected to correct a structural developmental defect like this. At most, naproxen could relieve musculoskeletal pain symptomatically, which is not a disease-modifying use.
 
@@ -117,6 +118,19 @@ The prediction has no supporting clinical trials or publications. Its mechanisti
 - Detailed mechanism-of-action data for the drug
 - Package insert safety information (warnings, contraindications) from the Singapore regulator
 - Clarification of whether any use beyond symptomatic pain relief is clinically meaningful for this condition
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism-of-action data for this drug are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: naproxen prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29d98cf3-a0f2-3f89-e054-00144ff88e88) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

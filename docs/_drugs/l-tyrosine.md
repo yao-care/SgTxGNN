@@ -9,7 +9,7 @@ drugbank_id: DB00135
 monitor_inn: "Tyrosine"
 predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "angle-closure glaucoma", "hyperthyroidism", "postural orthostatic tachycardia syndrome", "hyperthyroxinemia", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "traumatic glaucoma", "aqueous misdirection", "neovascular glaucoma"]
 last_modified_at: 2026-12-22
-description: "L-Tyrosine: predicted new indication cauda equina syndrome (evidence level L5). Approved use: Not recorded"
+description: "L-Tyrosine: predicted new indication Cauda equina syndrome (evidence level L5). In Singapore: 17 HSA registrations (17 valid)"
 ---
 
 # L-Tyrosine
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## L-Tyrosine: Amino acid nutritional component → cauda equina syndrome
+## L-Tyrosine: Cauda equina syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,11 +45,12 @@ L-tyrosine is an amino acid used as a component of parenteral nutrition products
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
-| Predicted New Indication | cauda equina syndrome |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Cauda equina syndrome |
 | TxGNN Prediction Score | 0.9977 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 17 of 17) |
+| Number of Registrations | 17 (valid: 17) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

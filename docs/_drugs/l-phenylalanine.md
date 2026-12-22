@@ -9,7 +9,7 @@ drugbank_id: DB00120
 monitor_inn: "Phenylalanine"
 predicted_indications: ["sclerosing cholangitis", "congenital prothrombin deficiency"]
 last_modified_at: 2026-12-22
-description: "L-Phenylalanine: predicted new indication Sclerosing cholangitis (evidence level L4). Approved use: Placeholder"
+description: "L-Phenylalanine: predicted new indication Sclerosing cholangitis (evidence level L4). In Singapore: 18 HSA registrations (18 valid)"
 ---
 
 # L-Phenylalanine
@@ -34,7 +34,7 @@ Evidence Level: **L4** | Predicted Indications: **2**
 
 </div>
 
-## L-Phenylalanine: essential aromatic amino acid, tyrosine precursor → sclerosing cholangitis
+## L-Phenylalanine: Sclerosing cholangitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,11 +47,12 @@ This is a model-generated research question, not an evidence-backed treatment si
 
 | Item | Content |
 |------|------|
-| Original Indication | Placeholder (filled by the program from local licence records) |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | Sclerosing cholangitis |
 | TxGNN Prediction Score | 0.9943 |
 | Evidence Level | L4 |
-| Singapore Market Status | Marketed (only as a component of combination products; no single-ingredient licence) |
+| Singapore Market Status | Marketed (valid licences: 18 of 18) |
+| Number of Registrations | 18 (valid: 18) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

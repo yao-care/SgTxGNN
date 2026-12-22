@@ -9,7 +9,7 @@ drugbank_id: DB00481
 monitor_inn: "Raloxifene"
 predicted_indications: ["duodenal ulcer (disease)", "hypoalphalipoproteinemia", "duodenal obstruction", "duodenogastric reflux"]
 last_modified_at: 2026-12-22
-description: "Raloxifene Hcl: predicted new indication duodenal ulcer (evidence level L5). Approved use: Not recorded in the local data"
+description: "Raloxifene Hcl: predicted new indication Duodenal ulcer (disease) (evidence level L5). In Singapore: 2 HSA registrations (2 valid)"
 ---
 
 # Raloxifene Hcl
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Raloxifene HCl: selective estrogen receptor modulator → duodenal ulcer
+## Raloxifene Hcl: Duodenal ulcer (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,17 +48,18 @@ Raloxifene HCl is a selective estrogen receptor modulator (SERM) marketed in Sin
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | duodenal ulcer |
+| Predicted New Indication | Duodenal ulcer (disease) |
 | TxGNN Prediction Score | 0.9972 |
 | Evidence Level | L5 |
-| Singapore Market Status | ✓ Marketed |
+| Singapore Market Status | Marketed (valid licences: 2 of 2) |
+| Number of Registrations | 2 (valid: 2) |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Raloxifene is a selective estrogen receptor modulator, meaning it acts as an agonist or antagonist at estrogen receptors depending on the tissue.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for raloxifene hcl: "Raloxifene is an estrogen agonist/antagonist, commonly referred to as a selective estrogen receptor modulator (SERM). The biological actions of raloxifene are largely mediated through binding to estrogen receptors. This binding results in activation of estrogenic pathways in some tissues (agonism) and blockade of estrogenic pathways in others (antagonism)." ([DailyMed: Evista (raloxifene hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcaaa6dc-74e8-4fb8-800c-5574bf0f8de9), label version 2026-02-11; accessed 2026-12-22.) Raloxifene is a selective estrogen receptor modulator, meaning it acts as an agonist or antagonist at estrogen receptors depending on the tissue.
 
 One unvalidated hypothesis is that estrogen receptor signalling could influence gastric and duodenal mucosal protection or inflammation. The data compiled for this report contain nothing that confirms this link. No studies address raloxifene in duodenal ulcer.
 
@@ -111,6 +112,19 @@ The prediction rests only on a model score. No clinical trial or publication in 
 - A literature and trial search specific to raloxifene and duodenal ulcer, including preclinical studies
 - The HSA package insert, to confirm warnings, contraindications and approved-use text
 - A review of drug interactions and of safety in the target population before any further evaluation
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Evista (raloxifene hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcaaa6dc-74e8-4fb8-800c-5574bf0f8de9) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

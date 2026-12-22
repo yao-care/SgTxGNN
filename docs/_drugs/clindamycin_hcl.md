@@ -9,7 +9,7 @@ drugbank_id: DB01190
 monitor_inn: "Clindamycin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "non-human animal disease", "neurotrophic keratopathy", "epidemic keratoconjunctivitis", "postmenopausal atrophic vaginitis"]
 last_modified_at: 2026-12-22
-description: "Clindamycin Hcl: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). Approved use: Not recorded in the local data"
+description: "Clindamycin Hcl: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). In Singapore: 6 HSA registrations (6 valid)"
 ---
 
 # Clindamycin Hcl
@@ -61,7 +61,7 @@ The TxGNN model predicts it may be effective for **punctate epithelial keratocon
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data for clindamycin is not available in the data compiled for this report. Clindamycin belongs to the lincosamide class of antibiotics. Its established role is against susceptible bacterial infections.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for clindamycin hcl: "Clindamycin inhibits bacterial protein synthesis by binding to the 23S RNA of the 50S subunit of the ribosome. Clindamycin is bacteriostatic." ([DailyMed: Cleocin Phosphate (clindamycin phosphate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05a75685-0af5-407c-ac57-e380c882b49d), label version 2026-07-29; accessed 2026-12-22.) Clindamycin belongs to the lincosamide class of antibiotics. Its established role is against susceptible bacterial infections.
 
 The model assigns a very high score to punctate epithelial keratoconjunctivitis. However, no mechanistic rationale or similarity analysis has been completed for this pairing. Punctate epithelial keratoconjunctivitis is a surface inflammation of the cornea and conjunctiva. Its causes can be viral, bacterial or non-infectious, so an antibacterial benefit is plausible only for some cases.
 
@@ -120,6 +120,19 @@ The prediction score is very high, but no clinical trial or publication directly
 - A literature and trial search that specifically targets punctate epithelial keratoconjunctivitis
 - An assessment of whether an ophthalmic or other suitable route of administration is available
 - Preclinical or early clinical data showing efficacy and ocular safety
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism-of-action data for clindamycin is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cleocin Phosphate (clindamycin phosphate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05a75685-0af5-407c-ac57-e380c882b49d) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

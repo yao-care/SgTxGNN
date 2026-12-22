@@ -9,7 +9,7 @@ drugbank_id: DB00318
 monitor_inn: "Codeine"
 predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia", "allergic urticaria"]
 last_modified_at: 2026-12-22
-description: "Codeine Base: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data"
+description: "Codeine Base: predicted new indication Nasal cavity disease (evidence level L5). In Singapore: 15 HSA registrations (15 valid)"
 ---
 
 # Codeine Base
@@ -55,7 +55,7 @@ Codeine is an opioid medicine with 15 licences recorded in Singapore, one for th
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available for codeine in the data compiled for this report. Codeine is an opioid and is known to act mainly on the central nervous system, but nothing in the compiled data connects that action to the nasal cavity.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for codeine base: "Codeine sulfate is an opioid agonist relatively selective for the mu-opioid receptor, but with a much weaker affinity than morphine. The analgesic properties of codeine have been speculated to come from its conversion to morphine, although the exact mechanism of analgesic action remains unknown." ([DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293), label version 2026-01-16; accessed 2026-12-22.) Codeine is an opioid and is known to act mainly on the central nervous system, but nothing in the compiled data connects that action to the nasal cavity.
 
 The high TxGNN score (0.9993) is a model-based association and does not reflect clinical benefit. The only linked publication is a 2007 case report of a rhinolith (a "nasal stone") that formed around a hardened mixture of codeine and opium wrapped in nylon, which had been lodged in the nose. This describes a harm event related to a foreign body, not a therapeutic effect. No credible mechanistic link between codeine and treatment of nasal cavity disease is supported. Note that the data also lack the drug's recorded original indication, which makes it harder to interpret the prediction.
 
@@ -103,6 +103,19 @@ The prediction rests only on a model score. There are no clinical trials, and th
 - Mechanism of action data for codeine and a plausible link to nasal pathology
 - Package insert warnings and contraindications from the HSA, to allow safety screening
 - Review of dependence and misuse risks of opioids for any new use
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available for codeine in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

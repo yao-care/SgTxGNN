@@ -9,7 +9,7 @@ drugbank_id: DB00471
 monitor_inn: "Montelukast"
 predicted_indications: ["bronchitis", "atopic eczema"]
 last_modified_at: 2026-12-22
-description: "Montelukast Core Tablet: predicted new indication bronchitis (evidence level L4). Approved use: (filled by program)"
+description: "Montelukast Core Tablet: predicted new indication Bronchitis (evidence level L4). In Singapore: 26 HSA registrations (26 valid)"
 ---
 
 # Montelukast Core Tablet
@@ -34,7 +34,7 @@ Evidence Level: **L4** | Predicted Indications: **2**
 
 </div>
 
-## Montelukast: Cysteinyl leukotriene receptor antagonist → Bronchitis (bronchitis)
+## Montelukast Core Tablet: Bronchitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,16 +45,17 @@ Montelukast is a single-ingredient oral medicine marketed in Singapore under man
 
 | Item | Content |
 |------|------|
-| Original Indication | (filled by program) |
-| Predicted New Indication | bronchitis |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Bronchitis |
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L4 |
-| Singapore Market Status | ✓ Marketed |
+| Singapore Market Status | Marketed (valid licences: 26 of 26) |
+| Number of Registrations | 26 (valid: 26) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Montelukast belongs to the class of cysteinyl leukotriene receptor antagonists. Several of the cited studies describe the rationale: cysteinyl leukotrienes are released during respiratory viral infections and contribute to airway inflammation, so blocking their receptor could in principle ease airway symptoms.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for montelukast core tablet: "The cysteinyl leukotrienes (LTC 4, LTD 4, LTE 4 ) are products of arachidonic acid metabolism and are released from various cells, including mast cells and eosinophils. These eicosanoids bind to cysteinyl leukotriene (CysLT) receptors. […] Montelukast is an orally active compound that binds with high affinity and selectivity to the CysLT 1 receptor (in preference to other pharmacologically important airway receptors, such as the prostanoid, cholinergic, or β-adrenergic receptor)." ([DailyMed: Singulair (montelukast sodium) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=482dcc92-b47f-4ea6-854a-f5ac2aea7842), label version 2026-10-19; accessed 2026-12-22.) Montelukast belongs to the class of cysteinyl leukotriene receptor antagonists. Several of the cited studies describe the rationale: cysteinyl leukotrienes are released during respiratory viral infections and contribute to airway inflammation, so blocking their receptor could in principle ease airway symptoms.
 
 The cited studies cover a spectrum of airway conditions: non-asthmatic eosinophilic bronchitis (cough driven by eosinophilic airway inflammation), recurrent obstructive bronchitis in children, acute viral bronchiolitis in infants, and bronchiolitis obliterans after transplantation. Results in these related conditions are mixed. Some small studies report benefit, while the large Phase 3 study in RSV bronchiolitis (1,125 children) is listed without results in the data compiled here. The mechanistic link is therefore plausible but not confirmed for bronchitis in general.
 
@@ -122,6 +123,19 @@ No cited study directly addresses bronchitis as a general condition in a way tha
 - Mechanism of action data to support the link to bronchitis
 - Package insert warnings and contraindications from the HSA, since safety data are currently missing
 - Confirmation of the approved indication text for the local licences
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Singulair (montelukast sodium) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=482dcc92-b47f-4ea6-854a-f5ac2aea7842) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -9,7 +9,7 @@ drugbank_id: DB01076
 monitor_inn: "Atorvastatin"
 predicted_indications: ["HIV infectious disease", "brain stem infarction", "cholesterol-ester transfer protein deficiency", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 last_modified_at: 2026-12-22
-description: "Atorvastatin Calcium: predicted new indication HIV infectious disease (evidence level L2). Approved use: Not recorded in the local data"
+description: "Atorvastatin Calcium: predicted new indication HIV infectious disease (evidence level L2). In Singapore: 54 HSA registrations (54 valid)"
 ---
 
 # Atorvastatin Calcium
@@ -57,7 +57,7 @@ Currently, **13 clinical trials** and **20 publications** are linked to this pre
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the data compiled for this report. Based on known information, atorvastatin belongs to the statin class and lowers LDL cholesterol by inhibiting HMG-CoA reductase.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for atorvastatin calcium: "Atorvastatin calcium is a selective, competitive inhibitor of HMG-CoA reductase, the rate-limiting enzyme that converts 3-hydroxy-3methylglutaryl-coenzyme A to mevalonate, a precursor of sterols, including cholesterol. In animal models, atorvastatin calcium lowers plasma cholesterol and lipoprotein levels by inhibiting HMG-CoA reductase and cholesterol synthesis in the liver and by increasing the number of hepatic LDL receptors on the cell surface to enhance uptake and catabolism of LDL; atorvastatin calcium also reduces LDL production and the number of LDL particles." ([DailyMed: atorvastatin calcium prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1914264b-4c95-4066-91ca-b5c91d8b741e), label version 2026-12-07; accessed 2026-12-22.) Based on known information, atorvastatin belongs to the statin class and lowers LDL cholesterol by inhibiting HMG-CoA reductase.
 
 Atorvastatin is not an antiviral. Its plausible role in HIV is as adjunct therapy in three ways:
 - Lowering the dyslipidaemia often caused by protease inhibitors.
@@ -130,6 +130,19 @@ Several completed Phase 2 studies and one randomised crossover trial in people w
 - Detailed mechanism-of-action data
 - A full interaction review against protease inhibitor and boosted antiretroviral regimens, with dose caps and muscle and liver monitoring
 - Results from the large Phase 3 adjunct trial (NCT03037372) or a new confirmatory trial in a Singapore-relevant population
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: atorvastatin calcium prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1914264b-4c95-4066-91ca-b5c91d8b741e) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

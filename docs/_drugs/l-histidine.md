@@ -9,7 +9,7 @@ drugbank_id: DB00117
 monitor_inn: "Histidine"
 predicted_indications: ["gastroparesis (disease)", "sclerosing cholangitis"]
 last_modified_at: 2026-12-22
-description: "L-Histidine: predicted new indication Gastroparesis (evidence level L5). Approved use: Not recorded in the local data"
+description: "L-Histidine: predicted new indication Gastroparesis (disease) (evidence level L5). In Singapore: 19 HSA registrations (19 valid)"
 ---
 
 # L-Histidine
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## L-Histidine: essential amino acid, histamine precursor → Gastroparesis
+## L-Histidine: Gastroparesis (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,10 +50,11 @@ There are **no registered clinical trials** and **1 publication**, and that publ
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Gastroparesis |
+| Predicted New Indication | Gastroparesis (disease) |
 | TxGNN Prediction Score | 0.9955 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (only as an ingredient in combination products) |
+| Singapore Market Status | Marketed (valid licences: 19 of 19) |
+| Number of Registrations | 19 (valid: 19) |
 | Recommended Decision | Hold |
 
 ---

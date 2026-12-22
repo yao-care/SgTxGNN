@@ -9,7 +9,7 @@ drugbank_id: DB00201
 monitor_inn: "Caffeine"
 predicted_indications: ["nasal cavity disease", "thrombotic disease", "papillary conjunctivitis", "neuralgia", "glossodynia", "coccygodynia", "trigeminal autonomic cephalalgia", "vein disease"]
 last_modified_at: 2026-12-22
-description: "Caffeine Citrate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data"
+description: "Caffeine Citrate: predicted new indication Nasal cavity disease (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
 ---
 
 # Caffeine Citrate
@@ -55,7 +55,7 @@ Caffeine citrate is a methylxanthine given by infusion in Singapore. The TxGNN m
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the data compiled for this report. Caffeine is generally known as an adenosine receptor antagonist and a phosphodiesterase inhibitor.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for caffeine citrate: "Caffeine is structurally related to other methylxanthines, theophylline, and theobromine. It is a bronchial smooth muscle relaxant, a CNS stimulant, a cardiac muscle stimulant, and a diuretic. Although the mechanism of action of caffeine in apnea of prematurity is not known, several mechanisms have been hypothesized." ([DailyMed: caffeine citrate prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21489401-f2a7-47d3-897a-4b7efa04dd7a), label version 2024-04-08; accessed 2026-12-22.) Caffeine is generally known as an adenosine receptor antagonist and a phosphodiesterase inhibitor.
 
 One plausible but unvalidated link comes from the literature. Bitter taste receptors (TAS2Rs) are found in human airway epithelium, including the nasal cavity, and caffeine can activate them. This activation may influence ciliary beat frequency and innate defence in the airways. No study has shown that this translates into benefit for any nasal disease.
 
@@ -99,6 +99,19 @@ No clinical trial or publication studies caffeine in nasal cavity disease itself
 - Mechanism of action data for caffeine from DrugBank
 - Disease-specific preclinical or clinical studies of caffeine in nasal cavity disease
 - An assessment of whether a suitable dosage form or route would be needed for this use
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: caffeine citrate prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21489401-f2a7-47d3-897a-4b7efa04dd7a) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

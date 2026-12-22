@@ -9,7 +9,7 @@ drugbank_id: DB00162
 monitor_inn: "Vitamin A"
 predicted_indications: ["congenital prothrombin deficiency", "biotin metabolic disease", "non-syndromic esophageal malformation", "injury", "cell proliferation disorder", "perinatal disease", "florid cemento-osseous dysplasia", "segmental odontomaxillary dysplasia", "disease by subcellular system affected", "radiation or chemically induced disorder"]
 last_modified_at: 2026-12-22
-description: "Retinol: predicted new indication congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data"
+description: "Retinol: predicted new indication Congenital prothrombin deficiency (evidence level L5). In Singapore: 3 HSA registrations (3 valid)"
 ---
 
 # Retinol
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Retinol: Vitamin A (retinoid) → congenital prothrombin deficiency
+## Retinol: Congenital prothrombin deficiency
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,10 +46,11 @@ Retinol is vitamin A, a fat-soluble vitamin used in injectable multivitamin prod
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | congenital prothrombin deficiency |
+| Predicted New Indication | Congenital prothrombin deficiency |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 3 of 3) |
+| Number of Registrations | 3 (valid: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

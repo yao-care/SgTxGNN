@@ -21,10 +21,10 @@ Evidence levels range from L1 (stronger clinical evidence) to L5 (model predicti
 
 - `/` Drug Repurposing Reports — AI-powered drug repurposing predictions for Singapore HSA-approved medications. 1,093 drugs with clinical trial and literature evidence validation. L1-L5 evidence classification.
 - `/drugs/` Drug List — Complete list of Singapore HSA-approved drugs with repurposing predictions
-- `/evidence-high/` High Evidence (L1-L2) — 52 medicines at evidence level L1–L2 on this site (Singapore), e.g. Anhydrous Tacrolimus, Bendamustine, Bendamustine Hydrochloride, with the main predicted new indication, local HSA registrations and review-log entries for each.
+- `/evidence-high/` High Evidence (L1-L2) — 48 medicines at evidence level L1–L2 on this site (Singapore), e.g. Anhydrous Tacrolimus, Bendamustine, Busulfan, with the main predicted new indication, local HSA registrations and review-log entries for each.
 - `/clinical-trial-evidence/` Singapore Drugs with Trial Evidence for a New Indication — Singapore medicines (HSA registration data) whose TxGNN-predicted new indication has clinical-trial evidence (L1-L2): indication, level, registered trials.
-- `/evidence-medium/` Medium Evidence (L3-L4) — 91 medicines at evidence level L3–L4 on this site (Singapore), e.g. Acitretin, Alprazolam, Calcipotriol, with the main predicted new indication, local HSA registrations and review-log entries for each.
-- `/evidence-low/` Low Evidence (L5) — 781 medicines at evidence level L5 on this site (Singapore), e.g. Amlodipine, Amlodipine Base, Metformin, with the main predicted new indication, local HSA registrations and review-log entries for each.
+- `/evidence-medium/` Medium Evidence (L3-L4) — 87 medicines at evidence level L3–L4 on this site (Singapore), e.g. Acitretin, Alprazolam, Calcipotriol, with the main predicted new indication, local HSA registrations and review-log entries for each.
+- `/evidence-low/` Low Evidence (L5) — 713 medicines at evidence level L5 on this site (Singapore), e.g. Amlodipine, Amlodipine Base, Metformin, with the main predicted new indication, local HSA registrations and review-log entries for each.
 - `/methodology/` Methodology — How SgTxGNN predictions are generated and validated
 - `/guide/` Platform Guide — How to read and use SgTxGNN validation reports
 - `/sources/` Data Sources Reference — Data sources used in SgTxGNN

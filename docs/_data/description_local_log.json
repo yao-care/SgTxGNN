@@ -49125,6 +49125,769 @@
       "from": "\"Warfarin Sodium: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
       "to": "\"Warfarin Sodium: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). In Singapore: 6 HSA registrations (6 valid)\"",
       "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/alfuzosin_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Alfuzosin Hcl: predicted new indication Ambras type hypertrichosis universalis congenita (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Alfuzosin Hcl: predicted new indication Ambras type hypertrichosis universalis congenita (evidence level L5). In Singapore: 3 HSA registrations (3 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/alverine_citrate.md",
+      "date": "2026-12-22",
+      "from": "\"Alverine Citrate: predicted new indication Dysthymic disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Alverine Citrate: predicted new indication Dysthymic disorder (evidence level L5). In Singapore: 2 HSA registrations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amantadine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Amantadine Hcl: predicted new indication Rasmussen subacute encephalitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Amantadine Hcl: predicted new indication Rasmussen subacute encephalitis (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ambroxol_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Ambroxol Hcl: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ambroxol Hcl: predicted new indication Nasal cavity disease (evidence level L5). In Singapore: 8 HSA registrations (8 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amiloride_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Amiloride Hcl: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Amiloride Hcl: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amiodarone_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Amiodarone Hcl: predicted new indication Catecholaminergic polymorphic ventricular tachycardia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Amiodarone Hcl: predicted new indication Catecholaminergic polymorphic ventricular tachycardia (evidence level L5). In Singapore: 3 HSA registrations (3 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amlodipine_base.md",
+      "date": "2026-12-22",
+      "from": "\"Amlodipine Base: predicted new indication Brain stem infarction (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Amlodipine Base: predicted new indication Brain stem infarction (evidence level L5). In Singapore: 84 HSA registrations (84 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amoxicillin_free_acid.md",
+      "date": "2026-12-22",
+      "from": "\"Amoxicillin Free Acid: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Amoxicillin Free Acid: predicted new indication Hyperamylasemia (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/anhydrous_azithromycin.md",
+      "date": "2026-12-22",
+      "from": "\"Anhydrous Azithromycin: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Anhydrous Azithromycin: predicted new indication Hyperamylasemia (evidence level L5). In Singapore: 16 HSA registrations (16 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/anhydrous_clarithromycin.md",
+      "date": "2026-12-22",
+      "from": "\"Anhydrous Clarithromycin: predicted new indication Polyclonal hyperviscosity syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Anhydrous Clarithromycin: predicted new indication Polyclonal hyperviscosity syndrome (evidence level L5). In Singapore: 21 HSA registrations (21 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/anhydrous_tacrolimus.md",
+      "date": "2026-12-22",
+      "from": "\"Anhydrous Tacrolimus: predicted new indication Seborrheic dermatitis (evidence level L1). Approved use: Not recorded in the local data\"",
+      "to": "\"Anhydrous Tacrolimus: predicted new indication Seborrheic dermatitis (evidence level L1). In Singapore: 26 HSA registrations (26 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/articaine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Articaine Hcl: predicted new indication Gout (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Articaine Hcl: predicted new indication Gout (evidence level L5). In Singapore: 5 HSA registrations (5 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/atorvastatin_calcium.md",
+      "date": "2026-12-22",
+      "from": "\"Atorvastatin Calcium: predicted new indication HIV infectious disease (evidence level L2). Approved use: Not recorded in the local data\"",
+      "to": "\"Atorvastatin Calcium: predicted new indication HIV infectious disease (evidence level L2). In Singapore: 54 HSA registrations (54 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/benzydamine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Benzydamine Hcl: predicted new indication Benign prostatic hyperplasia (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Benzydamine Hcl: predicted new indication Benign prostatic hyperplasia (disease) (evidence level L5). In Singapore: 14 HSA registrations (14 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bosentan_monohydrate_64_541mg_eqv_to_bosentan.md",
+      "date": "2026-12-22",
+      "from": "\"Bosentan Monohydrate 64 541Mg Eqv To Bosentan: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Bosentan Monohydrate 64 541Mg Eqv To Bosentan: predicted new indication Rheumatoid arthritis (evidence level L5). In Singapore: 2 HSA registrations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bupropion_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Bupropion Hcl: predicted new indication Attention deficit-hyperactivity disorder (evidence level L2). Approved use: Not recorded in the local data\"",
+      "to": "\"Bupropion Hcl: predicted new indication Attention deficit-hyperactivity disorder (evidence level L2). In Singapore: 2 HSA registrations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/caffeine_citrate.md",
+      "date": "2026-12-22",
+      "from": "\"Caffeine Citrate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Caffeine Citrate: predicted new indication Nasal cavity disease (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/carboprost.md",
+      "date": "2026-12-22",
+      "from": "\"Carboprost: predicted new indication Atypical coarctation of aorta (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Carboprost: predicted new indication Atypical coarctation of aorta (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cefazolin_base.md",
+      "date": "2026-12-22",
+      "from": "\"Cefazolin Base: predicted new indication Infectious otitis media (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cefazolin Base: predicted new indication Infectious otitis media (evidence level L5). In Singapore: 7 HSA registrations (7 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/chlordiazepoxide_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Chlordiazepoxide Hcl: predicted new indication Insomnia (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Chlordiazepoxide Hcl: predicted new indication Insomnia (disease) (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/chlorpromazine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Chlorpromazine Hydrochloride: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Chlorpromazine Hydrochloride: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Singapore: 5 HSA registrations (5 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cinchocaine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Cinchocaine Hydrochloride: predicted new indication Bronchitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cinchocaine Hydrochloride: predicted new indication Bronchitis (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ciprofloxacin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Ciprofloxacin Hydrochloride: predicted new indication Diffuse scleroderma (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ciprofloxacin Hydrochloride: predicted new indication Diffuse scleroderma (evidence level L5). In Singapore: 20 HSA registrations (20 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/citric_acid_anhydrous.md",
+      "date": "2026-12-22",
+      "from": "\"Citric Acid Anhydrous: predicted new indication Stomach disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Citric Acid Anhydrous: predicted new indication Stomach disease (evidence level L5). In Singapore: 6 HSA registrations (6 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clindamycin_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Clindamycin Hcl: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Clindamycin Hcl: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). In Singapore: 6 HSA registrations (6 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/codeine_base.md",
+      "date": "2026-12-22",
+      "from": "\"Codeine Base: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Codeine Base: predicted new indication Nasal cavity disease (evidence level L5). In Singapore: 15 HSA registrations (15 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyclophosphamide_anhydrous.md",
+      "date": "2026-12-22",
+      "from": "\"Cyclophosphamide Anhydrous: predicted new indication Vertebral anomalies and variable endocrine and T-cell dysfunction (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyclophosphamide Anhydrous: predicted new indication Vertebral anomalies and variable endocrine and T-cell dysfunction (evidence level L5). In Singapore: 5 HSA registrations (5 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dalteparin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Dalteparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dalteparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). In Singapore: 3 HSA registrations (3 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dexamethasone_phosphate.md",
+      "date": "2026-12-22",
+      "from": "\"Dexamethasone Phosphate: predicted new indication Alopecia mucinosa (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dexamethasone Phosphate: predicted new indication Alopecia mucinosa (evidence level L5). In Singapore: 8 HSA registrations (8 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dexmedetomidine_base.md",
+      "date": "2026-12-22",
+      "from": "\"Dexmedetomidine Base: predicted new indication Nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dexmedetomidine Base: predicted new indication Nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). In Singapore: 9 HSA registrations (9 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dextromethorphan_hbr.md",
+      "date": "2026-12-22",
+      "from": "\"Dextromethorphan Hbr: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dextromethorphan Hbr: predicted new indication Nasal cavity disease (evidence level L5). In Singapore: 16 HSA registrations (16 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/distigmine_bromide.md",
+      "date": "2026-12-22",
+      "from": "\"Distigmine Bromide: predicted new indication Autoimmune disease of peripheral nervous system (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Distigmine Bromide: predicted new indication Autoimmune disease of peripheral nervous system (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/enoxaparin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Enoxaparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Enoxaparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). In Singapore: 12 HSA registrations (12 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ertapenem_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Ertapenem Sodium: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ertapenem Sodium: predicted new indication Bacterial arthritis (evidence level L5). In Singapore: 4 HSA registrations (4 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ethambutol_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Ethambutol Hcl: predicted new indication Epiglottitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ethambutol Hcl: predicted new indication Epiglottitis (evidence level L5). In Singapore: not in the current HSA register\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ethinylestradiol_micronized.md",
+      "date": "2026-12-22",
+      "from": "\"Ethinylestradiol Micronized: predicted new indication Zinc, elevated plasma (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ethinylestradiol Micronized: predicted new indication Zinc, elevated plasma (evidence level L5). In Singapore: 9 HSA registrations (9 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fenoterol_hbr.md",
+      "date": "2026-12-22",
+      "from": "\"Fenoterol Hbr: predicted new indication Multiple system atrophy (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Fenoterol Hbr: predicted new indication Multiple system atrophy (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fentanyl_citrate.md",
+      "date": "2026-12-22",
+      "from": "\"Fentanyl Citrate: predicted new indication Nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Fentanyl Citrate: predicted new indication Nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). In Singapore: 8 HSA registrations (8 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fexofenadine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Fexofenadine Hcl: predicted new indication Rosacea conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Fexofenadine Hcl: predicted new indication Rosacea conjunctivitis (evidence level L5). In Singapore: 7 HSA registrations (7 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fludarabine_phosphate.md",
+      "date": "2026-12-22",
+      "from": "\"Fludarabine Phosphate: predicted new indication Plasma cell myeloma (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Fludarabine Phosphate: predicted new indication Plasma cell myeloma (evidence level L3). In Singapore: 2 HSA registrations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/formoterol_fumarate_dihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Formoterol Fumarate Dihydrate: predicted new indication Respiratory malformation (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Formoterol Fumarate Dihydrate: predicted new indication Respiratory malformation (evidence level L5). In Singapore: 17 HSA registrations (17 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/framycetin_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Framycetin Sulfate: predicted new indication Sclerosing cholangitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Framycetin Sulfate: predicted new indication Sclerosing cholangitis (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/granisetron_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Granisetron Hcl: predicted new indication Manic bipolar affective disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Granisetron Hcl: predicted new indication Manic bipolar affective disorder (evidence level L5). In Singapore: 7 HSA registrations (7 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/heparin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Heparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Heparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). In Singapore: 6 HSA registrations (6 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imatinib_base.md",
+      "date": "2026-12-22",
+      "from": "\"Imatinib Base: predicted new indication Heart fibrosarcoma (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Imatinib Base: predicted new indication Heart fibrosarcoma (evidence level L5). In Singapore: 16 HSA registrations (16 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imidapril_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Imidapril Hcl: predicted new indication Pulmonary hypertension with unclear multifactorial mechanism (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Imidapril Hcl: predicted new indication Pulmonary hypertension with unclear multifactorial mechanism (evidence level L5). In Singapore: 2 HSA registrations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imipenem_monohydrate_530mg_corresponding_to_imipen.md",
+      "date": "2026-12-22",
+      "from": "\"Imipenem Monohydrate 530Mg Corresponding To Imipen: predicted new indication Diffuse scleroderma (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Imipenem Monohydrate 530Mg Corresponding To Imipen: predicted new indication Diffuse scleroderma (evidence level L5). In Singapore: 4 HSA registrations (4 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/irinotecan_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Irinotecan Hydrochloride: predicted new indication Female breast carcinoma (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Irinotecan Hydrochloride: predicted new indication Female breast carcinoma (evidence level L5). In Singapore: 10 HSA registrations (10 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/iron_iii.md",
+      "date": "2026-12-22",
+      "from": "\"Iron Iii: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Iron Iii: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In Singapore: 7 HSA registrations (7 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-alanine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Alanine: predicted new indication Gastroparesis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Alanine: predicted new indication Gastroparesis (disease) (evidence level L5). In Singapore: 18 HSA registrations (18 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Arginine: predicted new indication Gastroparesis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Arginine: predicted new indication Gastroparesis (disease) (evidence level L5). In Singapore: 19 HSA registrations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-aspartic_acid.md",
+      "date": "2026-12-22",
+      "from": "\"L-Aspartic Acid: predicted new indication Renal tubular acidosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Aspartic Acid: predicted new indication Renal tubular acidosis (evidence level L5). In Singapore: 8 HSA registrations (8 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-cysteine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Cysteine: predicted new indication Dry eye syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Cysteine: predicted new indication Dry eye syndrome (evidence level L5). In Singapore: 3 HSA registrations (3 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-epinephrine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Epinephrine: predicted new indication Obstructive lung disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Epinephrine: predicted new indication Obstructive lung disease (evidence level L5). In Singapore: 14 HSA registrations (14 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-glutamic_acid.md",
+      "date": "2026-12-22",
+      "from": "\"L-Glutamic Acid: predicted new indication Postmenopausal osteoporosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Glutamic Acid: predicted new indication Postmenopausal osteoporosis (evidence level L5). In Singapore: 8 HSA registrations (8 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-histidine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Histidine: predicted new indication Gastroparesis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Histidine: predicted new indication Gastroparesis (disease) (evidence level L5). In Singapore: 19 HSA registrations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-lysine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"L-Lysine Hydrochloride: predicted new indication Gastroparesis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Lysine Hydrochloride: predicted new indication Gastroparesis (disease) (evidence level L5). In Singapore: 3 HSA registrations (3 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-methionine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Methionine: predicted new indication Acne (acne (disease)) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Methionine: predicted new indication Acne (acne (disease)) (evidence level L5). In Singapore: 18 HSA registrations (18 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-phenylalanine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Phenylalanine: predicted new indication Sclerosing cholangitis (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Phenylalanine: predicted new indication Sclerosing cholangitis (evidence level L4). In Singapore: 18 HSA registrations (18 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-serine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Serine: predicted new indication Familial visceral myopathy (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Serine: predicted new indication Familial visceral myopathy (evidence level L5). In Singapore: 18 HSA registrations (18 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tryptophan.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tryptophan: predicted new indication Restless legs syndrome (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Tryptophan: predicted new indication Restless legs syndrome (evidence level L3). In Singapore: 19 HSA registrations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine: predicted new indication Cauda equina syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Tyrosine: predicted new indication Cauda equina syndrome (evidence level L5). In Singapore: 17 HSA registrations (17 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine: predicted new indication Sclerosing cholangitis (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Valine: predicted new indication Sclerosing cholangitis (evidence level L4). In Singapore: 18 HSA registrations (18 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/labetalol_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Labetalol Hcl: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Labetalol Hcl: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Singapore: 2 HSA registrations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lactic_acid_anhydrous.md",
+      "date": "2026-12-22",
+      "from": "\"Lactic Acid Anhydrous: predicted new indication Atypical coarctation of aorta (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Lactic Acid Anhydrous: predicted new indication Atypical coarctation of aorta (evidence level L5). In Singapore: 3 HSA registrations (3 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/levocetirizine_2hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Levocetirizine 2Hcl: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Levocetirizine 2Hcl: predicted new indication Rheumatoid arthritis (evidence level L5). In Singapore: 5 HSA registrations (5 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lurasidone_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Lurasidone Hcl: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Lurasidone Hcl: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Singapore: 5 HSA registrations (5 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/memantine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Memantine Hcl: predicted new indication Pulmonary hypertension (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Memantine Hcl: predicted new indication Pulmonary hypertension (evidence level L5). In Singapore: 8 HSA registrations (8 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/mepivacaine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Mepivacaine Hcl: predicted new indication Gastroduodenitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Mepivacaine Hcl: predicted new indication Gastroduodenitis (evidence level L5). In Singapore: 4 HSA registrations (4 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hcl: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hcl: predicted new indication Focal stiff limb syndrome (evidence level L5). In Singapore: 65 HSA registrations (65 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/methylphenidate_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Methylphenidate Hcl: predicted new indication Faciodigitogenital syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Methylphenidate Hcl: predicted new indication Faciodigitogenital syndrome (evidence level L5). In Singapore: 15 HSA registrations (15 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/methylprednisolone_sodium_succinate_633_60mg_equv_.md",
+      "date": "2026-12-22",
+      "from": "\"Methylprednisolone Sodium Succinate 633 60Mg Equv: predicted new indication Alopecia mucinosa (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Methylprednisolone Sodium Succinate 633 60Mg Equv: predicted new indication Alopecia mucinosa (evidence level L5). In Singapore: 6 HSA registrations (6 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metoclopramide_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Metoclopramide Hcl: predicted new indication Gastroduodenitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metoclopramide Hcl: predicted new indication Gastroduodenitis (evidence level L5). In Singapore: 5 HSA registrations (5 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/miconazole_nitrate.md",
+      "date": "2026-12-22",
+      "from": "\"Miconazole Nitrate: predicted new indication Acne (disease) (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Miconazole Nitrate: predicted new indication Acne (disease) (evidence level L4). In Singapore: 18 HSA registrations (18 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/midazolam_maleate_20_40_mg_eqv_to_midazolam.md",
+      "date": "2026-12-22",
+      "from": "\"Midazolam Maleate 20 40 Mg Eqv To Midazolam: predicted new indication Insomnia (disease) (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Midazolam Maleate 20 40 Mg Eqv To Midazolam: predicted new indication Insomnia (disease) (evidence level L3). In Singapore: 7 HSA registrations (7 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/montelukast_core_tablet.md",
+      "date": "2026-12-22",
+      "from": "\"Montelukast Core Tablet: predicted new indication Bronchitis (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Montelukast Core Tablet: predicted new indication Bronchitis (evidence level L4). In Singapore: 26 HSA registrations (26 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/moxifloxacin_hydrochloride_436_3mg_eqv_to_moxiflox.md",
+      "date": "2026-12-22",
+      "from": "\"Moxifloxacin Hydrochloride 436 3Mg Eqv To Moxiflox: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Moxifloxacin Hydrochloride 436 3Mg Eqv To Moxiflox: predicted new indication Hyperamylasemia (evidence level L5). In Singapore: 15 HSA registrations (15 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/naproxen_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Naproxen Sodium: predicted new indication Brachydactyly-syndactyly syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Naproxen Sodium: predicted new indication Brachydactyly-syndactyly syndrome (evidence level L5). In Singapore: 8 HSA registrations (8 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/orphenadrine_citrate.md",
+      "date": "2026-12-22",
+      "from": "\"Orphenadrine Citrate: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Orphenadrine Citrate: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Singapore: 8 HSA registrations (8 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/oteracil_potassium.md",
+      "date": "2026-12-22",
+      "from": "\"Oteracil Potassium: predicted new indication Cecum villous adenoma (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Oteracil Potassium: predicted new indication Cecum villous adenoma (evidence level L5). In Singapore: 2 HSA registrations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pemetrexed_disodium.md",
+      "date": "2026-12-22",
+      "from": "\"Pemetrexed Disodium: predicted new indication Pleural adenomatoid tumor (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Pemetrexed Disodium: predicted new indication Pleural adenomatoid tumor (evidence level L5). In Singapore: 15 HSA registrations (15 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/perindopril_arginine.md",
+      "date": "2026-12-22",
+      "from": "\"Perindopril Arginine: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Perindopril Arginine: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Singapore: 16 HSA registrations (16 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/piperacillin_sodium_4_170g_eqv_piperacillin.md",
+      "date": "2026-12-22",
+      "from": "\"Piperacillin Sodium 4 170G Eqv Piperacillin: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Piperacillin Sodium 4 170G Eqv Piperacillin: predicted new indication Rheumatoid arthritis (evidence level L5). In Singapore: 6 HSA registrations (6 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pramipexole_dihydrochloride_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Pramipexole Dihydrochloride Monohydrate: predicted new indication Attention deficit-hyperactivity disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Pramipexole Dihydrochloride Monohydrate: predicted new indication Attention deficit-hyperactivity disorder (evidence level L5). In Singapore: 3 HSA registrations (3 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/prilocaine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Prilocaine Hcl: predicted new indication Papillary conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Prilocaine Hcl: predicted new indication Papillary conjunctivitis (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/procaine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Procaine Hcl: predicted new indication Methemoglobinemia (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Procaine Hcl: predicted new indication Methemoglobinemia (evidence level L4). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/prochlorperazine_maleate.md",
+      "date": "2026-12-22",
+      "from": "\"Prochlorperazine Maleate: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Prochlorperazine Maleate: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pseudoephedrine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Pseudoephedrine Hcl: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Pseudoephedrine Hcl: predicted new indication Nasal cavity disease (evidence level L5). In Singapore: 22 HSA registrations (22 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/quetiapine_core.md",
+      "date": "2026-12-22",
+      "from": "\"Quetiapine Core: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Quetiapine Core: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Singapore: 26 HSA registrations (26 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/raloxifene_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Raloxifene Hcl: predicted new indication Duodenal ulcer (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Raloxifene Hcl: predicted new indication Duodenal ulcer (disease) (evidence level L5). In Singapore: 2 HSA registrations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/retinol.md",
+      "date": "2026-12-22",
+      "from": "\"Retinol: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Retinol: predicted new indication Congenital prothrombin deficiency (evidence level L5). In Singapore: 3 HSA registrations (3 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/rilpivirine_hcl_27_5mg_eqv_to_rilpivirine.md",
+      "date": "2026-12-22",
+      "from": "\"Rilpivirine Hcl 27 5Mg Eqv To Rilpivirine: predicted new indication Simian immunodeficiency virus infection (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Rilpivirine Hcl 27 5Mg Eqv To Rilpivirine: predicted new indication Simian immunodeficiency virus infection (evidence level L4). In Singapore: 3 HSA registrations (3 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/rocuronium_bromide.md",
+      "date": "2026-12-22",
+      "from": "\"Rocuronium Bromide: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Rocuronium Bromide: predicted new indication Migraine disorder (evidence level L5). In Singapore: 4 HSA registrations (4 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ropivacaine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Ropivacaine Hcl: predicted new indication Migraine disorder (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Ropivacaine Hcl: predicted new indication Migraine disorder (evidence level L3). In Singapore: 7 HSA registrations (7 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/rosuvastatin_calcium_10_6_mg_equivalent_rosuvastat.md",
+      "date": "2026-12-22",
+      "from": "\"Rosuvastatin Calcium 10 6 Mg Equivalent Rosuvastat: predicted new indication Cholesterol-ester transfer protein deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Rosuvastatin Calcium 10 6 Mg Equivalent Rosuvastat: predicted new indication Cholesterol-ester transfer protein deficiency (evidence level L5). In Singapore: 52 HSA registrations (52 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sertaconazole_nitrate.md",
+      "date": "2026-12-22",
+      "from": "\"Sertaconazole Nitrate: predicted new indication Ectothrix infectious disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sertaconazole Nitrate: predicted new indication Ectothrix infectious disease (evidence level L5). In Singapore: 2 HSA registrations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium_citrate_anhydrous.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium Citrate Anhydrous: predicted new indication Papillary conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium Citrate Anhydrous: predicted new indication Papillary conjunctivitis (evidence level L5). In Singapore: 5 HSA registrations (5 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium_lactate.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium Lactate: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium Lactate: predicted new indication Congenital prothrombin deficiency (evidence level L5). In Singapore: 18 HSA registrations (18 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tenofovir_alafenamide_fumarate_28_04mg_eqv_to_teno.md",
+      "date": "2026-12-22",
+      "from": "\"Tenofovir Alafenamide Fumarate 28 04Mg Eqv To Teno: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Tenofovir Alafenamide Fumarate 28 04Mg Eqv To Teno: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). In Singapore: 11 HSA registrations (11 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tenofovir_disoproxil_fumarate.md",
+      "date": "2026-12-22",
+      "from": "\"Tenofovir Disoproxil Fumarate: predicted new indication Simian immunodeficiency virus infection (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Tenofovir Disoproxil Fumarate: predicted new indication Simian immunodeficiency virus infection (evidence level L4). In Singapore: 6 HSA registrations (6 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/terbutaline_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Terbutaline Sulfate: predicted new indication Respiratory malformation (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Terbutaline Sulfate: predicted new indication Respiratory malformation (evidence level L5). In Singapore: 2 HSA registrations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/terlipressin_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Terlipressin Acetate: predicted new indication Open-angle glaucoma (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Terlipressin Acetate: predicted new indication Open-angle glaucoma (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tetracaine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Tetracaine Hydrochloride: predicted new indication Acrodermatitis chronica atrophicans (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Tetracaine Hydrochloride: predicted new indication Acrodermatitis chronica atrophicans (evidence level L5). In Singapore: 2 HSA registrations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/theophylline_anhydrous.md",
+      "date": "2026-12-22",
+      "from": "\"Theophylline Anhydrous: predicted new indication Thrombotic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Theophylline Anhydrous: predicted new indication Thrombotic disease (evidence level L5). In Singapore: 9 HSA registrations (9 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tramadol_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Tramadol Hcl: predicted new indication Acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Tramadol Hcl: predicted new indication Acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). In Singapore: 13 HSA registrations (13 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/trifluoperazine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Trifluoperazine Hcl: predicted new indication Manic bipolar affective disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Trifluoperazine Hcl: predicted new indication Manic bipolar affective disorder (evidence level L5). In Singapore: 1 HSA registration (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/triptorelin_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Triptorelin Acetate: predicted new indication Hypertrichosis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Triptorelin Acetate: predicted new indication Hypertrichosis (disease) (evidence level L5). In Singapore: 3 HSA registrations (3 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/varenicline_tartrate_1_71_mg_eqv_varenicline.md",
+      "date": "2026-12-22",
+      "from": "\"Varenicline Tartrate 1 71 Mg Eqv Varenicline: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Varenicline Tartrate 1 71 Mg Eqv Varenicline: predicted new indication Migraine disorder (evidence level L5). In Singapore: not in the current HSA register\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/warfarin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Warfarin Sodium: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Warfarin Sodium: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). In Singapore: 6 HSA registrations (6 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
 }

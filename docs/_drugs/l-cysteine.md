@@ -9,7 +9,7 @@ drugbank_id: DB00151
 monitor_inn: "Cysteine"
 predicted_indications: ["dry eye syndrome", "closed-angle glaucoma", "nasal cavity disease", "acute laryngopharyngitis", "pharyngitis", "exercise-induced malignant hyperthermia", "angle-closure glaucoma"]
 last_modified_at: 2026-12-22
-description: "L-Cysteine: predicted new indication Dry eye syndrome (evidence level L5). Approved use: Not recorded"
+description: "L-Cysteine: predicted new indication Dry eye syndrome (evidence level L5). In Singapore: 3 HSA registrations (3 valid)"
 ---
 
 # L-Cysteine
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## L-Cysteine: Amino acid → dry eye syndrome
+## L-Cysteine: Dry eye syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,16 +46,17 @@ The TxGNN model predicts it may be relevant for **dry eye syndrome**, but **no c
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | Dry eye syndrome |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 3 of 3) |
+| Number of Registrations | 3 (valid: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. L-cysteine is a proteinogenic amino acid and supplies thiol (sulfhydryl) groups. In the retrieved literature, those thiol groups are used to build "thiomers" (for example thiolated chitosan), which stick well to mucus and are being explored as ocular drug-delivery materials.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for l-cysteine: "Endogenous cysteine is synthesized from methionine by the enzyme, cystathionase, via the trans-sulfuration pathway, and serves as a precursor substrate for both glutathione and taurine. ELCYS ® provides cysteine to the systemic circulation of patients who require PN and cannot synthesize adequate quantities of cysteine due to insufficient or deficient cystathionase activity." ([DailyMed: Elcys (cysteine hydrochloride) prescribing information, Exela Pharma Sciences, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52317b38-b2e6-4a1c-b5b0-43cada0d205e), label version 2026-04-09; accessed 2026-12-22.) L-cysteine is a proteinogenic amino acid and supplies thiol (sulfhydryl) groups. In the retrieved literature, those thiol groups are used to build "thiomers" (for example thiolated chitosan), which stick well to mucus and are being explored as ocular drug-delivery materials.
 
 Excess reactive oxygen species (ROS) are thought to drive the vicious cycle of dry eye disease, and cysteine-related redox biology is plausibly relevant. This is the main reason the prediction is not entirely implausible.
 
@@ -109,6 +110,19 @@ The TxGNN score is very high, but no clinical trial exists and no study tests L-
 - Preclinical studies testing free L-cysteine, or a clearly defined cysteine-based ocular formulation, in dry eye models
 - Assessment of an ocular route and formulation, since current local products are injectable only
 - Safety information from the package inserts of the local products
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Elcys (cysteine hydrochloride) prescribing information, Exela Pharma Sciences, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52317b38-b2e6-4a1c-b5b0-43cada0d205e) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

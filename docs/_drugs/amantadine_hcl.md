@@ -9,7 +9,7 @@ drugbank_id: DB00915
 monitor_inn: "Amantadine"
 predicted_indications: ["Rasmussen subacute encephalitis", "transaldolase deficiency", "myelitis", "PLA2G6-associated neurodegeneration"]
 last_modified_at: 2026-12-22
-description: "Amantadine Hcl: predicted new indication Rasmussen subacute encephalitis (evidence level L5). Approved use: Not recorded in the local data"
+description: "Amantadine Hcl: predicted new indication Rasmussen subacute encephalitis (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
 ---
 
 # Amantadine Hcl
@@ -92,7 +92,6 @@ Currently no related literature is available in this Evidence Pack.
 <!-- licenses:end -->
 
 Amantadine HCl holds **zero active product licences** in Singapore.
-
 
 ---
 

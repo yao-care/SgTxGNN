@@ -9,7 +9,7 @@ drugbank_id: DB00134
 monitor_inn: "Methionine"
 predicted_indications: ["acne (disease)", "severe nonproliferative diabetic retinopathy", "craniostenosis cataract", "mature cataract", "immature cataract", "diabetes mellitus type 2 associated cataract", "cortical cataract", "tetanic cataract", "nuclear senile cataract", "diabetic cataract"]
 last_modified_at: 2026-12-22
-description: "L-Methionine: predicted new indication Acne (acne (disease)) (evidence level L5). Approved use: Not recorded"
+description: "L-Methionine: predicted new indication Acne (acne (disease)) (evidence level L5). In Singapore: 18 HSA registrations (18 valid)"
 ---
 
 # L-Methionine
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## L-Methionine: Amino acid nutrient → Acne (acne (disease))
+## L-Methionine: Acne (acne (disease))
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,11 +45,12 @@ L-Methionine is an essential amino acid used in parenteral nutrition products. T
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | Acne (acne (disease)) |
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 18 of 18) |
+| Number of Registrations | 18 (valid: 18) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

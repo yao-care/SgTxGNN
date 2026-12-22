@@ -9,7 +9,7 @@ drugbank_id: DB06779
 monitor_inn: "Dalteparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive", "primary release disorder of platelets", "pseudo-von Willebrand disease", "atypical hemolytic-uremic syndrome with thrombomodulin anomaly", "neuropathy, painful"]
 last_modified_at: 2026-12-22
-description: "Dalteparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). Approved use: Not recorded in the local data"
+description: "Dalteparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). In Singapore: 3 HSA registrations (3 valid)"
 ---
 
 # Dalteparin Sodium
@@ -57,7 +57,7 @@ No clinical trials or publications in the data compiled for this report directly
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Dalteparin belongs to the low-molecular-weight heparin class. These agents enhance antithrombin activity and inhibit factor Xa, which reduces clot formation.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for dalteparin sodium: "Dalteparin is a low molecular weight heparin with antithrombotic properties. It acts by enhancing the inhibition of Factor Xa and thrombin by antithrombin. In humans, dalteparin potentiates preferentially the inhibition of coagulation Factor Xa, while only slightly affecting the activated partial thromboplastin time (APTT)." ([DailyMed: Fragmin (dalteparin sodium) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=23527b8b-9b28-4e6d-9751-33b143975ac7), label version 2026-12-08; accessed 2026-12-22.) Dalteparin belongs to the low-molecular-weight heparin class. These agents enhance antithrombin activity and inhibit factor Xa, which reduces clot formation.
 
 Severe protein C deficiency leaves the body without a key natural anticoagulant, which creates a hypercoagulable state. An anticoagulant could therefore plausibly provide antithrombotic cover. However, the main treatment approach in severe protein C deficiency is protein C replacement together with long-term anticoagulation. No study supplied here links dalteparin to this condition, so the high score reflects a computational association and not demonstrated benefit.
 
@@ -99,6 +99,19 @@ The prediction rests on a model score alone. No trial or publication directly st
 - Detailed mechanism of action data
 - Package insert warnings and contraindications from the HSA records, for safety screening
 - Comparison with the current standard of care (protein C replacement and long-term anticoagulation)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fragmin (dalteparin sodium) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=23527b8b-9b28-4e6d-9751-33b143975ac7) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

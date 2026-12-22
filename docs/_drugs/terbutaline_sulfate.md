@@ -9,7 +9,7 @@ drugbank_id: DB00871
 monitor_inn: "Terbutaline"
 predicted_indications: ["respiratory malformation", "Rienhoff syndrome"]
 last_modified_at: 2026-12-22
-description: "Terbutaline Sulfate: predicted new indication respiratory malformation (evidence level L5). Approved use: (filled in by the program)"
+description: "Terbutaline Sulfate: predicted new indication Respiratory malformation (evidence level L5). In Singapore: 2 HSA registrations (2 valid)"
 ---
 
 # Terbutaline Sulfate
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Terbutaline Sulfate: selective beta-2 adrenergic agonist → respiratory malformation
+## Terbutaline Sulfate: Respiratory malformation
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,18 +49,19 @@ The data compiled for this report contain **1 general paediatric clinical trial*
 
 | Item | Content |
 |------|------|
-| Original Indication | (filled in by the program) |
-| Predicted New Indication | respiratory malformation |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Respiratory malformation |
 | TxGNN Prediction Score | 0.9952 |
 | Evidence Level | L5 |
-| Singapore Market Status | ✓ Marketed |
+| Singapore Market Status | Marketed (valid licences: 2 of 2) |
+| Number of Registrations | 2 (valid: 2) |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on what is known, terbutaline is a selective beta-2 adrenergic agonist. It relaxes airway smooth muscle and enhances mucociliary clearance. A laboratory study (PMID 6314736) showed that beta-adrenergic stimulation directly increases ciliary beating.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for terbutaline sulfate: "In vitro and in vivo pharmacologic studies have demonstrated that terbutaline exerts a preferential effect on beta 2 -adrenergic receptors. While it is recognized that beta 2 -adrenergic receptors are the predominant receptors in bronchial smooth muscle, data indicate that there is a population of beta 2 -receptors in the human heart, existing in a concentration between 10% to 50%." ([DailyMed: terbutaline sulfate prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d810a15b-3e10-4f6c-a36e-8ddecbaba9c3), label version 2026-12-04; accessed 2026-12-22.) Based on what is known, terbutaline is a selective beta-2 adrenergic agonist. It relaxes airway smooth muscle and enhances mucociliary clearance. A laboratory study (PMID 6314736) showed that beta-adrenergic stimulation directly increases ciliary beating.
 
 This gives a plausible symptomatic rationale for airflow limitation that accompanies structural airway abnormalities. However, there is no evidence that terbutaline corrects or modifies an underlying malformation. "Respiratory malformation" is a broad, heterogeneous label that covers conditions such as central airway stenosis and congenital lung anomalies, so the mechanistic link is nonspecific. Any benefit would most likely be limited to bronchodilation of coexisting reactive airway disease, not disease modification.
 
@@ -128,6 +129,19 @@ No cited study directly addresses terbutaline in respiratory malformation, so th
 - Detailed mechanism of action data (for example from DrugBank)
 - Studies that directly examine terbutaline in a defined respiratory malformation subtype, with clear outcomes
 - A clear definition of the target population within the broad "respiratory malformation" label
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: terbutaline sulfate prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d810a15b-3e10-4f6c-a36e-8ddecbaba9c3) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

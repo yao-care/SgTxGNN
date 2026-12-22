@@ -9,7 +9,7 @@ drugbank_id: DB04272
 monitor_inn: "Citric acid"
 predicted_indications: ["stomach disease", "pharyngitis", "acute laryngopharyngitis", "postgastrectomy syndrome", "nasal cavity disease", "papillary conjunctivitis", "blepharoconjunctivitis", "rhinitis"]
 last_modified_at: 2026-12-22
-description: "Citric Acid Anhydrous: predicted new indication Stomach disease (evidence level L5). Approved use: Not recorded in the local data"
+description: "Citric Acid Anhydrous: predicted new indication Stomach disease (evidence level L5). In Singapore: 6 HSA registrations (6 valid)"
 ---
 
 # Citric Acid Anhydrous
@@ -61,7 +61,7 @@ This prediction is a computational signal only, so the recommendation is to hold
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data are not available for this drug. Citric acid is a well-known acidulant and metal chelator that is widely used as an excipient and buffering agent. It is also an intermediate in the citric acid (Krebs) cycle.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for sodium picosulfate, magnesium oxide, and anhydrous citric acid (a combination product containing citric acid anhydrous): "Magnesium oxide and citric acid react to create magnesium citrate in solution, which is an osmotic agent that causes water to be retained within the gastrointestinal tract." ([DailyMed: Clenpiq (sodium picosulfate, magnesium oxide, and anhydrous citric acid) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e95fff66-4ec0-4001-a727-33e66a5ec7d5), label version 2026-04-15; accessed 2026-12-22.) Citric acid is a well-known acidulant and metal chelator that is widely used as an excipient and buffering agent. It is also an intermediate in the citric acid (Krebs) cycle.
 
 No credible mechanistic link to a therapeutic effect in stomach disease has been established. None of the retrieved papers test citric acid as a treatment for a gastric condition. The papers mention citric acid only in passing, for example as:
 - a test-meal component in *Helicobacter pylori* breath tests,
@@ -133,6 +133,19 @@ The prediction rests only on a model score. No clinical trial or publication tes
 - Mechanism-of-action data from a drug database such as DrugBank
 - At least one study that directly tests citric acid in a defined gastric condition, with a clear therapeutic hypothesis
 - A check of whether the high score reflects a real pharmacological signal or only the compound's frequent appearance in the literature
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism-of-action data are not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Clenpiq (sodium picosulfate, magnesium oxide, and anhydrous citric acid) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e95fff66-4ec0-4001-a727-33e66a5ec7d5) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

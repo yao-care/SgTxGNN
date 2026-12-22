@@ -9,7 +9,7 @@ drugbank_id: DB01098
 monitor_inn: "Rosuvastatin"
 predicted_indications: ["cholesterol-ester transfer protein deficiency", "brain stem infarction", "HIV infectious disease", "hypoalphalipoproteinemia", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "ABri amyloidosis"]
 last_modified_at: 2026-12-22
-description: "Rosuvastatin Calcium 10 6 Mg Equivalent Rosuvastat: predicted new indication cholesterol-ester transfer protein deficiency (evidence level L5). Approved use: Not recorded in the local data"
+description: "Rosuvastatin Calcium 10 6 Mg Equivalent Rosuvastat: predicted new indication Cholesterol-ester transfer protein deficiency (evidence level L5). In Singapore: 52 HSA registrations (52 valid)"
 ---
 
 # Rosuvastatin Calcium 10 6 Mg Equivalent Rosuvastat
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Rosuvastatin: HMG-CoA reductase inhibitor (statin) → cholesterol-ester transfer protein deficiency
+## Rosuvastatin Calcium 10 6 Mg Equivalent Rosuvastat: Cholesterol-ester transfer protein deficiency
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,17 +50,18 @@ The TxGNN model predicts it may be relevant to **cholesterol-ester transfer prot
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | cholesterol-ester transfer protein deficiency |
+| Predicted New Indication | Cholesterol-ester transfer protein deficiency |
 | TxGNN Prediction Score | 0.9954 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 52 of 52) |
+| Number of Registrations | 52 (valid: 52) |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Rosuvastatin is a statin, a class that inhibits HMG-CoA reductase and lowers LDL cholesterol. The prediction most likely reflects how close the two are in the lipid-metabolism network.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for rosuvastatin calcium 10 6 mg equivalent rosuvastat: "CRESTOR is an inhibitor of HMG‑CoA reductase, the rate-limiting enzyme that converts 3‑hydroxy‑3‑methylglutaryl coenzyme A to mevalonate, a precursor of cholesterol." ([DailyMed: Crestor (rosuvastatin) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=325a5d0e-9a72-4015-9fcd-1655fb504cee), label version 2026-09-23; accessed 2026-12-22.) Rosuvastatin is a statin, a class that inhibits HMG-CoA reductase and lowers LDL cholesterol. The prediction most likely reflects how close the two are in the lipid-metabolism network.
 
 Cholesterol-ester transfer protein (CETP) deficiency raises HDL cholesterol and lowers LDL cholesterol. Rosuvastatin acts on the same lipoprotein axis, which explains why the model links them.
 
@@ -82,7 +83,7 @@ Currently no related literature available.
 
 ## Singapore Market Information
 
-Rosuvastatin is marketed in Singapore. The data show 44 valid single-ingredient licences, plus 8 valid combination-product licences that are not described here. The table below lists 5 of the single-ingredient licences.
+Rosuvastatin is marketed in Singapore. The table below lists 5 of the single-ingredient licences.
 
 <!-- licenses:begin -->
 
@@ -118,6 +119,19 @@ The prediction has a high model score but no supporting clinical trials or publi
 - A clear clinical rationale showing an unmet need that statin therapy would address in this condition
 - Mechanism of action data to support the mechanistic-link analysis
 - Safety information from the package insert (warnings and contraindications), which is currently missing
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Crestor (rosuvastatin) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=325a5d0e-9a72-4015-9fcd-1655fb504cee) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

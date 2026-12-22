@@ -9,7 +9,7 @@ drugbank_id: DB00133
 monitor_inn: "Serine"
 predicted_indications: ["familial visceral myopathy", "intestinal obstruction", "myopathic intestinal pseudoobstruction", "unclassified intestinal pseudoobstruction", "neuronal intestinal dysplasia, type B", "intestinal pseudoobstruction, neuronal, chronic idiopathic, X-linked", "exercise-induced malignant hyperthermia", "aqueous misdirection"]
 last_modified_at: 2026-12-22
-description: "L-Serine: predicted new indication Familial visceral myopathy (evidence level L5). Approved use: Not recorded in the local data"
+description: "L-Serine: predicted new indication Familial visceral myopathy (evidence level L5). In Singapore: 18 HSA registrations (18 valid)"
 ---
 
 # L-Serine
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 </div>
 
-## L-Serine: Amino acid → Familial visceral myopathy
+## L-Serine: Familial visceral myopathy
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -51,7 +51,8 @@ L-Serine is an amino acid that, in Singapore, is currently present only in combi
 | Predicted New Indication | Familial visceral myopathy |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (only as part of combination products; no single-ingredient licence) |
+| Singapore Market Status | Marketed (valid licences: 18 of 18) |
+| Number of Registrations | 18 (valid: 18) |
 | Recommended Decision | Hold |
 
 ---

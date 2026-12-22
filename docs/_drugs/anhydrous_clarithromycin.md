@@ -9,7 +9,7 @@ drugbank_id: DB01211
 monitor_inn: "Clarithromycin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "punctate epithelial keratoconjunctivitis", "blood group incompatibility"]
 last_modified_at: 2026-12-22
-description: "Anhydrous Clarithromycin: predicted new indication Polyclonal hyperviscosity syndrome (evidence level L5). Approved use: Not recorded in the local data"
+description: "Anhydrous Clarithromycin: predicted new indication Polyclonal hyperviscosity syndrome (evidence level L5). In Singapore: 21 HSA registrations (21 valid)"
 ---
 
 # Anhydrous Clarithromycin
@@ -56,7 +56,7 @@ The TxGNN model predicts it may be relevant to **polyclonal hyperviscosity syndr
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Clarithromycin is a macrolide antibacterial, and macrolides are known to have immunomodulatory effects, such as suppressing cytokines and influencing B-cell and plasma-cell activity.
+According to the Mechanism of Action and Microbiology sections of the US FDA-approved prescribing information for anhydrous clarithromycin: "Clarithromycin is a macrolide antimicrobial drug. […] Clarithromycin exerts its antibacterial action by binding to the 50S ribosomal subunit of susceptible bacteria resulting in inhibition of protein synthesis." ([DailyMed: clarithromycin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d328f5d-73c1-4df7-a3df-71d0e0221181), label version 2026-11-12; accessed 2026-12-22.) Clarithromycin is a macrolide antibacterial, and macrolides are known to have immunomodulatory effects, such as suppressing cytokines and influencing B-cell and plasma-cell activity.
 
 Polyclonal hyperviscosity syndrome involves raised serum viscosity caused by excess immunoglobulins. No study compiled for this report shows that clarithromycin lowers immunoglobulin levels or serum viscosity, so the mechanistic link is speculative. The high score reflects a model-derived association and not demonstrated biology.
 
@@ -101,6 +101,19 @@ The prediction rests only on the TxGNN model score. No trials or publications ad
 - Mechanism of action data to assess whether any biological link exists
 - Package insert warnings and contraindications from HSA for safety screening
 - Any direct preclinical or clinical evidence in polyclonal hyperviscosity syndrome
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: clarithromycin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d328f5d-73c1-4df7-a3df-71d0e0221181) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -9,7 +9,7 @@ drugbank_id: DB00330
 monitor_inn: "Ethambutol"
 predicted_indications: ["epiglottitis", "laryngitis", "meningococcal infection", "peritonitis", "infectious otitis media"]
 last_modified_at: 2026-12-22
-description: "Ethambutol Hcl: predicted new indication Epiglottitis (evidence level L5). Approved use: Not recorded in the local data"
+description: "Ethambutol Hcl: predicted new indication Epiglottitis (evidence level L5). In Singapore: not in the current HSA register"
 ---
 
 # Ethambutol Hcl
@@ -55,7 +55,7 @@ Ethambutol HCl is an antimycobacterial (anti-tuberculosis) drug. The TxGNN model
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Ethambutol is generally known as a first-line anti-tuberculosis agent, used together with other drugs such as isoniazid and rifampicin. Mechanistic details for this report could not be confirmed from the data compiled.
+ChEMBL (EMBL-EBI) records the mechanism of action of ethambutol hcl as: Arabinosyltransferase A inhibitor ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; accessed 2026-12-22.) Ethambutol is generally known as a first-line anti-tuberculosis agent, used together with other drugs such as isoniazid and rifampicin. Mechanistic details for this report could not be confirmed from the data compiled.
 
 The only publication linked to this prediction describes 41 cases of laryngeal tuberculosis, in which the epiglottis was one of the affected sites. Patients there were treated with a multi-drug anti-tuberculosis regimen that included ethambutol. This concerns tuberculous involvement of the larynx, which is a different condition from epiglottitis as usually understood (typically an acute bacterial infection of the epiglottis). The publication therefore does not directly study epiglottitis. A link would at most be plausible where the epiglottis is infected by mycobacteria, and this has not been shown for epiglottitis in general.
 
@@ -97,6 +97,19 @@ The model score is very high (0.9990), but no clinical trial or publication dire
 - Mechanism of action data for ethambutol (e.g. from DrugBank)
 - Evidence that ethambutol has a role in epiglottitis, including whether any cases are mycobacterial, and a comparison with standard antibiotic treatment
 - Clarification of Singapore regulatory status and available formulations
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

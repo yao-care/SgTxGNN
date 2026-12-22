@@ -9,7 +9,7 @@ drugbank_id: DB00123
 monitor_inn: "L-Lysine"
 predicted_indications: ["gastroparesis (disease)", "congenital prothrombin deficiency", "obsolete vitamin D deficiency"]
 last_modified_at: 2026-12-22
-description: "L-Lysine Hydrochloride: predicted new indication Gastroparesis (evidence level L5). Approved use: —"
+description: "L-Lysine Hydrochloride: predicted new indication Gastroparesis (disease) (evidence level L5). In Singapore: 3 HSA registrations (3 valid)"
 ---
 
 # L-Lysine Hydrochloride
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## L-Lysine Hydrochloride: essential amino acid → Gastroparesis
+## L-Lysine Hydrochloride: Gastroparesis (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,11 +47,12 @@ L-lysine hydrochloride is an essential amino acid. In Singapore it is registered
 
 | Item | Content |
 |------|------|
-| Original Indication | — |
-| Predicted New Indication | Gastroparesis |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Gastroparesis (disease) |
 | TxGNN Prediction Score | 0.9977 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed (combination products only; no single-ingredient product registered) |
+| Singapore Market Status | Marketed (valid licences: 3 of 3) |
+| Number of Registrations | 3 (valid: 3) |
 | Recommended Decision | Hold |
 
 ---

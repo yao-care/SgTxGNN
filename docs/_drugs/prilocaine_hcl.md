@@ -9,7 +9,7 @@ drugbank_id: DB00750
 monitor_inn: "Prilocaine"
 predicted_indications: ["papillary conjunctivitis", "manic bipolar affective disorder", "bronchitis", "migraine disorder", "neuralgia", "migraine with brainstem aura", "atopic eczema", "allergic asthma", "rhinitis", "rosacea conjunctivitis"]
 last_modified_at: 2026-12-22
-description: "Prilocaine Hcl: predicted new indication papillary conjunctivitis (evidence level L5). Approved use: Not recorded in the local data"
+description: "Prilocaine Hcl: predicted new indication Papillary conjunctivitis (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
 ---
 
 # Prilocaine Hcl
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Prilocaine HCl: Amide local anesthetic (sodium channel blocker) → papillary conjunctivitis
+## Prilocaine Hcl: Papillary conjunctivitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,17 +50,18 @@ The TxGNN model predicts it may be relevant to **papillary conjunctivitis**, wit
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | papillary conjunctivitis |
+| Predicted New Indication | Papillary conjunctivitis |
 | TxGNN Prediction Score | 0.9978 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 1 of 1) |
+| Number of Registrations | 1 (valid: 1) |
 | Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data for prilocaine were not available in the data compiled for this report. Prilocaine is an amide local anesthetic and is generally understood to block voltage-gated sodium channels, which interrupts nerve signal conduction.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for prilocaine hcl: "Prilocaine stabilizes the neuronal membrane by inhibiting the ionic fluxes required for the initiation and conduction of impulses, thereby effecting local anesthetic action." ([DailyMed: Citanest Plain (prilocaine hydrochloride) prescribing information, Dentsply Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41), label version 2021-11-10; accessed 2026-12-22.) Prilocaine is an amide local anesthetic and is generally understood to block voltage-gated sodium channels, which interrupts nerve signal conduction.
 
 A topical ocular anesthetic could in theory relieve the discomfort of papillary conjunctivitis. However, the condition is driven by allergic or mechanical causes, and a nerve-blocking agent would not treat those causes. Prolonged use of ocular anesthetics also carries a risk of corneal toxicity. No study was found that supports this use, so the high score should be treated as a hypothesis from the model, not as clinical support.
 
@@ -113,6 +114,19 @@ The prediction is supported only by the model score (0.9978). There are no clini
 - Package insert warnings and contraindications from the Singapore regulator
 - Assessment of whether an ophthalmic formulation and route would be feasible and safe
 - Evidence that symptom relief alone would be clinically meaningful for this condition
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism-of-action data for prilocaine were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Citanest Plain (prilocaine hydrochloride) prescribing information, Dentsply Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

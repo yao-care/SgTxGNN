@@ -9,7 +9,7 @@ drugbank_id: DB00633
 monitor_inn: "Dexmedetomidine"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder", "migraine with brainstem aura", "headache disorder", "trigeminal autonomic cephalalgia"]
 last_modified_at: 2026-12-22
-description: "Dexmedetomidine Base: predicted new indication Nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). Approved use: Not recorded in the local data"
+description: "Dexmedetomidine Base: predicted new indication Nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). In Singapore: 9 HSA registrations (9 valid)"
 ---
 
 # Dexmedetomidine Base
@@ -56,7 +56,7 @@ The TxGNN model predicts it may be relevant to **nephrogenic syndrome of inappro
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Dexmedetomidine is known as an alpha-2 adrenergic agonist. In some settings it has been reported to promote water diuresis, possibly by suppressing vasopressin release. This is the only mechanistic reasoning that could connect it to a disorder of water balance.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for dexmedetomidine base: "Dexmedetomidine is a central alpha-2 adrenergic receptor agonist. The mechanism of action of IGALMI in the acute treatment of agitation associated with schizophrenia, schizoaffective disorder, or bipolar I or II disorder is thought to be due to activation of presynaptic alpha-2 adrenergic receptors." ([DailyMed: Igalmi (dexmedetomidine) prescribing information, BioXcel Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99476e8c-2527-4cb0-9d67-9f9cd91343c6), label version 2026-11-13; accessed 2026-12-22.) Dexmedetomidine is known as an alpha-2 adrenergic agonist. In some settings it has been reported to promote water diuresis, possibly by suppressing vasopressin release. This is the only mechanistic reasoning that could connect it to a disorder of water balance.
 
 Nephrogenic syndrome of inappropriate antidiuresis (NSIAD) is caused by gain-of-function mutations in the vasopressin V2 receptor (AVPR2). The defect sits at the receptor level and is independent of circulating vasopressin. A drug that lowers vasopressin release would therefore not be expected to correct it, and a plausible mechanistic link is not supported. The high score (0.9960) most likely reflects a model artifact rather than a true pharmacological signal.
 
@@ -102,6 +102,19 @@ The prediction has no supporting trials or publications (evidence level L5). The
 - Any preclinical or clinical data directly studying dexmedetomidine in NSIAD
 - Mechanism of action data for dexmedetomidine
 - Package insert warnings and contraindications from the HSA, to allow a safety screening
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Igalmi (dexmedetomidine) prescribing information, BioXcel Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99476e8c-2527-4cb0-9d67-9f9cd91343c6) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

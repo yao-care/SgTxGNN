@@ -9,7 +9,7 @@ drugbank_id: DB00207
 monitor_inn: "Azithromycin"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "punctate epithelial keratoconjunctivitis", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague", "congenital hematological disorder"]
 last_modified_at: 2026-12-22
-description: "Anhydrous Azithromycin: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data"
+description: "Anhydrous Azithromycin: predicted new indication Hyperamylasemia (evidence level L5). In Singapore: 16 HSA registrations (16 valid)"
 ---
 
 # Anhydrous Azithromycin
@@ -56,7 +56,7 @@ The TxGNN model predicts it may be useful for **hyperamylasemia**, but **no clin
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Azithromycin is known as a macrolide antibacterial, but nothing supplied links it to a biological process involved in raised amylase levels.
+According to the Mechanism of Action and Microbiology sections of the US FDA-approved prescribing information for anhydrous azithromycin: "Azithromycin is a macrolide antibacterial drug. […] Azithromycin acts by binding to the 23S rRNA of the 50S ribosomal subunit of susceptible microorganisms inhibiting bacterial protein synthesis and impeding the assembly of the 50S ribosomal subunit." ([DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a), label version 2026-09-09; accessed 2026-12-22.) Azithromycin is known as a macrolide antibacterial, but nothing supplied links it to a biological process involved in raised amylase levels.
 
 Hyperamylasemia is a laboratory finding rather than a distinct disease. It can arise from pancreatic, salivary or other causes, so a drug effect on it would depend on the underlying condition. No plausible mechanistic link between azithromycin and hyperamylasemia can be established from the supplied data. The high TxGNN score (0.9981) is a model output only and should not be read as evidence of efficacy.
 
@@ -102,6 +102,19 @@ The prediction rests only on a model score. There are no trials or publications 
 - Mechanism of action data for azithromycin
 - Evidence that a defined disease underlying hyperamylasemia would plausibly respond to azithromycin
 - Any direct clinical or preclinical study of azithromycin in this setting
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

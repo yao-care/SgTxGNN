@@ -9,7 +9,7 @@ drugbank_id: DB00475
 monitor_inn: "Chlordiazepoxide"
 predicted_indications: ["insomnia (disease)", "cauda equina syndrome", "obsolete neurogenic bladder (disease)", "attention deficit hyperactivity disorder, inattentive type", "specific developmental disorder", "sleep disorder, initiating and maintaining sleep", "hallucinogen abuse", "antidepressant type abuse", "barbiturate abuse", "myofascial pain syndrome"]
 last_modified_at: 2026-12-22
-description: "Chlordiazepoxide Hcl: predicted new indication Insomnia (disease) (evidence level L5). Approved use: Not recorded in the local data"
+description: "Chlordiazepoxide Hcl: predicted new indication Insomnia (disease) (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
 ---
 
 # Chlordiazepoxide Hcl
@@ -61,7 +61,7 @@ There are **no registered clinical trials** and **5 publications** in the data c
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the compiled data. Chlordiazepoxide is generally understood as a positive allosteric modulator of GABA-A receptors. Through this action it produces sedative and hypnotic effects, and benzodiazepines as a class are used for insomnia. This provides a plausible mechanistic link to the predicted indication.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for chlordiazepoxide hcl: "Chlordiazepoxide HCl has antianxiety, sedative, appetite-stimulating and weak analgesic actions. The precise mechanism of action is not known. The drug blocks EEG arousal from stimulation of the brain stem reticular formation." ([DailyMed: chlordiazepoxide hydrochloride prescribing information, Couper LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=511264f5-024b-350a-e063-6394a90a51e9), label version 2026-12-07; accessed 2026-12-22.) Chlordiazepoxide is generally understood as a positive allosteric modulator of GABA-A receptors. Through this action it produces sedative and hypnotic effects, and benzodiazepines as a class are used for insomnia. This provides a plausible mechanistic link to the predicted indication.
 
 The supporting evidence is class-level and indirect. The reviews and studies compiled here cover anxiolytic pharmacokinetics, benzodiazepine hypnotics in older people, and potentially inappropriate medication use. None is a chlordiazepoxide-specific insomnia trial. Safety concerns also weigh against the prediction, especially in older adults, including dependence and potentially inappropriate prescribing.
 
@@ -122,6 +122,19 @@ The mechanistic link between GABA-A modulation and sedation is plausible, and th
 - Detailed mechanism-of-action data (for example from DrugBank)
 - Chlordiazepoxide-specific clinical evidence in insomnia, such as randomised trials with sleep outcomes
 - A benefit-risk assessment against established insomnia treatments, with attention to older adults and dependence potential
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism-of-action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: chlordiazepoxide hydrochloride prescribing information, Couper LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=511264f5-024b-350a-e063-6394a90a51e9) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

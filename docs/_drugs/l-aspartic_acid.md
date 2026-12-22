@@ -9,7 +9,7 @@ drugbank_id: DB00128
 monitor_inn: "Aspartic acid"
 predicted_indications: ["renal tubular acidosis"]
 last_modified_at: 2026-12-22
-description: "L-Aspartic Acid: predicted new indication renal tubular acidosis (evidence level L5). Approved use: Not recorded"
+description: "L-Aspartic Acid: predicted new indication Renal tubular acidosis (evidence level L5). In Singapore: 8 HSA registrations (8 valid)"
 ---
 
 # L-Aspartic Acid
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## L-Aspartic Acid: amino acid nutrient component → renal tubular acidosis
+## L-Aspartic Acid: Renal tubular acidosis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,11 +46,12 @@ The TxGNN model predicts it may be useful for **renal tubular acidosis**, but **
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
-| Predicted New Indication | renal tubular acidosis |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Renal tubular acidosis |
 | TxGNN Prediction Score | 0.9947 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 8 of 8) |
+| Number of Registrations | 8 (valid: 8) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

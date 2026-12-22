@@ -39,6 +39,25 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 - **資料缺口清單**：整理送審前需補齊的項目，例如 HSA 仿單的警語與禁忌、作用機轉，以及許可證的核准適應症文字（目前 21 張均為空白）。
 - **預測結果覆核流程**：協助設計規則，讓涉及嬰幼兒等脆弱族群、且沒有任何臨床試驗或文獻支持的預測，在產生報告前先交由藥師或醫師人工審查。
+## Olanzapine Micronized: Benign paroxysmal torticollis of infancy
+{: .text-alpha }
+
+## Singapore Market Information
+
+<!-- licenses:begin -->
+
+| Licence | Product | Dosage form | Status |
+|------|------|------|------|
+| SIN09410P | ZYPREXA TABLET 10 mg | TABLET, FILM COATED | Valid |
+| SIN09411P | ZYPREXA TABLET 5 mg | TABLET, FILM COATED | Valid |
+| SIN12474P | ZYPREXA ZYDIS ORODISPERSIBLE TABLET 10 mg | TABLET | Valid |
+| SIN12475P | ZYPREXA ZYDIS ORODISPERSIBLE TABLET 5 mg | TABLET | Valid |
+| SIN13955P | Onzapin Tablet 5 mg | TABLET, FILM COATED | Valid |
+
+Showing 5 of 21 HSA registrations.
+
+<!-- licenses:end -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

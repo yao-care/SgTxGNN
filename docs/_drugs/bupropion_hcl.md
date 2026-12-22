@@ -9,7 +9,7 @@ drugbank_id: DB01156
 monitor_inn: "Bupropion"
 predicted_indications: ["attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "proximal 16p11.2 microdeletion syndrome", "hypervitaminosis", "benign paroxysmal torticollis of infancy", "trigeminal nerve neoplasm", "obsolete hypertelorism (disease)"]
 last_modified_at: 2026-12-22
-description: "Bupropion Hcl: predicted new indication Attention deficit-hyperactivity disorder (evidence level L2). Approved use: Not recorded in the local data"
+description: "Bupropion Hcl: predicted new indication Attention deficit-hyperactivity disorder (evidence level L2). In Singapore: 2 HSA registrations (2 valid)"
 ---
 
 # Bupropion Hcl
@@ -55,7 +55,7 @@ Bupropion is a dopamine and norepinephrine reuptake inhibitor with two valid lic
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data for this drug is not available in the data compiled for this report. Based on general pharmacological knowledge, bupropion inhibits neuronal reuptake of norepinephrine and dopamine and has no serotonergic activity.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for bupropion hcl: "The exact mechanism of the antidepressant action of bupropion is not known, but is presumed to be related to noradrenergic and/or dopaminergic mechanisms. Bupropion is a relatively weak inhibitor of the neuronal reuptake of norepinephrine and dopamine, and does not inhibit the reuptake of serotonin." ([DailyMed: Bupropion Hydrochloride Sr (bupropion hydrochloride) prescribing information, Radha Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce), label version 2026-12-10; accessed 2026-12-22.) Based on general pharmacological knowledge, bupropion inhibits neuronal reuptake of norepinephrine and dopamine and has no serotonergic activity.
 
 These catecholaminergic pathways are the same ones targeted by stimulant and non-stimulant ADHD medications. This gives a plausible mechanistic basis for effects on attention and hyperactivity symptoms. Several of the reviews listed below describe bupropion as one of the agents used in ADHD, typically as an alternative when stimulants are not tolerated or not effective.
 
@@ -112,6 +112,19 @@ One completed Phase 3 randomised, placebo-controlled trial and a Cochrane review
 - Mechanism-of-action data confirmed from a primary source such as DrugBank
 - Review of the results of NCT00048360 and the Cochrane review to quantify the effect size
 - A safety plan covering the lowered seizure threshold and use in patients with substance use comorbidity
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism-of-action data for this drug is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bupropion Hydrochloride Sr (bupropion hydrochloride) prescribing information, Radha Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -9,7 +9,7 @@ drugbank_id: DB01225
 monitor_inn: "Enoxaparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive"]
 last_modified_at: 2026-12-22
-description: "Enoxaparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). Approved use: Not recorded in the local data"
+description: "Enoxaparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). In Singapore: 12 HSA registrations (12 valid)"
 ---
 
 # Enoxaparin Sodium
@@ -57,7 +57,7 @@ but the data compiled for this report contain **no clinical trials and no public
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacology, enoxaparin is a low-molecular-weight heparin that enhances antithrombin III and mainly inhibits factor Xa, with weaker inhibition of thrombin.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for enoxaparin sodium: "Enoxaparin is a low molecular weight heparin which has antithrombotic properties." ([DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59), label version 2026-05-28; accessed 2026-12-22.) Based on general pharmacology, enoxaparin is a low-molecular-weight heparin that enhances antithrombin III and mainly inhibits factor Xa, with weaker inhibition of thrombin.
 
 In autosomal recessive protein C deficiency, the protein C pathway that normally switches off factors Va and VIIIa is lost, so thrombin generation is poorly restrained. An anticoagulant acting through antithrombin, a pathway independent of protein C, could therefore plausibly reduce clotting risk. Heparins are also commonly used as cover when vitamin K antagonists are started in this condition, because of the risk of warfarin-induced skin necrosis. These points come from general pharmacology and are not documented by studies in the compiled data.
 
@@ -105,6 +105,19 @@ The prediction has a very high model score, but no clinical trials or publicatio
 - Mechanism of action data (MOA)
 - Package insert warnings and contraindications from HSA
 - Dosing and safety plan for this rare population, including bleeding risk and the heparin-bridging context with vitamin K antagonists
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

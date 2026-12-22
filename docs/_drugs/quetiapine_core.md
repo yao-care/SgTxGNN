@@ -9,7 +9,7 @@ drugbank_id: DB01224
 monitor_inn: "Quetiapine"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "congenital disorder of glycosylation with defective fucosylation", "hydranencephaly (disease)", "distal 17p13.3 microdeletion syndrome", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia X-linked", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "trichotillomania", "syndromic myopia", "myopia 26, X-linked, female-limited"]
 last_modified_at: 2026-12-22
-description: "Quetiapine Core: predicted new indication retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded"
+description: "Quetiapine Core: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Singapore: 26 HSA registrations (26 valid)"
 ---
 
 # Quetiapine Core
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Quetiapine: atypical antipsychotic (D2 / 5-HT2A receptor antagonist) → retinal dystrophy with or without extraocular anomalies
+## Quetiapine Core: Retinal dystrophy with or without extraocular anomalies
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,20 +47,21 @@ This is a model prediction only: **0 clinical trials** and **0 publications** cu
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
-| Predicted New Indication | retinal dystrophy with or without extraocular anomalies |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Retinal dystrophy with or without extraocular anomalies |
 | TxGNN Prediction Score | 0.9957 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 26 of 26) |
+| Number of Registrations | 26 (valid: 26) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Quetiapine is known as an atypical antipsychotic that blocks D2, 5-HT2A, H1 and alpha-1 receptors.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for quetiapine core: "The mechanism of action of quetiapine in the listed indications is unclear. However, the efficacy of quetiapine in these indications could be mediated through a combination of dopamine type 2 (D 2 ) and serotonin type 2A (5HT 2A ) antagonism." ([DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933), label version 2026-10-08; accessed 2026-12-22.) Quetiapine is known as an atypical antipsychotic that blocks D2, 5-HT2A, H1 and alpha-1 receptors.
 
 No mechanistic link to inherited retinal degeneration has been established. These receptor actions have no recognised relevance to the underlying disease biology of retinal dystrophy. The score is a model output, and no trials or publications were found to back it. It should be treated as a hypothesis-generating signal rather than a reasoned therapeutic proposal.
 
-For context, the model also scored other diseases highly (all with scores between 0.9937 and 0.9953), such as congenital disorder of glycosylation with defective fucosylation, hydranencephaly and X-linked myopia. Most of these are rare genetic or structural conditions without plausible pharmacological rationale. The only one with any published literature is trichotillomania (rank 8, 0.9938), which has case reports and reviews of quetiapine use, but it is not the main prediction of this report.
+Most of these are rare genetic or structural conditions without plausible pharmacological rationale. The only one with any published literature is trichotillomania (rank 8, 0.9938), which has case reports and reviews of quetiapine use, but it is not the main prediction of this report.
 
 ## Clinical Trial Evidence
 
@@ -106,6 +107,19 @@ The prediction rests on a model score alone. No trials or literature study queti
 - Preclinical data (for example, in a relevant retinal degeneration model) supporting a biological effect
 - Mechanism of action data for quetiapine from a curated source
 - Package insert warnings and contraindications from the Singapore regulator, as no safety data were available for this review
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

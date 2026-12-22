@@ -9,7 +9,7 @@ drugbank_id: DB01288
 monitor_inn: "Fenoterol"
 predicted_indications: ["multiple system atrophy", "postural orthostatic tachycardia syndrome", "variably protease-sensitive prionopathy", "open-angle glaucoma", "Raynaud disease", "primary hereditary glaucoma", "sinoatrial block", "sinoatrial node disease"]
 last_modified_at: 2026-12-22
-description: "Fenoterol Hbr: predicted new indication Multiple system atrophy (evidence level L5). Approved use: Not recorded in the local data"
+description: "Fenoterol Hbr: predicted new indication Multiple system atrophy (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
 ---
 
 # Fenoterol Hbr
@@ -57,7 +57,7 @@ but **no clinical trials and no publications** currently support this direction,
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data for fenoterol are not available in the data compiled for this report. Fenoterol is generally known as a beta-2 adrenergic agonist, which relaxes smooth muscle and widens blood vessels.
+ChEMBL (EMBL-EBI) records the mechanism of action of fenoterol hbr as: Beta-2 adrenergic receptor agonist ([ChEMBL CHEMBL32800 (fenoterol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL32800), CC BY-SA 3.0; accessed 2026-12-22.) Fenoterol is generally known as a beta-2 adrenergic agonist, which relaxes smooth muscle and widens blood vessels.
 
 The link to multiple system atrophy (MSA) is weak. MSA is a neurodegenerative alpha-synucleinopathy, often accompanied by neurogenic orthostatic hypotension (a fall in blood pressure on standing). Beta-2 mediated vasodilation could plausibly worsen this low blood pressure, so the mechanistic rationale may be counterproductive rather than supportive.
 
@@ -101,6 +101,19 @@ The prediction rests on a model score alone, with no supporting trials or litera
 - Mechanism-of-action data (e.g. from DrugBank)
 - Preclinical or clinical studies that directly examine fenoterol in multiple system atrophy
 - A safety assessment of orthostatic hypotension risk in this population
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism-of-action data for fenoterol are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL32800 (fenoterol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL32800) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

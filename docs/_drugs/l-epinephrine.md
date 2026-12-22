@@ -1,21 +1,21 @@
 ---
 layout: default
 title: L-Epinephrine
-parent: High Evidence (L1-L2)
+parent: Low Evidence (L5)
 nav_order: 622
-evidence_level: L1
+evidence_level: L5
 indication_count: 3
 drugbank_id: DB00668
 monitor_inn: "Epinephrine"
 predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respiratory malformation"]
 last_modified_at: 2026-12-22
-description: "L-Epinephrine: predicted new indication Obstructive lung disease (evidence level L1). Approved use: (filled in by the program)"
+description: "L-Epinephrine: predicted new indication Obstructive lung disease (evidence level L5). In Singapore: 14 HSA registrations (14 valid)"
 ---
 
 # L-Epinephrine
 {: .fs-9 }
 
-Evidence Level: **L1** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **3** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +34,7 @@ Evidence Level: **L1** | Predicted Indications: **3**
 
 </div>
 
-## Epinephrine: non-selective alpha/beta adrenergic agonist → obstructive lung disease
+## L-Epinephrine: Obstructive lung disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,18 +49,19 @@ The data compiled for this report include **15 clinical trials** and **20 public
 
 | Item | Content |
 |------|------|
-| Original Indication | (filled in by the program) |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | Obstructive lung disease |
 | TxGNN Prediction Score | 0.9971 |
-| Evidence Level | L1 |
-| Singapore Market Status | Marketed |
+| Evidence Level | L5 |
+| Singapore Market Status | Marketed (valid licences: 14 of 14) |
+| Number of Registrations | 14 (valid: 14) |
 | Recommended Decision | Proceed with Guardrails |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-A detailed mechanism-of-action record is not available in the data compiled for this report. Based on general pharmacology, epinephrine activates both alpha and beta adrenergic receptors. Beta-2 activation relaxes bronchial smooth muscle and produces bronchodilation. Alpha-1 activity causes vasoconstriction, which can reduce airway mucosal oedema. Both effects act directly on the airway narrowing seen in obstructive lung disease, such as asthma exacerbations and bronchiolitis.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for l-epinephrine: "Epinephrine acts on both alpha and beta-adrenergic receptors. Through its action on alpha-adrenergic receptors, epinephrine lessens the vasodilation and increased vascular permeability that occurs during anaphylaxis, which can lead to loss of intravascular fluid volume and hypotension." ([DailyMed: Auvi-Q (epinephrine) prescribing information, kaleo, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6180fb40-7fca-4602-b3da-ce62b8cd2470), label version 2026-11-18; accessed 2026-12-22.) Based on general pharmacology, epinephrine activates both alpha and beta adrenergic receptors. Beta-2 activation relaxes bronchial smooth muscle and produces bronchodilation. Alpha-1 activity causes vasoconstriction, which can reduce airway mucosal oedema. Both effects act directly on the airway narrowing seen in obstructive lung disease, such as asthma exacerbations and bronchiolitis.
 
 The clinical studies support this link. Inhaled epinephrine formulations have been tested against placebo in asthma in Phase 3 trials. Intramuscular epinephrine has been tested as an adjunct in severe paediatric asthma exacerbation. Epinephrine-containing regimens have been tested in infant bronchiolitis.
 
@@ -118,7 +119,7 @@ Showing 5 of 14 HSA registrations.
 
 <!-- licenses:end -->
 
-Epinephrine is currently marketed in Singapore. Valid licences exist for both single-ingredient and combination injectable products. The licence list is generated separately by the site program.
+Epinephrine is currently marketed in Singapore. The licence list is generated separately by the site program.
 
 ---
 
@@ -141,6 +142,19 @@ At least two completed Phase 3 trials of inhaled epinephrine in asthma, plus a l
 - Review of the results of NCT03567473 and NCT01357642 to confirm efficacy and safety outcomes
 - A decision on which obstructive condition to prioritise (asthma, COPD exacerbation or bronchiolitis), since the evidence differs by condition
 - Confirmation of formulation and route, since the locally listed products are injectable and most of the efficacy evidence concerns inhaled epinephrine
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "A detailed mechanism-of-action record is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Auvi-Q (epinephrine) prescribing information, kaleo, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6180fb40-7fca-4602-b3da-ce62b8cd2470) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

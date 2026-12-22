@@ -39,6 +39,17 @@ Evidence Level: **L5** | Predicted Indications: **2**
 ## D-Biotin: Dyspepsia
 {: .text-alpha }
 
+## Singapore Market Information
+
+<!-- licenses:begin -->
+
+| Licence | Product | Dosage form | Status |
+|------|------|------|------|
+| SIN05209P | SOLUVIT N FOR INFUSION | INJECTION, POWDER, FOR SOLUTION | Valid |
+| SIN11975P | CERNEVIT FOR INJECTION | INJECTION, POWDER, FOR SOLUTION | Valid |
+
+<!-- licenses:end -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

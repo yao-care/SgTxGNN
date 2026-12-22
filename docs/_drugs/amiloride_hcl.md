@@ -9,7 +9,7 @@ drugbank_id: DB00594
 monitor_inn: "Amiloride"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "chronic pulmonary heart disease"]
 last_modified_at: 2026-12-22
-description: "Amiloride Hcl: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data"
+description: "Amiloride Hcl: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Singapore: 1 HSA registration (1 valid)"
 ---
 
 # Amiloride Hcl
@@ -60,7 +60,7 @@ Due to critical data gaps across regulatory, mechanistic, and predictive domains
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in this Evidence Pack. Based on publicly known pharmacology, Amiloride HCL is a potassium-sparing diuretic that blocks epithelial sodium channels (ENaC) in the distal nephron, thereby preventing sodium reabsorption while sparing potassium. It has historically been used in combination with other diuretics to manage hypertension, congestive heart failure, and liver cirrhosis with ascites.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for amiloride hcl: "Amiloride HCl is a potassium-conserving (antikaliuretic) drug that possesses weak (compared with thiazide diuretics) natriuretic, diuretic, and antihypertensive activity. These effects have been partially additive to the effects of thiazide diuretics in some clinical studies." ([DailyMed: amiloride hydrochloride prescribing information, Kesin Pharma Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68), label version 2026-11-11; accessed 2026-12-22.) Based on publicly known pharmacology, Amiloride HCL is a potassium-sparing diuretic that blocks epithelial sodium channels (ENaC) in the distal nephron, thereby preventing sodium reabsorption while sparing potassium. It has historically been used in combination with other diuretics to manage hypertension, congestive heart failure, and liver cirrhosis with ascites.
 
 No predicted repurposing direction has been returned by the TxGNN model in this Evidence Pack. This may be due to the absence of a DrugBank ID mapping, which is required for the TxGNN knowledge graph traversal. Without a valid DrugBank node, the model cannot generate scored candidate indications.
 
@@ -114,6 +114,19 @@ The TxGNN pipeline was unable to generate repurposing predictions for Amiloride 
 - **Source package insert**: Download the SmPC or equivalent from a regulatory authority (e.g., EMA, FDA, or TFDA) to populate key warnings and contraindications
 - **Check off-label research literature**: Even without TxGNN predictions, PubMed and ClinicalTrials.gov can be manually queried for known investigational uses of amiloride (e.g., cystic fibrosis, Liddle syndrome, cancer sodium channel studies)
 - **Consider HSA registration pathway**: If a repurposing indication is identified, assess whether a parallel import or new registration is feasible given the current zero-registration status in Singapore
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available in this Evidence Pack" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: amiloride hydrochloride prescribing information, Kesin Pharma Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

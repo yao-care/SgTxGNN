@@ -9,7 +9,7 @@ drugbank_id: DB01327
 monitor_inn: "Cefazolin"
 predicted_indications: ["infectious otitis media", "bronchitis", "middle ear disease", "chronic otitis media", "suppurative otitis media", "otosalpingitis", "non-suppurative otitis media", "allergic otitis media"]
 last_modified_at: 2026-12-22
-description: "Cefazolin Base: predicted new indication Infectious otitis media (evidence level L5). Approved use: Not recorded in the local data"
+description: "Cefazolin Base: predicted new indication Infectious otitis media (evidence level L5). In Singapore: 7 HSA registrations (7 valid)"
 ---
 
 # Cefazolin Base
@@ -55,7 +55,7 @@ Cefazolin is an injectable first-generation cephalosporin antibiotic, and the Tx
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data was not available in the data compiled for this report. Based on established pharmacology, cefazolin kills bacteria by blocking the building of their cell wall. It is active against streptococci and methicillin-susceptible *Staphylococcus aureus*, so an effect on ear infections caused by these organisms is biologically plausible.
+According to the Mechanism of Action and Microbiology sections of the US FDA-approved prescribing information for cefazolin base: "Cefazolin is an antibacterial drug. […] Cefazolin is a bactericidal agent that acts by inhibition of bacterial cell wall synthesis." ([DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4), label version 2026-08-31; accessed 2026-12-22.) Based on established pharmacology, cefazolin kills bacteria by blocking the building of their cell wall. It is active against streptococci and methicillin-susceptible *Staphylococcus aureus*, so an effect on ear infections caused by these organisms is biologically plausible.
 
 The fit with otitis media is weak in important ways:
 
@@ -115,6 +115,19 @@ The evidence is old and thin, with no registered trials and no available efficac
 - The HSA package insert, to review warnings and contraindications (required before any safety screening)
 - Detailed mechanism of action data
 - A defined target population where injectable treatment would make sense, such as susceptibility-confirmed or complicated infections
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

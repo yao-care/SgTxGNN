@@ -9,7 +9,7 @@ drugbank_id: DB00125
 monitor_inn: "Arginine"
 predicted_indications: ["gastroparesis (disease)"]
 last_modified_at: 2026-12-22
-description: "L-Arginine: predicted new indication gastroparesis (evidence level L5). Approved use: Not recorded"
+description: "L-Arginine: predicted new indication Gastroparesis (disease) (evidence level L5). In Singapore: 19 HSA registrations (19 valid)"
 ---
 
 # L-Arginine
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## L-Arginine: Nitric oxide synthase substrate → gastroparesis (gastroparesis)
+## L-Arginine: Gastroparesis (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,16 +47,17 @@ Supporting evidence is limited to **9 publications, all preclinical or non-clini
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
-| Predicted New Indication | gastroparesis |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Gastroparesis (disease) |
 | TxGNN Prediction Score | 0.9942 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 19 of 19) |
+| Number of Registrations | 19 (valid: 19) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacology, L-arginine is the substrate of nitric oxide synthase (NOS), which produces nitric oxide (NO). NO is the main inhibitory neurotransmitter behind nitrergic relaxation of gastric smooth muscle, the pylorus and gastric accommodation.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for l-arginine: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), label version 2024-04-02; accessed 2026-12-22.) Based on general pharmacology, L-arginine is the substrate of nitric oxide synthase (NOS), which produces nitric oxide (NO). NO is the main inhibitory neurotransmitter behind nitrergic relaxation of gastric smooth muscle, the pylorus and gastric accommodation.
 
 Loss of nitrergic neurons or impaired NO signalling is a recognised feature of diabetic and idiopathic gastroparesis. A mouse study (PMID 25057793) found that glucocorticoid-induced gastroparesis was mediated by depletion of L-arginine, and that arginine supplementation reversed it. Rat studies also describe impaired nitrergic relaxation of the pyloric sphincter and myenteric neuropathy in diabetic animals.
 
@@ -112,6 +113,19 @@ The mechanistic rationale is plausible, but no cited study directly tests L-argi
 - Mechanism of action data from DrugBank
 - Human clinical data, such as a pilot trial of L-arginine in gastroparesis
 - Assessment of route and formulation, since local products are parenteral nutrition combinations rather than single-ingredient L-arginine
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

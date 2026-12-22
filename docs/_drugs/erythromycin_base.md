@@ -44,6 +44,22 @@ Evidence Level: **L5** | Predicted Indications: **4**
 ## Erythromycin Base: Punctate epithelial keratoconjunctivitis
 {: .text-alpha }
 
+## Singapore Market Information
+
+<!-- licenses:begin -->
+
+| Licence | Product | Dosage form | Status |
+|------|------|------|------|
+| SIN00126P | ERYSOL FOR ORAL SUSPENSION 200 mg/5 ml | GRANULE, FOR SUSPENSION | Valid |
+| SIN00578P | ERYSON TABLETS 250 mg | ENTERIC COATED TABLET | Valid |
+| SIN07545P | ERMYCIN 250 TABLET 250 mg | TABLET, FILM COATED | Valid |
+| SIN10446P | ERYSON LOTION 2% | LOTION | Valid |
+| SIN11245P | RETORIN POWDER FOR SUSPENSION 200 mg/5 ml | POWDER, FOR SUSPENSION | Valid |
+
+Showing 5 of 6 HSA registrations.
+
+<!-- licenses:end -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

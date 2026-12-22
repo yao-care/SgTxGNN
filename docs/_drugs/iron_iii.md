@@ -9,7 +9,7 @@ drugbank_id: DB01592
 monitor_inn: "Iron"
 predicted_indications: ["vitamin B12- and folate-independent constitutional megaloblastic anemia", "non-syndromic esophageal malformation", "biotin metabolic disease", "vitamin deficiency disorder", "esophageal disease"]
 last_modified_at: 2026-12-22
-description: "Iron Iii: predicted new indication vitamin B12- and folate-independent constitutional megaloblastic anem… (evidence level L5). Approved use: Not recorded in local data"
+description: "Iron Iii: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In Singapore: 7 HSA registrations (7 valid)"
 ---
 
 # Iron Iii
@@ -34,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 </div>
 
-## Iron (III): iron replacement therapy → vitamin B12- and folate-independent constitutional megaloblastic anemia
+## Iron Iii: Vitamin B12- and folate-independent constitutional megaloblastic anemia
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,11 +45,12 @@ Iron (III) is the active iron component of several marketed iron products in Sin
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in local data |
-| Predicted New Indication | vitamin B12- and folate-independent constitutional megaloblastic anemia |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Vitamin B12- and folate-independent constitutional megaloblastic anemia |
 | TxGNN Prediction Score | 0.9989 |
 | Evidence Level | L5 |
-| Singapore Market Status | Marketed |
+| Singapore Market Status | Marketed (valid licences: 7 of 7) |
+| Number of Registrations | 7 (valid: 7) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
