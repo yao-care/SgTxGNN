@@ -1530,14 +1530,14 @@
   }
  },
  "low": {
-  "count": 711,
+  "count": 713,
   "by_level": {
-   "L5": 711
+   "L5": 713
   },
-  "with_current": 698,
+  "with_current": 700,
   "none_current": 0,
   "without_data": 13,
-  "with_reviews": 667,
+  "with_reviews": 668,
   "rows": [
    {
     "t": "Amlodipine",
@@ -7381,6 +7381,17 @@
     "x": 0
    },
    {
+    "t": "Alpha-Tocopherol",
+    "u": "/drugs/alpha-tocopherol/",
+    "l": "L5",
+    "i": "",
+    "lt": 1,
+    "lv": 1,
+    "r": 4,
+    "rs": "Removed: \"Obtain Singapore HSA registration data: Query the HSA drug database…",
+    "x": null
+   },
+   {
     "t": "Aluminum Oxide",
     "u": "/drugs/aluminum-oxide/",
     "l": "L5",
@@ -8556,6 +8567,17 @@
     "r": 3,
     "rs": "\"The product is a single-ingredient, currently valid registration.\" → The product is a single-ingredient…",
     "x": 0
+   },
+   {
+    "t": "Peptide",
+    "u": "/drugs/peptide/",
+    "l": "L5",
+    "i": "",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Pheniramine",

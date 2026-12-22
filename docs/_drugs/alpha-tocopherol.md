@@ -1,14 +1,12 @@
 ---
-noindex: true
-sitemap: false
 layout: default
 title: Alpha-Tocopherol
 parent: Low Evidence (L5)
-nav_order: 68
+nav_order: 67
 evidence_level: L5
 indication_count: 0
-last_modified_at: 2026-11-12
-predicted_indications: []
+last_modified_at: 2026-12-22
+description: "Alpha-Tocopherol: predicted new indication Drug-induced osteoporosis (evidence level L5). Approved use: (filled by the program)"
 ---
 
 # Alpha-Tocopherol
@@ -33,56 +31,67 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Alpha-Tocopherol: Insufficient Data to Complete Drug Repurposing Assessment
+## Alpha-tocopherol: Vitamin E (lipid-soluble antioxidant) → Drug-induced osteoporosis
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Alpha-tocopherol, the primary bioactive form of vitamin E, is a fat-soluble antioxidant widely present in foods and supplements.
-In this Evidence Pack, **the TxGNN model generated no novel indication predictions**. The assessment workflow cannot be initiated due to missing core data; it is recommended to complete the data first and then re-execute.
-
-<!-- review:begin sg-lic-20261106-alpha-tocopherol-1 -->
-
-> **Review correction (2026-11-24)**: Originally stated: "In this Evidence Pack, **the TxGNN model generated no novel indication predictions**, and there are no registration data in the Singapore market or safety data." Removed: it conflicted with the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
-
-<!-- review:end sg-lic-20261106-alpha-tocopherol-1 -->
+Alpha-tocopherol is the most common form of vitamin E, a lipid-soluble antioxidant.
+The TxGNN model predicts it may be relevant to **drug-induced osteoporosis**, but the data compiled for this report contain **0 clinical trials** and **0 publications** that study this disease directly. The prediction is therefore a computational hypothesis only.
 
 ---
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
-| Original Indication | None |
-| Predicted New Indication | None (TxGNN produced no predictions) |
-| TxGNN Prediction Score | None |
-| Evidence Level | Cannot be determined (no prediction data) |
+|------|------|
+| Original Indication | (filled by the program) |
+| Predicted New Indication | Drug-induced osteoporosis |
+| TxGNN Prediction Score | 0.9999 |
+| Evidence Level | L5 |
 | Singapore Market Status | Marketed (valid licences: 1 of 1) |
 | Number of Registrations | 1 (valid: 1) |
 | Recommended Decision | Hold |
 
 ---
 
-## Why Can't This Evaluation Proceed?
+## Why is This Prediction Reasonable?
 
-Alpha-tocopherol is the most biologically active isoform of vitamin E, functioning primarily as a lipophilic free radical scavenger that exerts antioxidant effects to protect cell membranes from peroxidative damage. According to existing pharmacological knowledge, its applications span research directions including vitamin E deficiency, neuroprotection, and cardiovascular support.
+Detailed mechanism-of-action data for alpha-tocopherol are not available in the data compiled for this report. Alpha-tocopherol is a fat-soluble antioxidant that protects cell membranes from lipid peroxidation.
 
-However, this Evidence Pack has fundamental gaps:
+The mechanistic link to drug-induced osteoporosis is **speculative**. Oxidative stress is thought to contribute to some forms of bone loss, including glucocorticoid-induced bone loss, so an antioxidant effect on bone is conceivable. However, nothing in the compiled data shows that alpha-tocopherol protects bone in this setting. The high model score reflects a statistical pattern, not demonstrated efficacy.
 
-<!-- review:begin sg-lic-20261106-alpha-tocopherol-2 -->
+---
 
-> **Review correction (2026-11-24)**: Originally stated: "However, this Evidence Pack has three fundamental gaps:" Removed: it conflicted with the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+## Clinical Trial Evidence
 
-<!-- review:end sg-lic-20261106-alpha-tocopherol-2 -->
+Currently no related clinical trials registered.
 
-1. **No TxGNN prediction results**: the `predicted_indications` array is empty, the core input for drug repurposing assessment does not exist, and subsequent mechanism-of-action correlation analysis, clinical trial matching, and literature evidence cannot be conducted.
-3. **Complete lack of safety data**: warnings, contraindications, and drug interactions have no data, DG001 has been flagged as **Blocking** level, and per assessment workflow rules, the preliminary safety evaluation has not passed and should not proceed to indication recommendation stage.
+---
 
-<!-- review:begin sg-lic-20261106-alpha-tocopherol-3 -->
+## Literature Evidence
 
-> **Review correction (2026-11-24)**: Originally stated: "**No TxGNN prediction results**: the `predicted_indications` array is empty, the core input for drug repurposing assessment does not exist, and subsequent mechanism-of-action correlation analysis, clinical trial matching, and literature evidence cannot be conducted. / **No Singapore market registration**: `total_licenses = 0`, unable to confirm approved indications or current therapeutic positioning, Quick Overview table has no original indications to populate." Removed: the number or status of product registrations stated here did not match the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
+Currently no related literature available.
 
-<!-- review:end sg-lic-20261106-alpha-tocopherol-3 -->
+---
+
+## Singapore Market Information
+
+<!-- licenses:begin -->
+
+| Licence | Product | Dosage form | Status |
+|------|------|------|------|
+| SIN11975P | CERNEVIT FOR INJECTION | INJECTION, POWDER, FOR SOLUTION | Valid |
+
+<!-- licenses:end -->
+
+This is the only licence found, and it covers a combination product. It says nothing about how alpha-tocopherol alone is approved or marketed. No indication text is recorded for it in the local data.
+
+---
+
+## Safety Considerations
+
+Please refer to the package insert for safety information. No drug-interaction records were found in the data compiled for this report.
 
 ---
 
@@ -91,20 +100,13 @@ However, this Evidence Pack has fundamental gaps:
 **Decision: Hold**
 
 **Rationale:**
-TxGNN generated no predicted candidate indications, and the safety data gap has been flagged as Blocking level; the existing information is insufficient to support any recommendation decision.
+The prediction rests on model output alone. No trial or publication studies alpha-tocopherol in drug-induced osteoporosis, and the proposed mechanism is speculative. Safety data are also incomplete, which blocks progression to safety screening.
 
 **To proceed, the following is needed:**
-
-- **Confirm DrugBank ID mapping**: Query DrugBank to confirm the correct DrugBank ID for ALPHA-TOCOPHEROL, and ensure the drug node exists in the TxGNN knowledge graph
-- **Re-run TxGNN prediction**: using the correct DrugBank ID, re-execute the prediction workflow to generate `predicted_indications` data
-- **Supplement mechanism of action (MOA)**: Obtain detailed mechanism descriptions via DrugBank API (DG002, High priority)
-- **Download package insert and extract safety data**: Obtain warnings and contraindications (DG001, Blocking priority); assessment workflow can proceed only after passing preliminary safety evaluation
-
-<!-- review:begin sg-lic-20261106-alpha-tocopherol-4 -->
-
-> **Review correction (2026-11-24)**: Originally stated: "**Re-run TxGNN prediction**: using the correct DrugBank ID, re-execute the prediction workflow to generate `predicted_indications` data / **Obtain Singapore HSA registration data**: Query the HSA drug database ([https://eservice.hsa.gov.sg/](https://eservice.hsa.gov.sg/)) to confirm whether there are products registered under the ingredient names "tocopherol" or "vitamin E"" Removed: it conflicted with the HSA register data (the HSA register of therapeutic products as of 2026-11-06). The Quick Overview and the table under Singapore Market Information show the current number of HSA registrations. Source: [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/).
-
-<!-- review:end sg-lic-20261106-alpha-tocopherol-4 -->
+- Package insert warnings and contraindications from the HSA, which is a blocking gap for safety screening
+- Mechanism-of-action data (for example from DrugBank) to allow a proper mechanistic-link analysis
+- Direct evidence in drug-induced osteoporosis, such as preclinical bone studies or clinical studies of vitamin E in glucocorticoid-treated or other drug-exposed patients
+- A review of whether any single-ingredient product with a suitable dosage form and route exists in Singapore, since the only valid licence is a combination injectable
 
 <!-- review:begin log -->
 

@@ -9,21 +9,21 @@
   "L5": 711
  },
  "level_na": 245,
- "public_pages": 1091,
+ "public_pages": 1093,
  "licence_snapshot": "sg_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 1071,
-  "drugs_with_current": 1071,
+  "drugs_with_data": 1073,
+  "drugs_with_current": 1073,
   "drugs_none_current": 0,
   "drugs_without_data": 20,
   "drugs_partial": 0,
-  "items_total": 7219,
-  "items_current": 7219
+  "items_total": 7221,
+  "items_current": 7221
  },
  "reviews": {
   "records": 1420,
   "pages": 858,
-  "public_pages_with_records": 801,
+  "public_pages_with_records": 802,
   "by_action": {
    "correct": 678,
    "mechanism": 742
@@ -120,6 +120,15 @@
    "i": "punctate epithelial keratoconjunctivitis"
   },
   {
+   "t": "Alpha-Tocopherol",
+   "u": "/drugs/alpha-tocopherol/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 4,
+   "i": ""
+  },
+  {
    "t": "Cabergoline",
    "u": "/drugs/cabergoline/",
    "l": "L5",
@@ -154,15 +163,6 @@
    "lv": 0,
    "r": 4,
    "i": "migraine disorder"
-  },
-  {
-   "t": "Zinc Gluconate",
-   "u": "/drugs/zinc-gluconate/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 4,
-   "i": "anemia of prematurity"
   }
  ],
  "example": {
@@ -392,8 +392,8 @@
    "current": 60
   },
   "L5": {
-   "n": 711,
-   "current": 698
+   "n": 713,
+   "current": 700
   }
  },
  "cross": {
