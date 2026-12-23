@@ -3,9 +3,9 @@ layout: default
 title: "mental health (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mental health (depression). 31 articles, 2 related drugs."
+description: "Health news about mental health (depression). 32 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # mental health (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about mental health (depression)?">
-<strong>mental health (depression)</strong> currently has <strong>31 news articles</strong> and 2 related drugs.
+<strong>mental health (depression)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “mental health” and l
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Eating less sugar early in life may protect your mental health for decades - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNVEyMWVUejlnRlVqaWIwcUZzRi1KTE91VlhBcGRxQ0w4cWF2bFZZN3RaZjVhems1ZEs4R1FWdXA4STdvdjRqdXd3VDVBbDFzUjd1Skl0YmcyWHFSREQ3N2YtSkt6TmEteVVodFhHQQ?oc=5)
 
@@ -78,6 +78,14 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 2026-12-17
 
 Source: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
+
+---
+
+### [Assisted-living murder case in limbo amid Maryland mental health crisis - The Washington Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0p1bVgyOEF5WG1KY2VfYTFBVjFxOEc5S2NEQ2hmMXJ3ODVUd1lmaktuY2x4SFd2enFXNG01UTExMWlORFd0amhseHZtVXFaTlpWZWVTUzQ4WEZfRzdab00tdjM3bzdhLVUxWnNrd19SYUZ2cHBiRmNMU3VYVlhYYUZSbGlUbEY2ck1UYU9vdXlrSVVnRElEcVRoOHZueS1PWGhiSHVrdFlsb3FENDFqd3ZSOUJmQ3YwZzBMSQ?oc=5)
+
+2026-12-16
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0p1bVgyOEF5WG1KY2VfYTFBVjFxOEc5S2NEQ2hmMXJ3ODVUd1lmaktuY2x4SFd2enFXNG01UTExMWlORFd0amhseHZtVXFaTlpWZWVTUzQ4WEZfRzdab00tdjM3bzdhLVUxWnNrd19SYUZ2cHBiRmNMU3VYVlhYYUZSbGlUbEY2ck1UYU9vdXlrSVVnRElEcVRoOHZueS1PWGhiSHVrdFlsb3FENDFqd3ZSOUJmQ3YwZzBMSQ?oc=5)
 
 ---
 

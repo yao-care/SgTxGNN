@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Morphine. 10 predicted indications."
 permalink: /news/morphine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Morphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Morphine?">
-<strong>Morphine</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Morphine</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Restless Legs Syndrome: People feel exhausted but their legs still want to "run" even when they need to rest.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
+
+---
 
 ### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
 

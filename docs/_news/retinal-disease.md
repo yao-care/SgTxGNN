@@ -3,9 +3,9 @@ layout: default
 title: "retinopathy (retinal disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about retinopathy (retinal disease). 19 articles, 1 related drugs."
+description: "Health news about retinopathy (retinal disease). 20 articles, 1 related drugs."
 permalink: /news/retinal-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # retinopathy (retinal disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about retinopathy (retinal disease)?">
-<strong>retinopathy (retinal disease)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>retinopathy (retinal disease)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “retinopathy” and lis
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [BMU holds seminar on diabetic retinopathy - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
 
@@ -45,6 +45,14 @@ Source: [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMF
 2026-12-22
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZnV2aURrX251eTNzT0RKQVNWU2NJOXpBTGJBa25zclBwazVRWmwyZUgzSEJVSHhjRGtGMGFCcHBkdUJXLVY1R1h6Nk4zS0RJQVpfTVk3S0Q0R1dQQ3luNmxIVUk0OXVTYndCWW5sT0U3UWJoWkFENzFwSWhaY3Z0bzY2V0dmb0xKRTVpUmhuUnlESFBOaktVMDZiMA?oc=5)
+
+---
+
+### [Association Between Cumulative Hydroxychloroquine Exposure and Dry Age-Related Macular Degeneration Progression](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYzNqd0hDS3ZTMkhrR1p2bU1fSi02RnlmaENtVDAwcDgxNk1WUEhaMXIyNFJ5MWlqX0V2QjNpRGExSEFxOWlGLXJXeUdkWEpvSkRhMTVxMnREbGVnNnllTm9yeGkzcTEwRmJXLVpJSnVrQk1HZ01RNk1jUE01ZERCeXdmRGVRZUhwV2s2cUFYZGlnVUNmaUZJOUZMQ3FXLWZmX2d1WHoxcXhwdkxkWV9IcnpmOXQxWmFvXzAzX1pzMWkxYnlUUHphTnZvRHVFNTRLam9FSnU1b0dMZlRoTVJMZ3hCdlZrYjFYZEczYnpfS3huWnlKY1BNdl9HMS1tdw?oc=5)
+
+2026-12-21
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYzNqd0hDS3ZTMkhrR1p2bU1fSi02RnlmaENtVDAwcDgxNk1WUEhaMXIyNFJ5MWlqX0V2QjNpRGExSEFxOWlGLXJXeUdkWEpvSkRhMTVxMnREbGVnNnllTm9yeGkzcTEwRmJXLVpJSnVrQk1HZ01RNk1jUE01ZERCeXdmRGVRZUhwV2s2cUFYZGlnVUNmaUZJOUZMQ3FXLWZmX2d1WHoxcXhwdkxkWV9IcnpmOXQxWmFvXzAzX1pzMWkxYnlUUHphTnZvRHVFNTRLam9FSnU1b0dMZlRoTVJMZ3hCdlZrYjFYZEczYnpfS3huWnlKY1BNdl9HMS1tdw?oc=5)
 
 ---
 

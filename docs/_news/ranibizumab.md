@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ranibizumab. 9 predicted indications."
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Ranibizumab News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Ranibizumab with the latest 
 <li>cortical cataract</li>
 <li>nuclear senile cataract</li>
 <li>senile cataract</li>
-<li class="indication-matched">hemorrhagic disease of newborn<span class="indication-tag">📰 vitamin K deficiency bleeding</span></li>
+<li>hemorrhagic disease of newborn</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ranibizumab/' | relative_url }}">View full drug report →</a></p>
@@ -130,6 +130,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQe
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
+
+---
+
+### [Association Between Cumulative Hydroxychloroquine Exposure and Dry Age-Related Macular Degeneration Progression](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYzNqd0hDS3ZTMkhrR1p2bU1fSi02RnlmaENtVDAwcDgxNk1WUEhaMXIyNFJ5MWlqX0V2QjNpRGExSEFxOWlGLXJXeUdkWEpvSkRhMTVxMnREbGVnNnllTm9yeGkzcTEwRmJXLVpJSnVrQk1HZ01RNk1jUE01ZERCeXdmRGVRZUhwV2s2cUFYZGlnVUNmaUZJOUZMQ3FXLWZmX2d1WHoxcXhwdkxkWV9IcnpmOXQxWmFvXzAzX1pzMWkxYnlUUHphTnZvRHVFNTRLam9FSnU1b0dMZlRoTVJMZ3hCdlZrYjFYZEczYnpfS3huWnlKY1BNdl9HMS1tdw?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Hydroxychloroquine</span> <span class="news-indication-tag">macular degeneration</span>
+
+<span class="news-basis">Link: “macular degeneration” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYzNqd0hDS3ZTMkhrR1p2bU1fSi02RnlmaENtVDAwcDgxNk1WUEhaMXIyNFJ5MWlqX0V2QjNpRGExSEFxOWlGLXJXeUdkWEpvSkRhMTVxMnREbGVnNnllTm9yeGkzcTEwRmJXLVpJSnVrQk1HZ01RNk1jUE01ZERCeXdmRGVRZUhwV2s2cUFYZGlnVUNmaUZJOUZMQ3FXLWZmX2d1WHoxcXhwdkxkWV9IcnpmOXQxWmFvXzAzX1pzMWkxYnlUUHphTnZvRHVFNTRLam9FSnU1b0dMZlRoTVJMZ3hCdlZrYjFYZEczYnpfS3huWnlKY1BNdl9HMS1tdw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [kalkine.co.uk](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeE1
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORC1Ga2hzNUpPZ3JwYVkwS21JTVkwcm1ZcDFnQ2pYdFV1MXNuZnhJNlM4QkJTbmg1OTZQWnIzMzZ6OTRmdGhtWWdaVzhRVUxPc0pLelVZek4tNmJ6ankzeGNVNWZjR0xibHRYY05GRi10R1p5YUcwbV9HWmctX1NkR1FUaXhQRXpjcS1TdFd6MmhGQVhmQzNfVEZBdDNESTFDQm9mZEtCXzROVG8?oc=5)
-
----
-
-### [What is vitamin K deficiency bleeding in newborns? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMihgJBVV95cUxQMlFpdjRxUV9mb3BRT2Fydk1zcElKSXlfRXRvUjc1RHN2NFJmTHBoekJQMlhFMXFRTmZsbGJmVDA4VkxrS2s5UVlxaF96X19uZkZFc0lSSXBvTG1QbndFSHZkcUktV1ZLSGpXby1xemZ1R1NvUnpkTTZvZWVUQnp6X1lKV1V5U2FDYnZ3anVPNURLOUE1aUZBcUwxWVFFWU9jWE1WZ1Z6MXBVYWtEZUtZeHQzd29DczdxUXB5QVBtZHhHOHlJM0tnR2Nob1ExeS1DS0dHbmNOZktBZS1DdUxGLXN3MEJyUFRIUkRyRTNBRi1tcFBXLV9OWFZjcndUZndfYXN3dFJB?oc=5)
-
-2026-12-13 <span class="news-indication-tag">vitamin K deficiency bleeding</span>
-
-<span class="news-basis">Link: “vitamin K deficiency bleeding” → predicted indication “hemorrhagic disease of newborn” (L5)</span>
-
-Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMihgJBVV95cUxQMlFpdjRxUV9mb3BRT2Fydk1zcElKSXlfRXRvUjc1RHN2NFJmTHBoekJQMlhFMXFRTmZsbGJmVDA4VkxrS2s5UVlxaF96X19uZkZFc0lSSXBvTG1QbndFSHZkcUktV1ZLSGpXby1xemZ1R1NvUnpkTTZvZWVUQnp6X1lKV1V5U2FDYnZ3anVPNURLOUE1aUZBcUwxWVFFWU9jWE1WZ1Z6MXBVYWtEZUtZeHQzd29DczdxUXB5QVBtZHhHOHlJM0tnR2Nob1ExeS1DS0dHbmNOZktBZS1DdUxGLXN3MEJyUFRIUkRyRTNBRi1tcFBXLV9OWFZjcndUZndfYXN3dFJB?oc=5)
 
 ---
 

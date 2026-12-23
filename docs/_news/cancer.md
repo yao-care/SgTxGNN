@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "tumor (cancer) News"
+title: "oncology (cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tumor (cancer). 50 articles, 25 related drugs."
+description: "Health news about oncology (cancer). 50 articles, 25 related drugs."
 permalink: /news/cancer/
 last_modified_at: 2026-12-23
 ---
 
-# tumor (cancer) News
+# oncology (cancer) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about tumor (cancer)?">
-<strong>tumor (cancer)</strong> currently has <strong>50 news articles</strong> and 25 related drugs.
+<p class="key-answer" data-question="What news is there about oncology (cancer)?">
+<strong>oncology (cancer)</strong> currently has <strong>50 news articles</strong> and 25 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “tumor” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “oncology” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -66,6 +66,14 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 2026-12-23
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/new-method-cuts-radiation-exposure-for-pregnant-women-with-cancer)
+
+---
+
+### [BTIG lowered its price target for Cullinan Oncology to $31 following data on CLN-978](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc29EVHE1dGdiM2wtcjFHUm0tLU5XV3p2VFpoaWo2QzQtWTN3QzFUaW5uR2ZmRE9mWHJHNkxvVU84ZFN3Ni00emhnOUloaWlfbTl0RjRQRkM0TmRqcTRkazRyZV9yYmVsSURqZEJ1UXpqMFNZLWxUTlZWMGFsem1FaEJtTy1vU3ZURzNtLXJpdWZzVlFUYm91eUtYNHk4SFA4UGJlbWh4Y3RUSTB5VWFncEYwVUhvd211RGVzaDN0ckE4WGxPazhJcUZWUG5oRWUzbjNURk8xbEpXOWZSNk1oOEU5MkcyUQ?oc=5)
+
+2026-12-23
+
+Source: [Oninvest](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc29EVHE1dGdiM2wtcjFHUm0tLU5XV3p2VFpoaWo2QzQtWTN3QzFUaW5uR2ZmRE9mWHJHNkxvVU84ZFN3Ni00emhnOUloaWlfbTl0RjRQRkM0TmRqcTRkazRyZV9yYmVsSURqZEJ1UXpqMFNZLWxUTlZWMGFsem1FaEJtTy1vU3ZURzNtLXJpdWZzVlFUYm91eUtYNHk4SFA4UGJlbWh4Y3RUSTB5VWFncEYwVUhvd211RGVzaDN0ckE4WGxPazhJcUZWUG5oRWUzbjNURk8xbEpXOWZSNk1oOEU5MkcyUQ?oc=5)
 
 ---
 
@@ -141,6 +149,14 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzI4
 
 ---
 
+### [Radiation Oncology Case Reports Document Responses in Difficult Cases](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDFsdjZ2Y0xMMzlVQW15UWk1aDdNWmZseWVOOW16UWtUcEJ6U2FfWXU2dEZDTTZzU0FFOEpNSEw5VU0yYWpoTlVtR3JNYTNuUWtkSWR3aHVfRWh6em50c1FoTmtBMGJiTEo0NUF3V3h6WC1ZNG1ScDdPX3Zxa0xEVWZPZHZ0ZHd4bXFvejdOOTNDUDJoU0tNMDFB?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDFsdjZ2Y0xMMzlVQW15UWk1aDdNWmZseWVOOW16UWtUcEJ6U2FfWXU2dEZDTTZzU0FFOEpNSEw5VU0yYWpoTlVtR3JNYTNuUWtkSWR3aHVfRWh6em50c1FoTmtBMGJiTEo0NUF3V3h6WC1ZNG1ScDdPX3Zxa0xEVWZPZHZ0ZHd4bXFvejdOOTNDUDJoU0tNMDFB?oc=5)
+
+---
+
 ### [Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
 
 2026-12-22
@@ -170,6 +186,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYm1nQz
 2026-12-22
 
 Source: [UChicago Medicine](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UMWQ0ejdsemZVYzZ5SkJEVjRYNmhOZTVrd2ZNbGJRRXdRbE9JVWJJMTk0MURrVlNuR1ZlX3kwUm9CSVVxbjdyYk1NZkg2Ry1mQlZJczZIbkFLdUFLenY1anRaNmlCWVVhbFZwUUlKYnlDa0xMV0E?oc=5)
+
+---
+
+### [Reducing Uncertainty for Patients with a Rare Brain Tumor Disease | Newswise](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDNiQnBLM25Kb0FEU095VGxRdVlYNFpXbXhoM1kxZXR4Z1g0WkJWcFVaeHFzWEluWXg3MjlBWE01Q2lMNHZSa0RlWU9WcXFza0VpMFNSSVRLYWtSWE5jb0dMb0pjYjFuVzF5VlRKdXFGNlExVVFoeW5kZjJtTHNJejA5dDlMMkxuVUlyblpkT25LX2hrS3RTX2lubFNGbjRR0gGgAUFVX3lxTE1wM2JCcEszbkpvQURTT3lUbFF1WVg0WldteGgzWTFldHhnWDRaQlZwVVp4cXNYSW5ZeDcyOUFYTTVDaUw0dlJrRGVZT1ZxcXNrRWkwU1JJVEtha1JYTmNvR0xvSmNiMW5XMXlWVEp1cUY2UTFVUWh5bmRmMm1Mc0l6MDl0OUwyTG5VSXJuWmRPbktfaGtLdFNfaW5sU0ZuNFE?oc=5)
+
+2026-12-21
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDNiQnBLM25Kb0FEU095VGxRdVlYNFpXbXhoM1kxZXR4Z1g0WkJWcFVaeHFzWEluWXg3MjlBWE01Q2lMNHZSa0RlWU9WcXFza0VpMFNSSVRLYWtSWE5jb0dMb0pjYjFuVzF5VlRKdXFGNlExVVFoeW5kZjJtTHNJejA5dDlMMkxuVUlyblpkT25LX2hrS3RTX2lubFNGbjRR0gGgAUFVX3lxTE1wM2JCcEszbkpvQURTT3lUbFF1WVg0WldteGgzWTFldHhnWDRaQlZwVVp4cXNYSW5ZeDcyOUFYTTVDaUw0dlJrRGVZT1ZxcXNrRWkwU1JJVEtha1JYTmNvR0xvSmNiMW5XMXlWVEp1cUY2UTFVUWh5bmRmMm1Mc0l6MDl0OUwyTG5VSXJuWmRPbktfaGtLdFNfaW5sU0ZuNFE?oc=5)
 
 ---
 
@@ -426,30 +450,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXMTRHQXl
 2026-12-20
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMigAFBVV95cUxOXzRHYTlDRF9GQTVzRWhmRjlQY1VmVnI5S2NRcHViUzlqZnc1OWRjeDItelFRTTdwWFFVODJIc1R3eG0xVlBBemdfTFFZQTcwYmc1SE5mMmVlV3otdGZ1N2dwX1prcE91VTVJX0c0VlpKQnBkeVRYc3JyazFtMTFPbw?oc=5)
-
----
-
-### [Jason R. Williams: Chemotherapy Linked to Accelerated Cellular Aging in Breast Cancer Survivors](https://news.google.com/rss/articles/CBMidkFVX3lxTE96VTlxc0RnOXZENWFBTWRKcWpFaUxXSDh4UWJuSkRTOVQ3NGZEeGd2T0Z1WVdsSTZiYUdYRlNvbTVta1B2cXJDcmdZQkxGZl9RaUFoMFlDRDU2cDZwb0VXc0NOQXB3em5mQUVLbkcwSzhlQjBHT1E?oc=5)
-
-2026-12-20
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE96VTlxc0RnOXZENWFBTWRKcWpFaUxXSDh4UWJuSkRTOVQ3NGZEeGd2T0Z1WVdsSTZiYUdYRlNvbTVta1B2cXJDcmdZQkxGZl9RaUFoMFlDRDU2cDZwb0VXc0NOQXB3em5mQUVLbkcwSzhlQjBHT1E?oc=5)
-
----
-
-### [“I'm thankful,” says this triple negative breast cancer patient in remission](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDJTaGxxVUxQZ0plTVRWejNYaDlMYlBfV1MzQnNfUEwzT0tRZ3FpSUUyaFE5eFd0QW9YTDdqbnF2M2pGb0RrUjNoNXctMFFzMC15QUZIclRmeVlaOTYybmVnbXFIT1l0Ul9JTUFJVWV1M3I3TTJ0S1dFUTFQQ3dnWkJ0Q3hFQjh4M1lGMjhyZTY?oc=5)
-
-2026-12-20
-
-Source: [BBC](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDJTaGxxVUxQZ0plTVRWejNYaDlMYlBfV1MzQnNfUEwzT0tRZ3FpSUUyaFE5eFd0QW9YTDdqbnF2M2pGb0RrUjNoNXctMFFzMC15QUZIclRmeVlaOTYybmVnbXFIT1l0Ul9JTUFJVWV1M3I3TTJ0S1dFUTFQQ3dnWkJ0Q3hFQjh4M1lGMjhyZTY?oc=5)
-
----
-
-### [Ovarian cancer symptoms: 4 warning signs women should never ignore - The Week](https://news.google.com/rss/articles/CBMitwFBVV95cUxORWkteTNWV1hfNHpQc05QcFhQRk5fdm5xd2xib0RqYkF2SHZGN0lua2RSWGwtSWV4MUxNMDdXSFpOLTE2ZFlpMHNETTZLY3NSM0JUeXVIRWo5MUR3N3FYVmt6bnlNZ1IyNVZ1M0hDeEhWUGFwM0FRN0lCWWVtWUZTeUdSTzZZbVpMMUNwRWtkak54TV9TcXdWSzlmb093R1h4TTJubWRyMEpIajJWWDVPLXhza2hCWUHSAbwBQVVfeXFMT0NiWDUydEtwRjlxRUpaRjdVU21oUkUxMERXZ2ZFNW1tZnNCVjFUUW9UMjR4eGFlc3h2UXRGWHhxN3hDX3Z1VzJnaGx6bjBtRHl1WmVYdk1keUgzOVNVQ0Z2LVoyYnFQSW9VenBGMVpHX0hqUm92TFhVSWh6TWhRX1M5OU15NzFrU1lQT1FHWkJUcjB3Y1F5MnJ6RU56blI0RngxVzEwN3dueE1URGxvTVc1Z0RqRmhRbDItdDI?oc=5)
-
-2026-12-20
-
-Source: [The Week](https://news.google.com/rss/articles/CBMitwFBVV95cUxORWkteTNWV1hfNHpQc05QcFhQRk5fdm5xd2xib0RqYkF2SHZGN0lua2RSWGwtSWV4MUxNMDdXSFpOLTE2ZFlpMHNETTZLY3NSM0JUeXVIRWo5MUR3N3FYVmt6bnlNZ1IyNVZ1M0hDeEhWUGFwM0FRN0lCWWVtWUZTeUdSTzZZbVpMMUNwRWtkak54TV9TcXdWSzlmb093R1h4TTJubWRyMEpIajJWWDVPLXhza2hCWUHSAbwBQVVfeXFMT0NiWDUydEtwRjlxRUpaRjdVU21oUkUxMERXZ2ZFNW1tZnNCVjFUUW9UMjR4eGFlc3h2UXRGWHhxN3hDX3Z1VzJnaGx6bjBtRHl1WmVYdk1keUgzOVNVQ0Z2LVoyYnFQSW9VenBGMVpHX0hqUm92TFhVSWh6TWhRX1M5OU15NzFrU1lQT1FHWkJUcjB3Y1F5MnJ6RU56blI0RngxVzEwN3dueE1URGxvTVc1Z0RqRmhRbDItdDI?oc=5)
 
 ---
 

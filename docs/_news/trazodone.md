@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Trazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
 
 ### [Eating less sugar early in life may protect your mental health for decades - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNVEyMWVUejlnRlVqaWIwcUZzRi1KTE91VlhBcGRxQ0w4cWF2bFZZN3RaZjVhems1ZEs4R1FWdXA4STdvdjRqdXd3VDVBbDFzUjd1Skl0YmcyWHFSREQ3N2YtSkt6TmEteVVodFhHQQ?oc=5)
 
@@ -110,6 +110,16 @@ Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21E
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
+
+---
+
+### [Assisted-living murder case in limbo amid Maryland mental health crisis - The Washington Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0p1bVgyOEF5WG1KY2VfYTFBVjFxOEc5S2NEQ2hmMXJ3ODVUd1lmaktuY2x4SFd2enFXNG01UTExMWlORFd0amhseHZtVXFaTlpWZWVTUzQ4WEZfRzdab00tdjM3bzdhLVUxWnNrd19SYUZ2cHBiRmNMU3VYVlhYYUZSbGlUbEY2ck1UYU9vdXlrSVVnRElEcVRoOHZueS1PWGhiSHVrdFlsb3FENDFqd3ZSOUJmQ3YwZzBMSQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0p1bVgyOEF5WG1KY2VfYTFBVjFxOEc5S2NEQ2hmMXJ3ODVUd1lmaktuY2x4SFd2enFXNG01UTExMWlORFd0amhseHZtVXFaTlpWZWVTUzQ4WEZfRzdab00tdjM3bzdhLVUxWnNrd19SYUZ2cHBiRmNMU3VYVlhYYUZSbGlUbEY2ck1UYU9vdXlrSVVnRElEcVRoOHZueS1PWGhiSHVrdFlsb3FENDFqd3ZSOUJmQ3YwZzBMSQ?oc=5)
 
 ---
 

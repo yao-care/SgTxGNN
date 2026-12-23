@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vitamin D. 0 predicted indications."
 permalink: /news/vitamin-d/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-23
 ---
 
 # Vitamin D News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Vitamin D?">
-<strong>Vitamin D</strong> currently has <strong>17 news articles</strong>, with 0 predicted indications.
+<strong>Vitamin D</strong> currently has <strong>18 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Vitamin D with the latest he
 
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [People's Pharmacy: For the best bet on vitamin D, take magnesium and K2 too - The Crescent](https://news.google.com/rss/articles/CBMikgJBVV95cUxPOTNrSktWS0RqVUFVa1Z3M3gxdnVpbjNqQW00X3hNZ1p2QzM4QnFxMzZhLU1QYmxBclcwMEo5OENjNk9XeDlOd3Ytb1JzNUI0Y2dKU3N6emRrWFQzQWJZb0JkX1haZWtxTnRCdG51akFxbHZ3TWIwT2FyLUl1Y1FzREY1cDNDb2ZZVkcxUnBuMGxBd21wU0lLNVFRNTBVTU1qSDdXanlfaTlJNjdkYzd3VGxSSURHLVEwVU14RVVVTXpJbjNCS1I1d3ZxanVGemV1ajM3ZmRvdGRiYTE2dnVDQ2JMTWttVzBFX1NJMGxvRGVtZmh6ZDktaERqaWVvOWcyRDFfeUNoekhaSmxqSGNnZVRR?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Vitamin D</span>
+
+<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMikgJBVV95cUxPOTNrSktWS0RqVUFVa1Z3M3gxdnVpbjNqQW00X3hNZ1p2QzM4QnFxMzZhLU1QYmxBclcwMEo5OENjNk9XeDlOd3Ytb1JzNUI0Y2dKU3N6emRrWFQzQWJZb0JkX1haZWtxTnRCdG51akFxbHZ3TWIwT2FyLUl1Y1FzREY1cDNDb2ZZVkcxUnBuMGxBd21wU0lLNVFRNTBVTU1qSDdXanlfaTlJNjdkYzd3VGxSSURHLVEwVU14RVVVTXpJbjNCS1I1d3ZxanVGemV1ajM3ZmRvdGRiYTE2dnVDQ2JMTWttVzBFX1NJMGxvRGVtZmh6ZDktaERqaWVvOWcyRDFfeUNoekhaSmxqSGNnZVRR?oc=5)
+
+---
 
 ### [How Daily Vitamin D Supplements May Affect Your Liver Health - Verywell Health](https://news.google.com/rss/articles/CBMidEFVX3lxTE5EUTFLbHFfdDcyWWk5WlR2M2J2OEhYeUlKQ2lHZjZoN0oyMGx6OXE1YXN2Z0xYWlo5RmMwRnlSd1A1SURTd3N0eVBwbldqeEI3NnZocVFZbkRCMlh1UEJTRnlkN3gwNEhYXzFuSUlvVkR1TVgx?oc=5)
 

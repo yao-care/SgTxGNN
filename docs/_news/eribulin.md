@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Eribulin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Eribulin?">
-<strong>Eribulin</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
+<strong>Eribulin</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <p><a href="{{ '/drugs/eribulin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
 
 ### [The Malignant Mesothelioma Market Is Projected to Grow to $3.53 Billion by 2030, Expanding at a 6.3% CAGR - The National Law Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdk8yeTAyWnpxdjhsa3VBTnMtSkpDbUhPckg4OFNsNW83N0dXWGpEcmR4bEc2SmtIU2M0Y1ZqUUhfTVlkMUo5UFAwSko1M3BfanNxazdhSGJSZVRBZU5jbVp0V1JJRlBGc1dqaW5GVG1HZEtSV0VIbGFWTldhWkxGNVRSQ1pNS0c5eEFBYnBTZnFBMHFqUEVlckthai1iTjhWaTV1MVcxTW4ybmRSUVJRVUhKcmc?oc=5)
 
@@ -120,6 +120,16 @@ Source: [Times Argus](https://news.google.com/rss/articles/CBMinAJBVV95cUxQdExFb
 <span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
 
 Source: [Rutland Herald](https://news.google.com/rss/articles/CBMipAJBVV95cUxQT3RXV2RobEJDdVl3ZF9nWFlGS2QxMnJ6OEMyZG9NUHN0ZkR0ZzZ5QlY3bDFOU3RnUm82VTBlRzNrMjV3YW1mbVJfdEhGVUhXd0VOQnluU21UekxxMFM4SExaNFZ6eWxDUmpVc1lhTzQzT0F4MzVINlFDaFJOczNMYWtxclNKZWpTSEJpN2FVLWtSRVBoSzY0ZWY2XzFEcEgxbzJrMk5VU3JiY25CWmtmWFJEZElSTEFFbUpqTmVIYUJqUFZLaXJqQ2pVT0MwT3hJcWJYZVBCTVcyWTZJSi1IeHg5d1ZxVS1CWWNUSGc5a1ZIMEZKZjJTdEgyZF9oeUI5LVI3UjNYSVlteWdKVEF6a1lSRkg4SmR6MVBid19Pb1dfSjFQ?oc=5) · [Times Argus](https://news.google.com/rss/articles/CBMioAJBVV95cUxOZTktVWFfV2VjRVNwMVNETUZFcVJSbjZXOC1wSXBtMGUyWGF4RkVoR1JlX2FOa0xVaUtEM2FtY3AwakNod3hIRTJlMFJDNHdpcGQtMWR3OHVfeWJoVVFwZlBJZXBLUHFtZUhCeUVTSVctQTZBNWlvaWI1Y0NubmIxWk8xaVJ3Y3VDeTc1dkVTa21SejVmeERremMxbHJMcVU4OTlfQjZNM0NEcHZLRHlSdHVaS3gxcURCRHkyS2tVR2cxU1pDY3hCMEl4ZExhOThudXBDSnBwR2JHbVhoSnFqbXVTX19jVFJOaDNFWVE5RzlPWXdwQXI3LWhOTVFYN2N4ZkVPb3NSZV85cDh4VXh5ZVNFWlk4T3V0eGlsbzhBV3c?oc=5)
+
+---
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 
 ---
 

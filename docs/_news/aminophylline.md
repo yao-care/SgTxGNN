@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Aminophylline?">
-<strong>Aminophylline</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
+<strong>Aminophylline</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Aminophylline with the lates
 <li>ulerythema ophryogenesis</li>
 <li>Prinzmetal angina</li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
-<li>sciatic neuropathy</li>
+<li class="indication-matched">sciatic neuropathy<span class="indication-tag">📰 sciatica</span></li>
 <li>hyperthyroidism</li>
 <li>kyphoscoliotic heart disease</li>
 </ul></li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Aminophylline with the lates
 <p><a href="{{ '/drugs/aminophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Laid up with sciatica, Camille Bouvat built Saracroche to silence unwanted calls](https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0N1RzRKTnpxVkxXc3BKbkEzbGNpVzZnZ1NUMVY4SGxuSWZQQ0VaNlpsMEhEU3FPbjJIc29MOVFPRjRlTXp6OG8tcHBUcUVtN3BuOTkwSjJhUnpfQlJZWmdOWW5sa21ZVXQzdmRrRGlsSFZTOEY3YmtRRzBkYWxpSXBrb0V4aVgwOFo1ZHpSWWszdHYxM2hTakNhTXZQMFdLTGJN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">sciatica</span>
+
+<span class="news-basis">Link: “sciatica” → predicted indication “sciatic neuropathy” (L5)</span>
+
+Source: [Periskopi](https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0N1RzRKTnpxVkxXc3BKbkEzbGNpVzZnZ1NUMVY4SGxuSWZQQ0VaNlpsMEhEU3FPbjJIc29MOVFPRjRlTXp6OG8tcHBUcUVtN3BuOTkwSjJhUnpfQlJZWmdOWW5sa21ZVXQzdmRrRGlsSFZTOEY3YmtRRzBkYWxpSXBrb0V4aVgwOFo1ZHpSWWszdHYxM2hTakNhTXZQMFdLTGJN?oc=5)
+
+---
 
 ### [Blood markers point to a new way to assess pulmonary hypertension risk - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM21XX0lwWXJLaDdsZkc4Nk9PRGViN2JFLUxHa0VpbDFWaC1kLU5VTDVsOGpTNW9uX2FQbXgwTUlnZ25aaTVqOTl2alppZ2p6OV90UGluX0VhR2poWFpWMVhtb0RtVWoxVEI2Vi1LSEhHUjBwSVBzRXBQSE1vN21mejJBZ1pfZFU?oc=5)
 

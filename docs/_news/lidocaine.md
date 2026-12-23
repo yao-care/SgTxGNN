@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lidocaine. 10 predicted indications."
 permalink: /news/lidocaine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-23
 ---
 
 # Lidocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <li>conjunctival disorder</li>
 <li>nephrotic syndrome</li>
 <li>non-human animal disease</li>
-<li>tinea corporis</li>
+<li class="indication-matched">tinea corporis<span class="indication-tag">📰 ringworm</span></li>
 <li>sporadic idiopathic steroid-resistant nephrotic syndrome</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Sapphire the Helston hedgehog’s battle with stubborn ringworm](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbG15bDF5SlB5NV9YR1ZJTEhSMFk0WmFRVnhGYk9tQU45ZkRrSGVaVldYN1hJaTFUWGNZUE85ZUZCbndQajNORmJDMzAtS1pYWWhmbHJFQl9ZZ0haWGtSblFhV2ktWThDN3NFd0pIQ1BGXy1INzNOUG5vZDdOYzFuSlNpQXVxeDlmQzdIX09wZVNOWGx0cXFGcVln?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ringworm</span>
+
+<span class="news-basis">Link: “ringworm” → predicted indication “tinea corporis” (L5)</span>
+
+Source: [CornishStuff](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbG15bDF5SlB5NV9YR1ZJTEhSMFk0WmFRVnhGYk9tQU45ZkRrSGVaVldYN1hJaTFUWGNZUE85ZUZCbndQajNORmJDMzAtS1pYWWhmbHJFQl9ZZ0haWGtSblFhV2ktWThDN3NFd0pIQ1BGXy1INzNOUG5vZDdOYzFuSlNpQXVxeDlmQzdIX09wZVNOWGx0cXFGcVln?oc=5)
+
+---
 
 ### [Adenosine-lidocaine cardioplegia impairs pig heart recovery before normothermic regional perfusion](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTRyUHlNMXhrUXdfUnlVNDVlTTVMeGRyenlrSFlCZVFKaHU3SjY5azVuajhxWV9vSzdVZFVyQVUtck1CUmRyTlFzYUxoQ2c3TWRpb2l5Ykx2Ti16YUtFZlJ3MmhqYlZQQ3BTQUR2LTcwTGU0VEFrdW9RTmVFbnRYNm5pNHBlOHNoU3lqZzNHa3FycGJEV0dvTXptZy1YX1ROV1EzbFJDcm81WlNyTnJUUG5aa3VYOWM4bkR0Qms0Y3g?oc=5)
 

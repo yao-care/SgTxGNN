@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about autoimmune (multiple sclerosis). 50 articles, 4 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # autoimmune (multiple sclerosis) News
@@ -32,6 +32,22 @@ This page brings together the latest health news about “autoimmune” and list
 </div>
 
 ## Related News (50)
+
+### [New Research Identifies Potential Multiple Sclerosis Treatment Target For Myelin Repair - Yahoo Health](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGV2ZEd3em9TZ0JYMjZOd0Nwalg0WXY2Rl85eG1jRDV3V2xYbTN6VldvSzRqM0ZENzUxTmNLZ1FIaXh6cU5FejQwa3J3ZXUzZlBBUzlyYjAzQWp4THpnRFpCZHl1QlVVc2xRaElLMGlGSTY5ZjBtNy03czRtTkVvWUdpamJMNVNJQUt4c2ozWjA1SDVFUFppdVowSG5DRDJxcVR2LUVEVEcxM1BwNm82MExHNkVfNXNfV1IweFkwVGlNUWRDUlRuSWlpWG93TE1RYk1KeTFkdw?oc=5)
+
+2026-12-23
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGV2ZEd3em9TZ0JYMjZOd0Nwalg0WXY2Rl85eG1jRDV3V2xYbTN6VldvSzRqM0ZENzUxTmNLZ1FIaXh6cU5FejQwa3J3ZXUzZlBBUzlyYjAzQWp4THpnRFpCZHl1QlVVc2xRaElLMGlGSTY5ZjBtNy03czRtTkVvWUdpamJMNVNJQUt4c2ozWjA1SDVFUFppdVowSG5DRDJxcVR2LUVEVEcxM1BwNm82MExHNkVfNXNfV1IweFkwVGlNUWRDUlRuSWlpWG93TE1RYk1KeTFkdw?oc=5)
+
+---
+
+### [Effects of 25-hydroxyvitamin D3 on the pro-inflammatory and immune-regulatory balance in patients with multiple sclerosis: a randomized, double-blind clinical trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQjJzUWg2UnBkWG9MUUhNZGk1Z2x6MFlLclB4WVRRQUxqQ01EdVZZWmFQZXZYUzVLX2NKUkxRZTU0aExPcjdaMGgtY2tXWFItTUN0bDB4MmxlSWxTM3dJ?oc=5)
+
+2026-12-22
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQjJzUWg2UnBkWG9MUUhNZGk1Z2x6MFlLclB4WVRRQUxqQ01EdVZZWmFQZXZYUzVLX2NKUkxRZTU0aExPcjdaMGgtY2tXWFItTUN0bDB4MmxlSWxTM3dJ?oc=5)
+
+---
 
 ### [How genetics may affect autoimmune disease risk - NIH (.gov)](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHZLTkhZS2dBUFIxVFVYZjBOcnl2SWJXUl9ROTdBM2dBSzlPc3J3c2dSSEFwMmhST2p6SDdMMHRISnFQeDd0YzBhU1FySGFLYnRRQWstNG1KbDAwZHE5cklVVi1MQjdwUWhRZUlyMlVwMTlIZ18zTzVET0F2UUV1ZXIwbGlwbzBmeTBmN2pnUndlYWdZcFNDbDdDTFBsTjFmUXc?oc=5)
 
@@ -249,6 +265,14 @@ Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVdqYX
 
 ---
 
+### [Beyond Relapses: The Next Frontier in Multiple Sclerosis Care](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSkRTLWxtYlg3dUhEYlMwM0lMOTk4VkVvQVA1bG9sTGtWdUd4ZkI0UWI0UUJtbDVVZk9MdFlPTjNiNGFkZ2c4SXpFbC1panpLWWJMeXNOb2h3V0gzMFFJVzBNNkdzZk9JRUN3QlhaZjZIVmJQWjJkV1p2Qk1oc2tmaTJ2VUE3ZExjRXBvcVJ0RW84UQ?oc=5)
+
+2026-12-17
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSkRTLWxtYlg3dUhEYlMwM0lMOTk4VkVvQVA1bG9sTGtWdUd4ZkI0UWI0UUJtbDVVZk9MdFlPTjNiNGFkZ2c4SXpFbC1panpLWWJMeXNOb2h3V0gzMFFJVzBNNkdzZk9JRUN3QlhaZjZIVmJQWjJkV1p2Qk1oc2tmaTJ2VUE3ZExjRXBvcVJ0RW84UQ?oc=5)
+
+---
+
 ### [Learning to give myself grace as my symptoms follow changes in weather - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0V1czdqOEJMLTllUnJrejlxYWs0WUU3MjRHc1pSLTNQazhnQWNpS1NsQWJmWVFYNUdfdEFMeVZySTBCTGFXYjc1UW1uN3NZOThrWGpNSG5mWTlpcUN4ZmFaTVFKa2gxbXZzNWJ5bTdnTEdFNTFqQkRzZ052NnBINjRxWWc1RkxPdmRMYjgzRFV2dXY5VmxpUTgxWDNjUFB1SVI2cVpKSndjZVI3OXg3WkVVMm5JRzdX?oc=5)
 
 2026-12-16
@@ -406,30 +430,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGM
 2026-12-11
 
 Source: [The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxONzJZQzI1REhSVnQ0QWxaY2l4cFpKLTFDc3hjdmxoYTRfX2ZCd2wySWt3ZFp0d01XVC02MHFybnVnWXU5dFZTMm9WZndGLWtOVDdpRDhHVHJ1R1pNdGhLNGpiNkJRdGYwdl9IR1VZdHBKMzN3QTgzdG5OYkFrT0ZBNUNpclBKVmx1RnlIUWVydjQyU2o3U2lMQXFpYmlrYnhZSGVid19Cdw?oc=5)
-
----
-
-### [In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yd2xoS2d4aGxXeUZXV0swQWxaWi0yYThpUDUwaFVLMHFVcW0zaDJvdFd1eEgxRjdfUWwwVVNocHRoTW9WZ3RLYWROZWNTRDZMVWZ5Y0ZvV0F5Q3psUnJF?oc=5)
-
-2026-12-11
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yd2xoS2d4aGxXeUZXV0swQWxaWi0yYThpUDUwaFVLMHFVcW0zaDJvdFd1eEgxRjdfUWwwVVNocHRoTW9WZ3RLYWROZWNTRDZMVWZ5Y0ZvV0F5Q3psUnJF?oc=5)
-
----
-
-### [Study highlights autoimmune diagnosis concerns for women - Oz Arab Media](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOUxQVXJNV0NoU1IzSl9JTW1EVDNVYTlQZUh4c2tzYlRWOTZMQXZ3Z3FOdW82bV9IZy1vZW5MaThwdzQ5RHZKQjJIQjNrcFpwel85TW9kNHVyN0ZSOEJaeTBwUHlxQVNSLW1BLWdRcWJxZHFMR2Q4MmdRblpZMzBVVjU3SXY?oc=5)
-
-2026-12-11
-
-Source: [Oz Arab Media](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOUxQVXJNV0NoU1IzSl9JTW1EVDNVYTlQZUh4c2tzYlRWOTZMQXZ3Z3FOdW82bV9IZy1vZW5MaThwdzQ5RHZKQjJIQjNrcFpwel85TW9kNHVyN0ZSOEJaeTBwUHlxQVNSLW1BLWdRcWJxZHFMR2Q4MmdRblpZMzBVVjU3SXY?oc=5)
-
----
-
-### [An Expert Explains: Recognizing the Signs and Symptoms of Autoimmune Hepatitis - Black Doctor](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVBidzFLRUtuQnRIUk40MUV0SUhxbS1iazlPay1FNGFSZzZXTHRRRFF2RGtJN1dKRmpCbS1YM1BxSnoxd0tKaXM0Yld1Mk5SVEp1RlFCT05qYnlhUE84aFdCTjVKR1RQOHZhNUNqU1Z0SVZnT0NmVUg1SzEzVU1sM1FNemRQYW8tUF9QYVphUGJMRXlNOUtuWktIWFRTdEVYYlVaeg?oc=5)
-
-2026-12-10
-
-Source: [Black Doctor](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVBidzFLRUtuQnRIUk40MUV0SUhxbS1iazlPay1FNGFSZzZXTHRRRFF2RGtJN1dKRmpCbS1YM1BxSnoxd0tKaXM0Yld1Mk5SVEp1RlFCT05qYnlhUE84aFdCTjVKR1RQOHZhNUNqU1Z0SVZnT0NmVUg1SzEzVU1sM1FNemRQYW8tUF9QYVphUGJMRXlNOUtuWktIWFRTdEVYYlVaeg?oc=5)
 
 ---
 

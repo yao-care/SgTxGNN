@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rocuronium. 9 predicted indications."
 permalink: /news/rocuronium/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Rocuronium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Rocuronium?">
-<strong>Rocuronium</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Rocuronium</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,24 @@ This page combines the AI-predicted indications for Rocuronium with the latest h
 <li>ulerythema ophryogenesis</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>irritable bowel syndrome</li>
-<li>sciatic neuropathy</li>
+<li class="indication-matched">sciatic neuropathy<span class="indication-tag">📰 sciatica</span></li>
 <li>headache disorder</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/rocuronium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Laid up with sciatica, Camille Bouvat built Saracroche to silence unwanted calls](https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0N1RzRKTnpxVkxXc3BKbkEzbGNpVzZnZ1NUMVY4SGxuSWZQQ0VaNlpsMEhEU3FPbjJIc29MOVFPRjRlTXp6OG8tcHBUcUVtN3BuOTkwSjJhUnpfQlJZWmdOWW5sa21ZVXQzdmRrRGlsSFZTOEY3YmtRRzBkYWxpSXBrb0V4aVgwOFo1ZHpSWWszdHYxM2hTakNhTXZQMFdLTGJN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">sciatica</span>
+
+<span class="news-basis">Link: “sciatica” → predicted indication “sciatic neuropathy” (L5)</span>
+
+Source: [Periskopi](https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0N1RzRKTnpxVkxXc3BKbkEzbGNpVzZnZ1NUMVY4SGxuSWZQQ0VaNlpsMEhEU3FPbjJIc29MOVFPRjRlTXp6OG8tcHBUcUVtN3BuOTkwSjJhUnpfQlJZWmdOWW5sa21ZVXQzdmRrRGlsSFZTOEY3YmtRRzBkYWxpSXBrb0V4aVgwOFo1ZHpSWWszdHYxM2hTakNhTXZQMFdLTGJN?oc=5)
+
+---
 
 ### [Rocuronium-induced anaphylaxis in a 4-year-old boy identified by skin prick test and basophil activation test: a case report](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGdzMC1WRTRaeERNQmJMN0E3am5uWlBtQmdCU1NQQjJRbV92LTlGU1dOVEVadVY5RnhhMFlLNDliUk1ydzViaGF1TWMxelA2VkVPMzY5NVItd0xQRjdfMl8wVmZCeTlpYndPSHBlTnBMd3VRWTV4ZUVPS0czREg3b3lNbWJUWTVTcFRqVG53ZW03THhuV2lIaExNZDFFWkdlLVdNcF9UVFhNQQ?oc=5)
 
