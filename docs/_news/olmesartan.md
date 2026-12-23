@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olmesartan. 10 predicted indications."
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Olmesartan News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Olmesartan with the latest h
 <li>Prinzmetal angina</li>
 <li>hypotrichosis simplex of the scalp</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Olmesartan with the latest h
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
+
+---
+
+### [Blood markers point to a new way to assess pulmonary hypertension risk - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM21XX0lwWXJLaDdsZkc4Nk9PRGViN2JFLUxHa0VpbDFWaC1kLU5VTDVsOGpTNW9uX2FQbXgwTUlnZ25aaTVqOTl2alppZ2p6OV90UGluX0VhR2poWFpWMVhtb0RtVWoxVEI2Vi1LSEhHUjBwSVBzRXBQSE1vN21mejJBZ1pfZFU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM21XX0lwWXJLaDdsZkc4Nk9PRGViN2JFLUxHa0VpbDFWaC1kLU5VTDVsOGpTNW9uX2FQbXgwTUlnZ25aaTVqOTl2alppZ2p6OV90UGluX0VhR2poWFpWMVhtb0RtVWoxVEI2Vi1LSEhHUjBwSVBzRXBQSE1vN21mejJBZ1pfZFU?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRN
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJSnhCZ2RjajJnTHkzb1ByQVV2cmxJQy0tbF9weUhHLXhQZXZCbl9kdTBwVFlsaFMxUTA0RTY3Y1BGRl9yYzhWQk42Z3hJc3VkTjRSNG1DY012OUdUSk5zYlprY1hFR3FIN0ZCc3R0YUlqQWJKQVdsajhhQ3VsZjZOWldWZXJpNndmQ3JLY18tUTAzZFF5QkVPRVJOTzVkMGVWamF6V2xjMkF1d1JwcW4wYUNCVWZ2LXhqaDVHMk9uRlAyeldfYWY2ZHVyc0Y5U0JpMk1ycUk3MXZKeg?oc=5)
-
----
-
-### ['Would You Date A Bald Guy?': Man In His 20s Seeks Women's Honest Opinion On Early Hair Loss; Reddit Reacts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW1PaDlIemxObDlSa1h1ZUxRczhHWXVLZ05ydjF5ZW9YSnhGWmZFWTZ6Y3ItUnJPUlRhMFI3c0RCR2h5ZGp1ZTF6U3B2WVdlRGZOVjRlNk5SMUVFdk96N3ZYaGNPcXFDSTd1LWZ3UmhRTk5ydnM2MGtaSFFkeEt4MTh2TmN6SnBoaTNmOVBRUGRRSm9rbzVQUy1tY2JRTEVvZTZnVVkwejBPUkoxTFpnMTJvWW1iYWFFMWpuOHpwSThVVlp6UnVvcXhrTEw0MWUyamppRnExMEg1YUtJOTFBN2RIWdIB6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW1PaDlIemxObDlSa1h1ZUxRczhHWXVLZ05ydjF5ZW9YSnhGWmZFWTZ6Y3ItUnJPUlRhMFI3c0RCR2h5ZGp1ZTF6U3B2WVdlRGZOVjRlNk5SMUVFdk96N3ZYaGNPcXFDSTd1LWZ3UmhRTk5ydnM2MGtaSFFkeEt4MTh2TmN6SnBoaTNmOVBRUGRRSm9rbzVQUy1tY2JRTEVvZTZnVVkwejBPUkoxTFpnMTJvWW1iYWFFMWpuOHpwSThVVlp6UnVvcXhrTEw0MWUyamppRnExMEg1YUtJOTFBN2RIWdIB6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr?oc=5)
 
 ---
 

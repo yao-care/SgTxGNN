@@ -3,9 +3,9 @@ layout: default
 title: "brain bleed (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 24 articles, 4 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 25 articles, 4 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # brain bleed (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>24 news articles</strong> and 4 related drugs.
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>25 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Brain Bleed Reported Among Some Eliquis Patients - Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
+
+2026-12-21
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
+
+---
 
 ### [New Stroke Guideline Urges Hospitals to Launch Code ICH Protocols and Scan Brain Bleed Patients Within 25 Minutes - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbocisteine. 1 predicted indications."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Carbocisteine News
@@ -34,6 +34,26 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 </div>
 
 ## Related News (50)
+
+### [5 mistakes in cold weather that trigger acute gout attacks.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
+
+---
+
+### [Chinese Study Maps Children’s Uric Acid Across Age and Sex](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmlWZTZfMWs4SF9wVkR6dFhoOU1WNTlKOVN1MUFUcVdLNUJyZ1RhNlBkcV9kcUpTWjJHc3ZvaUNudjNmbmliVnR2bTdqRlRrencxWWJOTS1scjdHVk1SZmNuV0NHRUhOSE83T3JHU1pfV2NPSXdid0FXNjhvUmYySHRaZ3pjRXB3NUE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmlWZTZfMWs4SF9wVkR6dFhoOU1WNTlKOVN1MUFUcVdLNUJyZ1RhNlBkcV9kcUpTWjJHc3ZvaUNudjNmbmliVnR2bTdqRlRrencxWWJOTS1scjdHVk1SZmNuV0NHRUhOSE83T3JHU1pfV2NPSXdid0FXNjhvUmYySHRaZ3pjRXB3NUE?oc=5)
+
+---
 
 ### [Integrated Diagnostic Approach Identifies Undiagnosed Cardiovascular Conditions in 31.4 Percent of COPD Patients](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR3g1eGFRb0tNdG5qUmc4amVPSENuT1pvTHEzU0FGSVBpNTVoLW9CZUlENDNtdU9nRy1CaXNMaEx0Q0xuWUQ2VGFEZEhGYUdBV3hvbmJXbWpGX3FfRThhaHR1dmNtay0wV0o5UVRtUkxlbFB0WUlyWjAyaDZIN1A1UVFRbHRwLWppSnRPeVlzWmp4UVFDcEl1WXVXX2poVk1hYTIwUnZwS1Fla1o1WnIxVEhNZ3NPZ3d1cWpLV0lMQ2w1REgwVC11Qkl5U0FvRGJtdTRrUzRtNA?oc=5)
 
@@ -512,26 +532,6 @@ Source: [Patient Care Online](https://news.google.com/rss/articles/CBMihAFBVV95c
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHlNemtoQ0lqdTlnRTFOcDRCTnZnN0lKV09kQ1BqcmkzZmxibWcwazhGVEkzaFl4Slp3bU90OGNLSFg5RldabmNET3pNVm80U28waFJXLVl4c1ZsZmlTYXo4dGg1RTM3Z2lFRFRhMU9nS1pFNGxrZWdXd0x6SGp1UjhlNmpsRUdVSTFVdXJqcGstUE5RQ2hyQjNMOUVqTU9WOVJoZjVKT0M0ZVNxa1hLWmJTdFVmVmVaWm8zeF9WT3RqZHkyTlRkLWNOakhEb1owcEE?oc=5)
-
----
-
-### [A specialist advises consulting before a respiratory infection gets worse](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMkdFZF81VE1ZSjFqUFVOcDIwRmtneE1NSzVBOWVsbkJnZ3cxaS0tSHJFWUxuQmVsdmY5VXBmTTNSYk9vWDFENEtuR09rVXd6YzN0cWQ2ZWI1ZWFsX284cXRyYm1EUGNPbUxzVjVKMDRGWi1vaEkzLUp0cTQ5YlR5b2Fnd0NWWmhmZjRDdi03RWpSdGNoZ2VkM0FNMlFKV1R3cUxBOXlWc043ekRRdmfSAbMBQVVfeXFMTi0zMmJoLWk2YW5EcUYzcEhRVk5oUmtDdW1lYkZGcm50Y2RDd2x4TllTZmVYV2RNSEd5b202S3ZoRGp1VC1WODlxVHFnQk9XRDI0bk5XeHMyTmd2NHc5QjdCblE0Z1pZQ1pWeG0xR3ZFeG9LWXEydTQ0cndLZmI5VXVqVC1TaUxwSFoxTjFiZVNRV1J1NFU5QzM1VVV6bmRhNGEzTGstQXA3eFltd285U0dxbHc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMkdFZF81VE1ZSjFqUFVOcDIwRmtneE1NSzVBOWVsbkJnZ3cxaS0tSHJFWUxuQmVsdmY5VXBmTTNSYk9vWDFENEtuR09rVXd6YzN0cWQ2ZWI1ZWFsX284cXRyYm1EUGNPbUxzVjVKMDRGWi1vaEkzLUp0cTQ5YlR5b2Fnd0NWWmhmZjRDdi03RWpSdGNoZ2VkM0FNMlFKV1R3cUxBOXlWc043ekRRdmfSAbMBQVVfeXFMTi0zMmJoLWk2YW5EcUYzcEhRVk5oUmtDdW1lYkZGcm50Y2RDd2x4TllTZmVYV2RNSEd5b202S3ZoRGp1VC1WODlxVHFnQk9XRDI0bk5XeHMyTmd2NHc5QjdCblE0Z1pZQ1pWeG0xR3ZFeG9LWXEydTQ0cndLZmI5VXVqVC1TaUxwSFoxTjFiZVNRV1J1NFU5QzM1VVV6bmRhNGEzTGstQXA3eFltd285U0dxbHc?oc=5)
-
----
-
-### [Flu and respiratory illnesses: What to know this holiday season - Cville Right Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWRFYjdpM0FCRUVlUUlWNmNzLWlmRG1yanZVSURKRERDUDhTY3YwT1phUkFxc1JaemEzU1lOUTBkeER5SGFJZ3RJNmxPN2oyWUhnUlFRRnlyQXhjTlBuSmJUY21LQzlFNlppcERzX2VVLXpjczRvR2RXOEZKQzNmWUV4aXd4cVVhcXNGbVVfbVRIOGphWXNqam5VWHVxRTBqaVZwUg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Cville Right Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWRFYjdpM0FCRUVlUUlWNmNzLWlmRG1yanZVSURKRERDUDhTY3YwT1phUkFxc1JaemEzU1lOUTBkeER5SGFJZ3RJNmxPN2oyWUhnUlFRRnlyQXhjTlBuSmJUY21LQzlFNlppcERzX2VVLXpjczRvR2RXOEZKQzNmWUV4aXd4cVVhcXNGbVVfbVRIOGphWXNqam5VWHVxRTBqaVZwUg?oc=5)
 
 ---
 

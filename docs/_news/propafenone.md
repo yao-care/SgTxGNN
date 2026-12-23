@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Propafenone News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 </div>
 
 ## Related News (50)
+
+### [Naagin Actor Raja Bherwani Dies At 55 After Cardiac Arrest; What Causes The Heart To Stop Suddenly? - Times Now](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGQ0YkRoVDBRYXNwWkhNcU9xYnd3MVdLZXphSXpuLVNoYmZnOXhwNzE2bDRDZGpjblRVZTRvTUprY3Jya3VoSmVoaThZcVpvLTZwbVBabjNUZkxOTTdORXNUUEpFNVREcmstczFQWE9nQ0RzOXdsWk1wekQ1R3JsUGt1aUVSczFjUDdDZ0hadV9hRVBqRjJHTFNKMkQ2NUZXSkVhWjJ5eHU0enhBaDRZQ1VSb0pFOGJidUVKN0RQb1Zqajk4SDRiNm1SSUNucVBOaGhJWlNScE80dXdrX3NwTmpkcmtYQdIB6wFBVV95cUxOdEUzNG1PMEM3M1FjTVhKRDh2SG1ZYjMyQndFLTBqcEdEeGt2Q2JBOHFVSktFUWJfc0k0SGFmMFktazU5djNId241ZFZ4a0RTbDdqN2Iza01ZYzd3aXJ2ZnJaY2RhQUNGaHhPZENMYWM0bnJJcFZFVXhuUmQyYWRLSlBTUi1weTdjdVZLVnVkSTEtWVl2MFZSYXhXYVVPandZOWRBTXFYRjVoYU9vZ0VKVklFNDRvVU1tUG9iOExjMWRKdFFjS2lqX18tLTB5YlJ0SkFkbGNHREFQN2M4LXJfRFRYY3NxdEk5RHZB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGQ0YkRoVDBRYXNwWkhNcU9xYnd3MVdLZXphSXpuLVNoYmZnOXhwNzE2bDRDZGpjblRVZTRvTUprY3Jya3VoSmVoaThZcVpvLTZwbVBabjNUZkxOTTdORXNUUEpFNVREcmstczFQWE9nQ0RzOXdsWk1wekQ1R3JsUGt1aUVSczFjUDdDZ0hadV9hRVBqRjJHTFNKMkQ2NUZXSkVhWjJ5eHU0enhBaDRZQ1VSb0pFOGJidUVKN0RQb1Zqajk4SDRiNm1SSUNucVBOaGhJWlNScE80dXdrX3NwTmpkcmtYQdIB6wFBVV95cUxOdEUzNG1PMEM3M1FjTVhKRDh2SG1ZYjMyQndFLTBqcEdEeGt2Q2JBOHFVSktFUWJfc0k0SGFmMFktazU5djNId241ZFZ4a0RTbDdqN2Iza01ZYzd3aXJ2ZnJaY2RhQUNGaHhPZENMYWM0bnJJcFZFVXhuUmQyYWRLSlBTUi1weTdjdVZLVnVkSTEtWVl2MFZSYXhXYVVPandZOWRBTXFYRjVoYU9vZ0VKVklFNDRvVU1tUG9iOExjMWRKdFFjS2lqX18tLTB5YlJ0SkFkbGNHREFQN2M4LXJfRFRYY3NxdEk5RHZB?oc=5)
+
+---
 
 ### [“Erectile Dysfunction May Be a Warning Sign of Heart Disease”...Linked to Impaired Vascular Function](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeU9TSDVrUk0zYWNYOGRrTGhxVlB0dVRxT2djMU50QVQtbEw1WFV5d1lYVjhpNENKeDRuWmxGTzlRNkpNMk1VWVlQMWVTUlQ3b09JaFh4QUUtYmluNVdfSW1aOVlDanZnS0lxeU9QTmhZOG1oQVQ5Q01Cdi1nRllfRA?oc=5)
 
@@ -157,6 +167,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3
 <span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQT3RYVkpNWm54a3dxSVdscTBJWXFSRHM4Z2hqdk1lNVRjYlNWMlZGRHhhcER6TnlBaHh4MzdzNWQzNG5aUW52SndhX0t1X1poM0QtdEo0OHl2NDJpcEdqRVQxOUY4WjJWcG0zQnh6QTJVaEo2YTFJNW9JQ0xwOE41Q21Ia1FHQUU?oc=5)
+
+---
+
+### [CSL licenses UWA peptides to tackle deadly 'big heart disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUJ1OXZUY2d3MW1nSmZlTUsxUk13RnkwZjRVeWlqQkkycmJkVXZmTVl5S210ZVBwSXowNGMzOTU2RExnRUpIV1o0SldBYlBWZ0JOU3FYYWxDbXQyR3hodTRJYWZGZEp0ZzJWRGNmS1NLYzFfWlRnZUxxb19VN3Jqb3poODh3ejZpaTAzbjhJTDh3ZktFRE51SEhn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUJ1OXZUY2d3MW1nSmZlTUsxUk13RnkwZjRVeWlqQkkycmJkVXZmTVl5S210ZVBwSXowNGMzOTU2RExnRUpIV1o0SldBYlBWZ0JOU3FYYWxDbXQyR3hodTRJYWZGZEp0ZzJWRGNmS1NLYzFfWlRnZUxxb19VN3Jqb3poODh3ejZpaTAzbjhJTDh3ZktFRE51SEhn?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [Fundación Valle del Lili](https://news.google.com/rss/articles/CBMipAF
 <span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5)
-
----
-
-### [What to know about new guidelines to prevent heart disease](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWpiQjhjYnJKSkxIenpTRTVDdUVBaGFHU3JlRXQtZW8wUFhwaTQ4RjQ0ZFhaVnVLUUEzeWtidE04T3RvV015NVo1NU5lZlMtd2NCbDFaM1FFRGpoNml0bTVuRnppWGZuRDd4cGJaZDl4NEFWY25xTEI4eVFMTEVOZ1VjNm1jWUdYS0NOZVVmcw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWpiQjhjYnJKSkxIenpTRTVDdUVBaGFHU3JlRXQtZW8wUFhwaTQ4RjQ0ZFhaVnVLUUEzeWtidE04T3RvV015NVo1NU5lZlMtd2NCbDFaM1FFRGpoNml0bTVuRnppWGZuRDd4cGJaZDl4NEFWY25xTEI4eVFMTEVOZ1VjNm1jWUdYS0NOZVVmcw?oc=5) · [CBS News](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWctODdrSnBya0JpYkMyV1psRTJjUnRWSkVsTEhMcWFTTThEZ2FVU1JjMHg3U2RKOHk3QWxrMWtWdG40a1VCSTRGVGxKS1ZlbHFKLWRuWXVDdWMwNXBWLTVMWjkxZXY3TUNaZVFOazhPYmpRRUpjY0xVT0dBdkRWT2tEdjRVU0hyMjFLZ3JoQUhaNFk?oc=5)
-
----
-
-### [Ascension St. Vincent Expands Cardiac Cath Lab - 104.1 WIKY](https://news.google.com/rss/articles/CBMif0FVX3lxTE9odUpXWlVtTUNjeXFadUxSS1lMdnpZOTV4bVFFLUtOQ0RtaTk5cnhCX3h4dzNNa2U4MDhZV3U3aDVuMXRVVTBwMV9YZXc5eFkycnJ3Nms3SzUzSlEzNEtKaFlmUnc0NTZmSXdfLUg4MldZNEpNXzFYM29ubTFuTTQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cardiac</span>
-
-<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [104.1 WIKY](https://news.google.com/rss/articles/CBMif0FVX3lxTE9odUpXWlVtTUNjeXFadUxSS1lMdnpZOTV4bVFFLUtOQ0RtaTk5cnhCX3h4dzNNa2U4MDhZV3U3aDVuMXRVVTBwMV9YZXc5eFkycnJ3Nms3SzUzSlEzNEtKaFlmUnc0NTZmSXdfLUg4MldZNEpNXzFYM29ubTFuTTQ?oc=5)
 
 ---
 

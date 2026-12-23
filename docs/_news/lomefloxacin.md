@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lomefloxacin. 10 predicted indications."
 permalink: /news/lomefloxacin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Lomefloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Lomefloxacin?">
-<strong>Lomefloxacin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Lomefloxacin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <li class="indication-matched">heart valve disease<span class="indication-tag">📰 heart valve disease</span></li>
 <li class="indication-matched">heart conduction disease<span class="indication-tag">📰 heart block</span></li>
 <li>congenital anomaly of ventricular septum</li>
-<li>heart neoplasm</li>
+<li class="indication-matched">heart neoplasm<span class="indication-tag">📰 heart tumour</span></li>
 <li>pericardium disease</li>
 <li>myocardial rupture</li>
 <li>cardiac anomalies-heterotaxy syndrome</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <p><a href="{{ '/drugs/lomefloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Wrexham couple fear contaminated land may have contributed to dog’s rare heart tumour](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa3lPY3Q3Y24zODlYR2o4WnE2SGtlaEJTVF85Ykg0eU9DTzZERkhNVUcxUG9yMzl0VmZfbGZQdkN1M1VmQms1d1ZEbjBvUUo1ZGZDcEd5MmtEeHFNRlFGN2pKeGkyb0tTM1JSZkx5aGRIS0IwaVNlMmtMeERvNTRtckZybDlCWDhLTzdWdDljbXg3ME1qaHV1eUY1cFlCeWktdmh5LWVsdkJBYXFsSlc5OEdCQkl6M2NxcUV3aTNQejBIT01TUG5GNmlwQUhpTnJuSFE3Vg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumour</span> <span class="news-indication-tag">heart tumour</span>
+
+<span class="news-basis">Link: “heart tumour” → predicted indication “heart neoplasm” (L5)</span>
+
+Source: [Herald.Wales](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa3lPY3Q3Y24zODlYR2o4WnE2SGtlaEJTVF85Ykg0eU9DTzZERkhNVUcxUG9yMzl0VmZfbGZQdkN1M1VmQms1d1ZEbjBvUUo1ZGZDcEd5MmtEeHFNRlFGN2pKeGkyb0tTM1JSZkx5aGRIS0IwaVNlMmtMeERvNTRtckZybDlCWDhLTzdWdDljbXg3ME1qaHV1eUY1cFlCeWktdmh5LWVsdkJBYXFsSlc5OEdCQkl6M2NxcUV3aTNQejBIT01TUG5GNmlwQUhpTnJuSFE3Vg?oc=5)
+
+---
+
+### [Hackensack Meridian Jersey Shore University Medical Center Now Providing Game-Changing Treatment for the Most Common Heart Valve Disease - Hackensack Meridian Health](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTGgwS0p0OTA3eXY1UjV5MzYwQ0RCejVSNklWSFJzb0N4SjZHSkxsa0t6dUF0cy1SWHFtSHE4d01VV3NKdENKX2NvNF9STXZ6ZXN2UTQwVU1WNWt4cGhvMzE1WDFOUThlbGhDMk9DNGZDZHR4RksyejF2dmpCR2ZxS0piUEVCbll5V1hTazJKSE0tNmMyX0FIU3ZfeGJFZ1dQQWcwYkpsRHRwODJabGZqQnZvMkVscl9TMlJ3UnNTTU5QVVlNUVpUNTZOaGdPdG5tbWY3U0pxeWFCaDZSRUwzZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart valve disease</span>
+
+<span class="news-basis">Link: “heart valve disease” → predicted indication “heart valve disease” (L5)</span>
+
+Source: [Hackensack Meridian Health](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTGgwS0p0OTA3eXY1UjV5MzYwQ0RCejVSNklWSFJzb0N4SjZHSkxsa0t6dUF0cy1SWHFtSHE4d01VV3NKdENKX2NvNF9STXZ6ZXN2UTQwVU1WNWt4cGhvMzE1WDFOUThlbGhDMk9DNGZDZHR4RksyejF2dmpCR2ZxS0piUEVCbll5V1hTazJKSE0tNmMyX0FIU3ZfeGJFZ1dQQWcwYkpsRHRwODJabGZqQnZvMkVscl9TMlJ3UnNTTU5QVVlNUVpUNTZOaGdPdG5tbWY3U0pxeWFCaDZSRUwzZw?oc=5)
+
+---
 
 ### [Heart Block Considered the Likeliest Cause of Recurrent Fainting](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHQ3NnlRbjlKdW9YbGJycFVQaXg3Rm9sbWEzS0oyRnBzTW8tQjQwVGZCMzR0dFFfYzBVZzc2YU9wSVZhUXFGb2QyeVhGU1d1bW9fRFZYVUVrRTR6WTV3eEgzX2s1MW9iQU5SeDdzVnJOc0VoS3NzZ19BbmpfMHZjbU5DazNZc3k4bklwRVBQZ2UxV0E?oc=5)
 
