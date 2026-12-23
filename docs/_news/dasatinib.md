@@ -63,6 +63,76 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/new-method
 
 ---
 
+### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">clear cell kidney cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+---
+
+### [The VOLGA Trial: A Multidisciplinary Perspective on Urothelial Carcinoma Care](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkRnMUhhblRqcXhHdVRnaHZJUkJOWnE4STBxWWk1bHhxRHczMXNDelVDLTNrcDFkMlVyRnFPUjVveGJOb2JxMXI1QThVbFh3T1l0R3VkRTNzQjVyN0ptZ2lFeHp6V251SlZVZGFJbnFMeW1pVVNEbTRHc0tsQlprdll2Mjl4SmdJR0RocGk3dnVuQUJiWFIzemRoVURoYXVKcW5VZkVobF91UXZKRDdIQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">urothelial carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkRnMUhhblRqcXhHdVRnaHZJUkJOWnE4STBxWWk1bHhxRHczMXNDelVDLTNrcDFkMlVyRnFPUjVveGJOb2JxMXI1QThVbFh3T1l0R3VkRTNzQjVyN0ptZ2lFeHp6V251SlZVZGFJbnFMeW1pVVNEbTRHc0tsQlprdll2Mjl4SmdJR0RocGk3dnVuQUJiWFIzemRoVURoYXVKcW5VZkVobF91UXZKRDdIQQ?oc=5)
+
+---
+
+### [ESMO Updates Guidance for Unfavourable Cancer of Unknown Primary](https://news.google.com/rss/articles/CBMie0FVX3lxTE9XQm1na1R1SmtkVk1tQ2lUeWNDMzRvYURCWGNUb0tGTUFCRC0wYjRNSUxRdGF3WUxhQmVoNWVuX2NidThOZ09mVzNHN1lTam9uMlA1SmF1TFd6OUZPSm9GTFVJYzRuLU5wTnFvU1VBRjJ2UHJ1VUtUWldaSQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE9XQm1na1R1SmtkVk1tQ2lUeWNDMzRvYURCWGNUb0tGTUFCRC0wYjRNSUxRdGF3WUxhQmVoNWVuX2NidThOZ09mVzNHN1lTam9uMlA1SmF1TFd6OUZPSm9GTFVJYzRuLU5wTnFvU1VBRjJ2UHJ1VUtUWldaSQ?oc=5)
+
+---
+
+### [T-DXd in HER2-Low and HER2-Ultralow Breast Cancer: Testing and Sequencing](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3VvdnlaVHVqWFJqWGFPWldnelRJMmhHY3pwcnZGSGhJRnBxVVNSdGs0RVZNUUdqV1QxS1ZmZmpPNTE2TmRwekFpbHJDOUlZWF9pOHhsV2xvZVlzdVNhWjEtcmVpcXlVT2N5dWhRcUM0YW5HTGlJdmIwX0hiNWRCOW1Gc3d1MUNUZG85Um1IaVV3bkl3N0xHWmxiZ0pjYTFqUjNValFGRmgtazg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3VvdnlaVHVqWFJqWGFPWldnelRJMmhHY3pwcnZGSGhJRnBxVVNSdGs0RVZNUUdqV1QxS1ZmZmpPNTE2TmRwekFpbHJDOUlZWF9pOHhsV2xvZVlzdVNhWjEtcmVpcXlVT2N5dWhRcUM0YW5HTGlJdmIwX0hiNWRCOW1Gc3d1MUNUZG85Um1IaVV3bkl3N0xHWmxiZ0pjYTFqUjNValFGRmgtazg?oc=5)
+
+---
+
+### [Pairing autophagy-blocking drugs with chemotherapy slows pancreatic tumor growth](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdC1Cc0FEZmxfNG5DenI0WnpROWZnaE11Y3VzcWYteHN5ZEdqbU9rVk5yOXdMeGpyQW54dXZTNHFNaWYyVWw2U19BY0RaZ1RGU1p1emh6NVl3QmxEb1ZEZ1djZUF6N3NEMENYQm02bjl3THE1d2M0UmhORHhzTERYU0prOW10RWJIY1VVczVScU5rWk9HS0xMSTNONko5ckZfZVNqRzhEU0VRQ0p2Uy1pMGd5RElEZFE1SFZhTkFtbmR6MUhKUjZz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdC1Cc0FEZmxfNG5DenI0WnpROWZnaE11Y3VzcWYteHN5ZEdqbU9rVk5yOXdMeGpyQW54dXZTNHFNaWYyVWw2U19BY0RaZ1RGU1p1emh6NVl3QmxEb1ZEZ1djZUF6N3NEMENYQm02bjl3THE1d2M0UmhORHhzTERYU0prOW10RWJIY1VVczVScU5rWk9HS0xMSTNONko5ckZfZVNqRzhEU0VRQ0p2Uy1pMGd5RElEZFE1SFZhTkFtbmR6MUhKUjZz?oc=5)
+
+---
+
+### [Exploiting Autophagy Resistance to Improve Pancreatic Cancer Treatment - Inside Precision Medicine](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdXpCMlZCY1ltTkJzN1N3MHNFbE9NaVU4R0ttUW9GV3B0ejZBdTRSQ2cwdktiZlg3MlZIcDZweU0ySVZwemVfeWJwVG9PVW5PTGp4SExZS0Z1MU96VEY4RkhtYURyTE4tWEpSWXlxMnBieWxsZzQ1Q0J5YmVyVll0aXpqalNPZmQtVzlEOTdNMVVHZURfS1ZXM1Rfem9laTViQ0pNR0JoWmpHQURlWFMtUXk0OS1sZnVwd09odXN5NzFvMDhJR3c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdXpCMlZCY1ltTkJzN1N3MHNFbE9NaVU4R0ttUW9GV3B0ejZBdTRSQ2cwdktiZlg3MlZIcDZweU0ySVZwemVfeWJwVG9PVW5PTGp4SExZS0Z1MU96VEY4RkhtYURyTE4tWEpSWXlxMnBieWxsZzQ1Q0J5YmVyVll0aXpqalNPZmQtVzlEOTdNMVVHZURfS1ZXM1Rfem9laTViQ0pNR0JoWmpHQURlWFMtUXk0OS1sZnVwd09odXN5NzFvMDhJR3c?oc=5)
+
+---
+
+### [ASH 2026 AML Highlights: The Power of Mutation-Targeted Combinations - Oncology News Central](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1dTWkdEc2R3WnBxRlNHeW5fYWIwNVlyeG5XYm9hSFZmWS1pbm41aDBsRG81VVpQVkY5MWp1c2Rld2liRDd2NkxQckxDcGhudzloM3FrVWRhUXNyS3M4Wl9SekhMa1hveVhoUGVrVzhCcXVfSWNOZ2RmYnhDZ1NaT3YwUDBZdWhtc1BPRjY4ekVUOXRIcGExMGtQUHNfRHBMVjd1RGhMeVhqc2dpVXU0bGZQQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [Oncology News Central](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1dTWkdEc2R3WnBxRlNHeW5fYWIwNVlyeG5XYm9hSFZmWS1pbm41aDBsRG81VVpQVkY5MWp1c2Rld2liRDd2NkxQckxDcGhudzloM3FrVWRhUXNyS3M4Wl9SekhMa1hveVhoUGVrVzhCcXVfSWNOZ2RmYnhDZ1NaT3YwUDBZdWhtc1BPRjY4ekVUOXRIcGExMGtQUHNfRHBMVjd1RGhMeVhqc2dpVXU0bGZQQQ?oc=5)
+
+---
+
 ### [BTIG lowered its price target for Cullinan Oncology to $31 following data on CLN-978](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc29EVHE1dGdiM2wtcjFHUm0tLU5XV3p2VFpoaWo2QzQtWTN3QzFUaW5uR2ZmRE9mWHJHNkxvVU84ZFN3Ni00emhnOUloaWlfbTl0RjRQRkM0TmRqcTRkazRyZV9yYmVsSURqZEJ1UXpqMFNZLWxUTlZWMGFsem1FaEJtTy1vU3ZURzNtLXJpdWZzVlFUYm91eUtYNHk4SFA4UGJlbWh4Y3RUSTB5VWFncEYwVUhvd211RGVzaDN0ckE4WGxPazhJcUZWUG5oRWUzbjNURk8xbEpXOWZSNk1oOEU5MkcyUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">oncology</span>
@@ -80,6 +150,16 @@ Source: [Oninvest](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc29EVHE1
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients)
+
+---
+
+### [The court decision on not extending the III disability group for a man with cancer, which he had since 2017 - Судово-юридична газета](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY2pXanAtRFdwUnBjVmVnZE1qWkh1RGxPbGZmNVVRS3pfS2NsVHRsWW9IcEFDUjEyTHdfQWJfWG5VQXJSc0xvNDdsMk5CS09FejMzdkN5Y0ktOEp4aVJOckF5ckx5NnVhZlRUUHpnekN1Z2FlN2dJTW5WV1FoalhYSTkza01vd1haTEc1bTVncEtQMXpJMllSckhnMGRJOFhlS200UnRZTDZFUy1nNngtVFV5d2pJOXRRc1UzQmp0aVUwWEVPZklSUi1JZVhEb0V2Z1NNU1NXWHhIRVVaYWQ2UnF2ZnpEd28z?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY2pXanAtRFdwUnBjVmVnZE1qWkh1RGxPbGZmNVVRS3pfS2NsVHRsWW9IcEFDUjEyTHdfQWJfWG5VQXJSc0xvNDdsMk5CS09FejMzdkN5Y0ktOEp4aVJOckF5ckx5NnVhZlRUUHpnekN1Z2FlN2dJTW5WV1FoalhYSTkza01vd1haTEc1bTVncEtQMXpJMllSckhnMGRJOFhlS200UnRZTDZFUy1nNngtVFV5d2pJOXRRc1UzQmp0aVUwWEVPZklSUi1JZVhEb0V2Z1NNU1NXWHhIRVVaYWQ2UnF2ZnpEd28z?oc=5)
 
 ---
 
@@ -120,6 +200,26 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFJjWV
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSTZJMkMtWmpNOVR5ZEEydlR1R0JMczRhRkFmd1J5TFhGQzlEYjZfRVlmQWRtYzZtaHBiRmN0akVFTHgxZHEyV2tRbHBVOXRhTUd5T204MHNucC1mYnJKemJ2emdpWnJlWExIZ0FTNl9lYVhtRU9CaG1COE9CS0c1WlA5UnJWQThReGVFaWZSTmRjTldPZllwZlFvVERHQjBrSXJsMURVd0k2R3VLNDdhdHVWWkk1LW9CbXZsVU91OExwQQ?oc=5)
+
+---
+
+### [Biomarker Test May Catch Deadly Pancreatic Cancer Sooner](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT3dPNkMyczUwbVNlYVBkSzRqbEswVE85ck1FanNFTHY4dHM0NXhmbDB6MUV3a3V1czdDQzFFcUpxZXltTm42YmNyNlRYckpOSndPbXhGTWVvTDcwajByY25LRFJpd204WlRNR2VnR3pkRUtEVGItWWhtQjVrVDVqcENWbXhOUXRnRnNPZHREM01YQ2lKTWhLSExXczZDTHdOTFlVMGVlNjBaUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT3dPNkMyczUwbVNlYVBkSzRqbEswVE85ck1FanNFTHY4dHM0NXhmbDB6MUV3a3V1czdDQzFFcUpxZXltTm42YmNyNlRYckpOSndPbXhGTWVvTDcwajByY25LRFJpd204WlRNR2VnR3pkRUtEVGItWWhtQjVrVDVqcENWbXhOUXRnRnNPZHREM01YQ2lKTWhLSExXczZDTHdOTFlVMGVlNjBaUQ?oc=5)
+
+---
+
+### [1990s rock band reunites for one last performance after lead singer diagnosed with cancer](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUGREV3hGdEEzYzdoODl0anZTbUozbG9FTUh2b2VuS3lYOFFYREh0Z2UzQnYwT3Bna2MxYnVhRU92QkFFbGlSYk1HR19LQzJmNm91a28tMW9ubklLTy1GZUVoMEtrMnl1S2s0WUZuOHZmTnFYMlNpZlo3TWk4MVVjaVpQdXZaRzFSWHd6MFVrZGp6UG5qemI2UUVGVldqUnNaNnc0LW5UUFNhZFc2WXAxWXUwcVJoS1dBZDFNWHVKM25EV1ZH0gHYAUFVX3lxTE1pdzNZc3JfM2dTUmNQd0VSZHZ0ZXhmNjBXdVJfQTZWTzdJSEV2d05SelZEeWwyTzVyM0JZMkVfOTkwdHFXZThUU2hqUUxtOVJhd2FOaFEyY1dLdXg4MEpzVlN4QXFfcDdlZ0tJUGE3MXc3VDVqMjVqMER4bnBrWUtDWU5qVkV4TGJBSy1SWWdqb01nTlI4bHcwajdMcnBhaVowV3hjaDFnYTJURGRydE1pZ2MxTnEtUTZHRVU5T0N2SU9vVEFSTTRWbC11RWUzT2JzNnZTWXBTbQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [AL.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUGREV3hGdEEzYzdoODl0anZTbUozbG9FTUh2b2VuS3lYOFFYREh0Z2UzQnYwT3Bna2MxYnVhRU92QkFFbGlSYk1HR19LQzJmNm91a28tMW9ubklLTy1GZUVoMEtrMnl1S2s0WUZuOHZmTnFYMlNpZlo3TWk4MVVjaVpQdXZaRzFSWHd6MFVrZGp6UG5qemI2UUVGVldqUnNaNnc0LW5UUFNhZFc2WXAxWXUwcVJoS1dBZDFNWHVKM25EV1ZH0gHYAUFVX3lxTE1pdzNZc3JfM2dTUmNQd0VSZHZ0ZXhmNjBXdVJfQTZWTzdJSEV2d05SelZEeWwyTzVyM0JZMkVfOTkwdHFXZThUU2hqUUxtOVJhd2FOaFEyY1dLdXg4MEpzVlN4QXFfcDdlZ0tJUGE3MXc3VDVqMjVqMER4bnBrWUtDWU5qVkV4TGJBSy1SWWdqb01nTlI4bHcwajdMcnBhaVowV3hjaDFnYTJURGRydE1pZ2MxTnEtUTZHRVU5T0N2SU9vVEFSTTRWbC11RWUzT2JzNnZTWXBTbQ?oc=5)
 
 ---
 
@@ -223,6 +323,16 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDNiQnBL
 
 ---
 
+### [90s band reunite for ‘one last gig’ after frontman is diagnosed with cancer - The Sun](https://news.google.com/rss/articles/CBMigwFBVV95cUxQVmlJdE13WF9FcGpDcXgzTHBYTVoxZFVVSjRiNWJzN1U5Nk9heUdwcENsVWkyOURXdElPNEd5dzBBV2lIZHd6RFJzcE1TRXJwck1DLWxmeERlTEtXRWxOUjJzcDhNU3prZzZXU0JIMjJUVGtFd2p0SkU3SXRCXzR5dEdXQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMigwFBVV95cUxQVmlJdE13WF9FcGpDcXgzTHBYTVoxZFVVSjRiNWJzN1U5Nk9heUdwcENsVWkyOURXdElPNEd5dzBBV2lIZHd6RFJzcE1TRXJwck1DLWxmeERlTEtXRWxOUjJzcDhNU3prZzZXU0JIMjJUVGtFd2p0SkU3SXRCXzR5dEdXQQ?oc=5)
+
+---
+
 ### [Dr Tolaney on the Design of the Phase 3 KANDELA-302 Trial in HR+ Breast Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblJ1RlpEbHF3TWlXNHZiMUNKZnZSQk9aVnEwd0liVXVFM1pad1NURjRNZV9yVEhRVjR1NzF3MDBkVHhDVDFWbW9XU0VVV2VUd1BiR05jQVVTTzQwRldRTXJzWEc2LWljZGpQUElwUDJOSzVSbUJHa25jMFRNbURHbkNWc3JXT2VJQWVJTHY3RHNuVWZlbWZ2MVNDUmFILXMwX1FXNGV2RXV6dw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -323,6 +433,16 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV9
 
 ---
 
+### [The Beekeepers to reunite for one last gig after singer’s cancer diagnosis - Plataforma Media](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjdyYkc1ekUzZklKRWFMYUR5MXlIRTZGSTBvalVyMVJVeUFGOWJPY2RfMm5JYVBaMzAzeUZBNHRjV0FHQ1NCMFJ2bzdLQVo1QnBEWXJ5cjROVmxKSEVPY1NWUlRRVFBxNHBWS3FOb1BmN3ZMOVhJaEVfOXhydU0wTEhqVEZuQ2JRNkVLaEdxWWtEVEJwZ3pTMWJlaEtySTNmOVFGc3Fvajh2eU9lRGpKeTFOY0tQMGtOY3VfcA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [Plataforma Media](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjdyYkc1ekUzZklKRWFMYUR5MXlIRTZGSTBvalVyMVJVeUFGOWJPY2RfMm5JYVBaMzAzeUZBNHRjV0FHQ1NCMFJ2bzdLQVo1QnBEWXJ5cjROVmxKSEVPY1NWUlRRVFBxNHBWS3FOb1BmN3ZMOVhJaEVfOXhydU0wTEhqVEZuQ2JRNkVLaEdxWWtEVEJwZ3pTMWJlaEtySTNmOVFGc3Fvajh2eU9lRGpKeTFOY0tQMGtOY3VfcA?oc=5)
+
+---
+
 ### [Singer Jin Seong Delays Vocal Cord Surgery Over Cancer Fears](https://news.google.com/rss/articles/CBMijgFBVV95cUxNT0pnM0YtaUNFZHM1Ri13WlNGNkdKM0VRUE53RkgzNG56SFJ4N29fZVJaNHdNNEdzYjBzZnQ4cjZzTTR6cW13ejhUc3ZvZWNsRElNcHF4cDFfa2xBVGQxRlBQWEdIUkw0ZHg0eWdMZldMeVVuOTRMTmJSUjdUUm9zVzNKMVJBZXZnUXBvLTVn?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cancer</span>
@@ -360,6 +480,16 @@ Source: [Herald.Wales](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa3lP
 <span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L3)</span>
 
 Source: [AFP.com](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEM2JsRHA2aHJjTTNjWUFXeTZZOWhFMFZBN1RuMDhRcGxBV3JsWXpuTUE1U2NQU3I1aDdiSGRiVGtNbmJPdERCWUpDdw?oc=5)
+
+---
+
+### [A man from Hanoi was shocked to receive a cancer diagnosis based solely on a sore on his toe.](https://news.google.com/rss/articles/CBMipgFBVV95cUxNT2RzaXlvVVV3X0FNSVJaVlVEM3hBTTg1czczYTktSTE4UjU2d210Z2RFUExNSFZwVklJYnN0aUg5cWF0MU5FVHVncDlOZ29wNlExWUhwUUhYakNna3JjbGQ0RnJfY3d6YUFuZUdrcFpjb2ZfeDR0WXlRNHlXZ3oxRzZkb0tkQ0N5ZmJGVGkxRU9mdzUwWmVlTHFoWDJuTF9TcjA2Zk1R?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNT2RzaXlvVVV3X0FNSVJaVlVEM3hBTTg1czczYTktSTE4UjU2d210Z2RFUExNSFZwVklJYnN0aUg5cWF0MU5FVHVncDlOZ29wNlExWUhwUUhYakNna3JjbGQ0RnJfY3d6YUFuZUdrcFpjb2ZfeDR0WXlRNHlXZ3oxRzZkb0tkQ0N5ZmJGVGkxRU9mdzUwWmVlTHFoWDJuTF9TcjA2Zk1R?oc=5)
 
 ---
 
@@ -410,136 +540,6 @@ Source: [WSJ](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2I0T0xGMGdzL
 <span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L3)</span>
 
 Source: [Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMimgFBVV95cUxPS0FXQ1pUX25DVi1wOEQ3YzRiOU0wODRmSUNKaV9ZS0Jaa1RHRHNHc1hSUjVUOEk3SHhZVXZLT2xMdWR4eHYxWU5GNlVOOWxRZ3FaeFVPM0RMcy1QSGt2ODVEMDVHWTNDd1NlcWxaenZ6R0Fmc0FKOGExWV9RUmxYZURsM0R4MzRnS1UyaTJpd1R0cWduNzN0WkJB?oc=5)
-
----
-
-### [New Data Inform About Breast Cancer Locoregional Recurrence - Cleveland Clinic](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2ZLMG1ZamIwUmRuMkdiS19ZSTFXMEo3bVc1cWlXb05IYXVlTG93MEZBOGNoUzFrbndxNmdCTWxKeExjbXMxeHdiZUlLV0drajRCMEtHdDdldmNLZU95NFcxaEVIUDJCckJac09samVTMDJqVHcyNG9RSGNaS0stamhFdVBmWGpNQkVXQm8yY2xJSFZHUGo3SllzYlE3Zw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2ZLMG1ZamIwUmRuMkdiS19ZSTFXMEo3bVc1cWlXb05IYXVlTG93MEZBOGNoUzFrbndxNmdCTWxKeExjbXMxeHdiZUlLV0drajRCMEtHdDdldmNLZU95NFcxaEVIUDJCckJac09samVTMDJqVHcyNG9RSGNaS0stamhFdVBmWGpNQkVXQm8yY2xJSFZHUGo3SllzYlE3Zw?oc=5)
-
----
-
-### [All of Us Study Links Several Traits With Earlier Kidney Cancer Diagnosis](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZm00UEt3eGdwRTNVeTAxNXFhdGdFMTlEajdJWk5kTVdTVDN6VWdUWmRKdll1enFfX25mRXAybGRnUXdzQ2VGdVBqTGlrTmFtaHhIVi1IdGItN1k5czRsZWxyTDNlcnNTcnVMSTVYRUpRb1FzZmVnNVZoV0pzeWFrLTJHeDRfM1pwVmtLRHdqUnQzN3hrdHZaZHdmWGVJbVE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZm00UEt3eGdwRTNVeTAxNXFhdGdFMTlEajdJWk5kTVdTVDN6VWdUWmRKdll1enFfX25mRXAybGRnUXdzQ2VGdVBqTGlrTmFtaHhIVi1IdGItN1k5czRsZWxyTDNlcnNTcnVMSTVYRUpRb1FzZmVnNVZoV0pzeWFrLTJHeDRfM1pwVmtLRHdqUnQzN3hrdHZaZHdmWGVJbVE?oc=5)
-
----
-
-### [Leading cancer scientist Edison Liu to return to National University of Singapore after 15 years in US - VnExpress International](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPM2JWM0huLWxVVDE4Z2JKYXNLQjVGZ2JQc21IOTVzSHJsd0RKTEdRV1FxNHhPRlFYWTY5NjI5azRaWEp4R1ZaTGx3Z0pCLWc0MDN2RFVRUjZ0NmJ5T0tXMzZfLV93MDJpSlp4dE4wU3g5b0hyU2xpb25NaWI4TU9PRHI1aGN5ekRXd0tjUFkzdVBOQ2UwTTdJeER6RzQ4NENQa1RyVDU4cUd2LUxoMlpsa2lyX2FkZ1hpYldvT25GbUFlU0tNbS1Id3NsdTRyVFBBR0Q2TURCOW1RVzR6dnpOT1ZSNVNidENVODFNNzdjTC1iZHF3UkE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [VnExpress International](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPM2JWM0huLWxVVDE4Z2JKYXNLQjVGZ2JQc21IOTVzSHJsd0RKTEdRV1FxNHhPRlFYWTY5NjI5azRaWEp4R1ZaTGx3Z0pCLWc0MDN2RFVRUjZ0NmJ5T0tXMzZfLV93MDJpSlp4dE4wU3g5b0hyU2xpb25NaWI4TU9PRHI1aGN5ekRXd0tjUFkzdVBOQ2UwTTdJeER6RzQ4NENQa1RyVDU4cUd2LUxoMlpsa2lyX2FkZ1hpYldvT25GbUFlU0tNbS1Id3NsdTRyVFBBR0Q2TURCOW1RVzR6dnpOT1ZSNVNidENVODFNNzdjTC1iZHF3UkE?oc=5)
-
----
-
-### [Preoperative Chemotherapy May Improve Survival in Advanced Gastric Cancer: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMUFXWUJqeHFqaWVZNkJJS2VGR25QMjNwcHIwekkzYVI3UEduSFBoOTlZVjNpY1ltaUhxYy00STFaMjNwVS1ENXNMc3liUGRMd0FzTUNtRllaNWlERlkyc2drb3oxYUpfR21mbm1KQkhBdjlMa2RId3Y4T0hHMUdQQ0RuUV9qd0QzMjZjRjI3X2IzNlZRUWVkU2hscGVSM2RFczFLcGVVN2hyeGJjUUY4QnhlNE92aE50RXdLZThoN09kVEVGS2pZ0gHMAUFVX3lxTFBnVXZMSWt3WGV0aDVTVHl3T2tuODlOaHRhZ1VCTHhJTzUtanlwZ1hJZlFFcUlTRGh6U1RtOFl0c3ZyNW9HbHU1T25YUHBqdURCa1AtTGprbmxRbTFzNkJyT2VTNlA5NmlQVkplQzU1QUtSdlA2ZUFic0dEd1doT0FES2d6YjFrOGM0Wi1hZnhmeEZ5MmFDZGFmYW1XU3RjU0lvbFV2eE9BVXRTdDBad0tKZWJQdnlMRjItZ2YwZEhqQU1xWDRqczBxdFg5WQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMUFXWUJqeHFqaWVZNkJJS2VGR25QMjNwcHIwekkzYVI3UEduSFBoOTlZVjNpY1ltaUhxYy00STFaMjNwVS1ENXNMc3liUGRMd0FzTUNtRllaNWlERlkyc2drb3oxYUpfR21mbm1KQkhBdjlMa2RId3Y4T0hHMUdQQ0RuUV9qd0QzMjZjRjI3X2IzNlZRUWVkU2hscGVSM2RFczFLcGVVN2hyeGJjUUY4QnhlNE92aE50RXdLZThoN09kVEVGS2pZ0gHMAUFVX3lxTFBnVXZMSWt3WGV0aDVTVHl3T2tuODlOaHRhZ1VCTHhJTzUtanlwZ1hJZlFFcUlTRGh6U1RtOFl0c3ZyNW9HbHU1T25YUHBqdURCa1AtTGprbmxRbTFzNkJyT2VTNlA5NmlQVkplQzU1QUtSdlA2ZUFic0dEd1doT0FES2d6YjFrOGM0Wi1hZnhmeEZ5MmFDZGFmYW1XU3RjU0lvbFV2eE9BVXRTdDBad0tKZWJQdnlMRjItZ2YwZEhqQU1xWDRqczBxdFg5WQ?oc=5)
-
----
-
-### [Multi-omics insights on the disease trajectory linking COPD and lung cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wUzJleUxJMU9HanFOMzIxdFVBUGw1SjlQcmxnT0ZHS0JHSDVfR3ZsWEFvN2g1U3Q2WjVzZEozTDQ3d25zcEZZdGxOWG5pbjJleUJUaWdPTXo5ZlRxUUpF?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wUzJleUxJMU9HanFOMzIxdFVBUGw1SjlQcmxnT0ZHS0JHSDVfR3ZsWEFvN2g1U3Q2WjVzZEozTDQ3d25zcEZZdGxOWG5pbjJleUJUaWdPTXo5ZlRxUUpF?oc=5)
-
----
-
-### [Majority of ovarian cancer cases in Malaysia detected at stage 3 or above - NST Online](https://news.google.com/rss/articles/CBMi6wFBVV95cUxORGJOaExvdFQxY3RNZjJycC1XbHVaYmJLemlRcktTaUdhUVV5LU1GNTRkbUZUdnB2bnJjdS0tcERLVDZqZkoydzY4UjluaGRLaHlES185elotdWhxSUNYWG13TWxBLWlkUjRkUWV5Mzl1Wk9jdlM3T1Q5b015M1JsbHJ6alNrVEUwejNaVHJnUlp5ejdWZ29qQU5nNjNTbTV3bHlxcl9YaldjWmpWaG9uSjludmh4cVB1a3hDb2hTOHp0QlRHb04zR3RqSl92OHFUVExObWpLY2ZPY1hnNmowTzdXRG5YNEQ1S19j0gG6AUFVX3lxTE9yZTRJWC11X2RsdkJ2S24tNzdxem95V0N1U2l4bFNXdlZTZUFxQy1GRHN0UXZ3NmVTcEhWMEFTbW5Cd2Z3dF94My1CVVF5U2czRE9lWWNwMU9Zbkd5bXdaeHJhT0h6UXg0SGdidnhrMy04REphVVhpZll3eFNjMVJfX2ZOdTBkNE9zZkcyTHFnRjRZWVNvMm1mU0FkNVhCLW9sNWk0czVpaGRTY2RNVndpa1lQWVBzLWwyUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [NST Online](https://news.google.com/rss/articles/CBMi6wFBVV95cUxORGJOaExvdFQxY3RNZjJycC1XbHVaYmJLemlRcktTaUdhUVV5LU1GNTRkbUZUdnB2bnJjdS0tcERLVDZqZkoydzY4UjluaGRLaHlES185elotdWhxSUNYWG13TWxBLWlkUjRkUWV5Mzl1Wk9jdlM3T1Q5b015M1JsbHJ6alNrVEUwejNaVHJnUlp5ejdWZ29qQU5nNjNTbTV3bHlxcl9YaldjWmpWaG9uSjludmh4cVB1a3hDb2hTOHp0QlRHb04zR3RqSl92OHFUVExObWpLY2ZPY1hnNmowTzdXRG5YNEQ1S19j0gG6AUFVX3lxTE9yZTRJWC11X2RsdkJ2S24tNzdxem95V0N1U2l4bFNXdlZTZUFxQy1GRHN0UXZ3NmVTcEhWMEFTbW5Cd2Z3dF94My1CVVF5U2czRE9lWWNwMU9Zbkd5bXdaeHJhT0h6UXg0SGdidnhrMy04REphVVhpZll3eFNjMVJfX2ZOdTBkNE9zZkcyTHFnRjRZWVNvMm1mU0FkNVhCLW9sNWk0czVpaGRTY2RNVndpa1lQWVBzLWwyUQ?oc=5)
-
----
-
-### [Everest Medicines Secures US FDA IND Clearance for Personalised mRNA Cancer Immunotherapy - BioPharma APAC](https://news.google.com/rss/articles/CBMizgFBVV95cUxOM004ZFRGN252dUJEV0J3bVduaDk1NU0xeXVaOGZpazF2d0xLYk5VUTZOUnFsMzhnQTdjSmpmcWowQWNOcjB0RmxrX1F0eG1pMnRINnU0Wnl1aXhGQzhnN2JWWGpRem5VOEotNFhlRTJFWjloYy04cTdkMTRWWGxEQUpubDNMNzVmREJFbjhZYnlwVncwQVJTTS1HUkNaWnJNVERwWlJoVWlhRU1LdzZoQVlaRlF2eWNGdDlFNjNweXlKek80M0JzNVJQRE5Wdw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [BioPharma APAC](https://news.google.com/rss/articles/CBMizgFBVV95cUxOM004ZFRGN252dUJEV0J3bVduaDk1NU0xeXVaOGZpazF2d0xLYk5VUTZOUnFsMzhnQTdjSmpmcWowQWNOcjB0RmxrX1F0eG1pMnRINnU0Wnl1aXhGQzhnN2JWWGpRem5VOEotNFhlRTJFWjloYy04cTdkMTRWWGxEQUpubDNMNzVmREJFbjhZYnlwVncwQVJTTS1HUkNaWnJNVERwWlJoVWlhRU1LdzZoQVlaRlF2eWNGdDlFNjNweXlKek80M0JzNVJQRE5Wdw?oc=5)
-
----
-
-### [Sequential External Beam Radiotherapy Boost for Neoadjuvant Therapy for Bismuth Type IV Perihilar Cholangiocarcinoma Prior to Liver Transplantation With Long-Term Disease-Free Survival: A Case Report](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRTRPekRHWVZhT3NfZjc1cUdNSGE3YzdHTEJpLTAxNDJQVVJxVzlOMlkxcUI1NWFoVDAtU2xyWG1LV1dFeXZJUHRnTktPN2dzYnF6YU5idmdCNWpLZ2prN1dXcVZ0a25KN05zR3RYeEdmV3NoOHNVaHN4UWNtSENQUVNBZkU1dEFGQVVKQ0xteWZ4aEhsdkVsNVdUMjRTX0I1cl9TQ2dZZ3prOTA0QXgtQmNrR0xSN0ZIX3dWZkkzNWJ5eFczQmUyaFVQcHlENkY1NXpoVkQ4NmJmUkl5ZnJfamQ4M2g0NThQSFZzQWNBcGRNUjNrekZqUkZqTHp3QklPa25wSFNVMzQ4OWlJUTR2Tk5WV2VYU0JDcjdNT1Fjd3lEQXVKMlNtZEVCbmlJM2dlSE5ZMnVqbm5yRXo5cl93MEtVc25WdmtDSTZNTjNzNXY2ZlAtTEtJZQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">radiotherapy</span> <span class="news-indication-tag">cholangiocarcinoma</span>
-
-<span class="news-basis">Link: “radiotherapy” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRTRPekRHWVZhT3NfZjc1cUdNSGE3YzdHTEJpLTAxNDJQVVJxVzlOMlkxcUI1NWFoVDAtU2xyWG1LV1dFeXZJUHRnTktPN2dzYnF6YU5idmdCNWpLZ2prN1dXcVZ0a25KN05zR3RYeEdmV3NoOHNVaHN4UWNtSENQUVNBZkU1dEFGQVVKQ0xteWZ4aEhsdkVsNVdUMjRTX0I1cl9TQ2dZZ3prOTA0QXgtQmNrR0xSN0ZIX3dWZkkzNWJ5eFczQmUyaFVQcHlENkY1NXpoVkQ4NmJmUkl5ZnJfamQ4M2g0NThQSFZzQWNBcGRNUjNrekZqUkZqTHp3QklPa25wSFNVMzQ4OWlJUTR2Tk5WV2VYU0JDcjdNT1Fjd3lEQXVKMlNtZEVCbmlJM2dlSE5ZMnVqbm5yRXo5cl93MEtVc25WdmtDSTZNTjNzNXY2ZlAtTEtJZQ?oc=5)
-
----
-
-### [Russian researchers link collagen changes to chemotherapy sensitivity in tumours - Новости GxP](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjQ5ZWo4NjMtSW54UHR4QTFyZldlbGluazVmVExla0p3RHl1QUlzVndlaWNMdGxlX3M3MUhJaWcxZXRDV1RlQ2libWROR01xdGpkaFptaGtyQXdQY3ZWV29rRzlEbXphRExlWjZfeVgwbmJ0eG9kUGEwX3lEX3p0QnJER3VYMjVIWGRJWDhIYm1sRXRQQUcxYUhnN0ZqWGpxUlgyQXQzTDFMRHhNMlBKdXdB0gGyAUFVX3lxTE82NDllajg2My1JbnhQdHhBMXJmV2VsaW5rNWZUTGVrSndEeXVBSXNWd2VpY0x0bGVfczcxSElpZzFldENXVGVDaWJtZE5HTXF0amRoWm1oa3JBd1BjdlZXb2tHOURtemFETGVaNl95WDBuYnR4b2RQYTBfeURfenRCckRHdVgyNUhYZElYOEhibWxFdFBBRzFhSGc3RmpYanFSWDJBdDNMMUxEeE0yUEp1d0E?oc=5)
-
-2026-12-20 <span class="news-indication-tag">chemotherapy</span>
-
-<span class="news-basis">Link: “chemotherapy” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [Новости GxP](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjQ5ZWo4NjMtSW54UHR4QTFyZldlbGluazVmVExla0p3RHl1QUlzVndlaWNMdGxlX3M3MUhJaWcxZXRDV1RlQ2libWROR01xdGpkaFptaGtyQXdQY3ZWV29rRzlEbXphRExlWjZfeVgwbmJ0eG9kUGEwX3lEX3p0QnJER3VYMjVIWGRJWDhIYm1sRXRQQUcxYUhnN0ZqWGpxUlgyQXQzTDFMRHhNMlBKdXdB0gGyAUFVX3lxTE82NDllajg2My1JbnhQdHhBMXJmV2VsaW5rNWZUTGVrSndEeXVBSXNWd2VpY0x0bGVfczcxSElpZzFldENXVGVDaWJtZE5HTXF0amRoWm1oa3JBd1BjdlZXb2tHOURtemFETGVaNl95WDBuYnR4b2RQYTBfeURfenRCckRHdVgyNUhYZElYOEhibWxFdFBBRzFhSGc3RmpYanFSWDJBdDNMMUxEeE0yUEp1d0E?oc=5)
-
----
-
-### [FDA Clears Trial Injecting Chlorine Dioxide Into Cancer Patients’ Tumors](https://news.google.com/rss/articles/CBMivgFBVV95cUxNMlR0cThPMHpHNkVvZmFFU2JtVmUzSEhmb2hYXzI4WFlBTkItLXRYT2NjdloyVndPaHlsWl9PT25ocEo1cEVJeHFzcS1BaDI4Tkk3Zm92R2ZJenE2WGR3aE9QcVVlWnY2VnFGYXVsNHpHT2xmY2ZjLXMxZVJoMDd2Sk9IREJpLXlkNXVndlFrNjl6RXAydHg5VkpkNW9qTnRPa3hMZDJQZE91RUVyUHBzZjg4WnhnTE9ISHhlcEdR?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [ClashReport](https://news.google.com/rss/articles/CBMivgFBVV95cUxNMlR0cThPMHpHNkVvZmFFU2JtVmUzSEhmb2hYXzI4WFlBTkItLXRYT2NjdloyVndPaHlsWl9PT25ocEo1cEVJeHFzcS1BaDI4Tkk3Zm92R2ZJenE2WGR3aE9QcVVlWnY2VnFGYXVsNHpHT2xmY2ZjLXMxZVJoMDd2Sk9IREJpLXlkNXVndlFrNjl6RXAydHg5VkpkNW9qTnRPa3hMZDJQZE91RUVyUHBzZjg4WnhnTE9ISHhlcEdR?oc=5)
-
----
-
-### [Luigi Lorini: When Can Patients With Head and Neck Squamous Cell Carcinoma Safely Stop Immunotherapy?](https://news.google.com/rss/articles/CBMiekFVX3lxTE9obExVVk5sZVBsX3BBdmtVNnVIdUNJZTczOERqb0k3VmZLY013ZE1oUHpvTGZhZDlLNkI5S1otbkZuSWI4WDl5YnlnaEJWMWpuWjZSeTFDTW9yTDZBclg1Zm5NbGpMUTdLblgtWjdjR0xBTWpvQWNfeFh3?oc=5)
-
-2026-12-20 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9obExVVk5sZVBsX3BBdmtVNnVIdUNJZTczOERqb0k3VmZLY013ZE1oUHpvTGZhZDlLNkI5S1otbkZuSWI4WDl5YnlnaEJWMWpuWjZSeTFDTW9yTDZBclg1Zm5NbGpMUTdLblgtWjdjR0xBTWpvQWNfeFh3?oc=5)
-
----
-
-### [Sudan Restores Radiotherapy Services After More Than Three Years with IAEA Support](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXMTRHQXl0cll5bF9XNVNpX0tQT1N3alk5NTVNT0gzbS1TZ3hjRFdhbkE1dnZGMDhESUQ5M3p4MWNlcjQ0ekVYTUlFeTlZMVpjVnBnMl9WUWFaZw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">radiotherapy</span>
-
-<span class="news-basis">Link: “radiotherapy” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXMTRHQXl0cll5bF9XNVNpX0tQT1N3alk5NTVNT0gzbS1TZ3hjRFdhbkE1dnZGMDhESUQ5M3p4MWNlcjQ0ekVYTUlFeTlZMVpjVnBnMl9WUWFaZw?oc=5)
-
----
-
-### [Jin-Hong Park: Phase III Trial Tests SBRT Against RFA in Small Hepatocellular Carcinoma](https://news.google.com/rss/articles/CBMigAFBVV95cUxOXzRHYTlDRF9GQTVzRWhmRjlQY1VmVnI5S2NRcHViUzlqZnc1OWRjeDItelFRTTdwWFFVODJIc1R3eG0xVlBBemdfTFFZQTcwYmc1SE5mMmVlV3otdGZ1N2dwX1prcE91VTVJX0c0VlpKQnBkeVRYc3JyazFtMTFPbw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMigAFBVV95cUxOXzRHYTlDRF9GQTVzRWhmRjlQY1VmVnI5S2NRcHViUzlqZnc1OWRjeDItelFRTTdwWFFVODJIc1R3eG0xVlBBemdfTFFZQTcwYmc1SE5mMmVlV3otdGZ1N2dwX1prcE91VTVJX0c0VlpKQnBkeVRYc3JyazFtMTFPbw?oc=5)
 
 ---
 

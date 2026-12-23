@@ -3,9 +3,9 @@ layout: default
 title: "cholangiocarcinoma (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cholangiocarcinoma (bile duct neoplasm). 23 articles, 1 related drugs."
+description: "Health news about cholangiocarcinoma (bile duct neoplasm). 28 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # cholangiocarcinoma (bile duct neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about cholangiocarcinoma (bile duct neoplasm)?">
-<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “cholangiocarcinoma” 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (28)
+
+### [Four-Gene Signature Stratifies Cholangiocarcinoma Survival in Dataset Study](https://news.google.com/rss/articles/CBMiogFBVV95cUxQa25LM19UQmVlR29VX2txLTVVUkItTXV6VFpDOXloN1NCTXZwbVJDWE5kU3VieWo0aTFMSXp1cGVYaU96cHdGc3dhUElWenBKMnNfcW9tdm5HS1UxcmtZUnV0c3NSMXpfUTZJUUd0bE9leThmTkNyNERaWmNMWGYxd2xnM2ktNDlHMGtZUlZBUW1GVER2Q2tfQTNlNnFOel83NXc?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQa25LM19UQmVlR29VX2txLTVVUkItTXV6VFpDOXloN1NCTXZwbVJDWE5kU3VieWo0aTFMSXp1cGVYaU96cHdGc3dhUElWenBKMnNfcW9tdm5HS1UxcmtZUnV0c3NSMXpfUTZJUUd0bE9leThmTkNyNERaWmNMWGYxd2xnM2ktNDlHMGtZUlZBUW1GVER2Q2tfQTNlNnFOel83NXc?oc=5)
+
+---
+
+### [Juan Valle: Registration Open for the 2027 Seattle Cholangiocarcinoma Symposium at Fred Hutch](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBORUg5akpqTEdwNkhrVlI0V0ZSZHVRVEdxamZ3cU5BbGxhVWZXdnFmakpfMDJKTktSWG9jd0I1M1dyc0pUTDVzblctNHB2eDZfSzFCUnZMRzJZSEZURVE?oc=5)
+
+2026-12-22
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBORUg5akpqTEdwNkhrVlI0V0ZSZHVRVEdxamZ3cU5BbGxhVWZXdnFmakpfMDJKTktSWG9jd0I1M1dyc0pUTDVzblctNHB2eDZfSzFCUnZMRzJZSEZURVE?oc=5)
+
+---
+
+### [The ABC Score of Perihilar Cholangiocarcinoma: From Surgical Resectability to Personalized Treatment](https://news.google.com/rss/articles/CBMiggFBVV95cUxQaF84Uk0yZW1fM3VmV3VQakVOZlVabTA3QnQ0cDhEX0Z1cVE5QmI0Tk43azhCYldPUlU1UlhqUGNlaUlUVzR4enlOZzZQY1QwQlVya2hDMy1DNjduMW4xZjgyUHJ1U0tzNnFzRHc4QUQ2eHpzQVFWcWt6MTNqd1lFTjZ3?oc=5)
+
+2026-12-22
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQaF84Uk0yZW1fM3VmV3VQakVOZlVabTA3QnQ0cDhEX0Z1cVE5QmI0Tk43azhCYldPUlU1UlhqUGNlaUlUVzR4enlOZzZQY1QwQlVya2hDMy1DNjduMW4xZjgyUHJ1U0tzNnFzRHc4QUQ2eHpzQVFWcWt6MTNqd1lFTjZ3?oc=5)
+
+---
+
+### [Outsmarting Cholangiocarcinoma: Researchers Uncover Genetic Drivers | Newswise](https://news.google.com/rss/articles/CBMingNBVV95cUxPSldTcExEZEdQSTI3aGZQV3A2YzZyMnJGdTdNOFdUUksyT2hwa1V1R21zbm40R0dDRUo3c1NJMVQtWW1Zd0VLOHhhVkFoVllUUGw1d2JJUWEyclRVYllCRHY1bVo0VDFEUmt4SXNCNG9ZWDh4cUs2VHNyVnZULXFIYzc2c004Yndqa0dQWXhMQUtRLWotWDdKUVJZLWJUUi1xWkZGZm5CX0FybWhDQWpVUEYteU5xVmVBelE0bGx1Qkl4MF9mN21iZ0NPTHpYaVh4MFA1Tm9Jb2o1SnFBZnFIVWxrejhKYV9MR25PYXRqZmNWbVMzbkI4LVRkbEtOUVNHelNfZnVBRldTZC1pelVlVUZVZmR2X2NWb2ZYTmFCN1lEZUtjVm9fMmZMajU0aUx6b0VhR1JoZEExZWxITVEtRzFlTFBLaGRzSXhNT3ZaeTZFOS1QS0RDX0owRWZaTEIzbENueXQ1U3N3LVRPZGlSMW82UzVFbjNIUE9DM0dVM19WTlh0dmE2d1RNV0pjVzRVUTRXWDUtbEFIUDZjalHSAZ4DQVVfeXFMT0pXU3BMRGRHUEkyN2hmUFdwNmM2cjJyRnU3TThXVFJLMk9ocGtVdUdtc25uNEdHQ0VKN3NTSTFULVltWXdFSzh4YVZBaFZZVFBsNXdiSVFhMnJUVWJZQkR2NW1aNFQxRFJreElzQjRvWVg4eHFLNlRzclZ2VC1xSGM3NnNNOGJ3amtHUFl4TEFLUS1qLVg3SlFSWS1iVFItcVpGRmZuQl9Bcm1oQ0FqVVBGLXlOcVZlQXpRNGxsdUJJeDBfZjdtYmdDT0x6WGlYeDBQNU5vSW9qNUpxQWZxSFVsa3o4SmFfTEduT2F0amZjVm1TM25COC1UZGxLTlFTR3pTX2Z1QUZXU2QtaXpVZVVGVWZkdl9jVm9mWE5hQjdZRGVLY1ZvXzJmTGo1NGlMem9FYUdSaGRBMWVsSE1RLUcxZUxQS2hkc0l4TU92Wnk2RTktUEtEQ19KMEVmWkxCM2xDbnl0NVNzdy1UT2RpUjFvNlM1RW4zSFBPQzNHVTNfVk5YdHZhNndUTVdKY1c0VVE0V1g1LWxBSFA2Y2pR?oc=5)
+
+2026-12-21
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMingNBVV95cUxPSldTcExEZEdQSTI3aGZQV3A2YzZyMnJGdTdNOFdUUksyT2hwa1V1R21zbm40R0dDRUo3c1NJMVQtWW1Zd0VLOHhhVkFoVllUUGw1d2JJUWEyclRVYllCRHY1bVo0VDFEUmt4SXNCNG9ZWDh4cUs2VHNyVnZULXFIYzc2c004Yndqa0dQWXhMQUtRLWotWDdKUVJZLWJUUi1xWkZGZm5CX0FybWhDQWpVUEYteU5xVmVBelE0bGx1Qkl4MF9mN21iZ0NPTHpYaVh4MFA1Tm9Jb2o1SnFBZnFIVWxrejhKYV9MR25PYXRqZmNWbVMzbkI4LVRkbEtOUVNHelNfZnVBRldTZC1pelVlVUZVZmR2X2NWb2ZYTmFCN1lEZUtjVm9fMmZMajU0aUx6b0VhR1JoZEExZWxITVEtRzFlTFBLaGRzSXhNT3ZaeTZFOS1QS0RDX0owRWZaTEIzbENueXQ1U3N3LVRPZGlSMW82UzVFbjNIUE9DM0dVM19WTlh0dmE2d1RNV0pjVzRVUTRXWDUtbEFIUDZjalHSAZ4DQVVfeXFMT0pXU3BMRGRHUEkyN2hmUFdwNmM2cjJyRnU3TThXVFJLMk9ocGtVdUdtc25uNEdHQ0VKN3NTSTFULVltWXdFSzh4YVZBaFZZVFBsNXdiSVFhMnJUVWJZQkR2NW1aNFQxRFJreElzQjRvWVg4eHFLNlRzclZ2VC1xSGM3NnNNOGJ3amtHUFl4TEFLUS1qLVg3SlFSWS1iVFItcVpGRmZuQl9Bcm1oQ0FqVVBGLXlOcVZlQXpRNGxsdUJJeDBfZjdtYmdDT0x6WGlYeDBQNU5vSW9qNUpxQWZxSFVsa3o4SmFfTEduT2F0amZjVm1TM25COC1UZGxLTlFTR3pTX2Z1QUZXU2QtaXpVZVVGVWZkdl9jVm9mWE5hQjdZRGVLY1ZvXzJmTGo1NGlMem9FYUdSaGRBMWVsSE1RLUcxZUxQS2hkc0l4TU92Wnk2RTktUEtEQ19KMEVmWkxCM2xDbnl0NVNzdy1UT2RpUjFvNlM1RW4zSFBPQzNHVTNfVk5YdHZhNndUTVdKY1c0VVE0V1g1LWxBSFA2Y2pR?oc=5)
+
+---
+
+### [ABL Bio Completes Phase 2/3 Trial of 'Tovecimig' for Cholangiocarcinoma, Receives KRW 8 Billion Milestone](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94Rkw4Vlh0cUpuN2dSUmkzUmJxNk84cFA0N0NzR3k5b2U1dzdSck5UaWhObGxBZGdPSFMyMVBRZUpxaENYZ2FNeHZJUXBTenZVbVZ6Z0ZmSFljNjJnUkhPaXFBQWk?oc=5)
+
+2026-12-21
+
+Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94Rkw4Vlh0cUpuN2dSUmkzUmJxNk84cFA0N0NzR3k5b2U1dzdSck5UaWhObGxBZGdPSFMyMVBRZUpxaENYZ2FNeHZJUXBTenZVbVZ6Z0ZmSFljNjJnUkhPaXFBQWk?oc=5)
+
+---
 
 ### [Sequential External Beam Radiotherapy Boost for Neoadjuvant Therapy for Bismuth Type IV Perihilar Cholangiocarcinoma Prior to Liver Transplantation With Long-Term Disease-Free Survival: A Case Report](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRTRPekRHWVZhT3NfZjc1cUdNSGE3YzdHTEJpLTAxNDJQVVJxVzlOMlkxcUI1NWFoVDAtU2xyWG1LV1dFeXZJUHRnTktPN2dzYnF6YU5idmdCNWpLZ2prN1dXcVZ0a25KN05zR3RYeEdmV3NoOHNVaHN4UWNtSENQUVNBZkU1dEFGQVVKQ0xteWZ4aEhsdkVsNVdUMjRTX0I1cl9TQ2dZZ3prOTA0QXgtQmNrR0xSN0ZIX3dWZkkzNWJ5eFczQmUyaFVQcHlENkY1NXpoVkQ4NmJmUkl5ZnJfamQ4M2g0NThQSFZzQWNBcGRNUjNrekZqUkZqTHp3QklPa25wSFNVMzQ4OWlJUTR2Tk5WV2VYU0JDcjdNT1Fjd3lEQXVKMlNtZEVCbmlJM2dlSE5ZMnVqbm5yRXo5cl93MEtVc25WdmtDSTZNTjNzNXY2ZlAtTEtJZQ?oc=5)
 

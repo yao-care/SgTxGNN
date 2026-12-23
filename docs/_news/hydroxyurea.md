@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 
 ## Related News (50)
 
+### [T-DXd in HER2-Low and HER2-Ultralow Breast Cancer: Testing and Sequencing](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3VvdnlaVHVqWFJqWGFPWldnelRJMmhHY3pwcnZGSGhJRnBxVVNSdGs0RVZNUUdqV1QxS1ZmZmpPNTE2TmRwekFpbHJDOUlZWF9pOHhsV2xvZVlzdVNhWjEtcmVpcXlVT2N5dWhRcUM0YW5HTGlJdmIwX0hiNWRCOW1Gc3d1MUNUZG85Um1IaVV3bkl3N0xHWmxiZ0pjYTFqUjNValFGRmgtazg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3VvdnlaVHVqWFJqWGFPWldnelRJMmhHY3pwcnZGSGhJRnBxVVNSdGs0RVZNUUdqV1QxS1ZmZmpPNTE2TmRwekFpbHJDOUlZWF9pOHhsV2xvZVlzdVNhWjEtcmVpcXlVT2N5dWhRcUM0YW5HTGlJdmIwX0hiNWRCOW1Gc3d1MUNUZG85Um1IaVV3bkl3N0xHWmxiZ0pjYTFqUjNValFGRmgtazg?oc=5)
+
+---
+
 ### [T-DXd Across the HER2 Spectrum: Sequencing ADCs in Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHl6Z3BOQTB0YnhLb1BpTGpXXzVPd3didmdBdTJlc21VR2g1Z3NzVXdHTDVIVkVBTVFyWmZuT1BsTUtneEpJN3MxZkZ3ckUwZnlqQ1RQR3RuRnBHcXZScWhRbV8tR0ZfY3RUSmtjRHRFUlRrSHBBajNTeEpKc0o2M19WZFZQRllKWWl0RDE1a0owZDljWXBsclBQV2pncHJTLVdiUk82cWtpWld1OEE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -527,16 +537,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Va2pIdFBZRi
 <span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNTXpPMTBkSjVrZkFaeXAwRS01azJyQ0c5NmQzM09ZcjNQUThLOWxjenhRbVI1S08zMlo5RWlxeVd4eS01eDZWeDlmV1pleDRsZXdXQjhFTGkxUjl1?oc=5)
-
----
-
-### [FDA Approves GRAIL’s Multi-Cancer Blood Test, With Potential for Ovarian Cancer Detection - Femtech Insider](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmg0Q3VaSUNnSEptdEZTM05BdC1BZU0tVFNEY2NxQzV6Tkl2YjA3ckxqaGE5cFdxTXRMLThRV3ZQLTRHZjYyd1dvdy03ZmN4UGdKYWFmWUtkRkJpOHZEVzRSb05kcXV4OTl2Ny1WRldDRENXeWZXUy0tbDVKaEFYUnNwbDZvYU15bW9VWGdmTDFxeF9qRVk3LVBNYTJWTS1yN1JHeFU2aVRzU0QxUjFrbDg5QVJQZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [Femtech Insider](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmg0Q3VaSUNnSEptdEZTM05BdC1BZU0tVFNEY2NxQzV6Tkl2YjA3ckxqaGE5cFdxTXRMLThRV3ZQLTRHZjYyd1dvdy03ZmN4UGdKYWFmWUtkRkJpOHZEVzRSb05kcXV4OTl2Ny1WRldDRENXeWZXUy0tbDVKaEFYUnNwbDZvYU15bW9VWGdmTDFxeF9qRVk3LVBNYTJWTS1yN1JHeFU2aVRzU0QxUjFrbDg5QVJQZw?oc=5)
 
 ---
 

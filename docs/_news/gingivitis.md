@@ -3,9 +3,9 @@ layout: default
 title: "gingivitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gingivitis. 1 articles, 1 related drugs."
+description: "Health news about gingivitis. 2 articles, 1 related drugs."
 permalink: /news/gingivitis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-23
 ---
 
 # gingivitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about gingivitis?">
-<strong>gingivitis</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>gingivitis</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “gingivitis” and list
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Public Data Analysis Finds SLTM-High Plasma Cells in Gingivitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1g5cXlNZGdwX19WLU5wZGxwVGczdFRBVE5QbmlpX3ZaTDZucmI0UmgxWXl2R2RTRU9YLUtPUjFMX0xiX1JOcVlxdk9fM0RhR3BwSDdDdVpCVjE5QmdTWHV6Uzg5RDAybmx1WEJYbXpJdUpUTzV0cHh0YjltVG84ZmN6SGsweEx1dWFUVTdjTXFrZw?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1g5cXlNZGdwX19WLU5wZGxwVGczdFRBVE5QbmlpX3ZaTDZucmI0UmgxWXl2R2RTRU9YLUtPUjFMX0xiX1JOcVlxdk9fM0RhR3BwSDdDdVpCVjE5QmdTWHV6Uzg5RDAybmx1WEJYbXpJdUpUTzV0cHh0YjltVG84ZmN6SGsweEx1dWFUVTdjTXFrZw?oc=5)
+
+---
 
 ### [The Gingivitis Market Is Projected to Grow at a 4.5% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnA5c0tEUnZZWWZBNlhaNm1WQ2x5VHdWVVMwaGxva0R6Q0JGNHhWWGxvZmJTazBKNGd4SmlrZXVhbWFnWFdCYURXSUJrUkx0a3R6cUswM3B5N0VZYlVRMjhYZGFnNUJYYkI5dkhHTnFrWlRfVkhXeE9qNmZtdmhnNWtuNHFCNi1wNWhVZG9nVUd6eWVIM2pZMGNRdURaNDVyN0tGU29fNklndmlCbWJQZg?oc=5)
 

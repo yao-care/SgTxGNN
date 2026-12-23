@@ -35,6 +35,26 @@ This page combines the AI-predicted indications for Revefenacin with the latest 
 
 ## Related News (50)
 
+### [NCDC Investigates Rise in Respiratory Illnesses in Lagos Amid Global COVID-19 and Influenza Concerns](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTDdHcDVGMjQ5aVp0LUIzUEFqbjZSQi00eGh0eUhYeDZ2dV9ldFdYWlRnRG1tXzdhVXpTV010LVh2cDBmdDJwbVZJU2JzdGkxWGp5ZzVUOThFNzRjZElUc002dWdKVHROaTREaVlpeGVoSmI4czluYTRUTUNITUk0d1BIRnR2aE1VUzRwRmFoQ3RFcFBybXJ4NVJyajNLdDd4SExjWUFPYzBXa19oR3hQVUkzT2ZwRkpISmlSZnBESjdFXy16cmxYUTh3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [freedomonline.com.ng](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTDdHcDVGMjQ5aVp0LUIzUEFqbjZSQi00eGh0eUhYeDZ2dV9ldFdYWlRnRG1tXzdhVXpTV010LVh2cDBmdDJwbVZJU2JzdGkxWGp5ZzVUOThFNzRjZElUc002dWdKVHROaTREaVlpeGVoSmI4czluYTRUTUNITUk0d1BIRnR2aE1VUzRwRmFoQ3RFcFBybXJ4NVJyajNLdDd4SExjWUFPYzBXa19oR3hQVUkzT2ZwRkpISmlSZnBESjdFXy16cmxYUTh3?oc=5)
+
+---
+
+### [Doctors Link 2026 Mystery Illness to Common Respiratory Viruses](https://news.google.com/rss/articles/CBMia0FVX3lxTE5zY3BaQno4QnlmX1RaTnVsX1VvMDVrZllfMFNpQUhYd0d0amV3SE8xeUZMVU1sVWlweW54cjZsUFloZ2VieGFPQTlqU3h1RXdhVnZYSE1iMjdiT1lnbGpqMlFERTJvYUUtSG1v?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMia0FVX3lxTE5zY3BaQno4QnlmX1RaTnVsX1VvMDVrZllfMFNpQUhYd0d0amV3SE8xeUZMVU1sVWlweW54cjZsUFloZ2VieGFPQTlqU3h1RXdhVnZYSE1iMjdiT1lnbGpqMlFERTJvYUUtSG1v?oc=5)
+
+---
+
 ### [Justin's Recovery From Respiratory Failure, and Aspiration Pneumonia - Kindred Hospitals](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk5lRWpxT1Y1V1p0QzQwQmdZUWJvdHczcnhLSEZGOU9HT1R4ZzlORS1kaUw3eGJlV2ZFRWZQb0otWWg0Y2s2UGN4THBFZ0p5bjRfeFNsczJJNGZQVVk4NThDUmgxQ0ZhTzlGb3VIekRhekc2RVIzWHp6V1UySDZYUENtS0g2V2NaTGh5TnM3TGJlX010NjNZZFpVZUg4NVowY0VvX0U0Yk5NVlBFaUJnZFR6NlRCTTNBdW5F?oc=5)
 
 2026-12-22 <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
@@ -512,26 +532,6 @@ Source: [Cville Right Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxP
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUF9CQUJNcm9NS25Pc0NNMlNNNi1tVy14d25ZMDJXTENOMmpNcFBZTnBjSFduZzQycjh2aXZSSFo5ZjJ3cDZVSlAzVTF5cDhsbURuY3FURnQxTUNOeGFHbFE5T0hWVzhXOXQ4XzdLRTdsR0hRN05JVFdaY1pyTDB6WEd0NmQ?oc=5)
-
----
-
-### [Declining Smoking Prevalence Among Patients With Chronic Obstructive Pulmonary Disease (COPD) During the COVID-19 Pandemic: A Nationwide Analysis of State-Level Disparities and Temporal Trends, 2019-2021](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPZnVmaXdfbU9TZTVEci15QjI1Tlg1c0FQTFlyVVNSU0d1bUdlNFRsM1VrNnUwQjAxd3g0Mm90VmpURlBMNUlnYk9KQnYzUVJJTHNvdFdGbUUteF9hal9mQW9WaVc4ekZxLUY1OVJnR0VxejBaWGRKai1lQXZVZFNwV0J6TDhKSTR4WGhsX1ozeXJ1Z2VwX0ZMWDdVQjF3U2J6b1VySTRtRmFZRmdEX2VuSlpDbU9QQ2trbk9ZWUx5RnItM2dOQm9tOTRwemptNE5fb1BwTzlvcEpEdTRCb0c2X2lEQS00Mm0wY0pXNjZURWVlXzdXbDk5R2taeGFjVmtfb2NuOVY5SFUtSEJ6OEdZNTl4cEFBWkhHT1c0SFVDeVVOWndkUHNxRDk0QmhLbWhmUHNid01sZXZ1NnVVeWl2VEhZMzhZNnNNZTNPUTNsQ2RmZ1ltOTFHaV9n?oc=5)
-
-2026-12-10 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPZnVmaXdfbU9TZTVEci15QjI1Tlg1c0FQTFlyVVNSU0d1bUdlNFRsM1VrNnUwQjAxd3g0Mm90VmpURlBMNUlnYk9KQnYzUVJJTHNvdFdGbUUteF9hal9mQW9WaVc4ekZxLUY1OVJnR0VxejBaWGRKai1lQXZVZFNwV0J6TDhKSTR4WGhsX1ozeXJ1Z2VwX0ZMWDdVQjF3U2J6b1VySTRtRmFZRmdEX2VuSlpDbU9QQ2trbk9ZWUx5RnItM2dOQm9tOTRwemptNE5fb1BwTzlvcEpEdTRCb0c2X2lEQS00Mm0wY0pXNjZURWVlXzdXbDk5R2taeGFjVmtfb2NuOVY5SFUtSEJ6OEdZNTl4cEFBWkhHT1c0SFVDeVVOWndkUHNxRDk0QmhLbWhmUHNid01sZXZ1NnVVeWl2VEhZMzhZNnNNZTNPUTNsQ2RmZ1ltOTFHaV9n?oc=5)
-
----
-
-### [Full text: Does an innovative approach to inhalation therapy in asthma and chronic obstructive pulmonary disease translate into clinical benefits? An analysis of data on ease of use, patient preferences, and error rates in the handling of the Spiromax® inhaler b](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNbi11Zk1Ycm5LUlduTWx2V1VnTk13dnktSE1rTnR0ZUdySnp5bmhtZjVyRGNkUERfLVFyckdjbm5JTWpwbDBNckFIcVNSUFNjOXhadElVdVF1RTlTc2FuN3FaeGE3eVZCSTZoZVJvOXNPMDFpSkFUQlAxMS1RYlJneUMzcmtPNlZTbFl0dExvRVJtQ2hhbG1lX0x0c1ZMY05fME40cXNQam96Wld0SmFfTFd0Y3F6RnhnUElYNi1yT1l5bG1PTDBXNWMxWXVpZHZ2V3F4Z2I5a3NZWXU2VXhfdWc4MU8zVGQxTVVIb2Y2bHZpNE0wem5aRlF1bkxod3Y4MTdlYTNfMGhPUktUdlVjT0lfbWJPZ3NvWjQ2WExGYjc0cXpicV9UZFFwc1lFQ1dSU3BTcnZ6QXNCeEVaVTFEU1pWT3dvTjlqcVJ0d0wwM0thQ3ZxOUFvT3NsdWV3VjJh?oc=5)
-
-2026-12-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
-
-<span class="news-basis">Link: “chronic obstructive pulmonary disease” → original (approved) indication</span>
-
-Source: [Termedia](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNbi11Zk1Ycm5LUlduTWx2V1VnTk13dnktSE1rTnR0ZUdySnp5bmhtZjVyRGNkUERfLVFyckdjbm5JTWpwbDBNckFIcVNSUFNjOXhadElVdVF1RTlTc2FuN3FaeGE3eVZCSTZoZVJvOXNPMDFpSkFUQlAxMS1RYlJneUMzcmtPNlZTbFl0dExvRVJtQ2hhbG1lX0x0c1ZMY05fME40cXNQam96Wld0SmFfTFd0Y3F6RnhnUElYNi1yT1l5bG1PTDBXNWMxWXVpZHZ2V3F4Z2I5a3NZWXU2VXhfdWc4MU8zVGQxTVVIb2Y2bHZpNE0wem5aRlF1bkxod3Y4MTdlYTNfMGhPUktUdlVjT0lfbWJPZ3NvWjQ2WExGYjc0cXpicV9UZFFwc1lFQ1dSU3BTcnZ6QXNCeEVaVTFEU1pWT3dvTjlqcVJ0d0wwM0thQ3ZxOUFvT3NsdWV3VjJh?oc=5)
 
 ---
 

@@ -27,13 +27,33 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (1)</strong>:<ul>
-<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 uric acid</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [NCDC Investigates Rise in Respiratory Illnesses in Lagos Amid Global COVID-19 and Influenza Concerns](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTDdHcDVGMjQ5aVp0LUIzUEFqbjZSQi00eGh0eUhYeDZ2dV9ldFdYWlRnRG1tXzdhVXpTV010LVh2cDBmdDJwbVZJU2JzdGkxWGp5ZzVUOThFNzRjZElUc002dWdKVHROaTREaVlpeGVoSmI4czluYTRUTUNITUk0d1BIRnR2aE1VUzRwRmFoQ3RFcFBybXJ4NVJyajNLdDd4SExjWUFPYzBXa19oR3hQVUkzT2ZwRkpISmlSZnBESjdFXy16cmxYUTh3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [freedomonline.com.ng](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTDdHcDVGMjQ5aVp0LUIzUEFqbjZSQi00eGh0eUhYeDZ2dV9ldFdYWlRnRG1tXzdhVXpTV010LVh2cDBmdDJwbVZJU2JzdGkxWGp5ZzVUOThFNzRjZElUc002dWdKVHROaTREaVlpeGVoSmI4czluYTRUTUNITUk0d1BIRnR2aE1VUzRwRmFoQ3RFcFBybXJ4NVJyajNLdDd4SExjWUFPYzBXa19oR3hQVUkzT2ZwRkpISmlSZnBESjdFXy16cmxYUTh3?oc=5)
+
+---
+
+### [Doctors Link 2026 Mystery Illness to Common Respiratory Viruses](https://news.google.com/rss/articles/CBMia0FVX3lxTE5zY3BaQno4QnlmX1RaTnVsX1VvMDVrZllfMFNpQUhYd0d0amV3SE8xeUZMVU1sVWlweW54cjZsUFloZ2VieGFPQTlqU3h1RXdhVnZYSE1iMjdiT1lnbGpqMlFERTJvYUUtSG1v?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMia0FVX3lxTE5zY3BaQno4QnlmX1RaTnVsX1VvMDVrZllfMFNpQUhYd0d0amV3SE8xeUZMVU1sVWlweW54cjZsUFloZ2VieGFPQTlqU3h1RXdhVnZYSE1iMjdiT1lnbGpqMlFERTJvYUUtSG1v?oc=5)
+
+---
 
 ### [5 mistakes in cold weather that trigger acute gout attacks.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
 
@@ -512,26 +532,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “copd” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgNBVV95cUxQMFNYQ3RrRy1FLWNGeExqdG5WUjV6MkVveTZ3djZQQV9FWUlxb3pwNjdfQ0FPb2dUOEFrYTZwWU5KU2JWbVBCa24xWlFRWDREMUtTY2VYWEtydjNweW5DR2NKcVh4M1drNmFEa2hfTU53M2x2SlZPMWZiVDhFTU1mWDE0bzg1amkwTFJvZVZnbHZyRVdPQ2tBWGd1TkRpVkVlWWJJYmdZOTR6LUNaR05zWWxLcV9XS1c4VU9sTFJ1MlZIOE5WMWFpdFpGdlFjUlctZ1hCckoxV242bS1KQ0ZkS2F6V2lwM2RiWnpEc18wamh0YlhsdlJydTFsU3RPVmVOVVJEOUpyQkdrakFBSkRBcW5JWjNBVkp6bGR0TjN5NjQ3Zlhua09LX0t6ejVmYmVCR0xub2lqWDJYVUU4M3I1dFRqWWJ0TzBjYzlyVmlrY2ZaelZrVG51NmtFOW8tOTdTdzd4NndUUVpvMElDM3dKZUdGWlRKcTZGQnloeTdnSGdXVHRoNW1xS3NHaHpETkJ4WmZ0OW51ZVE1QlozYjdmZjVnWmNpMUllS1c4U0JTbUcwM3UyY25LUTdmS0lhVV8zVmF3TTFR?oc=5)
-
----
-
-### [Vietnam has 2.2 million COPD patients, but only 25% are diagnosed early - Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
-
-2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
-
----
-
-### [Uric Acid Measurement Assay Kits Market Forecast to 2035, Driven by Gout and Metabolic Syndrome Prevalence](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0UjJpbHQwak1mcFl6YWtUNWZFbmRWOTI0UHlWVUVPdExPYVE5ZXRkYTJMR1FGQXpPTlJTclNpbWw1RVRHaGZkalZGNU1aMnA4WDN5eURmR2FaUUFzbnY4amptN1A0YUt1dm9WdFF2VUdKdXh5ZHdxVjJFbG9ZNUFCMUdHQldybkNSRU9pemlJeUJ6eVZ2dG9rWWlISmswb3dfWkt6UjF0ZDg4TXd1eVU5Sm5qVXVjWVNRdXJkaEtYMFpibWZMNmY1SDFH?oc=5)
-
-2026-12-12 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0UjJpbHQwak1mcFl6YWtUNWZFbmRWOTI0UHlWVUVPdExPYVE5ZXRkYTJMR1FGQXpPTlJTclNpbWw1RVRHaGZkalZGNU1aMnA4WDN5eURmR2FaUUFzbnY4amptN1A0YUt1dm9WdFF2VUdKdXh5ZHdxVjJFbG9ZNUFCMUdHQldybkNSRU9pemlJeUJ6eVZ2dG9rWWlISmswb3dfWkt6UjF0ZDg4TXd1eVU5Sm5qVXVjWVNRdXJkaEtYMFpibWZMNmY1SDFH?oc=5)
 
 ---
 
