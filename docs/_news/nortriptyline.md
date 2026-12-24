@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nortriptyline. 2 predicted indications."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nortriptyline News
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Nortriptyline with the lates
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
-2026-12-23 <span class="news-indication-tag">ADHD</span>
+2026-12-24 <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 

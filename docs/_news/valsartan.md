@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Valsartan. 6 predicted indications."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Valsartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Valsartan?">
-<strong>Valsartan</strong> currently has <strong>47 news articles</strong>, with 6 predicted indications.
+<strong>Valsartan</strong> currently has <strong>48 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Valsartan with the latest he
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
+
+---
 
 ### [Development and internal validation of a hypertension risk score among Ethiopian women aged 15–49 years](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSkVDWHlJbjQxTDIwbWhzeVhwaVVic0VCbk91bVl6djdwRVl3b1RlZWcwbDgxQTVRSzhNWl96STNSc1g4dk5XVWVDNTBxNmQzZFpjamlLMGVLMUxreWY4?oc=5)
 

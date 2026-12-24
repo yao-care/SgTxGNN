@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nitrofurantoin News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>methemoglobinemia, alpha type</li>
-<li class="indication-matched">gout<span class="indication-tag">📰 uric acid</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li class="indication-matched">methemoglobinemia<span class="indication-tag">📰 methemoglobinemia</span></li>
 </ul></li>
 </ul>
@@ -81,6 +81,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMV
 <span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmlWZTZfMWs4SF9wVkR6dFhoOU1WNTlKOVN1MUFUcVdLNUJyZ1RhNlBkcV9kcUpTWjJHc3ZvaUNudjNmbmliVnR2bTdqRlRrencxWWJOTS1scjdHVk1SZmNuV0NHRUhOSE83T3JHU1pfV2NPSXdid0FXNjhvUmYySHRaZ3pjRXB3NUE?oc=5)
+
+---
+
+### [Dapsone-Induced Methemoglobinemia: A Case Report](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUxqdDVlaUpYT1gyQ3RYY2VnM29aZklHdW9PdUpYbVBwSHZCc1B5YnVuUmZlTHZTRHVLRmpKUnpmTzAwakIxdW96VkxmdEwyVjJFaTBEcUZhckxsXzdxM3ZtM1E4TXF3aDF1ODdENE52WkRUbGNObnZmclNtMzYwU3FaVkx2ZWRESUNsLTlBaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUxqdDVlaUpYT1gyQ3RYY2VnM29aZklHdW9PdUpYbVBwSHZCc1B5YnVuUmZlTHZTRHVLRmpKUnpmTzAwakIxdW96VkxmdEwyVjJFaTBEcUZhckxsXzdxM3ZtM1E4TXF3aDF1ODdENE52WkRUbGNObnZmclNtMzYwU3FaVkx2ZWRESUNsLTlBaw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [The New Indian Express](https://news.google.com/rss/articles/CBMipwFBVV
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMiowJBVV95cUxPN0xBNFp6TXNBVDFtYk1HRWh1dVVVRkFJYVlCZHpPbnhpYlRnQ2tBazRZMGYxWEw4SDlURGNIS0p2SUZScXBQVGd6Z0RFYUc4TFhWRXlZSktNeTVJbHRiREhCRHozODJ4T2kwcnR3QzFBTGItR1hYdm10MFhBQjcxWGdnc3BPZGpoRVY1SE92Q3c1a1VSZzI3ZFY5RWJxQWVrQ2F4TTFhR2loV0NyQXRINDlEeTNqMlNZSnFJUlh4bmFpOTRiZDJMNHN5bVVrNThRZkJOb0hlbFB0ZExNRmp5aEVXSU9VUnhMdGNDanI2TWxpSHhxcTZKSU5RZWthOGRyVjF2NnllWUduSFBMWW4zVkFsVXZnaTRsZm5LOG9ObTl5SFk?oc=5)
-
----
-
-### [Low-purine fish, suitable for people with high uric acid and good for bones and joints](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWJtY0ZIZ21CWk5ieHNva3NSRFV3NFB4aUxZUEJoZjRKcEllRFduWnM5QnRxTUFqTmhQcU5mQmpxQjluM2x3VzRVR2NwODhxTUYyV2dCS1djYm5mYVNLN0pGckkwQ2E5cmdZXzNJX2RKcmZkU3M3dHFWaEtwQm14UGhNWU1WWVREXzlueWFUcmlDRWhRMHhpb1FYVDB1dVEtNERxNGpRUUlYQWo2TW5lRGJXSVdGTXNrOTRHclIxSUJWMFlHbllv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWJtY0ZIZ21CWk5ieHNva3NSRFV3NFB4aUxZUEJoZjRKcEllRFduWnM5QnRxTUFqTmhQcU5mQmpxQjluM2x3VzRVR2NwODhxTUYyV2dCS1djYm5mYVNLN0pGckkwQ2E5cmdZXzNJX2RKcmZkU3M3dHFWaEtwQm14UGhNWU1WWVREXzlueWFUcmlDRWhRMHhpb1FYVDB1dVEtNERxNGpRUUlYQWo2TW5lRGJXSVdGTXNrOTRHclIxSUJWMFlHbllv?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Olanzapine News
@@ -126,6 +126,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNVE
 
 ---
 
+### [Bipolar Depression Clinical Trial Pipeline Analysis: 8+ Key](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “bipolar” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
+
+---
+
 ### [Childhood Appraisals and Social Support Associate With Anxiety in Untreated Depression](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWpEQ2ZzWkdaenpGSjYySmFJbjIxU0QwQnhvTjFzWG1pTzNVSDU2WE55TURyYVN2SXRyMGcyNG1Tb0I4eGs2b3VoYnZ2OGNBdmt6ZjZmcEtsUzhVQlBHUVZJWVNBWFYxRU5OOEs0WEJCTFF3WmJxZDZKTXpPN1J1eWVWTFd0dElJSGR1bGlPUy1NQVhsWndCWVBMMV9rR2F5ejdPQndHdktGam9iT0tLMw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -166,6 +176,16 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 
 ---
 
+### [Adam Schefter: Bucky Irving "Is In The Care Of Mental Health Professionals" And Injured](https://news.google.com/rss/articles/CBMivAFBVV95cUxQdWhGaENRVF9fWFVwSjNKV0REODA3S1cxNnQ4UGp4djFkSmRMc3hhN0RFbUVNc3VGYTc3WUVPV2JsMFVEUE1Mcl9QVGFmcWROdzhsTEN1MzgwQllBSGEyMGlQN0V6eXgwSDBqWE0xTGd0N3ZrNWJINDdFaHAycnJjTlUxR0dQWW1kRTdFMERxcUlEaGdiQ29pYmpLc1A3NDduOTQ4ZVBrQnlqWHZJMHdpTWN1Y1VTWnhTS2cwMg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [JoeBucsFan.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQdWhGaENRVF9fWFVwSjNKV0REODA3S1cxNnQ4UGp4djFkSmRMc3hhN0RFbUVNc3VGYTc3WUVPV2JsMFVEUE1Mcl9QVGFmcWROdzhsTEN1MzgwQllBSGEyMGlQN0V6eXgwSDBqWE0xTGd0N3ZrNWJINDdFaHAycnJjTlUxR0dQWW1kRTdFMERxcUlEaGdiQ29pYmpLc1A3NDduOTQ4ZVBrQnlqWHZJMHdpTWN1Y1VTWnhTS2cwMg?oc=5)
+
+---
+
 ### [Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">schizophrenia</span>
@@ -173,6 +193,16 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+---
+
+### [Mental health crisis with vehicle southbound near Lowe's, Newington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0JYV1p5VEdBTi05NTd3bDRKWlJBdFFLb0I0elNOVExpN3k0aXZPUkNXbzdYeWNEY05MejlzM3Y2UXFMWjZqYlFGSHB5Q2ZJQ3VqM1hoc3h6RDlUQ0JaUUx6ekt6bFR3V2FpM19sc29lRlFlRUhWVXFiVkJUS3hYQ2JTbUNTem1CNTZpQWNTMnd3WXJJdFhaUEYzSlRhV2NPR1ZfSjhseFFxWTVZMWx1ckVTS3BfZDJFMjlUc1Y5b3M5YzJxMjZlODFQVQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0JYV1p5VEdBTi05NTd3bDRKWlJBdFFLb0I0elNOVExpN3k0aXZPUkNXbzdYeWNEY05MejlzM3Y2UXFMWjZqYlFGSHB5Q2ZJQ3VqM1hoc3h6RDlUQ0JaUUx6ekt6bFR3V2FpM19sc29lRlFlRUhWVXFiVkJUS3hYQ2JTbUNTem1CNTZpQWNTMnd3WXJJdFhaUEYzSlRhV2NPR1ZfSjhseFFxWTVZMWx1ckVTS3BfZDJFMjlUc1Y5b3M5YzJxMjZlODFQVQ?oc=5)
 
 ---
 
@@ -503,36 +533,6 @@ Source: [Geo News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZo
 <span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDByMjZuNlRTcGlzazZjQlo2bDdON3hZZ0hYREN5d1lwWXc4WUgtTThHTkxtOWpEUW16QWNyelhfaE9reElhc1EzMDNCT0xpa3lEVXZmblF1UUdpQVFUeUY2QjZvQlowbk5aQktWX01SdGJyaXlTdmZlWkozY3c4N3M0NXNfQ29qUGpLX3A3SmVqVjgtSTA1bDYxTWdFLTdwSl9YYTFfdzl1bWNHbEtrZEpvQXc0MTlrYlFRZ19aLU1TZw?oc=5)
-
----
-
-### [Person with bipolar disorder may have bleeding at residence, Griffin GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhRVUhYeWpHX1pZVlNsTTF4ekZEM0JrZE5DSXBnZkpMOE1hTU9oYzM2dHdSUkdWYlhaRlFzSjhNMll5Y2sxanRuSWZ0dWd2dTA3cnZNMklQZTdsTG05aXNGRlZjUnA2bUIzV0RQeFAwUkFqcDQ0LUM3aHcxYUc5VUFtS0V3WXM1UlZTbmFnQ3JOcjQ1aFh2cVo0eDlIVXNIcEI1ajJrWEZwR3VnamZOY0w3RFFYXzMyVk4wY3hzRkVYMkI5dlNF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">bipolar disorder</span>
-
-<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhRVUhYeWpHX1pZVlNsTTF4ekZEM0JrZE5DSXBnZkpMOE1hTU9oYzM2dHdSUkdWYlhaRlFzSjhNMll5Y2sxanRuSWZ0dWd2dTA3cnZNMklQZTdsTG05aXNGRlZjUnA2bUIzV0RQeFAwUkFqcDQ0LUM3aHcxYUc5VUFtS0V3WXM1UlZTbmFnQ3JOcjQ1aFh2cVo0eDlIVXNIcEI1ajJrWEZwR3VnamZOY0w3RFFYXzMyVk4wY3hzRkVYMkI5dlNF?oc=5)
-
----
-
-### [Man with schizophrenia took a loan of 4700 UAH and did not repay – creditors demanded 26 thousand hryvnias, and the court declared the contract invalid - Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxQMkhFMUpxeDNZUjlNazlnTm1RQ2FNTkhJNXNtQkhEYi1mNEFDTC1kS1VQa3hwdGpvdElJVlltYWxuSEJNS2ZfWnpOV1dXTlhFNGx2T3ZpZkNvWDB0RTMxNFh6aFQ3VEhrSTN2WmZ3MWxsZjVZNW82UG56OUxVcmZUM0JGdnB6MlNCWXBCNGdmSWNBTEJiMkhScGZ5UFZYSFRnWGFaa1d3QkNtRkNKNS04R2M1ZVVxNWphX3BvTDhod3hrRkNRWDZhVEpidzFqMkJ0WUtpNkNsVWtmalZUbzExMkxLekQ0ZHpwa0M2SEY4WUVGV29FMlJfc1g2SDBNRjI4elJLdFE5c0w0N0tMZmNQaXJDWU9ON0lJ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxQMkhFMUpxeDNZUjlNazlnTm1RQ2FNTkhJNXNtQkhEYi1mNEFDTC1kS1VQa3hwdGpvdElJVlltYWxuSEJNS2ZfWnpOV1dXTlhFNGx2T3ZpZkNvWDB0RTMxNFh6aFQ3VEhrSTN2WmZ3MWxsZjVZNW82UG56OUxVcmZUM0JGdnB6MlNCWXBCNGdmSWNBTEJiMkhScGZ5UFZYSFRnWGFaa1d3QkNtRkNKNS04R2M1ZVVxNWphX3BvTDhod3hrRkNRWDZhVEpidzFqMkJ0WUtpNkNsVWtmalZUbzExMkxLekQ0ZHpwa0M2SEY4WUVGV29FMlJfc1g2SDBNRjI4elJLdFE5c0w0N0tMZmNQaXJDWU9ON0lJ?oc=5)
-
----
-
-### [Maternal Perinatal Depression Tied to Higher Childhood Allergy Risk - Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLVFvV2FMV1RwZTFfZjJ6MnhQaEpLYTU2aDVpYVBzMUhrTkpLUFFZOFR0bTU3cGZwei1CQ1d5QnlhRVNzbjRyX2lPUUcycFF2c2dqU00tc2tuMk5RYW5FS1E3NUlPQWg4a3ZCOC1jYm9GNmFyOXhBekJpZTRSa2JETWpxTTBMZy1TdVFqY0lCWTE5VmtycjVhZ05NOFBXRV9XbjFlWlFnazU?oc=5)
-
-2026-12-11 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLVFvV2FMV1RwZTFfZjJ6MnhQaEpLYTU2aDVpYVBzMUhrTkpLUFFZOFR0bTU3cGZwei1CQ1d5QnlhRVNzbjRyX2lPUUcycFF2c2dqU00tc2tuMk5RYW5FS1E3NUlPQWg4a3ZCOC1jYm9GNmFyOXhBekJpZTRSa2JETWpxTTBMZy1TdVFqY0lCWTE5VmtycjVhZ05NOFBXRV9XbjFlWlFnazU?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "mental health (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mental health (depression). 32 articles, 2 related drugs."
+description: "Health news about mental health (depression). 35 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # mental health (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about mental health (depression)?">
-<strong>mental health (depression)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
+<strong>mental health (depression)</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “mental health” and l
 </ul>
 </div>
 
-## Related News (32)
+## Related News (35)
 
 ### [Eating less sugar early in life may protect your mental health for decades - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNVEyMWVUejlnRlVqaWIwcUZzRi1KTE91VlhBcGRxQ0w4cWF2bFZZN3RaZjVhems1ZEs4R1FWdXA4STdvdjRqdXd3VDVBbDFzUjd1Skl0YmcyWHFSREQ3N2YtSkt6TmEteVVodFhHQQ?oc=5)
 
 2026-12-22
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNVEyMWVUejlnRlVqaWIwcUZzRi1KTE91VlhBcGRxQ0w4cWF2bFZZN3RaZjVhems1ZEs4R1FWdXA4STdvdjRqdXd3VDVBbDFzUjd1Skl0YmcyWHFSREQ3N2YtSkt6TmEteVVodFhHQQ?oc=5)
+
+---
+
+### [Bipolar Depression Clinical Trial Pipeline Analysis: 8+ Key](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
+
+2026-12-22
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
 
 ---
 
@@ -70,6 +78,22 @@ Source: [News9live](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQak5QNVV
 2026-12-21
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
+
+---
+
+### [Adam Schefter: Bucky Irving "Is In The Care Of Mental Health Professionals" And Injured](https://news.google.com/rss/articles/CBMivAFBVV95cUxQdWhGaENRVF9fWFVwSjNKV0REODA3S1cxNnQ4UGp4djFkSmRMc3hhN0RFbUVNc3VGYTc3WUVPV2JsMFVEUE1Mcl9QVGFmcWROdzhsTEN1MzgwQllBSGEyMGlQN0V6eXgwSDBqWE0xTGd0N3ZrNWJINDdFaHAycnJjTlUxR0dQWW1kRTdFMERxcUlEaGdiQ29pYmpLc1A3NDduOTQ4ZVBrQnlqWHZJMHdpTWN1Y1VTWnhTS2cwMg?oc=5)
+
+2026-12-20
+
+Source: [JoeBucsFan.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQdWhGaENRVF9fWFVwSjNKV0REODA3S1cxNnQ4UGp4djFkSmRMc3hhN0RFbUVNc3VGYTc3WUVPV2JsMFVEUE1Mcl9QVGFmcWROdzhsTEN1MzgwQllBSGEyMGlQN0V6eXgwSDBqWE0xTGd0N3ZrNWJINDdFaHAycnJjTlUxR0dQWW1kRTdFMERxcUlEaGdiQ29pYmpLc1A3NDduOTQ4ZVBrQnlqWHZJMHdpTWN1Y1VTWnhTS2cwMg?oc=5)
+
+---
+
+### [Mental health crisis with vehicle southbound near Lowe's, Newington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0JYV1p5VEdBTi05NTd3bDRKWlJBdFFLb0I0elNOVExpN3k0aXZPUkNXbzdYeWNEY05MejlzM3Y2UXFMWjZqYlFGSHB5Q2ZJQ3VqM1hoc3h6RDlUQ0JaUUx6ekt6bFR3V2FpM19sc29lRlFlRUhWVXFiVkJUS3hYQ2JTbUNTem1CNTZpQWNTMnd3WXJJdFhaUEYzSlRhV2NPR1ZfSjhseFFxWTVZMWx1ckVTS3BfZDJFMjlUc1Y5b3M5YzJxMjZlODFQVQ?oc=5)
+
+2026-12-19
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0JYV1p5VEdBTi05NTd3bDRKWlJBdFFLb0I0elNOVExpN3k0aXZPUkNXbzdYeWNEY05MejlzM3Y2UXFMWjZqYlFGSHB5Q2ZJQ3VqM1hoc3h6RDlUQ0JaUUx6ekt6bFR3V2FpM19sc29lRlFlRUhWVXFiVkJUS3hYQ2JTbUNTem1CNTZpQWNTMnd3WXJJdFhaUEYzSlRhV2NPR1ZfSjhseFFxWTVZMWx1ckVTS3BfZDJFMjlUc1Y5b3M5YzJxMjZlODFQVQ?oc=5)
 
 ---
 

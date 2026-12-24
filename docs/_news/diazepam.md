@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Diazepam News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
-2026-12-23 <span class="news-indication-tag">ADHD</span>
+2026-12-24 <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 

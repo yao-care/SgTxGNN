@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbocisteine. 1 predicted indications."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Carbocisteine News
@@ -45,6 +45,16 @@ Source: [freedomonline.com.ng](https://news.google.com/rss/articles/CBMiygFBVV95
 
 ---
 
+### [COPD: When walking to the market, climbing stairs or doing household chores starts feeling exhausting, it - The Times of India](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNVmNGMWZYTEpwUEpXbWNlVE1BVjBLN2lHa1k0TTQ5RUkyNG1uNVY0SU42cXpoTTdpY0h0Y2lnbjRBczJ0WEl5cVpuY3c3Nmw2VU1ZWlNPYnJQd3FyUzBVcHVWT21nVmQzY0NxMGUwNzhwaEEwdzAzQk5vUWtUZkluMG12X2YxRDhwNU9mNGtZZUgzVHNlZmxZc0J0Q2s0dVh6LTRpdk45YjBMVjdOa0REaDAwQ0xHRl9aUzRtcVUtVjBFeURRcnNodVN1bUU5LWZqSXhsQXpQV0k4TlY4UXJ6TXhLLVZMRnB2OW8wTUhtdGV4NS1Qcnl0ZGhoemZnWk1ub0p6ZlRGUmRiZjlFbmJaTkpBR0EwazB2OFpFNTVXWmVENE5GeEtYSFRRSmxhZmFiWlpZdWtCNndVUkkwb2NTclBfT0ljOGZnUExmVnZUQzAtZDBYU2FOTEVhOU41WkxiNHpuSnNOd3ZCaWhiVnpXVlB30gH3AkFVX3lxTE42WVhhVEM4Rms1UllQSFF2bnNWZm01elkxY2UzdkVtbU9KQ0VBa3F1cUx2Nm5MZFJaZmxDeWNURExRcmZrWG45UGhydmVjdEhGZ282WjlPaDg1bml4UW9hckxZM1Bmb0Q3NTZSRXR3WmZkbXB5d1NSOFN4YjYtRmZpdHRaODBBT1pDQUMyWTNsVkJick1RRDVXSlpXV01HR3dKd0s5Ul9LdFd6UDhFNTFpeU9QcjUtbVlpeV92azg2RVZFSEQ0aTIweVZhZUpvRXMxN2h1QzhYN0lheVhTanRvNVhPbUpvdVV4a2cxRVRaMlIyN0ZORlNvZ015RE1haU5wOGYtVVNSYmlEOThtQjU2WEdtME81TkFtTmlCWEYzdHBFMjI5ckROcXU2UlVhbWltdEdJWng1NVZycGhlOVlKUWNFRkxsWUFwOXFYLWYzVXNlcC1tTnl5S3BYSmYzc2ozbXczUnNVelRnNzlpVzFxTkJhdE9VQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNVmNGMWZYTEpwUEpXbWNlVE1BVjBLN2lHa1k0TTQ5RUkyNG1uNVY0SU42cXpoTTdpY0h0Y2lnbjRBczJ0WEl5cVpuY3c3Nmw2VU1ZWlNPYnJQd3FyUzBVcHVWT21nVmQzY0NxMGUwNzhwaEEwdzAzQk5vUWtUZkluMG12X2YxRDhwNU9mNGtZZUgzVHNlZmxZc0J0Q2s0dVh6LTRpdk45YjBMVjdOa0REaDAwQ0xHRl9aUzRtcVUtVjBFeURRcnNodVN1bUU5LWZqSXhsQXpQV0k4TlY4UXJ6TXhLLVZMRnB2OW8wTUhtdGV4NS1Qcnl0ZGhoemZnWk1ub0p6ZlRGUmRiZjlFbmJaTkpBR0EwazB2OFpFNTVXWmVENE5GeEtYSFRRSmxhZmFiWlpZdWtCNndVUkkwb2NTclBfT0ljOGZnUExmVnZUQzAtZDBYU2FOTEVhOU41WkxiNHpuSnNOd3ZCaWhiVnpXVlB30gH3AkFVX3lxTE42WVhhVEM4Rms1UllQSFF2bnNWZm01elkxY2UzdkVtbU9KQ0VBa3F1cUx2Nm5MZFJaZmxDeWNURExRcmZrWG45UGhydmVjdEhGZ282WjlPaDg1bml4UW9hckxZM1Bmb0Q3NTZSRXR3WmZkbXB5d1NSOFN4YjYtRmZpdHRaODBBT1pDQUMyWTNsVkJick1RRDVXSlpXV01HR3dKd0s5Ul9LdFd6UDhFNTFpeU9QcjUtbVlpeV92azg2RVZFSEQ0aTIweVZhZUpvRXMxN2h1QzhYN0lheVhTanRvNVhPbUpvdVV4a2cxRVRaMlIyN0ZORlNvZ015RE1haU5wOGYtVVNSYmlEOThtQjU2WEdtME81TkFtTmlCWEYzdHBFMjI5ckROcXU2UlVhbWltdEdJWng1NVZycGhlOVlKUWNFRkxsWUFwOXFYLWYzVXNlcC1tTnl5S3BYSmYzc2ozbXczUnNVelRnNzlpVzFxTkJhdE9VQQ?oc=5)
+
+---
+
 ### [Doctors Link 2026 Mystery Illness to Common Respiratory Viruses](https://news.google.com/rss/articles/CBMia0FVX3lxTE5zY3BaQno4QnlmX1RaTnVsX1VvMDVrZllfMFNpQUhYd0d0amV3SE8xeUZMVU1sVWlweW54cjZsUFloZ2VieGFPQTlqU3h1RXdhVnZYSE1iMjdiT1lnbGpqMlFERTJvYUUtSG1v?oc=5)
 
 2026-12-23 <span class="news-indication-tag">respiratory</span>
@@ -52,6 +62,26 @@ Source: [freedomonline.com.ng](https://news.google.com/rss/articles/CBMiygFBVV95
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Peradaban.id](https://news.google.com/rss/articles/CBMia0FVX3lxTE5zY3BaQno4QnlmX1RaTnVsX1VvMDVrZllfMFNpQUhYd0d0amV3SE8xeUZMVU1sVWlweW54cjZsUFloZ2VieGFPQTlqU3h1RXdhVnZYSE1iMjdiT1lnbGpqMlFERTJvYUUtSG1v?oc=5)
+
+---
+
+### [LASUTH trains health workers to improve lung disease diagnosis - Punch Newspapers](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWl5aW1UOUU4Qm9NcHdna01DSmNxNHJZb3JwX1ZtNnJBeUl3Uk1fWHRGeEdWeHlGOER3QmN2X1VmQXU4WkozMlI4SG5UUmlhS21QTVcxR1ZzM2FNYm1EYmZ1SzFWcDVHUXNNZ2stNDlLajJ4RkpzUkpxVHpLOFFjaTNrSS1uR3I5LVZVS1o1SDRCQm8zR1A1WV9B?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → original (approved) indication</span>
+
+Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWl5aW1UOUU4Qm9NcHdna01DSmNxNHJZb3JwX1ZtNnJBeUl3Uk1fWHRGeEdWeHlGOER3QmN2X1VmQXU4WkozMlI4SG5UUmlhS21QTVcxR1ZzM2FNYm1EYmZ1SzFWcDVHUXNNZ2stNDlLajJ4RkpzUkpxVHpLOFFjaTNrSS1uR3I5LVZVS1o1SDRCQm8zR1A1WV9B?oc=5)
+
+---
+
+### [Living With Lung Disease: Tips To Support Your Health - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiekFVX3lxTFA0RXJlWnoxYkpTaE1obTdlWGU5T3JxX2dUOE1pSWpkNnU1MURRWFBGcDdaSFVoS2lDVk1QaTBubUpFYlFJR0xIU2hZWHpRdlNXRk1FNHUxRHJfUzMybjNOems1RUF6TlZaM0ktdFBKeHFmVkhCcUNDLUh3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → original (approved) indication</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiekFVX3lxTFA0RXJlWnoxYkpTaE1obTdlWGU5T3JxX2dUOE1pSWpkNnU1MURRWFBGcDdaSFVoS2lDVk1QaTBubUpFYlFJR0xIU2hZWHpRdlNXRk1FNHUxRHJfUzMybjNOems1RUF6TlZaM0ktdFBKeHFmVkhCcUNDLUh3?oc=5)
 
 ---
 
@@ -502,36 +532,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT
 <span class="news-basis">Link: “copd” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
-
----
-
-### [Person with COPD experiencing breathing difficulty, Columbia City IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVh1WEZBaE9McGhKUGtwLUw2dl9WS0IxQWFPeEw4ZEZhb3lFMm5FbzRZOGc3allYSE9sUlk2QVlkMkE2dWpPVHlzdFRVVTlsSkFFVXJPaDRkZVlENmtIT0JPcnBGWWQ4MlFubXhZSXduMjY1Mmo4N1kyR2M2aHhMYmNRRHBGazV4M09uckVmdUw2TGJmSWR0dXNMMTRBR2tNVm1CaXdRaTRKV2F1azZxNmFhR1N3U2FoeW9xczRnaEcxV2dqcjZUbENn?oc=5)
-
-2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVh1WEZBaE9McGhKUGtwLUw2dl9WS0IxQWFPeEw4ZEZhb3lFMm5FbzRZOGc3allYSE9sUlk2QVlkMkE2dWpPVHlzdFRVVTlsSkFFVXJPaDRkZVlENmtIT0JPcnBGWWQ4MlFubXhZSXduMjY1Mmo4N1kyR2M2aHhMYmNRRHBGazV4M09uckVmdUw2TGJmSWR0dXNMMTRBR2tNVm1CaXdRaTRKV2F1azZxNmFhR1N3U2FoeW9xczRnaEcxV2dqcjZUbENn?oc=5)
-
----
-
-### [Elderly woman with COPD struggles to breathe at home, Dansville NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0xGNW8zVmJjd0gxenJPcHNFMGNUWXRaZ1pYOERSRTZtNFNCQWNkV2pBcTB0NE9SNl83dnBWbUc4ZUFpcTFSeDNYR1pmcmxreHIxd1c1SUNZNFZBMnJkVDdFVkRuVV90eW9SMmRFYzZ3OVJ5Q2dJdU54S1lMQzNIMWoxaGhya01sd01HT2FtcHdvYTNlek84UzdkR1dVUEFneEQtYzB2YkJsdVJSVzZjTGJlYVVReTh3RkF1TXRGMjA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0xGNW8zVmJjd0gxenJPcHNFMGNUWXRaZ1pYOERSRTZtNFNCQWNkV2pBcTB0NE9SNl83dnBWbUc4ZUFpcTFSeDNYR1pmcmxreHIxd1c1SUNZNFZBMnJkVDdFVkRuVV90eW9SMmRFYzZ3OVJ5Q2dJdU54S1lMQzNIMWoxaGhya01sd01HT2FtcHdvYTNlek84UzdkR1dVUEFneEQtYzB2YkJsdVJSVzZjTGJlYVVReTh3RkF1TXRGMjA?oc=5)
-
----
-
-### [RTE exam practice question ⚡ COPD exacerbation oxygen target (SpO2 88 to 92%)A patient with COPD is having an exacerbation. The pulse oximeter reads 82% on room air.What SpO2 target do you titrate oxygen to? Comment your answer.Send this to your - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgNBVV95cUxQMFNYQ3RrRy1FLWNGeExqdG5WUjV6MkVveTZ3djZQQV9FWUlxb3pwNjdfQ0FPb2dUOEFrYTZwWU5KU2JWbVBCa24xWlFRWDREMUtTY2VYWEtydjNweW5DR2NKcVh4M1drNmFEa2hfTU53M2x2SlZPMWZiVDhFTU1mWDE0bzg1amkwTFJvZVZnbHZyRVdPQ2tBWGd1TkRpVkVlWWJJYmdZOTR6LUNaR05zWWxLcV9XS1c4VU9sTFJ1MlZIOE5WMWFpdFpGdlFjUlctZ1hCckoxV242bS1KQ0ZkS2F6V2lwM2RiWnpEc18wamh0YlhsdlJydTFsU3RPVmVOVVJEOUpyQkdrakFBSkRBcW5JWjNBVkp6bGR0TjN5NjQ3Zlhua09LX0t6ejVmYmVCR0xub2lqWDJYVUU4M3I1dFRqWWJ0TzBjYzlyVmlrY2ZaelZrVG51NmtFOW8tOTdTdzd4NndUUVpvMElDM3dKZUdGWlRKcTZGQnloeTdnSGdXVHRoNW1xS3NHaHpETkJ4WmZ0OW51ZVE1QlozYjdmZjVnWmNpMUllS1c4U0JTbUcwM3UyY25LUTdmS0lhVV8zVmF3TTFR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgNBVV95cUxQMFNYQ3RrRy1FLWNGeExqdG5WUjV6MkVveTZ3djZQQV9FWUlxb3pwNjdfQ0FPb2dUOEFrYTZwWU5KU2JWbVBCa24xWlFRWDREMUtTY2VYWEtydjNweW5DR2NKcVh4M1drNmFEa2hfTU53M2x2SlZPMWZiVDhFTU1mWDE0bzg1amkwTFJvZVZnbHZyRVdPQ2tBWGd1TkRpVkVlWWJJYmdZOTR6LUNaR05zWWxLcV9XS1c4VU9sTFJ1MlZIOE5WMWFpdFpGdlFjUlctZ1hCckoxV242bS1KQ0ZkS2F6V2lwM2RiWnpEc18wamh0YlhsdlJydTFsU3RPVmVOVVJEOUpyQkdrakFBSkRBcW5JWjNBVkp6bGR0TjN5NjQ3Zlhua09LX0t6ejVmYmVCR0xub2lqWDJYVUU4M3I1dFRqWWJ0TzBjYzlyVmlrY2ZaelZrVG51NmtFOW8tOTdTdzd4NndUUVpvMElDM3dKZUdGWlRKcTZGQnloeTdnSGdXVHRoNW1xS3NHaHpETkJ4WmZ0OW51ZVE1QlozYjdmZjVnWmNpMUllS1c4U0JTbUcwM3UyY25LUTdmS0lhVV8zVmF3TTFR?oc=5)
 
 ---
 

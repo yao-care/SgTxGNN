@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epinephrine. 3 predicted indications."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Epinephrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Epinephrine?">
-<strong>Epinephrine</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
+<strong>Epinephrine</strong> currently has <strong>25 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [COPD: When walking to the market, climbing stairs or doing household chores starts feeling exhausting, it - The Times of India](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNVmNGMWZYTEpwUEpXbWNlVE1BVjBLN2lHa1k0TTQ5RUkyNG1uNVY0SU42cXpoTTdpY0h0Y2lnbjRBczJ0WEl5cVpuY3c3Nmw2VU1ZWlNPYnJQd3FyUzBVcHVWT21nVmQzY0NxMGUwNzhwaEEwdzAzQk5vUWtUZkluMG12X2YxRDhwNU9mNGtZZUgzVHNlZmxZc0J0Q2s0dVh6LTRpdk45YjBMVjdOa0REaDAwQ0xHRl9aUzRtcVUtVjBFeURRcnNodVN1bUU5LWZqSXhsQXpQV0k4TlY4UXJ6TXhLLVZMRnB2OW8wTUhtdGV4NS1Qcnl0ZGhoemZnWk1ub0p6ZlRGUmRiZjlFbmJaTkpBR0EwazB2OFpFNTVXWmVENE5GeEtYSFRRSmxhZmFiWlpZdWtCNndVUkkwb2NTclBfT0ljOGZnUExmVnZUQzAtZDBYU2FOTEVhOU41WkxiNHpuSnNOd3ZCaWhiVnpXVlB30gH3AkFVX3lxTE42WVhhVEM4Rms1UllQSFF2bnNWZm01elkxY2UzdkVtbU9KQ0VBa3F1cUx2Nm5MZFJaZmxDeWNURExRcmZrWG45UGhydmVjdEhGZ282WjlPaDg1bml4UW9hckxZM1Bmb0Q3NTZSRXR3WmZkbXB5d1NSOFN4YjYtRmZpdHRaODBBT1pDQUMyWTNsVkJick1RRDVXSlpXV01HR3dKd0s5Ul9LdFd6UDhFNTFpeU9QcjUtbVlpeV92azg2RVZFSEQ0aTIweVZhZUpvRXMxN2h1QzhYN0lheVhTanRvNVhPbUpvdVV4a2cxRVRaMlIyN0ZORlNvZ015RE1haU5wOGYtVVNSYmlEOThtQjU2WEdtME81TkFtTmlCWEYzdHBFMjI5ckROcXU2UlVhbWltdEdJWng1NVZycGhlOVlKUWNFRkxsWUFwOXFYLWYzVXNlcC1tTnl5S3BYSmYzc2ozbXczUnNVelRnNzlpVzFxTkJhdE9VQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNVmNGMWZYTEpwUEpXbWNlVE1BVjBLN2lHa1k0TTQ5RUkyNG1uNVY0SU42cXpoTTdpY0h0Y2lnbjRBczJ0WEl5cVpuY3c3Nmw2VU1ZWlNPYnJQd3FyUzBVcHVWT21nVmQzY0NxMGUwNzhwaEEwdzAzQk5vUWtUZkluMG12X2YxRDhwNU9mNGtZZUgzVHNlZmxZc0J0Q2s0dVh6LTRpdk45YjBMVjdOa0REaDAwQ0xHRl9aUzRtcVUtVjBFeURRcnNodVN1bUU5LWZqSXhsQXpQV0k4TlY4UXJ6TXhLLVZMRnB2OW8wTUhtdGV4NS1Qcnl0ZGhoemZnWk1ub0p6ZlRGUmRiZjlFbmJaTkpBR0EwazB2OFpFNTVXWmVENE5GeEtYSFRRSmxhZmFiWlpZdWtCNndVUkkwb2NTclBfT0ljOGZnUExmVnZUQzAtZDBYU2FOTEVhOU41WkxiNHpuSnNOd3ZCaWhiVnpXVlB30gH3AkFVX3lxTE42WVhhVEM4Rms1UllQSFF2bnNWZm01elkxY2UzdkVtbU9KQ0VBa3F1cUx2Nm5MZFJaZmxDeWNURExRcmZrWG45UGhydmVjdEhGZ282WjlPaDg1bml4UW9hckxZM1Bmb0Q3NTZSRXR3WmZkbXB5d1NSOFN4YjYtRmZpdHRaODBBT1pDQUMyWTNsVkJick1RRDVXSlpXV01HR3dKd0s5Ul9LdFd6UDhFNTFpeU9QcjUtbVlpeV92azg2RVZFSEQ0aTIweVZhZUpvRXMxN2h1QzhYN0lheVhTanRvNVhPbUpvdVV4a2cxRVRaMlIyN0ZORlNvZ015RE1haU5wOGYtVVNSYmlEOThtQjU2WEdtME81TkFtTmlCWEYzdHBFMjI5ckROcXU2UlVhbWltdEdJWng1NVZycGhlOVlKUWNFRkxsWUFwOXFYLWYzVXNlcC1tTnl5S3BYSmYzc2ozbXczUnNVelRnNzlpVzFxTkJhdE9VQQ?oc=5)
+
+---
 
 ### [Food Triggers Most Infant and Toddler Anaphylaxis Cases, Usually Requiring One Epinephrine Dose: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlHSAfsBQVVfeXFMUENmYlc4RkQwQ0J1aWdQcG1zSWtMMFh3M3NzRDA2dVBjc000aWdSZllEWXVqS3RDNHluTHY5cHBpMTVPTUZjaGdGVHRmZ0Z5Y3RSQzJQZmxKWUEzRENENi1NRk9CT0pQVVFzXy10Q0pWZUR1N0ZZWklRVzFPYkpmMmw5eHZobm9MQ3FDX1oyWWZoTFJyc2V2YzhBWjA2Z0g0SWlOSk8tRm9hTno3bmdzNUpmWEFHMUt2cS1xLXk5QWRKUTg1Rk52ZC1zYkwyUlVNOVYyZFRfeXN5SEZYSXJIdUp6OEd5UmxOLUUySHdsMFZwMVhxYjZLS01ESDA?oc=5)
 

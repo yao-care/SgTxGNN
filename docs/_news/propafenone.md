@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Propafenone News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
-<li>manic bipolar affective disorder</li>
+<li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 manic episode</span></li>
 <li>periodic paralysis with transient compartment-like syndrome</li>
 <li>Prinzmetal angina</li>
 <li>arrhythmogenic right ventricular cardiomyopathy</li>
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 </div>
 
 ## Related News (50)
+
+### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+---
 
 ### [Naagin Actor Raja Bherwani Dies At 55 After Cardiac Arrest; What Causes The Heart To Stop Suddenly? - Times Now](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGQ0YkRoVDBRYXNwWkhNcU9xYnd3MVdLZXphSXpuLVNoYmZnOXhwNzE2bDRDZGpjblRVZTRvTUprY3Jya3VoSmVoaThZcVpvLTZwbVBabjNUZkxOTTdORXNUUEpFNVREcmstczFQWE9nQ0RzOXdsWk1wekQ1R3JsUGt1aUVSczFjUDdDZ0hadV9hRVBqRjJHTFNKMkQ2NUZXSkVhWjJ5eHU0enhBaDRZQ1VSb0pFOGJidUVKN0RQb1Zqajk4SDRiNm1SSUNucVBOaGhJWlNScE80dXdrX3NwTmpkcmtYQdIB6wFBVV95cUxOdEUzNG1PMEM3M1FjTVhKRDh2SG1ZYjMyQndFLTBqcEdEeGt2Q2JBOHFVSktFUWJfc0k0SGFmMFktazU5djNId241ZFZ4a0RTbDdqN2Iza01ZYzd3aXJ2ZnJaY2RhQUNGaHhPZENMYWM0bnJJcFZFVXhuUmQyYWRLSlBTUi1weTdjdVZLVnVkSTEtWVl2MFZSYXhXYVVPandZOWRBTXFYRjVoYU9vZ0VKVklFNDRvVU1tUG9iOExjMWRKdFFjS2lqX18tLTB5YlJ0SkFkbGNHREFQN2M4LXJfRFRYY3NxdEk5RHZB?oc=5)
 
@@ -130,6 +140,16 @@ Source: [Zawya](https://news.google.com/rss/articles/CBMijAJBVV95cUxPQWZfaGlvbEh
 
 ---
 
+### [Female driver with dog having manic episode on highway, Newington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5)
+
+---
+
 ### [Firefighter Playing Santa in Sleigh Ride Suffers Cardiac Arrest in England](https://news.google.com/rss/articles/CBMixwFBVV95cUxNLVdvdzVtZ3o4WGpnTWNPYUFPS2xxUVhrT3Z6MkljZURFb0RiWUgzTzFvckY1WlpFZ0lKWUdNblZySmdfWWdtZ1lWVTJUY0VOeG1ZTWFHa0VTa0xHUGRXZHVoR19QVnJ2UDA2SEF4Umd1VEl6ZTk4Ny1GMjNjLXFESWM4YVJpTVZzWFhJMWJ3T2RBWnhZT1VIY2lmN0VWaS1oR09aNzZlTDNEX0pCSmQ2ZktTZGVLSnJqMWJJUy1IMkhTYXN5ejdF?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cardiac</span>
@@ -147,6 +167,16 @@ Source: [Firehouse.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNLVd
 <span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Nation Thailand](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xYUdGYVgyYUJCOUFOVEJuNU54STJBUjREZ3VRRHdOa2VsTHo3dkVicGNIb1RHZ0t4dENGSVJqUjgzV2tEa0dIZ0Z0ZEpiODI1dWt1U2tIcHQwN0VUWkE0?oc=5)
+
+---
+
+### [Person having a manic episode with suicidal thoughts, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rZFJzU0tjOV
 <span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [VCU Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWJMWjh3V0FuOGhoa3F1MkdZZkdEdWdpQjFfVFFINXdnWWdoUzBhSTVWalNqVjQ2Y1RMeG9OVDQ2cFl4UElRQThkOWM1U3NDM0NqNFpnNzViQ3NleDc4Q3hQTzNsaEhBakFLeTN6c3VlR195SVpIZHRSX2RnTlE4OXd5b3BtWXF6M3BKazUyeFRqLW1HZUNfU1Myck5kTTFIN1BfZHpmOA?oc=5)
-
----
-
-### [Oura’s Smart Ring Gets a Role in a Federal Heart Failure AI Push - Medical Product Outsourcing](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWN5VVV5N29YVXdlR2tpa1VzNjhZa29XN2hTYV9KbTc5cFprbngyb09hc1EtajYxUG1yWVdNMmlsVlJSR2toRVBENTJfMU43ajdzaGpFN19JRUR6RnFkdkNXM3ZSMnB6M3JmV1ZYYmIwRndqTlIwdko1ZWwwY25yLW9oOGljLVNVc1VCbzV4WmJWVVB0Z1ptYUNNMHV3eE1kZ3ZRMw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Medical Product Outsourcing](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWN5VVV5N29YVXdlR2tpa1VzNjhZa29XN2hTYV9KbTc5cFprbngyb09hc1EtajYxUG1yWVdNMmlsVlJSR2toRVBENTJfMU43ajdzaGpFN19JRUR6RnFkdkNXM3ZSMnB6M3JmV1ZYYmIwRndqTlIwdko1ZWwwY25yLW9oOGljLVNVc1VCbzV4WmJWVVB0Z1ptYUNNMHV3eE1kZ3ZRMw?oc=5)
-
----
-
-### [Varipulse: specialized technology for the treatment of cardiac arrhythmias - Fundación Valle del Lili](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXpIZUd0OGRsSFZ4LXVINWVaeUYyUUNWbmlUWFNQc3JHM3lOa2JvZTc4eEVUWGNOazM0OEhsWVRMUnBJeWtvNVI2bWtKSC1FNDhqN2JfNTliekVEX2pPcERJOVdURVIwX1JsODFXSnROTzhyaWdsTDdTdkJ5N2RYbnAweE9MOExmRXZyLUZ3U2R5Q29tSW5RZFVBMWhGb09CclkxRA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cardiac</span>
-
-<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Fundación Valle del Lili](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXpIZUd0OGRsSFZ4LXVINWVaeUYyUUNWbmlUWFNQc3JHM3lOa2JvZTc4eEVUWGNOazM0OEhsWVRMUnBJeWtvNVI2bWtKSC1FNDhqN2JfNTliekVEX2pPcERJOVdURVIwX1JsODFXSnROTzhyaWdsTDdTdkJ5N2RYbnAweE9MOExmRXZyLUZ3U2R5Q29tSW5RZFVBMWhGb09CclkxRA?oc=5)
-
----
-
-### [Wilt Chamberlain Cause of Death: Congestive Heart Failure at 63 - The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5)
-
-2026-12-11 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5)
 
 ---
 

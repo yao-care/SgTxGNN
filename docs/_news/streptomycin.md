@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [mRNA Influenza Vaccines, Lyme Disease, and the 2027 Vaccine Outlook - Patient Care Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxPeS1uUTAzcVhpVU9kVUphbkRfMEVmMmhLYzNoazNjazQxaWkxSkZVMDROS0NGZ0VubE1GdkNBUkItaldHcnhEWk85cUlBdDNJNWk2OURsWGNlMHFCYXU5akM4UUQzSllUSC1BUnRrNlFJYk9JdVZLZWdEZ1p6ZldBQnJMcERXWlZMeUUxUE5GeWVEc0gzWC1zYlF2VXZQTHR1aW5EdG4zcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L4)</span>
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxPeS1uUTAzcVhpVU9kVUphbkRfMEVmMmhLYzNoazNjazQxaWkxSkZVMDROS0NGZ0VubE1GdkNBUkItaldHcnhEWk85cUlBdDNJNWk2OURsWGNlMHFCYXU5akM4UUQzSllUSC1BUnRrNlFJYk9JdVZLZWdEZ1p6ZldBQnJMcERXWlZMeUUxUE5GeWVEc0gzWC1zYlF2VXZQTHR1aW5EdG4zcw?oc=5)
+
+---
 
 ### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
 

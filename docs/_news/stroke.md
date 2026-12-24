@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about cerebral infarction (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # cerebral infarction (stroke) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “cerebral infarction”
 </div>
 
 ## Related News (50)
+
+### [I thought I'd had an allergic reaction to an éclair - but common daily medication had triggered a stroke at 21](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5)
+
+2026-12-23
+
+Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5)
+
+---
 
 ### [Memoir Traces Survival and Purpose After Maternal Stroke - The Des Moines Register](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdERWbUY0UlNDR0RCTE9ESUNHR3NlOWhyWm5meHdvMmF2c0UxLURRMTE5d0NSTW9GM1N5QXJqN3BjM045Vjc2V0hfdTB1bHVfbjV4THd4blA0VzRuNEFhejFKQ0RTRDV5bGlVLXFoYlJFdXdNVHF0SWNmbm9zSHZQRS1pWEwxNDlYVUxLdXMzQXdTR0FhWk1UQ3AwTHdTR3VLVUkwalR0aERLZjhDRzVlU2RoNENpUGkxdlE?oc=5)
 
@@ -421,14 +429,6 @@ Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3N
 2026-12-09
 
 Source: [WTNH.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOek8wcEhvS0l4bUpvTVVGcEd1WUsyMFdUZFhDMmRIdUQza1hjdnpIUS1fRkxreEJidlZzTVlPU0JBUFhiWFk0VkNBbHV4U3cwNWxrdll6SlJyTGgzam5HXzE1aFZQTEh3VFAtLUg1MTIySVZ0bWk3LXFwWndlZ3BXSFZTOFJqX0lMNVNWT2o5RElUX05YZnBUa1BuSzJkTndoLXMwRGFVdUtfTmpxX0NROFlMU3Q2bkoybHllTQ?oc=5)
-
----
-
-### [Study: Migraine and Smoking Triple Stroke Risk in Young Women - Daily Beirut](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGpzczNBM1NOOGpMZmU3Yko1VmtZU1ZiUWJnYVJydXdUZ3l4c1FJSzZjWTZEaHRFdHJuaDAtTzdaVzBMWl96QW5MdmZLa2h2NG8wemtOcFZncFlGY0RPNTJDcmpKQ0I0akpTZms0RENHSUdRazI1QjBDSzFXVGdSS3VQTWYzd1AxZXZzSDFjbW5CbEwwS2RZT0Q1Yw?oc=5)
-
-2026-12-09
-
-Source: [Daily Beirut](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGpzczNBM1NOOGpMZmU3Yko1VmtZU1ZiUWJnYVJydXdUZ3l4c1FJSzZjWTZEaHRFdHJuaDAtTzdaVzBMWl96QW5MdmZLa2h2NG8wemtOcFZncFlGY0RPNTJDcmpKQ0I0akpTZms0RENHSUdRazI1QjBDSzFXVGdSS3VQTWYzd1AxZXZzSDFjbW5CbEwwS2RZT0Q1Yw?oc=5)
 
 ---
 
