@@ -3,9 +3,9 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 39 articles, 2 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 40 articles, 2 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>39 news articles</strong> and 2 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>40 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Northside helps advance CAR T-cell therapy for myeloma - Northside Hospital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjNLclJBNDRuOFU2Z1FJakdTRUhXWktpdXkxdWstUW1CNW9mSFV4MlhlZGlWSy14VWlCNy1PZHZEUjBTSVlQYlVudXYzbmNBSjZBVHowZmoxbkdOR2hKMkVfNzQwLTBPNWhhR2VxQ19TV3F3RnZacHdyZzFpb19mOEUtZEN1UnBlT3RxbzRCU3NVZElmQmRNdTdUQXlvTHAyaWppVW5WTGEzYVlZc0d1MzRoRjZaTlYtbVE?oc=5)
+
+2026-12-23
+
+Source: [Northside Hospital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjNLclJBNDRuOFU2Z1FJakdTRUhXWktpdXkxdWstUW1CNW9mSFV4MlhlZGlWSy14VWlCNy1PZHZEUjBTSVlQYlVudXYzbmNBSjZBVHowZmoxbkdOR2hKMkVfNzQwLTBPNWhhR2VxQ19TV3F3RnZacHdyZzFpb19mOEUtZEN1UnBlT3RxbzRCU3NVZElmQmRNdTdUQXlvTHAyaWppVW5WTGEzYVlZc0d1MzRoRjZaTlYtbVE?oc=5)
+
+---
 
 ### [Exploring the Options for Relapsed Myeloma After CAR T-Cell Therapy - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqb2xLcHc4S1VXdkY5ZWlLYXNVU3hRdk5YZTZseGFGcFRndTk2d0Z6UWsxSUtWYXNxMTlkNGhTdDYwYU41UVRlLWhVeWQyM19RS012RjB1aEtINXRUdUhscDhFQXNUbWxJaXB3YVR5QQ?oc=5)
 

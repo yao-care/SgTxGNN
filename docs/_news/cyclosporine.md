@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Wockhardt Hospitals, Nagpur Treats Complex Brain Aneurysm with Advanced WEB Device, a First in Central India - The Live Nagpur](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVDBtOWFUb1hpbzVpVWU5ZS1HM3hKdy13eXlvT3ZFNUhpZWNNVVNsMVRmTGlyWXAzSVpSRkd4NEZha0pJYlAwZGdLSkhVNGpTWElReTBxSG14RkZOMENGemxOU0dteWNGbmdyVWRqcS1WSjRfeV81cmtTT0syWE1XZGVSc1hLeGgtenpRRDhadFphdTd2bHZFaEdfWngxTDFNQWNCU1JrV1pHY0VuTExrcGlNbW9hcWFHTlZfMDU1dGNzdmJVVXRlVE1IeGppUmVoZ1lnaFdCbDNfbkhT?oc=5)
+
+2026-12-24 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [The Live Nagpur](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVDBtOWFUb1hpbzVpVWU5ZS1HM3hKdy13eXlvT3ZFNUhpZWNNVVNsMVRmTGlyWXAzSVpSRkd4NEZha0pJYlAwZGdLSkhVNGpTWElReTBxSG14RkZOMENGemxOU0dteWNGbmdyVWRqcS1WSjRfeV81cmtTT0syWE1XZGVSc1hLeGgtenpRRDhadFphdTd2bHZFaEdfWngxTDFNQWNCU1JrV1pHY0VuTExrcGlNbW9hcWFHTlZfMDU1dGNzdmJVVXRlVE1IeGppUmVoZ1lnaFdCbDNfbkhT?oc=5)
+
+---
+
+### [Hyperelastic modeling reveals mechanical markers that differentiate stable and unstable cerebral aneurysm tissue](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSDh1em0xYVFpRXo5SFlkRFozUk44WDJvLS01S0piSUxTX3JmcVBFQXpaZFRaOVFpNXRGOVR6TGltcXJuREJOeUc3SzhDMVVmbHJzZWNDUGxqa2dPV1Ew?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cerebral aneurysm</span>
+
+<span class="news-basis">Link: “cerebral aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSDh1em0xYVFpRXo5SFlkRFozUk44WDJvLS01S0piSUxTX3JmcVBFQXpaZFRaOVFpNXRGOVR6TGltcXJuREJOeUc3SzhDMVVmbHJzZWNDUGxqa2dPV1Ew?oc=5)
+
+---
 
 ### [Bilateral Epididymo-Orchitis and Red Urine After Cyclosporine Initiation in Psoriasis: A Case Report With Positive Re-exposure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
 

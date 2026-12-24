@@ -127,6 +127,16 @@ Source: [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMF
 
 ---
 
+### [Man with chest pain and high blood sugar en route to hospital, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM1RYNHBBcTJxMnZhdHFGbTZzd0lxM1FwM19XRUF6YW9pWVltS3JLalVPMWJmYVRiS3pKMy1VbHVzMG1WdHpGRWlPdGoxWk84LTZ3dTNzZEI1aXI0QklrT2lSSkdvaG1PSU85SXhmRVdPOFhrRkptb2lSTWEyV0NpVExRTFhJQjBXUVhfM01LYTlHLWliV1N3LTdoTHc0blVCR0FwTWlBNktPQUtXSG9KVEdZaUlXS2tsV0N6ZUx5RDc0Yks2MGlCOHhYOUIxRFVQeDk5Vw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blood sugar</span>
+
+<span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM1RYNHBBcTJxMnZhdHFGbTZzd0lxM1FwM19XRUF6YW9pWVltS3JLalVPMWJmYVRiS3pKMy1VbHVzMG1WdHpGRWlPdGoxWk84LTZ3dTNzZEI1aXI0QklrT2lSSkdvaG1PSU85SXhmRVdPOFhrRkptb2lSTWEyV0NpVExRTFhJQjBXUVhfM01LYTlHLWliV1N3LTdoTHc0blVCR0FwTWlBNktPQUtXSG9KVEdZaUlXS2tsV0N6ZUx5RDc0Yks2MGlCOHhYOUIxRFVQeDk5Vw?oc=5)
+
+---
+
 ### [Diabetic Kidney Disease Is Not One Disease: South Korean Team Proposes Four-Step Precision Model](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFk4dkxjTkRFb2hPTE1hMnoyXzJ0d3AzNzZlMHRGWF96dU9KZGNPeXBkMlhHMkltU0xIUkVIWjBPTEJIa2FyX2hOV1I4OURxUWhHb0FJQzVnNmZTay1Xb2hwTWxJVzhfNjlHOHNxbkVRdlVQajdmZnRfcVdsekNLbg?oc=5)
 
 2026-12-22 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
@@ -524,16 +534,6 @@ Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEtIWTdMVjZ0V1RGWkt1X1NOQTlrQ3ZqdFhkX1VNNXZteTJQYUZGX3ROY01mTDBfZUpQNkhpcVZ0aEQ5Zk5KbFZGdW5GbVUzUE9tZWhkOHZJQ3ExRGx1QmFBQ0I5dEpkRDdQWUx1RnN6VnZVMEszUXk3NWYya19fazRkV05CT2p0UHVwSjRxdlhkUkJoMWVMeE10YkdoNW9a?oc=5)
-
----
-
-### [Inflammation Markers Track Mortality in Diabetic Kidney Disease, but Evidence Is Weak](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5)
 
 ---
 

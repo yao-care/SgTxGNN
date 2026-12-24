@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lomefloxacin. 10 predicted indications."
 permalink: /news/lomefloxacin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Lomefloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Lomefloxacin?">
-<strong>Lomefloxacin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Lomefloxacin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <p><a href="{{ '/drugs/lomefloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Woman with bronchitis transported to hospital in stable condition, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+---
 
 ### [Wrexham couple fear contaminated land may have contributed to dog’s rare heart tumour](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa3lPY3Q3Y24zODlYR2o4WnE2SGtlaEJTVF85Ykg0eU9DTzZERkhNVUcxUG9yMzl0VmZfbGZQdkN1M1VmQms1d1ZEbjBvUUo1ZGZDcEd5MmtEeHFNRlFGN2pKeGkyb0tTM1JSZkx5aGRIS0IwaVNlMmtMeERvNTRtckZybDlCWDhLTzdWdDljbXg3ME1qaHV1eUY1cFlCeWktdmh5LWVsdkJBYXFsSlc5OEdCQkl6M2NxcUV3aTNQejBIT01TUG5GNmlwQUhpTnJuSFE3Vg?oc=5)
 

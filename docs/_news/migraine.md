@@ -3,7 +3,7 @@ layout: default
 title: "headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about headache (migraine). 48 articles, 1 related drugs."
+description: "Health news about headache (migraine). 49 articles, 1 related drugs."
 permalink: /news/migraine/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about headache (migraine)?">
-<strong>headache (migraine)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
+<strong>headache (migraine)</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “headache” and lists 
 </ul>
 </div>
 
-## Related News (48)
+## Related News (49)
 
 ### [Anti-CGRP Migraine Drugs Linked to Increased Miscarriage Risk With Early Pregnancy Exposure: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5)
 
@@ -85,6 +85,14 @@ Source: [News18](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5jZ0xBaz
 2026-12-22
 
 Source: [Benefits Canada.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNVDlHbnJ5RktYc3FWWTBaZkdiTzB6cEdidkdmLWp2Y2ZZVjl5QjdZRExMN3ZpSFU3akNOVkJuRWNjWkZQdmJuUWh5ZU5NSFhmSlFONjFQWmNsMkN2NXVYU08xTW9UMllpbVZSVHAxVnQ3cUNNWWRzQ0tNanlwRnh3VHc4Y2RfNzlvRUtEek9scU9ZaVcwYkJsWl9PYU0xSnVndEk5V3o3eGxpT0tvY2RSUGJ0STBFcVlTNlVURHRERzE2REFnV0I0?oc=5)
+
+---
+
+### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMipgJBVV95cUxOcTRyV3lZYmpIVmV5cS1BaWpkR0Zrd2I4VjFTRkJSOU1sc2xVamhMTFgtNGtXLUtNSWlVNUR6VGpuQnpiS1hYazBzSUJrR3NmcHV0dndVMGFKMDEzTVBlSjNPUVhiVXBUV1dyM2lkWV8xX1RuMUFlZ3Q5Yno1YTctM1dWZ250eWpJZEIwSEp5VGt4N1I1RGJPb2toaHMtQ1M5MXE5dlpNUFRyX1JTenI0M1YzYTNFaWlqZ29jSlhUZzYzaENpdTJiQV9VMTlwMl9md1phUWlNVmh1bUY3dXNKakZaTHVXRjNOZkVGdC04eDkxSHNkeU43OEdtMUZjN3AxZ3V1NkYxM0RXYU9tVDNqOEpUcS1TOUFqMUpHQnkzTmtJNWlnSnc?oc=5)
+
+2026-12-20
+
+Source: [Herald Sun](https://news.google.com/rss/articles/CBMipgJBVV95cUxOcTRyV3lZYmpIVmV5cS1BaWpkR0Zrd2I4VjFTRkJSOU1sc2xVamhMTFgtNGtXLUtNSWlVNUR6VGpuQnpiS1hYazBzSUJrR3NmcHV0dndVMGFKMDEzTVBlSjNPUVhiVXBUV1dyM2lkWV8xX1RuMUFlZ3Q5Yno1YTctM1dWZ250eWpJZEIwSEp5VGt4N1I1RGJPb2toaHMtQ1M5MXE5dlpNUFRyX1JTenI0M1YzYTNFaWlqZ29jSlhUZzYzaENpdTJiQV9VMTlwMl9md1phUWlNVmh1bUY3dXNKakZaTHVXRjNOZkVGdC04eDkxSHNkeU43OEdtMUZjN3AxZ3V1NkYxM0RXYU9tVDNqOEpUcS1TOUFqMUpHQnkzTmtJNWlnSnc?oc=5)
 
 ---
 

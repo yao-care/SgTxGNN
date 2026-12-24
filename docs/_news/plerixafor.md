@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Plerixafor. 6 predicted indications."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Plerixafor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Plerixafor?">
-<strong>Plerixafor</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
+<strong>Plerixafor</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Plerixafor with the latest h
 <li>CMM7</li>
 <li>pediatric leptomeningeal melanoma</li>
 <li>epithelioid cell uveal melanoma</li>
-<li>bronchitis</li>
+<li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>vulvar melanoma (disease)</li>
 <li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 </ul></li>
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Plerixafor with the latest h
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Woman with bronchitis transported to hospital in stable condition, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+---
 
 ### [Acute Myeloid Leukemia Pipeline 2026: Inside the Clinical Trial](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjBiMXFLWU53U0twYnZfbXJwOWUtSjdlaVFsOUt3a29TdFFKWnNjeW5TN2pRcDZBUDh0bENUc0N1QnpZQ05nNFlleC1WOXZqRnZaWlhrOGlURzY0ejYtOENhSzdEUW9IVWd0S2xkRmRqWnYxdGtqeDZGSkFhZGN3TmZxRTZyYUgwSWhHT1hsY3REdDAxQjJrYnZ3V1hXLUE?oc=5)
 

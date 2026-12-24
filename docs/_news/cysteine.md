@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cysteine. 7 predicted indications."
 permalink: /news/cysteine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Cysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Cysteine?">
-<strong>Cysteine</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
+<strong>Cysteine</strong> currently has <strong>14 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cysteine with the latest hea
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Woman with bronchitis transported to hospital in stable condition, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+---
 
 ### [Why dry eyes get worse in winter: How heaters, cold winds, screen time and smog affect your eyes](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLXdENWVXeXhyS21kZkpFYmFLZHZtY1JkZFY4N1VGc0tudnF4S1BMYlVPb3ZlaUwzNlpEWWlTeDc0eS11bnBSQ3BTNWx1a1VRNFVGVV9qVGU3Wk1LSHM5Z3FSR3RZbElRaXNJOExkY1VYTWNYc3k0bmZPa0dGWnZkbnUweGRtWWY4N1htOVdvQmRHbng3V1VMZG9yNzRnYXpXYlNaMzhRcnR6NlYwYXN5RThscXVkOXBHbVN4VW9ZN3FXY0JwT0RjLUhmdUhGNTVsWG9hbzJHMGt3aUdwWFHSAeMBQVVfeXFMUDJlSVhwTFdtNG0xTWFJRXdEOTFLVUtYUzVGbGR4N3lTWFd1UWx1N3pKRVpUX2NkRWRFUkFWM0xteDJoMENnYURheHdhdGY3VF9HMm10ellyX2ZHUFNmM19sR0JjcTk5ZlhreWVoWFJ3OHFJbUplZWFuaVFiRWNELWFQTkNoaGt5Zi04TkFTN0pjZC1BdWVkcExZWVJFRXNqaHFQZHk5akRmbHotZW1haXU4UG9vdWpaTU5BLWU0NWJGUUQyZjVMUWp5ZVhnRU9UVk9PM0Q5MXpNOTJLSVE5Y013Wjg?oc=5)
 

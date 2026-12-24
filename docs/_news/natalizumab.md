@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Natalizumab News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li>bronchitis</li>
+<li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>parapsoriasis</li>
 <li class="indication-matched">psoriasis<span class="indication-tag">📰 psoriasis</span></li>
 <li>severe nonproliferative diabetic retinopathy</li>
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Woman with bronchitis transported to hospital in stable condition, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+---
 
 ### [Arcutis Submits Supplemental New Drug Application to the FDA for ZORYVE® (roflumilast) Foam 0.3% to Expand Indication for Treatment of Plaque Psoriasis of the Scalp and Body for Children Down to 2 Years of Age - The Manila Times](https://news.google.com/rss/articles/CBMijwNBVV95cUxNSl9JQ01JVXd0dG53YXZhbXpOR1ViV3lzZC1JZnpza2ZJNTdVWC1xekZDR1JWQ0ZVVUQtdHZGNDVoTlN0TFd1SzRNcnV6RWxJNHh0eVNheHJCbS05U2I2MFNnaG1pZE1XNEM2OENvMnhDUTByeGswa2sxM013aHhYWnVxWVF0dVdBTGJZRy0wSVliaFd1YmVTTnY2c2s2WTdJeGJiaFduNzhrZTVFcW5WUlZTRDdja2hYbnBna3RIMFZJZ3RCV1JvV3dUR3pncGtOUm5PSDRJTjMyaTBxU2N1cUZVQmNHRW1sMC1lbTgtQnl4RGprZXdKelk3OGNsWHRjX1ZId0NvRGlmSlpMb1l6UEVtQWtQN0xCUGNsYWZMZ0dXUmljNTdSSmF0TG4zSkVFS3RiRXp3Q2QwNVRWQWxTQzd4amlXYWFBVWMxWGFZdktCOXVfdF9IMTJaQjJhNm5PbjVhN192XzF0Vy1mcW05NVlIc3RoZE5BZTExV1ZtTXEzcF9tMk53VUlCclpBQVHSAZQDQVVfeXFMTjFiUmJDSWxVRW1oZzF5ZmNiWVU1VmxWdnRYUW8wdUFuOVJZQ3ZVQUFsOF8tMDBPY1F2U3hQeHRFSWhtNEVzV0I2NmR5ZTVLTllfdUVyLWFibDJxWWZZZDNndXp5Yjc1WDQ2N09KOXl2c0R2NlhIVFBFbjJqMTVxd3dacVNISGF6X2VRZzBLVGRtSEhUM2E0eGRSN1hBUTNWZmhTeWdQeVVpTjlWSWc5bjEzbnU4TFFCVlpwSXdNaEhwUXVsN2FILThDelpJMGt3U3FITmRfVWZ5dURjQUJJalZvZldENG1ieDAwazRob21BQVRNWG9nRTZMaF9tNlN1ZFEyOTZpM19FbmFSMmd5cUpIU2dON2diMjdxcWx3RzR3bUx3SXk4WDRIVHk5SGxjT2RYTTBtekhRQy1KVXphdGo1ZEZLMmlSVjVOVjlWU1FJOVN5S3Rob1BjWUJvMjhjYnBicV9PTWVLdVZta2RvN0RmZ1BCYXp1Y2c1Q0EtUkhhY2xpQXJhbmdDd004UndiMi1CQW4?oc=5)
 
@@ -526,16 +536,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWNqeFZ
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [Investing.com India](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXItLWlZZ0JHY1JqOG9ZQUpYcEpmSE9Cc21GbS1qWWREWUZFYTIzMnA4bVZuV0JCdXJfWFFTZndpdEtxSWdfMzRSODNac2x1bk53SW5HajFnNEFFNFk5X0lIY2FRT2lzdFBjMkNaQ2hQWjZqQ0EzaVBBbmItcWFhdDM5LVdKZUhmdWtva0ZReDVwa3lRaTBVY29oWlc1clJKSFR1enlJVnBZaC1aR0tVX0ZRUXhuUU8yaUxZdEdsdw?oc=5)
-
----
-
-### [Alumis Announces U.S. NDA Submission for Envudeucitinib in Moderate-to-Severe Plaque Psoriasis and Strategic Reorganization - The Manila Times](https://news.google.com/rss/articles/CBMipgJBVV95cUxQT2dicVU1eUZrVFY2bG5BM3kxWV9QTnQ0ckRwWHZjOEhDNG5ReTBCajVPQmZtOU9Db2pjVDhKOTZLN25MYkFvOTl3WklwelJqZENUd1lKZWR4SWx5M1RrYm9jS2xKTm5xUFE4eE9DZktSLUZKUTJnUHpXM1gtb3N5OXRNOGdWbVdGSTVBOU9XNFhxM0Nsa1I4WHJURzJkZGt5b3ZWeVBaTlphOGxNN2E3NzJZeTZtekdBOVl5dzlGRkRKOGRHRlU4YWNaYldCUXotNDZJMjN0dWtyTzdwTEJWTnh5LTNIRVY2UVFLdXpwTnkyTW1Nc2JFR2NnUGxsdmxoS1Nfc0VRT1JYUnFUUUxIb3hNa0lNSGNsSXpYaENiamh2bjRwR3fSAaYCQVVfeXFMUE9nYnFVNXlGa1RWNmxuQTN5MVlfUE50NHJEcFh2YzhIQzRuUXkwQmo1T0JmbTlPQ29qY1Q4Sjk2SzduTGJBbzk5d1pJcHpSamRDVHdZSmVkeElseTNUa2JvY0tsSk5ucVBROHhPQ2ZLUi1GSlEyZ1B6VzNYLW9zeTl0TThnVm1XRkk1QTlPVzRYcTNDbGtSOFhyVEcyZGRreW92VnlQWk5aYThsTTdhNzcyWXk2bXpHQTlZeXc5RkZESjhkR0ZVOGFjWmJXQlF6LTQ2STIzdHVrck83cExCVk54eS0zSEVWNlFRS3V6cE55Mk1tTXNiRUdjZ1BsbHZsaEtTX3NFUU9SWFJxVFFMSG94TWtJTUhjbEl6WGhDYmpodm40cEd3?oc=5)
-
-2026-12-09 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMipgJBVV95cUxQT2dicVU1eUZrVFY2bG5BM3kxWV9QTnQ0ckRwWHZjOEhDNG5ReTBCajVPQmZtOU9Db2pjVDhKOTZLN25MYkFvOTl3WklwelJqZENUd1lKZWR4SWx5M1RrYm9jS2xKTm5xUFE4eE9DZktSLUZKUTJnUHpXM1gtb3N5OXRNOGdWbVdGSTVBOU9XNFhxM0Nsa1I4WHJURzJkZGt5b3ZWeVBaTlphOGxNN2E3NzJZeTZtekdBOVl5dzlGRkRKOGRHRlU4YWNaYldCUXotNDZJMjN0dWtyTzdwTEJWTnh5LTNIRVY2UVFLdXpwTnkyTW1Nc2JFR2NnUGxsdmxoS1Nfc0VRT1JYUnFUUUxIb3hNa0lNSGNsSXpYaENiamh2bjRwR3fSAaYCQVVfeXFMUE9nYnFVNXlGa1RWNmxuQTN5MVlfUE50NHJEcFh2YzhIQzRuUXkwQmo1T0JmbTlPQ29qY1Q4Sjk2SzduTGJBbzk5d1pJcHpSamRDVHdZSmVkeElseTNUa2JvY0tsSk5ucVBROHhPQ2ZLUi1GSlEyZ1B6VzNYLW9zeTl0TThnVm1XRkk1QTlPVzRYcTNDbGtSOFhyVEcyZGRreW92VnlQWk5aYThsTTdhNzcyWXk2bXpHQTlZeXc5RkZESjhkR0ZVOGFjWmJXQlF6LTQ2STIzdHVrck83cExCVk54eS0zSEVWNlFRS3V6cE55Mk1tTXNiRUdjZ1BsbHZsaEtTX3NFUU9SWFJxVFFMSG94TWtJTUhjbEl6WGhDYmpodm40cEd3?oc=5)
 
 ---
 

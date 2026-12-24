@@ -3,7 +3,7 @@ layout: default
 title: "mental health (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mental health (depression). 35 articles, 2 related drugs."
+description: "Health news about mental health (depression). 37 articles, 2 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about mental health (depression)?">
-<strong>mental health (depression)</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
+<strong>mental health (depression)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “mental health” and l
 </ul>
 </div>
 
-## Related News (35)
+## Related News (37)
+
+### [Genetic risk for depression shows most consistent links to heart and metabolic disease, Nordic-Baltic study finds](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
+
+2026-12-24
+
+Source: [ThinkPol](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
+
+---
+
+### [How Carrie Fisher Changed The Way Hollywood Talked About Mental Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbURFdno5QW1PbDR4dEQzd1JVdFQyQURjQWZDdHJKR3A0UG1vSXhGMXlJWk02bGxtWXN1cGtXNi1aNjVOQjl1Ny1lVDJ5WTNhNUhEYzNqdEV1bkZ2cTF5aFJnWWtPX0o1bUtiZXJ2V09BWjVrSzZJOVVNai1rRnJGdHB3eWtxZEpmN1cwRHoybkN5WXRoQ1IxbjFCVmtEdGg2dEpJMUdR?oc=5)
+
+2026-12-23
+
+Source: [SoaplandTV](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbURFdno5QW1PbDR4dEQzd1JVdFQyQURjQWZDdHJKR3A0UG1vSXhGMXlJWk02bGxtWXN1cGtXNi1aNjVOQjl1Ny1lVDJ5WTNhNUhEYzNqdEV1bkZ2cTF5aFJnWWtPX0o1bUtiZXJ2V09BWjVrSzZJOVVNai1rRnJGdHB3eWtxZEpmN1cwRHoybkN5WXRoQ1IxbjFCVmtEdGg2dEpJMUdR?oc=5)
+
+---
 
 ### [Eating less sugar early in life may protect your mental health for decades - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNVEyMWVUejlnRlVqaWIwcUZzRi1KTE91VlhBcGRxQ0w4cWF2bFZZN3RaZjVhems1ZEs4R1FWdXA4STdvdjRqdXd3VDVBbDFzUjd1Skl0YmcyWHFSREQ3N2YtSkt6TmEteVVodFhHQQ?oc=5)
 

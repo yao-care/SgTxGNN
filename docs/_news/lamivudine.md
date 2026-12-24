@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamivudine. 5 predicted indications."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Lamivudine News
@@ -106,6 +106,16 @@ Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2k1WGVKdHRh
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [The South First](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ210bkhMbC0zVmhiS3JZWDlQZWQ1TzB0WU9rT2ZfRkZJQzFCeW9XaWVPdXpyNlVhS05EcWlVcVJYSThodXBWYklKVENILW1OeTlWU0g4WHVSektLb002TEd3VkszSGZxQzdWX2NiZDh3TDlkUzhsaWRUUHhpeUlRNlpleGhDakNqc01UeFl3aUtIcEF3WGk2UFFVRDdVVkQ3NE5DajBQRGQtd2RsZDZzOExtS0dLQQ?oc=5)
+
+---
+
+### [Gabapentin for Refractory Hepatic Congestive Pain in Advanced Fontan-Associated Liver Disease: A Case Report](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTlJHTXZlSEFjU2dOZ3dGX0htTGNnZlc0Qkl0RE5ZNl92eXFPRHNRVHRBN05yZUtMVlpsZ19STmdVcmVzckhha204My16X04tS2lrM0hLUHZTNGJqcUdXbXJSRkRuYWEyT0tUaEdBZzZURmVhaWFTY2FIWHF6Ny1GYl9JU1R2cjJSeTFzUF9uWnBrMFlJTHFWUk5LLVNMclIySVpzUkpXUFFlQjhGNE9aOXV3V3poT3NUcURnTEIxM2ViX05yNWNTTzIzSFV6Tm8ySHJ3aDk4b0REcjBEcFAzTXpMX3RVcnB5T1QtZDg1bVN4ejlJMkljcg?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Gabapentin</span> <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTlJHTXZlSEFjU2dOZ3dGX0htTGNnZlc0Qkl0RE5ZNl92eXFPRHNRVHRBN05yZUtMVlpsZ19STmdVcmVzckhha204My16X04tS2lrM0hLUHZTNGJqcUdXbXJSRkRuYWEyT0tUaEdBZzZURmVhaWFTY2FIWHF6Ny1GYl9JU1R2cjJSeTFzUF9uWnBrMFlJTHFWUk5LLVNMclIySVpzUkpXUFFlQjhGNE9aOXV3V3poT3NUcURnTEIxM2ViX05yNWNTTzIzSFV6Tm8ySHJ3aDk4b0REcjBEcFAzTXpMX3RVcnB5T1QtZDg1bVN4ejlJMkljcg?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ19JT
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [De Último Minuto](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnVsbGRBTnpEOXE3c3lCZ0NfMmd4VWd5T1VBdjRQUzl0NWhlRjJyTVdHZ2YyYUdHNzdwUGU5X05WWDg0c0lUZEpPaURNU0otYk91dlBLVXZkQTBQVmlSMVpCN3YzRV9OclFEdzFlZ0FBSG1nUHBXYi1JRjBXdE9zWkk0MEM0ZFNmR1NJRzNOZlZwcVBBZUhqVVJIVQ?oc=5)
-
----
-
-### [Abbott Introduces New Hepatitis C Test To Improve Early Detection In India - News Mobile](https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEFGU21URzRkX0VTTTdtbWNEVDZqcXMzbGRBVVUwQUN6TXVWaEd6UU1YblVRbkNYX3lBSmQ1TkRRdVlVelNmVE5nbEtCdUluU2tHbmNlbHpmU1c5dmxxSVlNQTBua2xHY19OTVlNQWJvS2tmSFpDSVkwOVRzcTRzUU8zNFRjdlViTzdkUTR1eW9ZSjNfaXFIdGxERGVQWl9fTUFJelVGM2dhdGds?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [News Mobile](https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEFGU21URzRkX0VTTTdtbWNEVDZqcXMzbGRBVVUwQUN6TXVWaEd6UU1YblVRbkNYX3lBSmQ1TkRRdVlVelNmVE5nbEtCdUluU2tHbmNlbHpmU1c5dmxxSVlNQTBua2xHY19OTVlNQWJvS2tmSFpDSVkwOVRzcTRzUU8zNFRjdlViTzdkUTR1eW9ZSjNfaXFIdGxERGVQWl9fTUFJelVGM2dhdGds?oc=5)
 
 ---
 

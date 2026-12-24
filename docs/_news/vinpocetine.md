@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>31 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>33 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (33)
 
 ### [All Saints Home marks 40 years with shift to more personalised eldercare, expanded dementia care](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
+
+---
+
+### [Using ECG only may fail to detect blocked arteries in heart attacks - Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blocked arteries</span>
+
+<span class="news-basis">Link: “blocked arteries” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
 
 ---
 
@@ -158,6 +168,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Yd3Boem9
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
+
+---
+
+### [Study: Short bursts of vigorous exercise linked to lower dementia risk - Harvard Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTEZubzA1Nm1nVE9VaDZXZzRHeHNQbGhfV3hGemJ1LWFYelhndWtzb0w4SS0zbHdCYkFmTmhrX1Y4YlZ4bU1PSktWck52ZVAzNTZRcFBESGxiUlpRMFdBcmNsUTh1MFVPSmNhQnBXcDdUd0ZNNHo0RDEydmVKOEt6VHNmVWdsT1B4TEVXS3RPUEppc25DMFE4MG5IWjc4akxRNWFIZ0ZEMWFlYlpVVThnZzBn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Harvard Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTEZubzA1Nm1nVE9VaDZXZzRHeHNQbGhfV3hGemJ1LWFYelhndWtzb0w4SS0zbHdCYkFmTmhrX1Y4YlZ4bU1PSktWck52ZVAzNTZRcFBESGxiUlpRMFdBcmNsUTh1MFVPSmNhQnBXcDdUd0ZNNHo0RDEydmVKOEt6VHNmVWdsT1B4TEVXS3RPUEppc25DMFE4MG5IWjc4akxRNWFIZ0ZEMWFlYlpVVThnZzBn?oc=5)
 
 ---
 

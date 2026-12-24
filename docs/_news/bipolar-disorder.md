@@ -3,7 +3,7 @@ layout: default
 title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 11 articles, 3 related drugs."
+description: "Health news about bipolar (bipolar disorder). 17 articles, 3 related drugs."
 permalink: /news/bipolar-disorder/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>17 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,55 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (11)
+## Related News (17)
+
+### [Akhilesh Yadav | 'Gaddar Or Wafadar: Fight Bipolar'](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbXhtMUV4MVBNRkNWTXZBeHo3RnRkWEp6T1p2c2psNVA5YVVDVW1OYmdHUm1BWHZZaDFmYll2M3diQW5mY1Q2ek1ja0VxNXFtU1dYZ3ZkazZ6ZnFPVFZOUUZBMW5TSUdJN3ZRc0dIMUpmRlhFdUJycTBCemtUbTdGYjZoTUtMSXFDUlE?oc=5)
+
+2026-12-24
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbXhtMUV4MVBNRkNWTXZBeHo3RnRkWEp6T1p2c2psNVA5YVVDVW1OYmdHUm1BWHZZaDFmYll2M3diQW5mY1Q2ek1ja0VxNXFtU1dYZ3ZkazZ6ZnFPVFZOUUZBMW5TSUdJN3ZRc0dIMUpmRlhFdUJycTBCemtUbTdGYjZoTUtMSXFDUlE?oc=5)
+
+---
+
+### [Successful Continuation of Lithium Throughout Pregnancy and the Postpartum Period in a Woman With Severe Bipolar Disorder and Recurrent Postpartum Relapse: A Case Report](https://news.google.com/rss/articles/CBMisAJBVV95cUxQRkxHbTdqY3lDUkwxdkV4c2F5NWp5REU3T25RSUVPUGdCRkRaYUgtekN3dzJ2UzVCdUNNNlZ5Zzl4ZjJxdXRvVUt3UVdzd1pVd2JwNkFOOTJmZXhHVFFJc25xclpkV01SQVUzeGpJdzd4TXFMX2JZUUJsejZqdVpEazlKcDFkUDRSVHotZHNQLTZYSXJJWlZ1a2M0bVZiWXRCeFBBQjAxc2FjcVBqejJUWEl2WkxMT0ljaUZXS1hWYVhxYmNnRm93Z1dFUUlqOG03QzQ2Ym5KbmMzaVJ2TGZxVUdCdG9fbHFMb1owQi1ZNGdRc3lvT3diY3RUdXNxMXpFQUtocmd3WFpiZUdzb2RJNmhFa2FYMVNEbDFTWnZETzhOZGtEeUlsMy1sNVZIaEE4?oc=5)
+
+2026-12-24
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisAJBVV95cUxQRkxHbTdqY3lDUkwxdkV4c2F5NWp5REU3T25RSUVPUGdCRkRaYUgtekN3dzJ2UzVCdUNNNlZ5Zzl4ZjJxdXRvVUt3UVdzd1pVd2JwNkFOOTJmZXhHVFFJc25xclpkV01SQVUzeGpJdzd4TXFMX2JZUUJsejZqdVpEazlKcDFkUDRSVHotZHNQLTZYSXJJWlZ1a2M0bVZiWXRCeFBBQjAxc2FjcVBqejJUWEl2WkxMT0ljaUZXS1hWYVhxYmNnRm93Z1dFUUlqOG03QzQ2Ym5KbmMzaVJ2TGZxVUdCdG9fbHFMb1owQi1ZNGdRc3lvT3diY3RUdXNxMXpFQUtocmd3WFpiZUdzb2RJNmhFa2FYMVNEbDFTWnZETzhOZGtEeUlsMy1sNVZIaEE4?oc=5)
+
+---
+
+### [Westland caller requests rescue after not taking bipolar medication, Westland MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWlN0b205NXdPd29qQ210YW50eGYtV3ZJbDlINVY1b1FscWJDeXpTdTY5amFjcXRiM2FtWWFBMjZSUjFkWlBxemhkai1vdFJ6TTFyUWVlaEtiVFJlblVJaGV6d1p5VXRfdGNOSEtqQW9ZUFdscEJnaEl5SzAzR2dBQzFwVS1zdFExLW9HVkVaSmdjUThfXzJZWDMzYURFVnpzYnZ0NFdZM1NJTTNiTmJhQmdnUmpvZkRIclFYcGJqc3dGU1Rwb2d0OUNTdHJjZ01hSVRrekdXcG8?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWlN0b205NXdPd29qQ210YW50eGYtV3ZJbDlINVY1b1FscWJDeXpTdTY5amFjcXRiM2FtWWFBMjZSUjFkWlBxemhkai1vdFJ6TTFyUWVlaEtiVFJlblVJaGV6d1p5VXRfdGNOSEtqQW9ZUFdscEJnaEl5SzAzR2dBQzFwVS1zdFExLW9HVkVaSmdjUThfXzJZWDMzYURFVnpzYnZ0NFdZM1NJTTNiTmJhQmdnUmpvZkRIclFYcGJqc3dGU1Rwb2d0OUNTdHJjZ01hSVRrekdXcG8?oc=5)
+
+---
+
+### [Person with bipolar disorder acting violently at residence, Champaign IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZHBndF9oenNoX0RibFpHb2JiUW9OOGluSjE5MHdxc2pPNnZWQ2hKX1BXTUE0VlpYUWgxU00wdl8xVW1FUGd4dHZ5Q0dUcldrZkpkcVp3Mm1zbU5BWHp3Vm1RcWhrdndkdDRFeUNnd1dTWG91MGZ2ZXBDb2pteGRkOFJOS25MQ3pKWjBLblFzelFXcHVLdXFrMWZsY2E3cHd6eFBVUG0xVFItY2xBakpuX1IyMzctcUZGeEhJRTNyb2hIZkFtN01ncWRhaTlXc0E?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZHBndF9oenNoX0RibFpHb2JiUW9OOGluSjE5MHdxc2pPNnZWQ2hKX1BXTUE0VlpYUWgxU00wdl8xVW1FUGd4dHZ5Q0dUcldrZkpkcVp3Mm1zbU5BWHp3Vm1RcWhrdndkdDRFeUNnd1dTWG91MGZ2ZXBDb2pteGRkOFJOS25MQ3pKWjBLblFzelFXcHVLdXFrMWZsY2E3cHd6eFBVUG0xVFItY2xBakpuX1IyMzctcUZGeEhJRTNyb2hIZkFtN01ncWRhaTlXc0E?oc=5)
+
+---
+
+### [Recent Release, "Inside the Mind of Bipolar," from Christian Faith Publishing Author Crystal D. Damron, Offers an Intimate Account of Living with Bipolar Disorder](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5eHNCS0c2VUlwcDJvRUx4aElYcm1PZmctSGJWOFdzWVpLR01PQ3Q5Sk9Eb2lJVDRnV2NIRDlCV3JIbzM3VENXbS1YLXV3elAy?oc=5)
+
+2026-12-23
+
+Source: [PR.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5eHNCS0c2VUlwcDJvRUx4aElYcm1PZmctSGJWOFdzWVpLR01PQ3Q5Sk9Eb2lJVDRnV2NIRDlCV3JIbzM3VENXbS1YLXV3elAy?oc=5)
+
+---
+
+### [WMass filmmaker’s ‘BrainStorm’ explores life with bipolar disorder](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3BWWEFIYVN1U0tLdFFyMmUzSm1sTm9hYWxTdERsZDBqYlRJc1dMQmp2ZldvWk9Vc0RUS2VHVmVxWXZ2eS1SUjVoeDFJVHBjV2ZXaFlDQUxzOTdFVjBzZ0l2ZVU3enpfeTFWbXN2UDM0RmlWd2VUT0JSU01GU3lMNk5idDZaRXdLQ1FzVWYwZXoxb0lPM0ljTmdjUDFRMGoyTDJMcXgzRURzaDhHQWhlbi1JdVdPY3BZcnpxRDEwNUVCTEk?oc=5)
+
+2026-12-23
+
+Source: [MassLive](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3BWWEFIYVN1U0tLdFFyMmUzSm1sTm9hYWxTdERsZDBqYlRJc1dMQmp2ZldvWk9Vc0RUS2VHVmVxWXZ2eS1SUjVoeDFJVHBjV2ZXaFlDQUxzOTdFVjBzZ0l2ZVU3enpfeTFWbXN2UDM0RmlWd2VUT0JSU01GU3lMNk5idDZaRXdLQ1FzVWYwZXoxb0lPM0ljTmdjUDFRMGoyTDJMcXgzRURzaDhHQWhlbi1JdVdPY3BZcnpxRDEwNUVCTEk?oc=5)
+
+---
 
 ### [Bipolar Depression Clinical Trial Pipeline Analysis: 8+ Key](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
 

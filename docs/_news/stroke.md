@@ -40,6 +40,22 @@ Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQW
 
 ---
 
+### [Combining exercise with RNA therapy boosts stroke recovery in rats](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
+
+2026-12-22
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
+
+---
+
+### [Chonnam National University Researchers Explore Combined Exercise and miRNA Therapy for Stroke Recovery - PR Newswire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMkZiSWQyTzhFcHRxamgyY2lOMEVUcXdvbE5YeVM1TGRlN2dQSmRFZ0FhYmFrNHpfNkpxdEdpOE0zbzZ0TTUzSzJBY0FiTXNlc3MtN0VHSHdXLXc1RG1qMVVjWW9vVUF4NnU5QWV6MThydHhqVEZ0cWVYTUt1MG1vV0dBdmQyNl90WTZsM2JfVElwTlBYaFlibE5fOU8wTUVVX25ndkVCV28wblE5Y1NpcV81dHgzRE9Kb2NURWVlM3l1Q2k0Q0R2VDlWQzdRM2JDTlk5TzQ0U0FQYloycTlyT3lFMHJ6R2JsVXJ0VWtqaXI?oc=5)
+
+2026-12-22
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMkZiSWQyTzhFcHRxamgyY2lOMEVUcXdvbE5YeVM1TGRlN2dQSmRFZ0FhYmFrNHpfNkpxdEdpOE0zbzZ0TTUzSzJBY0FiTXNlc3MtN0VHSHdXLXc1RG1qMVVjWW9vVUF4NnU5QWV6MThydHhqVEZ0cWVYTUt1MG1vV0dBdmQyNl90WTZsM2JfVElwTlBYaFlibE5fOU8wTUVVX25ndkVCV28wblE5Y1NpcV81dHgzRE9Kb2NURWVlM3l1Q2k0Q0R2VDlWQzdRM2JDTlk5TzQ0U0FQYloycTlyT3lFMHJ6R2JsVXJ0VWtqaXI?oc=5)
+
+---
+
 ### [Memoir Traces Survival and Purpose After Maternal Stroke - The Des Moines Register](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdERWbUY0UlNDR0RCTE9ESUNHR3NlOWhyWm5meHdvMmF2c0UxLURRMTE5d0NSTW9GM1N5QXJqN3BjM045Vjc2V0hfdTB1bHVfbjV4THd4blA0VzRuNEFhejFKQ0RTRDV5bGlVLXFoYlJFdXdNVHF0SWNmbm9zSHZQRS1pWEwxNDlYVUxLdXMzQXdTR0FhWk1UQ3AwTHdTR3VLVUkwalR0aERLZjhDRzVlU2RoNENpUGkxdlE?oc=5)
 
 2026-12-19
@@ -77,6 +93,14 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTmVubGxNYj
 2026-12-19
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFNzbWJFWUdRRE5vUTRJaVFLelNfZmhHRVBldXBCTWl1VXdLTjAzNHNXdlVJTmRCb2FfOHQwRk53Z09USzg5UnM2aHZ6QXJoS05lVnNhWXlmSXFxOTJGX2wwS01PNDltd1BOV293RVVWVEhrVnJJSFkydmFDZHdfUVF2Qm16NjVaeU5PUTRIcDM5bDZJeGkzMjN0NDNybmZPOF93SHV3?oc=5)
+
+---
+
+### [A Neck Bone Pinching Her Carotid Caused a 40-Year-Old's Stroke, and a Stent Wasn't the Fix - Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDFVZ2F4VkVUUGR1UFQ4UVpYeUxxdklDb2FSQzZrWk1KeHRfMEZ2UGtST01DOU9ZMk9lVUFEM01lbVVydDVSYU9kZGpielNxZ0NVV09JN1NDVTd1WWx6ZVRpblRienpQeDhpNXNCUmFheGdmQ2pVNnlJNDQ4MEp1b0JITjRsR00?oc=5)
+
+2026-12-18
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDFVZ2F4VkVUUGR1UFQ4UVpYeUxxdklDb2FSQzZrWk1KeHRfMEZ2UGtST01DOU9ZMk9lVUFEM01lbVVydDVSYU9kZGpielNxZ0NVV09JN1NDVTd1WWx6ZVRpblRienpQeDhpNXNCUmFheGdmQ2pVNnlJNDQ4MEp1b0JITjRsR00?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE
 2026-12-10
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUhmNUpwMDRkYmxuRTRiS1lCSjdtdFNCZWRYUndGU2o5dG5hakYtRm91U3AzZWt1R1FYcXN5UU5YRzd1YWh4MkptdkYxbXZhbkc5QWRWX0IwRkFWZFQyS1JIaXc1NDFCUGswVXljM1BKcTNOVUFmOGdHMWhaMndaRGxubWl4akpuTFp3MWNydm5wR2NlYm5senFVSXVMMy1tX0JIb29aVEZKUQ?oc=5)
-
----
-
-### [Doctors warn of stroke risk after elections - Taipei Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE1wTWZESGhWSW9DOHhnamZGeEtFVzdrTnhZU1hPR0w4bFlJcEtXMldLbTVJenl5X2RiczNsWFhmb2hrSVRlcmM5UzlhVzRSZFVhOHIzZlJ3b2xlUWl1bzQ0MVNkU1dBRnYySnpoY1VQR2VKd1p6OXVXRmln?oc=5)
-
-2026-12-10
-
-Source: [Taipei Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE1wTWZESGhWSW9DOHhnamZGeEtFVzdrTnhZU1hPR0w4bFlJcEtXMldLbTVJenl5X2RiczNsWFhmb2hrSVRlcmM5UzlhVzRSZFVhOHIzZlJ3b2xlUWl1bzQ0MVNkU1dBRnYySnpoY1VQR2VKd1p6OXVXRmln?oc=5)
-
----
-
-### [Stroke explained: warning signs, risk factors and prevention (WHO) - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
-
-2026-12-10
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
-
----
-
-### [‘I’m going to be alright’: Murphy speaks publicly for first time since suffering stroke](https://news.google.com/rss/articles/CBMivAFBVV95cUxOek8wcEhvS0l4bUpvTVVGcEd1WUsyMFdUZFhDMmRIdUQza1hjdnpIUS1fRkxreEJidlZzTVlPU0JBUFhiWFk0VkNBbHV4U3cwNWxrdll6SlJyTGgzam5HXzE1aFZQTEh3VFAtLUg1MTIySVZ0bWk3LXFwWndlZ3BXSFZTOFJqX0lMNVNWT2o5RElUX05YZnBUa1BuSzJkTndoLXMwRGFVdUtfTmpxX0NROFlMU3Q2bkoybHllTQ?oc=5)
-
-2026-12-09
-
-Source: [WTNH.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOek8wcEhvS0l4bUpvTVVGcEd1WUsyMFdUZFhDMmRIdUQza1hjdnpIUS1fRkxreEJidlZzTVlPU0JBUFhiWFk0VkNBbHV4U3cwNWxrdll6SlJyTGgzam5HXzE1aFZQTEh3VFAtLUg1MTIySVZ0bWk3LXFwWndlZ3BXSFZTOFJqX0lMNVNWT2o5RElUX05YZnBUa1BuSzJkTndoLXMwRGFVdUtfTmpxX0NROFlMU3Q2bkoybHllTQ?oc=5)
 
 ---
 

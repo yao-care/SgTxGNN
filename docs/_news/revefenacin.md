@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Revefenacin with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (1)</strong>:<ul>
-<li>bronchitis</li>
+<li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/revefenacin/' | relative_url }}">View full drug report →</a></p>
@@ -65,6 +65,16 @@ Source: [Peradaban.id](https://news.google.com/rss/articles/CBMia0FVX3lxTE5zY3Ba
 
 ---
 
+### [Woman with bronchitis transported to hospital in stable condition, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+---
+
 ### [LASUTH trains health workers to improve lung disease diagnosis - Punch Newspapers](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWl5aW1UOUU4Qm9NcHdna01DSmNxNHJZb3JwX1ZtNnJBeUl3Uk1fWHRGeEdWeHlGOER3QmN2X1VmQXU4WkozMlI4SG5UUmlhS21QTVcxR1ZzM2FNYm1EYmZ1SzFWcDVHUXNNZ2stNDlLajJ4RkpzUkpxVHpLOFFjaTNrSS1uR3I5LVZVS1o1SDRCQm8zR1A1WV9B?oc=5)
 
 2026-12-23 <span class="news-indication-tag">lung disease</span>
@@ -72,6 +82,16 @@ Source: [Peradaban.id](https://news.google.com/rss/articles/CBMia0FVX3lxTE5zY3Ba
 <span class="news-basis">Link: “lung disease” → original (approved) indication</span>
 
 Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWl5aW1UOUU4Qm9NcHdna01DSmNxNHJZb3JwX1ZtNnJBeUl3Uk1fWHRGeEdWeHlGOER3QmN2X1VmQXU4WkozMlI4SG5UUmlhS21QTVcxR1ZzM2FNYm1EYmZ1SzFWcDVHUXNNZ2stNDlLajJ4RkpzUkpxVHpLOFFjaTNrSS1uR3I5LVZVS1o1SDRCQm8zR1A1WV9B?oc=5)
+
+---
+
+### [High number of Clark County respiratory illnesses push up wait times at ER](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGQ2LUxpbHhDUnhYaXRWMG5Vdzk5Q3RrTW5JZm84LTlpaEJWajJxOUxaZlE4aG13MnRIVmNBR2d0LW02S3ppWkFjSk1tXzluV2h1anZvSkx0MTduemVqYUEzZFVOdlJubVhMNXF3TlNFVzRGWWJSSnZQeERUZ2FoYnFYVGVWd2prVVhTZlBsdWNsZXVHYW5ZZlBjYkppOTYtOEhMZldQSFV0ZFNaNU9EaG5KYlhvOFRodnJMUi1Jb3prQUVC?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [KATU](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGQ2LUxpbHhDUnhYaXRWMG5Vdzk5Q3RrTW5JZm84LTlpaEJWajJxOUxaZlE4aG13MnRIVmNBR2d0LW02S3ppWkFjSk1tXzluV2h1anZvSkx0MTduemVqYUEzZFVOdlJubVhMNXF3TlNFVzRGWWJSSnZQeERUZ2FoYnFYVGVWd2prVVhTZlBsdWNsZXVHYW5ZZlBjYkppOTYtOEhMZldQSFV0ZFNaNU9EaG5KYlhvOFRodnJMUi1Jb3prQUVC?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYl
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pObU1PUUhoY0FjR0Q3ZnZ5ZEhpdlhpMEFoQTlGcm04VGJ1eElFalZyQThFWVJvQTRmOFp2emE1VVMway1lQVNMZDN6V1lRcGE1eHdzTjRmQldhV1FxMWZtMG1uRU9DZmNvSFpVdHEyQjN2QWRQMHNxc000YWI1c3RPWUxub1poVGxXQ2V4OEJNdkczcGczNUp3?oc=5)
-
----
-
-### [Is AI the Cure for COPD Misdiagnosis? - Patient Care Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ01CQWl0VENMVnF4UldJSWJDaV9aSVZoN3pQSTFka01jckNyWllhN0xienpUVC1TNkZQVWFVV1JfMG12T29nMlktcnZfVzBIZHhzMlBXQllrakFzejhaTmtva2dxeEhramVPWmVQbkIzWjVDekFoaVZIckpPekxBcXNLeko?oc=5)
-
-2026-12-11 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
-
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ01CQWl0VENMVnF4UldJSWJDaV9aSVZoN3pQSTFka01jckNyWllhN0xienpUVC1TNkZQVWFVV1JfMG12T29nMlktcnZfVzBIZHhzMlBXQllrakFzejhaTmtva2dxeEhramVPWmVQbkIzWjVDekFoaVZIckpPekxBcXNLeko?oc=5)
-
----
-
-### [Systematic Review Finds Limited Evidence for Pneumococcal Vaccination in Chronic Respiratory Diseases - Pharmacy Times](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHlNemtoQ0lqdTlnRTFOcDRCTnZnN0lKV09kQ1BqcmkzZmxibWcwazhGVEkzaFl4Slp3bU90OGNLSFg5RldabmNET3pNVm80U28waFJXLVl4c1ZsZmlTYXo4dGg1RTM3Z2lFRFRhMU9nS1pFNGxrZWdXd0x6SGp1UjhlNmpsRUdVSTFVdXJqcGstUE5RQ2hyQjNMOUVqTU9WOVJoZjVKT0M0ZVNxa1hLWmJTdFVmVmVaWm8zeF9WT3RqZHkyTlRkLWNOakhEb1owcEE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHlNemtoQ0lqdTlnRTFOcDRCTnZnN0lKV09kQ1BqcmkzZmxibWcwazhGVEkzaFl4Slp3bU90OGNLSFg5RldabmNET3pNVm80U28waFJXLVl4c1ZsZmlTYXo4dGg1RTM3Z2lFRFRhMU9nS1pFNGxrZWdXd0x6SGp1UjhlNmpsRUdVSTFVdXJqcGstUE5RQ2hyQjNMOUVqTU9WOVJoZjVKT0M0ZVNxa1hLWmJTdFVmVmVaWm8zeF9WT3RqZHkyTlRkLWNOakhEb1owcEE?oc=5)
 
 ---
 

@@ -50,6 +50,26 @@ Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yW
 
 ---
 
+### [Kefah Mokbel: How Much Cardiac Risk Can We Attribute to Modern Breast Cancer Radiotherapy?](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiac</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
+
+---
+
+### [Using ECG only may fail to detect blocked arteries in heart attacks - Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blocked arteries</span>
+
+<span class="news-basis">Link: “blocked arteries” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
+
+---
+
 ### [Naagin Actor Raja Bherwani Dies At 55 After Cardiac Arrest; What Causes The Heart To Stop Suddenly? - Times Now](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGQ0YkRoVDBRYXNwWkhNcU9xYnd3MVdLZXphSXpuLVNoYmZnOXhwNzE2bDRDZGpjblRVZTRvTUprY3Jya3VoSmVoaThZcVpvLTZwbVBabjNUZkxOTTdORXNUUEpFNVREcmstczFQWE9nQ0RzOXdsWk1wekQ1R3JsUGt1aUVSczFjUDdDZ0hadV9hRVBqRjJHTFNKMkQ2NUZXSkVhWjJ5eHU0enhBaDRZQ1VSb0pFOGJidUVKN0RQb1Zqajk4SDRiNm1SSUNucVBOaGhJWlNScE80dXdrX3NwTmpkcmtYQdIB6wFBVV95cUxOdEUzNG1PMEM3M1FjTVhKRDh2SG1ZYjMyQndFLTBqcEdEeGt2Q2JBOHFVSktFUWJfc0k0SGFmMFktazU5djNId241ZFZ4a0RTbDdqN2Iza01ZYzd3aXJ2ZnJaY2RhQUNGaHhPZENMYWM0bnJJcFZFVXhuUmQyYWRLSlBTUi1weTdjdVZLVnVkSTEtWVl2MFZSYXhXYVVPandZOWRBTXFYRjVoYU9vZ0VKVklFNDRvVU1tUG9iOExjMWRKdFFjS2lqX18tLTB5YlJ0SkFkbGNHREFQN2M4LXJfRFRYY3NxdEk5RHZB?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cardiac</span>
@@ -57,6 +77,16 @@ Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yW
 <span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Times Now](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGQ0YkRoVDBRYXNwWkhNcU9xYnd3MVdLZXphSXpuLVNoYmZnOXhwNzE2bDRDZGpjblRVZTRvTUprY3Jya3VoSmVoaThZcVpvLTZwbVBabjNUZkxOTTdORXNUUEpFNVREcmstczFQWE9nQ0RzOXdsWk1wekQ1R3JsUGt1aUVSczFjUDdDZ0hadV9hRVBqRjJHTFNKMkQ2NUZXSkVhWjJ5eHU0enhBaDRZQ1VSb0pFOGJidUVKN0RQb1Zqajk4SDRiNm1SSUNucVBOaGhJWlNScE80dXdrX3NwTmpkcmtYQdIB6wFBVV95cUxOdEUzNG1PMEM3M1FjTVhKRDh2SG1ZYjMyQndFLTBqcEdEeGt2Q2JBOHFVSktFUWJfc0k0SGFmMFktazU5djNId241ZFZ4a0RTbDdqN2Iza01ZYzd3aXJ2ZnJaY2RhQUNGaHhPZENMYWM0bnJJcFZFVXhuUmQyYWRLSlBTUi1weTdjdVZLVnVkSTEtWVl2MFZSYXhXYVVPandZOWRBTXFYRjVoYU9vZ0VKVklFNDRvVU1tUG9iOExjMWRKdFFjS2lqX18tLTB5YlJ0SkFkbGNHREFQN2M4LXJfRFRYY3NxdEk5RHZB?oc=5)
+
+---
+
+### [This Overlooked Fitness Metric May Predict Your Heart Disease Risk](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1hvSElyWnk2Y1M5a2ZCSzVCS2pLVGszLWhmZDBBTW5melJQU0lJZjJIZ3hhUVliZUh0anpMVVJDbUxKNkdmNVg2TUhwWUgwSTlOQVBaal8zSnRZazI0X0NvdDUtU1dyLXduUVZXZEhkSmRUY2tiRF9OMjV5bFNiX3hQYjR2NW1STVNNZjFrb3ROb1JWRTJpM2FmMG9RcTBURzJRdVIxM3pYOWpzaUVYSDBQMk8xTmxsTVZXNVNUMTVUVHhX?oc=5)
+
+2026-12-21 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1hvSElyWnk2Y1M5a2ZCSzVCS2pLVGszLWhmZDBBTW5melJQU0lJZjJIZ3hhUVliZUh0anpMVVJDbUxKNkdmNVg2TUhwWUgwSTlOQVBaal8zSnRZazI0X0NvdDUtU1dyLXduUVZXZEhkSmRUY2tiRF9OMjV5bFNiX3hQYjR2NW1STVNNZjFrb3ROb1JWRTJpM2FmMG9RcTBURzJRdVIxM3pYOWpzaUVYSDBQMk8xTmxsTVZXNVNUMTVUVHhX?oc=5)
 
 ---
 
@@ -87,6 +117,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTU
 <span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3UlhhZG9QY3A1N0tya3F0Q05YOFBLdWZzekNEbUFhaWZvRXkyN0RUTHI4NWtSa0NQT3F3T0FJRUNFd2JMblVEXzZDdmFRVmdyVUY1LXRhTmFQYzFwZ2ttbDlWZnhMV2FQMUN6WWJaYWNMZHUwMTRXMXU4Ri1MNEVhY0p3blkxQTRtRzc1RHZrNmZBRFB5dnJFekVlTERlWDh1Tmk4SVlCM3ZEa2xvVnQxM3BWM2NVRjMtbGxtNA?oc=5)
+
+---
+
+### [Samaritan plans March opening for $12 million cardiac lab in Watertown](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWW1KM0c0Qms5LVFHT20xZ01nV1VKRUJWbUZDaVBnSldiNE9EUWNEOU1iZ2NxOU5RODZpam0zemJadlA5dHc4cTkyWHQydk9jcml1SzNWQS1CcXgwNnl5T28xQ0NBeXhQZVlUSzBIOHJNMUVhUVZJQkt4cDVKWnpXLWJhemRBZ1RqMmNHRDZEeGlFRHFTQlRfamlGa2NweUV2SUlRNmZKaDJiVWtnYVM2SFdGYnBZREV0OUFmX3draEZRcXVaWHhlUlFlbk96NE1xeUJubjNPV1NGOXc1UnAwMHBJb3h1Wnp1aFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [nny360.com](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWW1KM0c0Qms5LVFHT20xZ01nV1VKRUJWbUZDaVBnSldiNE9EUWNEOU1iZ2NxOU5RODZpam0zemJadlA5dHc4cTkyWHQydk9jcml1SzNWQS1CcXgwNnl5T28xQ0NBeXhQZVlUSzBIOHJNMUVhUVZJQkt4cDVKWnpXLWJhemRBZ1RqMmNHRDZEeGlFRHFTQlRfamlGa2NweUV2SUlRNmZKaDJiVWtnYVM2SFdGYnBZREV0OUFmX3draEZRcXVaWHhlUlFlbk96NE1xeUJubjNPV1NGOXc1UnAwMHBJb3h1Wnp1aFE?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Source: [Healthcare | Ascension](https://news.google.com/rss/articles/CBMi4wFBVV
 <span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSUtmQjVNWGVQVHZ6TzFFQk4tSTEtUU9WcTE3OHNIUU1FSkVybFpSV1NtZUxvX2xNS2hrYVdITnZ3Rk13WS1BTTRWLWxWdGpmNGQzazZGYmNpa05aMjFLclhjLUZBYTlJRkRIR3c3TnhBampKN1YzaDluMzkzd3pTYWxBOExQaG9COTJCODNIMXpMTk8xYWtEQXZNQTZEN2xvWGJwT21IcV9NRnFKdkZXQzRxS3VhZFhZOVhEVDVxTFE4Mzda?oc=5)
-
----
-
-### [Association of Global and Segmental Longitudinal Strain With Angiographic Characteristics of Coronary Artery Disease in Preserved Left Ventricular Ejection Fraction](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNOFZnUnZqVDBjNXZGaHlYSkJUWFJLN0dJWVVhRXU4SWR3R3E1SnRVX1BrcDRUNXFWem56WDhyZGd3WFFIX21rRk4tRnFMdmFVcmplNGVLdVRqamQwbmFHUEhpczZqMDM4MmtMdXJ3VFZkQUFwRU82TkEyNDNDSDlOcml1MlR5UHRyVnBfamRPVF9EV3ZBU05kWGttX2FlQ29JdW9EUW5JMDROMWJtakY1QkQ5OVRPcEVfZ2o5bFRjbHlOQlR2T0V5SEszdjhQaHJLVmFSWG9TY01CUnBnZkVjRzBLOVg0VEQyTHhtSDRUc0ZpblAwME5nNkRuUkdhdi05Q2NnMkZ6SjlJMWhSeVRxMkRJWlk1cGxQWVdhR09CS2huekE0S05fUHFoWQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">coronary artery disease</span>
-
-<span class="news-basis">Link: “coronary artery disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNOFZnUnZqVDBjNXZGaHlYSkJUWFJLN0dJWVVhRXU4SWR3R3E1SnRVX1BrcDRUNXFWem56WDhyZGd3WFFIX21rRk4tRnFMdmFVcmplNGVLdVRqamQwbmFHUEhpczZqMDM4MmtMdXJ3VFZkQUFwRU82TkEyNDNDSDlOcml1MlR5UHRyVnBfamRPVF9EV3ZBU05kWGttX2FlQ29JdW9EUW5JMDROMWJtakY1QkQ5OVRPcEVfZ2o5bFRjbHlOQlR2T0V5SEszdjhQaHJLVmFSWG9TY01CUnBnZkVjRzBLOVg0VEQyTHhtSDRUc0ZpblAwME5nNkRuUkdhdi05Q2NnMkZ6SjlJMWhSeVRxMkRJWlk1cGxQWVdhR09CS2huekE0S05fUHFoWQ?oc=5)
-
----
-
-### [Where Bumetanide Nasal Spray Fits in Heart Failure: Andrew Ambrosy, MD - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5)
-
-2026-12-11 <span class="news-drug-tag">Bumetanide</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5)
-
----
-
-### [Closing the research gaps in pediatric heart failure: from the 2025 ISHLT guideline to an actionable research roadmap](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rZFJzU0tjOVlEa2w2UVNFM2xyLXktNjBPb09xaUNCSnFaMVN6TF84SGs2TVlmeHN4SUJHdG9mSzZQR1o5MGRpR2JiQVlhb0lTbTVaTktBMHBtbDd1MGFF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rZFJzU0tjOVlEa2w2UVNFM2xyLXktNjBPb09xaUNCSnFaMVN6TF84SGs2TVlmeHN4SUJHdG9mSzZQR1o5MGRpR2JiQVlhb0lTbTVaTktBMHBtbDd1MGFF?oc=5)
-
----
-
-### [Exercise as medicine: Cardiac rehab as a core treatment for heart disease - VCU Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWJMWjh3V0FuOGhoa3F1MkdZZkdEdWdpQjFfVFFINXdnWWdoUzBhSTVWalNqVjQ2Y1RMeG9OVDQ2cFl4UElRQThkOWM1U3NDM0NqNFpnNzViQ3NleDc4Q3hQTzNsaEhBakFLeTN6c3VlR195SVpIZHRSX2RnTlE4OXd5b3BtWXF6M3BKazUyeFRqLW1HZUNfU1Myck5kTTFIN1BfZHpmOA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [VCU Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWJMWjh3V0FuOGhoa3F1MkdZZkdEdWdpQjFfVFFINXdnWWdoUzBhSTVWalNqVjQ2Y1RMeG9OVDQ2cFl4UElRQThkOWM1U3NDM0NqNFpnNzViQ3NleDc4Q3hQTzNsaEhBakFLeTN6c3VlR195SVpIZHRSX2RnTlE4OXd5b3BtWXF6M3BKazUyeFRqLW1HZUNfU1Myck5kTTFIN1BfZHpmOA?oc=5)
 
 ---
 

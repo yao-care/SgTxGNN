@@ -75,6 +75,16 @@ Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMimgFBVV95cUxN
 
 ---
 
+### [High number of Clark County respiratory illnesses push up wait times at ER](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGQ2LUxpbHhDUnhYaXRWMG5Vdzk5Q3RrTW5JZm84LTlpaEJWajJxOUxaZlE4aG13MnRIVmNBR2d0LW02S3ppWkFjSk1tXzluV2h1anZvSkx0MTduemVqYUEzZFVOdlJubVhMNXF3TlNFVzRGWWJSSnZQeERUZ2FoYnFYVGVWd2prVVhTZlBsdWNsZXVHYW5ZZlBjYkppOTYtOEhMZldQSFV0ZFNaNU9EaG5KYlhvOFRodnJMUi1Jb3prQUVC?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [KATU](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGQ2LUxpbHhDUnhYaXRWMG5Vdzk5Q3RrTW5JZm84LTlpaEJWajJxOUxaZlE4aG13MnRIVmNBR2d0LW02S3ppWkFjSk1tXzluV2h1anZvSkx0MTduemVqYUEzZFVOdlJubVhMNXF3TlNFVzRGWWJSSnZQeERUZ2FoYnFYVGVWd2prVVhTZlBsdWNsZXVHYW5ZZlBjYkppOTYtOEhMZldQSFV0ZFNaNU9EaG5KYlhvOFRodnJMUi1Jb3prQUVC?oc=5)
+
+---
+
 ### [Living With Lung Disease: Tips To Support Your Health - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiekFVX3lxTFA0RXJlWnoxYkpTaE1obTdlWGU5T3JxX2dUOE1pSWpkNnU1MURRWFBGcDdaSFVoS2lDVk1QaTBubUpFYlFJR0xIU2hZWHpRdlNXRk1FNHUxRHJfUzMybjNOems1RUF6TlZaM0ktdFBKeHFmVkhCcUNDLUh3?oc=5)
 
 2026-12-23 <span class="news-indication-tag">lung disease</span>
@@ -522,16 +532,6 @@ Source: [American Lung Association](https://news.google.com/rss/articles/CBMiZkF
 <span class="news-basis">Link: “copd” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
-
----
-
-### [77-year-old man with dementia and COPD very weak at home, Prospect KY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
-
-2026-12-13 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
 
 ---
 

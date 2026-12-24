@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Voxilaprevir. 10 predicted indications."
 permalink: /news/voxilaprevir/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Voxilaprevir News
@@ -111,6 +111,16 @@ Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2k1WGVKdHRh
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [The South First](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ210bkhMbC0zVmhiS3JZWDlQZWQ1TzB0WU9rT2ZfRkZJQzFCeW9XaWVPdXpyNlVhS05EcWlVcVJYSThodXBWYklKVENILW1OeTlWU0g4WHVSektLb002TEd3VkszSGZxQzdWX2NiZDh3TDlkUzhsaWRUUHhpeUlRNlpleGhDakNqc01UeFl3aUtIcEF3WGk2UFFVRDdVVkQ3NE5DajBQRGQtd2RsZDZzOExtS0dLQQ?oc=5)
+
+---
+
+### [Gabapentin for Refractory Hepatic Congestive Pain in Advanced Fontan-Associated Liver Disease: A Case Report](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTlJHTXZlSEFjU2dOZ3dGX0htTGNnZlc0Qkl0RE5ZNl92eXFPRHNRVHRBN05yZUtMVlpsZ19STmdVcmVzckhha204My16X04tS2lrM0hLUHZTNGJqcUdXbXJSRkRuYWEyT0tUaEdBZzZURmVhaWFTY2FIWHF6Ny1GYl9JU1R2cjJSeTFzUF9uWnBrMFlJTHFWUk5LLVNMclIySVpzUkpXUFFlQjhGNE9aOXV3V3poT3NUcURnTEIxM2ViX05yNWNTTzIzSFV6Tm8ySHJ3aDk4b0REcjBEcFAzTXpMX3RVcnB5T1QtZDg1bVN4ejlJMkljcg?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Gabapentin</span> <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTlJHTXZlSEFjU2dOZ3dGX0htTGNnZlc0Qkl0RE5ZNl92eXFPRHNRVHRBN05yZUtMVlpsZ19STmdVcmVzckhha204My16X04tS2lrM0hLUHZTNGJqcUdXbXJSRkRuYWEyT0tUaEdBZzZURmVhaWFTY2FIWHF6Ny1GYl9JU1R2cjJSeTFzUF9uWnBrMFlJTHFWUk5LLVNMclIySVpzUkpXUFFlQjhGNE9aOXV3V3poT3NUcURnTEIxM2ViX05yNWNTTzIzSFV6Tm8ySHJ3aDk4b0REcjBEcFAzTXpMX3RVcnB5T1QtZDg1bVN4ejlJMkljcg?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnJ5VEhFUl
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ19JT1lQZUdmM0RsS2dEeEtMUWM2S1ZYT2xqWm90YnNHb2VyRGFaM2ZnMVQ2alM0U2N2MG1lQ0ZOdElMbzNJWVhIUFhFVDk1NXRsbVljLUpZNEhJSDN4MlFVaUExZ0pUSjZ3VmJ5OUFYb0p6S2NYc05rXzFQMmtFcmMtMlRuQ2ZpQURuZXhacXQyN3VOdjU3T1JsNkNIWXVWT1RjSDdfSGM1VFUyNkNVWGNfYjRTSHB3V01oOXUzY3B0RmpKSS1YTERWY0RJMnBzTFVQdzltMGNJcm1DVGNlZ0F3?oc=5) · [Benzinga](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZjNHdVVFd2VSbDZxMVpmaDV5SjdBellqZ29JUTFPbG9pdmtPZzJIMVUtWVpCMnJveWV0c0xna2xXZU5UZHYwWU1mU1dmdGU4YUllTC1DSVFrMnAxN09SX245aWJFMkp1OFhzZXYyUzA0dlQ4Qnl5QTBHWE9LUFpwUjFKandva3JvRmdJNmJ1Vm5CMEhYb2NuUDNROXp2VjBYUEkxLWNGWGp1RW9LbF9OdTlmZjZhYnFEY1pCci1hbnpRYWI0VVZTZ2M1T2s1SkcyNldTS0hucG0wQkZ4MkE?oc=5)
-
----
-
-### [Hepatitis B in New York: reported cases down by 16% - De Último Minuto](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnVsbGRBTnpEOXE3c3lCZ0NfMmd4VWd5T1VBdjRQUzl0NWhlRjJyTVdHZ2YyYUdHNzdwUGU5X05WWDg0c0lUZEpPaURNU0otYk91dlBLVXZkQTBQVmlSMVpCN3YzRV9OclFEdzFlZ0FBSG1nUHBXYi1JRjBXdE9zWkk0MEM0ZFNmR1NJRzNOZlZwcVBBZUhqVVJIVQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [De Último Minuto](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnVsbGRBTnpEOXE3c3lCZ0NfMmd4VWd5T1VBdjRQUzl0NWhlRjJyTVdHZ2YyYUdHNzdwUGU5X05WWDg0c0lUZEpPaURNU0otYk91dlBLVXZkQTBQVmlSMVpCN3YzRV9OclFEdzFlZ0FBSG1nUHBXYi1JRjBXdE9zWkk0MEM0ZFNmR1NJRzNOZlZwcVBBZUhqVVJIVQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dupilumab. 9 predicted indications."
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Dupilumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Dupilumab?">
-<strong>Dupilumab</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Dupilumab</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Dupilumab with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>bronchitis</li>
+<li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>acne keloid</li>
 <li>exanthem (disease)</li>
 <li>neonatal dermatomyositis</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dupilumab with the latest he
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Woman with bronchitis transported to hospital in stable condition, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+---
 
 ### [Dupixent® (dupilumab) Approved as the First Biologic Medicine in Japan to Treat Young Children with Chronic Spontaneous Urticaria (CSU) - The Manila Times](https://news.google.com/rss/articles/CBMirAJBVV95cUxQLWhkc1lGQ0UtM0pLY0NiZUY4ZjVaaEtSWl84VXdJc3NwV3ZqTUNVcER0eGttRHIyTmU4QW5mS3BmcVNtZ08tQjZQN095eUVqOWhRTmJPSFM0MnlxM2xoVWtHY3QzXzNfNExVSVE3cVEwY25tTlhOSmFJaFdaVGliTDEwRWQyR2lKRHVickVYZm5wVm5GczluOGh1YnNDV2o5SUhqcm1XSkR2Q2NDTkRMaWItV25peDdlNWc5MmtURXcyNlFWbGs1LXhOeFBoUUZwLXdvR21WYzJ3YmFEa2xfNVdmX0dMQVZCWXhmUU1YOENiWXFha1YySGpNV0xPQ3pGZlRuR0NMRTZyZVRfTEpwU2pvcWhHNEFpQTVqV0pOc1pFbkhkeUtoZWJsWHHSAbICQVVfeXFMTmk4aTJ6NWNlc3FERUlMVjNvSGZxeXByaWVlUXF4eVJBekxKdUhlLXpSbEZibDEwSWoxNU9ZZ05wVDdiNHFndDFMUGcxQWo4cmd3QVp3aElOT3JaUlNyM05pU0RxSzJScGRNLXZnMHJoV3k5UTZWQ3pzOXpWR3JjR3dBaFhSX2lpMVVJMXpadnpuVHhJNUdyRFVESXNQU2U1LTI2ZWh1bEk1YmZVR3NPWm9mVHlyMC1wZ2tCWlc1ZHZ4dV9rTHZnUTBiN1RMSGJKTmJzaVVBdzBQdkx4bHFHR3lQWmY2WnBSa0RTOHNQTjdzZDdhb0JlbmltUGNlakxPMGdZS3paV2ZBb1hoRVl3eVJWM0VhNC0tZkRWTk1LWFkxLUhOdUJKLWVLVUE3dkVOSFhn?oc=5)
 

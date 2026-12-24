@@ -65,6 +65,14 @@ Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMimgFBVV95cUxN
 
 ---
 
+### [High number of Clark County respiratory illnesses push up wait times at ER](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGQ2LUxpbHhDUnhYaXRWMG5Vdzk5Q3RrTW5JZm84LTlpaEJWajJxOUxaZlE4aG13MnRIVmNBR2d0LW02S3ppWkFjSk1tXzluV2h1anZvSkx0MTduemVqYUEzZFVOdlJubVhMNXF3TlNFVzRGWWJSSnZQeERUZ2FoYnFYVGVWd2prVVhTZlBsdWNsZXVHYW5ZZlBjYkppOTYtOEhMZldQSFV0ZFNaNU9EaG5KYlhvOFRodnJMUi1Jb3prQUVC?oc=5)
+
+2026-12-23
+
+Source: [KATU](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGQ2LUxpbHhDUnhYaXRWMG5Vdzk5Q3RrTW5JZm84LTlpaEJWajJxOUxaZlE4aG13MnRIVmNBR2d0LW02S3ppWkFjSk1tXzluV2h1anZvSkx0MTduemVqYUEzZFVOdlJubVhMNXF3TlNFVzRGWWJSSnZQeERUZ2FoYnFYVGVWd2prVVhTZlBsdWNsZXVHYW5ZZlBjYkppOTYtOEhMZldQSFV0ZFNaNU9EaG5KYlhvOFRodnJMUi1Jb3prQUVC?oc=5)
+
+---
+
 ### [Living With Lung Disease: Tips To Support Your Health - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiekFVX3lxTFA0RXJlWnoxYkpTaE1obTdlWGU5T3JxX2dUOE1pSWpkNnU1MURRWFBGcDdaSFVoS2lDVk1QaTBubUpFYlFJR0xIU2hZWHpRdlNXRk1FNHUxRHJfUzMybjNOems1RUF6TlZaM0ktdFBKeHFmVkhCcUNDLUh3?oc=5)
 
 2026-12-23
@@ -422,14 +430,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pObU1
 2026-12-11
 
 Source: [Patient Care Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ01CQWl0VENMVnF4UldJSWJDaV9aSVZoN3pQSTFka01jckNyWllhN0xienpUVC1TNkZQVWFVV1JfMG12T29nMlktcnZfVzBIZHhzMlBXQllrakFzejhaTmtva2dxeEhramVPWmVQbkIzWjVDekFoaVZIckpPekxBcXNLeko?oc=5)
-
----
-
-### [Systematic Review Finds Limited Evidence for Pneumococcal Vaccination in Chronic Respiratory Diseases - Pharmacy Times](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHlNemtoQ0lqdTlnRTFOcDRCTnZnN0lKV09kQ1BqcmkzZmxibWcwazhGVEkzaFl4Slp3bU90OGNLSFg5RldabmNET3pNVm80U28waFJXLVl4c1ZsZmlTYXo4dGg1RTM3Z2lFRFRhMU9nS1pFNGxrZWdXd0x6SGp1UjhlNmpsRUdVSTFVdXJqcGstUE5RQ2hyQjNMOUVqTU9WOVJoZjVKT0M0ZVNxa1hLWmJTdFVmVmVaWm8zeF9WT3RqZHkyTlRkLWNOakhEb1owcEE?oc=5)
-
-2026-12-11
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHlNemtoQ0lqdTlnRTFOcDRCTnZnN0lKV09kQ1BqcmkzZmxibWcwazhGVEkzaFl4Slp3bU90OGNLSFg5RldabmNET3pNVm80U28waFJXLVl4c1ZsZmlTYXo4dGg1RTM3Z2lFRFRhMU9nS1pFNGxrZWdXd0x6SGp1UjhlNmpsRUdVSTFVdXJqcGstUE5RQ2hyQjNMOUVqTU9WOVJoZjVKT0M0ZVNxa1hLWmJTdFVmVmVaWm8zeF9WT3RqZHkyTlRkLWNOakhEb1owcEE?oc=5)
 
 ---
 

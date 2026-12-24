@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about cardiac (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # cardiac (heart disease) News
@@ -32,11 +32,27 @@ This page brings together the latest health news about “cardiac” and lists t
 
 ## Related News (50)
 
+### [Kefah Mokbel: How Much Cardiac Risk Can We Attribute to Modern Breast Cancer Radiotherapy?](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
+
+2026-12-23
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
+
+---
+
 ### [Naagin Actor Raja Bherwani Dies At 55 After Cardiac Arrest; What Causes The Heart To Stop Suddenly? - Times Now](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGQ0YkRoVDBRYXNwWkhNcU9xYnd3MVdLZXphSXpuLVNoYmZnOXhwNzE2bDRDZGpjblRVZTRvTUprY3Jya3VoSmVoaThZcVpvLTZwbVBabjNUZkxOTTdORXNUUEpFNVREcmstczFQWE9nQ0RzOXdsWk1wekQ1R3JsUGt1aUVSczFjUDdDZ0hadV9hRVBqRjJHTFNKMkQ2NUZXSkVhWjJ5eHU0enhBaDRZQ1VSb0pFOGJidUVKN0RQb1Zqajk4SDRiNm1SSUNucVBOaGhJWlNScE80dXdrX3NwTmpkcmtYQdIB6wFBVV95cUxOdEUzNG1PMEM3M1FjTVhKRDh2SG1ZYjMyQndFLTBqcEdEeGt2Q2JBOHFVSktFUWJfc0k0SGFmMFktazU5djNId241ZFZ4a0RTbDdqN2Iza01ZYzd3aXJ2ZnJaY2RhQUNGaHhPZENMYWM0bnJJcFZFVXhuUmQyYWRLSlBTUi1weTdjdVZLVnVkSTEtWVl2MFZSYXhXYVVPandZOWRBTXFYRjVoYU9vZ0VKVklFNDRvVU1tUG9iOExjMWRKdFFjS2lqX18tLTB5YlJ0SkFkbGNHREFQN2M4LXJfRFRYY3NxdEk5RHZB?oc=5)
 
 2026-12-21
 
 Source: [Times Now](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGQ0YkRoVDBRYXNwWkhNcU9xYnd3MVdLZXphSXpuLVNoYmZnOXhwNzE2bDRDZGpjblRVZTRvTUprY3Jya3VoSmVoaThZcVpvLTZwbVBabjNUZkxOTTdORXNUUEpFNVREcmstczFQWE9nQ0RzOXdsWk1wekQ1R3JsUGt1aUVSczFjUDdDZ0hadV9hRVBqRjJHTFNKMkQ2NUZXSkVhWjJ5eHU0enhBaDRZQ1VSb0pFOGJidUVKN0RQb1Zqajk4SDRiNm1SSUNucVBOaGhJWlNScE80dXdrX3NwTmpkcmtYQdIB6wFBVV95cUxOdEUzNG1PMEM3M1FjTVhKRDh2SG1ZYjMyQndFLTBqcEdEeGt2Q2JBOHFVSktFUWJfc0k0SGFmMFktazU5djNId241ZFZ4a0RTbDdqN2Iza01ZYzd3aXJ2ZnJaY2RhQUNGaHhPZENMYWM0bnJJcFZFVXhuUmQyYWRLSlBTUi1weTdjdVZLVnVkSTEtWVl2MFZSYXhXYVVPandZOWRBTXFYRjVoYU9vZ0VKVklFNDRvVU1tUG9iOExjMWRKdFFjS2lqX18tLTB5YlJ0SkFkbGNHREFQN2M4LXJfRFRYY3NxdEk5RHZB?oc=5)
+
+---
+
+### [This Overlooked Fitness Metric May Predict Your Heart Disease Risk](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1hvSElyWnk2Y1M5a2ZCSzVCS2pLVGszLWhmZDBBTW5melJQU0lJZjJIZ3hhUVliZUh0anpMVVJDbUxKNkdmNVg2TUhwWUgwSTlOQVBaal8zSnRZazI0X0NvdDUtU1dyLXduUVZXZEhkSmRUY2tiRF9OMjV5bFNiX3hQYjR2NW1STVNNZjFrb3ROb1JWRTJpM2FmMG9RcTBURzJRdVIxM3pYOWpzaUVYSDBQMk8xTmxsTVZXNVNUMTVUVHhX?oc=5)
+
+2026-12-21
+
+Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1hvSElyWnk2Y1M5a2ZCSzVCS2pLVGszLWhmZDBBTW5melJQU0lJZjJIZ3hhUVliZUh0anpMVVJDbUxKNkdmNVg2TUhwWUgwSTlOQVBaal8zSnRZazI0X0NvdDUtU1dyLXduUVZXZEhkSmRUY2tiRF9OMjV5bFNiX3hQYjR2NW1STVNNZjFrb3ROb1JWRTJpM2FmMG9RcTBURzJRdVIxM3pYOWpzaUVYSDBQMk8xTmxsTVZXNVNUMTVUVHhX?oc=5)
 
 ---
 
@@ -61,6 +77,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTU
 2026-12-20
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3UlhhZG9QY3A1N0tya3F0Q05YOFBLdWZzekNEbUFhaWZvRXkyN0RUTHI4NWtSa0NQT3F3T0FJRUNFd2JMblVEXzZDdmFRVmdyVUY1LXRhTmFQYzFwZ2ttbDlWZnhMV2FQMUN6WWJaYWNMZHUwMTRXMXU4Ri1MNEVhY0p3blkxQTRtRzc1RHZrNmZBRFB5dnJFekVlTERlWDh1Tmk4SVlCM3ZEa2xvVnQxM3BWM2NVRjMtbGxtNA?oc=5)
+
+---
+
+### [Samaritan plans March opening for $12 million cardiac lab in Watertown](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWW1KM0c0Qms5LVFHT20xZ01nV1VKRUJWbUZDaVBnSldiNE9EUWNEOU1iZ2NxOU5RODZpam0zemJadlA5dHc4cTkyWHQydk9jcml1SzNWQS1CcXgwNnl5T28xQ0NBeXhQZVlUSzBIOHJNMUVhUVZJQkt4cDVKWnpXLWJhemRBZ1RqMmNHRDZEeGlFRHFTQlRfamlGa2NweUV2SUlRNmZKaDJiVWtnYVM2SFdGYnBZREV0OUFmX3draEZRcXVaWHhlUlFlbk96NE1xeUJubjNPV1NGOXc1UnAwMHBJb3h1Wnp1aFE?oc=5)
+
+2026-12-20
+
+Source: [nny360.com](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWW1KM0c0Qms5LVFHT20xZ01nV1VKRUJWbUZDaVBnSldiNE9EUWNEOU1iZ2NxOU5RODZpam0zemJadlA5dHc4cTkyWHQydk9jcml1SzNWQS1CcXgwNnl5T28xQ0NBeXhQZVlUSzBIOHJNMUVhUVZJQkt4cDVKWnpXLWJhemRBZ1RqMmNHRDZEeGlFRHFTQlRfamlGa2NweUV2SUlRNmZKaDJiVWtnYVM2SFdGYnBZREV0OUFmX3draEZRcXVaWHhlUlFlbk96NE1xeUJubjNPV1NGOXc1UnAwMHBJb3h1Wnp1aFE?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rZFJzU0tjOV
 2026-12-11
 
 Source: [VCU Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWJMWjh3V0FuOGhoa3F1MkdZZkdEdWdpQjFfVFFINXdnWWdoUzBhSTVWalNqVjQ2Y1RMeG9OVDQ2cFl4UElRQThkOWM1U3NDM0NqNFpnNzViQ3NleDc4Q3hQTzNsaEhBakFLeTN6c3VlR195SVpIZHRSX2RnTlE4OXd5b3BtWXF6M3BKazUyeFRqLW1HZUNfU1Myck5kTTFIN1BfZHpmOA?oc=5)
-
----
-
-### [Oura’s Smart Ring Gets a Role in a Federal Heart Failure AI Push - Medical Product Outsourcing](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWN5VVV5N29YVXdlR2tpa1VzNjhZa29XN2hTYV9KbTc5cFprbngyb09hc1EtajYxUG1yWVdNMmlsVlJSR2toRVBENTJfMU43ajdzaGpFN19JRUR6RnFkdkNXM3ZSMnB6M3JmV1ZYYmIwRndqTlIwdko1ZWwwY25yLW9oOGljLVNVc1VCbzV4WmJWVVB0Z1ptYUNNMHV3eE1kZ3ZRMw?oc=5)
-
-2026-12-11
-
-Source: [Medical Product Outsourcing](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWN5VVV5N29YVXdlR2tpa1VzNjhZa29XN2hTYV9KbTc5cFprbngyb09hc1EtajYxUG1yWVdNMmlsVlJSR2toRVBENTJfMU43ajdzaGpFN19JRUR6RnFkdkNXM3ZSMnB6M3JmV1ZYYmIwRndqTlIwdko1ZWwwY25yLW9oOGljLVNVc1VCbzV4WmJWVVB0Z1ptYUNNMHV3eE1kZ3ZRMw?oc=5)
-
----
-
-### [Varipulse: specialized technology for the treatment of cardiac arrhythmias - Fundación Valle del Lili](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXpIZUd0OGRsSFZ4LXVINWVaeUYyUUNWbmlUWFNQc3JHM3lOa2JvZTc4eEVUWGNOazM0OEhsWVRMUnBJeWtvNVI2bWtKSC1FNDhqN2JfNTliekVEX2pPcERJOVdURVIwX1JsODFXSnROTzhyaWdsTDdTdkJ5N2RYbnAweE9MOExmRXZyLUZ3U2R5Q29tSW5RZFVBMWhGb09CclkxRA?oc=5)
-
-2026-12-11
-
-Source: [Fundación Valle del Lili](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXpIZUd0OGRsSFZ4LXVINWVaeUYyUUNWbmlUWFNQc3JHM3lOa2JvZTc4eEVUWGNOazM0OEhsWVRMUnBJeWtvNVI2bWtKSC1FNDhqN2JfNTliekVEX2pPcERJOVdURVIwX1JsODFXSnROTzhyaWdsTDdTdkJ5N2RYbnAweE9MOExmRXZyLUZ3U2R5Q29tSW5RZFVBMWhGb09CclkxRA?oc=5)
-
----
-
-### [Wilt Chamberlain Cause of Death: Congestive Heart Failure at 63 - The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5)
-
-2026-12-11
-
-Source: [The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5)
 
 ---
 
