@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Terlipressin. 7 predicted indications."
 permalink: /news/terlipressin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Terlipressin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Terlipressin?">
-<strong>Terlipressin</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
+<strong>Terlipressin</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Terlipressin with the latest
 <p><a href="{{ '/drugs/terlipressin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
+
+---
+
+### [Blood markers point to a new way to assess pulmonary hypertension risk - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM21XX0lwWXJLaDdsZkc4Nk9PRGViN2JFLUxHa0VpbDFWaC1kLU5VTDVsOGpTNW9uX2FQbXgwTUlnZ25aaTVqOTl2alppZ2p6OV90UGluX0VhR2poWFpWMVhtb0RtVWoxVEI2Vi1LSEhHUjBwSVBzRXBQSE1vN21mejJBZ1pfZFU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM21XX0lwWXJLaDdsZkc4Nk9PRGViN2JFLUxHa0VpbDFWaC1kLU5VTDVsOGpTNW9uX2FQbXgwTUlnZ25aaTVqOTl2alppZ2p6OV90UGluX0VhR2poWFpWMVhtb0RtVWoxVEI2Vi1LSEhHUjBwSVBzRXBQSE1vN21mejJBZ1pfZFU?oc=5)
+
+---
 
 ### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
 

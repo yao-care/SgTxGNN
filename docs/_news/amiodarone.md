@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amiodarone. 9 predicted indications."
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Amiodarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Amiodarone?">
-<strong>Amiodarone</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
+<strong>Amiodarone</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Amiodarone with the latest h
 <p><a href="{{ '/drugs/amiodarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (37)
+
+### [Childhood adversity linked to rheumatoid arthritis in later life among 44,000 Canadians - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+---
+
+### [5 mistakes in cold weather that trigger acute gout attacks.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
+
+---
+
+### [Chinese Study Maps Children’s Uric Acid Across Age and Sex](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmlWZTZfMWs4SF9wVkR6dFhoOU1WNTlKOVN1MUFUcVdLNUJyZ1RhNlBkcV9kcUpTWjJHc3ZvaUNudjNmbmliVnR2bTdqRlRrencxWWJOTS1scjdHVk1SZmNuV0NHRUhOSE83T3JHU1pfV2NPSXdid0FXNjhvUmYySHRaZ3pjRXB3NUE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmlWZTZfMWs4SF9wVkR6dFhoOU1WNTlKOVN1MUFUcVdLNUJyZ1RhNlBkcV9kcUpTWjJHc3ZvaUNudjNmbmliVnR2bTdqRlRrencxWWJOTS1scjdHVk1SZmNuV0NHRUhOSE83T3JHU1pfV2NPSXdid0FXNjhvUmYySHRaZ3pjRXB3NUE?oc=5)
+
+---
 
 ### [PFAS Mixtures Linked to Hyperuricemia in a U.S. Adult Survey](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2liMG5wek5tUnZpLTkwdmNzbHNOU010dU5IVWE4elVxN3NCRkR0bTZxVFhvX2t6MUw2Y0xhWGVSMWlqYmd3UE01YWpOX2F5cnNUN1k1aURSLTA0MEpGeDFOdVVvQ1B6b0NyVEhjTnF2Q084N2NydDVRdDZZOXQwenE0WF9NZW9jRWY1Wg?oc=5)
 

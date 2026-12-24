@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dobutamine. 10 predicted indications."
 permalink: /news/dobutamine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Dobutamine News
@@ -44,9 +44,29 @@ This page combines the AI-predicted indications for Dobutamine with the latest h
 
 ## Related News (50)
 
+### [Migraines & challenges for kids to have illnesses taken seriously (Enable: The Disability Podcast)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Syracuse.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
+
+---
+
+### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+---
+
 ### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
 
-2026-12-21 <span class="news-indication-tag">hair loss</span>
+2026-12-22 <span class="news-indication-tag">hair loss</span>
 
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
@@ -61,6 +81,16 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPL
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
+
+---
+
+### [Baldness Breakthrough: New Electric Comb Restores Nearly 100% of Hair in Study](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWk4LTA1cjJsRjJFZnBMRElNOEs4X21sUjc2MjVEbVhzMWlrUWk2VmwyOElZRW1aNTREanhYN3RGdlJHVkhBdXlabUM4SnBXSnBUWVVRUU9FMmQ1ZDhHcjB4a1RXb2pSeW0zRzcwZ3RzeEFjNjZRUnlJclhqblRRZEp6cGtSbWNWODM3WlkwMk9PM1AtTmVMNHpXWEg0U1JpNlRVa3BqR21OYW5nWVdYZGZNV21KbFg3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Unboxholics](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWk4LTA1cjJsRjJFZnBMRElNOEs4X21sUjc2MjVEbVhzMWlrUWk2VmwyOElZRW1aNTREanhYN3RGdlJHVkhBdXlabUM4SnBXSnBUWVVRUU9FMmQ1ZDhHcjB4a1RXb2pSeW0zRzcwZ3RzeEFjNjZRUnlJclhqblRRZEp6cGtSbWNWODM3WlkwMk9PM1AtTmVMNHpXWEg0U1JpNlRVa3BqR21OYW5nWVdYZGZNV21KbFg3?oc=5)
 
 ---
 
@@ -114,6 +144,26 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1Q
 
 ---
 
+### [Executive Insights: ABS-201 Blocks Prolactin Receptor in Pattern Hair Loss - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFJMOUJCMXBRRzNCNm4xckRzdnd2Z2xLUmxralFOZDR5cUN1RjVIY25nSlNtT0pudFVlVXl1WWwwNURCN3UwR3NWUW9Udm15d1RHWEM0bFpnTjZsbFRBb0hDOWdNUHdsZWVHSWUtbjNWVTFacmFfdU5WX3ZtRFJBVTR2a2dZc2w3SWFjUE4xSFRnVVJNVzVqODY0UERjb3ZvdUVaY3FXS0FwVTlNQS1fdQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFJMOUJCMXBRRzNCNm4xckRzdnd2Z2xLUmxralFOZDR5cUN1RjVIY25nSlNtT0pudFVlVXl1WWwwNURCN3UwR3NWUW9Udm15d1RHWEM0bFpnTjZsbFRBb0hDOWdNUHdsZWVHSWUtbjNWVTFacmFfdU5WX3ZtRFJBVTR2a2dZc2w3SWFjUE4xSFRnVVJNVzVqODY0UERjb3ZvdUVaY3FXS0FwVTlNQS1fdQ?oc=5)
+
+---
+
+### [Itchiness, dandruff, and hair loss: 8 signs you aren't washing your hair enough](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
+
+---
+
 ### [Top 5 Alopecia Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZGM5d0RVdWtab2RyR1NfQWN0d0g2N2FhNUJCRWdmYlpFNXNCUm50eXFxLVJtS19SUWhuR3luU3VVRmk5RlRQTlNnVEIwdC1scFhsSENDZUFFRVBPYzdBT016VnJLTEU?oc=5)
 
 2026-12-17 <span class="news-indication-tag">alopecia</span>
@@ -121,6 +171,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1Q
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZGM5d0RVdWtab2RyR1NfQWN0d0g2N2FhNUJCRWdmYlpFNXNCUm50eXFxLVJtS19SUWhuR3luU3VVRmk5RlRQTlNnVEIwdC1scFhsSENDZUFFRVBPYzdBT016VnJLTEU?oc=5)
+
+---
+
+### [Hair loss at age 24](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ Source: [Bol News](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS2M2WURz
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Milton Keynes Citizen](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX1IxQVphLW44NTY3MGxRRXdsMmZNbTBLalRFWVB2NFBpam5JSFozVFd6OE5xaU1VNy1FVjFNdVhTajBCbzVlaVJ5ZkFybDVDTENSRGZBUnRQWnBMRURUUlVlV2FlRjUyNzRMWUJwUW8wWVRXM0cyN0dQMzMzbzVFNTN5cUxsa0pRZDZPUkkwSG1FQXlPTE1Kak8tUklTLWsxMmxaMVBnWGZRcHNzOVowTXk4cGR4WFVXVGZlSW5uOXJYVU9VeDA5ZjFTb2xiVVFkdW5NN3dQWFJLaGZaZFJONEZIM2U?oc=5)
-
----
-
-### [OliX begins phase 2a trial of male pattern hair loss treatment - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xZ19kS1NnbnQwZ3JqVm9mRGN1NFpCQWhDR1F1c0E1enE4bWh5cEdSd1IxamhyRzU4aGRXdHVDNTd1YUwxSTlfWVVTLXdKQmVBeHJfd2VPRUdiTXF3YjZMWUtMbXJZTjBpWG5PemVR0gFyQVVfeXFMUHV0UlNERjdnZ09FWm81UHVYVjRyZ1pTT1FKQkg0Vkd3Ym5vck9JZVNVcTR6QzBhYVZoRjFQRWRMMk54amRteW9QN2FBXzB3MnFxTGNKSjNDQzZHQmR2UFM1RkY5VTRfdDVzbmljUmZUQS1B?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xZ19kS1NnbnQwZ3JqVm9mRGN1NFpCQWhDR1F1c0E1enE4bWh5cEdSd1IxamhyRzU4aGRXdHVDNTd1YUwxSTlfWVVTLXdKQmVBeHJfd2VPRUdiTXF3YjZMWUtMbXJZTjBpWG5PemVR0gFyQVVfeXFMUHV0UlNERjdnZ09FWm81UHVYVjRyZ1pTT1FKQkg0Vkd3Ym5vck9JZVNVcTR6QzBhYVZoRjFQRWRMMk54amRteW9QN2FBXzB3MnFxTGNKSjNDQzZHQmR2UFM1RkY5VTRfdDVzbmljUmZUQS1B?oc=5)
-
----
-
-### [OLIX Doses First Patient in Global Phase 2a Trial of Hair Loss Drug - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkRoZnNZY0UzUmIxLTNTUXNiNEd2SENDZVFvTWN3SzBwUGs1Tk1xVFhiZWZSa0FfQ1dGNEwxbURyLXpFTk04WjdGaDZzTVltRGRuVUgtNm5rTUZIa0Fxb0RpOGU2YmE2c1hNcUtMMmhTcmtQWmF0SU9BekNGU096VUJGSVlKaWFYQ3g4RGNJS3VJd1dSVFU0RFdSX2pCNzZXZEE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkRoZnNZY0UzUmIxLTNTUXNiNEd2SENDZVFvTWN3SzBwUGs1Tk1xVFhiZWZSa0FfQ1dGNEwxbURyLXpFTk04WjdGaDZzTVltRGRuVUgtNm5rTUZIa0Fxb0RpOGU2YmE2c1hNcUtMMmhTcmtQWmF0SU9BekNGU096VUJGSVlKaWFYQ3g4RGNJS3VJd1dSVFU0RFdSX2pCNzZXZEE?oc=5)
-
----
-
-### [Woman, 38, 'over the moon' as £14 serum made 'incredible' difference to hair loss - The Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXE3bWZucUxmZExEOXhxYWJ5NThqZ1pjcHVLaDlQSDBMNVFSNDZva3V4SUpiVHRTUm5IZnZtcE1fMjRoRHdhSDV5UUEtYlpQMmd0MjRnNktXcHRYbjZjTDJSa3l6NXRuWTVSQlM3YVo2X3Q3RTh1ajdlU21FZE1ZcF9ZbkU2azdXQ0pHVU41ONIBlAFBVV95cUxNOEJqWVVZZ3ZWck93WkVpQmFHenFKT25ZQ2NVX1hSNjhJNG5oa29yMFlxZV9qZEZBRGFqMkl4MzQyUFB4QThnNGRHX0JfTnVHSU9uZW5HMHM0ZVllNFZFQWJEMGdUbUR0VkJJOFNlenlqVVlWSHJ3NUpYcWhFNDRIMTNDQU9xczQ2ZnVCQms3cmJzNlhL?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXE3bWZucUxmZExEOXhxYWJ5NThqZ1pjcHVLaDlQSDBMNVFSNDZva3V4SUpiVHRTUm5IZnZtcE1fMjRoRHdhSDV5UUEtYlpQMmd0MjRnNktXcHRYbjZjTDJSa3l6NXRuWTVSQlM3YVo2X3Q3RTh1ajdlU21FZE1ZcF9ZbkU2azdXQ0pHVU41ONIBlAFBVV95cUxNOEJqWVVZZ3ZWck93WkVpQmFHenFKT25ZQ2NVX1hSNjhJNG5oa29yMFlxZV9qZEZBRGFqMkl4MzQyUFB4QThnNGRHX0JfTnVHSU9uZW5HMHM0ZVllNFZFQWJEMGdUbUR0VkJJOFNlenlqVVlWSHJ3NUpYcWhFNDRIMTNDQU9xczQ2ZnVCQms3cmJzNlhL?oc=5)
-
----
-
-### [This convenient laser cap can help change your hair loss - TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeUtpNDdiMXkyMTZEVTI2X01JOEtCc1ZFNTU5Q0hhN1R2MEIxNmVMN1R2RFhnaUZUSGZDZ1hZRTJ1TlYyU3JFQkNuTndlS0Zvazc5Mkh3YlNLZDZtRFgyMmc5NjlnNWdGX3JwYTRWckJCRkJ4dlQxWUdic2x2dFdNNVhheE5CNHQzNnFuSFRwSko0bS1zVFdQeFZzWko1bFdXUEF4cnVFTWZyVF9WQjFwVmRyQnp5OWZvcUVZTnlWOWQ4Nl9lRmhIZGpsTUFPSmROYUhTN0w4QzVKbGRVbHJhd3hRaWVMaDVpUExRME1WNGpRN25GMXVN0gH3AUFVX3lxTE55S2k0N2IxeTIxNkRVMjZfTUk4S0JzVkU1NTlDSGE3VHYwQjE2ZUw3VHZEWGdpRlRIZkNnWFlFMnVOVjJTckVCQ25Od2VLRm9rNzkySHdiU0tkNm1EWDIyZzk2OWc1Z0ZfcnBhNFZyQkJGQnh2VDFZR2JzbHZ0V001WGF4TkI0dDM2cW5IVHBKSjRtLXNUV1B4VnNaSjVsV1dQQXhydUVNZnJUX1ZCMXBWZHJCenk5Zm9xRVlOeVY5ZDg2X2VGaEhkamxNQU9KZE5hSFM3TDhDNUpsZFVscmF3eFFpZUxoNWlQTFEwTVY0alE3bkYxdU0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeUtpNDdiMXkyMTZEVTI2X01JOEtCc1ZFNTU5Q0hhN1R2MEIxNmVMN1R2RFhnaUZUSGZDZ1hZRTJ1TlYyU3JFQkNuTndlS0Zvazc5Mkh3YlNLZDZtRFgyMmc5NjlnNWdGX3JwYTRWckJCRkJ4dlQxWUdic2x2dFdNNVhheE5CNHQzNnFuSFRwSko0bS1zVFdQeFZzWko1bFdXUEF4cnVFTWZyVF9WQjFwVmRyQnp5OWZvcUVZTnlWOWQ4Nl9lRmhIZGpsTUFPSmROYUhTN0w4QzVKbGRVbHJhd3hRaWVMaDVpUExRME1WNGpRN25GMXVN0gH3AUFVX3lxTE55S2k0N2IxeTIxNkRVMjZfTUk4S0JzVkU1NTlDSGE3VHYwQjE2ZUw3VHZEWGdpRlRIZkNnWFlFMnVOVjJTckVCQ25Od2VLRm9rNzkySHdiU0tkNm1EWDIyZzk2OWc1Z0ZfcnBhNFZyQkJGQnh2VDFZR2JzbHZ0V001WGF4TkI0dDM2cW5IVHBKSjRtLXNUV1B4VnNaSjVsV1dQQXhydUVNZnJUX1ZCMXBWZHJCenk5Zm9xRVlOeVY5ZDg2X2VGaEhkamxNQU9KZE5hSFM3TDhDNUpsZFVscmF3eFFpZUxoNWlQTFEwTVY0alE3bkYxdU0?oc=5)
-
----
-
-### [Mental health warnings for baldness, prostate medications - Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
-2026-12-02 <span class="news-indication-tag">mental health</span> <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
----
-
-### [Best red light therapy for hair loss (2026): Devices and what actually works](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Wareable](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
 
 ---
 

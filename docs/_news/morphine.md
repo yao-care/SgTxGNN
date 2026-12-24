@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Morphine. 10 predicted indications."
 permalink: /news/morphine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Morphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Morphine?">
-<strong>Morphine</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Morphine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (30)
+
+### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+---
+
+### [Migraines & challenges for kids to have illnesses taken seriously (Enable: The Disability Podcast)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Syracuse.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
+
+---
+
+### [Restless Legs Syndrome: People feel exhausted but their legs still want to "run" even when they need to rest.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
+
+---
+
+### [Dapsone-Induced Methemoglobinemia: A Case Report](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUxqdDVlaUpYT1gyQ3RYY2VnM29aZklHdW9PdUpYbVBwSHZCc1B5YnVuUmZlTHZTRHVLRmpKUnpmTzAwakIxdW96VkxmdEwyVjJFaTBEcUZhckxsXzdxM3ZtM1E4TXF3aDF1ODdENE52WkRUbGNObnZmclNtMzYwU3FaVkx2ZWRESUNsLTlBaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUxqdDVlaUpYT1gyQ3RYY2VnM29aZklHdW9PdUpYbVBwSHZCc1B5YnVuUmZlTHZTRHVLRmpKUnpmTzAwakIxdW96VkxmdEwyVjJFaTBEcUZhckxsXzdxM3ZtM1E4TXF3aDF1ODdENE52WkRUbGNObnZmclNtMzYwU3FaVkx2ZWRESUNsLTlBaw?oc=5)
+
+---
+
+### [Female driver with dog having manic episode on highway, Newington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5)
+
+---
+
+### [Person having a manic episode with suicidal thoughts, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
+
+---
 
 ### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
 

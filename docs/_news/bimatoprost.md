@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Bimatoprost News
@@ -44,13 +44,103 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 
 ## Related News (50)
 
+### [Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
+
+---
+
+### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+---
+
+### [Development and internal validation of a hypertension risk score among Ethiopian women aged 15–49 years](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSkVDWHlJbjQxTDIwbWhzeVhwaVVic0VCbk91bVl6djdwRVl3b1RlZWcwbDgxQTVRSzhNWl96STNSc1g4dk5XVWVDNTBxNmQzZFpjamlLMGVLMUxreWY4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSkVDWHlJbjQxTDIwbWhzeVhwaVVic0VCbk91bVl6djdwRVl3b1RlZWcwbDgxQTVRSzhNWl96STNSc1g4dk5XVWVDNTBxNmQzZFpjamlLMGVLMUxreWY4?oc=5)
+
+---
+
+### [Hypertension: The silent killer we must not ignore - Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
+
+---
+
 ### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
 
-2026-12-21 <span class="news-indication-tag">hair loss</span>
+2026-12-22 <span class="news-indication-tag">hair loss</span>
 
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
+
+---
+
+### [Lorundrostat in Uncontrolled Hypertension: Evidence, Safety, and Clinical Role | Special Report - HCP Live](https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1NYUWdZclJKMjhEY0s1a1doWmVrUFZOc0RuWXN1bHVVTXAtQTRsTVBKTm1VaU5qUnlpUVdLS29GaDh2Rk5pclhLU3hQdHJlVTRIdmR2b2JoUkpZY3g1Vlg0R3NNVGtrR0dac1RjMmIxNnFTNVBtVEtYNklwMWRiTkxnSFJ2WjVLVTM3Smd1THlpN3dyd1dmUE9sTHJUVmFvTkdvaWhMMjQ0dzNqZzdvdmZmM20?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1NYUWdZclJKMjhEY0s1a1doWmVrUFZOc0RuWXN1bHVVTXAtQTRsTVBKTm1VaU5qUnlpUVdLS29GaDh2Rk5pclhLU3hQdHJlVTRIdmR2b2JoUkpZY3g1Vlg0R3NNVGtrR0dac1RjMmIxNnFTNVBtVEtYNklwMWRiTkxnSFJ2WjVLVTM3Smd1THlpN3dyd1dmUE9sTHJUVmFvTkdvaWhMMjQ0dzNqZzdvdmZmM20?oc=5)
+
+---
+
+### [Blood markers point to a new way to assess pulmonary hypertension risk - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM21XX0lwWXJLaDdsZkc4Nk9PRGViN2JFLUxHa0VpbDFWaC1kLU5VTDVsOGpTNW9uX2FQbXgwTUlnZ25aaTVqOTl2alppZ2p6OV90UGluX0VhR2poWFpWMVhtb0RtVWoxVEI2Vi1LSEhHUjBwSVBzRXBQSE1vN21mejJBZ1pfZFU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM21XX0lwWXJLaDdsZkc4Nk9PRGViN2JFLUxHa0VpbDFWaC1kLU5VTDVsOGpTNW9uX2FQbXgwTUlnZ25aaTVqOTl2alppZ2p6OV90UGluX0VhR2poWFpWMVhtb0RtVWoxVEI2Vi1LSEhHUjBwSVBzRXBQSE1vN21mejJBZ1pfZFU?oc=5)
+
+---
+
+### [Lorundrostat Receives FDA Approval for Adults With Uncontrolled Hypertension - Drug Topics](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1wX1BoMWtwbGN5UUY2YVpabEZDTHIwUVg2dkFpdlJqMXRjZlhldG8wWFBhbVNuRmY3emVIRjQ2bkQ5LWx1bXVmekhyYWRDLTRSUmxrSmhqUS1nMXRQdW5Zc05fNU5zVXNmeVlTWDZlckIxaUxHNUxFZmZvMWhqMGFzamg5dDhqTXBLQlVUQTZZQVBpQVpBUktnY3BmQ0hJWXFyVUlNSjgyQTE1?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1wX1BoMWtwbGN5UUY2YVpabEZDTHIwUVg2dkFpdlJqMXRjZlhldG8wWFBhbVNuRmY3emVIRjQ2bkQ5LWx1bXVmekhyYWRDLTRSUmxrSmhqUS1nMXRQdW5Zc05fNU5zVXNmeVlTWDZlckIxaUxHNUxFZmZvMWhqMGFzamg5dDhqTXBLQlVUQTZZQVBpQVpBUktnY3BmQ0hJWXFyVUlNSjgyQTE1?oc=5)
+
+---
+
+### [Lorundrostat and Baxdrostat: Weighing 2 New Hypertension Drugs in One Class - HCP Live](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWF0QzBOVjRGdFV4WHJqUVFpVU03SUhrUnZ5YllwanFOLXNzV3M1cGhOV1JQejJNUnY1cXZxdVIxeVBuTGhyaHNYd1VvMklVTnZHMVE4SmFpUnh5enlrSXktU1lGTk83UkRZRUFtbjhpR3hremNJemxVVFJBYktTUlVLcU85N2NqbUVyR3BLalhiQ2ZsSkRWZkZ6NDl3bEY0MWhYTExR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWF0QzBOVjRGdFV4WHJqUVFpVU03SUhrUnZ5YllwanFOLXNzV3M1cGhOV1JQejJNUnY1cXZxdVIxeVBuTGhyaHNYd1VvMklVTnZHMVE4SmFpUnh5enlrSXktU1lGTk83UkRZRUFtbjhpR3hremNJemxVVFJBYktTUlVLcU85N2NqbUVyR3BLalhiQ2ZsSkRWZkZ6NDl3bEY0MWhYTExR?oc=5)
+
+---
+
+### [Advance-HTN: Lorundrostat Lowers 24-Hour Blood Pressure in Hypertension - HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnpjdGFnRHBZLURITDIyYVc3RjE2NXNIWGg3SUFXVmd4VnRsdTdud0ZSdy1ZSlAxcVQ3ZkZtMFp2ZkJOYXZVdFp2M2hSUkZOb19MRXBGQUpLcy1ZQ1Q0aF9hQnB5UDdCQ1UwV2ZzUGNDS2x3TTZtT084VVlUSjBBNjlDbGg4YmlDZVJUN3pBUlNHVnVJWG0wbTBkZ3VKRnJC?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnpjdGFnRHBZLURITDIyYVc3RjE2NXNIWGg3SUFXVmd4VnRsdTdud0ZSdy1ZSlAxcVQ3ZkZtMFp2ZkJOYXZVdFp2M2hSUkZOb19MRXBGQUpLcy1ZQ1Q0aF9hQnB5UDdCQ1UwV2ZzUGNDS2x3TTZtT084VVlUSjBBNjlDbGg4YmlDZVJUN3pBUlNHVnVJWG0wbTBkZ3VKRnJC?oc=5)
 
 ---
 
@@ -111,6 +201,16 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOakt
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
+
+---
+
+### [Baldness Breakthrough: New Electric Comb Restores Nearly 100% of Hair in Study](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWk4LTA1cjJsRjJFZnBMRElNOEs4X21sUjc2MjVEbVhzMWlrUWk2VmwyOElZRW1aNTREanhYN3RGdlJHVkhBdXlabUM4SnBXSnBUWVVRUU9FMmQ1ZDhHcjB4a1RXb2pSeW0zRzcwZ3RzeEFjNjZRUnlJclhqblRRZEp6cGtSbWNWODM3WlkwMk9PM1AtTmVMNHpXWEg0U1JpNlRVa3BqR21OYW5nWVdYZGZNV21KbFg3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Unboxholics](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWk4LTA1cjJsRjJFZnBMRElNOEs4X21sUjc2MjVEbVhzMWlrUWk2VmwyOElZRW1aNTREanhYN3RGdlJHVkhBdXlabUM4SnBXSnBUWVVRUU9FMmQ1ZDhHcjB4a1RXb2pSeW0zRzcwZ3RzeEFjNjZRUnlJclhqblRRZEp6cGtSbWNWODM3WlkwMk9PM1AtTmVMNHpXWEg0U1JpNlRVa3BqR21OYW5nWVdYZGZNV21KbFg3?oc=5)
 
 ---
 
@@ -264,6 +364,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1Q
 
 ---
 
+### [Executive Insights: ABS-201 Blocks Prolactin Receptor in Pattern Hair Loss - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFJMOUJCMXBRRzNCNm4xckRzdnd2Z2xLUmxralFOZDR5cUN1RjVIY25nSlNtT0pudFVlVXl1WWwwNURCN3UwR3NWUW9Udm15d1RHWEM0bFpnTjZsbFRBb0hDOWdNUHdsZWVHSWUtbjNWVTFacmFfdU5WX3ZtRFJBVTR2a2dZc2w3SWFjUE4xSFRnVVJNVzVqODY0UERjb3ZvdUVaY3FXS0FwVTlNQS1fdQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFJMOUJCMXBRRzNCNm4xckRzdnd2Z2xLUmxralFOZDR5cUN1RjVIY25nSlNtT0pudFVlVXl1WWwwNURCN3UwR3NWUW9Udm15d1RHWEM0bFpnTjZsbFRBb0hDOWdNUHdsZWVHSWUtbjNWVTFacmFfdU5WX3ZtRFJBVTR2a2dZc2w3SWFjUE4xSFRnVVJNVzVqODY0UERjb3ZvdUVaY3FXS0FwVTlNQS1fdQ?oc=5)
+
+---
+
 ### [Woman with hypertension and eye pressure near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
 
 2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">eye pressure</span>
@@ -311,6 +421,16 @@ Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBw
 <span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
 
 Source: [HealthDay](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQlZiaEs3LUZUY0g2bTF5NHZiVkItTGNYbmRTek5MU3FQWXo5U2lQNnBUWVJBaGQzOUJmU2RBbUk3a3ZTeDU3V2JhVTBhdnVHTHEwd1NESHZNSlJ6MVlybXR1Vi1jX2NjNHkxclJPOE93VklYTzFtX19sQkx6d2VwWS14bzI1V21iYVdlcmRxMnlxY0wzdk0wZzNqRFlnYkVVSkJNenZvQmRMbllveTQzWTdXVW8yX25xbFI5eDM4QUpQLW9Za1V2Y2M3RmZRRDhnbUV1VDFhUHJDZFIxSGlBbmZMYWNHQQ?oc=5)
+
+---
+
+### [Itchiness, dandruff, and hair loss: 8 signs you aren't washing your hair enough](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
 
 ---
 
@@ -384,6 +504,16 @@ Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEF
 
 ---
 
+### [Hair loss at age 24](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+---
+
 ### [Prognostic Significance of Early Blood Pressure Variability Patterns Following Mechanical Thrombectomy for Acute Ischemic Stroke: A Systematic Review and Meta-Analysis With Time-Window and Hypertension-Related Analyses](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
 
 2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
@@ -411,136 +541,6 @@ Source: [The Labor Tribune](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkRyekEzWWZrQkpXLUpLTnVvbkg4ZkZUcGJ0ZVNrUGw5R2lZUEhzMUZoT0U1RjhVZl9JNUYtVlpTa3I1bUEzazVyLUVvWVF5Q2Q2QXV0VDhjdTA2ZUp6U19hX2F4ZXFrYTV0a2tTTUxSN2JlQlZXV3pGX25xcVA0WjNEb01ZSGFyRXQzbzdveDZWZ3c4cUg5SE0zS2hSWnd6YklBQm1DaXdKQ0Rxa3QzV3U5R1h3Z0tZenBNRkI0ZmvSAcYBQVVfeXFMTkJLOVpsNW1TOWl6VUc0RHFhRjN0Nko2MmMtVW9KWjhSRnNwQXY2c2VUVzEyd3FyNlVfR2JGdmhuUWVHMXVMSEdpVllOTmtQakpVSE9RYzZBVVoxa1NpaWZGUi0zWmROZkJyazhqZ1dPcVoxYkNTdGNyQmRnT3hhRFgtaTY5b01PVm9wdWVZVjYwNUQ3TTRZeDVVNlgyZkNzUGhibmMwZGZSTlg2SkdXUXBKTkpOOFc5d2lRQVIwR3hRSEozR3RB?oc=5)
-
----
-
-### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
-
----
-
-### [Chinese Cohort Links Hypertension Multimorbidity Cluster to Higher Mortality](https://news.google.com/rss/articles/CBMiowFBVV95cUxPM19nd0JvZjRicnpJZ1VpNGVCUG9yeS1oTzJPRWYteG1HMGt5UzNpUzA0RGRFZ21feGl5ckxxeXp5STVGSzhQU0dDb1pfQzJBMDRRc2JzaW5sS2t0aHhvSG1pQ3p0bzRGUjY1TFhTcEs5ZjRVVW1JdXU4emk2SE9wVktGSFdzWmV6UWl6LUxGVUlTY0xZZjUtOVVuWW9BUTdvTUpV?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxPM19nd0JvZjRicnpJZ1VpNGVCUG9yeS1oTzJPRWYteG1HMGt5UzNpUzA0RGRFZ21feGl5ckxxeXp5STVGSzhQU0dDb1pfQzJBMDRRc2JzaW5sS2t0aHhvSG1pQ3p0bzRGUjY1TFhTcEs5ZjRVVW1JdXU4emk2SE9wVktGSFdzWmV6UWl6LUxGVUlTY0xZZjUtOVVuWW9BUTdvTUpV?oc=5)
-
----
-
-### [Could a daily pill become the GLP-1 of hair loss? This US firm eyes an early 2028 market launch - Business Today](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMlJEZW9nYlRQWWZPaHlmYjUxdThoMEdGdEdSTFQxazFRNHp4MGg5YXN4WEdFMkhhd0RGWHhqSFJ6T1JKYmNoNzNRMk9UVmw3VEk2SUJ1cXhPMmZ0QlNJMEtoS0VHbzZPcGdHREVYdVlhQ1FZWXBPUUdZcFJzZWhvRVRtVWlaTU1MUFlDT0RHdmhEUFg0QzBvcHVmSFdSaFkxaTIxVzJ1cGUzZXpiak45QjQzYVpEYmJZTHFFX2l1QkRxRW5aSm5SdnE5dGJyQTNIN01oT3lVd0d6VS1yWTFBM3JhY3Q0UDRJ0gHuAUFVX3lxTFBScFJlOVo0WFJmZ1RrUFUtWi1aMWZNcTJPVzN5anpwVmFhQXZ4VTJNQWFNQk1iWTFqYzRTa18xWHlsQ2xZRmtDeUxDY3R2c2VWUkhRakFZWnRlcTl6RnI5Z21CMnM1SWgyZm5WUFdkUGNMY3VDWmZvSE1WUlFoQWNXREdtd1IzdWpoT0hzRzZ0S2dDS3Y1cFJMc0JVRzc1Q3hVM1BRQ0lyU2taZ3hORkZBbUFqX1YxenhneWxXWDNhUl9yYk5zdTRGdW9tWVJVdnRxLUwwOTVPQ2FEMVRwWVNrcEgwSmJOZV90ZEU0aEE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Business Today](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMlJEZW9nYlRQWWZPaHlmYjUxdThoMEdGdEdSTFQxazFRNHp4MGg5YXN4WEdFMkhhd0RGWHhqSFJ6T1JKYmNoNzNRMk9UVmw3VEk2SUJ1cXhPMmZ0QlNJMEtoS0VHbzZPcGdHREVYdVlhQ1FZWXBPUUdZcFJzZWhvRVRtVWlaTU1MUFlDT0RHdmhEUFg0QzBvcHVmSFdSaFkxaTIxVzJ1cGUzZXpiak45QjQzYVpEYmJZTHFFX2l1QkRxRW5aSm5SdnE5dGJyQTNIN01oT3lVd0d6VS1yWTFBM3JhY3Q0UDRJ0gHuAUFVX3lxTFBScFJlOVo0WFJmZ1RrUFUtWi1aMWZNcTJPVzN5anpwVmFhQXZ4VTJNQWFNQk1iWTFqYzRTa18xWHlsQ2xZRmtDeUxDY3R2c2VWUkhRakFZWnRlcTl6RnI5Z21CMnM1SWgyZm5WUFdkUGNMY3VDWmZvSE1WUlFoQWNXREdtd1IzdWpoT0hzRzZ0S2dDS3Y1cFJMc0JVRzc1Q3hVM1BRQ0lyU2taZ3hORkZBbUFqX1YxenhneWxXWDNhUl9yYk5zdTRGdW9tWVJVdnRxLUwwOTVPQ2FEMVRwWVNrcEgwSmJOZV90ZEU0aEE?oc=5)
-
----
-
-### [First UK patients given laser procedure that could slash glaucoma treatment time - Barking and Dagenham Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQdVFmbFdNNmVycjZfQW1yOWplM1BocThlZ3FYYTJNSjdhbXVZQTBTa1VHdHI5VFJKcFFUMWIyeW94ZVVSZjNWQ1AyQUp1NnBZbG9QSkFoVW56cUplWGozNVNMVENaaEhlcHRyTTVUTHlGTVFSUkZzN1RmUHZXS3hZRlZxci13cU9PRGtsVHpIb0hiNnQ3UmtzaUUxV2RqNDNnNWdIdFZJQW81VXN4a1IwUVl3YXFCV3dIVFJsaXMwTVFkQm95RjdEbXZ3ZXpGNVE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Barking and Dagenham Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQdVFmbFdNNmVycjZfQW1yOWplM1BocThlZ3FYYTJNSjdhbXVZQTBTa1VHdHI5VFJKcFFUMWIyeW94ZVVSZjNWQ1AyQUp1NnBZbG9QSkFoVW56cUplWGozNVNMVENaaEhlcHRyTTVUTHlGTVFSUkZzN1RmUHZXS3hZRlZxci13cU9PRGtsVHpIb0hiNnQ3UmtzaUUxV2RqNDNnNWdIdFZJQW81VXN4a1IwUVl3YXFCV3dIVFJsaXMwTVFkQm95RjdEbXZ3ZXpGNVE?oc=5)
-
----
-
-### [Moorfields performs world-first open-clinic SLT with OCT-guided laser to lower intraocular pressure - Ophthalmology Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVU9sb05Zc1pDVG9rUm5na1hwN05VSWVkdHU3NUdZWXNBb1l4RGVweXIzVkE1TnNkSC1sNG9maC00am5GUXBtU2dmOUVZTGRBbEd0bWQ1SjRLN2VKSDFRV2NWS29LWnF6bHJYNVBNSk93a2piMXJFM1duM1JfX1J2V0tIT2Noa0dPRExzVU1Tbkt1RkZYTXBqYjFmRnlIamdydk9IdC1uR3JwRTRUVEJ4M3l1U21hdHFJdDN2c0ZwZ1NubElDb043STlZM1V5Y2E4cm1RQ0VB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">intraocular pressure</span>
-
-<span class="news-basis">Link: “intraocular pressure” → original (approved) indication</span>
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVU9sb05Zc1pDVG9rUm5na1hwN05VSWVkdHU3NUdZWXNBb1l4RGVweXIzVkE1TnNkSC1sNG9maC00am5GUXBtU2dmOUVZTGRBbEd0bWQ1SjRLN2VKSDFRV2NWS29LWnF6bHJYNVBNSk93a2piMXJFM1duM1JfX1J2V0tIT2Noa0dPRExzVU1Tbkt1RkZYTXBqYjFmRnlIamdydk9IdC1uR3JwRTRUVEJ4M3l1U21hdHFJdDN2c0ZwZ1NubElDb043STlZM1V5Y2E4cm1RQ0VB?oc=5)
-
----
-
-### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">retinal detachment</span> <span class="news-indication-tag">traumatic glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
-
----
-
-### [Veradermics Advances Daily Hair Loss Pill in Clinical Trials](https://news.google.com/rss/articles/CBMic0FVX3lxTFBSLWdnVGdQY2gtQlgycGdIVG1VSFJDbjBCOHV1a0N6Z3QzYXFYRTZDdXIxdDBVMzA3U29BbGVUQ0VPaTdOY0htVlY5TEV5eE8wMFhqeHlsV3dpUnJfMnQzaUdtX1VpZ3U1NUtQQm5RQkpMTTA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMic0FVX3lxTFBSLWdnVGdQY2gtQlgycGdIVG1VSFJDbjBCOHV1a0N6Z3QzYXFYRTZDdXIxdDBVMzA3U29BbGVUQ0VPaTdOY0htVlY5TEV5eE8wMFhqeHlsV3dpUnJfMnQzaUdtX1VpZ3U1NUtQQm5RQkpMTTA?oc=5)
-
----
-
-### [Veradermics Advances Daily Hair Loss Pill With Extended Release](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
-
----
-
-### [Veradermics Advances Daily Pill for Pattern Hair Loss](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTF9MUG9uMkV0WGNCYzVRc1FfYkdvb3NmbVZveGtfcGw2MG5DejcxMUxzT1p0SGNfY21NaGsyUDVhcnR4Z0M2eTZNV3Y1ajB0bnRFX0RlZmNsNUViY01MUm9LZHA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTF9MUG9uMkV0WGNCYzVRc1FfYkdvb3NmbVZveGtfcGw2MG5DejcxMUxzT1p0SGNfY21NaGsyUDVhcnR4Z0M2eTZNV3Y1ajB0bnRFX0RlZmNsNUViY01MUm9LZHA?oc=5)
-
----
-
-### [Daily hair loss pill could attract ‘GLP-1’ buzz without side effects, drugmaker says - Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzA5dHlmWTFGRVY0M2hBaGZ0LXBYaXpOcnNON3ZaSmtlSHlzNzdfZENXTU1jMjhHd1VwOTRWbk9HcThZTUpMSS1QMUQwOVYtZktMNzVxT3V6VlZUTTg5ajctaExXVEhnbDBhUWtsLU95eWVCUVVTNnN3OGl4MFFESG80S0F6WDNuOTdOXzVFckVYWWlGalZPbW45ckhNaHdfWmFBWkEyOEdwOGVKVWhBcm9B0gG3AUFVX3lxTFBXYTVEY01TbnZ1dS1aV0prWU9WR1QxVUlXS2ctaDl5dWh3cThmclFoaTB6b01WX3dBbU52UFRLT3YzUUZsd1N4VjlCazlra0pxcTBibWU3UTcwR290UjAyQ3lqMk1wNlBJQ1phMDFEbURhM0dYcFp6TTB0Vld5cjlrZ2VzVkVwQ21OMjQxRGxvNTAtVGNadV9KeXRBaThvSlBHeXA2RHRTZnFTTWJsZy1FMUotRkFhWQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzA5dHlmWTFGRVY0M2hBaGZ0LXBYaXpOcnNON3ZaSmtlSHlzNzdfZENXTU1jMjhHd1VwOTRWbk9HcThZTUpMSS1QMUQwOVYtZktMNzVxT3V6VlZUTTg5ajctaExXVEhnbDBhUWtsLU95eWVCUVVTNnN3OGl4MFFESG80S0F6WDNuOTdOXzVFckVYWWlGalZPbW45ckhNaHdfWmFBWkEyOEdwOGVKVWhBcm9B0gG3AUFVX3lxTFBXYTVEY01TbnZ1dS1aV0prWU9WR1QxVUlXS2ctaDl5dWh3cThmclFoaTB6b01WX3dBbU52UFRLT3YzUUZsd1N4VjlCazlra0pxcTBibWU3UTcwR290UjAyQ3lqMk1wNlBJQ1phMDFEbURhM0dYcFp6TTB0Vld5cjlrZ2VzVkVwQ21OMjQxRGxvNTAtVGNadV9KeXRBaThvSlBHeXA2RHRTZnFTTWJsZy1FMUotRkFhWQ?oc=5)
-
----
-
-### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
-
----
-
-### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lung disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
----
-
-### [Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">retinal disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
 
 ---
 

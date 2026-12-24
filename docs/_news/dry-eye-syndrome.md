@@ -3,7 +3,7 @@ layout: default
 title: "dry eyes (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eyes (dry eye syndrome). 9 articles, 9 related drugs."
+description: "Health news about dry eyes (dry eye syndrome). 9 articles, 8 related drugs."
 permalink: /news/dry-eye-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about dry eyes (dry eye syndrome)?">
-<strong>dry eyes (dry eye syndrome)</strong> currently has <strong>9 news articles</strong> and 9 related drugs.
+<strong>dry eyes (dry eye syndrome)</strong> currently has <strong>9 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">

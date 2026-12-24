@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Etravirine. 8 predicted indications."
 permalink: /news/etravirine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Etravirine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Etravirine?">
-<strong>Etravirine</strong> currently has <strong>31 news articles</strong>, with 8 predicted indications.
+<strong>Etravirine</strong> currently has <strong>32 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Etravirine with the latest h
 <p><a href="{{ '/drugs/etravirine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Antiretroviral Therapy Reduces HML-2 Levels in ALS | Rare Diseases Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0FrRDNOTWtLUlgtZkNsVEh4c1poWExHc3dQejhCeHJKUnhyZmJoeDRxZjlsWjJlUjBFTzVUTHdBaklETDl6OWdlWE55eTI3YjJWeHFhN1VYWlFYeUFNaVRUZlhWS2kxNjl3TGFNOXRiSzlnYmszOVZnZkFRbUxVSkR3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">antiretroviral</span>
+
+<span class="news-basis">Link: “antiretroviral” → original (approved) indication</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0FrRDNOTWtLUlgtZkNsVEh4c1poWExHc3dQejhCeHJKUnhyZmJoeDRxZjlsWjJlUjBFTzVUTHdBaklETDl6OWdlWE55eTI3YjJWeHFhN1VYWlFYeUFNaVRUZlhWS2kxNjl3TGFNOXRiSzlnYmszOVZnZkFRbUxVSkR3?oc=5)
+
+---
 
 ### [Ten-Year Case Tracks Persistent Psychosis During HIV Suppression](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmp0ZktzVlFGeDlNb2t3QjA3ai1rbmpDcVBzeEdzUnZIcEVhM25jU1JhYXR6cG9mR2h1R1U0Y3B0OVl1a3V0UnVyWjZzejJRSHBSaXExeW5YVF9Rd2JGdFZlMzdUWHdTcjJCS2JJMnJtclBoMlJuLWYtQ2JkQ0hBVFM5WUJBTHVKV09qVGNZSHJSWW8?oc=5)
 

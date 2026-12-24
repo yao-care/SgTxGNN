@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Caffeine News
@@ -42,6 +42,86 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 
 ## Related News (50)
 
+### [Anti-CGRP Migraine Drugs Linked to Increased Miscarriage Risk With Early Pregnancy Exposure: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5)
+
+---
+
+### [A headache that hits like lightning should never be ignored - Free Malaysia Today](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd1drT3l6SFRxeTEtWWpkakRDNzV4allreDJ4ck5LM3hEdW1YT2Q1Rm9ndWFUM2xGRnZWeVBsTTZwWFRsLWM1a19EYXJYMkhCQTVsM2U1MVVaZmEtVG9TYWpwQzBPdmhhaExOemhoSzlHaWR2N3E0RExOTVBrOTd2b011ZFdOWEM0bE8yNUI1MlE1Uld0eGxqaVFWRnA5VXRJRFNmMjVndDNTZ1ZCQ2pxNFNab1F6Wi1ZZjV5amVn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">headache</span>
+
+<span class="news-basis">Link: “headache” → original (approved) indication</span>
+
+Source: [Free Malaysia Today](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd1drT3l6SFRxeTEtWWpkakRDNzV4allreDJ4ck5LM3hEdW1YT2Q1Rm9ndWFUM2xGRnZWeVBsTTZwWFRsLWM1a19EYXJYMkhCQTVsM2U1MVVaZmEtVG9TYWpwQzBPdmhhaExOemhoSzlHaWR2N3E0RExOTVBrOTd2b011ZFdOWEM0bE8yNUI1MlE1Uld0eGxqaVFWRnA5VXRJRFNmMjVndDNTZ1ZCQ2pxNFNab1F6Wi1ZZjV5amVn?oc=5)
+
+---
+
+### [Migraines & challenges for kids to have illnesses taken seriously (Enable: The Disability Podcast)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → original (approved) indication</span>
+
+Source: [Syracuse.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
+
+---
+
+### [Five Veterans Reported Lower Migraine Burden During Multimodal Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxPSkdQZGpOMFNKNTI3dlB0Z253ZHY0RHhHRkNiREtydzc5VlMzMG8zdXFxZnBQcnlkdnluVDZMUjN4eFBMbnBCUUh6M3VDb2RIZUZESWVySHNZTWNtVGdnRTZ6a1VvUl9DeThTcDhUUGM4M2M3eUJKTFhTdFZxSlRMODJkTFFhMG9uUEJ4WGhOTzBJMXF2OWpj?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPSkdQZGpOMFNKNTI3dlB0Z253ZHY0RHhHRkNiREtydzc5VlMzMG8zdXFxZnBQcnlkdnluVDZMUjN4eFBMbnBCUUh6M3VDb2RIZUZESWVySHNZTWNtVGdnRTZ6a1VvUl9DeThTcDhUUGM4M2M3eUJKTFhTdFZxSlRMODJkTFFhMG9uUEJ4WGhOTzBJMXF2OWpj?oc=5)
+
+---
+
+### [Single-Qubit Migraine Classifier Transfers Well, but Shows No Quantum Advantage](https://news.google.com/rss/articles/CBMipgFBVV95cUxPTFlhTDJaQ0RMLWJyQnNhZzI0NkhKaUN6VDVMZi1OVjRlN0pockhqa1ItYUs4SHh5Z0ZtZkktSlQxLXFlRktKTGdsOXhTV1dRQjJObVBZb3FjTl9Kc1UwRFVDcVBlRVpRdk5LcktZUGJEUEZaMG1la0NhTVloM2d2aEFsMWVrcVk4RXVrR0xtaDZ1S2hjT2tLM0wzZEsxcXFJQ2JvSk1n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxPTFlhTDJaQ0RMLWJyQnNhZzI0NkhKaUN6VDVMZi1OVjRlN0pockhqa1ItYUs4SHh5Z0ZtZkktSlQxLXFlRktKTGdsOXhTV1dRQjJObVBZb3FjTl9Kc1UwRFVDcVBlRVpRdk5LcktZUGJEUEZaMG1la0NhTVloM2d2aEFsMWVrcVk4RXVrR0xtaDZ1S2hjT2tLM0wzZEsxcXFJQ2JvSk1n?oc=5)
+
+---
+
+### [Intermittent Hypoxia Heightens Migraine-Like Pain in Male Mice](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFJLUnVJemVSUG9ETjBUVXRrMnpnN05qRU1Wd1AxbzY2MWw2LWFKU0dCUWk3N3psWkNLUFlfUWsxZ2dRQkZPNFJBeTNiYXdOc3daOHYtNkV5QUpZSTc1S2tMVnkxd3FxWWlCalV6NDJ5ZUZNaVdZOS1ySVB5ZkJ0eFEwNXhsd3dHQkx1SFFFYks?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFJLUnVJemVSUG9ETjBUVXRrMnpnN05qRU1Wd1AxbzY2MWw2LWFKU0dCUWk3N3psWkNLUFlfUWsxZ2dRQkZPNFJBeTNiYXdOc3daOHYtNkV5QUpZSTc1S2tMVnkxd3FxWWlCalV6NDJ5ZUZNaVdZOS1ySVB5ZkJ0eFEwNXhsd3dHQkx1SFFFYks?oc=5)
+
+---
+
+### [IBNLiving: Women, children most likely to get migraine](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5jZ0xBazZMLTkwcjd5WG9UMlFhcWJ2X3pleDhBdzFXNXN1SlhQbXNmT25qY3hWZldrZmVaTzBFeGRtR2Z6LWJQdWEtZGxiY3hMZVlzUUlZS3RWbHFyT0dES2wtZVBvV0FwS3dubmxtbmgzVlB1c3BrWmhwRVRvU1NxbmQ2dFlPRHfSAYoBQVVfeXFMUDVOY2dMQWs2TC05MHI3eVhvVDJRYXFidl96ZXg4QXcxVzVzdUpYUG1zZk9uamN4VmZXa2ZlWk8wRXhkbUdmei1iUHVhLWRsYmN4TGVZc1FJWUt0Vmxxck9HREtsLWVQb1dBcEt3bm5sbW5oM1ZQdXNwa1pocEVUb1NTcW5kNnRZT0R3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5jZ0xBazZMLTkwcjd5WG9UMlFhcWJ2X3pleDhBdzFXNXN1SlhQbXNmT25qY3hWZldrZmVaTzBFeGRtR2Z6LWJQdWEtZGxiY3hMZVlzUUlZS3RWbHFyT0dES2wtZVBvV0FwS3dubmxtbmgzVlB1c3BrWmhwRVRvU1NxbmQ2dFlPRHfSAYoBQVVfeXFMUDVOY2dMQWs2TC05MHI3eVhvVDJRYXFidl96ZXg4QXcxVzVzdUpYUG1zZk9uamN4VmZXa2ZlWk8wRXhkbUdmei1iUHVhLWRsYmN4TGVZc1FJWUt0Vmxxck9HREtsLWVQb1dBcEt3bm5sbW5oM1ZQdXNwa1pocEVUb1NTcW5kNnRZT0R3?oc=5)
+
+---
+
+### [Education, enhanced benefits can support employees with migraine: experts - Benefits Canada.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNVDlHbnJ5RktYc3FWWTBaZkdiTzB6cEdidkdmLWp2Y2ZZVjl5QjdZRExMN3ZpSFU3akNOVkJuRWNjWkZQdmJuUWh5ZU5NSFhmSlFONjFQWmNsMkN2NXVYU08xTW9UMllpbVZSVHAxVnQ3cUNNWWRzQ0tNanlwRnh3VHc4Y2RfNzlvRUtEek9scU9ZaVcwYkJsWl9PYU0xSnVndEk5V3o3eGxpT0tvY2RSUGJ0STBFcVlTNlVURHRERzE2REFnV0I0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Benefits Canada.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNVDlHbnJ5RktYc3FWWTBaZkdiTzB6cEdidkdmLWp2Y2ZZVjl5QjdZRExMN3ZpSFU3akNOVkJuRWNjWkZQdmJuUWh5ZU5NSFhmSlFONjFQWmNsMkN2NXVYU08xTW9UMllpbVZSVHAxVnQ3cUNNWWRzQ0tNanlwRnh3VHc4Y2RfNzlvRUtEek9scU9ZaVcwYkJsWl9PYU0xSnVndEk5V3o3eGxpT0tvY2RSUGJ0STBFcVlTNlVURHRERzE2REFnV0I0?oc=5)
+
+---
+
 ### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">rhinitis</span>
@@ -49,6 +129,16 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+---
+
+### [Meningococcal disease is dangerous because its symptoms, such as fever and headache, are easily overlooked.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWFabHVNcDQ0cndKR2hPbHNQVmRldl92ZDdPbGdwZTJTbWJkRkVVaHpXUm94QnNYSmRzVWk3UEFaZzNrR3AtVHJXcnFpZGREQTR6Q0lLQllJTnBDMms5enAyMmdGa25hTkhEUThsQW1qZGFYekcxNkFheXZzQTdsZ2ZvOUsxcW1DcnlBSzJCdVVTQW5CUlp6ZQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">headache</span> <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “headache” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWFabHVNcDQ0cndKR2hPbHNQVmRldl92ZDdPbGdwZTJTbWJkRkVVaHpXUm94QnNYSmRzVWk3UEFaZzNrR3AtVHJXcnFpZGREQTR6Q0lLQllJTnBDMms5enAyMmdGa25hTkhEUThsQW1qZGFYekcxNkFheXZzQTdsZ2ZvOUsxcW1DcnlBSzJCdVVTQW5CUlp6ZQ?oc=5)
 
 ---
 
@@ -449,96 +539,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtU
 <span class="news-basis">Link: “migraine” → original (approved) indication</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyZVJISmNYbjRmRllya0otU2JxQ3FRcmFIbXlqNy1pNnUtUFIxMF9FSm5iT3NnM2pScjcyaHRxSzhjOXN2YUxUWGY0RllyQnFScWh5bVg3cm1pTloy?oc=5)
-
----
-
-### [Ten minutes a day on a migraine app could mean one fewer bad day a month - Digital Trends](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWV6V093bFBjdTU4dklnaWdtUkpYQzdPWlRua3ZnOGVaMkxYNGFfRl9jZzFjUG0zNUlPYlpjd2FYQXJZbk95bjVJX2FlQnUwbVIwN0lzYlg2MG5Ydmloby1jcmNPLU05SW1xR2p4Tkk5bzNaaGZheDJTTXNwWk5pcDdteGM2S3ZudFppcnpuejNZazhjUkFTZTgwcDZET0ducG1kRkttNHBkRWlIb3ZPQg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [Digital Trends](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWV6V093bFBjdTU4dklnaWdtUkpYQzdPWlRua3ZnOGVaMkxYNGFfRl9jZzFjUG0zNUlPYlpjd2FYQXJZbk95bjVJX2FlQnUwbVIwN0lzYlg2MG5Ydmloby1jcmNPLU05SW1xR2p4Tkk5bzNaaGZheDJTTXNwWk5pcDdteGM2S3ZudFppcnpuejNZazhjUkFTZTgwcDZET0ducG1kRkttNHBkRWlIb3ZPQg?oc=5)
-
----
-
-### [Expert shares red-flag headache symptoms that require urgent medical attention](https://news.google.com/rss/articles/CBMixAFBVV95cUxPVWdVWXVSNWdJRWtWTXZ2aVB6b3plUnNUbHNWV3RIV2JORUFZd2ZEY2lUSlR0WDhYVC1JU3p5bTJYWmd0OFk1YU9sTFREVDNkYl9XNFY3SURIbW1QWHFlR3NzR1g1WkFSNEFvSGNZbGN3TE1UcWJnN3hSVTdKeGlSTjRfWFYtODk4cUc3VnRoRWdpbnhWVzZOR2MwSzBZM2pHQWlwa0UtRlZINVhLQUJ0Q1VHNTd0ZVdjblo4T1FTbE1ZQzQ5?oc=5)
-
-2026-12-03 <span class="news-indication-tag">headache</span>
-
-<span class="news-basis">Link: “headache” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxPVWdVWXVSNWdJRWtWTXZ2aVB6b3plUnNUbHNWV3RIV2JORUFZd2ZEY2lUSlR0WDhYVC1JU3p5bTJYWmd0OFk1YU9sTFREVDNkYl9XNFY3SURIbW1QWHFlR3NzR1g1WkFSNEFvSGNZbGN3TE1UcWJnN3hSVTdKeGlSTjRfWFYtODk4cUc3VnRoRWdpbnhWVzZOR2MwSzBZM2pHQWlwa0UtRlZINVhLQUJ0Q1VHNTd0ZVdjblo4T1FTbE1ZQzQ5?oc=5)
-
----
-
-### [AbbVie (NYSE:ABBV) Advances UBRELVY With Positive Migraine Trial Results - Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
-
----
-
-### [Lundbeck advances migraine drug bocunebart into Phase III - European Pharmaceutical Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWW9tYU1rTWtPSV81Q2hTdm1SaFBMLUZtSklFZzkzOUpDUUhTRXpKWWdPczhlT3RSaWM4Nm5FTmpsa252TWRxeWh0NEVLRVViMk1HM2FlNDBkbFNiWm1XWThVaFlabDcyaWxWY0JZZGtJVHdMQ1FkeGs1NDVKcHlXRFYzaFIxSm9zV2ZUQXBJRXJZSXUzZmY2NzY4NFE0Q3p0Q1ZkbTVTTGVLeU52QmpSVzJnOUNmeGJGVm5VYzQxeHpJM1dZS0N2YjYwREl6bzBXVEtqdmdtOThlS3hP?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [European Pharmaceutical Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWW9tYU1rTWtPSV81Q2hTdm1SaFBMLUZtSklFZzkzOUpDUUhTRXpKWWdPczhlT3RSaWM4Nm5FTmpsa252TWRxeWh0NEVLRVViMk1HM2FlNDBkbFNiWm1XWThVaFlabDcyaWxWY0JZZGtJVHdMQ1FkeGs1NDVKcHlXRFYzaFIxSm9zV2ZUQXBJRXJZSXUzZmY2NzY4NFE0Q3p0Q1ZkbTVTTGVLeU52QmpSVzJnOUNmeGJGVm5VYzQxeHpJM1dZS0N2YjYwREl6bzBXVEtqdmdtOThlS3hP?oc=5)
-
----
-
-### [Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market? - Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxQV3NJZVY5MW5JTmV1Zi1NNFV4RFhlSm9DYjB1SmFiOWM1VFpmc1NlUXdWVTZWOGNRTkNsYUxDRFhwTENQbjFsTEZSd0EtS0FwbVdCTXRaU05JaDBfTV80Z2VVcjdoXzJmX25OMjdUNzJ4VWNleHJRT3pNMGZ0clhZT1IxRkFZVU5MZ1hMamdKaUR1VG5JN1R3cjIxOEdDQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxQV3NJZVY5MW5JTmV1Zi1NNFV4RFhlSm9DYjB1SmFiOWM1VFpmc1NlUXdWVTZWOGNRTkNsYUxDRFhwTENQbjFsTEZSd0EtS0FwbVdCTXRaU05JaDBfTV80Z2VVcjdoXzJmX25OMjdUNzJ4VWNleHJRT3pNMGZ0clhZT1IxRkFZVU5MZ1hMamdKaUR1VG5JN1R3cjIxOEdDQQ?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
-
----
-
-### [Headache Clinic trial: Ex-patient woke mid-procedure, begged for it to stop, court hears](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdTBfNjR1MWZMa1M3NXYtMmcyb3lRSFp5R0NNUDNiQUlzLXBLVDcwdnNsZ1lYVFdKMF85M2lCUllQZkdXNkFCTjJvdmVDTjhMVFdZeXlKRlNLbXVoS0hxOUdwOUtkMENheUlKZ0dSSEhHLXYzcDdtTl9KT1dTck4zNjBCMjdIVlBHd0xRX3ItRnZjdlpMSVA5WWVIeXFnNVUtSE9CX2Q2NG1UN0x3TTRLcFJ6TTNFQUFRRkc2ajBxNW9VSUhHSTkzampkYmMzS2JlTHlRR0RqVW80S0dhQS14clZ3MA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">headache</span>
-
-<span class="news-basis">Link: “headache” → original (approved) indication</span>
-
-Source: [News24](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdTBfNjR1MWZMa1M3NXYtMmcyb3lRSFp5R0NNUDNiQUlzLXBLVDcwdnNsZ1lYVFdKMF85M2lCUllQZkdXNkFCTjJvdmVDTjhMVFdZeXlKRlNLbXVoS0hxOUdwOUtkMENheUlKZ0dSSEhHLXYzcDdtTl9KT1dTck4zNjBCMjdIVlBHd0xRX3ItRnZjdlpMSVA5WWVIeXFnNVUtSE9CX2Q2NG1UN0x3TTRLcFJ6TTNFQUFRRkc2ajBxNW9VSUhHSTkzampkYmMzS2JlTHlRR0RqVW80S0dhQS14clZ3MA?oc=5)
-
----
-
-### [Health Talk: Dual Use of Cigarettes and E-Cigarettes Linked to Higher Rhinitis Risk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
-
-2026-12-03 <span class="news-indication-tag">rhinitis</span>
-
-<span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
-
----
-
-### [The Neurologist Turning Headache Medicine into Video Lessons for Millions - The London Economic](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUVTTWNCRERPTWRuSjZXb2FwZ01xOVJJalhwb01YUVpmZzM3bzBJZm5pZnBPeXd0TVg1M3BlSjYza0VZUjlIN2ZJYm1YeTBJMmRDNEt2aUE4LXRNMVZpbU1xTzZaLVpTY3g0cHpVVEw1N19Pel81RFA3RjBxTlNfMlJpUF9xc1FUams4WmFxYkNxVFJEcG1wTXUwYzhoTEpzVzVnb0Yyd0Nka25KWmVsLTRuOVVvbGRFSWZ1MnhudmZQT2NFQUM3dkNkcXg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">headache</span>
-
-<span class="news-basis">Link: “headache” → original (approved) indication</span>
-
-Source: [The London Economic](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUVTTWNCRERPTWRuSjZXb2FwZ01xOVJJalhwb01YUVpmZzM3bzBJZm5pZnBPeXd0TVg1M3BlSjYza0VZUjlIN2ZJYm1YeTBJMmRDNEt2aUE4LXRNMVZpbU1xTzZaLVpTY3g0cHpVVEw1N19Pel81RFA3RjBxTlNfMlJpUF9xc1FUams4WmFxYkNxVFJEcG1wTXUwYzhoTEpzVzVnb0Yyd0Nka25KWmVsLTRuOVVvbGRFSWZ1MnhudmZQT2NFQUM3dkNkcXg?oc=5)
-
----
-
-### [The Key to Treating Cervicogenic Headache? Get Your Diagnosis Right](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU10LThyVHF0T2JmdDBnVkJSX1k2TkYyS0NHbFg2YTVxZXBxbFJmYm8wYkpxMGVaa21EM3NSQW5kV3pmVHNXcFFxNDlENUM5ZENWeVU3T1JzZ3FZVk02YzB6Y015LVNHQkJoN2tBbzhzQ0ZMNjlpd19XdDZNNnpGT1FmeTE5c2lLM0tXX1FvYWR4aW1tSUNqalZYay1rc3hQNWlYZHkzSWpLdnExLXNvWGRVZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">headache</span>
-
-<span class="news-basis">Link: “headache” → original (approved) indication</span>
-
-Source: [DynamicChiropractic.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU10LThyVHF0T2JmdDBnVkJSX1k2TkYyS0NHbFg2YTVxZXBxbFJmYm8wYkpxMGVaa21EM3NSQW5kV3pmVHNXcFFxNDlENUM5ZENWeVU3T1JzZ3FZVk02YzB6Y015LVNHQkJoN2tBbzhzQ0ZMNjlpd19XdDZNNnpGT1FmeTE5c2lLM0tXX1FvYWR4aW1tSUNqalZYay1rc3hQNWlYZHkzSWpLdnExLXNvWGRVZw?oc=5)
 
 ---
 

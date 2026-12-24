@@ -3,7 +3,7 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 11 articles, 6 related drugs."
+description: "Health news about indigestion (dyspepsia). 11 articles, 4 related drugs."
 permalink: /news/dyspepsia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>11 news articles</strong> and 6 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>11 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,6 @@ This page brings together the latest health news about “indigestion” and lis
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/biotin/' | relative_url }}">Biotin</a></li>
-<li><a href="{{ '/drugs/d-biotin/' | relative_url }}">D-Biotin</a></li>
 </ul>
 </div>
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irbesartan. 3 predicted indications."
 permalink: /news/irbesartan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Irbesartan News
@@ -36,6 +36,86 @@ This page combines the AI-predicted indications for Irbesartan with the latest h
 </div>
 
 ## Related News (50)
+
+### [Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
+
+---
+
+### [Development and internal validation of a hypertension risk score among Ethiopian women aged 15–49 years](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSkVDWHlJbjQxTDIwbWhzeVhwaVVic0VCbk91bVl6djdwRVl3b1RlZWcwbDgxQTVRSzhNWl96STNSc1g4dk5XVWVDNTBxNmQzZFpjamlLMGVLMUxreWY4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSkVDWHlJbjQxTDIwbWhzeVhwaVVic0VCbk91bVl6djdwRVl3b1RlZWcwbDgxQTVRSzhNWl96STNSc1g4dk5XVWVDNTBxNmQzZFpjamlLMGVLMUxreWY4?oc=5)
+
+---
+
+### [Hypertension: The silent killer we must not ignore - Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
+
+---
+
+### [Lorundrostat in Uncontrolled Hypertension: Evidence, Safety, and Clinical Role | Special Report - HCP Live](https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1NYUWdZclJKMjhEY0s1a1doWmVrUFZOc0RuWXN1bHVVTXAtQTRsTVBKTm1VaU5qUnlpUVdLS29GaDh2Rk5pclhLU3hQdHJlVTRIdmR2b2JoUkpZY3g1Vlg0R3NNVGtrR0dac1RjMmIxNnFTNVBtVEtYNklwMWRiTkxnSFJ2WjVLVTM3Smd1THlpN3dyd1dmUE9sTHJUVmFvTkdvaWhMMjQ0dzNqZzdvdmZmM20?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1NYUWdZclJKMjhEY0s1a1doWmVrUFZOc0RuWXN1bHVVTXAtQTRsTVBKTm1VaU5qUnlpUVdLS29GaDh2Rk5pclhLU3hQdHJlVTRIdmR2b2JoUkpZY3g1Vlg0R3NNVGtrR0dac1RjMmIxNnFTNVBtVEtYNklwMWRiTkxnSFJ2WjVLVTM3Smd1THlpN3dyd1dmUE9sTHJUVmFvTkdvaWhMMjQ0dzNqZzdvdmZmM20?oc=5)
+
+---
+
+### [Blood markers point to a new way to assess pulmonary hypertension risk - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM21XX0lwWXJLaDdsZkc4Nk9PRGViN2JFLUxHa0VpbDFWaC1kLU5VTDVsOGpTNW9uX2FQbXgwTUlnZ25aaTVqOTl2alppZ2p6OV90UGluX0VhR2poWFpWMVhtb0RtVWoxVEI2Vi1LSEhHUjBwSVBzRXBQSE1vN21mejJBZ1pfZFU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM21XX0lwWXJLaDdsZkc4Nk9PRGViN2JFLUxHa0VpbDFWaC1kLU5VTDVsOGpTNW9uX2FQbXgwTUlnZ25aaTVqOTl2alppZ2p6OV90UGluX0VhR2poWFpWMVhtb0RtVWoxVEI2Vi1LSEhHUjBwSVBzRXBQSE1vN21mejJBZ1pfZFU?oc=5)
+
+---
+
+### [Lorundrostat Receives FDA Approval for Adults With Uncontrolled Hypertension - Drug Topics](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1wX1BoMWtwbGN5UUY2YVpabEZDTHIwUVg2dkFpdlJqMXRjZlhldG8wWFBhbVNuRmY3emVIRjQ2bkQ5LWx1bXVmekhyYWRDLTRSUmxrSmhqUS1nMXRQdW5Zc05fNU5zVXNmeVlTWDZlckIxaUxHNUxFZmZvMWhqMGFzamg5dDhqTXBLQlVUQTZZQVBpQVpBUktnY3BmQ0hJWXFyVUlNSjgyQTE1?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1wX1BoMWtwbGN5UUY2YVpabEZDTHIwUVg2dkFpdlJqMXRjZlhldG8wWFBhbVNuRmY3emVIRjQ2bkQ5LWx1bXVmekhyYWRDLTRSUmxrSmhqUS1nMXRQdW5Zc05fNU5zVXNmeVlTWDZlckIxaUxHNUxFZmZvMWhqMGFzamg5dDhqTXBLQlVUQTZZQVBpQVpBUktnY3BmQ0hJWXFyVUlNSjgyQTE1?oc=5)
+
+---
+
+### [Lorundrostat and Baxdrostat: Weighing 2 New Hypertension Drugs in One Class - HCP Live](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWF0QzBOVjRGdFV4WHJqUVFpVU03SUhrUnZ5YllwanFOLXNzV3M1cGhOV1JQejJNUnY1cXZxdVIxeVBuTGhyaHNYd1VvMklVTnZHMVE4SmFpUnh5enlrSXktU1lGTk83UkRZRUFtbjhpR3hremNJemxVVFJBYktTUlVLcU85N2NqbUVyR3BLalhiQ2ZsSkRWZkZ6NDl3bEY0MWhYTExR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWF0QzBOVjRGdFV4WHJqUVFpVU03SUhrUnZ5YllwanFOLXNzV3M1cGhOV1JQejJNUnY1cXZxdVIxeVBuTGhyaHNYd1VvMklVTnZHMVE4SmFpUnh5enlrSXktU1lGTk83UkRZRUFtbjhpR3hremNJemxVVFJBYktTUlVLcU85N2NqbUVyR3BLalhiQ2ZsSkRWZkZ6NDl3bEY0MWhYTExR?oc=5)
+
+---
+
+### [Advance-HTN: Lorundrostat Lowers 24-Hour Blood Pressure in Hypertension - HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnpjdGFnRHBZLURITDIyYVc3RjE2NXNIWGg3SUFXVmd4VnRsdTdud0ZSdy1ZSlAxcVQ3ZkZtMFp2ZkJOYXZVdFp2M2hSUkZOb19MRXBGQUpLcy1ZQ1Q0aF9hQnB5UDdCQ1UwV2ZzUGNDS2x3TTZtT084VVlUSjBBNjlDbGg4YmlDZVJUN3pBUlNHVnVJWG0wbTBkZ3VKRnJC?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnpjdGFnRHBZLURITDIyYVc3RjE2NXNIWGg3SUFXVmd4VnRsdTdud0ZSdy1ZSlAxcVQ3ZkZtMFp2ZkJOYXZVdFp2M2hSUkZOb19MRXBGQUpLcy1ZQ1Q0aF9hQnB5UDdCQ1UwV2ZzUGNDS2x3TTZtT084VVlUSjBBNjlDbGg4YmlDZVJUN3pBUlNHVnVJWG0wbTBkZ3VKRnJC?oc=5)
+
+---
 
 ### [BMU holds seminar on diabetic retinopathy - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
 
@@ -454,86 +534,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQW
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5)
-
----
-
-### [Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">retinal disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
-
----
-
-### [EyePoint Pharmaceuticals restructures to sharpen focus on pivotal diabetic eye-disease programme](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUHNvd0dLVkNpaHdWOVZCNWhHVUtvdlVDVHhvYXhMM1p0UVI1WEdEVi1NSTFiT3pueEFxS19oWTRJSlFtb3RfRU9acHY3aFlPSmpXLU84NE5ldDd2RmxPMFoxSmI3MUVwTXNaT250OXFwdmp2eGpGT3NudUVubW9YOEVZblRSZFJBeGNjTlpoV1ZrbUotQUZ6aEd0NEVtcEQtdEpadm9zNWowbUFNaW9qaVU3My1jOEpsazRWeXJIVHFnaTVRdTRzSnNROVJpdw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUHNvd0dLVkNpaHdWOVZCNWhHVUtvdlVDVHhvYXhMM1p0UVI1WEdEVi1NSTFiT3pueEFxS19oWTRJSlFtb3RfRU9acHY3aFlPSmpXLU84NE5ldDd2RmxPMFoxSmI3MUVwTXNaT250OXFwdmp2eGpGT3NudUVubW9YOEVZblRSZFJBeGNjTlpoV1ZrbUotQUZ6aEd0NEVtcEQtdEpadm9zNWowbUFNaW9qaVU3My1jOEpsazRWeXJIVHFnaTVRdTRzSnNROVJpdw?oc=5)
-
----
-
-### [Renin lineage cells show no glomerular recruitment but pancreatic enrichment in experimental diabetic kidney disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
-
----
-
-### [A Hypothesis Links Repeated Nutrient Exposure to Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
-
----
-
-### [CalciMedica appoints Lexicon CEO Mike Exton to its board as it advances pulmonary hypertension drug programs.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
-
----
-
-### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lung disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
----
-
-### [Changes in the retina may begin years before type 2 diabetes is diagnosed, UK Biobank study finds](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGM2RHZfVEMtU3VkWnd1dldiRlo1c19GYXIyV1lwV2VLY3JRS0VlQ01sTjUzcWZ1Z0tGUVVieFJCdWxsbkNkeTRVUGF0NDVoLTM2M1hSbHZtREdvTzMxb1pLUWZ4NjNXNmlsZWRmZzBOU0cwV1ZFdWtyMnBNRGNKVUZpejlEOG1DUU1Qd3RPRlpPTDhYZEZBSEwxTlcxbzZHaE9DclNWVURsbGt0V1lRVEV6NlAtbFl6WF9ESjIwR2lMNFZhNlhxeUM1eHRoVVgyUVJHbXlSNlB1dw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">retina</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGM2RHZfVEMtU3VkWnd1dldiRlo1c19GYXIyV1lwV2VLY3JRS0VlQ01sTjUzcWZ1Z0tGUVVieFJCdWxsbkNkeTRVUGF0NDVoLTM2M1hSbHZtREdvTzMxb1pLUWZ4NjNXNmlsZWRmZzBOU0cwV1ZFdWtyMnBNRGNKVUZpejlEOG1DUU1Qd3RPRlpPTDhYZEZBSEwxTlcxbzZHaE9DclNWVURsbGt0V1lRVEV6NlAtbFl6WF9ESjIwR2lMNFZhNlhxeUM1eHRoVVgyUVJHbXlSNlB1dw?oc=5)
-
----
-
-### [New global policy roadmap calls for earlier detection of kidney and liver disease - The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5)
-
-2026-12-15 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">liver disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5)
 
 ---
 

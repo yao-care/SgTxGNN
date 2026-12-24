@@ -3,7 +3,7 @@ layout: default
 title: "hair shedding (telogen effluvium) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hair shedding (telogen effluvium). 1 articles, 10 related drugs."
+description: "Health news about hair shedding (telogen effluvium). 1 articles, 9 related drugs."
 permalink: /news/telogen-effluvium/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about hair shedding (telogen effluvium)?">
-<strong>hair shedding (telogen effluvium)</strong> currently has <strong>1 news articles</strong> and 10 related drugs.
+<strong>hair shedding (telogen effluvium)</strong> currently has <strong>1 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">

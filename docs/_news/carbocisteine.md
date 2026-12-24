@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbocisteine. 1 predicted indications."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Carbocisteine News
@@ -34,6 +34,136 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 </div>
 
 ## Related News (50)
+
+### [NCDC Investigates Rise in Respiratory Illnesses in Lagos Amid Global COVID-19 and Influenza Concerns](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTDdHcDVGMjQ5aVp0LUIzUEFqbjZSQi00eGh0eUhYeDZ2dV9ldFdYWlRnRG1tXzdhVXpTV010LVh2cDBmdDJwbVZJU2JzdGkxWGp5ZzVUOThFNzRjZElUc002dWdKVHROaTREaVlpeGVoSmI4czluYTRUTUNITUk0d1BIRnR2aE1VUzRwRmFoQ3RFcFBybXJ4NVJyajNLdDd4SExjWUFPYzBXa19oR3hQVUkzT2ZwRkpISmlSZnBESjdFXy16cmxYUTh3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [freedomonline.com.ng](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTDdHcDVGMjQ5aVp0LUIzUEFqbjZSQi00eGh0eUhYeDZ2dV9ldFdYWlRnRG1tXzdhVXpTV010LVh2cDBmdDJwbVZJU2JzdGkxWGp5ZzVUOThFNzRjZElUc002dWdKVHROaTREaVlpeGVoSmI4czluYTRUTUNITUk0d1BIRnR2aE1VUzRwRmFoQ3RFcFBybXJ4NVJyajNLdDd4SExjWUFPYzBXa19oR3hQVUkzT2ZwRkpISmlSZnBESjdFXy16cmxYUTh3?oc=5)
+
+---
+
+### [COPD: When walking to the market, climbing stairs or doing household chores starts feeling exhausting, it - The Times of India](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNVmNGMWZYTEpwUEpXbWNlVE1BVjBLN2lHa1k0TTQ5RUkyNG1uNVY0SU42cXpoTTdpY0h0Y2lnbjRBczJ0WEl5cVpuY3c3Nmw2VU1ZWlNPYnJQd3FyUzBVcHVWT21nVmQzY0NxMGUwNzhwaEEwdzAzQk5vUWtUZkluMG12X2YxRDhwNU9mNGtZZUgzVHNlZmxZc0J0Q2s0dVh6LTRpdk45YjBMVjdOa0REaDAwQ0xHRl9aUzRtcVUtVjBFeURRcnNodVN1bUU5LWZqSXhsQXpQV0k4TlY4UXJ6TXhLLVZMRnB2OW8wTUhtdGV4NS1Qcnl0ZGhoemZnWk1ub0p6ZlRGUmRiZjlFbmJaTkpBR0EwazB2OFpFNTVXWmVENE5GeEtYSFRRSmxhZmFiWlpZdWtCNndVUkkwb2NTclBfT0ljOGZnUExmVnZUQzAtZDBYU2FOTEVhOU41WkxiNHpuSnNOd3ZCaWhiVnpXVlB30gH3AkFVX3lxTE42WVhhVEM4Rms1UllQSFF2bnNWZm01elkxY2UzdkVtbU9KQ0VBa3F1cUx2Nm5MZFJaZmxDeWNURExRcmZrWG45UGhydmVjdEhGZ282WjlPaDg1bml4UW9hckxZM1Bmb0Q3NTZSRXR3WmZkbXB5d1NSOFN4YjYtRmZpdHRaODBBT1pDQUMyWTNsVkJick1RRDVXSlpXV01HR3dKd0s5Ul9LdFd6UDhFNTFpeU9QcjUtbVlpeV92azg2RVZFSEQ0aTIweVZhZUpvRXMxN2h1QzhYN0lheVhTanRvNVhPbUpvdVV4a2cxRVRaMlIyN0ZORlNvZ015RE1haU5wOGYtVVNSYmlEOThtQjU2WEdtME81TkFtTmlCWEYzdHBFMjI5ckROcXU2UlVhbWltdEdJWng1NVZycGhlOVlKUWNFRkxsWUFwOXFYLWYzVXNlcC1tTnl5S3BYSmYzc2ozbXczUnNVelRnNzlpVzFxTkJhdE9VQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNVmNGMWZYTEpwUEpXbWNlVE1BVjBLN2lHa1k0TTQ5RUkyNG1uNVY0SU42cXpoTTdpY0h0Y2lnbjRBczJ0WEl5cVpuY3c3Nmw2VU1ZWlNPYnJQd3FyUzBVcHVWT21nVmQzY0NxMGUwNzhwaEEwdzAzQk5vUWtUZkluMG12X2YxRDhwNU9mNGtZZUgzVHNlZmxZc0J0Q2s0dVh6LTRpdk45YjBMVjdOa0REaDAwQ0xHRl9aUzRtcVUtVjBFeURRcnNodVN1bUU5LWZqSXhsQXpQV0k4TlY4UXJ6TXhLLVZMRnB2OW8wTUhtdGV4NS1Qcnl0ZGhoemZnWk1ub0p6ZlRGUmRiZjlFbmJaTkpBR0EwazB2OFpFNTVXWmVENE5GeEtYSFRRSmxhZmFiWlpZdWtCNndVUkkwb2NTclBfT0ljOGZnUExmVnZUQzAtZDBYU2FOTEVhOU41WkxiNHpuSnNOd3ZCaWhiVnpXVlB30gH3AkFVX3lxTE42WVhhVEM4Rms1UllQSFF2bnNWZm01elkxY2UzdkVtbU9KQ0VBa3F1cUx2Nm5MZFJaZmxDeWNURExRcmZrWG45UGhydmVjdEhGZ282WjlPaDg1bml4UW9hckxZM1Bmb0Q3NTZSRXR3WmZkbXB5d1NSOFN4YjYtRmZpdHRaODBBT1pDQUMyWTNsVkJick1RRDVXSlpXV01HR3dKd0s5Ul9LdFd6UDhFNTFpeU9QcjUtbVlpeV92azg2RVZFSEQ0aTIweVZhZUpvRXMxN2h1QzhYN0lheVhTanRvNVhPbUpvdVV4a2cxRVRaMlIyN0ZORlNvZ015RE1haU5wOGYtVVNSYmlEOThtQjU2WEdtME81TkFtTmlCWEYzdHBFMjI5ckROcXU2UlVhbWltdEdJWng1NVZycGhlOVlKUWNFRkxsWUFwOXFYLWYzVXNlcC1tTnl5S3BYSmYzc2ozbXczUnNVelRnNzlpVzFxTkJhdE9VQQ?oc=5)
+
+---
+
+### [Doctors Link 2026 Mystery Illness to Common Respiratory Viruses](https://news.google.com/rss/articles/CBMia0FVX3lxTE5zY3BaQno4QnlmX1RaTnVsX1VvMDVrZllfMFNpQUhYd0d0amV3SE8xeUZMVU1sVWlweW54cjZsUFloZ2VieGFPQTlqU3h1RXdhVnZYSE1iMjdiT1lnbGpqMlFERTJvYUUtSG1v?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMia0FVX3lxTE5zY3BaQno4QnlmX1RaTnVsX1VvMDVrZllfMFNpQUhYd0d0amV3SE8xeUZMVU1sVWlweW54cjZsUFloZ2VieGFPQTlqU3h1RXdhVnZYSE1iMjdiT1lnbGpqMlFERTJvYUUtSG1v?oc=5)
+
+---
+
+### [LASUTH trains health workers to improve lung disease diagnosis - Punch Newspapers](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWl5aW1UOUU4Qm9NcHdna01DSmNxNHJZb3JwX1ZtNnJBeUl3Uk1fWHRGeEdWeHlGOER3QmN2X1VmQXU4WkozMlI4SG5UUmlhS21QTVcxR1ZzM2FNYm1EYmZ1SzFWcDVHUXNNZ2stNDlLajJ4RkpzUkpxVHpLOFFjaTNrSS1uR3I5LVZVS1o1SDRCQm8zR1A1WV9B?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → original (approved) indication</span>
+
+Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWl5aW1UOUU4Qm9NcHdna01DSmNxNHJZb3JwX1ZtNnJBeUl3Uk1fWHRGeEdWeHlGOER3QmN2X1VmQXU4WkozMlI4SG5UUmlhS21QTVcxR1ZzM2FNYm1EYmZ1SzFWcDVHUXNNZ2stNDlLajJ4RkpzUkpxVHpLOFFjaTNrSS1uR3I5LVZVS1o1SDRCQm8zR1A1WV9B?oc=5)
+
+---
+
+### [Living With Lung Disease: Tips To Support Your Health - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiekFVX3lxTFA0RXJlWnoxYkpTaE1obTdlWGU5T3JxX2dUOE1pSWpkNnU1MURRWFBGcDdaSFVoS2lDVk1QaTBubUpFYlFJR0xIU2hZWHpRdlNXRk1FNHUxRHJfUzMybjNOems1RUF6TlZaM0ktdFBKeHFmVkhCcUNDLUh3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → original (approved) indication</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiekFVX3lxTFA0RXJlWnoxYkpTaE1obTdlWGU5T3JxX2dUOE1pSWpkNnU1MURRWFBGcDdaSFVoS2lDVk1QaTBubUpFYlFJR0xIU2hZWHpRdlNXRk1FNHUxRHJfUzMybjNOems1RUF6TlZaM0ktdFBKeHFmVkhCcUNDLUh3?oc=5)
+
+---
+
+### [5 mistakes in cold weather that trigger acute gout attacks.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
+
+---
+
+### [Justin's Recovery From Respiratory Failure, and Aspiration Pneumonia - Kindred Hospitals](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk5lRWpxT1Y1V1p0QzQwQmdZUWJvdHczcnhLSEZGOU9HT1R4ZzlORS1kaUw3eGJlV2ZFRWZQb0otWWg0Y2s2UGN4THBFZ0p5bjRfeFNsczJJNGZQVVk4NThDUmgxQ0ZhTzlGb3VIekRhekc2RVIzWHp6V1UySDZYUENtS0g2V2NaTGh5TnM3TGJlX010NjNZZFpVZUg4NVowY0VvX0U0Yk5NVlBFaUJnZFR6NlRCTTNBdW5F?oc=5)
+
+2026-12-22 <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk5lRWpxT1Y1V1p0QzQwQmdZUWJvdHczcnhLSEZGOU9HT1R4ZzlORS1kaUw3eGJlV2ZFRWZQb0otWWg0Y2s2UGN4THBFZ0p5bjRfeFNsczJJNGZQVVk4NThDUmgxQ0ZhTzlGb3VIekRhekc2RVIzWHp6V1UySDZYUENtS0g2V2NaTGh5TnM3TGJlX010NjNZZFpVZUg4NVowY0VvX0U0Yk5NVlBFaUJnZFR6NlRCTTNBdW5F?oc=5)
+
+---
+
+### [Chinese Study Maps Children’s Uric Acid Across Age and Sex](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmlWZTZfMWs4SF9wVkR6dFhoOU1WNTlKOVN1MUFUcVdLNUJyZ1RhNlBkcV9kcUpTWjJHc3ZvaUNudjNmbmliVnR2bTdqRlRrencxWWJOTS1scjdHVk1SZmNuV0NHRUhOSE83T3JHU1pfV2NPSXdid0FXNjhvUmYySHRaZ3pjRXB3NUE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmlWZTZfMWs4SF9wVkR6dFhoOU1WNTlKOVN1MUFUcVdLNUJyZ1RhNlBkcV9kcUpTWjJHc3ZvaUNudjNmbmliVnR2bTdqRlRrencxWWJOTS1scjdHVk1SZmNuV0NHRUhOSE83T3JHU1pfV2NPSXdid0FXNjhvUmYySHRaZ3pjRXB3NUE?oc=5)
+
+---
+
+### [Frankie Valli's cause of death is pneumonia due to respiratory failure, rep confirms - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
+
+---
+
+### [Frankie Valli’s cause of death revealed as ‘pneumonia due to respiratory failure’ - KLBJ-AM - Austin, TX](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ2lLOVB5VWFxenhTdlphczdYemQ0Vm51Q25vclVIRE8xeS0xTWNZZGhNbkk1T3dtU1BhZ1VRV3JZclhnb2pCdkE0XzZyNVZYMmQ5aHFuSERlV2picFQ2TDB4dDB2dEVMQUdnaFBrY3l4V1J1Y0ZNRU40VnZid2dzMjAxc1BJZVBBclZpVXFTUU13Nks4MG8wQ3pHWHc1NXFFeTMtUjNsT3ZWOTFPaER3dDA3M3lyWG1IQW9rUlZFSmo?oc=5)
+
+2026-12-22 <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [KLBJ-AM - Austin, TX](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ2lLOVB5VWFxenhTdlphczdYemQ0Vm51Q25vclVIRE8xeS0xTWNZZGhNbkk1T3dtU1BhZ1VRV3JZclhnb2pCdkE0XzZyNVZYMmQ5aHFuSERlV2picFQ2TDB4dDB2dEVMQUdnaFBrY3l4V1J1Y0ZNRU40VnZid2dzMjAxc1BJZVBBclZpVXFTUU13Nks4MG8wQ3pHWHc1NXFFeTMtUjNsT3ZWOTFPaER3dDA3M3lyWG1IQW9rUlZFSmo?oc=5)
+
+---
+
+### [Christmas toy alert as 320,000 toxic squishies & NeeDoh lookalikes that ‘can cause respiratory failure’ are seized in UK - The Sun](https://news.google.com/rss/articles/CBMic0FVX3lxTE9VRk9nOWNsY2MxT3BaWGJqdnA4c2tTdk9LM3kzWnl6YTM4X0hsTi16LWRpTHlFV1VsNV9pcWdmZkZfUUFmd01ackU2aXhvU1VzSkVycUxxb3F6VDVsWDg1VzhBd2prbXVXd1BQLXB4UzZHVTQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMic0FVX3lxTE9VRk9nOWNsY2MxT3BaWGJqdnA4c2tTdk9LM3kzWnl6YTM4X0hsTi16LWRpTHlFV1VsNV9pcWdmZkZfUUFmd01ackU2aXhvU1VzSkVycUxxb3F6VDVsWDg1VzhBd2prbXVXd1BQLXB4UzZHVTQ?oc=5)
+
+---
+
+### [Frankie Valli, the legendary frontman of The Four Seasons, died from pneumonia due to respiratory failure, his representative has confirmed. The singer passed away on December 20 at the age of 92, following a hospital admission... - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikgNBVV95cUxNR29DNDdsQ3pXOXItN2MtU0lqZGFmNzFKOXluZzFwUzNmZHhFcWlWVkpjRHJNX1lrdEx1TWpKVWg3WjhYRUsxWXdldE1CLTVDcUFUZzdGb19tVTZrdlIyMXBtWFh5TTU5c2FqSkdYbkUycVM3cl8wUUVGX1V3blY5Q2tScGNJUDdzZ0w4ZWpyR3FZRlJtbGRPTEg2YWJncGwycWZPcmxzWGRySnFiMEdiYlNNcHhST1lYNDVZZ2YyTjJGVWhhRHFHNEozS1FNOGFweEJmVW85N2x5aWhQaTltNzNKbk5mcHFMaGlqLTJoWFREblRlVXZTQm9jYS10OC1Nb1Z3V1EteE0zUUVwcUlFdWE0MUhselMzRlRHOF9ObHlyVlNNQTBTOVEtU0pNSC1qbF9nVy0zbUZKNzlnS2k5RUh0bUpEUlpFcVF5ME5GLUpSM29iODJRNGZpQjRteTE0bWFsZzZWazAtYkZhbEItT1lRRVFDeDY2YXdnU2wyNThXMTFvOWtSQW1jT2ZLaWN0Qnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikgNBVV95cUxNR29DNDdsQ3pXOXItN2MtU0lqZGFmNzFKOXluZzFwUzNmZHhFcWlWVkpjRHJNX1lrdEx1TWpKVWg3WjhYRUsxWXdldE1CLTVDcUFUZzdGb19tVTZrdlIyMXBtWFh5TTU5c2FqSkdYbkUycVM3cl8wUUVGX1V3blY5Q2tScGNJUDdzZ0w4ZWpyR3FZRlJtbGRPTEg2YWJncGwycWZPcmxzWGRySnFiMEdiYlNNcHhST1lYNDVZZ2YyTjJGVWhhRHFHNEozS1FNOGFweEJmVW85N2x5aWhQaTltNzNKbk5mcHFMaGlqLTJoWFREblRlVXZTQm9jYS10OC1Nb1Z3V1EteE0zUUVwcUlFdWE0MUhselMzRlRHOF9ObHlyVlNNQTBTOVEtU0pNSC1qbF9nVy0zbUZKNzlnS2k5RUh0bUpEUlpFcVF5ME5GLUpSM29iODJRNGZpQjRteTE0bWFsZzZWazAtYkZhbEItT1lRRVFDeDY2YXdnU2wyNThXMTFvOWtSQW1jT2ZLaWN0Qnc?oc=5)
+
+---
+
+### [Frankie Valli Died From Pneumonia After Respiratory Failure](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5) · [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSmJrek5KV3EwRE8weWNIdU9fWUQ4T0Z3ak9QNTV0RlhHNjA5NFluNXh3ZE9sZHVLYThKaWZCdkE0Mjc1SGZ0MUxwSU5NQi15UnVQbEUtSDZVV0dOZnRmZ2pxVXhYNzI0ODFQQ1FVYTVCTURBZWwtb2xvNE16T3BqSWdUbEZyR0RnUDJFdw?oc=5) · [Limapagi](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BMHNVRlllWmZNcW5lVnRReEFJUGZZRlVSdk0zUjRGQmFDbTJYOVVQYzlWdFhDSy1iNUZpLWVpSFFOd1VZYy1lOU4xSGhnTUVSN3V2cWJoZmJWbWtBeERwX0FR?oc=5)
+
+---
 
 ### [Integrated Diagnostic Approach Identifies Undiagnosed Cardiovascular Conditions in 31.4 Percent of COPD Patients](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR3g1eGFRb0tNdG5qUmc4amVPSENuT1pvTHEzU0FGSVBpNTVoLW9CZUlENDNtdU9nRy1CaXNMaEx0Q0xuWUQ2VGFEZEhGYUdBV3hvbmJXbWpGX3FfRThhaHR1dmNtay0wV0o5UVRtUkxlbFB0WUlyWjAyaDZIN1A1UVFRbHRwLWppSnRPeVlzWmp4UVFDcEl1WXVXX2poVk1hYTIwUnZwS1Fla1o1WnIxVEhNZ3NPZ3d1cWpLV0lMQ2w1REgwVC11Qkl5U0FvRGJtdTRrUzRtNA?oc=5)
 
@@ -402,136 +532,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT
 <span class="news-basis">Link: “copd” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjFXQXdERzl5OHlBdjFLdEFzakdqYy1MMDh4NWJSRExXbTlKUkZrZ3hLOFBqamdUUGRYSVBRcUx6S25ibHdjOUkzZTJPbExOel84WjQxUy1uY0VpWDl1ak83TXZ0cExXQmlobUhLMUxuOU90VmZSQU05V0dxaEVHYWNaQ3NDM0FjUXRYcUl1NS1mMmV3My13T0tRNDgyUjVBNEhiMG4wUU1vZ0NmdXltWFRwYksyLUJJR0VLZUJzVjk2a2ZRUEdDVlZR?oc=5)
-
----
-
-### [Person with COPD experiencing breathing difficulty, Columbia City IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVh1WEZBaE9McGhKUGtwLUw2dl9WS0IxQWFPeEw4ZEZhb3lFMm5FbzRZOGc3allYSE9sUlk2QVlkMkE2dWpPVHlzdFRVVTlsSkFFVXJPaDRkZVlENmtIT0JPcnBGWWQ4MlFubXhZSXduMjY1Mmo4N1kyR2M2aHhMYmNRRHBGazV4M09uckVmdUw2TGJmSWR0dXNMMTRBR2tNVm1CaXdRaTRKV2F1azZxNmFhR1N3U2FoeW9xczRnaEcxV2dqcjZUbENn?oc=5)
-
-2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVh1WEZBaE9McGhKUGtwLUw2dl9WS0IxQWFPeEw4ZEZhb3lFMm5FbzRZOGc3allYSE9sUlk2QVlkMkE2dWpPVHlzdFRVVTlsSkFFVXJPaDRkZVlENmtIT0JPcnBGWWQ4MlFubXhZSXduMjY1Mmo4N1kyR2M2aHhMYmNRRHBGazV4M09uckVmdUw2TGJmSWR0dXNMMTRBR2tNVm1CaXdRaTRKV2F1azZxNmFhR1N3U2FoeW9xczRnaEcxV2dqcjZUbENn?oc=5)
-
----
-
-### [Elderly woman with COPD struggles to breathe at home, Dansville NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0xGNW8zVmJjd0gxenJPcHNFMGNUWXRaZ1pYOERSRTZtNFNCQWNkV2pBcTB0NE9SNl83dnBWbUc4ZUFpcTFSeDNYR1pmcmxreHIxd1c1SUNZNFZBMnJkVDdFVkRuVV90eW9SMmRFYzZ3OVJ5Q2dJdU54S1lMQzNIMWoxaGhya01sd01HT2FtcHdvYTNlek84UzdkR1dVUEFneEQtYzB2YkJsdVJSVzZjTGJlYVVReTh3RkF1TXRGMjA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0xGNW8zVmJjd0gxenJPcHNFMGNUWXRaZ1pYOERSRTZtNFNCQWNkV2pBcTB0NE9SNl83dnBWbUc4ZUFpcTFSeDNYR1pmcmxreHIxd1c1SUNZNFZBMnJkVDdFVkRuVV90eW9SMmRFYzZ3OVJ5Q2dJdU54S1lMQzNIMWoxaGhya01sd01HT2FtcHdvYTNlek84UzdkR1dVUEFneEQtYzB2YkJsdVJSVzZjTGJlYVVReTh3RkF1TXRGMjA?oc=5)
-
----
-
-### [RTE exam practice question ⚡ COPD exacerbation oxygen target (SpO2 88 to 92%)A patient with COPD is having an exacerbation. The pulse oximeter reads 82% on room air.What SpO2 target do you titrate oxygen to? Comment your answer.Send this to your - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgNBVV95cUxQMFNYQ3RrRy1FLWNGeExqdG5WUjV6MkVveTZ3djZQQV9FWUlxb3pwNjdfQ0FPb2dUOEFrYTZwWU5KU2JWbVBCa24xWlFRWDREMUtTY2VYWEtydjNweW5DR2NKcVh4M1drNmFEa2hfTU53M2x2SlZPMWZiVDhFTU1mWDE0bzg1amkwTFJvZVZnbHZyRVdPQ2tBWGd1TkRpVkVlWWJJYmdZOTR6LUNaR05zWWxLcV9XS1c4VU9sTFJ1MlZIOE5WMWFpdFpGdlFjUlctZ1hCckoxV242bS1KQ0ZkS2F6V2lwM2RiWnpEc18wamh0YlhsdlJydTFsU3RPVmVOVVJEOUpyQkdrakFBSkRBcW5JWjNBVkp6bGR0TjN5NjQ3Zlhua09LX0t6ejVmYmVCR0xub2lqWDJYVUU4M3I1dFRqWWJ0TzBjYzlyVmlrY2ZaelZrVG51NmtFOW8tOTdTdzd4NndUUVpvMElDM3dKZUdGWlRKcTZGQnloeTdnSGdXVHRoNW1xS3NHaHpETkJ4WmZ0OW51ZVE1QlozYjdmZjVnWmNpMUllS1c4U0JTbUcwM3UyY25LUTdmS0lhVV8zVmF3TTFR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgNBVV95cUxQMFNYQ3RrRy1FLWNGeExqdG5WUjV6MkVveTZ3djZQQV9FWUlxb3pwNjdfQ0FPb2dUOEFrYTZwWU5KU2JWbVBCa24xWlFRWDREMUtTY2VYWEtydjNweW5DR2NKcVh4M1drNmFEa2hfTU53M2x2SlZPMWZiVDhFTU1mWDE0bzg1amkwTFJvZVZnbHZyRVdPQ2tBWGd1TkRpVkVlWWJJYmdZOTR6LUNaR05zWWxLcV9XS1c4VU9sTFJ1MlZIOE5WMWFpdFpGdlFjUlctZ1hCckoxV242bS1KQ0ZkS2F6V2lwM2RiWnpEc18wamh0YlhsdlJydTFsU3RPVmVOVVJEOUpyQkdrakFBSkRBcW5JWjNBVkp6bGR0TjN5NjQ3Zlhua09LX0t6ejVmYmVCR0xub2lqWDJYVUU4M3I1dFRqWWJ0TzBjYzlyVmlrY2ZaelZrVG51NmtFOW8tOTdTdzd4NndUUVpvMElDM3dKZUdGWlRKcTZGQnloeTdnSGdXVHRoNW1xS3NHaHpETkJ4WmZ0OW51ZVE1QlozYjdmZjVnWmNpMUllS1c4U0JTbUcwM3UyY25LUTdmS0lhVV8zVmF3TTFR?oc=5)
-
----
-
-### [Vietnam has 2.2 million COPD patients, but only 25% are diagnosed early - Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
-
-2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
-
----
-
-### [Uric Acid Measurement Assay Kits Market Forecast to 2035, Driven by Gout and Metabolic Syndrome Prevalence](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0UjJpbHQwak1mcFl6YWtUNWZFbmRWOTI0UHlWVUVPdExPYVE5ZXRkYTJMR1FGQXpPTlJTclNpbWw1RVRHaGZkalZGNU1aMnA4WDN5eURmR2FaUUFzbnY4amptN1A0YUt1dm9WdFF2VUdKdXh5ZHdxVjJFbG9ZNUFCMUdHQldybkNSRU9pemlJeUJ6eVZ2dG9rWWlISmswb3dfWkt6UjF0ZDg4TXd1eVU5Sm5qVXVjWVNRdXJkaEtYMFpibWZMNmY1SDFH?oc=5)
-
-2026-12-12 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0UjJpbHQwak1mcFl6YWtUNWZFbmRWOTI0UHlWVUVPdExPYVE5ZXRkYTJMR1FGQXpPTlJTclNpbWw1RVRHaGZkalZGNU1aMnA4WDN5eURmR2FaUUFzbnY4amptN1A0YUt1dm9WdFF2VUdKdXh5ZHdxVjJFbG9ZNUFCMUdHQldybkNSRU9pemlJeUJ6eVZ2dG9rWWlISmswb3dfWkt6UjF0ZDg4TXd1eVU5Sm5qVXVjWVNRdXJkaEtYMFpibWZMNmY1SDFH?oc=5)
-
----
-
-### [Patient with COPD has shortness of breath en route to hospital, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmU1Z2lWRVg2RFFfVm45Rm56T0laVkkwN2NqUkhoeHBFRVlLdzBtZ0x1T2tlcU1FWFYxNG5BQ3ZiTEY2LWRFcm0xWWNYaUdqMnk3dWV5UzhvSG4tOG1NTDZqN1UtenNabENDN3Rfc3pyTlV1Vkh4bUttUUZrWTRJRkVJc0dnRkFjZmlzME0zZ0RKUWozM1hHZ1NySWE0MWVISl95MVFaQlZ5M3picHZfYmhvQTlzOTg5NWtMdFRGLVk2V0MtV1Y3ZlpHeUhSNU1hYloxSVVldXhoLTQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmU1Z2lWRVg2RFFfVm45Rm56T0laVkkwN2NqUkhoeHBFRVlLdzBtZ0x1T2tlcU1FWFYxNG5BQ3ZiTEY2LWRFcm0xWWNYaUdqMnk3dWV5UzhvSG4tOG1NTDZqN1UtenNabENDN3Rfc3pyTlV1Vkh4bUttUUZrWTRJRkVJc0dnRkFjZmlzME0zZ0RKUWozM1hHZ1NySWE0MWVISl95MVFaQlZ5M3picHZfYmhvQTlzOTg5NWtMdFRGLVk2V0MtV1Y3ZlpHeUhSNU1hYloxSVVldXhoLTQ?oc=5)
-
----
-
-### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
-
----
-
-### [Higher Uric Acid Linked to Dyslipidemia in Chinese Health-Exam Adults](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGlpTndzaFJ6dzFaMEltMUN2bDdaLVdxOE83QWxQQkVIRTB1a3BlWm0xZm1ET0pZd1Vud1RWQ1MzLTRwcThVVUFCNW43YUFfQWthQkx2YlF2eWFtZ20ycXIzRmd0UE5mLUFzVnktbXJFbmpJUXBBeV9xcVd0ZWdHRF85ck0xWmstc0dlbENLamQ1bENaYklCN3Zn?oc=5)
-
-2026-12-12 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGlpTndzaFJ6dzFaMEltMUN2bDdaLVdxOE83QWxQQkVIRTB1a3BlWm0xZm1ET0pZd1Vud1RWQ1MzLTRwcThVVUFCNW43YUFfQWthQkx2YlF2eWFtZ20ycXIzRmd0UE5mLUFzVnktbXJFbmpJUXBBeV9xcVd0ZWdHRF85ck0xWmstc0dlbENLamQ1bENaYklCN3Zn?oc=5)
-
----
-
-### [Pneumococcal Vaccine Linked to Fewer Hospitalizations in Chronic Respiratory Disease, Review Finds](https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pObU1PUUhoY0FjR0Q3ZnZ5ZEhpdlhpMEFoQTlGcm04VGJ1eElFalZyQThFWVJvQTRmOFp2emE1VVMway1lQVNMZDN6V1lRcGE1eHdzTjRmQldhV1FxMWZtMG1uRU9DZmNvSFpVdHEyQjN2QWRQMHNxc000YWI1c3RPWUxub1poVGxXQ2V4OEJNdkczcGczNUp3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pObU1PUUhoY0FjR0Q3ZnZ5ZEhpdlhpMEFoQTlGcm04VGJ1eElFalZyQThFWVJvQTRmOFp2emE1VVMway1lQVNMZDN6V1lRcGE1eHdzTjRmQldhV1FxMWZtMG1uRU9DZmNvSFpVdHEyQjN2QWRQMHNxc000YWI1c3RPWUxub1poVGxXQ2V4OEJNdkczcGczNUp3?oc=5)
-
----
-
-### [Is AI the Cure for COPD Misdiagnosis? - Patient Care Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ01CQWl0VENMVnF4UldJSWJDaV9aSVZoN3pQSTFka01jckNyWllhN0xienpUVC1TNkZQVWFVV1JfMG12T29nMlktcnZfVzBIZHhzMlBXQllrakFzejhaTmtva2dxeEhramVPWmVQbkIzWjVDekFoaVZIckpPekxBcXNLeko?oc=5)
-
-2026-12-11 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ01CQWl0VENMVnF4UldJSWJDaV9aSVZoN3pQSTFka01jckNyWllhN0xienpUVC1TNkZQVWFVV1JfMG12T29nMlktcnZfVzBIZHhzMlBXQllrakFzejhaTmtva2dxeEhramVPWmVQbkIzWjVDekFoaVZIckpPekxBcXNLeko?oc=5)
-
----
-
-### [Systematic Review Finds Limited Evidence for Pneumococcal Vaccination in Chronic Respiratory Diseases - Pharmacy Times](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHlNemtoQ0lqdTlnRTFOcDRCTnZnN0lKV09kQ1BqcmkzZmxibWcwazhGVEkzaFl4Slp3bU90OGNLSFg5RldabmNET3pNVm80U28waFJXLVl4c1ZsZmlTYXo4dGg1RTM3Z2lFRFRhMU9nS1pFNGxrZWdXd0x6SGp1UjhlNmpsRUdVSTFVdXJqcGstUE5RQ2hyQjNMOUVqTU9WOVJoZjVKT0M0ZVNxa1hLWmJTdFVmVmVaWm8zeF9WT3RqZHkyTlRkLWNOakhEb1owcEE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHlNemtoQ0lqdTlnRTFOcDRCTnZnN0lKV09kQ1BqcmkzZmxibWcwazhGVEkzaFl4Slp3bU90OGNLSFg5RldabmNET3pNVm80U28waFJXLVl4c1ZsZmlTYXo4dGg1RTM3Z2lFRFRhMU9nS1pFNGxrZWdXd0x6SGp1UjhlNmpsRUdVSTFVdXJqcGstUE5RQ2hyQjNMOUVqTU9WOVJoZjVKT0M0ZVNxa1hLWmJTdFVmVmVaWm8zeF9WT3RqZHkyTlRkLWNOakhEb1owcEE?oc=5)
-
----
-
-### [A specialist advises consulting before a respiratory infection gets worse](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMkdFZF81VE1ZSjFqUFVOcDIwRmtneE1NSzVBOWVsbkJnZ3cxaS0tSHJFWUxuQmVsdmY5VXBmTTNSYk9vWDFENEtuR09rVXd6YzN0cWQ2ZWI1ZWFsX284cXRyYm1EUGNPbUxzVjVKMDRGWi1vaEkzLUp0cTQ5YlR5b2Fnd0NWWmhmZjRDdi03RWpSdGNoZ2VkM0FNMlFKV1R3cUxBOXlWc043ekRRdmfSAbMBQVVfeXFMTi0zMmJoLWk2YW5EcUYzcEhRVk5oUmtDdW1lYkZGcm50Y2RDd2x4TllTZmVYV2RNSEd5b202S3ZoRGp1VC1WODlxVHFnQk9XRDI0bk5XeHMyTmd2NHc5QjdCblE0Z1pZQ1pWeG0xR3ZFeG9LWXEydTQ0cndLZmI5VXVqVC1TaUxwSFoxTjFiZVNRV1J1NFU5QzM1VVV6bmRhNGEzTGstQXA3eFltd285U0dxbHc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMkdFZF81VE1ZSjFqUFVOcDIwRmtneE1NSzVBOWVsbkJnZ3cxaS0tSHJFWUxuQmVsdmY5VXBmTTNSYk9vWDFENEtuR09rVXd6YzN0cWQ2ZWI1ZWFsX284cXRyYm1EUGNPbUxzVjVKMDRGWi1vaEkzLUp0cTQ5YlR5b2Fnd0NWWmhmZjRDdi03RWpSdGNoZ2VkM0FNMlFKV1R3cUxBOXlWc043ekRRdmfSAbMBQVVfeXFMTi0zMmJoLWk2YW5EcUYzcEhRVk5oUmtDdW1lYkZGcm50Y2RDd2x4TllTZmVYV2RNSEd5b202S3ZoRGp1VC1WODlxVHFnQk9XRDI0bk5XeHMyTmd2NHc5QjdCblE0Z1pZQ1pWeG0xR3ZFeG9LWXEydTQ0cndLZmI5VXVqVC1TaUxwSFoxTjFiZVNRV1J1NFU5QzM1VVV6bmRhNGEzTGstQXA3eFltd285U0dxbHc?oc=5)
-
----
-
-### [Flu and respiratory illnesses: What to know this holiday season - Cville Right Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWRFYjdpM0FCRUVlUUlWNmNzLWlmRG1yanZVSURKRERDUDhTY3YwT1phUkFxc1JaemEzU1lOUTBkeER5SGFJZ3RJNmxPN2oyWUhnUlFRRnlyQXhjTlBuSmJUY21LQzlFNlppcERzX2VVLXpjczRvR2RXOEZKQzNmWUV4aXd4cVVhcXNGbVVfbVRIOGphWXNqam5VWHVxRTBqaVZwUg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Cville Right Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWRFYjdpM0FCRUVlUUlWNmNzLWlmRG1yanZVSURKRERDUDhTY3YwT1phUkFxc1JaemEzU1lOUTBkeER5SGFJZ3RJNmxPN2oyWUhnUlFRRnlyQXhjTlBuSmJUY21LQzlFNlppcERzX2VVLXpjczRvR2RXOEZKQzNmWUV4aXd4cVVhcXNGbVVfbVRIOGphWXNqam5VWHVxRTBqaVZwUg?oc=5)
 
 ---
 

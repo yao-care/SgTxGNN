@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Atenolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Atenolol?">
-<strong>Atenolol</strong> currently has <strong>40 news articles</strong>, with 5 predicted indications.
+<strong>Atenolol</strong> currently has <strong>48 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,87 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (48)
+
+### [Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
+
+---
+
+### [Development and internal validation of a hypertension risk score among Ethiopian women aged 15–49 years](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSkVDWHlJbjQxTDIwbWhzeVhwaVVic0VCbk91bVl6djdwRVl3b1RlZWcwbDgxQTVRSzhNWl96STNSc1g4dk5XVWVDNTBxNmQzZFpjamlLMGVLMUxreWY4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSkVDWHlJbjQxTDIwbWhzeVhwaVVic0VCbk91bVl6djdwRVl3b1RlZWcwbDgxQTVRSzhNWl96STNSc1g4dk5XVWVDNTBxNmQzZFpjamlLMGVLMUxreWY4?oc=5)
+
+---
+
+### [Hypertension: The silent killer we must not ignore - Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
+
+---
+
+### [Lorundrostat in Uncontrolled Hypertension: Evidence, Safety, and Clinical Role | Special Report - HCP Live](https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1NYUWdZclJKMjhEY0s1a1doWmVrUFZOc0RuWXN1bHVVTXAtQTRsTVBKTm1VaU5qUnlpUVdLS29GaDh2Rk5pclhLU3hQdHJlVTRIdmR2b2JoUkpZY3g1Vlg0R3NNVGtrR0dac1RjMmIxNnFTNVBtVEtYNklwMWRiTkxnSFJ2WjVLVTM3Smd1THlpN3dyd1dmUE9sTHJUVmFvTkdvaWhMMjQ0dzNqZzdvdmZmM20?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1NYUWdZclJKMjhEY0s1a1doWmVrUFZOc0RuWXN1bHVVTXAtQTRsTVBKTm1VaU5qUnlpUVdLS29GaDh2Rk5pclhLU3hQdHJlVTRIdmR2b2JoUkpZY3g1Vlg0R3NNVGtrR0dac1RjMmIxNnFTNVBtVEtYNklwMWRiTkxnSFJ2WjVLVTM3Smd1THlpN3dyd1dmUE9sTHJUVmFvTkdvaWhMMjQ0dzNqZzdvdmZmM20?oc=5)
+
+---
+
+### [Blood markers point to a new way to assess pulmonary hypertension risk - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM21XX0lwWXJLaDdsZkc4Nk9PRGViN2JFLUxHa0VpbDFWaC1kLU5VTDVsOGpTNW9uX2FQbXgwTUlnZ25aaTVqOTl2alppZ2p6OV90UGluX0VhR2poWFpWMVhtb0RtVWoxVEI2Vi1LSEhHUjBwSVBzRXBQSE1vN21mejJBZ1pfZFU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM21XX0lwWXJLaDdsZkc4Nk9PRGViN2JFLUxHa0VpbDFWaC1kLU5VTDVsOGpTNW9uX2FQbXgwTUlnZ25aaTVqOTl2alppZ2p6OV90UGluX0VhR2poWFpWMVhtb0RtVWoxVEI2Vi1LSEhHUjBwSVBzRXBQSE1vN21mejJBZ1pfZFU?oc=5)
+
+---
+
+### [Lorundrostat Receives FDA Approval for Adults With Uncontrolled Hypertension - Drug Topics](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1wX1BoMWtwbGN5UUY2YVpabEZDTHIwUVg2dkFpdlJqMXRjZlhldG8wWFBhbVNuRmY3emVIRjQ2bkQ5LWx1bXVmekhyYWRDLTRSUmxrSmhqUS1nMXRQdW5Zc05fNU5zVXNmeVlTWDZlckIxaUxHNUxFZmZvMWhqMGFzamg5dDhqTXBLQlVUQTZZQVBpQVpBUktnY3BmQ0hJWXFyVUlNSjgyQTE1?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1wX1BoMWtwbGN5UUY2YVpabEZDTHIwUVg2dkFpdlJqMXRjZlhldG8wWFBhbVNuRmY3emVIRjQ2bkQ5LWx1bXVmekhyYWRDLTRSUmxrSmhqUS1nMXRQdW5Zc05fNU5zVXNmeVlTWDZlckIxaUxHNUxFZmZvMWhqMGFzamg5dDhqTXBLQlVUQTZZQVBpQVpBUktnY3BmQ0hJWXFyVUlNSjgyQTE1?oc=5)
+
+---
+
+### [Lorundrostat and Baxdrostat: Weighing 2 New Hypertension Drugs in One Class - HCP Live](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWF0QzBOVjRGdFV4WHJqUVFpVU03SUhrUnZ5YllwanFOLXNzV3M1cGhOV1JQejJNUnY1cXZxdVIxeVBuTGhyaHNYd1VvMklVTnZHMVE4SmFpUnh5enlrSXktU1lGTk83UkRZRUFtbjhpR3hremNJemxVVFJBYktTUlVLcU85N2NqbUVyR3BLalhiQ2ZsSkRWZkZ6NDl3bEY0MWhYTExR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWF0QzBOVjRGdFV4WHJqUVFpVU03SUhrUnZ5YllwanFOLXNzV3M1cGhOV1JQejJNUnY1cXZxdVIxeVBuTGhyaHNYd1VvMklVTnZHMVE4SmFpUnh5enlrSXktU1lGTk83UkRZRUFtbjhpR3hremNJemxVVFJBYktTUlVLcU85N2NqbUVyR3BLalhiQ2ZsSkRWZkZ6NDl3bEY0MWhYTExR?oc=5)
+
+---
+
+### [Advance-HTN: Lorundrostat Lowers 24-Hour Blood Pressure in Hypertension - HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnpjdGFnRHBZLURITDIyYVc3RjE2NXNIWGg3SUFXVmd4VnRsdTdud0ZSdy1ZSlAxcVQ3ZkZtMFp2ZkJOYXZVdFp2M2hSUkZOb19MRXBGQUpLcy1ZQ1Q0aF9hQnB5UDdCQ1UwV2ZzUGNDS2x3TTZtT084VVlUSjBBNjlDbGg4YmlDZVJUN3pBUlNHVnVJWG0wbTBkZ3VKRnJC?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnpjdGFnRHBZLURITDIyYVc3RjE2NXNIWGg3SUFXVmd4VnRsdTdud0ZSdy1ZSlAxcVQ3ZkZtMFp2ZkJOYXZVdFp2M2hSUkZOb19MRXBGQUpLcy1ZQ1Q0aF9hQnB5UDdCQ1UwV2ZzUGNDS2x3TTZtT084VVlUSjBBNjlDbGg4YmlDZVJUN3pBUlNHVnVJWG0wbTBkZ3VKRnJC?oc=5)
+
+---
 
 ### [Beyond Initial Clinical Presentation: Neurological Recovery After a Bihemispheric, Transventricular Gunshot Wound With Refractory Intracranial Hypertension](https://news.google.com/rss/articles/CBMinAJBVV95cUxNNlFUbzk1YmxUblR5V3FIM1dxVDVqd3E4bDJ6Qk52aU9OMzdfVDNGREdWUDBROFZSMGRyMVZabk1NTktLMzBpUHRTYlEzNTJfVDhyTDRZX0JGNmx3cjhBRmtEMDhGSk5oOGpRNGhBbFN5a2s2VDgzVzRGZ1ljQlJYOEpUbkg2Y3RIMElualJrQ21oWFdaSVR3OHA2OWZzTW03Zkx1bGdaRWFtYWlFU0RfdFRwb2FjMjBzNEtDa2V1ejZfN3VaUmVXRFBid2ZYei1HUE5tZWwzX0FCMzVHamwyOXdxQVBNaGk2X0hoWXRucGFNVG9USm85X3NBUnpsQTl6QmxOLUJ6QmtOOVd1a0VTd3RSampzendOdzFkLQ?oc=5)
 

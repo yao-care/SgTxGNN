@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rocuronium. 9 predicted indications."
 permalink: /news/rocuronium/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-24
 ---
 
 # Rocuronium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Rocuronium?">
-<strong>Rocuronium</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Rocuronium</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,44 @@ This page combines the AI-predicted indications for Rocuronium with the latest h
 <li>ulerythema ophryogenesis</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>irritable bowel syndrome</li>
-<li>sciatic neuropathy</li>
+<li class="indication-matched">sciatic neuropathy<span class="indication-tag">📰 sciatica</span></li>
 <li>headache disorder</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/rocuronium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Migraines & challenges for kids to have illnesses taken seriously (Enable: The Disability Podcast)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Syracuse.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
+
+---
+
+### [Laid up with sciatica, Camille Bouvat built Saracroche to silence unwanted calls](https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0N1RzRKTnpxVkxXc3BKbkEzbGNpVzZnZ1NUMVY4SGxuSWZQQ0VaNlpsMEhEU3FPbjJIc29MOVFPRjRlTXp6OG8tcHBUcUVtN3BuOTkwSjJhUnpfQlJZWmdOWW5sa21ZVXQzdmRrRGlsSFZTOEY3YmtRRzBkYWxpSXBrb0V4aVgwOFo1ZHpSWWszdHYxM2hTakNhTXZQMFdLTGJN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">sciatica</span>
+
+<span class="news-basis">Link: “sciatica” → predicted indication “sciatic neuropathy” (L5)</span>
+
+Source: [Periskopi](https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0N1RzRKTnpxVkxXc3BKbkEzbGNpVzZnZ1NUMVY4SGxuSWZQQ0VaNlpsMEhEU3FPbjJIc29MOVFPRjRlTXp6OG8tcHBUcUVtN3BuOTkwSjJhUnpfQlJZWmdOWW5sa21ZVXQzdmRrRGlsSFZTOEY3YmtRRzBkYWxpSXBrb0V4aVgwOFo1ZHpSWWszdHYxM2hTakNhTXZQMFdLTGJN?oc=5)
+
+---
+
+### [Rocuronium-induced anaphylaxis in a 4-year-old boy identified by skin prick test and basophil activation test: a case report](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGdzMC1WRTRaeERNQmJMN0E3am5uWlBtQmdCU1NQQjJRbV92LTlGU1dOVEVadVY5RnhhMFlLNDliUk1ydzViaGF1TWMxelA2VkVPMzY5NVItd0xQRjdfMl8wVmZCeTlpYndPSHBlTnBMd3VRWTV4ZUVPS0czREg3b3lNbWJUWTVTcFRqVG53ZW03THhuV2lIaExNZDFFWkdlLVdNcF9UVFhNQQ?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Rocuronium</span> <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “rocuronium” → the news mentions this drug</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGdzMC1WRTRaeERNQmJMN0E3am5uWlBtQmdCU1NQQjJRbV92LTlGU1dOVEVadVY5RnhhMFlLNDliUk1ydzViaGF1TWMxelA2VkVPMzY5NVItd0xQRjdfMl8wVmZCeTlpYndPSHBlTnBMd3VRWTV4ZUVPS0czREg3b3lNbWJUWTVTcFRqVG53ZW03THhuV2lIaExNZDFFWkdlLVdNcF9UVFhNQQ?oc=5)
+
+---
 
 ### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
 

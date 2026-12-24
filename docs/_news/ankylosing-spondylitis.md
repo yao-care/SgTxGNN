@@ -3,7 +3,7 @@ layout: default
 title: "axial spondyloarthritis (ankylosing spondylitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 5 articles, 1 related drugs."
+description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 7 articles, 1 related drugs."
 permalink: /news/ankylosing-spondylitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about axial spondyloarthritis (ankylosing spondylitis)?">
-<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “axial spondyloarthriti
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Patient-Reported Priorities Persist Despite Low Disease Activity in Axial Spondyloarthritis: Insights Beyond Composite Disease Activity Measures](https://news.google.com/rss/articles/CBMipwJBVV95cUxPamRqTFNDSWtFQVM2eTZIbURJZTBpUzlQVG5weF8wX3A3VkpvRjFPLVpmdnpITmlxYk94RGd6bWh1UGgzUnZTZDlEajRyYUY3QzRQOVFrQ2NNQ3RfV1FNV0oxa1V5RWJ2RVNDQXNqeHc5OEFsUzN6UHVfeVFZblZLd0tZV05hM2c5dExjcDA2dDdwVWZmVG1sYzZuMDBiVmdIOXRnOTdGX0dBbEhGUFI4UmJNdHo4U3FKM1kzQjIwMDB1WWFOdW1MUmRUc2FFWWgzUENfZ2Z4c0NZdGRSTnBQd3Rtd2JYZ1pqTnNmLU5SVTlrdC0zbC1JaXRVWDJzelkwb1dmTjZWM0dieloxVjc5dExGTFBpaGdJeXVjWU43ci03Y0JPTGIw?oc=5)
+
+2026-12-21
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwJBVV95cUxPamRqTFNDSWtFQVM2eTZIbURJZTBpUzlQVG5weF8wX3A3VkpvRjFPLVpmdnpITmlxYk94RGd6bWh1UGgzUnZTZDlEajRyYUY3QzRQOVFrQ2NNQ3RfV1FNV0oxa1V5RWJ2RVNDQXNqeHc5OEFsUzN6UHVfeVFZblZLd0tZV05hM2c5dExjcDA2dDdwVWZmVG1sYzZuMDBiVmdIOXRnOTdGX0dBbEhGUFI4UmJNdHo4U3FKM1kzQjIwMDB1WWFOdW1MUmRUc2FFWWgzUENfZ2Z4c0NZdGRSTnBQd3Rtd2JYZ1pqTnNmLU5SVTlrdC0zbC1JaXRVWDJzelkwb1dmTjZWM0dieloxVjc5dExGTFBpaGdJeXVjWU43ci03Y0JPTGIw?oc=5)
+
+---
+
+### [Digital Exercises Tailored to Axial Spondyloarthritis Show Promise](https://news.google.com/rss/articles/CBMiswFBVV95cUxONkdOWEJnTXVyVERFSEw1c3c5a2NLRHNweUl5MVU3dGgzY0Y3aGZ4RmVIZDBJaXlvSnJDVE96TnlUUjVaLTM2SXR3cC1HeFZVQXU2bGRuMUtCdERkcmp2M1gxV1hEdm9NX0N3UzRGMllWTHZzRldod0xWYXJsb2daUTJIZjdwdUdLRmtnNE85bGFOaXRPSV9IQzB4Vi1uejBQNXZpZG4tUXJRNWFhNzJvSnEzVQ?oc=5)
+
+2026-12-21
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxONkdOWEJnTXVyVERFSEw1c3c5a2NLRHNweUl5MVU3dGgzY0Y3aGZ4RmVIZDBJaXlvSnJDVE96TnlUUjVaLTM2SXR3cC1HeFZVQXU2bGRuMUtCdERkcmp2M1gxV1hEdm9NX0N3UzRGMllWTHZzRldod0xWYXJsb2daUTJIZjdwdUdLRmtnNE85bGFOaXRPSV9IQzB4Vi1uejBQNXZpZG4tUXJRNWFhNzJvSnEzVQ?oc=5)
+
+---
 
 ### [Back Pain That Eases With Movement May Signal Ankylosing Spondylitis - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbC1FVV9WSjk4RUZkVS00ZDc1YmVMRlpkOHowUEllYXpxXzFHbUtpNEI2YklWOU5sV2RiekR1WS01bWVqZzRTVXd2d1FuZUMtZGNycTVpdzNRZWFRYXlXczV4VnNjOERSSExkVDFoSHUzMmx3cjh6QUZDNFc5dXl2YzZzcnBlSkplUWZ4Q0tBRmU1ZE1Ka2V6VjRKOEhIX1g3?oc=5)
 

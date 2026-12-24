@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orphenadrine. 7 predicted indications."
 permalink: /news/orphenadrine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Orphenadrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Orphenadrine?">
-<strong>Orphenadrine</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
+<strong>Orphenadrine</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,87 @@ This page combines the AI-predicted indications for Orphenadrine with the latest
 <p><a href="{{ '/drugs/orphenadrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (26)
+
+### [Former Lakers Champion Shannon Brown’s Schizophrenia Diagnosis Revealed As Family Searches For Him - Fadeaway World](https://news.google.com/rss/articles/CBMixgFBVV95cUxNRG9FSjZJOWhlOUFweFVJTXVCSHRCUzZtUW9WS0NuYjItUUdZbU1LcElKSXR4OGFlbDdBTmV6bGlPanpJYUFPcEt2OGl1cEdGcDJrcUZLRFdYYmx4WWVVRDIxNmNaWWhBb0JiRFhSYXhmMDNjSU9NZkdBY2VQcjU2NDctOGNVVDFfQ0g5SWJUd25wLXFodjdfMkFEZWtRNXBwSVM5NzJmdXlYS3dyQ3R4UDVFUTJGZlJaX3YySFA5VmdTSFVrdlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Fadeaway World](https://news.google.com/rss/articles/CBMixgFBVV95cUxNRG9FSjZJOWhlOUFweFVJTXVCSHRCUzZtUW9WS0NuYjItUUdZbU1LcElKSXR4OGFlbDdBTmV6bGlPanpJYUFPcEt2OGl1cEdGcDJrcUZLRFdYYmx4WWVVRDIxNmNaWWhBb0JiRFhSYXhmMDNjSU9NZkdBY2VQcjU2NDctOGNVVDFfQ0g5SWJUd25wLXFodjdfMkFEZWtRNXBwSVM5NzJmdXlYS3dyQ3R4UDVFUTJGZlJaX3YySFA5VmdTSFVrdlE?oc=5)
+
+---
+
+### [mRNA therapy reverses schizophrenia-related behaviours in preclinical study - Drug Target Review](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNWtyUGV5eHN1LVZJdlZKWmp1SkNKc2kyX1BLV1dnQnMzSTVRblgyOGQzZGRSY0NveDRpdHFLS2Eyc2k3YVNvVXpkblMxRU5qcGp5VXVqQVFpcUh3b3dOQ2VQRng3QlVxOTZ5MFdnUUVUR1pSUDR4OUJhQUwwM2lLNkh4SUNpZ1AwUng3dXgxV0dMYk1sMlg5cmdfSFVXQnB6dmxSanV0Z2EzMlFzamYzcFNnVllNTlRkTm11SUNCV0Zldw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Drug Target Review](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNWtyUGV5eHN1LVZJdlZKWmp1SkNKc2kyX1BLV1dnQnMzSTVRblgyOGQzZGRSY0NveDRpdHFLS2Eyc2k3YVNvVXpkblMxRU5qcGp5VXVqQVFpcUh3b3dOQ2VQRng3QlVxOTZ5MFdnUUVUR1pSUDR4OUJhQUwwM2lLNkh4SUNpZ1AwUng3dXgxV0dMYk1sMlg5cmdfSFVXQnB6dmxSanV0Z2EzMlFzamYzcFNnVllNTlRkTm11SUNCV0Zldw?oc=5)
+
+---
+
+### [A hundred reflective years of subtyping research navigating heterogeneity in schizophrenia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wdDhtMl84aWtEZFRTQmxCcEU5TWYwNWM4VGJaRXcxc1Z4cThaS2NWY3hER1pOX2NWeXVRZjJrZVoxZ0M4QkdRT2cwaFhzSG1LX2RFbncyX0xKaVdZdXEw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wdDhtMl84aWtEZFRTQmxCcEU5TWYwNWM4VGJaRXcxc1Z4cThaS2NWY3hER1pOX2NWeXVRZjJrZVoxZ0M4QkdRT2cwaFhzSG1LX2RFbncyX0xKaVdZdXEw?oc=5)
+
+---
+
+### [Shannon Brown’s ex-wife begs for help after claiming he has schizophrenia - Basketball Network](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUhQdEdvbnpaWkdJQ2M0Q21EWTU4Y1BSQ0JacDdEMkhua0lvcV9WMnRRclU0VFVqZlVfVTNFVzRQbVZ2X09PZTJ6a2VEVGpTT0MzMUVYcFFnb0dZY3gyMEZlRVpwUlpOTXlZakFNQ2hwRGR2VTJBSnY1enVUcUVRbTFtMzhjSEJUWVYza1d3anJpMlZYRUdjNWlpOFdxR0QzdldKdnNZMGNEdDZRaFpJN0hsaGRaYmdkMFF6aA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Basketball Network](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUhQdEdvbnpaWkdJQ2M0Q21EWTU4Y1BSQ0JacDdEMkhua0lvcV9WMnRRclU0VFVqZlVfVTNFVzRQbVZ2X09PZTJ6a2VEVGpTT0MzMUVYcFFnb0dZY3gyMEZlRVpwUlpOTXlZakFNQ2hwRGR2VTJBSnY1enVUcUVRbTFtMzhjSEJUWVYza1d3anJpMlZYRUdjNWlpOFdxR0QzdldKdnNZMGNEdDZRaFpJN0hsaGRaYmdkMFF6aA?oc=5)
+
+---
+
+### [Man accused of killing 3 Utah women has ‘acute’ schizophrenia, believes ‘his actions are God’s will,’ his attorney says - The Times](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQelJCTm9uU3FIVVZfQUp0QnUyb2NpQmc0aGVUR2ROX3htTUhrQm9HTkpaQjBZYUhsVDNBTlQ2YS1NVmdyUW1ZWFU0ZnpTT01nVV9Cck9GMjdlQ1JKSm9IRjEzZ1dtRjQ3cElJRHlyWDdDWGdCNjltd1dGS0xnd1lHVHZxYzZBU3pObmd1WjhyNzlXOWdVcjFhZ1RPbWJld0swS0JCM0tqclRsd05VY0Y3NENvY2pza1VHOWZSTUNDZ1NnU3pFdy1aX0Mwd09nNXljMHdNZlhWYktfVWM3RWRlaFRB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [The Times-Independent](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQelJCTm9uU3FIVVZfQUp0QnUyb2NpQmc0aGVUR2ROX3htTUhrQm9HTkpaQjBZYUhsVDNBTlQ2YS1NVmdyUW1ZWFU0ZnpTT01nVV9Cck9GMjdlQ1JKSm9IRjEzZ1dtRjQ3cElJRHlyWDdDWGdCNjltd1dGS0xnd1lHVHZxYzZBU3pObmd1WjhyNzlXOWdVcjFhZ1RPbWJld0swS0JCM0tqclRsd05VY0Y3NENvY2pza1VHOWZSTUNDZ1NnU3pFdy1aX0Mwd09nNXljMHdNZlhWYktfVWM3RWRlaFRB?oc=5)
+
+---
+
+### [Ex-Lakers Star Shannon Brown Has Schizophrenia, Monica Reveals in Urgent Plea as Family Searches for Him - International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxQczdnSkFOcUw1eS1YRlNNQXRoN3Mwd0NKczg1aTk1SUU3S3FKVEJGV3NJam9sRV9vbmM5TWwtcnNHUk9oSzNTaUE4amt5OFR5WWtnQldZdjhZM2J4Q3o1d090QlJfWVE0cFZtaDFFczdTcGd3R0dYbXdpanZyejlpS2xn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxQczdnSkFOcUw1eS1YRlNNQXRoN3Mwd0NKczg1aTk1SUU3S3FKVEJGV3NJam9sRV9vbmM5TWwtcnNHUk9oSzNTaUE4amt5OFR5WWtnQldZdjhZM2J4Q3o1d090QlJfWVE0cFZtaDFFczdTcGd3R0dYbXdpanZyejlpS2xn?oc=5)
+
+---
+
+### [Who Is Shannon Brown's Ex-Wife? All About Monica As She Reveals His Schizophrenia Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDNFTW5DQVpIeXN6OHF5YWxzTzJGRllRUUltaElDbEtCVWlHQTVleGdxc0lrdVpMWUlOSDAxRGw5ZTZ1aHQ4MXhjS3ZxNGUtc1lsTzcyRS1TS3pCRXNjMnJrQXRPLWl0bENkbFJFY08ybXV2T2FhQnIzRnA0T0hhcW5PYkJrd2hHazNfU3VNT24xdk9KMFNrOUwtRGlaT3FoX1HSAacBQVVfeXFMTTNsTkNHNDF4U0NKTDNnTURJNWVPM3lwS2pMZnh2WmlmMm5WejlBdDF1ajF4MldVcl9ETWRtT19Kd0FoQTQ5QlB2aXRkRURyUUpMWTZGcWZIZlhONWFET2p4UUdaWExDMHM4UTNtNXRQLU9NM2haazlXaVhEVWdwUUdLNFc3WUR6cFAwa2xjdmlOTVlMR3RrclFvdUdlVWN4aFFMMGVHY1U?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [BollywoodShaadis](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDNFTW5DQVpIeXN6OHF5YWxzTzJGRllRUUltaElDbEtCVWlHQTVleGdxc0lrdVpMWUlOSDAxRGw5ZTZ1aHQ4MXhjS3ZxNGUtc1lsTzcyRS1TS3pCRXNjMnJrQXRPLWl0bENkbFJFY08ybXV2T2FhQnIzRnA0T0hhcW5PYkJrd2hHazNfU3VNT24xdk9KMFNrOUwtRGlaT3FoX1HSAacBQVVfeXFMTTNsTkNHNDF4U0NKTDNnTURJNWVPM3lwS2pMZnh2WmlmMm5WejlBdDF1ajF4MldVcl9ETWRtT19Kd0FoQTQ5QlB2aXRkRURyUUpMWTZGcWZIZlhONWFET2p4UUdaWExDMHM4UTNtNXRQLU9NM2haazlXaVhEVWdwUUdLNFc3WUR6cFAwa2xjdmlOTVlMR3RrclFvdUdlVWN4aFFMMGVHY1U?oc=5)
+
+---
+
+### [Where Is Shannon Brown? Monica Reveals Ex-Husband's Schizophrenia Diagnosis Amid Desperate Search](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZE54UUQwR0xsS0Zlc0lWMHR2S3dLck1MdkdMZ2taUWRPM294TVFVUEpmXzdNeWlCaFBfcUxIZ0pVcklybmczSW0zOHR4azJWak5KSjR1RERTS29ESzFiQk51ZkI2NzFMNHd1ZThPMlI5dXVqN29ldFpKMjExTlVYM2d0OV_SAYoBQVVfeXFMUHBIcGtjWXRKa0lKdlkzcWl6RjZmZ3UxdUJ2RjV5dWlrSWhKU1QzT1BlSm1EMEtZRllOSG82bHZUU2xVaUxhZDVZSVZUNUpwZXpzbm5LSkNvNUhIaExaMXgyOWxGQUNMLUJsenBiUTNQMDJhM3VVeUV4Wlc4UmcxajhmSU9FZmtuMmln?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [BollywoodShaadis](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZE54UUQwR0xsS0Zlc0lWMHR2S3dLck1MdkdMZ2taUWRPM294TVFVUEpmXzdNeWlCaFBfcUxIZ0pVcklybmczSW0zOHR4azJWak5KSjR1RERTS29ESzFiQk51ZkI2NzFMNHd1ZThPMlI5dXVqN29ldFpKMjExTlVYM2d0OV_SAYoBQVVfeXFMUHBIcGtjWXRKa0lKdlkzcWl6RjZmZ3UxdUJ2RjV5dWlrSWhKU1QzT1BlSm1EMEtZRllOSG82bHZUU2xVaUxhZDVZSVZUNUpwZXpzbm5LSkNvNUhIaExaMXgyOWxGQUNMLUJsenBiUTNQMDJhM3VVeUV4Wlc4UmcxajhmSU9FZmtuMmln?oc=5)
+
+---
 
 ### [Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>42 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>46 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (46)
+
+### [AEPNAA seeks for more communities to approve school measures against anaphylaxis in 2027](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaV91OXhYU2t5aWxrZnJmSXVxY0taclRydVVtSk0waHdwdEJid21OWlJ4T011MVVub3lBc3FVU0dKZjNPd0dqcDI3cmtHX2k5OTdKRUtGU0QtOUpNREhFLXdjNDlyVFFwYUdWVXMzUFhTVWhRbExiRWJMLUJ5QTM5Ml9ka2Y1MDNhNUpaaldoNlo3eUcyd2h5X2dGTDJBM1E1TTE4ZUVwdnlDVW9PTlRKUHUxMjUyczBmaTVWdW5vSTg4Z9IBxwFBVV95cUxQbjI1Vk1vWlBPSzdQOUV0elJWdTZ6T05uWVhyMVdCb0llRHEwRGgyRWhJTlF3b2JHV3dwdVhJaEt6LUpCX1k3ejE0MTViUERaMjFNaDlVbDZ3cjlfdkZGNzlLRDZmOWp6V1ZYNFprY0pBbWFURC15VWJodW92cjFCYjdabElUMF9YYTM3ampaLVREWTU3UTZsUmRGNDRQaVkxemdkcVdTbVRNcjVKLWtBdC01cVZMSGVOSi1hMUhCYUFwTi1RbTV3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L2)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaV91OXhYU2t5aWxrZnJmSXVxY0taclRydVVtSk0waHdwdEJid21OWlJ4T011MVVub3lBc3FVU0dKZjNPd0dqcDI3cmtHX2k5OTdKRUtGU0QtOUpNREhFLXdjNDlyVFFwYUdWVXMzUFhTVWhRbExiRWJMLUJ5QTM5Ml9ka2Y1MDNhNUpaaldoNlo3eUcyd2h5X2dGTDJBM1E1TTE4ZUVwdnlDVW9PTlRKUHUxMjUyczBmaTVWdW5vSTg4Z9IBxwFBVV95cUxQbjI1Vk1vWlBPSzdQOUV0elJWdTZ6T05uWVhyMVdCb0llRHEwRGgyRWhJTlF3b2JHV3dwdVhJaEt6LUpCX1k3ejE0MTViUERaMjFNaDlVbDZ3cjlfdkZGNzlLRDZmOWp6V1ZYNFprY0pBbWFURC15VWJodW92cjFCYjdabElUMF9YYTM3ampaLVREWTU3UTZsUmRGNDRQaVkxemdkcVdTbVRNcjVKLWtBdC01cVZMSGVOSi1hMUhCYUFwTi1RbTV3?oc=5)
+
+---
+
+### [TL1A’s Airway Effects May Depend on Its Cellular Source](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMWFVOWg3bks1LURLX3BxNkxITngySU44OVpvZjJWZW1NYWxwai1NZTByLUt0TGxqLTJLSkJGdWY2MTYtbDVMZFAtS2dzWnRraTU3cW5mY3RscXM4V2xTZnpzOGU3S08tTnduOFUwVU1QNjdxODdnaWRudTZPRTZuS2p3RGVhZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">airway</span>
+
+<span class="news-basis">Link: “airway” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMWFVOWg3bks1LURLX3BxNkxITngySU44OVpvZjJWZW1NYWxwai1NZTByLUt0TGxqLTJLSkJGdWY2MTYtbDVMZFAtS2dzWnRraTU3cW5mY3RscXM4V2xTZnpzOGU3S08tTnduOFUwVU1QNjdxODdnaWRudTZPRTZuS2p3RGVhZw?oc=5)
+
+---
+
+### [Rocuronium-induced anaphylaxis in a 4-year-old boy identified by skin prick test and basophil activation test: a case report](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGdzMC1WRTRaeERNQmJMN0E3am5uWlBtQmdCU1NQQjJRbV92LTlGU1dOVEVadVY5RnhhMFlLNDliUk1ydzViaGF1TWMxelA2VkVPMzY5NVItd0xQRjdfMl8wVmZCeTlpYndPSHBlTnBMd3VRWTV4ZUVPS0czREg3b3lNbWJUWTVTcFRqVG53ZW03THhuV2lIaExNZDFFWkdlLVdNcF9UVFhNQQ?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Rocuronium</span> <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L2)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGdzMC1WRTRaeERNQmJMN0E3am5uWlBtQmdCU1NQQjJRbV92LTlGU1dOVEVadVY5RnhhMFlLNDliUk1ydzViaGF1TWMxelA2VkVPMzY5NVItd0xQRjdfMl8wVmZCeTlpYndPSHBlTnBMd3VRWTV4ZUVPS0czREg3b3lNbWJUWTVTcFRqVG53ZW03THhuV2lIaExNZDFFWkdlLVdNcF9UVFhNQQ?oc=5)
+
+---
 
 ### [Food Triggers Most Infant and Toddler Anaphylaxis Cases, Usually Requiring One Epinephrine Dose: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlHSAfsBQVVfeXFMUENmYlc4RkQwQ0J1aWdQcG1zSWtMMFh3M3NzRDA2dVBjc000aWdSZllEWXVqS3RDNHluTHY5cHBpMTVPTUZjaGdGVHRmZ0Z5Y3RSQzJQZmxKWUEzRENENi1NRk9CT0pQVVFzXy10Q0pWZUR1N0ZZWklRVzFPYkpmMmw5eHZobm9MQ3FDX1oyWWZoTFJyc2V2YzhBWjA2Z0g0SWlOSk8tRm9hTno3bmdzNUpmWEFHMUt2cS1xLXk5QWRKUTg1Rk52ZC1zYkwyUlVNOVYyZFRfeXN5SEZYSXJIdUp6OEd5UmxOLUUySHdsMFZwMVhxYjZLS01ESDA?oc=5)
 
@@ -59,6 +89,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUx
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+---
+
+### [For depression — to the family doctor, just like with a common cold: the Rada wants to simplify access to antidepressants - Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L3)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
 
 ---
 

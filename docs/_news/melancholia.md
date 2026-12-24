@@ -3,9 +3,9 @@ layout: default
 title: "melancholia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melancholia. 5 articles, 2 related drugs."
+description: "Health news about melancholia. 6 articles, 1 related drugs."
 permalink: /news/melancholia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # melancholia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about melancholia?">
-<strong>melancholia</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>melancholia</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “melancholia” and lis
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Melancholia, narcissism, and the shadow of Freud](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWNVRlpBMG5qNTlweWYtVVh3U1dIY056bWQxYVNWX3dDSjBGVkdQbmFEVW5fMnREdjZpdmdXREdlN2xkOTN2Sk4xbnE3YjdjNmVCa1ZaQ3FzLXA5WnQxWFNraWd3ZUNEWHpxSHNGYVltRTJjY2JoSzRjdEw5LVpmNkthWGFjY3JSbHk4RGFQU1RyZw?oc=5)
+
+2026-12-20
+
+Source: [Frontiers](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWNVRlpBMG5qNTlweWYtVVh3U1dIY056bWQxYVNWX3dDSjBGVkdQbmFEVW5fMnREdjZpdmdXREdlN2xkOTN2Sk4xbnE3YjdjNmVCa1ZaQ3FzLXA5WnQxWFNraWd3ZUNEWHpxSHNGYVltRTJjY2JoSzRjdEw5LVpmNkthWGFjY3JSbHk4RGFQU1RyZw?oc=5)
+
+---
 
 ### [Cannes 2011 - Melancholia Red Carpet Premiere](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWNPUFgtOGYwY1J0OHRMOXdWcndPd21pMzEwRi1FSlpqblZzZ21sQVBJdlpwM0h0ZnJvVTVwY0xSM2kyUk04N2J3cWRYRlpjWjR2ZDhWbXhPaS1FS2dfUThkUDB1Vm5QTTdQT3JTaEJOdDVTb0NOQ3Jrdl9ybm1ZaDVqdVZzbHIw?oc=5)
 

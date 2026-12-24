@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [You Might Be Iron Deficient and Not Know It - Time Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Time Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5)
+
+---
+
+### [Under New Criteria, Many Women Are Iron Deficient - The People's Pharmacy](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjlIY3hXc2ptNEZ4MjA4MlIyS0hPai1FVEVmYUpwWDBmNFljRDJXekQySklRT0pvVU5FNVd5Q1N6MF9aMWd3Q1VTRzhXanl4SUxveEp0bE1YaUhRaUI3TzhYLTdwalNBYWxQV0RzMzYwZ0YzOVQzS1htZjJQMWNIZFMzblUzY2dyV2FFVnFndHdJcWM?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [The People's Pharmacy](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjlIY3hXc2ptNEZ4MjA4MlIyS0hPai1FVEVmYUpwWDBmNFljRDJXekQySklRT0pvVU5FNVd5Q1N6MF9aMWd3Q1VTRzhXanl4SUxveEp0bE1YaUhRaUI3TzhYLTdwalNBYWxQV0RzMzYwZ0YzOVQzS1htZjJQMWNIZFMzblUzY2dyV2FFVnFndHdJcWM?oc=5)
+
+---
 
 ### [Former Iron Maiden Singer Recalls Mistaking His Heart Attack for Indigestion](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcllZSUtidFoxRE9KekUtcmJsRmhpbkRlQWF5TFRRRlRpSGNWaW9Zd05ZSFJmclhJclo1ME5rdE5hMHl4SC16dVRlTFczUHdZcGxncXFVbklRalpjeUV6RmswUUJoNE9OMndCQ0pIX3VpSGtQeURISGR2a200TmdHN0VkZ052WXI1c1c2SUJoZWZVakhGSEN1X3RsRUdwVHo3MXdjclBzV1k5Q3lLQXc?oc=5)
 

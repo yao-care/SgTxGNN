@@ -3,7 +3,7 @@ layout: default
 title: "agoraphobia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about agoraphobia. 1 articles, 12 related drugs."
+description: "Health news about agoraphobia. 1 articles, 11 related drugs."
 permalink: /news/agoraphobia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about agoraphobia?">
-<strong>agoraphobia</strong> currently has <strong>1 news articles</strong> and 12 related drugs.
+<strong>agoraphobia</strong> currently has <strong>1 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">

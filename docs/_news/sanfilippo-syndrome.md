@@ -3,9 +3,9 @@ layout: default
 title: "sanfilippo syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sanfilippo syndrome. 2 articles, 1 related drugs."
+description: "Health news about sanfilippo syndrome. 4 articles, 1 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # sanfilippo syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about sanfilippo syndrome?">
-<strong>sanfilippo syndrome</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>sanfilippo syndrome</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “sanfilippo syndrome”
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Villena's 20th San Silvestre Christmas race to raise funds for Sanfilippo syndrome - Euro Weekly News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNXRhNEdENXNDcHlRWnRoZHZfYURVeDlDX08wMzA1WkpmUjhEdG1UeVNibXZHcm9rR1dwMXI2eWZ0aG1zUFpaY3RGZVFCb1V5R1VtZ1hVemFDaFNJRzNMMGtiTFdBdEl3X1JJNVdBVnJYNFIxYTJKZzk5ZzRWb1VKZ25TVElQazFJbUlEU0Q4S0RmWlJlcmliNFJ2TUhqd285QW13dHkzSzRzZ29rN2xTZEtZWFh6ZmtzMExaWU55RU9WTEhuS1hJNnppbDF1XzZXZGYxMW5ORjFfendtdGxhaXFlQ24?oc=5)
+
+2026-12-23
+
+Source: [Euro Weekly News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNXRhNEdENXNDcHlRWnRoZHZfYURVeDlDX08wMzA1WkpmUjhEdG1UeVNibXZHcm9rR1dwMXI2eWZ0aG1zUFpaY3RGZVFCb1V5R1VtZ1hVemFDaFNJRzNMMGtiTFdBdEl3X1JJNVdBVnJYNFIxYTJKZzk5ZzRWb1VKZ25TVElQazFJbUlEU0Q4S0RmWlJlcmliNFJ2TUhqd285QW13dHkzSzRzZ29rN2xTZEtZWFh6ZmtzMExaWU55RU9WTEhuS1hJNnppbDF1XzZXZGYxMW5ORjFfendtdGxhaXFlQ24?oc=5)
+
+---
+
+### [FDA asked to OK first Sanfilippo type B treatment for use in US - Sanfilippo Syndrome News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQktUQ0pOeEw0dXFoNGk0U1JoejJGbFJObE9MUXVUcUxLczB3azJ5ZHpPeENtNGtkT1NYa0F2bUItU2ZaRG9YalItenp6TWJuYzJkUVpQeVVjNEtLSFZkY1RyMUpWNkNBTjZ0QnBidVFuY0ZIcGRYTUpDN3N4aXliOWIwdVpDZlJ4MG11T2VmTGVoU3pJX2dUNHU5SUl5eTljQU8yVTViQnZBZw?oc=5)
+
+2026-12-22
+
+Source: [Sanfilippo Syndrome News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQktUQ0pOeEw0dXFoNGk0U1JoejJGbFJObE9MUXVUcUxLczB3azJ5ZHpPeENtNGtkT1NYa0F2bUItU2ZaRG9YalItenp6TWJuYzJkUVpQeVVjNEtLSFZkY1RyMUpWNkNBTjZ0QnBidVFuY0ZIcGRYTUpDN3N4aXliOWIwdVpDZlJ4MG11T2VmTGVoU3pJX2dUNHU5SUl5eTljQU8yVTViQnZBZw?oc=5)
+
+---
 
 ### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
 
