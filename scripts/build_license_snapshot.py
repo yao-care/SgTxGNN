@@ -38,6 +38,13 @@ def _load(name, path):
     return m
 
 
+
+# 2026-12-25：在地事實表（scripts/build_local_facts_table.py）要用的分布也存進快照的 drugs[<頁>].local，
+# 這樣建表與 gate 都不需要 data/。要數哪些欄、狀態怎麼判（照事實層）都在那支薄殼的 local_from()。
+_lfs = importlib.util.spec_from_file_location("blft", ROOT / "scripts" / "build_local_facts_table.py")
+BLFT = importlib.util.module_from_spec(_lfs)
+_lfs.loader.exec_module(BLFT)
+
 def bundle_for(page):
     for key in (page.stem, page.stem.replace("-", "_"), page.stem.replace("_", "-")):
         f = ROOT / "data/bundles" / key / "drug_bundle.json"
@@ -68,6 +75,7 @@ def build(ws, tag=""):
                       if str(r.get("license_id") or "").strip()} |
                      {ck.mv2.norm_id(k) for k in ((fc or {}).get("licenses") or {})})
         e = {"bundle": key, "facts": fc, "own": own}
+        e["local"] = BLFT.local_from(tf, fc)
         if S is not None and hasattr(S, "program_rows"):
             e["rows"], e["show"] = S.program_rows(tf, fc)
         drugs[page.stem] = e
@@ -119,3 +127,8 @@ if __name__ == "__main__":
             if _r.returncode:
                 print(f"  ✗ scripts/{_s} 失敗（exit {_r.returncode}）", file=sys.stderr)
                 sys.exit(1)
+        # 2026-12-25：快照的 local 區塊一變，在地事實表要跟著重算（之後由排程的 apply_drug_reviews.py 套回頁面）
+        _r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build_local_facts_table.py"), "--refresh"])
+        if _r.returncode:
+            print("  ✗ scripts/build_local_facts_table.py --refresh 失敗", file=sys.stderr)
+            sys.exit(1)
