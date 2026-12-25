@@ -42,10 +42,11 @@ TEXT = {
              "Trial titles and site names are quoted from the registry entry and are not translated. "
              "A registered trial is not evidence that the drug works for that indication, and it does not change "
              "the evidence level or the recommendation on this page."),
+    "units": {"total": ("trial found", "trials found")},
     "fac_sep": " · ",
     "fac_more": " and {n} more",
     "tail": ("Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); "
-             "{total} trials found, {shown} shown, ordered by phase and enrolment. Accessed {accessed}."),
+             "{total_w}, {shown} shown, ordered by phase and enrolment. Accessed {accessed}."),
     "summary": "Registered trials in {country}: {n} (selected from ClinicalTrials.gov by the country of the trial site)",
     "finding": ("在地差異化（2026-12-25 用戶決定）：本站沒有可程式取得的在地仿單，差異化靠 CTG 國別篩選的在地試驗表。"
                 "只收本藥是介入、而且至少一個試驗機構在新加坡的登記試驗；欄位照登錄原文、不翻譯，不寫 AI 的結論。"

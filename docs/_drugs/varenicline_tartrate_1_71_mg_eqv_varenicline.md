@@ -81,7 +81,7 @@ This table lists interventional clinical trials registered on ClinicalTrials.gov
 |------|------|------|------|------|------|------|
 | [NCT00371813](https://clinicaltrials.gov/study/NCT00371813) | An Investigation of Effectiveness and Safety of Varenicline Tartrate in Helping People Quit Smoking | Phase 3 | Completed | 334 | Pfizer Investigational Site | 2006-09 – 2007-06 |
 
-Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 1 trials found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 1 trial found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
 
 <!-- review:end sg-lt-20261225-varenicline_tartrate_1_71_mg_eqv_varenicline-1 -->
 
