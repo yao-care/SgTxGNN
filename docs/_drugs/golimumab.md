@@ -78,6 +78,21 @@ However, the retrieved evidence is only indirect. It contains no study of golimu
 | [22999907](https://pubmed.ncbi.nlm.nih.gov/22999907/) | 2013 | Case report | Joint Bone Spine | Two cases of Takayasu arteritis that appeared during anti-TNF therapy, a paradoxical-vasculitis signal. |
 | [29075910](https://pubmed.ncbi.nlm.nih.gov/29075910/) | 2018 | Case report | Rheumatol Int | Pyoderma gangrenosum and pyogenic arthritis presenting as severe sepsis in a rheumatoid arthritis patient on golimumab. |
 
+<!-- review:begin sg-lt-20261225-golimumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Golimumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00264537](https://clinicaltrials.gov/study/NCT00264537) | A Study of the Safety and Efficacy of Golimumab in Subjects With Rheumatoid Arthritis That Are Methotrexate-naive | Phase 3 | Completed | 637 | Singapore | 2005-12 – 2012-06 |
+| [NCT05242471](https://clinicaltrials.gov/study/NCT05242471) | A Study of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2 | Active Not Recruiting | 703 | Singapore General Hospital · KL Ling Gastroenterology and Liver Clinic · Gi Associates Gastroenterology and 1 more | 2022-07-22 – 2029-11-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-golimumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -156,6 +171,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Simponi (golimumab) prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f86cb4a7-c358-4136-ae57-b32bda9bba00) |
 | 2026-12-01 | "All four licences are valid single-ingredient products." → The products in the table are single-ingredient products. The Quick Overview and the ta… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

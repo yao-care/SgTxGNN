@@ -79,6 +79,21 @@ The most relevant publications for bacterial arthritis (clinical studies priorit
 | [36804370](https://pubmed.ncbi.nlm.nih.gov/36804370/) | 2023 | Review | Int J Antimicrob Agents | Off-label versus formally recommended antibiotic use for multidrug-resistant infections |
 | [9263167](https://pubmed.ncbi.nlm.nih.gov/9263167/) | 1997 | Case report | J Rheumatol | *Pasteurella multocida* arthritis after a cat bite, resolved with ampicillin/sulbactam, joint aspiration and intra-articular steroids |
 
+<!-- review:begin sg-lt-20261225-sulbactam-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Sulbactam as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT07004049](https://clinicaltrials.gov/study/NCT07004049) | Optimising TREATment for Severe Gram-Negative Bacterial Infections | Phase 4 | Recruiting | 600 | National University Hospital | 2025-04-21 – 2028-12-31 |
+| [NCT00368537](https://clinicaltrials.gov/study/NCT00368537) | Study Comparing the Safety and Efficacy of Tigecycline With Ampicillin-Sulbactam or Amoxicillin-Clavulanate to Treat Skin Infections | Phase 4 | Completed | 550 | Singapore | 2006-09 – 2008-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-sulbactam-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -149,6 +164,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ampicillin and sulbactam prescribing information, Avenacy, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4446d4c8-056d-4bc3-8f58-21255b063398) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 3 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

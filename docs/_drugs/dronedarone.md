@@ -99,6 +99,22 @@ Additional literature found for the related prediction "cerebrovascular disorder
 
 ---
 
+<!-- review:begin sg-lt-20261225-dronedarone-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Dronedarone as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00174785](https://clinicaltrials.gov/study/NCT00174785) | A Trial With Dronedarone to Prevent Hospitalization or Death in Patients With Atrial Fibrillation | Phase 3 | Completed | 4628 | Sanofi-Aventis Administrative Office | 2005-06 – 2008-03 |
+| [NCT01151137](https://clinicaltrials.gov/study/NCT01151137) | Permanent Atrial fibriLLAtion Outcome Study Using Dronedarone on Top of Standard Therapy | Phase 3 | Terminated | 3236 | Sanofi-Aventis Administrative Office | 2010-07 – 2011-09 |
+| [NCT06096337](https://clinicaltrials.gov/study/NCT06096337) | Pulsed Field Ablation (PFA) vs Anti-Arrhythmic Drug (AAD) Therapy as a First Line Treatment for Persistent Atrial Fibrillation | N/A | Active Not Recruiting | 484 | National Heart Centre Singapore | 2023-12-28 – 2028-02-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-dronedarone-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -163,6 +179,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description comes from the published literature" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Multaq (dronedarone) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bd4006a-8bad-4909-ac6d-b6d84390155c) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

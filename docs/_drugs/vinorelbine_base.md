@@ -92,6 +92,31 @@ The mechanistic link comes from class-level pharmacology and trial rationale, no
 
 ---
 
+<!-- review:begin sg-lt-20261225-vinorelbine_base-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Vinorelbine Base as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00148798](https://clinicaltrials.gov/study/NCT00148798) | Study of Cisplatin/Vinorelbine +/- Cetuximab as First-line Treatment of Advanced Non Small Cell Lung Cancer (FLEX) | Phase 3 | Completed | 1861 | Research Site | 2004-10 – 2012-05 |
+| [NCT06459180](https://clinicaltrials.gov/study/NCT06459180) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) Monotherapy Versus Treatment of Physician's Choice as Second-line Treatment for Participants With… | Phase 3 | Active Not Recruiting | 686 | National University Hospital ( Site 3301) · National Cancer Centre Singapore ( Site 3300) | 2024-07-24 – 2028-06-15 |
+| [NCT02352948](https://clinicaltrials.gov/study/NCT02352948) | A Global Study to Assess the Effects of MEDI4736 (Durvalumab), Given as Monotherapy or in Combination With Tremelimumab Determined by PD-L1 Expression… | Phase 3 | Completed | 597 | Research Site | 2015-01-13 – 2023-08-30 |
+| [NCT01007942](https://clinicaltrials.gov/study/NCT01007942) | Daily Everolimus in Combination With Trastuzumab and Vinorelbine in HER2/Neu Positive Women With Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 569 | Novartis Investigative Site | 2009-10 – 2015-06 |
+| [NCT01454934](https://clinicaltrials.gov/study/NCT01454934) | A Randomized, Open-label, Multicenter, Phase 3 Study to Compare the Efficacy and Safety of Eribulin With Treatment of Physician's Choice in Subjects W… | Phase 3 | Completed | 540 | Singapore | 2011-12-09 – 2016-05-02 |
+| [NCT01125566](https://clinicaltrials.gov/study/NCT01125566) | LUX-Breast 1: BIBW 2992 (Afatinib) in HER2-positive Metastatic Breast Cancer Patients After One Prior Herceptin Treatment | Phase 3 | Completed | 508 | National University Hospital · National Cancer Centre · Johns Hopkins Singapore International Medical Center | 2010-06-22 – 2018-07-06 |
+| [NCT04697628](https://clinicaltrials.gov/study/NCT04697628) | Tisotumab Vedotin vs Chemotherapy in Recurrent or Metastatic Cervical Cancer | Phase 3 | Completed | 502 | National University Hospital · National Cancer Centre Singapore | 2021-02-22 – 2026-01-15 |
+| [NCT03386721](https://clinicaltrials.gov/study/NCT03386721) | Basket Study to Evaluate the Therapeutic Activity of Simlukafusp Alfa as a Combination Therapy in Participants With Advanced and/or Metastatic Solid T… | Phase 2 | Terminated | 256 | National University Hospital; National University Cancer Institute, Singapore (NCIS) · National Cancer Centre; Medical Oncology | 2018-02-19 – 2021-12-30 |
+| [NCT03839823](https://clinicaltrials.gov/study/NCT03839823) | Study to Compare the Combination of Ribociclib Plus Goserelin Acetate With Hormonal Therapy Versus Combination Chemotherapy in Premenopausal or Perime… | Phase 2 | Completed | 222 | Novartis Investigative Site | 2019-02-25 – 2023-05-10 |
+| [NCT07007559](https://clinicaltrials.gov/study/NCT07007559) | ASPEN-09-03: A Study of Evorpacept in Combination With Trastuzumab and Chemotherapy in Metastatic HER2-Positive Breast Cancer | Phase 2 | Recruiting | 120 | National Cancer Centre Singapore · Curie Oncology - Farrer | 2025-12-10 – 2028-12 |
+| [NCT03188159](https://clinicaltrials.gov/study/NCT03188159) | Vinorelbine in Relapsed Platinum Resistant or Refractory C5 High Grade Serous, Endometrioid, or Undifferentiated Primary Peritoneum, Fallopian Tube or… | Phase 2 | Unknown | 36 | National University Hospital | 2017-07-01 – 2022-07-01 |
+| [NCT00870532](https://clinicaltrials.gov/study/NCT00870532) | Study of Combination of Metronomic Oral Vinorelbine and Sorafenib in Patients With Advanced Non-small Cell Lung Cancer | Phase 1 | Completed | 52 | National Cancer Centre, Singapore | 2008-06 – 2013-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 13 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-vinorelbine_base-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -175,6 +200,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-22 | "Detailed mechanism-of-action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 5 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

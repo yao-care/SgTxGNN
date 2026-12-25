@@ -74,6 +74,21 @@ Currently no related clinical trials registered.
 | [11342537](https://pubmed.ncbi.nlm.nih.gov/11342537/) | 2001 | Preclinical (mouse) | J Biol Chem | Fenofibrate induces the phospholipid transfer protein gene, accounting for HDL enlargement in treated mice |
 | [30271349](https://pubmed.ncbi.nlm.nih.gov/30271349/) | 2018 | Preclinical/experimental | Front Physiol | Plasma HDL did not correlate with fecal cholesterol excretion or cholesterol efflux capacity, suggesting HDL function matters more than HDL level |
 
+<!-- review:begin sg-lt-20261225-fenofibrate-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Fenofibrate as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00261352](https://clinicaltrials.gov/study/NCT00261352) | GALLANT 14 Tesaglitazar vs. Metformin and Fenofibrate | Phase 3 | Terminated | 1000 | Research Site | 2005-03 – 2006-12 |
+| [NCT03869931](https://clinicaltrials.gov/study/NCT03869931) | Effects of Fenofibrate Therapy in Diabetic Nephropathy | Phase 3 | Unknown | 300 | Singapore General Hospital | 2019-03-08 – 2021-04-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-fenofibrate-1 -->
+
 ## Singapore Market Information
 
 The licence records contain no approved-indication text, so no indication is listed.
@@ -168,6 +183,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Antara (fenofibrate) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=24790a18-0291-4b88-a724-acac43b616ce) |
 | 2026-12-01 | "Showing 5 of 13 authorisations." → (removed) | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 13 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

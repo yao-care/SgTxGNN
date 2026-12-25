@@ -142,6 +142,31 @@ The remaining Hodgkin-listed trials are mostly NHL protocols, transplant studies
 
 Pulmonary blastoma and the other L5 entries (fetal adenocarcinoma of the lung, CLL/SLL subtypes, vaginal botryoid rhabdomyosarcoma) have no related literature in the data compiled for this report.
 
+<!-- review:begin sg-lt-20261225-methotrexate-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Methotrexate as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02894645](https://clinicaltrials.gov/study/NCT02894645) | Malaysia-Singapore Acute Lymphoblastic Leukemia 2010 Study | Phase 4 | Unknown | 500 | National University Hospital · KK Women's and Children's Hospital | 2008-10 |
+| [NCT00422227](https://clinicaltrials.gov/study/NCT00422227) | Study Comparing Etanercept With Usual DMARD Therapy in Subjects With Rheumatoid Arthritis in the Asia Pacific Region | Phase 4 | Completed | 300 | Singapore | 2007-06 – 2009-03 |
+| [NCT04239859](https://clinicaltrials.gov/study/NCT04239859) | Outcomes With Treatment and Withdraw of Secukinumab in Patients With Plaque Psoriasis | Phase 4 | Not Yet Recruiting | 40 | Singapore General Hospital | 2024-01 – 2027-12 |
+| [NCT04537689](https://clinicaltrials.gov/study/NCT04537689) | Outcomes With Treatment and Withdraw of Ixekizumab in Patients With Plaque Psoriasis | Phase 4 | Recruiting | 40 | Singapore General Hospital | 2020-12-10 – 2027-12-31 |
+| [NCT06943482](https://clinicaltrials.gov/study/NCT06943482) | Comparing Effectiveness of Steroids and Methotrexate in Treatment of Chronic Inflammatory Breast Disease | Phase 4 | Not Yet Recruiting | 40 | National University Hospital | 2025-07-01 – 2028-02-01 |
+| [NCT01659242](https://clinicaltrials.gov/study/NCT01659242) | Leflunomide Versus Sulfasalazine/Methotrexate in Rheumatoid Arthritis:an Ultrasound/Magnetic Resonance Imaging Study | Phase 4 | Terminated | 1 | Singapore General Hospital | 2012-07 |
+| [NCT01007435](https://clinicaltrials.gov/study/NCT01007435) | A Study of Tocilizumab as Monotherapy and in Combination With Methotrexate Versus Methotrexate in Patients With Early Moderate to Severe Rheumatoid Ar… | Phase 3 | Completed | 1162 | National University Hospital; Dept of Medicine | 2009-10-31 – 2014-01-28 |
+| [NCT02504268](https://clinicaltrials.gov/study/NCT02504268) | Effects of Abatacept in Patients With Early Rheumatoid Arthritis | Phase 3 | Completed | 994 | Local Institution | 2015-09-03 – 2020-03-19 |
+| [NCT00264537](https://clinicaltrials.gov/study/NCT00264537) | A Study of the Safety and Efficacy of Golimumab in Subjects With Rheumatoid Arthritis That Are Methotrexate-naive | Phase 3 | Completed | 637 | Singapore | 2005-12 – 2012-06 |
+| [NCT00106548](https://clinicaltrials.gov/study/NCT00106548) | A Study to Assess the Effect of Tocilizumab + Methotrexate on Signs and Symptoms in Patients With Moderate to Severe Active Rheumatoid Arthritis | Phase 3 | Completed | 623 | Singapore | 2007-10 |
+| [NCT07627893](https://clinicaltrials.gov/study/NCT07627893) | Complementary Herbal Approach to Rheumatoid Management Study (CHARMS) | Phase 2/3 | Recruiting | 132 | Singapore General Hospital | 2026-06-01 – 2030-06-30 |
+| [NCT06336395](https://clinicaltrials.gov/study/NCT06336395) | Ma-Spore ALL 2020 Study | Phase 2 | Recruiting | 500 | KK Women's and Children's Hospital | 2020-03-04 – 2030-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 17 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-methotrexate-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -244,6 +269,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Two further licenses are valid: SIN00242P … and SIN17136P …" | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-01 | "All 7 are single-ingredient products, and none is cancelled." → The registrations are for single-ingredient products. The Quick Overview and the table … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 7 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

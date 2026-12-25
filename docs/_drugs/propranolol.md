@@ -95,6 +95,21 @@ Currently no related literature available for distal myopathy, Tateyama type. Th
 
 ---
 
+<!-- review:begin sg-lt-20261225-propranolol-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Propranolol as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05692869](https://clinicaltrials.gov/study/NCT05692869) | A Study of Continuous Blood Pressure Monitoring in Healthy Participants | N/A | Completed | 24 | Lilly Centre for Clinical Pharmacology | 2023-01-31 – 2023-04-04 |
+| [NCT04682184](https://clinicaltrials.gov/study/NCT04682184) | A Study of Continuous Heart Rate Monitoring in Healthy Participants | N/A | Completed | 21 | Lilly Centre for Clinical Pharmacology | 2021-01-27 – 2021-03-25 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-propranolol-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -195,6 +210,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "(8 valid licences of 8)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Inderal Xl (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac196ff5-9215-402b-bc57-69aa87f8bade) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 5 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

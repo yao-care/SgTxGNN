@@ -84,6 +84,28 @@ Case-level reports describe combined dupilumab plus risankizumab use in patients
 | [33185530](https://pubmed.ncbi.nlm.nih.gov/33185530/) | 2020 | Case report/series | European Journal of Dermatology | Eczematous eruption in psoriasis patients during risankizumab treatment |
 | [41645692](https://pubmed.ncbi.nlm.nih.gov/41645692/) | 2026 | Letter | Dermatology Reports | Upadacitinib used for paradoxical eczema induced by IL-23 inhibitors, including risankizumab |
 
+<!-- review:begin sg-lt-20261225-risankizumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Risankizumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03398148](https://clinicaltrials.gov/study/NCT03398148) | A Multicenter, Randomized, Double-Blind, Placebo Controlled Induction Study to Evaluate the Efficacy and Safety of Risankizumab in Participants With M… | Phase 2/3 | Completed | 1558 | KL Ling Gastroenterology and Liver Clinic /ID# 205738 | 2018-03-07 – 2023-05-11 |
+| [NCT03105102](https://clinicaltrials.gov/study/NCT03105102) | A Study of the Efficacy and Safety of Risankizumab in Participants With Crohn's Disease | Phase 3 | Active Not Recruiting | 1336 | Mount Elizabeth Hospital /ID# 205741 · National University Hospital /ID# 160667 · Singapore General Hospital /ID# 160668 | 2018-04-09 – 2029-02 |
+| [NCT03398135](https://clinicaltrials.gov/study/NCT03398135) | A Study to Assess the Efficacy and Safety of Risankizumab in Participants With Ulcerative Colitis | Phase 3 | Active Not Recruiting | 1242 | Mount Elizabeth Hospital /ID# 206563 | 2018-08-28 – 2029-02 |
+| [NCT03675308](https://clinicaltrials.gov/study/NCT03675308) | A Study Comparing Risankizumab to Placebo in Participants With Active Psoriatic Arthritis (PsA) Who Have a History of Inadequate Response to or Intole… | Phase 3 | Active Not Recruiting | 964 | National University Hospital /ID# 208599 · Singapore General Hospital /ID# 207917 · Changi General Hospital /ID# 208965 | 2019-03-25 – 2026-09-28 |
+| [NCT03105128](https://clinicaltrials.gov/study/NCT03105128) | A Study of the Efficacy and Safety of Risankizumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Completed | 931 | National University Hospital /ID# 160658 · Singapore General Hospital /ID# 160657 · KL Ling Gastroenterology and Liver Clinic /ID# 205737 | 2017-05-10 – 2021-04-14 |
+| [NCT03104413](https://clinicaltrials.gov/study/NCT03104413) | A Study to Assess the Efficacy and Safety of Risankizumab in Participants With Moderately to Severely Active Crohn's Disease Who Failed Prior Biologic… | Phase 3 | Completed | 618 | National University Hospital /ID# 160662 · Singapore General Hospital /ID# 160663 · KL Ling Gastroenterology and Liver Clinic /ID# 205736 | 2017-12-18 – 2021-05-19 |
+| [NCT03671148](https://clinicaltrials.gov/study/NCT03671148) | A Study Comparing Risankizumab to Placebo in Participants With Active Psoriatic Arthritis Including Those Who Have a History of Inadequate Response or… | Phase 3 | Active Not Recruiting | 444 | Changi General Hospital /ID# 208966 | 2019-03-07 – 2029-01 |
+| [NCT07697456](https://clinicaltrials.gov/study/NCT07697456) | Study of Advanced Therapies for the Treatment of Adult Participants With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis | Phase 2 | Recruiting | 2000 | Singapore General Hospital /ID# 280765 | 2026-07-31 – 2031-10 |
+| [NCT06548542](https://clinicaltrials.gov/study/NCT06548542) | Study of Targeted Therapies for the Treatment of Adult Participants With Moderate to Severe Crohn's Disease | Phase 2 | Recruiting | 590 | National University Hospital /ID# 268128 · Mount Elizabeth Hospital /ID# 268354 · Gleneagles Hospital /ID# 268385 | 2024-09-04 – 2030-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 9 trials found, 9 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-risankizumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -158,6 +180,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "for the four licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Skyrizi (risankizumab-rzaa) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 5 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 9 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

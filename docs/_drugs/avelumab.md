@@ -60,6 +60,25 @@ According to the Mechanism of Action section of the US FDA-approved prescribing 
 
 Tumours linked to human herpesvirus 8 (HHV-8), such as Kaposi sarcoma, are driven by a virus and may express PD-L1. Blocking PD-L1 is therefore biologically plausible. This is a hypothesis only: no trial or publication was supplied to confirm it, and the TxGNN score alone cannot establish clinical benefit.
 
+<!-- review:begin sg-lt-20261225-avelumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Avelumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02576574](https://clinicaltrials.gov/study/NCT02576574) | Avelumab in First-line NSCLC (JAVELIN Lung 100) | Phase 3 | Completed | 1214 | National University Cancer Institute · National Cancer Centre · Tan Tock Seng Hospital | 2015-10-29 – 2024-01-29 |
+| [NCT02718417](https://clinicaltrials.gov/study/NCT02718417) | Avelumab in Previously Untreated Patients With Epithelial Ovarian Cancer (JAVELIN OVARIAN 100) | Phase 3 | Terminated | 998 | National University Hospital · National University Hospital, Pharmacy @ NCIS · Raffles Hospital | 2016-05-19 – 2019-05-16 |
+| [NCT02580058](https://clinicaltrials.gov/study/NCT02580058) | A Study Of Avelumab Alone Or In Combination With Pegylated Liposomal Doxorubicin Versus Pegylated Liposomal Doxorubicin Alone In Patients With Platinu… | Phase 3 | Completed | 566 | National University Hospital · National Cancer Centre Singapore Pharmacy · National Cancer Centre Singapore and 1 more | 2015-12-21 – 2022-07-12 |
+| [NCT03642132](https://clinicaltrials.gov/study/NCT03642132) | Avelumab and Talazoparib in Untreated Advanced Ovarian Cancer (JAVELIN OVARIAN PARP 100) | Phase 3 | Terminated | 79 | Department of Nuclear Medicine and Molecular Imaging · SingHealth Investigational Medicine Unit · National Cancer Centre Singapore and 4 more | 2018-07-19 – 2021-12-22 |
+| [NCT06225596](https://clinicaltrials.gov/study/NCT06225596) | Study BT8009-230 in Participants With Locally Advanced or Metastatic Urothelial Cancer (Duravelo-2) | Phase 2 | Active Not Recruiting | 375 | National University Hospital | 2024-01-24 – 2028-03 |
+| [NCT03637491](https://clinicaltrials.gov/study/NCT03637491) | A Study of Avelumab, Binimetinib and Talazoparib in Patients With Locally Advanced or Metastatic RAS-mutant Solid Tumors | Phase 1/2 | Terminated | 36 | Singapore National Eye Centre · Singapore General Hospital · SingHealth Investigational Medicine Unit and 2 more | 2018-08-15 – 2021-02-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 6 trials found, 6 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-avelumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -117,6 +136,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bavencio (avelumab) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5cd725a1-2fa4-408a-a651-57a7b84b2118) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 6 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

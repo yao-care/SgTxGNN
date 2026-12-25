@@ -87,6 +87,25 @@ No trial tests dupilumab directly in bronchitis.
 | [30196731](https://pubmed.ncbi.nlm.nih.gov/30196731/) | 2018 | Review | Expert Opin Pharmacother | Managing asthma associated with smoking-induced airway diseases, including chronic bronchitis |
 | [32428511](https://pubmed.ncbi.nlm.nih.gov/32428511/) | 2020 | Clinical study (imaging) | Chest | Anti-T2 biologic effects on lung ventilation by MRI in prednisone-dependent asthma |
 
+<!-- review:begin sg-lt-20261225-dupilumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Dupilumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT07053423](https://clinicaltrials.gov/study/NCT07053423) | A Study to Investigate Airway Inflammation With Dupilumab Subcutaneously in Participants Aged ≥40 to ≤85 Years With Chronic Obstructive Pulmonary Dise… | Phase 4 | Recruiting | 218 | Investigational Site Number : 7020003 · Investigational Site Number : 7020002 · Investigational Site Number : 7020001 | 2025-09-22 – 2029-02-02 |
+| [NCT01949311](https://clinicaltrials.gov/study/NCT01949311) | Open-label Study of Dupilumab in Patients With Atopic Dermatitis | Phase 3 | Completed | 2733 | Regeneron Study Site 1 · Regeneron Study Site 2 · Regeneron Study Site | 2013-10-10 – 2022-06-27 |
+| [NCT06461897](https://clinicaltrials.gov/study/NCT06461897) | A Study to Assess Adverse Events and Change in Disease Activity Comparing Oral Upadacitinib to Subcutaneous Dupilumab in Children From 2 to Less Than… | Phase 3 | Active Not Recruiting | 699 | National University Hospital /ID# 265685 · KK Women's and Children's Hospital /ID# 266519 | 2024-08-19 – 2029-11 |
+| [NCT03738397](https://clinicaltrials.gov/study/NCT03738397) | A Study to Compare Safety and Efficacy of Upadacitinib to Dupilumab in Adult Participants With Moderate to Severe Atopic Dermatitis | Phase 3 | Completed | 673 | National Skin Centre /ID# 208775 · National University Hospital /ID# 208774 · Singapore General Hospital /ID# 208776 | 2019-02-21 – 2020-12-09 |
+| [NCT02277743](https://clinicaltrials.gov/study/NCT02277743) | Study of Dupilumab Monotherapy Administered to Adult Patients With Moderate-to-Severe Atopic Dermatitis | Phase 3 | Completed | 671 | Singapore | 2014-10 – 2016-02 |
+| [NCT07091175](https://clinicaltrials.gov/study/NCT07091175) | Dupilumab Therapy in Nephrotic Syndrome in Children | Phase 2 | Recruiting | 66 | National University Hospital · KK Women's and Children's Hospital | 2025-11-27 – 2028-02-28 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 6 trials found, 6 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-dupilumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -159,6 +178,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dupixent (dupilumab) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 6 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

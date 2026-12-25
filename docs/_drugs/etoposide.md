@@ -133,6 +133,30 @@ For primary pulmonary lymphoma, the retrieved literature is mostly about SCLC, g
 
 ---
 
+<!-- review:begin sg-lt-20261225-etoposide-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Etoposide as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00043927](https://clinicaltrials.gov/study/NCT00043927) | Extensive Small Cell Lung Cancer Treatment Using An Investigational Drug Plus Chemotherapy In Chemotherapy-Naive Adults | Phase 3 | Completed | 760 | GSK Clinical Trials Call Center | 2001-04 |
+| [NCT07472517](https://clinicaltrials.gov/study/NCT07472517) | DAREON ® -Lung-1: A Study in People With Advanced Small Cell Lung Cancer to Compare Obrixtamig Plus Atezolizumab, Carboplatin, and Etoposide Treatment… | Phase 3 | Recruiting | 670 | National Cancer Centre Singapore · Tan Tock Seng Hospital | 2026-04-13 – 2029-07-30 |
+| [NCT04256421](https://clinicaltrials.gov/study/NCT04256421) | A Study of Atezolizumab Plus Carboplatin and Etoposide With or Without Tiragolumab in Patients With Untreated Extensive-Stage Small Cell Lung Cancer | Phase 3 | Completed | 490 | National University Hospital · National Cancer Centre | 2020-02-04 – 2025-07-31 |
+| [NCT00703820](https://clinicaltrials.gov/study/NCT00703820) | Clofarabine Plus Cytarabine Versus Conventional Induction Therapy And A Study Of NK Cell Transplantation In Newly Diagnosed Acute Myeloid Leukemia | Phase 3 | Completed | 324 | National University Health System | 2008-08-04 – 2020-08-14 |
+| [NCT03182244](https://clinicaltrials.gov/study/NCT03182244) | A Study of ASP2215 Versus Salvage Chemotherapy In Patients With Relapsed or Refractory Acute Myeloid Leukemia (AML) With FMS-like Tyrosine Kinase 3 (F… | Phase 3 | Completed | 276 | Site SG401 · Site SG402 · Site SG403 | 2017-10-25 – 2026-07-29 |
+| [NCT06230224](https://clinicaltrials.gov/study/NCT06230224) | A Trial to Learn How Effective and Safe Odronextamab is Compared to Standard of Care for Adult Participants With Previously Treated Aggressive B-cell… | Phase 3 | Active Not Recruiting | 216 | National University Hospital Singapore | 2024-02-15 – 2028-05-29 |
+| [NCT04154189](https://clinicaltrials.gov/study/NCT04154189) | A Study to Compare the Efficacy and Safety of Ifosfamide and Etoposide With or Without Lenvatinib in Children, Adolescents and Young Adults With Relap… | Phase 2 | Completed | 81 | KK Women's and Children's Hospital · National Cancer Centre · National University Hospital | 2020-03-23 – 2023-08-17 |
+| [NCT00110110](https://clinicaltrials.gov/study/NCT00110110) | Combination Chemotherapy and Cyclosporine Followed by Focal Therapy for Bilateral Retinoblastoma | Phase 2 | Unknown | 71 | Kandang Kerbau Women's and Children's Hospital | 2004-06 – 2024-12-31 |
+| [NCT05142696](https://clinicaltrials.gov/study/NCT05142696) | A Study of [177Lu]Lu-DOTA-TATE in Newly Diagnosed ES-SCLC Patients in Combination With Carboplatin, Etoposide and Atezolizumab | Phase 1/2 | Active Not Recruiting | 55 | Novartis Investigative Site | 2022-07-13 – 2028-03-07 |
+| [NCT02412267](https://clinicaltrials.gov/study/NCT02412267) | Study of Ofatumomab in Combination With ICE-chemotherapy in Patients With Diffuse Large B-cell Lymphoma (DLBCL) | Phase 2 | Completed | 17 | National Cancer Centre | 2011-04 – 2016-03 |
+| [NCT01226849](https://clinicaltrials.gov/study/NCT01226849) | Feasibility Study Of Adding Bortezomib to R-ICE Chemotherapy To Treat Relapsed/ Refractory Diffuse Large B-Cell Lymphoma | Phase 1 | Completed | 6 | Singapore General Hospital | 2010-11 – 2014-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 11 trials found, 11 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-etoposide-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -209,6 +233,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avopef (etoposide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

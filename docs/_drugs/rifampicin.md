@@ -95,6 +95,25 @@ Literature for the top prediction (conjunctivitis), prioritised by study design:
 | [5005929](https://pubmed.ncbi.nlm.nih.gov/5005929/) | 1971 | Review | Ann Ophthalmol | Overview of rifampicin (no abstract available) |
 | [1247775](https://pubmed.ncbi.nlm.nih.gov/1247775/) | 1976 | Report | Br Med J | Ocular toxicity due to rifampicin |
 
+<!-- review:begin sg-lt-20261225-rifampicin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Rifampicin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03474198](https://clinicaltrials.gov/study/NCT03474198) | Two-month Regimens Using Novel Combinations to Augment Treatment Effectiveness for Drug-sensitive Tuberculosis | Phase 2/3 | Completed | 675 | National University Hospital | 2018-03-21 – 2022-01-20 |
+| [NCT04504851](https://clinicaltrials.gov/study/NCT04504851) | Rosuvastatin Evaluation as a Tuberculosis Treatment Adjunct | Phase 2 | Unknown | 154 | National University Hospital, Singapore | 2020-08-12 – 2021-03-31 |
+| [NCT02381470](https://clinicaltrials.gov/study/NCT02381470) | Trial of Faropenem and Cefadroxil (in Combination With Amoxicillin/Clavulanic Acid and Standard TB Drugs) in Patients With Pulmonary Tuberculosis: Mea… | Phase 2 | Completed | 58 | National University Hospital, Singapore | 2019-02-11 – 2019-10-02 |
+| [NCT02393586](https://clinicaltrials.gov/study/NCT02393586) | Whole Blood Bactericidal Activity (WBA) Against Mycobacterium Tuberculosis of Faropenem Plus Amoxicillin/Clavulanic Acid in Healthy Volunteers | Phase 1 | Completed | 43 | National University Hospital | 2015-02 – 2015-10 |
+| [NCT02387242](https://clinicaltrials.gov/study/NCT02387242) | Whole Blood Bactericidal Activity (WBA) Against Mycobacterium Tuberculosis of Rifampicin in Healthy Volunteers | Phase 1 | Suspended | 18 | National University Hospital | 2015-02 – 2017-12 |
+| [NCT02602509](https://clinicaltrials.gov/study/NCT02602509) | Evaluating Celecoxib Activity in Mycobacterium Tuberculosis: A Whole Blood Bactericidal Activity Study in Healthy Volunteers | Phase 1 | Completed | 18 | National University Hospital | 2015-11 – 2016-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 6 trials found, 6 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-rifampicin-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -165,6 +184,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: rifampin prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8be91604-d7cd-4f2b-997d-e3364e4092e5) |
 | 2026-12-01 | "Both are valid single-ingredient oral products from Royce Pharma Manufacturing Sdn. Bhd." → The products in the table are single-ingredient oral products from Royce Pharma Manufac… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 6 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -93,6 +93,28 @@ No literature is available for the top-ranked prediction (autoimmune oophoritis)
 |------|-----|------|------|---------|
 | [12150359](https://pubmed.ncbi.nlm.nih.gov/12150359/) | 2002 | Review | J Am Pharm Assoc | General review of insulin therapy in type 2 diabetes and practical aspects of starting it; indirect evidence only |
 
+<!-- review:begin sg-lt-20261225-insulin_lispro-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Insulin Lispro as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02293551](https://clinicaltrials.gov/study/NCT02293551) | A Study of Lispro Formulations in Healthy Participants | Phase 1 | Completed | 54 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri, 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST) or speak with your personal physician. | 2014-12 – 2015-09 |
+| [NCT01133392](https://clinicaltrials.gov/study/NCT01133392) | Bioequivalence of Two Lispro Formulations | Phase 1 | Completed | 41 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-05 – 2010-08 |
+| [NCT01871493](https://clinicaltrials.gov/study/NCT01871493) | A Study of LY2605541 and Insulin Lispro Mixture in Healthy Participants | Phase 1 | Completed | 40 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2013-06 – 2013-09 |
+| [NCT02111083](https://clinicaltrials.gov/study/NCT02111083) | A Study of 2 Different Formulations of Insulin Lispro in Healthy Participants | Phase 1 | Completed | 38 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2014-05 – 2014-08 |
+| [NCT01638325](https://clinicaltrials.gov/study/NCT01638325) | A Study of Insulin Lispro With BioChaperone Excipient in Healthy Participants | Phase 1 | Completed | 37 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-07 – 2012-09 |
+| [NCT02942654](https://clinicaltrials.gov/study/NCT02942654) | A Study of LY900014 Formulation in Healthy Participants | Phase 1 | Completed | 32 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri, 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST) or speak with your personal physician. | 2016-11 – 2016-12 |
+| [NCT02317575](https://clinicaltrials.gov/study/NCT02317575) | A Study of LY900014 Formulations in Healthy Participants | Phase 1 | Completed | 29 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2015-01 – 2015-09 |
+| [NCT02636361](https://clinicaltrials.gov/study/NCT02636361) | A Study of Various Formulations of LY900014 in Healthy Participants | Phase 1 | Completed | 26 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri, 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST) or speak with your personal physician. | 2015-12 – 2016-02 |
+| [NCT02525744](https://clinicaltrials.gov/study/NCT02525744) | A Study of a New LY900014 Formulation in Healthy Participants | Phase 1 | Completed | 24 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri, 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST) or speak with your personal physician. | 2015-08 – 2015-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 9 trials found, 9 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-insulin_lispro-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -170,6 +192,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "for the three Singapore licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Admelog (insulin lispro) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12ec9e3f-e2ac-43a1-b334-8b6538cf2bb0) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 9 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

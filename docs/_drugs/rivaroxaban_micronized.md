@@ -76,6 +76,27 @@ None of these publications studies rivaroxaban as a treatment for rheumatoid art
 | [29621248](https://pubmed.ncbi.nlm.nih.gov/29621248/) | 2018 | Cohort | PLoS One | Adherence to rivaroxaban versus apixaban in non-valvular atrial fibrillation; not related to rheumatoid arthritis |
 | [41918541](https://pubmed.ncbi.nlm.nih.gov/41918541/) | 2026 | Case report | Cureus | Recurrent embolic events despite anticoagulation in an 88-year-old woman with atrial fibrillation who was taking oral steroids for rheumatoid arthritis |
 
+<!-- review:begin sg-lt-20261225-rivaroxaban_micronized-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Rivaroxaban Micronized as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00403767](https://clinicaltrials.gov/study/NCT00403767) | An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients Wi… | Phase 3 | Completed | 14269 | Singapore | 2006-12 – 2010-09 |
+| [NCT00571649](https://clinicaltrials.gov/study/NCT00571649) | Venous Thromboembolic Event (VTE) Prophylaxis in Medically Ill Patients | Phase 3 | Completed | 8101 | Singapore · Changi General Hospital | 2007-12 – 2010-11 |
+| [NCT00439777](https://clinicaltrials.gov/study/NCT00439777) | Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Pulmonary Embolism - The EINSTEIN PE Study | Phase 3 | Completed | 4833 | Singapore | 2007-03 – 2011-12 |
+| [NCT00440193](https://clinicaltrials.gov/study/NCT00440193) | Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Deep Vein Thrombosis - The EINSTEIN DVT Study | Phase 3 | Completed | 3449 | Singapore | 2007-03 – 2010-04 |
+| [NCT03969953](https://clinicaltrials.gov/study/NCT03969953) | Treatment of Cardiovascular Disease With Low Dose Rivaroxaban in Advanced Chronic Kidney Disease | Phase 3 | Completed | 1753 | Tan Tock Seng Hospital · Khoo Teck Puat Hospital | 2021-01-18 – 2025-10-30 |
+| [NCT01674647](https://clinicaltrials.gov/study/NCT01674647) | Explore the Efficacy and Safety of Once-daily Oral Rivaroxaban for the Prevention of Cardiovascular Events in Subjects With Nonvalvular Atrial Fibrill… | Phase 3 | Completed | 1504 | Singapore | 2012-10 – 2014-01 |
+| [NCT00439725](https://clinicaltrials.gov/study/NCT00439725) | Once - Daily Oral Direct Factor Xa Inhibitor Rivaroxaban In The Long-Term Prevention Of Recurrent Symptomatic Venous Thromboembolism In Patients With… | Phase 3 | Completed | 1197 | Singapore | 2007-02 – 2009-09 |
+| [NCT02234843](https://clinicaltrials.gov/study/NCT02234843) | EINSTEIN Junior: Oral Rivaroxaban in Children With Venous Thrombosis | Phase 3 | Completed | 500 | Singapore | 2014-11-13 – 2019-01-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 8 trials found, 8 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-rivaroxaban_micronized-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -145,6 +166,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-22 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xarelto (rivaroxaban) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d0e105f6-28f3-45ee-83bd-7d458835242b) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 34 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 8 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

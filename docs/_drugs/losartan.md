@@ -75,6 +75,20 @@ Currently no related clinical trials registered for malignant renovascular hyper
 | [10667645](https://pubmed.ncbi.nlm.nih.gov/10667645/) | 2000 | Case report | Angiology | In a unilaterally nephrectomized patient with Takayasu's arteritis and malignant hypertension from renal artery stenosis, enalapril plus losartan improved blood pressure without deterioration of renal function |
 | [22294399](https://pubmed.ncbi.nlm.nih.gov/22294399/) | 2009 | Preclinical animal model | Current Protocols in Pharmacology | Protocols for measuring antihypertensive activity in conscious rats (SHR, DOCA-salt, Goldblatt models); not a losartan efficacy study |
 
+<!-- review:begin sg-lt-20261225-losartan-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Losartan as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00284128](https://clinicaltrials.gov/study/NCT00284128) | AVE7688 in Patients With Mild to Moderate Blood Pressure | Phase 2/3 | Completed | 1940 | Sanofi-Aventis Administrative Office | 2005-12 – 2008-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 1 trials found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-losartan-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -157,6 +171,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "There are 20 valid single-ingredient registrations in total, all oral tablets or film-coated tablets" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Losartan Potassium 50 Mg (losartan potassium) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498f26a1-5030-4f9b-9599-07d50e912d41) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 35 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

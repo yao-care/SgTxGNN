@@ -79,6 +79,31 @@ Currently no related literature available for gingival fibromatosis.
 
 ---
 
+<!-- review:begin sg-lt-20261225-gefitinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Gefitinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00242801](https://clinicaltrials.gov/study/NCT00242801) | Iressa vs Best Supportive Care - 2nd/3rd Line Survival Study | Phase 3 | Completed | 1692 | Research Site | 2003-07 – 2005-04 |
+| [NCT00076388](https://clinicaltrials.gov/study/NCT00076388) | Iressa Versus Docetaxel (Taxotere) | Phase 3 | Completed | 1440 | Research Site | 2004-02 – 2007-10 |
+| [NCT00322452](https://clinicaltrials.gov/study/NCT00322452) | First Line IRESSA™ Versus Carboplatin/Paclitaxel in Asia | Phase 3 | Completed | 1329 | Research Site | 2006-03 – 2010-06 |
+| [NCT02588261](https://clinicaltrials.gov/study/NCT02588261) | A Study of ASP8273 vs. Erlotinib or Gefitinib in First-line Treatment of Patients With Stage IIIB/IV Non-small Cell Lung Cancer Tumors With EGFR Activ… | Phase 3 | Terminated | 530 | Site SG65001 · Site SG65002 | 2016-02-11 – 2017-12-21 |
+| [NCT03653546](https://clinicaltrials.gov/study/NCT03653546) | First Line Treatment in EGFR Mutation Positive Advanced NSCLC Patients With Central Nervous System (CNS) Metastases | Phase 2/3 | Completed | 492 | Singapore site | 2018-10-29 – 2022-07-12 |
+| [NCT04248829](https://clinicaltrials.gov/study/NCT04248829) | Clinical Trial of YH25448(Lazertinib) as the First-line Treatment in Patients With EGFR Mutation Positive Locally Advanced or Metastatic NSCLC (LASER3… | Phase 3 | Completed | 393 | National University Hospital | 2020-02-13 – 2026-04-22 |
+| [NCT01017874](https://clinicaltrials.gov/study/NCT01017874) | A Study of Alimta/Cisplatin/Gefitinib for Asian Non-smoking Participants With Non Small Cell Lung Cancer | Phase 3 | Completed | 236 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2009-11 – 2014-10 |
+| [NCT01466660](https://clinicaltrials.gov/study/NCT01466660) | LUX-Lung 7: A Phase IIb Trial of Afatinib(BIBW2992) Versus Gefitinib for the Treatment of 1st Line EGFR Mutation Positive Adenocarcinoma of the Lung | Phase 2 | Completed | 319 | National Cancer Centre · Johns Hopkins Singapore International Medical Center | 2011-12-13 – 2019-04-12 |
+| [NCT01039948](https://clinicaltrials.gov/study/NCT01039948) | A Phase 1b/2 Study in Asian Subjects With Non-Small Cell Lung Cancer | Phase 1/2 | Completed | 203 | Investigational Site 15 | 2009-12 – 2013-08 |
+| [NCT01610336](https://clinicaltrials.gov/study/NCT01610336) | A Safety and Efficacy Study of INC280 and Gefitinib in Patients With EGFR Mutated, c-MET-amplified NSCLC Who Have Progressed After EGFRi Treatment | Phase 2 | Completed | 161 | Novartis Investigative Site | 2012-04-05 – 2020-05-27 |
+| [NCT01982955](https://clinicaltrials.gov/study/NCT01982955) | Tepotinib With Gefitinib in Participants With Locally Advanced or Metastatic NSCLC (INSIGHT) | Phase 1/2 | Completed | 88 | National Cancer Center · National University Hospital · Raffles Hospital | 2013-12-23 – 2021-10-14 |
+| [NCT00809237](https://clinicaltrials.gov/study/NCT00809237) | Hydroxychloroquine and Gefitinib to Treat Lung Cancer | Phase 1/2 | Unknown | 71 | National University Hospital | 2008-11 – 2014-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 19 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-gefitinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -174,6 +199,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Iressa (gefitinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=827d60e8-7e07-41b7-c28b-49ef1c4a5a41) |
 | 2026-12-01 | "All five registrations are valid single-ingredient oral products." → The products in the table are single-ingredient oral products. The Quick Overview and t… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 5 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

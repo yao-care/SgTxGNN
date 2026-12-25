@@ -74,6 +74,31 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Erlotinib, s
 | non-small cell lung carcinoma |
 | pancreatic adenocarcinoma |
 
+<!-- review:begin sg-lt-20261225-erlotinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Erlotinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00257608](https://clinicaltrials.gov/study/NCT00257608) | A Study Comparing Bevacizumab Therapy With or Without Erlotinib for First-Line Treatment of Non-Small Cell Lung Cancer (ATLAS) | Phase 3 | Completed | 1145 | National Cancer Center | 2006-01 – 2014-11 |
+| [NCT01523587](https://clinicaltrials.gov/study/NCT01523587) | LUX-Lung 8: A Phase III Trial of Afatinib (BIBW 2992) Versus Erlotinib for the Treatment of Squamous Cell Lung Cancer After at Least One Prior Platinu… | Phase 3 | Completed | 795 | National Cancer Centre · Johns Hopkins Singapore International Medical Centre | 2012-03-05 – 2017-12-27 |
+| [NCT00901901](https://clinicaltrials.gov/study/NCT00901901) | Nexavar-Tarceva Combination Therapy for First Line Treatment of Patients Diagnosed With Hepatocellular Carcinoma | Phase 3 | Completed | 732 | Singapore | 2009-05-21 – 2018-05-23 |
+| [NCT00036647](https://clinicaltrials.gov/study/NCT00036647) | OSI-774 (Tarceva) in Treating Patients With Stage III or Stage IV Non-Small Cell Lung Cancer | Phase 3 | Completed | 731 | National University Hospital · National Cancer Centre - Singapore | 2001-11-01 – 2004-01-30 |
+| [NCT02352948](https://clinicaltrials.gov/study/NCT02352948) | A Global Study to Assess the Effects of MEDI4736 (Durvalumab), Given as Monotherapy or in Combination With Tremelimumab Determined by PD-L1 Expression… | Phase 3 | Completed | 597 | Research Site | 2015-01-13 – 2023-08-30 |
+| [NCT00026338](https://clinicaltrials.gov/study/NCT00026338) | Gemcitabine With/Out Erlotinib in Unresectable Locally Advanced/Metastatic Pancreatic Cancer | Phase 3 | Completed | 569 | National University Hospital · Singapore General Hospital · National Cancer Centre - Singapore | 2001-10-29 – 2009-02-10 |
+| [NCT00040183](https://clinicaltrials.gov/study/NCT00040183) | OSI-774 (Tarceva) Plus Gemcitabine in Patients With Locally Advanced, Unresectable or Metastatic Pancreatic Cancer. | Phase 3 | Completed | 569 | National University Hospital · Singapore General Hospital · National Cancer Centre | 2001-11-29 – 2004-01-15 |
+| [NCT02588261](https://clinicaltrials.gov/study/NCT02588261) | A Study of ASP8273 vs. Erlotinib or Gefitinib in First-line Treatment of Patients With Stage IIIB/IV Non-small Cell Lung Cancer Tumors With EGFR Activ… | Phase 3 | Terminated | 530 | Site SG65001 · Site SG65002 | 2016-02-11 – 2017-12-21 |
+| [NCT03653546](https://clinicaltrials.gov/study/NCT03653546) | First Line Treatment in EGFR Mutation Positive Advanced NSCLC Patients With Central Nervous System (CNS) Metastases | Phase 2/3 | Completed | 492 | Singapore site | 2018-10-29 – 2022-07-12 |
+| [NCT00652366](https://clinicaltrials.gov/study/NCT00652366) | A Dose-Escalation to Rash Study of Tarceva (Erlotinib) Plus Gemcitabine in Patients With Metastatic Pancreatic Cancer | Phase 2 | Completed | 467 | Singapore | 2008-05 – 2012-02 |
+| [NCT02774278](https://clinicaltrials.gov/study/NCT02774278) | A Study of Erlotinib (Tarceva) in Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2 | Completed | 264 | Singapore | 2005-07 – 2009-06 |
+| [NCT00674973](https://clinicaltrials.gov/study/NCT00674973) | A Biomarker Identification Trial of Tarceva (Erlotinib) in Patients With Advanced Pancreatic Cancer | Phase 2 | Completed | 207 | Singapore | 2008-06 – 2015-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 21 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-erlotinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -147,6 +172,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 15 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

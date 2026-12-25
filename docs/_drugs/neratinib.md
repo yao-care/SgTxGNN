@@ -73,6 +73,24 @@ The TxGNN deep-learning model (score ≥ 0.99) produced candidates for Neratinib
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-neratinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Neratinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00878709](https://clinicaltrials.gov/study/NCT00878709) | Study Evaluating The Effects Of Neratinib After Adjuvant Trastuzumab In Women With Early Stage Breast Cancer | Phase 3 | Completed | 2840 | National Cancer Centre Singapore | 2009-07-09 – 2019-10-04 |
+| [NCT01808573](https://clinicaltrials.gov/study/NCT01808573) | A Study of Neratinib Plus Capecitabine Versus Lapatinib Plus Capecitabine in Patients With HER2+ Metastatic Breast Cancer Who Have Received Two or Mor… | Phase 3 | Completed | 621 | National University Hospital · National Cancer Centre Singapore, Department of Medical Oncology · Raffles Hospital and 4 more | 2013-03-29 – 2019-12-09 |
+| [NCT00915018](https://clinicaltrials.gov/study/NCT00915018) | Study Evaluating Neratinib Plus Paclitaxel VS Trastuzumab Plus Paclitaxel In ErbB-2 Positive Advanced Breast Cancer | Phase 2 | Completed | 479 | National University Hospital, National Cancer Institute · National Cancer Centre Singapore | 2009-08-21 – 2018-06-28 |
+| [NCT00777101](https://clinicaltrials.gov/study/NCT00777101) | Study Evaluating Neratinib Versus Lapatinib Plus Capecitabine For ErbB2 Positive Advanced Breast Cancer | Phase 2 | Completed | 233 | Johns Hopkins Singapore International Medical Centre | 2009-02-04 – 2018-06-03 |
+| [NCT00741260](https://clinicaltrials.gov/study/NCT00741260) | Study Evaluating The Combination Of Neratinib And Capecitabine In Solid Tumors And Breast Cancer | Phase 1/2 | Completed | 105 | Johns Hopkins Singapore International Medical Centre | 2008-12-09 – 2018-06 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-neratinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -131,6 +149,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

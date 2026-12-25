@@ -80,6 +80,24 @@ Currently no related literature available for this specific indication.
 
 ---
 
+<!-- review:begin sg-lt-20261225-venetoclax-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Venetoclax as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04965493](https://clinicaltrials.gov/study/NCT04965493) | A Trial of Pirtobrutinib (LOXO-305) Plus Venetoclax and Rituximab (PVR) Versus Venetoclax and Rituximab (VR) in Previously Treated Chronic Lymphocytic… | Phase 3 | Active Not Recruiting | 600 | Singapore General Hospital | 2021-09-20 – 2027-10 |
+| [NCT03539744](https://clinicaltrials.gov/study/NCT03539744) | A Study Designed to Evaluate the Safety and Efficacy of Venetoclax Plus Dexamethasone (VenDex) Compared With Pomalidomide Plus Dexamethasone (PomDex)… | Phase 3 | Active Not Recruiting | 265 | Tan Tock Seng Hospital /ID# 204374 · National University Hospital /ID# 203988 · Singapore General Hospital /ID# 202131 | 2018-10-22 – 2027-11 |
+| [NCT04988555](https://clinicaltrials.gov/study/NCT04988555) | A Phase 1/2 Study of Enzomenib (DSP-5336) in Patients With Acute Leukemia (Horizen-1) | Phase 1/2 | Recruiting | 606 | National University Cancer Institute | 2022-02-28 – 2027-12-31 |
+| [NCT04603001](https://clinicaltrials.gov/study/NCT04603001) | Study of Oral LY3410738 in Patients With Advanced Hematologic Malignancies With IDH1 or IDH2 Mutations | Phase 1 | Active Not Recruiting | 260 | National University Cancer Institute · Singapore General Hospital | 2020-11-19 – 2027-05 |
+| [NCT03940352](https://clinicaltrials.gov/study/NCT03940352) | HDM201 in Combination With MBG453 or Venetoclax in Patients With Acute Myeloid Leukemia (AML) or High-risk Myelodysplastic Syndrome (MDS) | Phase 1 | Terminated | 52 | Novartis Investigative Site | 2019-06-24 – 2024-08-20 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-venetoclax-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -168,6 +186,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
 | 2026-12-01 | "All three licences are valid single-ingredient products (oral route) held by AbbVie." → The products in the table are single-ingredient products (oral route) held by AbbVie. T… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 3 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

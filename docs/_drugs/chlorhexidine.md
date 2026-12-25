@@ -70,6 +70,23 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Chlorhexidin
 |------|
 | gingivitis |
 
+<!-- review:begin sg-lt-20261225-chlorhexidine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Chlorhexidine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03348917](https://clinicaltrials.gov/study/NCT03348917) | The Effect of Skin Cleansers on the Skin Surface Microbiome | Phase 4 | Completed | 15 | National University Hospital Singapore | 2017-12-28 – 2018-01-26 |
+| [NCT03141554](https://clinicaltrials.gov/study/NCT03141554) | The Effect of Oral Antiseptic Gargles on the Oral Cavity Microbiome | Phase 4 | Completed | 12 | National University of Singapore Hospital | 2017-05-05 – 2017-05-19 |
+| [NCT03406520](https://clinicaltrials.gov/study/NCT03406520) | Chlorhexidine Disk for Prevention of Exit-site Infection in Peritoneal Dialysis Patients | N/A | Completed | 50 | Singapore General Hospital | 2018-03-07 – 2019-10-25 |
+| [NCT06022835](https://clinicaltrials.gov/study/NCT06022835) | Chlorhexidine Gluconate-gel Dressing for Exit Site Infection in Peritoneal Dialysis | N/A | Completed | 30 | Allen Liu | 2019-09-27 – 2023-07-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-chlorhexidine-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -128,6 +145,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

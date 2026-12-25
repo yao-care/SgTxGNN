@@ -92,6 +92,25 @@ The trials most directly relevant to simvastatin are NCT00552097 and NCT00129402
 | [35629051](https://pubmed.ncbi.nlm.nih.gov/35629051/) | 2022 | Cross-sectional | J Clin Med | Cellular immunity in children with FH treated with 10 mg simvastatin |
 | [1346327](https://pubmed.ncbi.nlm.nih.gov/1346327/) | 1992 | Clinical study | Lancet | Simvastatin and lipoprotein(a) |
 
+<!-- review:begin sg-lt-20261225-simvastatin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Simvastatin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03571802](https://clinicaltrials.gov/study/NCT03571802) | Pharmacokinetics of Simvastatin Post Laparoscopic Sleeve Gastrectomy (LSG) | Phase 4 | Unknown | 10 | National University Hospital | 2018-06-13 – 2025-06-30 |
+| [NCT00858637](https://clinicaltrials.gov/study/NCT00858637) | Efficacy and Safety Study of MCI-196 Versus Simvastatin for Dyslipidaemia in Chronic Kidney Disease (CKD) Subjects on Dialysis | Phase 3 | Completed | 260 | Singapore | 2009-03 – 2010-03 |
+| [NCT00807950](https://clinicaltrials.gov/study/NCT00807950) | Phase II Study of Simvastatin in Primary Breast Cancer; Test of Its Potential Selectivity on Basal Subtype Breast Cancer | Phase 2 | Unknown | 100 | National University Hospital | 2008-03 – 2014-12 |
+| [NCT03192293](https://clinicaltrials.gov/study/NCT03192293) | Metformin and Simvastatin in Addition to Fulvestrant | Phase 2 | Unknown | 28 | National University Hospital Singapore | 2017-01-20 – 2019-01-20 |
+| [NCT03127631](https://clinicaltrials.gov/study/NCT03127631) | A Study for Cardiovascular and Lifestyle Risk Factors in Prostate Cancer Patients | N/A | Active Not Recruiting | 5000 | National University Hospital | 2015-10-21 – 2026-12-31 |
+| [NCT01445860](https://clinicaltrials.gov/study/NCT01445860) | Drug-Drug Interaction Study Of Effect Of PF-03882845 On Simvastatin Pharmacokinetics | Phase 1 | Completed | 14 | Pfizer Investigational Site | 2011-08 – 2011-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 6 trials found, 6 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-simvastatin-1 -->
+
 ## Singapore Market Information
 
 No approved indication text is recorded in the licence data. The main authorizations are listed below.
@@ -182,6 +201,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "All 20 registrations are single-ingredient, film-coated oral tablets and are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zocor (simvastatin) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 27 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 6 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -90,6 +90,20 @@ No clinical trials are registered for this indication.
 
 ---
 
+<!-- review:begin sg-lt-20261225-deferasirox-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Deferasirox as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00631163](https://clinicaltrials.gov/study/NCT00631163) | Efficacy and Safety of Deferasirox in Patients With Chronic Anemia and Transfusional Hemosiderosis | Phase 2 | Completed | 102 | Novartis Investigative Site | 2007-10 – 2012-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 1 trials found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-deferasirox-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -183,6 +197,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "A sixth licence, SIN17087P (Ferasiro 360 mg), is also valid." | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-01 | "All six licences are single-ingredient oral products." → The products in the table are single-ingredient oral products. | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,22 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Talazoparib,
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-talazoparib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Talazoparib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03642132](https://clinicaltrials.gov/study/NCT03642132) | Avelumab and Talazoparib in Untreated Advanced Ovarian Cancer (JAVELIN OVARIAN PARP 100) | Phase 3 | Terminated | 79 | Department of Nuclear Medicine and Molecular Imaging · SingHealth Investigational Medicine Unit · National Cancer Centre Singapore and 4 more | 2018-07-19 – 2021-12-22 |
+| [NCT05035745](https://clinicaltrials.gov/study/NCT05035745) | Selinexor & Talazoparib in Advanced Refractory Solid Tumors; Advanced/Metastatic Triple Negative Breast Cancer (START) | Phase 1/2 | Recruiting | 63 | National University Hospital | 2021-03-01 – 2027-11 |
+| [NCT03637491](https://clinicaltrials.gov/study/NCT03637491) | A Study of Avelumab, Binimetinib and Talazoparib in Patients With Locally Advanced or Metastatic RAS-mutant Solid Tumors | Phase 1/2 | Terminated | 36 | Singapore National Eye Centre · Singapore General Hospital · SingHealth Investigational Medicine Unit and 2 more | 2018-08-15 – 2021-02-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-talazoparib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -131,6 +147,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 5 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

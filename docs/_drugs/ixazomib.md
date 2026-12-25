@@ -70,6 +70,23 @@ The TxGNN model has no candidate indication with a score of 0.99 or higher for I
 |------|
 | plasma cell myeloma |
 
+<!-- review:begin sg-lt-20261225-ixazomib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Ixazomib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02312258](https://clinicaltrials.gov/study/NCT02312258) | A Study of Oral Ixazomib Maintenance Therapy in Participants With Newly Diagnosed Multiple Myeloma (NDMM) Not Treated With Stem Cell Transplantation (… | Phase 3 | Completed | 706 | National University Hospital · Singapore General Hospital (SGH) | 2015-04-09 – 2022-08-26 |
+| [NCT02181413](https://clinicaltrials.gov/study/NCT02181413) | A Study of Oral Ixazomib Citrate (MLN9708) Maintenance Therapy in Participants With Multiple Myeloma Following Autologous Stem Cell Transplant | Phase 3 | Completed | 656 | National University Hospital · Singapore General Hospital (SGH) | 2014-07-16 – 2023-09-08 |
+| [NCT02924272](https://clinicaltrials.gov/study/NCT02924272) | Ixazomib Rollover Study | Phase 2 | Completed | 32 | National University Hospital | 2016-12-16 – 2024-07-03 |
+| [NCT01645930](https://clinicaltrials.gov/study/NCT01645930) | Phase 1 Pharmacokinetic Study of Oral Ixazomib Plus Lenalidomide and Dexamethasone in Adult Asian Participants With Relapsed and/or Refractory Multipl… | Phase 1 | Completed | 43 | Singapore | 2012-12-17 – 2017-04-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-ixazomib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -130,6 +147,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 3 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

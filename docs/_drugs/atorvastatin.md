@@ -95,6 +95,24 @@ Evidence for a direct antiviral or immune benefit is small and mixed. The most c
 | [36549898](https://pubmed.ncbi.nlm.nih.gov/36549898/) | 2023 | Pharmacokinetic analysis | HIV Med | Atorvastatin exposure with boosted protease inhibitors, and vitamin D levels, compared with lipid outcomes. |
 | [41774493](https://pubmed.ncbi.nlm.nih.gov/41774493/) | 2026 | Preclinical | JCI Insight | In mouse models, atorvastatin suppressed HIV/antiretroviral-induced cardiac fibrosis by blocking platelet TGF-β1 signalling. |
 
+<!-- review:begin sg-lt-20261225-atorvastatin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Atorvastatin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT06690164](https://clinicaltrials.gov/study/NCT06690164) | Study on the Effect of Atorvastatin Co-administered With Omeprazole on Statin Lactone | Phase 4 | Unknown | 78 | National University of Singapore (NUS) MD6 Level 8 | 2025-06-12 – 2026-06 |
+| [NCT00143234](https://clinicaltrials.gov/study/NCT00143234) | Amlodipine/Atorvastatin Combination to Reduce the Health Risk of High Blood Pressure and High Cholesterol Levels | Phase 3 | Completed | 1825 | Pfizer Investigational Site | 2004-05 – 2005-07 |
+| [NCT03127631](https://clinicaltrials.gov/study/NCT03127631) | A Study for Cardiovascular and Lifestyle Risk Factors in Prostate Cancer Patients | N/A | Active Not Recruiting | 5000 | National University Hospital | 2015-10-21 – 2026-12-31 |
+| [NCT00777517](https://clinicaltrials.gov/study/NCT00777517) | Bioequivalence Study On Pediatric Appropriate Formulation | Phase 1 | Completed | 76 | Pfizer Investigational Site | 2008-11 – 2009-02 |
+| [NCT04047940](https://clinicaltrials.gov/study/NCT04047940) | A Study of LY900020 in Healthy Chinese Participants | Phase 1 | Completed | 32 | Lilly Centre for Clinical Pharmacology | 2019-11-29 – 2020-02-18 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-atorvastatin-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -170,6 +188,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lipitor (atorvastatin calcium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 58 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

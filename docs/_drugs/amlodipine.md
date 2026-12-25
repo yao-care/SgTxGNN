@@ -70,6 +70,24 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin sg-lt-20261225-amlodipine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Amlodipine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00143234](https://clinicaltrials.gov/study/NCT00143234) | Amlodipine/Atorvastatin Combination to Reduce the Health Risk of High Blood Pressure and High Cholesterol Levels | Phase 3 | Completed | 1825 | Pfizer Investigational Site | 2004-05 – 2005-07 |
+| [NCT02699645](https://clinicaltrials.gov/study/NCT02699645) | Triple Therapy Prevention of Recurrent Intracerebral Disease EveNts Trial | Phase 3 | Completed | 1671 | National University Hospital | 2017-09-28 – 2025-08-27 |
+| [NCT00841672](https://clinicaltrials.gov/study/NCT00841672) | Efficacy and Safety of the Combination of Aliskiren (300 mg) and Amlodipine (10 mg) Compared to Amlodipine (10 mg) Monotherapy in Patients With Modera… | Phase 3 | Completed | 485 | Investigative Site | 2009-01 – 2009-09 |
+| [NCT01365481](https://clinicaltrials.gov/study/NCT01365481) | Safety and Tolerability of Valsartan in Children 6 to 17 Years of Age | Phase 3 | Completed | 150 | Novartis Investigative Site | 2011-08 – 2015-09 |
+| [NCT02075619](https://clinicaltrials.gov/study/NCT02075619) | Relative Bioavailability Study of One Amlodipine 10mg Tablet and One Rosuvastatin 20mg Tablet to Two Fixed Dose Combinations of Amlodipine (10mg) and… | Phase 1 | Completed | 24 | GSK Investigational Site | 2014-03-24 – 2014-07-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-amlodipine-1 -->
+
 ## Singapore Market Information
 
 Amlodipine is marketed in Singapore. The licence records carry no approved-indication text. Five representative authorisations are shown below.
@@ -152,6 +170,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "All 20 listed licences are valid single-ingredient oral tablets, and the list may be partial" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sdamlo (amlodipine) prescribing information, Pangea Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=886a7f97-60a4-4206-a6c7-5206069ed487) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 84 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -69,6 +69,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available for the top-ranked predicted indication.
 
+<!-- review:begin sg-lt-20261225-upadacitinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Upadacitinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03104400](https://clinicaltrials.gov/study/NCT03104400) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Participants With Psoriatic Arthritis Who Have an Inadequate Response to at L… | Phase 3 | Completed | 1705 | Singapore General Hospital /ID# 161094 · Tan Tock Seng Hospital /ID# 161095 | 2017-04-27 – 2024-09-09 |
+| [NCT05889182](https://clinicaltrials.gov/study/NCT05889182) | A Study to Assess Change in Disease Activity and Adverse Events of Oral Upadacitinib in Adult and Adolescent Participants With Moderate to Severe Hidr… | Phase 3 | Active Not Recruiting | 1328 | National Skin Centre /ID# 255242 · National University Hospital /ID# 254943 | 2023-06-21 – 2028-08 |
+| [NCT02819635](https://clinicaltrials.gov/study/NCT02819635) | A Study to Evaluate the Safety and Efficacy of Upadacitinib (ABT-494) for Induction and Maintenance Therapy in Participants With Moderately to Severel… | Phase 2/3 | Completed | 1302 | National University Hospital /ID# 150453 · Gleneagles Medical Centre /ID# 206018 · Tan Tock Seng Hospital /ID# 150443 | 2016-09-26 – 2021-12-13 |
+| [NCT03006068](https://clinicaltrials.gov/study/NCT03006068) | A Study to Evaluate the Long-Term Safety and Efficacy of Upadacitinib (ABT-494) in Participants With Ulcerative Colitis (UC) | Phase 3 | Active Not Recruiting | 950 | National University Hospital /ID# 150583 · Gleneagles Medical Centre /ID# 206020 · Tan Tock Seng Hospital /ID# 150646 | 2017-01-31 – 2027-07 |
+| [NCT03607422](https://clinicaltrials.gov/study/NCT03607422) | A Study to Evaluate Upadacitinib in Adolescents and Adults With Moderate to Severe Atopic Dermatitis (Measure Up 2) | Phase 3 | Completed | 912 | National Skin Centre /ID# 205222 · National University Hospital /ID# 205224 · Singapore General Hospital /ID# 205225 and 2 more | 2018-07-27 – 2025-11-11 |
+| [NCT03345823](https://clinicaltrials.gov/study/NCT03345823) | A Maintenance and Long-Term Extension Study of the Efficacy and Safety of Upadacitinib (ABT-494) in Participants With Crohn's Disease Who Completed th… | Phase 3 | Active Not Recruiting | 747 | Duplicate_KL Ling Gastroenterology and Liver Clinic /ID# 205739 · Gleneagles Medical Centre /ID# 206019 · Tan Tock Seng Hospital /ID# 203158 | 2018-03-21 – 2027-09 |
+| [NCT06461897](https://clinicaltrials.gov/study/NCT06461897) | A Study to Assess Adverse Events and Change in Disease Activity Comparing Oral Upadacitinib to Subcutaneous Dupilumab in Children From 2 to Less Than… | Phase 3 | Active Not Recruiting | 699 | National University Hospital /ID# 265685 · KK Women's and Children's Hospital /ID# 266519 | 2024-08-19 – 2029-11 |
+| [NCT03738397](https://clinicaltrials.gov/study/NCT03738397) | A Study to Compare Safety and Efficacy of Upadacitinib to Dupilumab in Adult Participants With Moderate to Severe Atopic Dermatitis | Phase 3 | Completed | 673 | National Skin Centre /ID# 208775 · National University Hospital /ID# 208774 · Singapore General Hospital /ID# 208776 | 2019-02-21 – 2020-12-09 |
+| [NCT03345836](https://clinicaltrials.gov/study/NCT03345836) | A Study of the Efficacy and Safety of Upadacitinib (ABT-494) in Participants With Moderately to Severely Active Crohn's Disease Who Have Inadequately… | Phase 3 | Completed | 624 | KL Ling Gastroenterology and Liver Clinic /ID# 217963 · Gleneagles Medical Centre /ID# 206530 · Tan Tock Seng Hospital /ID# 203159 | 2017-11-29 – 2021-08-11 |
+| [NCT03345849](https://clinicaltrials.gov/study/NCT03345849) | A Study of the Efficacy and Safety of Upadacitinib in Participants With Moderately to Severely Active Crohn's Disease Who Have Inadequately Responded… | Phase 3 | Completed | 526 | KL Ling Gastroenterology and Liver Clinic /ID# 217962 · Gleneagles Medical Centre /ID# 206531 · Tan Tock Seng Hospital /ID# 203160 | 2017-12-07 – 2022-01-13 |
+| [NCT03653026](https://clinicaltrials.gov/study/NCT03653026) | A Study of the Efficacy and Safety of Upadacitinib (ABT-494) in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 3 | Completed | 522 | National University Hospital /ID# 209099 · Gleneagles Medical Centre /ID# 206954 · Tan Tock Seng Hospital /ID# 207663 | 2018-12-06 – 2021-01-14 |
+| [NCT04195698](https://clinicaltrials.gov/study/NCT04195698) | Open-Label Extension Study of Upadacitinib in Adult Participants With Moderate to Severe Atopic Dermatitis | Phase 3 | Completed | 475 | National University Hospital /ID# 219093 | 2020-01-15 – 2023-09-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 12 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-upadacitinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -142,6 +167,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
 | 2026-12-01 | "All three are valid single-ingredient oral products from AbbVie." → The products in the table are single-ingredient oral products from AbbVie. The Quick Ov… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 3 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

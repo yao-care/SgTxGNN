@@ -82,6 +82,31 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Rituximab, s
 | mantle cell lymphoma |
 | richter syndrome |
 
+<!-- review:begin sg-lt-20261225-rituximab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Rituximab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | National University Hospital ( Site 3702) · National Cancer Centre Singapore ( Site 3701) | 2025-01-27 – 2032-03-29 |
+| [NCT06091865](https://clinicaltrials.gov/study/NCT06091865) | A Study to Compare How Well Odronextamab Combined With Chemotherapy Works and How Safe it is Against Rituximab Combined With Chemotherapy, in Adult Pa… | Phase 3 | Recruiting | 904 | National University Hospital Singapore · National Cancer Centre of Singapore · Tan Tock Seng Hospital | 2023-12-13 – 2029-09-12 |
+| [NCT06356129](https://clinicaltrials.gov/study/NCT06356129) | Study to Compare the Effectiveness and Safety of Golcadomide Plus R-CHOP vs Placebo Plus R-CHOP in Participants With Previously Untreated High-risk La… | Phase 3 | Active Not Recruiting | 850 | Local Institution - 0427 | 2024-06-19 – 2029-06-26 |
+| [NCT04965493](https://clinicaltrials.gov/study/NCT04965493) | A Trial of Pirtobrutinib (LOXO-305) Plus Venetoclax and Rituximab (PVR) Versus Venetoclax and Rituximab (VR) in Previously Treated Chronic Lymphocytic… | Phase 3 | Active Not Recruiting | 600 | Singapore General Hospital | 2021-09-20 – 2027-10 |
+| [NCT04224493](https://clinicaltrials.gov/study/NCT04224493) | A Study to Assess the Efficacy, Safety, Pharmacodynamics, and Pharmacokinetics of Tazemetostat in Combination With Lenalidomide Plus Rituximab Versus… | Phase 3 | Active Not Recruiting | 599 | National Cancer Center Singapore · Tan Tock Seng Hospital | 2020-06-11 – 2029-03-01 |
+| [NCT02626455](https://clinicaltrials.gov/study/NCT02626455) | Study of Copanlisib in Combination With Standard Immunochemotherapy in Relapsed Indolent Non-Hodgkin's Lymphoma (iNHL) | Phase 3 | Terminated | 551 | National University Hospital · National Cancer Center Singapore · Singapore General Hospital | 2016-01-06 – 2023-11-10 |
+| [NCT00722137](https://clinicaltrials.gov/study/NCT00722137) | Study of the Combination of Rituximab, Cyclophosphamide, Doxorubicin, VELCADE, and Prednisone or Rituximab, Cyclophosphamide, Doxorubicin, Vincristine… | Phase 3 | Completed | 487 | National Cancer Centre · Singapore General Hospital - Hematology | 2008-05-01 – 2017-06-17 |
+| [NCT02367040](https://clinicaltrials.gov/study/NCT02367040) | Copanlisib and Rituximab in Relapsed Indolent B-cell Non-Hodgkin's Lymphoma (iNHL) | Phase 3 | Completed | 458 | Singapore | 2015-08-03 – 2024-11-15 |
+| [NCT02763319](https://clinicaltrials.gov/study/NCT02763319) | A Trial to Evaluate the Efficacy and Safety of Tafasitamab With Bendamustine (BEN) Versus Rituximab (RTX) With BEN in Adult Patients With Relapsed or… | Phase 2/3 | Completed | 453 | MorphoSys Research Site | 2016-11-28 – 2024-06-21 |
+| [NCT01014208](https://clinicaltrials.gov/study/NCT01014208) | Ofatumumab Versus Rituximab Salvage Chemoimmunotherapy Followed by Autologous Stem Cell Transplant in Relapsed or Refractory Diffuse Large B Cell Lymp… | Phase 3 | Completed | 447 | GSK Investigational Site | 2010-03 – 2014-11 |
+| [NCT01200758](https://clinicaltrials.gov/study/NCT01200758) | A Study of Rituximab (MabThera) Subcutaneous (SC) Versus Rituximab (MabThera) Intravenous in Participannts With Follicular Non-Hodgkin's Lymphoma | Phase 3 | Completed | 410 | National University Hospital; National University Cancer Institute, Singapore (NCIS) · Singapore General Hospital; Department of Haematology · National Cancer Centre; Medical Oncology | 2011-02-15 – 2017-10-31 |
+| [NCT06508658](https://clinicaltrials.gov/study/NCT06508658) | A Study of Subcutaneously Injected Epcoritamab Plus Oral Lenalidomide Tablets Compared to Intravenously (IV) Infused Rituximab Plus IV Infused Gemcita… | Phase 3 | Active Not Recruiting | 379 | National Cancer Centre Singapore /ID# 267015 · Tan Tock Seng Hospital /ID# 266061 · National University Hospital /ID# 264016 | 2024-08-13 – 2028-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 28 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-rituximab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -147,6 +172,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

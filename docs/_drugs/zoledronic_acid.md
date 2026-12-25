@@ -70,6 +70,23 @@ The TxGNN model produced candidates for Zoledronic Acid, but every candidate tha
 |------|
 | bone Paget disease |
 
+<!-- review:begin sg-lt-20261225-zoledronic_acid-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Zoledronic Acid as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01345019](https://clinicaltrials.gov/study/NCT01345019) | Denosumab Compared to Zoledronic Acid in the Treatment of Bone Disease in Patients With Multiple Myeloma | Phase 3 | Completed | 1718 | Research Site | 2012-05-17 – 2019-03-29 |
+| [NCT01920568](https://clinicaltrials.gov/study/NCT01920568) | A Study to Compare Denosumab With Zoledronic Acid in Subjects With Bone Metastases From Solid Tumors | Phase 3 | Completed | 487 | GSK Investigational Site | 2013-08 – 2016-04 |
+| [NCT00263484](https://clinicaltrials.gov/study/NCT00263484) | Higher Frequency Zoledronic Acid in the Treatment of Multiple Myeloma | Phase 2 | Completed | 56 | Singapore General Hospital · National Cancer Centre, Singapore · Gleneagles Hospital, Singapore and 1 more | 2005-12 – 2010-10 |
+| [NCT06513624](https://clinicaltrials.gov/study/NCT06513624) | ETC-159 In Combination With Pembrolizumab In Advanced MSS/pMMR Ovarian Cancers | Phase 1 | Recruiting | 16 | National Cancer Centre Singapore · National University Hospital | 2024-12-09 – 2027-06-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-zoledronic_acid-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -144,6 +161,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 13 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

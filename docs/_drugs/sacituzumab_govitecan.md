@@ -74,6 +74,23 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin sg-lt-20261225-sacituzumab_govitecan-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Sacituzumab Govitecan as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04527991](https://clinicaltrials.gov/study/NCT04527991) | Study of Sacituzumab Govitecan Versus Physician's Choice of Treatment in Participants With Urothelial Cancer That Cannot Be Removed or Has Spread | Phase 3 | Completed | 711 | National University Hospital · Icon Cancer Centre Farrer Park · Tan Tock Seng Hospital | 2021-01-13 – 2025-07-04 |
+| [NCT05840211](https://clinicaltrials.gov/study/NCT05840211) | Study of Sacituzumab Govitecan Versus Treatment of Physician's Choice in Patients With Hormone Receptor-positive/Human Epidermal Growth Factor Recepto… | Phase 3 | Active Not Recruiting | 654 | National University Hospital · National Cancer Centre Singapore · Tan Tock Seng Hospital | 2023-05-08 – 2028-04 |
+| [NCT06486441](https://clinicaltrials.gov/study/NCT06486441) | Study of Sacituzumab Govitecan Versus Treatment of Physician's Choice in Participants With Endometrial Cancer After Platinum-Based Chemotherapy and Im… | Phase 3 | Active Not Recruiting | 640 | National University Hospital · National Cancer Centre Singapore | 2024-08-28 – 2029-06 |
+| [NCT06923826](https://clinicaltrials.gov/study/NCT06923826) | Sacituzumab Govitecan in Metastatic Salivary Gland and Thyroid Cancers (SG-SGTC) | Phase 2 | Recruiting | 32 | National University Cancer Institute Singapore | 2025-04-15 – 2030-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-sacituzumab_govitecan-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -145,6 +162,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trodelvy (sacituzumab govitecan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d) |
 | 2026-12-01 | "Sacituzumab govitecan is a Trop-2-directed antibody-drug conjugate carrying a topoisome…" → Sacituzumab govitecan is a Trop-2-directed antibody-drug conjugate carrying a topoisome… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

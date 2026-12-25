@@ -74,6 +74,24 @@ Currently no related clinical trials registered.
 | [20507401](https://pubmed.ncbi.nlm.nih.gov/20507401/) | 2010 | Controlled, double-blind randomized trial (exploratory) | The Journal of Dermatology | Evaluated whether oral ciprofloxacin reduces scleroderma severity and acts as an antifibrotic in the skin; the available abstract is truncated and the results are not shown |
 | [7728404](https://pubmed.ncbi.nlm.nih.gov/7728404/) | 1995 | Cohort / diagnostic study | British Journal of Rheumatology | In 24 systemic sclerosis patients with malabsorption symptoms, small bowel bacterial overgrowth was assessed and treatment outcomes reviewed; this is indirect evidence addressing a GI complication |
 
+<!-- review:begin sg-lt-20261225-ciprofloxacin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Ciprofloxacin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05199324](https://clinicaltrials.gov/study/NCT05199324) | Early Oral Switch for Uncomplicated Gram-negative Bacteraemia | Phase 4 | Completed | 720 | National University Hospital · Singapore General Hospital · Tan Tock Seng Hospital and 3 more | 2022-06-03 – 2026-07-23 |
+| [NCT01723150](https://clinicaltrials.gov/study/NCT01723150) | Antibiotics for Klebsiella Liver Abscess Study | Phase 4 | Completed | 152 | Singapore General Hospital · National University Hospital · Tan Tock Seng Hospital | 2013-11-05 – 2018-01-16 |
+| [NCT03327844](https://clinicaltrials.gov/study/NCT03327844) | Regenerative Endodontic Therapy (RET) for the Management of Immature Non-vital Permanent Teeth in Children | Phase 2 | Completed | 40 | School Dental Service, Health Promotion Board · National University Hospital | 2017-03-01 – 2021-07-31 |
+| [NCT00722735](https://clinicaltrials.gov/study/NCT00722735) | Finafloxacin 300 mg Twice a Day (b.i.d.) Versus Ciprofloxacin 250 mg Twice a Day (b.i.d) in Patients With Lower Uncomplicated UTI (uUTI) | Phase 2 | Completed | 36 | National University Hospital | 2008-10 – 2009-04 |
+| [NCT04523987](https://clinicaltrials.gov/study/NCT04523987) | A Pilot Study of Ciprofloxacin Plus Gemcitabine and Nab-Paclitaxel Chemotherapy in Patients With Metastatic Pancreatic Ductal Adenocarcinoma. | Phase 1 | Active Not Recruiting | 10 | National University Hospital | 2019-02-22 – 2027-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-ciprofloxacin-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -162,6 +180,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "the licence records may be partial" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbbbf939-3219-4515-a48e-ca264daa4d07) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 25 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

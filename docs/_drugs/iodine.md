@@ -70,6 +70,22 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Iodine, so t
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-iodine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Iodine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03348917](https://clinicaltrials.gov/study/NCT03348917) | The Effect of Skin Cleansers on the Skin Surface Microbiome | Phase 4 | Completed | 15 | National University Hospital Singapore | 2017-12-28 – 2018-01-26 |
+| [NCT04446104](https://clinicaltrials.gov/study/NCT04446104) | A Preventive Treatment for Migrant Workers at High-risk of COVID-19 | Phase 3 | Completed | 4257 | Tuas South Dormitory | 2020-05-13 – 2020-08-31 |
+| [NCT00027768](https://clinicaltrials.gov/study/NCT00027768) | Radioactive Iodine in Treating Patients Who Have Undergone Surgery for Liver Cancer | Phase 3 | Unknown | 300 | National Cancer Centre - Singapore · Tan Tock Seng Hospital · Changi General Hospital | 2001-06 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-iodine-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -130,6 +146,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 11 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

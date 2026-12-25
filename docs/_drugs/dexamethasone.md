@@ -81,6 +81,31 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin sg-lt-20261225-dexamethasone-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Dexamethasone as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02894645](https://clinicaltrials.gov/study/NCT02894645) | Malaysia-Singapore Acute Lymphoblastic Leukemia 2010 Study | Phase 4 | Unknown | 500 | National University Hospital · KK Women's and Children's Hospital | 2008-10 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | National University Hospital ( Site 1201) · National Cancer Centre Singapore ( Site 1202) · Singapore General Hospital ( Site 1204) and 1 more | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | National University Hospital ( Site 1376) · National Cancer Centre Singapore ( Site 1377) · Tan Tock Seng Hospital-Medical Oncology ( Site 1378) | 2023-12-31 – 2030-03-29 |
+| [NCT04640168](https://clinicaltrials.gov/study/NCT04640168) | Adaptive COVID-19 Treatment Trial 4 (ACTT-4) | Phase 3 | Completed | 1010 | National University Health System - Division of Infectious Diseases · National University Health System - Alexandra Hospital - Division of Infectious Diseases · National Centre for Infectious Diseases and 2 more | 2020-12-02 – 2021-06-18 |
+| [NCT01568866](https://clinicaltrials.gov/study/NCT01568866) | Phase 3 Study With Carfilzomib and Dexamethasone Versus Bortezomib and Dexamethasone for Relapsed Multiple Myeloma Patients | Phase 3 | Completed | 929 | National University Cancer Institute · Singapore General Hospital · Singapore Oncology Consultants | 2012-06-20 – 2018-02-05 |
+| [NCT00532155](https://clinicaltrials.gov/study/NCT00532155) | A Study of Aflibercept Versus Placebo in Patients With Second-Line Docetaxel for Locally Advanced or Metastatic Non-Small-Cell Lung Cancer | Phase 3 | Completed | 913 | Sanofi-Aventis Administrative Office | 2007-09 – 2011-10 |
+| [NCT01023308](https://clinicaltrials.gov/study/NCT01023308) | Panobinostat or Placebo With Bortezomib and Dexamethasone in Patients With Relapsed Multiple Myeloma | Phase 3 | Completed | 767 | Novartis Investigative Site | 2009-12-21 – 2015-07-30 |
+| [NCT00113607](https://clinicaltrials.gov/study/NCT00113607) | An Efficacy and Safety Study for Yondelis (Trabectedin) in Patients With Advanced Relapsed Ovarian Cancer | Phase 3 | Completed | 672 | Singapore | 2005-04 – 2010-11 |
+| [NCT00168298](https://clinicaltrials.gov/study/NCT00168298) | A Study of the Safety and Efficacy of a New Treatment for Macular Edema Resulting From Retinal Vein Occlusion | Phase 3 | Completed | 668 | Singapore | 2004-11-01 – 2008-09-05 |
+| [NCT05552976](https://clinicaltrials.gov/study/NCT05552976) | A Study to Evaluate Mezigdomide in Combination With Carfilzomib and Dexamethasone (MeziKD) Versus Carfilzomib and Dexamethasone (Kd) in Participants W… | Phase 3 | Active Not Recruiting | 606 | Local Institution - 0158 · Local Institution - 0159 | 2023-01-10 – 2029-07-25 |
+| [NCT00168337](https://clinicaltrials.gov/study/NCT00168337) | A Study of the Safety and Efficacy of a New Treatment for Diabetic Macular Edema | Phase 3 | Completed | 554 | Singapore | 2005-05 – 2012-05 |
+| [NCT03061812](https://clinicaltrials.gov/study/NCT03061812) | Study Comparing Rovalpituzumab Tesirine Versus Topotecan in Subjects With Advanced or Metastatic Small Cell Lung Cancer With High Levels of Delta-like… | Phase 3 | Completed | 444 | National University Hospital /ID# 158802 · National Cancer Ctr Singapore /ID# 158803 | 2017-04-11 – 2020-02-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 38 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-dexamethasone-1 -->
+
 ## Singapore Market Information
 
 Dexamethasone is currently marketed in Singapore. The licence records carry no approved-indication text. Five representative authorizations are shown below.
@@ -195,6 +220,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "The data compiled for this report list 20 valid single-ingredient licences and no cancelled ones. The records may be partial" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not currently available for dexamethasone" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 21 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

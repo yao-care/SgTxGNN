@@ -88,6 +88,23 @@ The summaries below are based on the available abstracts, several of which were 
 | [31319190](https://pubmed.ncbi.nlm.nih.gov/31319190/) | 2019 | Animal study | International Journal of Antimicrobial Agents | Rabbit model of resistant *Klebsiella* prosthetic joint infection, testing a colistin spacer with or without systemic antibiotics. The available text does not name meropenem. |
 | [39681779](https://pubmed.ncbi.nlm.nih.gov/39681779/) | 2025 | Pharmacokinetic study | Clinical Pharmacokinetics | Modelled meropenem levels and dosing across adult ages. It is not specific to joint infection. |
 
+<!-- review:begin sg-lt-20261225-anhydrous_meropenem-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Anhydrous Meropenem as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT07004049](https://clinicaltrials.gov/study/NCT07004049) | Optimising TREATment for Severe Gram-Negative Bacterial Infections | Phase 4 | Recruiting | 600 | National University Hospital | 2025-04-21 – 2028-12-31 |
+| [NCT02176122](https://clinicaltrials.gov/study/NCT02176122) | RCT Meropenem vs Piperacillin-Tazobactam for Definitive Treatment of BSI's Due to Ceftriaxone Non-susceptible Escherichia Coli and Klebsiella Spp. | Phase 4 | Terminated | 391 | National University Hospital · Tan Tock Seng Hospital | 2014-02 – 2017-08-07 |
+| [NCT02437045](https://clinicaltrials.gov/study/NCT02437045) | Trial of Meropenem Versus Piperacillin-Tazobactam on Mortality and Clinial Response | Phase 4 | Completed | 100 | National University Hospital Singapore · Tan Tock Seng Hospital | 2015-04 – 2020-12-31 |
+| [NCT04238390](https://clinicaltrials.gov/study/NCT04238390) | Ceftolozane-tazobactam Versus Meropenem for ESBL and AmpC-producing Enterobacterales Bloodstream Infection | Phase 3 | Withdrawn | 0 | National University Hospital · Singapore General Hospital · Tan Tock Seng Hospital | 2022-01 – 2024-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-anhydrous_meropenem-1 -->
+
 ## Singapore Market Information
 
 Selected single-ingredient authorizations (all valid):
@@ -160,6 +177,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-22 | "Detailed mechanism of action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: meropenem prescribing information, Savior Lifetec Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=31dd2160-7dbd-51fa-e054-00144ff88e88) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 19 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

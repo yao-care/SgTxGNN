@@ -70,6 +70,24 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Daratumumab,
 |------|
 | plasma cell myeloma |
 
+<!-- review:begin sg-lt-20261225-daratumumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Daratumumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT06615479](https://clinicaltrials.gov/study/NCT06615479) | A Study to Compare the Efficacy and Safety of BMS-986393 Versus Standard Regimens in Adult Participants With Relapsed or Refractory and Lenalidomide-e… | Phase 3 | Recruiting | 440 | National University Hospital · Local Institution - 0181 | 2025-03-12 – 2032-06-22 |
+| [NCT04973605](https://clinicaltrials.gov/study/NCT04973605) | A Phase 1b/2 Study of Sonrotoclax (BGB-11417) as Monotherapy and in Various Combinations With Dexamethasone Plus Carfilzomib, Dexamethasone Plus Darat… | Phase 1/2 | Recruiting | 246 | National University Hospital Singapore | 2021-09-16 – 2029-09 |
+| [NCT03143036](https://clinicaltrials.gov/study/NCT03143036) | Daratumumab, Thalidomide and Dexamethasone in Relapse and/or Refractory Myeloma | Phase 2 | Unknown | 100 | National University Hospital · Singapore General Hospital | 2018-05-01 – 2022-07-01 |
+| [NCT02927925](https://clinicaltrials.gov/study/NCT02927925) | A Study to Assess the Clinical Efficacy and Safety of Daratumumab in Participants With Relapsed or Refractory Natural Killer/T-Cell Lymphoma (NKTCL),… | Phase 2 | Completed | 32 | Singapore General Hospital · National Cancer Centre Singapore | 2017-02-14 – 2020-01-07 |
+| [NCT03695744](https://clinicaltrials.gov/study/NCT03695744) | Daratumumab in Combination With Bortezomib and Dexamethasone in Newly Diagnosed Transplant Ineligible Multiple Myeloma | Phase 2 | Unknown | 27 | National University Hospital · Singapore General Hospital | 2019-10-02 – 2024-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-daratumumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -128,6 +146,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 3 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

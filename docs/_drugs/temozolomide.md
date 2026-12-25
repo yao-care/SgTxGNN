@@ -75,6 +75,22 @@ Currently no related clinical trials registered.
 
 **Note on the evidence level.** The evidence level is L5 because no cited study directly examines cauda equina neoplasm as a defined disease. The myxopapillary ependymoma case report is the nearest supporting item. It is a single case in a related tumour type and does not meet the L1–L4 threshold.
 
+<!-- review:begin sg-lt-20261225-temozolomide-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Temozolomide as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00182819](https://clinicaltrials.gov/study/NCT00182819) | Radiation Therapy or Temozolomide in Treating Patients With Gliomas | Phase 3 | Completed | 709 | National University of Singapore | 2005-07 – 2014-05 |
+| [NCT02573324](https://clinicaltrials.gov/study/NCT02573324) | A Study of ABT-414 in Participants With Newly Diagnosed Glioblastoma (GBM) With Epidermal Growth Factor Receptor (EGFR) Amplification | Phase 3 | Completed | 691 | National University Hospital /ID# 143933 · National Cancer Ctr Singapore /ID# 143932 | 2015-01-04 – 2022-04-04 |
+| [NCT02343406](https://clinicaltrials.gov/study/NCT02343406) | Adult Study: ABT-414 Alone or ABT-414 Plus Temozolomide vs. Lomustine or Temozolomide for Recurrent Glioblastoma Pediatric Study: Evaluation of ABT-41… | Phase 2 | Completed | 266 | National University Hospital /ID# 135951 · National Cancer Ctr Singapore /ID# 135952 · KK Women's & Children Hospital /ID# 153676 | 2015-02-17 – 2019-06-24 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-temozolomide-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -169,6 +185,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Three further single-ingredient licences are also valid: …" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-01 | "All 8 licences are oral capsules." → The registrations are for oral capsules; the Quick Overview and the table above show th… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 8 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

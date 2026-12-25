@@ -71,6 +71,24 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Macitentan, 
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-macitentan-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Macitentan as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02310672](https://clinicaltrials.gov/study/NCT02310672) | REPAIR: Right vEntricular Remodeling in Pulmonary ArterIal hypeRtension | Phase 4 | Completed | 89 | National University Hospital - The Heart Institute - Cardiac Department · National Heart Centre (NHC) Singapore | 2015-06-01 – 2019-09-10 |
+| [NCT04273945](https://clinicaltrials.gov/study/NCT04273945) | Outcome Study Assessing a 75 Milligrams (mg) Dose of Macitentan in Patients With Pulmonary Arterial Hypertension | Phase 3 | Active Not Recruiting | 935 | National University Heart Centre, Singapore · National Heart Centre (NHC) Singapore | 2020-06-30 – 2029-02-20 |
+| [NCT00660179](https://clinicaltrials.gov/study/NCT00660179) | Study of Macitentan (ACT-064992) on Morbidity and Mortality in Patients With Symptomatic Pulmonary Arterial Hypertension | Phase 3 | Completed | 742 | National University Hospital/ The Heart Institute · Singapore General Hospital | 2008-05 – 2012-04 |
+| [NCT00667823](https://clinicaltrials.gov/study/NCT00667823) | Clinical Study to Assess the Long-term Safety and Tolerability of ACT 064992 in Patients With Symptomatic Pulmonary Arterial Hypertension | Phase 3 | Completed | 550 | National University Hospital/ The Heart Institute · National Heart Centre (Nhc) Singapore | 2008-10-17 – 2020-12-07 |
+| [NCT04271475](https://clinicaltrials.gov/study/NCT04271475) | A Study to Evaluate Efficacy and Safety of Macitentan 75 mg in Inoperable or Persistent/Recurrent Chronic Thromboembolic Pulmonary Hypertension | Phase 3 | Terminated | 127 | National University Heart Centre, Singapore · National Heart Centre (NHC) Singapore | 2020-07-07 – 2023-12-21 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-macitentan-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -121,6 +139,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 3 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

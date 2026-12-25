@@ -70,6 +70,26 @@ Currently no related clinical trials registered.
 |------|-----|------|------|---------|
 | [33513356](https://pubmed.ncbi.nlm.nih.gov/33513356/) | 2021 | Review | Pharmacological Research | General update on FDA-approved small-molecule protein kinase inhibitors; contains no RA-specific data on capmatinib |
 
+<!-- review:begin sg-lt-20261225-capmatinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Capmatinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04816214](https://clinicaltrials.gov/study/NCT04816214) | Study Evaluating Efficacy and Safety of Capmatinib in Combination With Osimertinib in Adult Subjects With Non-small Cell Lung Cancers as Second Line T… | Phase 3 | Terminated | 6 | Novartis Investigative Site | 2021-09-22 – 2022-12-27 |
+| [NCT02414139](https://clinicaltrials.gov/study/NCT02414139) | Study of Oral cMET Inhibitor INC280 in Patients With EGFR Wild-type (wt), Advanced Non-small Cell Lung Cancer (NSCLC) (Geometry Mono-1) | Phase 2 | Completed | 373 | Novartis Investigative Site | 2015-06-11 – 2023-05-16 |
+| [NCT02335944](https://clinicaltrials.gov/study/NCT02335944) | Study of Safety and Efficacy of EGFR-TKI EGF816 in Combination With cMET Inhibitor INC280 in Adult Patients With EGFR Mutated Non Small Cell Lung Canc… | Phase 1/2 | Terminated | 177 | Novartis Investigative Site | 2015-01-13 – 2020-11-10 |
+| [NCT01610336](https://clinicaltrials.gov/study/NCT01610336) | A Safety and Efficacy Study of INC280 and Gefitinib in Patients With EGFR Mutated, c-MET-amplified NSCLC Who Have Progressed After EGFRi Treatment | Phase 2 | Completed | 161 | Novartis Investigative Site | 2012-04-05 – 2020-05-27 |
+| [NCT01737827](https://clinicaltrials.gov/study/NCT01737827) | Study Efficacy and Safety of INC280 in Patients With Advanced Hepatocellular Carcinoma. | Phase 2 | Terminated | 38 | Novartis Investigative Site | 2013-03-25 – 2023-05-24 |
+| [NCT03040973](https://clinicaltrials.gov/study/NCT03040973) | Study to Allow Patients Previously Participating in a Novartis Sponsored Trial to Continue Receiving Capmatinib Treatment as Single Agent or in Combin… | Phase 2 | Active Not Recruiting | 29 | Novartis Investigative Site | 2017-07-04 – 2027-07-30 |
+| [NCT03742349](https://clinicaltrials.gov/study/NCT03742349) | Study of Safety and Efficacy of Novel Immunotherapy Combinations in Patients With Triple Negative Breast Cancer (TNBC). | Phase 1 | Terminated | 64 | Novartis Investigative Site | 2019-01-31 – 2023-02-06 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 7 trials found, 7 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-capmatinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -144,6 +164,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the data compiled for this report, so t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tabrecta (capmatinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=455892c3-d144-4ba8-9ab4-79cabff9876d) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 7 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

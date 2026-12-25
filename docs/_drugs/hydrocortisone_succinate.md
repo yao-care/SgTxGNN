@@ -70,6 +70,24 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Hydrocortiso
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-hydrocortisone_succinate-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Hydrocortisone Succinate as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | National University Hospital ( Site 1201) · National Cancer Centre Singapore ( Site 1202) · Singapore General Hospital ( Site 1204) and 1 more | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | National University Hospital ( Site 1376) · National Cancer Centre Singapore ( Site 1377) · Tan Tock Seng Hospital-Medical Oncology ( Site 1378) | 2023-12-31 – 2030-03-29 |
+| [NCT03401398](https://clinicaltrials.gov/study/NCT03401398) | Stress Hydrocortisone In Pediatric Septic Shock | Phase 3 | Active Not Recruiting | 500 | KK Women's and Children's Hospital | 2019-03-11 – 2026-12-31 |
+| [NCT03286634](https://clinicaltrials.gov/study/NCT03286634) | ASIA Down Syndrome Acute Lymphoblastic Leukemia 2016 | Phase 2 | Active Not Recruiting | 60 | National University Hospital · KK Women's and Children's Hospital | 2017-04-18 – 2033-03-31 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | National University Hospital · KK Womens and Childrens Hospital | 2015-02-16 – 2024-06-28 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-hydrocortisone_succinate-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -113,6 +131,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -68,6 +68,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin sg-lt-20261225-bevacizumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Bevacizumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00528567](https://clinicaltrials.gov/study/NCT00528567) | BEATRICE Study: A Study of Bevacizumab (Avastin) Adjuvant Therapy in Triple Negative Breast Cancer | Phase 3 | Completed | 2591 | Singapore | 2007-12 – 2014-06 |
+| [NCT07213804](https://clinicaltrials.gov/study/NCT07213804) | A Three-Part Phase 3 Study of Sofetabart Mipitecan in Participants With Platinum-Resistant (Part A) and Platinum-Sensitive (Parts B and C) Ovarian Can… | Phase 3 | Recruiting | 1630 | National University Hospital · National Cancer Centre Singapore · Curie Oncology - Farrer | 2025-10-22 – 2031-08 |
+| [NCT02753127](https://clinicaltrials.gov/study/NCT02753127) | A Study of Napabucasin (BBI-608) in Combination With FOLFIRI in Adult Patients With Previously Treated Metastatic Colorectal Cancer | Phase 3 | Completed | 1253 | National University Cancer Institute · National Cancer Centre · Raffles Hospital | 2016-06 – 2021-05-12 |
+| [NCT00262067](https://clinicaltrials.gov/study/NCT00262067) | A Study Evaluating the Efficacy and Safety of Bevacizumab in Combination With Chemotherapy in Untreated Metastatic Breast Cancer (RIBBON 1) | Phase 3 | Unknown | 1237 | Singapore | 2005-12 – 2013-12 |
+| [NCT02366143](https://clinicaltrials.gov/study/NCT02366143) | A Study of Atezolizumab in Combination With Carboplatin Plus (+) Paclitaxel With or Without Bevacizumab Compared With Carboplatin+Paclitaxel+Bevacizum… | Phase 3 | Completed | 1202 | National Cancer Centre; Medical Oncology | 2015-03-31 – 2020-12-07 |
+| [NCT00257608](https://clinicaltrials.gov/study/NCT00257608) | A Study Comparing Bevacizumab Therapy With or Without Erlotinib for First-Line Treatment of Non-Small Cell Lung Cancer (ATLAS) | Phase 3 | Completed | 1145 | National Cancer Center | 2006-01 – 2014-11 |
+| [NCT03178552](https://clinicaltrials.gov/study/NCT03178552) | A Study to Evaluate the Efficacy and Safety of Multiple Targeted Therapies as Treatments for Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2/3 | Active Not Recruiting | 1000 | National University Hospital · National Cancer Centre | 2017-09-22 – 2027-06-30 |
+| [NCT07221357](https://clinicaltrials.gov/study/NCT07221357) | A Study to Evaluate the Safety and Efficacy of Pumitamig in Combination With Chemotherapy Versus Bevacizumab in Combination With Chemotherapy in Parti… | Phase 2/3 | Recruiting | 990 | Curie Oncology (Farrer) · National University Hospital · National Cancer Centre Singapore and 1 more | 2025-12-31 – 2034-03-11 |
+| [NCT02420821](https://clinicaltrials.gov/study/NCT02420821) | A Study of Atezolizumab in Combination With Bevacizumab Versus Sunitinib in Participants With Untreated Advanced Renal Cell Carcinoma (RCC) | Phase 3 | Completed | 915 | National University Hospital · National Cancer Centre; Medical Oncology | 2015-05-20 – 2021-12-13 |
+| [NCT03847428](https://clinicaltrials.gov/study/NCT03847428) | Assess Efficacy and Safety of Durvalumab Alone or Combined With Bevacizumab in High Risk of Recurrence HCC Patients After Curative Treatment | Phase 3 | Completed | 908 | Research Site | 2019-04-29 – 2026-07-27 |
+| [NCT00631371](https://clinicaltrials.gov/study/NCT00631371) | Study Comparing Bevacizumab + Temsirolimus vs. Bevacizumab + Interferon-Alfa In Advanced Renal Cell Carcinoma Subjects | Phase 3 | Completed | 791 | National Cancer Centre Singapore | 2008-04 – 2015-04 |
+| [NCT03778957](https://clinicaltrials.gov/study/NCT03778957) | A Global Study to Evaluate Transarterial Chemoembolization (TACE) in Combination With Durvalumab and Bevacizumab Therapy in Patients With Locoregional… | Phase 3 | Active Not Recruiting | 724 | Research Site | 2018-11-30 – 2026-08-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 41 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-bevacizumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -163,6 +188,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
 | 2026-12-01 | "All 9 licences in the local data are valid; only the first five are listed here." → The Quick Overview and the table above show the current number and status of HSA regist… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 9 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

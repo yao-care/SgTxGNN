@@ -82,6 +82,23 @@ The only listed trial concerns perioperative immunosuppressant management in rhe
 | [25544845](https://pubmed.ncbi.nlm.nih.gov/25544845/) | 2014 | Case Report | Case Rep Med | Large vessel vasculitis in an RA patient on anti-TNF therapy |
 | [19648728](https://pubmed.ncbi.nlm.nih.gov/19648728/) | 2009 | Case Report | Dermatology | Disseminated herpes zoster mimicking rheumatoid vasculitis in an RA patient on etanercept |
 
+<!-- review:begin sg-lt-20261225-etanercept-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Etanercept as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00422227](https://clinicaltrials.gov/study/NCT00422227) | Study Comparing Etanercept With Usual DMARD Therapy in Subjects With Rheumatoid Arthritis in the Asia Pacific Region | Phase 4 | Completed | 300 | Singapore | 2007-06 – 2009-03 |
+| [NCT01358578](https://clinicaltrials.gov/study/NCT01358578) | Safety and Efficacy of Secukinumab Compared to Etanercept in Subjects With Moderate to Severe, Chronic Plaque-Type Psoriasis | Phase 3 | Completed | 1306 | Novartis Investigative Site | 2011-06 – 2013-07 |
+| [NCT01241591](https://clinicaltrials.gov/study/NCT01241591) | A Phase 3, Multi Site, Randomized, Double Blind, Placebo Controlled Study Of The Efficacy And Safety Comparing CP- 690,550 And Etanercept In Subjects… | Phase 3 | Completed | 1101 | National Skin Centre · Changi General Hospital | 2010-11 – 2013-01 |
+| [NCT03792841](https://clinicaltrials.gov/study/NCT03792841) | Safety, Tolerability, Pharmacokinetics, and Efficacy of Acapatamab in Subjects With mCRPC | Phase 1 | Terminated | 212 | National University Hospital · National Cancer Centre Singapore | 2019-02-05 – 2023-06-29 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-etanercept-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -160,6 +177,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Two further licences are also valid: … All 7 are single-ingredient products with valid status." | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enbrel (etanercept) prescribing information, Immunex Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

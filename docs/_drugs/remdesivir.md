@@ -88,6 +88,31 @@ Currently no related literature available for multiple endocrine neoplasia.
 
 ---
 
+<!-- review:begin sg-lt-20261225-remdesivir-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Remdesivir as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04292899](https://clinicaltrials.gov/study/NCT04292899) | Study to Evaluate the Safety and Antiviral Activity of Remdesivir (GS-5734™) in Participants With Severe Coronavirus Disease (COVID-19) | Phase 3 | Completed | 4891 | National University Hospital · Singapore General Hospital · National Centre for Infectious Diseases, Tan Tock Seng Hospital | 2020-03-06 – 2020-06-30 |
+| [NCT04501978](https://clinicaltrials.gov/study/NCT04501978) | ACTIV-3: Therapeutics for Inpatients With COVID-19 | Phase 3 | Completed | 2753 | Tan Tock Seng Hospital (Site 612-201), National Centre for Infectious Diseases (NCID), 11 Jalan Tan Tock Seng | 2020-08-04 – 2023-07-14 |
+| [NCT05780437](https://clinicaltrials.gov/study/NCT05780437) | AZD7442 for Inpatients With COVID-19 (An ACTIV-3/TICO Treatment Trial) | Phase 3 | Completed | 1455 | Tan Tock Seng Hospital (Site 612-201), National Centre for Infectious Diseases (NCID), 11 Jalan Tan Tock Seng | 2021-02-10 – 2023-06-09 |
+| [NCT04292730](https://clinicaltrials.gov/study/NCT04292730) | Study to Evaluate the Safety and Antiviral Activity of Remdesivir (GS-5734™) in Participants With Moderate Coronavirus Disease (COVID-19) Compared to… | Phase 3 | Completed | 1113 | National University Hospital · Singapore General Hospital · National Centre for Infectious Diseases, Tan Tock Seng Hospital | 2020-03-15 – 2020-06-26 |
+| [NCT04280705](https://clinicaltrials.gov/study/NCT04280705) | Adaptive COVID-19 Treatment Trial (ACTT) | Phase 3 | Completed | 1062 | National Centre for Infectious Diseases | 2020-02-21 – 2020-05-21 |
+| [NCT04401579](https://clinicaltrials.gov/study/NCT04401579) | Adaptive COVID-19 Treatment Trial 2 (ACTT-2) | Phase 3 | Completed | 1033 | National University Health System - Division of Infectious Diseases · National Centre for Infectious Diseases (NCID) · Changi General Hospital - Clinical Trials and Research Unit (CTRU) and 1 more | 2020-05-08 – 2020-07-31 |
+| [NCT04640168](https://clinicaltrials.gov/study/NCT04640168) | Adaptive COVID-19 Treatment Trial 4 (ACTT-4) | Phase 3 | Completed | 1010 | National University Health System - Division of Infectious Diseases · National University Health System - Alexandra Hospital - Division of Infectious Diseases · National Centre for Infectious Diseases and 2 more | 2020-12-02 – 2021-06-18 |
+| [NCT04492475](https://clinicaltrials.gov/study/NCT04492475) | Adaptive COVID-19 Treatment Trial 3 (ACTT-3) | Phase 3 | Completed | 969 | National University Health System - Division of Infectious Diseases · National Centre for Infectious Diseases (NCID) · Changi General Hospital - Clinical Trials and Research Unit (CTRU) and 1 more | 2020-08-05 – 2020-12-21 |
+| [NCT05780463](https://clinicaltrials.gov/study/NCT05780463) | MP0420 for Inpatients With COVID-19 (An ACTIV-3/TICO Treatment Trial) | Phase 3 | Completed | 485 | Tan Tock Seng Hospital (Site 612-201), National Centre for Infectious Diseases (NCID), 11 Jalan Tan Tock Seng | 2021-06-11 – 2023-06-08 |
+| [NCT05780281](https://clinicaltrials.gov/study/NCT05780281) | VIR-7831 for Inpatients With COVID-19 (An ACTIV-3/TICO Treatment Trial) | Phase 3 | Completed | 367 | Tan Tock Seng Hospital (Site 612-201), National Centre for Infectious Diseases (NCID), 11 Jalan Tan Tock Seng | 2020-12-16 – 2022-10-04 |
+| [NCT05780424](https://clinicaltrials.gov/study/NCT05780424) | BRII-196/BRII-198 for Inpatients With COVID-19 (An ACTIV-3/TICO Treatment Trial) | Phase 3 | Completed | 353 | Tan Tock Seng Hospital (Site 612-201), National Centre for Infectious Diseases (NCID), 11 Jalan Tan Tock Seng | 2020-12-16 – 2022-10-10 |
+| [NCT05780268](https://clinicaltrials.gov/study/NCT05780268) | LY3819253 (LY-CoV555) for Inpatients With COVID-19 (An ACTIV-3/TICO Treatment Trial) | Phase 3 | Completed | 314 | Tan Tock Seng Hospital (Site 612-201), National Centre for Infectious Diseases (NCID), 11 Jalan Tan Tock Seng | 2020-08-05 – 2021-02-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 12 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-remdesivir-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -160,6 +185,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Veklury (remdesivir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0978fa8-53ff-4ca2-82a7-567fd3e958ca) |
 | 2026-12-01 | "It is marketed in Singapore as an intravenous infusion, and the approved indication tex…" → In the HSA register data compiled for this report it appears as an intravenous infusion… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

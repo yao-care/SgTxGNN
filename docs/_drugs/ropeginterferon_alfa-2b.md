@@ -79,6 +79,21 @@ The data compiled for this report did link five publications to a lower-ranked p
 | [32814349](https://pubmed.ncbi.nlm.nih.gov/32814349/) | 2021 | Cohort | Blood | Germline genetic factors influence response to interferon-α in polycythaemia vera (PROUD-PV and CONTINUATION-PV, 122 patients) |
 | [40770048](https://pubmed.ncbi.nlm.nih.gov/40770048/) | 2025 | Cohort | Blood Cancer Journal | Neutrophil-to-lymphocyte ratio as a surrogate for JAK2V617F suppression and event-free survival in polycythaemia vera |
 
+<!-- review:begin sg-lt-20261225-ropeginterferon_alfa-2b-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Ropeginterferon Alfa-2B as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04285086](https://clinicaltrials.gov/study/NCT04285086) | Ropeginterferon Alfa-2b (P1101) vs. Anagrelide in Essential Thrombocythemia Patients With Hydroxyurea Resistance or Intolerance | Phase 3 | Active Not Recruiting | 174 | National University Hospital · Singapore General Hospital | 2020-08-25 – 2029-08-31 |
+| [NCT06468033](https://clinicaltrials.gov/study/NCT06468033) | P1101 in Treating Patients With Early PMF or Overt PMF at Low or Intermediate-1 Risk | Phase 3 | Active Not Recruiting | 160 | National University Hospital · Parkway Cancer Center · Singapore General Hospital | 2025-07-18 – 2029-01-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-ropeginterferon_alfa-2b-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -147,6 +162,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Besremi (ropeginterferon alfa-2b) prescribing information, PharmaEssentia USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9583405d-53a0-49dc-88eb-5e6384ebabcb) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

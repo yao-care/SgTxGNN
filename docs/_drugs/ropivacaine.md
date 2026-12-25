@@ -88,6 +88,27 @@ Migraine involves trigeminovascular and autonomic pain signalling. Blocking the 
 
 ---
 
+<!-- review:begin sg-lt-20261225-ropivacaine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Ropivacaine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02353182](https://clinicaltrials.gov/study/NCT02353182) | The T REX Pilot Study: a Study to Investigate the Use of an Alternative Anaesthetic in Infants. | Phase 4 | Completed | 60 | KK Women's and Children's Hospital | 2015-05 – 2016-09 |
+| [NCT03167905](https://clinicaltrials.gov/study/NCT03167905) | CODEPAD (Collaborative Outcomes of DEpression and Pain Associated With Delivery) | Phase 2/3 | Active Not Recruiting | 881 | KK Women's and Children's Hospital | 2017-06-15 – 2027-12-31 |
+| [NCT02278601](https://clinicaltrials.gov/study/NCT02278601) | Comparison of Regimens MPIB, CIPCEA, PCEA | Phase 3 | Active Not Recruiting | 839 | KK Women's and Children's Hospital | 2015-01-28 – 2027-12-31 |
+| [NCT04011150](https://clinicaltrials.gov/study/NCT04011150) | Development of Variable Volume Automated Mandatory Boluses for Patient-controlled Epidural Analgesia During Labour | Phase 3 | Active Not Recruiting | 197 | KK Women's and Children's Hospital | 2020-08-11 – 2027-08-31 |
+| [NCT04996979](https://clinicaltrials.gov/study/NCT04996979) | Patients With Acute Hip Fractures Will Receive Either the PENG Block or no Block Respectively. | N/A | Unknown | 60 | Pain Management Center Sinagpore General Hospital | 2021-05-24 – 2022-12-31 |
+| [NCT02331030](https://clinicaltrials.gov/study/NCT02331030) | A Randomised Trial Comparing Supraclavicular Block vs Supraclavicular and Pecs II Block in Arteriovenous Grafting | N/A | Completed | 36 | Changi General Hospital | 2014-12 – 2016-12 |
+| [NCT02033603](https://clinicaltrials.gov/study/NCT02033603) | Adductor Canal Versus Femoral Nerve Block for Analgesia Post Total Knee Arthroscopy | N/A | Unknown | 30 | Changi General Hospital | 2014-01 – 2014-12 |
+| [NCT02330302](https://clinicaltrials.gov/study/NCT02330302) | Single Shot Fascia Iliaca Block vs Femoral Nerve Block for Analgesia for Surgical Fixation of Hip Fractures | N/A | Completed | 30 | Changi General Hospital | 2014-08 – 2015-08 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 8 trials found, 8 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-ropivacaine-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -186,6 +207,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Naropin (ropivacaine hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb6583ff-cde4-4280-aa5b-0bea2b844792) |
 | 2026-11-24 | Removed: "Two further Ropivacaine-AFT injection licences (0.75% and 1%) are also valid, giving 7 registrations in total." | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 7 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 8 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

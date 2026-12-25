@@ -94,6 +94,26 @@ The trials below are the ones graded most relevant. Most are mixed haematologica
 | [31058154](https://pubmed.ncbi.nlm.nih.gov/31058154/) | 2019 | Review | Front Med | 18F-fludarabine PET for haematological malignancies |
 | [31024917](https://pubmed.ncbi.nlm.nih.gov/31024917/) | 2019 | Review | Front Med | PET imaging in myeloma |
 
+<!-- review:begin sg-lt-20261225-fludarabine_phosphate_usp-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Fludarabine Phosphate Usp as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02894645](https://clinicaltrials.gov/study/NCT02894645) | Malaysia-Singapore Acute Lymphoblastic Leukemia 2010 Study | Phase 4 | Unknown | 500 | National University Hospital · KK Women's and Children's Hospital | 2008-10 |
+| [NCT07735637](https://clinicaltrials.gov/study/NCT07735637) | A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myel… | Phase 3 | Recruiting | 750 | Research Site | 2026-09-24 – 2039-11-17 |
+| [NCT06615479](https://clinicaltrials.gov/study/NCT06615479) | A Study to Compare the Efficacy and Safety of BMS-986393 Versus Standard Regimens in Adult Participants With Relapsed or Refractory and Lenalidomide-e… | Phase 3 | Recruiting | 440 | National University Hospital · Local Institution - 0181 | 2025-03-12 – 2032-06-22 |
+| [NCT01564784](https://clinicaltrials.gov/study/NCT01564784) | A Study Of Inotuzumab Ozogamicin Versus Investigator's Choice Of Chemotherapy In Patients With Relapsed Or Refractory Acute Lymphoblastic Leukemia | Phase 3 | Completed | 326 | National University Hospital/National University Cancer Institute Singapore (NCIS) · Singapore General Hospital | 2012-08-02 – 2017-01-04 |
+| [NCT05624554](https://clinicaltrials.gov/study/NCT05624554) | A Study of Nemtabrutinib vs Chemoimmunotherapy for Participants With Previously Untreated Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL… | Phase 3 | Active Not Recruiting | 300 | National Cancer Centre Singapore ( Site 4200) · Tan Tock Seng Hospital ( Site 4202) | 2023-03-16 – 2031-03-17 |
+| [NCT03182244](https://clinicaltrials.gov/study/NCT03182244) | A Study of ASP2215 Versus Salvage Chemotherapy In Patients With Relapsed or Refractory Acute Myeloid Leukemia (AML) With FMS-like Tyrosine Kinase 3 (F… | Phase 3 | Completed | 276 | Site SG401 · Site SG402 · Site SG403 | 2017-10-25 – 2026-07-29 |
+| [NCT06336395](https://clinicaltrials.gov/study/NCT06336395) | Ma-Spore ALL 2020 Study | Phase 2 | Recruiting | 500 | KK Women's and Children's Hospital | 2020-03-04 – 2030-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 7 trials found, 7 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-fludarabine_phosphate_usp-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -162,6 +182,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 7 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

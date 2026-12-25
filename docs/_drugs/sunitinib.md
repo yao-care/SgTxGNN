@@ -83,6 +83,31 @@ Soft tissue sarcomas, including liposarcoma, can depend on angiogenesis and PDGF
 | [24712007](https://pubmed.ncbi.nlm.nih.gov/24712007/) | 2014 | Review | Magyar Onkologia | Medical treatment of soft tissue sarcomas by histological subtype |
 | [23482782](https://pubmed.ncbi.nlm.nih.gov/23482782/) | 2013 | Case report | Anticancer Res | Long-lasting clinical benefit of sunitinib in a heavily pre-treated metastatic liposarcoma patient |
 
+<!-- review:begin sg-lt-20261225-sunitinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Sunitinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00699374](https://clinicaltrials.gov/study/NCT00699374) | Study Of Sunitinib Malate Versus Sorafenib In Patients With Inoperable Liver Cancer | Phase 3 | Terminated | 1075 | Pfizer Investigational Site | 2008-07 – 2011-12 |
+| [NCT02420821](https://clinicaltrials.gov/study/NCT02420821) | A Study of Atezolizumab in Combination With Bevacizumab Versus Sunitinib in Participants With Untreated Advanced Renal Cell Carcinoma (RCC) | Phase 3 | Completed | 915 | National University Hospital · National Cancer Centre; Medical Oncology | 2015-05-20 – 2021-12-13 |
+| [NCT00457691](https://clinicaltrials.gov/study/NCT00457691) | Study Of FOLFIRI Chemotherapy With Or Without Sunitinib In Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 768 | Pfizer Investigational Site | 2007-06 – 2010-03 |
+| [NCT03729245](https://clinicaltrials.gov/study/NCT03729245) | A Study of Bempegaldesleukin (NKTR-214: BEMPEG) in Combination With Nivolumab Compared With the Investigator's Choice of a Tyrosine Kinase Inhibitor (… | Phase 3 | Terminated | 623 | National Cancer Centre · Oncocare Cancer Centre | 2018-12-18 – 2022-10-19 |
+| [NCT00373113](https://clinicaltrials.gov/study/NCT00373113) | A Clinical Trial Comparing Efficacy And Safety Of Sunitinib And Capecitabine | Phase 3 | Terminated | 482 | Pfizer Investigational Site | 2006-11 – 2011-06 |
+| [NCT03673501](https://clinicaltrials.gov/study/NCT03673501) | A Study of Ripretinib vs Sunitinib in Advanced GIST Patients After Treatment With Imatinib | Phase 3 | Active Not Recruiting | 453 | National Cancer Centre | 2019-02-08 – 2027-12 |
+| [NCT05678673](https://clinicaltrials.gov/study/NCT05678673) | Study of XL092 + Nivolumab vs Sunitinib in Subjects With Advanced or Metastatic Non-Clear Cell Renal Cell Carcinoma | Phase 3 | Active Not Recruiting | 317 | Exelixis Clinical Site #134 | 2023-01-01 – 2028-06-30 |
+| [NCT05043090](https://clinicaltrials.gov/study/NCT05043090) | Savolitinib Plus Durvalumab Versus Sunitinib and Durvalumab Monotherapy in MET-Driven, Unresectable and Locally Advanced or Metastatic PRCC | Phase 3 | Active Not Recruiting | 148 | Research Site | 2021-10-28 – 2027-02-01 |
+| [NCT02790580](https://clinicaltrials.gov/study/NCT02790580) | Dose-dense Doxorubicin/Cyclophosphamide With Intermittent Low-dose Sunitinib in Breast Cancer Patients | Phase 2 | Unknown | 98 | National University Hospital, Singapore | 2016-05 – 2020-11 |
+| [NCT01309633](https://clinicaltrials.gov/study/NCT01309633) | Study Evaluating Two Loading Regimens of Sunitinib or Bevacizumab Alternating With Cisplatin and Gemcitabine as Induction Therapy for Locally Advanced… | Phase 2 | Completed | 80 | National University Hospital | 2011-09-02 – 2019-03-11 |
+| [NCT01803503](https://clinicaltrials.gov/study/NCT01803503) | Docetaxel With or Without Low-dose, Short Course Sunitinib in Refractory Solid Tumors | Phase 2 | Unknown | 80 | National University Hospital | 2013-05 – 2018-04 |
+| [NCT00798889](https://clinicaltrials.gov/study/NCT00798889) | Rollover Protocol for Prior SU011248 Protocols | N/A | Completed | 314 | Pfizer Investigational Site | 2004-03 – 2011-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 15 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-sunitinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -174,6 +199,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Two further INSUNITINIB strengths (12.5 mg, 25 mg) are also registered, giving 7 valid single-ingredient registrations in total" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 9 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

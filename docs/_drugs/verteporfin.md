@@ -80,6 +80,22 @@ For reference, the lower-ranked predictions have only the following publications
 | [39818090](https://pubmed.ncbi.nlm.nih.gov/39818090/) | 2025 | Preclinical/Mechanistic | International Immunopharmacology | YAP promotes pancreatic fibrosis via macrophage-to-myofibroblast transdifferentiation in chronic pancreatitis. Relevant to exocrine pancreatic insufficiency only indirectly. |
 | [17579286](https://pubmed.ncbi.nlm.nih.gov/17579286/) | 2007 | Review | Ophthalmologica | Review of ocular photodynamic therapy, covering standard uses and new indications. Not specific to retinal dystrophy in lipidoses. |
 
+<!-- review:begin sg-lt-20261225-verteporfin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Verteporfin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01846273](https://clinicaltrials.gov/study/NCT01846273) | Visual Outcome in Patients With Symptomatic Macular Polypoidal Choroidal Vasculopathy (PCV) Treated With Either Ranibizumab as Monotherapy or Combined… | Phase 4 | Completed | 321 | Novartis Investigative Site | 2013-08-07 – 2017-03-02 |
+| [NCT00674323](https://clinicaltrials.gov/study/NCT00674323) | Efficacy and Safety of Verteporfin Added to Ranibizumab in the Treatment of Symptomatic Macular Polypoidal Choroidal Vasculopathy | Phase 4 | Completed | 61 | Novartis Investigative Site | 2008-04 |
+| [NCT01217944](https://clinicaltrials.gov/study/NCT01217944) | Efficacy and Safety of Ranibizumab in Patients With Visual Impairment Due to Choroidal Neovascularization Secondary to Pathologic Myopia | Phase 3 | Completed | 277 | Novartis Investigative Site | 2010-10 – 2012-08 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-verteporfin-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -141,6 +157,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL5314346 (verteporfin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5314346) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

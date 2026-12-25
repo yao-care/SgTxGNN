@@ -60,6 +60,26 @@ According to the Mechanism of Action section of the US FDA-approved prescribing 
 
 Acromesomelic dysplasia, Hunter-Thompson type is a rare skeletal dysplasia caused by a genetic defect in the CDMP1/GDF5 pathway. No clear mechanistic link to COX-2 inhibition is known, because the condition arises from a developmental defect rather than inflammation. The high model score is a computational prediction only. No trial or publication supports it, and the biological rationale is weak.
 
+<!-- review:begin sg-lt-20261225-celecoxib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Celecoxib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00141102](https://clinicaltrials.gov/study/NCT00141102) | Study Of Celecoxib Or Diclofenac And Omeprazole For Gastrointestinal (GI) Safety In High GI Risk Patients With Arthritis | Phase 4 | Completed | 4484 | Pfizer Investigational Site | 2005-10 – 2009-05 |
+| [NCT01838044](https://clinicaltrials.gov/study/NCT01838044) | Efficacy and Safety Study of Celecoxib and Pregabalin Compared With Celecoxib Monotherapy, in Patients With Chronic Low Back Pain Having a Neuropathic… | Phase 4 | Terminated | 180 | Raffles Hospital | 2013-10 – 2015-06 |
+| [NCT00141193](https://clinicaltrials.gov/study/NCT00141193) | Prevention of Colorectal Sporadic Adenomatous Polyps (PRESAP) | Phase 3 | Completed | 1561 | Pfizer Investigational Site | 2001-02 – 2007-05 |
+| [NCT00589186](https://clinicaltrials.gov/study/NCT00589186) | Vaccine Therapy and Celecoxib in Treating Patients With Metastatic Nasopharyngeal Cancer | Phase 2 | Unknown | 35 | National Cancer Centre - Singapore | 2007-11 |
+| [NCT00212108](https://clinicaltrials.gov/study/NCT00212108) | A Study Of Nasopharyngeal Carcinoma (NPC) Treated With Celecoxib And ZD1839 | Phase 1/2 | Completed | 22 | National University Hospital | 2003-11 – 2009-01 |
+| [NCT02602509](https://clinicaltrials.gov/study/NCT02602509) | Evaluating Celecoxib Activity in Mycobacterium Tuberculosis: A Whole Blood Bactericidal Activity Study in Healthy Volunteers | Phase 1 | Completed | 18 | National University Hospital | 2015-11 – 2016-02 |
+| [NCT00813241](https://clinicaltrials.gov/study/NCT00813241) | A Pilot Open-Label Crossover Bioavailability Study of Celecoxib in Healthy Volunteers | Phase 1 | Completed | 16 | Pfizer Investigational Site | 2009-01 – 2009-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 7 trials found, 7 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-celecoxib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -129,6 +149,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for celecoxib are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vyscoxa (celecoxib) prescribing information, Carwin Pharmaceutical Associates, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5094d47e-f791-4190-9397-b7500143a74d) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 14 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 7 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

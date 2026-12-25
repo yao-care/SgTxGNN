@@ -86,6 +86,24 @@ However, the two placebo-controlled Phase 3 trials (BUILDER-1 and BUILDER-2 prog
 | [29290076](https://pubmed.ncbi.nlm.nih.gov/29290076/) | 2018 | Meta-analysis | Clin Rheumatol | Serious infection risk with biologics in AS and nr-axSpA |
 | [36260501](https://pubmed.ncbi.nlm.nih.gov/36260501/) | 2022 | Systematic literature review | RMD Open | Efficacy and safety of IL-6 pathway inhibition across immune-mediated diseases |
 
+<!-- review:begin sg-lt-20261225-tocilizumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Tocilizumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01194414](https://clinicaltrials.gov/study/NCT01194414) | A Study to Compare Subcutaneous Versus Intravenous Administration of RoActemra/Actemra (Tocilizumab) in Participants With Moderate to Severe Active Rh… | Phase 3 | Completed | 1262 | Singapore | 2010-09 – 2013-08 |
+| [NCT01007435](https://clinicaltrials.gov/study/NCT01007435) | A Study of Tocilizumab as Monotherapy and in Combination With Methotrexate Versus Methotrexate in Patients With Early Moderate to Severe Rheumatoid Ar… | Phase 3 | Completed | 1162 | National University Hospital; Dept of Medicine | 2009-10-31 – 2014-01-28 |
+| [NCT00106548](https://clinicaltrials.gov/study/NCT00106548) | A Study to Assess the Effect of Tocilizumab + Methotrexate on Signs and Symptoms in Patients With Moderate to Severe Active Rheumatoid Arthritis | Phase 3 | Completed | 623 | Singapore | 2007-10 |
+| [NCT00721123](https://clinicaltrials.gov/study/NCT00721123) | A Long-term Extension Study of Tocilizumab (Myeloma Receptor Antibody [MRA]) in Patients With Rheumatoid Arthritis | Phase 3 | Completed | 538 | Singapore | 2005-08 – 2012-05 |
+| [NCT03448042](https://clinicaltrials.gov/study/NCT03448042) | A Study of Runimotamab in Participants With Locally Advanced or Metastatic HER2-Expressing Cancers | Phase 1 | Active Not Recruiting | 123 | National Cancer Centre | 2018-06-06 – 2027-05-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-tocilizumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -156,6 +174,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

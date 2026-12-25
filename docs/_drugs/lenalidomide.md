@@ -98,6 +98,29 @@ No randomised trials in myeloid leukemia were retrieved for this prediction. The
 | [22483153](https://pubmed.ncbi.nlm.nih.gov/22483153/) | 2012 | Review | Curr Cancer Drug Targets | Novel and emerging drugs for AML |
 | [41348013](https://pubmed.ncbi.nlm.nih.gov/41348013/) | 2025 | Review | Hematology ASH Educ Program | Updates in low/intermediate-risk MDS |
 
+<!-- review:begin sg-lt-20261225-lenalidomide-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Lenalidomide as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05827016](https://clinicaltrials.gov/study/NCT05827016) | A Study to Compare Iberdomide Maintenance Versus Lenalidomide Maintenance Therapy Following Autologous Stem Cell Transplant in Participants With Newly… | Phase 3 | Active Not Recruiting | 1230 | Local Institution - 0138 · Local Institution - 0187 | 2023-06-22 – 2036-01-01 |
+| [NCT07735637](https://clinicaltrials.gov/study/NCT07735637) | A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myel… | Phase 3 | Recruiting | 750 | Research Site | 2026-09-24 – 2039-11-17 |
+| [NCT04224493](https://clinicaltrials.gov/study/NCT04224493) | A Study to Assess the Efficacy, Safety, Pharmacodynamics, and Pharmacokinetics of Tazemetostat in Combination With Lenalidomide Plus Rituximab Versus… | Phase 3 | Active Not Recruiting | 599 | National Cancer Center Singapore · Tan Tock Seng Hospital | 2020-06-11 – 2029-03-01 |
+| [NCT06508658](https://clinicaltrials.gov/study/NCT06508658) | A Study of Subcutaneously Injected Epcoritamab Plus Oral Lenalidomide Tablets Compared to Intravenously (IV) Infused Rituximab Plus IV Infused Gemcita… | Phase 3 | Active Not Recruiting | 379 | National Cancer Centre Singapore /ID# 267015 · Tan Tock Seng Hospital /ID# 266061 · National University Hospital /ID# 264016 | 2024-08-13 – 2028-03 |
+| [NCT05888493](https://clinicaltrials.gov/study/NCT05888493) | A Phase III Trial Comparing Tisagenlecleucel to Standard of Care (SoC) in Adult Participants With r/r Follicular Lymphoma | Phase 3 | Active Not Recruiting | 109 | Novartis Investigative Site | 2023-10-02 – 2031-02-20 |
+| [NCT03759093](https://clinicaltrials.gov/study/NCT03759093) | CURATE.AI Optimized Modulation for Multiple Myeloma | Phase 2/3 | Unknown | 20 | National University Hospital | 2023-09-10 – 2025-09-10 |
+| [NCT00737529](https://clinicaltrials.gov/study/NCT00737529) | A Study to Determine the Efficacy and Safety of Lenalidomide in Patients With Mantle Cell NHL Who Have Relapsed or Progressed After Treatment With Bor… | Phase 2 | Completed | 134 | Singapore General Hospital | 2008-12-22 – 2017-11-08 |
+| [NCT03212807](https://clinicaltrials.gov/study/NCT03212807) | Study Of Durvalumab and Lenalidomide In R/R EBV Associated DLBCL Subtypes, Primary CNS And Testicular DLBCL | Phase 2 | Withdrawn | 0 | National Cancer Center · National University Hospital · Raffles Hospital and 1 more | 2017-08 – 2023-08 |
+| [NCT01645930](https://clinicaltrials.gov/study/NCT01645930) | Phase 1 Pharmacokinetic Study of Oral Ixazomib Plus Lenalidomide and Dexamethasone in Adult Asian Participants With Relapsed and/or Refractory Multipl… | Phase 1 | Completed | 43 | Singapore | 2012-12-17 – 2017-04-11 |
+| [NCT04903197](https://clinicaltrials.gov/study/NCT04903197) | Study of VAY736 as Single Agent and in Combination With Select Antineoplastic Agents in Patients With Non-Hodgkin Lymphoma | Phase 1 | Terminated | 18 | Novartis Investigative Site | 2022-01-24 – 2025-02-24 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 10 trials found, 10 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-lenalidomide-1 -->
+
 ## Singapore Market Information
 
 All are single-ingredient oral capsules. No approved-indication text was available in the registration records. The five main registrations are listed below.
@@ -206,6 +229,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Twenty registrations are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism-of-action data was not available from the drug database for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 29 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

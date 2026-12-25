@@ -70,6 +70,27 @@ Currently no related clinical trials registered.
 
 Currently no related literature available for CMM7.
 
+<!-- review:begin sg-lt-20261225-carfilzomib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Carfilzomib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01818752](https://clinicaltrials.gov/study/NCT01818752) | Phase 3 Study of Carfilzomib, Melphalan, Prednisone vs Bortezomib, Melphalan, Prednisone in Newly Diagnosed Multiple Myeloma | Phase 3 | Completed | 955 | National University Hospital · Singapore General Hospital · Singapore Oncology Consultants, Gleneagles Hospital and 1 more | 2013-07-08 – 2016-11-04 |
+| [NCT01568866](https://clinicaltrials.gov/study/NCT01568866) | Phase 3 Study With Carfilzomib and Dexamethasone Versus Bortezomib and Dexamethasone for Relapsed Multiple Myeloma Patients | Phase 3 | Completed | 929 | National University Cancer Institute · Singapore General Hospital · Singapore Oncology Consultants | 2012-06-20 – 2018-02-05 |
+| [NCT05552976](https://clinicaltrials.gov/study/NCT05552976) | A Study to Evaluate Mezigdomide in Combination With Carfilzomib and Dexamethasone (MeziKD) Versus Carfilzomib and Dexamethasone (Kd) in Participants W… | Phase 3 | Active Not Recruiting | 606 | Local Institution - 0158 · Local Institution - 0159 | 2023-01-10 – 2029-07-25 |
+| [NCT06615479](https://clinicaltrials.gov/study/NCT06615479) | A Study to Compare the Efficacy and Safety of BMS-986393 Versus Standard Regimens in Adult Participants With Relapsed or Refractory and Lenalidomide-e… | Phase 3 | Recruiting | 440 | National University Hospital · Local Institution - 0181 | 2025-03-12 – 2032-06-22 |
+| [NCT04973605](https://clinicaltrials.gov/study/NCT04973605) | A Phase 1b/2 Study of Sonrotoclax (BGB-11417) as Monotherapy and in Various Combinations With Dexamethasone Plus Carfilzomib, Dexamethasone Plus Darat… | Phase 1/2 | Recruiting | 246 | National University Hospital Singapore | 2021-09-16 – 2029-09 |
+| [NCT03140943](https://clinicaltrials.gov/study/NCT03140943) | Carfilzomib Thalidomide and Dexamethasone in Patients With Relapsed and/or Refractory Multiple Myeloma | Phase 2 | Unknown | 100 | National University Hospital | 2017-09-13 – 2022-06-01 |
+| [NCT02217163](https://clinicaltrials.gov/study/NCT02217163) | Carfilzomib, Cyclophosphamide, Dexamethasone in Transplant Eligible Newly Diagnosed High-risk Multiple Myeloma | Phase 2 | Completed | 30 | National University Hospital · Singapore General Hospital | 2014-10 – 2020-10 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | National University Hospital · KK Womens and Childrens Hospital | 2015-02-16 – 2024-06-28 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 8 trials found, 8 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-carfilzomib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -143,6 +164,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kyprolis (carfilzomib) prescribing information, Onyx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ea66eb30-e665-4693-99a1-a9d3b4bbe2d6) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 8 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

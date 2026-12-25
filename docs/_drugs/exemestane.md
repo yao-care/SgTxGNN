@@ -94,6 +94,29 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin sg-lt-20261225-exemestane-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Exemestane as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05514054](https://clinicaltrials.gov/study/NCT05514054) | A Study of Imlunestrant Versus Standard Endocrine Therapy in Participants With Early Breast Cancer | Phase 3 | Active Not Recruiting | 8000 | National Cancer Centre Singapore · Raffles Hospital | 2022-10-04 – 2032-03 |
+| [NCT06492616](https://clinicaltrials.gov/study/NCT06492616) | A Study of Elacestrant Versus Standard Endocrine Therapy in Women and Men With ER+,HER2-, Early Breast Cancer With High Risk of Recurrence | Phase 3 | Active Not Recruiting | 4556 | National University Hospital · OncoCare Cancer Centre · Raffles Hospital and 1 more | 2024-09-27 – 2032-10 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT07174336](https://clinicaltrials.gov/study/NCT07174336) | A Study of Tersolisib (LY4064809/STX-478) With Other Anti-Cancer Treatments in Participants With Advanced Breast Cancer With a Genetic Change (PIK3CA) | Phase 3 | Recruiting | 800 | National University Hospital · National Cancer Centre Singapore · Tan Tock Seng Hospital | 2025-12-22 – 2033-05 |
+| [NCT05306340](https://clinicaltrials.gov/study/NCT05306340) | A Study Evaluating the Efficacy and Safety of Giredestrant Plus Everolimus Compared With the Physician's Choice of Endocrine Therapy Plus Everolimus i… | Phase 3 | Active Not Recruiting | 373 | National University Hospital · Oncocare Cancer Centre | 2022-08-03 – 2027-06-15 |
+| [NCT02258451](https://clinicaltrials.gov/study/NCT02258451) | Study of Radium-223 Dichloride in Combination With Exemestane and Everolimus Versus Placebo in Combination With Exemestane and Everolimus in Subjects… | Phase 2 | Completed | 283 | Singapore | 2015-06-04 – 2022-10-28 |
+| [NCT06979596](https://clinicaltrials.gov/study/NCT06979596) | A Study of MK-5684 in People With Certain Solid Tumors (MK-5684-015/OMAHA-015) | Phase 2 | Recruiting | 250 | National Cancer Centre Singapore ( Site 0800) | 2025-08-11 – 2027-11-04 |
+| [NCT00687648](https://clinicaltrials.gov/study/NCT00687648) | Cyclophosphamide, Methotrexate, and Prednisolone With or Without Aromatase Inhibitor Therapy in Treating Postmenopausal Women With Metastatic Breast C… | Phase 2 | Unknown | 70 | National Cancer Centre - Singapore | 2008-05 |
+| [NCT05307705](https://clinicaltrials.gov/study/NCT05307705) | A Study of LOXO-783 in Patients With Breast Cancer/Other Solid Tumors | Phase 1 | Active Not Recruiting | 260 | National Cancer Centre Singapore | 2022-05-11 – 2026-12 |
+| [NCT01655004](https://clinicaltrials.gov/study/NCT01655004) | Prospective Study of UDP-gluconoryltransferase 2B17 Genotype as a Predictive Marker of Exemestane PK and PD | N/A | Unknown | 110 | National University Hospital | 2012-08 – 2018-08 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 10 trials found, 10 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-exemestane-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -180,6 +203,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "All five licences are valid single-ingredient oral products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aromasin (exemestane) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cf066b7a-032a-416c-8d40-15ba581423e3) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

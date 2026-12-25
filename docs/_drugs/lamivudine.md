@@ -76,6 +76,23 @@ Currently no related clinical trials registered.
 | [22816032](https://pubmed.ncbi.nlm.nih.gov/22816032/) | 2012 | Animal study | Viruses | Compared antiretroviral protocols (including zidovudine + lamivudine) in naturally FIV-infected cats in the late asymptomatic stage over one year |
 | [25855689](https://pubmed.ncbi.nlm.nih.gov/25855689/) | 2016 | Animal follow-up study | Journal of Feline Medicine and Surgery | Follow-up of long-term antiretroviral therapy (5–6 years) in FIV-infected cats |
 
+<!-- review:begin sg-lt-20261225-lamivudine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Lamivudine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00116298](https://clinicaltrials.gov/study/NCT00116298) | Rollover Study for Zerit (Stavudine) ER Studies (-096, -099) | Phase 3 | Completed | 900 | Local Institution | 2001-01 – 2005-01 |
+| [NCT00410202](https://clinicaltrials.gov/study/NCT00410202) | Entecavir Plus Adefovir Combination Therapy Versus Entecavir Monotherapy vs Therapy With Adefovir Plus Lamivudine for Chronic Hepatitis B Infected Sub… | Phase 3 | Completed | 629 | Local Institution | 2008-03 – 2012-07 |
+| [NCT00132652](https://clinicaltrials.gov/study/NCT00132652) | Switching Therapy From Lamivudine to Telbivudine Versus Continued Lamivudine in Adults With Chronic Hepatitis B | Phase 3 | Completed | 240 | Singapore | 2005-02 – 2006-12 |
+| [NCT00076336](https://clinicaltrials.gov/study/NCT00076336) | Telbivudine Versus Lamivudine in Adults With Decompensated Chronic Hepatitis B and Evidence of Cirrhosis | Phase 3 | Completed | 232 | Singapore | 2003-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-lamivudine-1 -->
+
 ## Singapore Market Information
 
 The licence records contain no approved-indication text, so no approved uses can be stated from them. Four records are combination products (Dovato, Combivir, Kivexa/Abalam, Delstrigo, Triumeq) that are listed under single-ingredient entries in the data; their licences should not be read as describing lamivudine alone.
@@ -156,6 +173,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Ten valid registrations are listed in total; only the first five are shown here" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 9 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

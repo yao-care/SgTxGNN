@@ -68,6 +68,23 @@ The TxGNN deep-learning model has no candidate with a score of 0.99 or higher fo
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-valganciclovir-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Valganciclovir as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02927067](https://clinicaltrials.gov/study/NCT02927067) | A Study of Maribavir Compared to Valganciclovir to Treat Cytomegalovirus Infections in People Who Have Received Stem Cell Transplants | Phase 3 | Completed | 553 | National University Hospital · Singapore General Hospital (SGH) | 2017-04-14 – 2022-07-01 |
+| [NCT02931539](https://clinicaltrials.gov/study/NCT02931539) | Efficacy and Safety Study of Maribavir Treatment Compared to Investigator-assigned Treatment in Transplant Recipients With Cytomegalovirus (CMV) Infec… | Phase 3 | Completed | 352 | Singapore General Hospital (SGH) | 2016-12-22 – 2020-08-17 |
+| [NCT05011058](https://clinicaltrials.gov/study/NCT05011058) | An Open-Label Phase 2 Trial of Nanatinostat Plus Valganciclovir in Patients With EBV+ Relapsed/Refractory Lymphomas | Phase 2 | Terminated | 102 | National Cancer Centre Singapore · Oncocare Cancer Center · Singapore General Hospital | 2021-05-28 – 2025-01-31 |
+| [NCT05166577](https://clinicaltrials.gov/study/NCT05166577) | Nanatinostat Plus Valganciclovir in Advanced EBV+ Solid Tumors and in Combination With Pembrolizumab in EBV+ RM-NPC | Phase 1 | Terminated | 26 | National Cancer Centre Singapore | 2021-10-08 – 2025-01-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-valganciclovir-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -115,6 +132,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

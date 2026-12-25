@@ -86,6 +86,31 @@ Related indirect evidence for the second-ranked prediction, malignant renovascul
 |------|-----|------|------|---------|
 | [11560862](https://pubmed.ncbi.nlm.nih.gov/11560862/) | 2001 | Preclinical | Circulation | AT1 receptor blockade prevented lethal malignant hypertension in an animal model, linked to reduced kidney inflammation |
 
+<!-- review:begin sg-lt-20261225-valsartan-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Valsartan as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00500604](https://clinicaltrials.gov/study/NCT00500604) | Efficacy of Irbesartan/Hydrochlorothiazide Versus Valsartan/Hydrochlorothiazide in Mild to Moderate Hypertension | Phase 4 | Completed | 1617 | Sanofi-Aventis Administrative Office | 2007-07 – 2010-01 |
+| [NCT00487123](https://clinicaltrials.gov/study/NCT00487123) | Efficacy of the New Closure Device in Improving Patient Compliance in Treatment of Hypertension With Valsartan+/-Hydrochlorothiazide (HCTZ) at 6 Month… | Phase 4 | Completed | – | Novartis Investigative Site | 2007-09 |
+| [NCT00097786](https://clinicaltrials.gov/study/NCT00097786) | Long-term Study of Nateglinide+Valsartan to Prevent or Delay Type II Diabetes Mellitus and Cardiovascular Complications | Phase 3 | Completed | 9306 | Investigative Site | 2002-01 – 2009-10 |
+| [NCT02924727](https://clinicaltrials.gov/study/NCT02924727) | Prospective ARNI vs ACE Inhibitor Trial to DetermIne Superiority in Reducing Heart Failure Events After MI | Phase 3 | Completed | 5669 | Novartis Investigative Site | 2016-12-09 – 2021-02-26 |
+| [NCT01920711](https://clinicaltrials.gov/study/NCT01920711) | Efficacy and Safety of LCZ696 Compared to Valsartan, on Morbidity and Mortality in Heart Failure Patients With Preserved Ejection Fraction | Phase 3 | Completed | 4822 | Novartis Investigative Site | 2014-07-18 – 2019-06-07 |
+| [NCT03785405](https://clinicaltrials.gov/study/NCT03785405) | Open-label Extension Study to Evaluate Long-term Safety of Sacubitril/Valsartan in Pediatric Patients With HF | Phase 3 | Completed | 216 | Novartis Investigative Site | 2019-05-02 – 2023-12-29 |
+| [NCT01365481](https://clinicaltrials.gov/study/NCT01365481) | Safety and Tolerability of Valsartan in Children 6 to 17 Years of Age | Phase 3 | Completed | 150 | Novartis Investigative Site | 2011-08 – 2015-09 |
+| [NCT00887588](https://clinicaltrials.gov/study/NCT00887588) | LCZ696 Compared to Valsartan in Patients With Chronic Heart Failure and Preserved Left-ventricular Ejection Fraction | Phase 2 | Completed | 307 | Novartis Investigative Site | 2009-11 – 2011-12 |
+| [NCT03553810](https://clinicaltrials.gov/study/NCT03553810) | Role of ARNi in Ventricular Remodeling in Hypertensive LVH | Phase 2 | Completed | 80 | National Heart Centre Singapore | 2019-04-12 – 2024-06-28 |
+| [NCT01681576](https://clinicaltrials.gov/study/NCT01681576) | Assessment of LCZ696 and Valsartan in Asian Patients With Salt-sensitive Hypertension | Phase 2 | Completed | 72 | Novartis Investigative Site | 2012-08 – 2013-10 |
+| [NCT00819767](https://clinicaltrials.gov/study/NCT00819767) | Efficacy and Safety of Aliskiren in Patients With Mild to Moderate Hypertension During Exercise | Phase 2 | Completed | 68 | Investigative Site | 2009-02 – 2009-10 |
+| [NCT04047940](https://clinicaltrials.gov/study/NCT04047940) | A Study of LY900020 in Healthy Chinese Participants | Phase 1 | Completed | 32 | Lilly Centre for Clinical Pharmacology | 2019-11-29 – 2020-02-18 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 12 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-valsartan-1 -->
+
 ## Singapore Market Information
 
 The approved indication text was not available for these licences. Five main authorizations:
@@ -169,6 +194,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "All 20 registrations are valid single-ingredient licences in oral film-coated tablet form" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Diovan (valsartan) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 32 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -61,6 +61,20 @@ The predicted disease is an inflammatory condition of the ocular surface. Whethe
 
 All Singapore clindamycin products listed are injectable, oral (capsule) or topical (gel, lotion) forms. No ophthalmic formulation appears among them, so ocular delivery would be an additional development question.
 
+<!-- review:begin sg-lt-20261225-to_clindamycin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name To Clindamycin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05137119](https://clinicaltrials.gov/study/NCT05137119) | Staphylococcus Aureus Network Adaptive Platform Trial | Phase 4 | Recruiting | 8000 | National University Hospital · Singapore General Hospital · Tan Tock Seng Hospital | 2022-02-16 – 2030-12-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 1 trials found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-to_clindamycin-1 -->
+
 ## Singapore Market Information
 
 Seventeen licences are recorded locally (16 single-ingredient, 1 combination product), and none is cancelled. Examples of marketed products:
@@ -138,6 +152,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cleocin Phosphate (clindamycin phosphate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05a75685-0af5-407c-ac57-e380c882b49d) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 17 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

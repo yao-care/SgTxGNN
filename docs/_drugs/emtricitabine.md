@@ -75,6 +75,24 @@ Currently no related clinical trials registered.
 |------|-----|------|------|---------|
 | [37112803](https://pubmed.ncbi.nlm.nih.gov/37112803/) | 2023 | Preclinical/veterinary study | Viruses | Evaluated pharmacokinetics and clinical outcomes of combination antiretroviral therapy (dolutegravir, tenofovir, emtricitabine) in FIV-infected domestic cats; outcome results not available in the excerpt |
 
+<!-- review:begin sg-lt-20261225-emtricitabine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Emtricitabine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00272779](https://clinicaltrials.gov/study/NCT00272779) | BMS-Reyataz Study in Treatment in Naive Subjects to Compare the Efficacy and Safety Between Boosted Reyataz and Kaletra When in Combination With Fixed… | Phase 3 | Completed | 1057 | Local Institution | 2005-11 – 2008-10 |
+| [NCT01003990](https://clinicaltrials.gov/study/NCT01003990) | Roll-Over Protocol To Provide Atv And/Or Truvada For Extended Access | Phase 3 | Completed | 710 | Local Institution | 2002-10 – 2016-02 |
+| [NCT00043966](https://clinicaltrials.gov/study/NCT00043966) | Study of Lopinavir, Ritonavir, Tenofovir and Emtricitabine in HIV-Infected Antiretroviral Naïve Subjects | Phase 3 | Completed | 200 | Tan Tock Seng Hospital | 2002-07 |
+| [NCT00298363](https://clinicaltrials.gov/study/NCT00298363) | Study Comparing Tenofovir Disoproxil Fumarate (TDF), Emtricitabine (FTC)/TDF, and Entecavir (ETV) in the Treatment of Chronic HBV in Subjects With Dec… | Phase 2 | Completed | 112 | National University Hospital Dept. of Gastroenterology & Hepatology · Singapore General Hospital · Tan Tock Seng Hospital and 1 more | 2006-04 – 2011-04 |
+| [NCT07210528](https://clinicaltrials.gov/study/NCT07210528) | Safety Of Nrtis for Alzheimer's Therapeutic Advancement in Singapore Study | Phase 1 | Active Not Recruiting | 48 | National University Hospital | 2025-06-30 – 2026-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-emtricitabine-1 -->
+
 ## Singapore Market Information
 
 All five licences below are for products that contain emtricitabine as one ingredient, and the licence records compiled for this report give no approved indication text. This section therefore describes only the registrations; it does not establish how emtricitabine itself is approved or marketed as a single ingredient.
@@ -144,6 +162,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Emtriva (emtricitabine) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6599395-3944-44f9-97f2-e0424c6b6a1f) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 5 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

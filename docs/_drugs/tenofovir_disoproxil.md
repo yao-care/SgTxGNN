@@ -94,6 +94,29 @@ All entries below are animal studies or reviews. No human randomised trial is li
 
 ---
 
+<!-- review:begin sg-lt-20261225-tenofovir_disoproxil-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Tenofovir Disoproxil as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02774837](https://clinicaltrials.gov/study/NCT02774837) | Tenofovir Versus Tenofovir + Telbivudine for Chronic Hepatitis B | Phase 4 | Unknown | 146 | National University Hospital | 2016-04 – 2020-07 |
+| [NCT01003990](https://clinicaltrials.gov/study/NCT01003990) | Roll-Over Protocol To Provide Atv And/Or Truvada For Extended Access | Phase 3 | Completed | 710 | Local Institution | 2002-10 – 2016-02 |
+| [NCT00410202](https://clinicaltrials.gov/study/NCT00410202) | Entecavir Plus Adefovir Combination Therapy Versus Entecavir Monotherapy vs Therapy With Adefovir Plus Lamivudine for Chronic Hepatitis B Infected Sub… | Phase 3 | Completed | 629 | Local Institution | 2008-03 – 2012-07 |
+| [NCT00043966](https://clinicaltrials.gov/study/NCT00043966) | Study of Lopinavir, Ritonavir, Tenofovir and Emtricitabine in HIV-Infected Antiretroviral Naïve Subjects | Phase 3 | Completed | 200 | Tan Tock Seng Hospital | 2002-07 |
+| [NCT00507507](https://clinicaltrials.gov/study/NCT00507507) | A Study to Compare Tenofovir DF Versus the Combination of Emtricitabine Plus Tenofovir DF for the Treatment of Chronic Hepatitis B in Patients With No… | Phase 2 | Completed | 126 | Singapore | 2007-09 – 2012-08 |
+| [NCT00298363](https://clinicaltrials.gov/study/NCT00298363) | Study Comparing Tenofovir Disoproxil Fumarate (TDF), Emtricitabine (FTC)/TDF, and Entecavir (ETV) in the Treatment of Chronic HBV in Subjects With Dec… | Phase 2 | Completed | 112 | National University Hospital Dept. of Gastroenterology & Hepatology · Singapore General Hospital · Tan Tock Seng Hospital and 1 more | 2006-04 – 2011-04 |
+| [NCT04891770](https://clinicaltrials.gov/study/NCT04891770) | Study to Evaluate the Safety and Efficacy of Selgantolimod (SLGN)-Containing Combination Therapies for the Treatment of Chronic Hepatitis B (CHB) | Phase 2 | Completed | 103 | National University Hospital · Changi General Hospital · Singapore General Hospital | 2021-08-14 – 2024-07-19 |
+| [NCT02391805](https://clinicaltrials.gov/study/NCT02391805) | A Study of Treatment With RO6864018 in Virologically Suppressed Participants With Chronic Hepatitis B Virus (HBV) Infection | Phase 2 | Completed | 31 | Changi General Hospital | 2015-05-17 – 2017-10-16 |
+| [NCT07210528](https://clinicaltrials.gov/study/NCT07210528) | Safety Of Nrtis for Alzheimer's Therapeutic Advancement in Singapore Study | Phase 1 | Active Not Recruiting | 48 | National University Hospital | 2025-06-30 – 2026-09 |
+| [NCT00962871](https://clinicaltrials.gov/study/NCT00962871) | A Study of Early Immunologic Response in Asian Patients With Chronic Hepatitis B, Treated With Pegasys (Peginterferon Alfa-2a (40KD)), Nucleoside Anal… | Phase 1 | Completed | 30 | Singapore | 2009-08 – 2012-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 10 trials found, 10 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-tenofovir_disoproxil-1 -->
+
 ## Singapore Market Information
 
 The five below are listed. The licence records contain no approved indication text.
@@ -177,6 +200,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "All 7 licences are valid single-ingredient registrations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Viread (tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

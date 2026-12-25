@@ -81,6 +81,30 @@ Mammary Paget disease is usually associated with underlying ductal carcinoma in 
 | [12924421](https://pubmed.ncbi.nlm.nih.gov/12924421/) | 2003 | Case report | Surgery Today | Synchronous bilateral breast cancer with Paget's disease and invasive ductal carcinoma |
 | [18288984](https://pubmed.ncbi.nlm.nih.gov/18288984/) | 2008 | Review | Current Medicinal Chemistry | Therapies for bone loss, including estrogen receptor modulators; only indirectly relevant |
 
+<!-- review:begin sg-lt-20261225-tamoxifen-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Tamoxifen as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT05514054](https://clinicaltrials.gov/study/NCT05514054) | A Study of Imlunestrant Versus Standard Endocrine Therapy in Participants With Early Breast Cancer | Phase 3 | Active Not Recruiting | 8000 | National Cancer Centre Singapore · Raffles Hospital | 2022-10-04 – 2032-03 |
+| [NCT06492616](https://clinicaltrials.gov/study/NCT06492616) | A Study of Elacestrant Versus Standard Endocrine Therapy in Women and Men With ER+,HER2-, Early Breast Cancer With High Risk of Recurrence | Phase 3 | Active Not Recruiting | 4556 | National University Hospital · OncoCare Cancer Centre · Raffles Hospital and 1 more | 2024-09-27 – 2032-10 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT02278120](https://clinicaltrials.gov/study/NCT02278120) | Study of Efficacy and Safety in Premenopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 672 | Novartis Investigative Site | 2014-11-20 – 2023-04-20 |
+| [NCT05306340](https://clinicaltrials.gov/study/NCT05306340) | A Study Evaluating the Efficacy and Safety of Giredestrant Plus Everolimus Compared With the Physician's Choice of Endocrine Therapy Plus Everolimus i… | Phase 3 | Active Not Recruiting | 373 | National University Hospital · Oncocare Cancer Centre | 2022-08-03 – 2027-06-15 |
+| [NCT00003424](https://clinicaltrials.gov/study/NCT00003424) | Tamoxifen in Treating Patients With Primary Liver Cancer | Phase 3 | Completed | 300 | Tan Tock Seng Hospital · National Cancer Centre - Singapore | 1997-04 – 2009-08 |
+| [NCT03423199](https://clinicaltrials.gov/study/NCT03423199) | PAlbociclib Plus Tamoxifen for the Treatment of Hormone Receptor-positive, HER2-negative Advanced Breast Cancer Women - Asian studY | Phase 3 | Unknown | 180 | National University Hospital · National Cancer Centre Singapore | 2018-02-09 – 2025-09 |
+| [NCT06979596](https://clinicaltrials.gov/study/NCT06979596) | A Study of MK-5684 in People With Certain Solid Tumors (MK-5684-015/OMAHA-015) | Phase 2 | Recruiting | 250 | National Cancer Centre Singapore ( Site 0800) | 2025-08-11 – 2027-11-04 |
+| [NCT02333370](https://clinicaltrials.gov/study/NCT02333370) | A Phase Ib Dose Escalation Study of the Combination of LEE011 With Letrozole and Dose Expansion of LEE011 With Hormonal Therapy for the Treatment of P… | Phase 1 | Completed | 88 | Novartis Investigative Site | 2015-02-04 – 2022-09-29 |
+| [NCT04961632](https://clinicaltrials.gov/study/NCT04961632) | Dose-determining and Dose-confirmatory Study to Investigate the Optimal Dose of Tamoxifen in Breast Cancer Patients According to Genotype Status of TC… | Phase 1 | Unknown | 75 | National Cancer Centre | 2020-12-23 – 2025-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 11 trials found, 11 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-tamoxifen-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -163,6 +187,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

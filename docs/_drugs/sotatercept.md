@@ -73,6 +73,21 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin sg-lt-20261225-sotatercept-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Sotatercept as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT06664801](https://clinicaltrials.gov/study/NCT06664801) | A Clinical Study of Sotatercept (MK-7962) in People With Pulmonary Arterial Hypertension (PAH) (MK-7962-024) | Phase 2 | Completed | 164 | National University Heart Centre, Singapore ( Site 1200) · National Heart Centre Singapore ( Site 1201) | 2024-11-14 – 2025-11-20 |
+| [NCT06925750](https://clinicaltrials.gov/study/NCT06925750) | A Clinical Study of Sotatercept (MK-7962) in People With Pulmonary Arterial Hypertension (MK-7962-031/LIGHTRAY EXTENSION) | Phase 2 | Active Not Recruiting | 130 | National University Heart Centre, Singapore ( Site 1200) · National Heart Centre Singapore ( Site 1201) | 2025-05-12 – 2028-06-16 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-sotatercept-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -135,6 +150,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not available in the compiled data, so this description comes from the mechanistic notes prepared for this assessment" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Winrevair (sotatercept-csrk) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21693ee2-cd23-4137-ac67-066bb3a4a9b7) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

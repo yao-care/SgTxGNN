@@ -74,6 +74,26 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin sg-lt-20261225-empagliflozin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Empagliflozin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT07064473](https://clinicaltrials.gov/study/NCT07064473) | EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Card… | Phase 3 | Recruiting | 11800 | National University Hospital · Singapore General Hospital · National Heart Centre Singapore and 2 more | 2025-07-22 – 2029-12-21 |
+| [NCT01131676](https://clinicaltrials.gov/study/NCT01131676) | BI 10773 (Empagliflozin) Cardiovascular Outcome Event Trial in Type 2 Diabetes Mellitus Patients (EMPA-REG OUTCOME). | Phase 3 | Completed | 7064 | 1245.25.65001 Boehringer Ingelheim Investigational Site · 1245.25.65003 Boehringer Ingelheim Investigational Site · 1245.25.65004 Boehringer Ingelheim Investigational Site | 2010-07 – 2015-04 |
+| [NCT03057951](https://clinicaltrials.gov/study/NCT03057951) | EMPagliflozin outcomE tRial in Patients With chrOnic heaRt Failure With Preserved Ejection Fraction (EMPEROR-Preserved) | Phase 3 | Completed | 5988 | National University Hospital · National Heart Center · Tan Tock Seng Hospital and 1 more | 2017-03-02 – 2021-04-26 |
+| [NCT07107945](https://clinicaltrials.gov/study/NCT07107945) | A Study to Find Out How EMPAgliflozin is Tolerated and if it Helps Children and Adolescents With Chronic KIDNEY Disease (EMPA-KIDNEY® Kids) | Phase 3 | Active Not Recruiting | 135 | National University Hospital · KK Women's and Children's Hospital | 2025-12-09 – 2028-03-14 |
+| [NCT03933956](https://clinicaltrials.gov/study/NCT03933956) | Metabolic Effects of the SGLT-2 Inhibitor Empagliflozin in Patients With Diabetic Nephropathy (MEDiaN) | Phase 3 | Terminated | 2 | Singapore General Hospital | 2020-01-09 – 2020-08-01 |
+| [NCT03152552](https://clinicaltrials.gov/study/NCT03152552) | A Dose Finding Study to Assess the Effect of LIK066 Compared to Placebo or Empagliflozin in Patients With Type 2 Diabetes Mellitus and Heart Failure | Phase 2 | Terminated | 125 | Novartis Investigative Site | 2017-07-25 – 2018-06-06 |
+| [NCT05282121](https://clinicaltrials.gov/study/NCT05282121) | A Study to Test Whether BI 685509 Alone or in Combination With Empagliflozin Helps People With Liver Cirrhosis Caused by Viral Hepatitis or Non-alcoho… | Phase 2 | Terminated | 90 | Singapore General Hospital | 2022-06-28 – 2024-06-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 7 trials found, 7 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-empagliflozin-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -157,6 +177,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Eight valid registrations are on record in total; the table shows the first five" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jardiance (empagliflozin) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 10 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 7 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

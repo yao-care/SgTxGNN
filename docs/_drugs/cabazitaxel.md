@@ -81,6 +81,23 @@ Currently no related clinical trials registered in the data compiled for this re
 | [28504249](https://pubmed.ncbi.nlm.nih.gov/28504249/) | 2017 | Preclinical | Acta Pharmacol Sin | Polymeric micelles carrying cabazitaxel against breast cancer metastasis |
 | [33247980](https://pubmed.ncbi.nlm.nih.gov/33247980/) | 2021 | Review | Br J Clin Pharmacol | Therapeutic drug monitoring-based dose adjustment of taxanes |
 
+<!-- review:begin sg-lt-20261225-cabazitaxel-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Cabazitaxel as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01254279](https://clinicaltrials.gov/study/NCT01254279) | Early Access to Cabazitaxel in Patients With Metastatic Hormone Refractory Prostate Cancer Previously Treated With a Docetaxel-containing Regimen | Phase 3 | Completed | 984 | Investigational Site Number 702002 · Investigational Site Number 702001 | 2010-12 – 2014-12 |
+| [NCT00417079](https://clinicaltrials.gov/study/NCT00417079) | XRP6258 Plus Prednisone Compared to Mitoxantrone Plus Prednisone in Hormone Refractory Metastatic Prostate Cancer | Phase 3 | Completed | 755 | sanofi-aventis Singapore | 2007-01 – 2009-09 |
+| [NCT07213674](https://clinicaltrials.gov/study/NCT07213674) | A Study of Xaluritamig Plus Abiraterone Versus Investigator's Choice in Participants With Chemotherapy-naïve Metastatic Castration-resistant Prostate… | Phase 3 | Recruiting | 750 | National University Hospital · National Cancer Centre Singapore · Tan Tock Seng Hospital | 2025-11-28 – 2032-08-30 |
+| [NCT06691984](https://clinicaltrials.gov/study/NCT06691984) | Phase 3 Study of Xaluritamig vs Cabazitaxel or Second Androgen Receptor-Directed Therapy in Participants With Progressive Metastatic Castration-Resist… | Phase 3 | Active Not Recruiting | 707 | National University Hospital · National Cancer Centre Singapore · Tan Tock Seng Hospital | 2024-12-09 – 2029-07-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-cabazitaxel-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -158,6 +175,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jevtana (cabazitaxel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de3d9c26-572b-4ea4-9b2d-dd58a2b3e8fa) |
 | 2026-12-01 | "The drug is already marketed in Singapore, with significant myelosuppression risk." → The drug carries a significant myelosuppression risk. | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

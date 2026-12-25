@@ -85,6 +85,31 @@ None of the 19 publications retrieved is a randomised trial. Most are case repor
 
 Several other retrieved records concern unrelated or only loosely related conditions (for example refractory anasarca, infantile haemangioma and pancreatic lymphoma), and I have not listed them.
 
+<!-- review:begin sg-lt-20261225-vincristine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Vincristine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02894645](https://clinicaltrials.gov/study/NCT02894645) | Malaysia-Singapore Acute Lymphoblastic Leukemia 2010 Study | Phase 4 | Unknown | 500 | National University Hospital · KK Women's and Children's Hospital | 2008-10 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | National University Hospital ( Site 3702) · National Cancer Centre Singapore ( Site 3701) | 2025-01-27 – 2032-03-29 |
+| [NCT06091865](https://clinicaltrials.gov/study/NCT06091865) | A Study to Compare How Well Odronextamab Combined With Chemotherapy Works and How Safe it is Against Rituximab Combined With Chemotherapy, in Adult Pa… | Phase 3 | Recruiting | 904 | National University Hospital Singapore · National Cancer Centre of Singapore · Tan Tock Seng Hospital | 2023-12-13 – 2029-09-12 |
+| [NCT06356129](https://clinicaltrials.gov/study/NCT06356129) | Study to Compare the Effectiveness and Safety of Golcadomide Plus R-CHOP vs Placebo Plus R-CHOP in Participants With Previously Untreated High-risk La… | Phase 3 | Active Not Recruiting | 850 | Local Institution - 0427 | 2024-06-19 – 2029-06-26 |
+| [NCT02626455](https://clinicaltrials.gov/study/NCT02626455) | Study of Copanlisib in Combination With Standard Immunochemotherapy in Relapsed Indolent Non-Hodgkin's Lymphoma (iNHL) | Phase 3 | Terminated | 551 | National University Hospital · National Cancer Center Singapore · Singapore General Hospital | 2016-01-06 – 2023-11-10 |
+| [NCT00722137](https://clinicaltrials.gov/study/NCT00722137) | Study of the Combination of Rituximab, Cyclophosphamide, Doxorubicin, VELCADE, and Prednisone or Rituximab, Cyclophosphamide, Doxorubicin, Vincristine… | Phase 3 | Completed | 487 | National Cancer Centre · Singapore General Hospital - Hematology | 2008-05-01 – 2017-06-17 |
+| [NCT01200758](https://clinicaltrials.gov/study/NCT01200758) | A Study of Rituximab (MabThera) Subcutaneous (SC) Versus Rituximab (MabThera) Intravenous in Participannts With Follicular Non-Hodgkin's Lymphoma | Phase 3 | Completed | 410 | National University Hospital; National University Cancer Institute, Singapore (NCIS) · Singapore General Hospital; Department of Haematology · National Cancer Centre; Medical Oncology | 2011-02-15 – 2017-10-31 |
+| [NCT05888493](https://clinicaltrials.gov/study/NCT05888493) | A Phase III Trial Comparing Tisagenlecleucel to Standard of Care (SoC) in Adult Participants With r/r Follicular Lymphoma | Phase 3 | Active Not Recruiting | 109 | Novartis Investigative Site | 2023-10-02 – 2031-02-20 |
+| [NCT06336395](https://clinicaltrials.gov/study/NCT06336395) | Ma-Spore ALL 2020 Study | Phase 2 | Recruiting | 500 | KK Women's and Children's Hospital | 2020-03-04 – 2030-03 |
+| [NCT00110110](https://clinicaltrials.gov/study/NCT00110110) | Combination Chemotherapy and Cyclosporine Followed by Focal Therapy for Bilateral Retinoblastoma | Phase 2 | Unknown | 71 | Kandang Kerbau Women's and Children's Hospital | 2004-06 – 2024-12-31 |
+| [NCT03286634](https://clinicaltrials.gov/study/NCT03286634) | ASIA Down Syndrome Acute Lymphoblastic Leukemia 2016 | Phase 2 | Active Not Recruiting | 60 | National University Hospital · KK Women's and Children's Hospital | 2017-04-18 – 2033-03-31 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | National University Hospital · KK Womens and Childrens Hospital | 2015-02-16 – 2024-06-28 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 13 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-vincristine-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -158,6 +183,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: vincristine sulfate prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22e4c8e-dbe1-4d4b-a026-e1812974071c) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

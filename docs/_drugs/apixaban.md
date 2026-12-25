@@ -74,6 +74,29 @@ However, the available case reports point the other way: migraine with aura wors
 | [28960288](https://pubmed.ncbi.nlm.nih.gov/28960288/) | 2017 | Case report | Headache | Migraine with aura remitted on warfarin, returned within 3 weeks of switching to apixaban, and resolved again after warfarin was resumed. |
 | [37582651](https://pubmed.ncbi.nlm.nih.gov/37582651/) | 2023 | Case report | The Neurologist | Migraine with aura worsened after starting apixaban; the report includes a literature review noting that evidence on direct oral anticoagulants is scarce and controversial. |
 
+<!-- review:begin sg-lt-20261225-apixaban-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Apixaban as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00412984](https://clinicaltrials.gov/study/NCT00412984) | Apixaban for the Prevention of Stroke in Subjects With Atrial Fibrillation | Phase 3 | Completed | 20976 | Local Institution | 2006-12-31 – 2011-05-25 |
+| [NCT05757869](https://clinicaltrials.gov/study/NCT05757869) | A Study of Milvexian Versus Apixaban in Participants With Atrial Fibrillation | Phase 3 | Active Not Recruiting | 20284 | National Heart Centre (NHC) Singapore · Singapore General Hospital | 2023-04-11 – 2026-12-08 |
+| [NCT05643573](https://clinicaltrials.gov/study/NCT05643573) | A Study to Learn How Well the Study Treatment Asundexian Works and How Safe it is Compared to Apixaban to Prevent Stroke or Systemic Embolism in Peopl… | Phase 3 | Terminated | 14830 | National University Hospital · National Heart Centre Singapore · Tan Tock Seng Hospital and 4 more | 2022-12-05 – 2024-01-31 |
+| [NCT00831441](https://clinicaltrials.gov/study/NCT00831441) | Phase III Acute Coronary Syndrome | Phase 3 | Terminated | 7484 | Local Institution | 2009-03 – 2011-03 |
+| [NCT00457002](https://clinicaltrials.gov/study/NCT00457002) | Study of Apixaban for the Prevention of Thrombosis-related Events in Patients With Acute Medical Illness | Phase 3 | Completed | 6758 | Local Institution | 2007-06 – 2011-05 |
+| [NCT00496769](https://clinicaltrials.gov/study/NCT00496769) | A Phase III Study of Apixaban in Patients With Atrial Fibrillation | Phase 3 | Completed | 6421 | Local Institution | 2007-08-31 – 2017-05-25 |
+| [NCT00643201](https://clinicaltrials.gov/study/NCT00643201) | Efficacy and Safety Study of Apixaban for the Treatment of Deep Vein Thrombosis or Pulmonary Embolism | Phase 3 | Completed | 5614 | Local Institution | 2008-07 – 2013-03 |
+| [NCT00452530](https://clinicaltrials.gov/study/NCT00452530) | Study of an Investigational Drug for the Prevention of Thrombosis-related Events Following Knee Replacement Surgery | Phase 3 | Completed | 3221 | Local Institution | 2007-06 – 2009-01 |
+| [NCT00633893](https://clinicaltrials.gov/study/NCT00633893) | Efficacy and Safety Study of Apixaban for Extended Treatment of Deep Vein Thrombosis or Pulmonary Embolism | Phase 3 | Completed | 2711 | Local Institution | 2008-05 – 2012-08 |
+| [NCT01437839](https://clinicaltrials.gov/study/NCT01437839) | Food Effect Study For Apixaban Commercial Image Tablets | Phase 1 | Completed | 22 | Pfizer Investigational Site | 2011-09 – 2011-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 10 trials found, 10 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-apixaban-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -138,6 +161,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Eliquis (apixaban) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41a133ef-e461-48ad-8221-b735bdd0ec25) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

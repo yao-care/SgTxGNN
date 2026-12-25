@@ -68,6 +68,25 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin sg-lt-20261225-alectinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Alectinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03178552](https://clinicaltrials.gov/study/NCT03178552) | A Study to Evaluate the Efficacy and Safety of Multiple Targeted Therapies as Treatments for Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2/3 | Active Not Recruiting | 1000 | National University Hospital · National Cancer Centre | 2017-09-22 – 2027-06-30 |
+| [NCT06765109](https://clinicaltrials.gov/study/NCT06765109) | Neladalkib (NVL-655) for TKI-naive Patients With Advanced ALK-Positive NSCLC | Phase 3 | Recruiting | 450 | National Cancer Centre Singapore · Tan Tock Seng Hospital | 2025-07-17 – 2029-12 |
+| [NCT02075840](https://clinicaltrials.gov/study/NCT02075840) | A Study Comparing Alectinib With Crizotinib in Treatment-Naive Anaplastic Lymphoma Kinase-Positive Advanced Non-Small Cell Lung Cancer Participants | Phase 3 | Completed | 303 | National University Hospital · National Cancer Centre | 2014-08-19 – 2025-04-28 |
+| [NCT05170204](https://clinicaltrials.gov/study/NCT05170204) | A Study Evaluating the Efficacy and Safety of Multiple Therapies in Cohorts of Participants With Locally Advanced, Unresectable, Stage III Non-Small C… | Phase 3 | Active Not Recruiting | 68 | National Cancer Centre | 2022-11-01 – 2030-06-16 |
+| [NCT04589845](https://clinicaltrials.gov/study/NCT04589845) | Tumor-agnostic Precision Immuno-oncology and Somatic Targeting Rational for You (TAPISTRY) Platform Study | Phase 2 | Active Not Recruiting | 920 | National University Hospital · National Cancer Centre | 2021-01-18 – 2032-09-25 |
+| [NCT01801111](https://clinicaltrials.gov/study/NCT01801111) | A Study of Alectinib (RO5424802) in Participants With Non-Small Cell Lung Cancer Who Have Anaplastic Lymphoma Kinase (ALK) Mutation and Failed Crizoti… | Phase 1/2 | Completed | 138 | National University Hospital; Investigational Medicine Unit · Johns Hopkins Singapore | 2013-06-20 – 2017-10-27 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 6 trials found, 6 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-alectinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -139,6 +158,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alecensa (alectinib hydrochloride) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 6 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

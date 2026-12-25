@@ -82,6 +82,20 @@ None of the publications below studies visual epilepsy directly.
 | [12915343](https://pubmed.ncbi.nlm.nih.gov/12915343/) | 2003 | Review | Epileptic Disorders | Favourable safety profile of levetiracetam as add-on therapy for partial-onset seizures |
 | [29287214](https://pubmed.ncbi.nlm.nih.gov/29287214/) | 2018 | Preclinical | Epilepsy & Behavior | Brivaracetam shows fewer behavioural side effects than levetiracetam in a model; both act on SV2A |
 
+<!-- review:begin sg-lt-20261225-levetiracetam-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Levetiracetam as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00160654](https://clinicaltrials.gov/study/NCT00160654) | Open Label Safety and Efficacy Study of Levetiracetam in Patients With Epilepsy | Phase 4 | Completed | 251 | N01036 804 · N01036 806 · N01036 807 | 2003-11-24 – 2006-12-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 1 trials found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-levetiracetam-1 -->
+
 ## Singapore Market Information
 
 No approved indication text is recorded for these licences.
@@ -170,6 +184,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Twenty licences are valid; the five main ones are shown below" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Keppra (levetiracetam) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6d5784d-abf9-45fe-ac5a-d5c53bd50f7e) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 33 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

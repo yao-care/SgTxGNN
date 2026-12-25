@@ -78,6 +78,31 @@ Currently no related literature available for botryoid-type embryonal rhabdomyos
 
 For context, the closest disease-level prediction, rhabdomyosarcoma (general), has only indirect records: a 1985 review of adjuvant chemotherapy in childhood sarcomas, a 1981 general chemotherapy review, and a 2026 single case report in which cisplatin plus 5-fluorouracil was followed by disease progression. None of these directly studies the vaginal botryoid subtype, and none shows a benefit of fluorouracil.
 
+<!-- review:begin sg-lt-20261225-fluorouracil-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Fluorouracil as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00607685](https://clinicaltrials.gov/study/NCT00607685) | 5FU vs 5FU With Viscoelastic Formulation for the Prevention of Scarring Post-trabeculectomy | Phase 4 | Completed | 50 | Singapore National Eye Centre | 2008-02 – 2010-01 |
+| [NCT02872116](https://clinicaltrials.gov/study/NCT02872116) | Efficacy Study of Nivolumab Plus Ipilimumab or Nivolumab Plus Chemotherapy Against Chemotherapy in Stomach Cancer or Stomach/Esophagus Junction Cancer | Phase 3 | Completed | 2031 | Local Institution - 0193 · Local Institution - 0194 | 2016-10-12 – 2024-06-06 |
+| [NCT00069121](https://clinicaltrials.gov/study/NCT00069121) | A Study of Xeloda (Capecitabine) Plus Oxaliplatin in Patients With Colon Cancer | Phase 3 | Completed | 1886 | National University Hospital; National University Cancer Institute, Singapore (NCIS) · National Cancer Centre; Medical Oncology | 2003-04-18 – 2011-04-21 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | National University Hospital; National University Cancer Institute, Singapore (NCIS) · National Cancer Centre; Medical Oncology | 2014-01-31 – 2021-06-04 |
+| [NCT02753127](https://clinicaltrials.gov/study/NCT02753127) | A Study of Napabucasin (BBI-608) in Combination With FOLFIRI in Adult Patients With Previously Treated Metastatic Colorectal Cancer | Phase 3 | Completed | 1253 | National University Cancer Institute · National Cancer Centre · Raffles Hospital | 2016-06 – 2021-05-12 |
+| [NCT00154102](https://clinicaltrials.gov/study/NCT00154102) | Cetuximab Combined With Irinotecan in First-line Therapy for Metastatic Colorectal Cancer (CRYSTAL) | Phase 3 | Completed | 1221 | Research Site | 2004-05 – 2011-03 |
+| [NCT03221426](https://clinicaltrials.gov/study/NCT03221426) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants With Gastric or Gastroesophageal Junction (GEJ) Ad… | Phase 3 | Completed | 1007 | National University Hospital ( Site 0095) · National Cancer Centre Singapore ( Site 0097) · Oncocare Cancer Centre ( Site 0096) | 2017-10-09 – 2025-04-23 |
+| [NCT03143153](https://clinicaltrials.gov/study/NCT03143153) | A Study to Evaluate Efficacy in Subjects With Esophageal Cancer Treated With Nivolumab and Ipilimumab or Nivolumab Combined With Fluorouracil Plus Cis… | Phase 3 | Completed | 970 | Local Institution - 0033 · Local Institution - 0034 | 2017-06-29 – 2025-01-13 |
+| [NCT02135042](https://clinicaltrials.gov/study/NCT02135042) | Individualized Treatment in Treating Patients With Stage II-IVB Nasopharyngeal Cancer Based on EBV DNA | Phase 2/3 | Active Not Recruiting | 924 | National Cancer Centre Singapore | 2014-07-01 – 2034-01-01 |
+| [NCT05152147](https://clinicaltrials.gov/study/NCT05152147) | A Study of Zanidatamab in Combination With Chemotherapy Plus or Minus Tislelizumab in Patients With HER2-positive Advanced or Metastatic Gastric and E… | Phase 3 | Active Not Recruiting | 920 | National Cancer Center Singapore | 2021-12-02 – 2027-09-30 |
+| [NCT00457691](https://clinicaltrials.gov/study/NCT00457691) | Study Of FOLFIRI Chemotherapy With Or Without Sunitinib In Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 768 | Pfizer Investigational Site | 2007-06 – 2010-03 |
+| [NCT07621718](https://clinicaltrials.gov/study/NCT07621718) | Study of Zoldonrasib + Chemo of Investigator's Choice vs Placebo + Chemo of Investigator's Choice as First-line Treatment in Metastatic KRAS G12D-muta… | Phase 3 | Recruiting | 670 | Curie Oncology | 2026-05-22 – 2030-04-22 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 25 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-fluorouracil-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -157,6 +182,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Favlyxa (fluorouracil) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1daf714b-704c-4bcc-b6e0-6f0eb2bfe66b) |
 | 2026-12-01 | "&#124; Number of Approvals &#124; 3 registrations (all single-ingredient, all valid) &#124;" → &#124; Number of Approvals &#124; See the Number of Registrations row (current number and status) &#124; | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 3 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

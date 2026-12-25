@@ -78,6 +78,22 @@ Currently no related clinical trials registered.
 | [39372206](https://pubmed.ncbi.nlm.nih.gov/39372206/) | 2024 | Pharmacovigilance study | Frontiers in Pharmacology | Compares adverse event profiles of pralsetinib and selpercatinib using FDA adverse event reports. |
 | [41918669](https://pubmed.ncbi.nlm.nih.gov/41918669/) | 2026 | Case report | Cureus | Long-term management and targeted therapy of metastatic medullary thyroid carcinoma in MEN 2B with RET M918T mutation. |
 
+<!-- review:begin sg-lt-20261225-selpercatinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Selpercatinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04194944](https://clinicaltrials.gov/study/NCT04194944) | A Study of Selpercatinib (LY3527723) in Participants With Advanced or Metastatic RET Fusion-Positive Non-Small Cell Lung Cancer | Phase 3 | Active Not Recruiting | 261 | Tan Tock Seng Hospital | 2020-02-17 – 2030-06 |
+| [NCT04819100](https://clinicaltrials.gov/study/NCT04819100) | A Study of Selpercatinib After Surgery or Radiation in Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 3 | Active Not Recruiting | 152 | Parkway Cancer Centre - Gleneagles Hospital · Tan Tock Seng Hospital | 2021-12-20 – 2028-05 |
+| [NCT05324124](https://clinicaltrials.gov/study/NCT05324124) | A Study of the Effect of Food on Selpercatinib (LY3527723) in Healthy Participants | Phase 1 | Completed | 46 | Lilly Centre for Clinical Pharmacology | 2022-04-19 – 2022-06-22 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-selpercatinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -158,6 +174,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Retevmo (selpercatinib) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7fa848ba-a59c-4144-9f52-64d090f4d828) |
 | 2026-11-24 | Corrected dosage forms: "marketed in Singapore as TANSTRIVE capsules" → "marketed in Singapore as TANSTRIVE capsules and tablets" | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

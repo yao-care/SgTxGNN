@@ -72,6 +72,22 @@ The TxGNN deep-learning model produced no candidate indication with a score of 0
 | herpes simplex virus keratitis |
 | ventricular tachycardia |
 
+<!-- review:begin sg-lt-20261225-ganciclovir-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Ganciclovir as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02943057](https://clinicaltrials.gov/study/NCT02943057) | Topical 2% Ganciclovir Eye Drop for CMV Anterior Uveitis / Endotheliitis | Phase 4 | Completed | 25 | Singapore National Eye Centre | 2016-10 – 2024-11-30 |
+| [NCT02931539](https://clinicaltrials.gov/study/NCT02931539) | Efficacy and Safety Study of Maribavir Treatment Compared to Investigator-assigned Treatment in Transplant Recipients With Cytomegalovirus (CMV) Infec… | Phase 3 | Completed | 352 | Singapore General Hospital (SGH) | 2016-12-22 – 2020-08-17 |
+| [NCT01647529](https://clinicaltrials.gov/study/NCT01647529) | Topical Administration of 0.15% Ganciclovir Gel for CMV Anterior Uveitis / Endotheliitis | N/A | Completed | 29 | Singapore National Eye Centre | 2012-07 – 2014-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-ganciclovir-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -149,6 +165,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 3 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

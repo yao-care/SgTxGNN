@@ -72,6 +72,23 @@ No literature directly addresses eculizumab in cyclic hematopoiesis. Literature 
 - **Congenital neutropenia-myelofibrosis-nephromegaly syndrome (rank 4):** 20 publications were retrieved, mostly reviews on complement-mediated diseases (PNH, thrombotic microangiopathy, atypical hemolytic uremic syndrome, myasthenia gravis, CD59 deficiency). They appear to have been matched by drug or complement keywords, not disease relevance, and none address this syndrome.
 - **Primary release disorder of platelets (rank 10):** The only publication is a PNH case-based roundtable review (PMID 23271156, 2012), which does not address platelet release disorders.
 
+<!-- review:begin sg-lt-20261225-eculizumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Eculizumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02946463](https://clinicaltrials.gov/study/NCT02946463) | ALXN1210 (Ravulizumab) Versus Eculizumab in Complement Inhibitor Treatment-Naïve Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) | Phase 3 | Completed | 272 | Research Site | 2016-12-12 – 2023-02-28 |
+| [NCT04434092](https://clinicaltrials.gov/study/NCT04434092) | A Study Evaluating the Efficacy and Safety of Crovalimab Versus Eculizumab in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Not Previous… | Phase 3 | Active Not Recruiting | 210 | National University Hospital · Singapore General Hospital | 2020-10-08 – 2027-04-18 |
+| [NCT05133531](https://clinicaltrials.gov/study/NCT05133531) | A Study to Evaluate How Safe Pozelimab + Cemdisiran Combination Therapy is and How Well it Works in Adult Patients With Paroxysmal Nocturnal Hemoglobi… | Phase 3 | Completed | 202 | National University Hospital | 2022-08-01 – 2026-10-29 |
+| [NCT04432584](https://clinicaltrials.gov/study/NCT04432584) | A Study Evaluating the Safety, Pharmacokinetics, and Efficacy of Crovalimab Versus Eculizumab in Participants With Paroxysmal Nocturnal Hemoglobinuria… | Phase 3 | Active Not Recruiting | 190 | National University Hospital | 2020-09-30 – 2027-04-18 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-eculizumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -134,6 +151,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Soliris (eculizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

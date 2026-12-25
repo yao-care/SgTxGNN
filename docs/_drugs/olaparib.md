@@ -70,6 +70,26 @@ All of the TxGNN model's candidates for Olaparib (score ≥ 0.99) that can be tr
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-olaparib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Olaparib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03486873](https://clinicaltrials.gov/study/NCT03486873) | Long-term Safety and Efficacy Extension Study for Participants With Advanced Tumors Who Are Currently on Treatment or in Follow-up in a Pembrolizumab… | Phase 3 | Recruiting | 3500 | National Cancer Centre Singapore ( Site 2200) · National University Hospital-Haematology -Oncology Research Group ( Site 2201) | 2018-08-21 – 2043-08-04 |
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | National Cancer Centre Singapore ( Site 1700) | 2025-06-30 – 2034-12-29 |
+| [NCT06112379](https://clinicaltrials.gov/study/NCT06112379) | A Phase III Randomised Study to Evaluate Dato-DXd and Durvalumab for Neoadjuvant/Adjuvant Treatment of Triple-Negative or Hormone Receptor-low/HER2-ne… | Phase 3 | Active Not Recruiting | 1902 | Research Site | 2023-11-14 – 2032-09-23 |
+| [NCT04269200](https://clinicaltrials.gov/study/NCT04269200) | Durvalumab With or Without Olaparib as Maintenance Therapy After First-Line Treatment of Advanced and Recurrent Endometrial Cancer | Phase 3 | Active Not Recruiting | 805 | Research Site | 2020-05-05 – 2027-04-01 |
+| [NCT04729387](https://clinicaltrials.gov/study/NCT04729387) | Alpelisib Plus Olaparib in Platinum-resistant/Refractory, High-grade Serous Ovarian Cancer, With no Germline BRCA Mutation Detected | Phase 3 | Terminated | 358 | Novartis Investigative Site | 2021-07-22 – 2026-01-19 |
+| [NCT06160843](https://clinicaltrials.gov/study/NCT06160843) | Pembrolizumab and Olaparib Treatment for Relapsed or Refractory Peripheral T-Cell Lymphoma | Phase 2 | Recruiting | 24 | National Cancer Centre, Singapore | 2024-07-01 – 2028-01 |
+| [NCT03772561](https://clinicaltrials.gov/study/NCT03772561) | Phase I Study of AZD5363 + Olaparib + Durvalumab in Patients With Advanced or Metastatic Solid Tumor Malignancies | Phase 1 | Recruiting | 40 | National University Hospital | 2018-12-03 – 2026-12-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 7 trials found, 7 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-olaparib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -129,6 +149,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 7 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

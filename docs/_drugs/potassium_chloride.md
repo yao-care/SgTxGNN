@@ -83,6 +83,21 @@ The retrieved literature consists of case reports, cohort studies and reviews. N
 | [16076719](https://pubmed.ncbi.nlm.nih.gov/16076719/) | 2005 | Case report | Acta Oto-Laryngologica | Distal RTA with large vestibular aqueduct and hearing loss |
 | [34595212](https://pubmed.ncbi.nlm.nih.gov/34595212/) | 2021 | Case report | Case Rep Nephrol Dial | Type I RTA with severe hypokalaemia (K 1.6 mEq/L) treated with potassium chloride infusion |
 
+<!-- review:begin sg-lt-20261225-potassium_chloride-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Potassium Chloride as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00284128](https://clinicaltrials.gov/study/NCT00284128) | AVE7688 in Patients With Mild to Moderate Blood Pressure | Phase 2/3 | Completed | 1940 | Sanofi-Aventis Administrative Office | 2005-12 – 2008-03 |
+| [NCT07025928](https://clinicaltrials.gov/study/NCT07025928) | Salt Intake and Blood Pressure Control in Adults With Essential Hypertension | N/A | Recruiting | 190 | Jingfeng Sun | 2026-04-01 – 2030-07-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-potassium_chloride-1 -->
+
 ## Singapore Market Information
 
 The following are the main ones, covering the different dosage forms. The data compiled for this report contain no approved indication text for any of them.
@@ -188,6 +203,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "There are 20 valid single-ingredient licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 44 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

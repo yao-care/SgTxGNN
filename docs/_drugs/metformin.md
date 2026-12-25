@@ -75,6 +75,31 @@ Among the lower-ranked predictions, the only evidence was indirect:
 - Insulin replacement is the standard therapy, and metformin's insulin-sensitizing action would not be expected to compensate for absent beta cells.
 - This is preclinical and not clinical evidence. The other publication ([PMID 37160786](https://pubmed.ncbi.nlm.nih.gov/37160786/), 2023, *Acta Diabetologica*) concerns GLP-1 analogue therapy in rare genetic diseases and does not establish metformin efficacy.
 
+<!-- review:begin sg-lt-20261225-metformin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Metformin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01758380](https://clinicaltrials.gov/study/NCT01758380) | Vildagliptin Compared to Gliclazide as Dual Therapy With Metformin in Muslim Patients With Type 2 Diabetes Fasting During Ramadan | Phase 4 | Completed | 557 | Novartis Investigative Site | 2013-01 – 2013-09 |
+| [NCT05440591](https://clinicaltrials.gov/study/NCT05440591) | Effects of Dapagliflozin and Metformin on Vascular Function in Newly-Diagnosed Treatment-Naive Type 2 Diabetes | Phase 4 | Unknown | 150 | Tan Tock Seng Hospital | 2019-04-01 – 2023-05-10 |
+| [NCT02409238](https://clinicaltrials.gov/study/NCT02409238) | Insulin Resistance and Mild Cognitive Impairment (IRMCI) Study | Phase 4 | Terminated | 105 | SingHealth Polyclinics - Marine Parade Polyclinic | 2015-03-11 – 2019-12-31 |
+| [NCT00856284](https://clinicaltrials.gov/study/NCT00856284) | Efficacy and Safety of Alogliptin Plus Metformin Compared to Glipizide Plus Metformin in Patients With Type 2 Diabetes Mellitus | Phase 3 | Completed | 2639 | Singapore | 2009-03 – 2012-10 |
+| [NCT01106677](https://clinicaltrials.gov/study/NCT01106677) | The CANTATA-D Trial (CANagliflozin Treatment and Trial Analysis - DPP-4 Inhibitor Comparator Trial) | Phase 3 | Completed | 1284 | Singapore | 2010-05 – 2012-05 |
+| [NCT00261352](https://clinicaltrials.gov/study/NCT00261352) | GALLANT 14 Tesaglitazar vs. Metformin and Fenofibrate | Phase 3 | Terminated | 1000 | Research Site | 2005-03 – 2006-12 |
+| [NCT00313313](https://clinicaltrials.gov/study/NCT00313313) | A Study of Saxagliptin in Subjects With Type 2 Diabetes Who Have Inadequate Blood Sugar Control With Sulfonylureas | Phase 3 | Completed | 768 | Local Institution | 2006-04 – 2008-09 |
+| [NCT01137812](https://clinicaltrials.gov/study/NCT01137812) | The CANTATA-D2 Trial (CANagliflozin Treatment And Trial Analysis - DPP-4 Inhibitor Second Comparator Trial) | Phase 3 | Completed | 756 | Singapore | 2010-07 – 2012-03 |
+| [NCT00251953](https://clinicaltrials.gov/study/NCT00251953) | GALLANT 8 Tesaglitazar Add-on to Metformin | Phase 3 | Terminated | 555 | Research Site | 2004-07 – 2006-03 |
+| [NCT04267809](https://clinicaltrials.gov/study/NCT04267809) | Modulate Cellular Stress in the Immune Cells to Reduce Rate of Symptomatic Viral Infection | Phase 2 | Completed | 32 | Singhealth Investigational Medicine Unit | 2021-10-22 – 2023-07-31 |
+| [NCT03192293](https://clinicaltrials.gov/study/NCT03192293) | Metformin and Simvastatin in Addition to Fulvestrant | Phase 2 | Unknown | 28 | National University Hospital Singapore | 2017-01-20 – 2019-01-20 |
+| [NCT03503942](https://clinicaltrials.gov/study/NCT03503942) | The Pre-Diabetes Interventions and Continued Tracking to Ease-out Diabetes (Pre-DICTED) Program | N/A | Completed | 751 | Singapore General Hospital | 2017-12-30 – 2024-04-15 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 14 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-metformin-1 -->
+
 ## Singapore Market Information
 
 Approved indication text is not recorded in the licence data. The five main authorizations are listed below.
@@ -176,6 +201,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Metformin has 20 valid single-ingredient registrations in Singapore" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metformin Hydrochloride Er (metformin hydrochloride) prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dca884d-ec44-496f-9eeb-31fd8fa3f574) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 65 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

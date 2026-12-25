@@ -80,6 +80,20 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin sg-lt-20261225-spironolactone-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Spironolactone as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04327232](https://clinicaltrials.gov/study/NCT04327232) | Mineralocorticoid Antagonism to Stop Progression of Atrial Fibrillation (MONITOR-AF) Study | Phase 2 | Unknown | 184 | National University Hospital · Tan Tock Seng Hospital · Changi General Hospital and 1 more | 2018-05-23 – 2022-05-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 1 trials found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-spironolactone-1 -->
+
 ## Singapore Market Information
 
 The registrations are for single-ingredient oral spironolactone products; the Quick Overview and the table above show their current number and status. The licence records contain no approved indication text. The five listed below are a selection of the seven.
@@ -166,6 +180,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
 | 2026-12-01 | "Seven oral spironolactone products hold valid single-ingredient licences in Singapore, …" → The registrations are for single-ingredient oral spironolactone products; the Quick Ove… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 7 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -92,6 +92,25 @@ The prediction looks like a network association rather than a true pharmacologic
 
 ---
 
+<!-- review:begin sg-lt-20261225-entecavir-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Entecavir as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00410202](https://clinicaltrials.gov/study/NCT00410202) | Entecavir Plus Adefovir Combination Therapy Versus Entecavir Monotherapy vs Therapy With Adefovir Plus Lamivudine for Chronic Hepatitis B Infected Sub… | Phase 3 | Completed | 629 | Local Institution | 2008-03 – 2012-07 |
+| [NCT00065507](https://clinicaltrials.gov/study/NCT00065507) | Comparison of Entecavir to Adefovir in Chronic Hepatitis B Virus (HBV) Patients With Hepatic Decompensation | Phase 3 | Completed | 195 | Local Institution | 2003-08 – 2013-05 |
+| [NCT00096785](https://clinicaltrials.gov/study/NCT00096785) | Comparative Trial of Entecavir Versus Adefovir in the Treatment of Chronic Hepatitis B Infection | Phase 3 | Completed | 69 | Local Institution | 2004-12 – 2008-04 |
+| [NCT01204762](https://clinicaltrials.gov/study/NCT01204762) | Dose Ranging Study of Pegylated Interferon Lambda in Patients With Hepatitis B and Positive for the Hepatitis B e Antigen | Phase 2 | Completed | 197 | Local Institution | 2010-11 – 2013-12 |
+| [NCT00298363](https://clinicaltrials.gov/study/NCT00298363) | Study Comparing Tenofovir Disoproxil Fumarate (TDF), Emtricitabine (FTC)/TDF, and Entecavir (ETV) in the Treatment of Chronic HBV in Subjects With Dec… | Phase 2 | Completed | 112 | National University Hospital Dept. of Gastroenterology & Hepatology · Singapore General Hospital · Tan Tock Seng Hospital and 1 more | 2006-04 – 2011-04 |
+| [NCT02391805](https://clinicaltrials.gov/study/NCT02391805) | A Study of Treatment With RO6864018 in Virologically Suppressed Participants With Chronic Hepatitis B Virus (HBV) Infection | Phase 2 | Completed | 31 | Changi General Hospital | 2015-05-17 – 2017-10-16 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 6 trials found, 6 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-entecavir-1 -->
+
 ## Singapore Market Information
 
 Approved indication text is not available for these registrations. Five of them are listed below.
@@ -178,6 +197,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Entecavir has 17 valid single-ingredient registrations in Singapore, all film-coated oral tablets" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 19 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 6 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

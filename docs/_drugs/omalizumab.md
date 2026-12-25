@@ -76,6 +76,22 @@ The link to bronchitis is indirect. Some patients with chronic bronchitis or eos
 | [26466493](https://pubmed.ncbi.nlm.nih.gov/26466493/) | 2015 | Review | Masui | Preoperative management review that covers chronic bronchitis and mentions omalizumab only as one available option. |
 | [31478531](https://pubmed.ncbi.nlm.nih.gov/31478531/) | 2019 | Case report | J Investig Allergol Clin Immunol | Case of plastic bronchitis after bronchial thermoplasty. It gives no evidence of omalizumab efficacy. |
 
+<!-- review:begin sg-lt-20261225-omalizumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Omalizumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03580369](https://clinicaltrials.gov/study/NCT03580369) | A Phase III Study of Safety and Efficacy of Ligelizumab in the Treatment of CSU in Adolescents and Adults Inadequately Controlled With H1-antihistamin… | Phase 3 | Completed | 1072 | Novartis Investigative Site | 2018-10-17 – 2022-06-14 |
+| [NCT01264939](https://clinicaltrials.gov/study/NCT01264939) | A Safety Study of Xolair (Omalizumab) in Patients With Chronic Idiopathic Urticaria (CIU) Who Remain Symptomatic Despite Treatment With H1 Antihistami… | Phase 3 | Completed | 336 | Singapore | 2011-02 – 2012-11 |
+| [NCT01716754](https://clinicaltrials.gov/study/NCT01716754) | Efficacy and Safety of QGE031versus Placebo and Omalizumab in Patients Aged 18-75 Years With Asthma | Phase 2 | Completed | 471 | Novartis Investigative Site | 2012-12 – 2016-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-omalizumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -140,6 +156,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action text is not available in the data compiled for this report, so the description above rests on the known anti-IgE pharmacology and the recorded target, immunoglobulin heavy constant epsilon (IGHE)" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Omlyclo (omalizumab-igec) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dbd8709f-1636-45d9-ba94-5a3bc5f22f84) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 7 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

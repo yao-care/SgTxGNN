@@ -89,6 +89,26 @@ None of these publications studies pregabalin in tendinitis itself. All are indi
 
 ---
 
+<!-- review:begin sg-lt-20261225-pregabalin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Pregabalin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00156078](https://clinicaltrials.gov/study/NCT00156078) | A Study To Evaluate Pregabalin In Patients With Painful Diabetic Peripheral Neuropathy (DPN) | Phase 4 | Completed | 450 | Pfizer Investigational Site | 2005-01 – 2007-05 |
+| [NCT01838044](https://clinicaltrials.gov/study/NCT01838044) | Efficacy and Safety Study of Celecoxib and Pregabalin Compared With Celecoxib Monotherapy, in Patients With Chronic Low Back Pain Having a Neuropathic… | Phase 4 | Terminated | 180 | Raffles Hospital | 2013-10 – 2015-06 |
+| [NCT01061697](https://clinicaltrials.gov/study/NCT01061697) | Pregabalin and Radicular Pain Study (PARPS) | Phase 4 | Completed | 50 | Singapore General Hospital | 2008-01 – 2010-04 |
+| [NCT00280059](https://clinicaltrials.gov/study/NCT00280059) | Study Of The Safety And Efficacy Of Lyrica In The Treatment Of Newly Diagnosed Partial Epilepsy | Phase 3 | Completed | 660 | Pfizer Investigational Site | 2006-08 – 2010-04 |
+| [NCT01463306](https://clinicaltrials.gov/study/NCT01463306) | A 12-Month Study To Evaluate The Safety And Tolerability Of Pregabalin As Add-On Therapy In Pediatric Subjects 1 Month To 16 Years Of Age With Partial… | Phase 3 | Completed | 605 | National University Hospital · KK Women's and Children's Hospital | 2012-02-21 – 2019-08-22 |
+| [NCT01262677](https://clinicaltrials.gov/study/NCT01262677) | Once-A-Day Pregabalin For Partial Seizures | Phase 3 | Completed | 325 | National University Hospital · Singapore General Hospital | 2011-02-17 – 2012-08-01 |
+| [NCT01389596](https://clinicaltrials.gov/study/NCT01389596) | A Study of the Efficacy and Safety of Pregabalin as Add-On Therapy for Partial Onset Seizures in Children Ages 4-16 Years | Phase 3 | Completed | 295 | National University Hospital · KK Women's and Children's Hospital | 2011-09-27 – 2016-08-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 7 trials found, 7 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-pregabalin-1 -->
+
 ## Singapore Market Information
 
 The licence records contain no approved indication text. Five examples:
@@ -177,6 +197,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Pregabalin has 20 valid single-ingredient licences in Singapore, all oral capsules" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lyrica Cr (pregabalin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 63 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 7 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

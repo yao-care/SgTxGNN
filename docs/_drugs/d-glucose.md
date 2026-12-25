@@ -70,6 +70,31 @@ The TxGNN deep-learning model has no candidate with a score of 0.99 or higher fo
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-d-glucose-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name D-Glucose as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04286399](https://clinicaltrials.gov/study/NCT04286399) | Asian Diabetes Outcomes Prevention Trial | Phase 4 | Recruiting | 2400 | Singapore General Hospital (SGH) | 2019-07-01 – 2034-06-30 |
+| [NCT06028139](https://clinicaltrials.gov/study/NCT06028139) | Health Coaching, Continuous Glucose Monitoring and AI Mobile App in Diabetes | N/A | Unknown | 400 | Singapore General Hospital · National Heart Centre Singapore · Sengkang General Hospital | 2023-10-24 – 2024-12 |
+| [NCT04564911](https://clinicaltrials.gov/study/NCT04564911) | GLucose Monitoring Programme SingaporE, Phase 2 (GLiMPSE2) | N/A | Unknown | 206 | Pasir Ris Polyclinic · National Healthcare Group · National University Hospital | 2020-12-22 – 2023-12-30 |
+| [NCT07534670](https://clinicaltrials.gov/study/NCT07534670) | Early Pregnancy Lifestyle and Glucose Patterns: A Substudy of TOFFFY | N/A | Recruiting | 140 | KK Women's and Children's Hospital | 2026-05-01 – 2027-06-30 |
+| [NCT07371546](https://clinicaltrials.gov/study/NCT07371546) | Continuous Glucose Monitoring (CGM) in Prediabetes | N/A | Recruiting | 76 | Pasir Ris Polyclinic | 2025-10-16 – 2026-12 |
+| [NCT04653207](https://clinicaltrials.gov/study/NCT04653207) | The Dose Effects of Isomaltulose and Sucrose on Glycaemic and Insulinemic Response | N/A | Completed | 64 | Clinical Nutrition Research Centre | 2018-03-01 – 2020-10-28 |
+| [NCT06357728](https://clinicaltrials.gov/study/NCT06357728) | Continuous Glucose Monitoring Glycemic cHAracterization During Pregnancy | N/A | Recruiting | 60 | KK Women's and Children's Hospital | 2024-07-01 – 2026-12-01 |
+| [NCT01889628](https://clinicaltrials.gov/study/NCT01889628) | Study to Determine Ethnic Differences in the Glycaemic Response to Nutritional Formula Drinks | N/A | Completed | 52 | Clinical Nutrition Research Centre | 2013-06 – 2015-11 |
+| [NCT03837262](https://clinicaltrials.gov/study/NCT03837262) | GLucose Monitoring Programme SingaporeE (GLiMPSE) | N/A | Completed | 35 | Singapore General Hospital · KKH · Pasir Ris Polyclinic | 2019-03-25 – 2020-04-30 |
+| [NCT04871438](https://clinicaltrials.gov/study/NCT04871438) | Flash CONtinous Glucose Monitoring in TRansition to Outpatient: Libre for Type 2 Diabetes Mellitus (CONTROL-DM) | N/A | Unknown | 34 | Tan Tock Seng Hospital | 2021-11-10 – 2022-09-30 |
+| [NCT03646812](https://clinicaltrials.gov/study/NCT03646812) | Glycemic and Insulinemic Response of Pasta Products in Comparison to Asian Foods | N/A | Completed | 32 | Clinical Nutrition Research Centre | 2018-08-10 – 2020-06-01 |
+| [NCT02875275](https://clinicaltrials.gov/study/NCT02875275) | Liquid or Solid State of Food on Glycaemia, Lipaemia and Insulinaemia | N/A | Completed | 23 | Clinical Nutrition Reseach Centre | 2016-01-12 – 2016-06-27 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 18 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-d-glucose-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -148,6 +173,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 58 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

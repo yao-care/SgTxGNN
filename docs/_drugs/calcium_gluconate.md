@@ -70,6 +70,26 @@ The TxGNN model's candidates for Calcium Gluconate are all known uses, so there 
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-calcium_gluconate-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Calcium Gluconate as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00413712](https://clinicaltrials.gov/study/NCT00413712) | Effectiveness of Calcium Channel Blockers and Adenosine in the Emergency Management of SVT | Phase 4 | Completed | 206 | Singapore General Hospital | 1997-01 – 2001-03 |
+| [NCT07621718](https://clinicaltrials.gov/study/NCT07621718) | Study of Zoldonrasib + Chemo of Investigator's Choice vs Placebo + Chemo of Investigator's Choice as First-line Treatment in Metastatic KRAS G12D-muta… | Phase 3 | Recruiting | 670 | Curie Oncology | 2026-05-22 – 2030-04-22 |
+| [NCT01920568](https://clinicaltrials.gov/study/NCT01920568) | A Study to Compare Denosumab With Zoledronic Acid in Subjects With Bone Metastases From Solid Tumors | Phase 3 | Completed | 487 | GSK Investigational Site | 2013-08 – 2016-04 |
+| [NCT06997497](https://clinicaltrials.gov/study/NCT06997497) | A Clinical Study of Calderasib (MK-1084) With Targeted Therapy and Chemotherapy in People With Colorectal Cancer (MK-1084-012/KANDLELIT-012) | Phase 3 | Recruiting | 477 | National Cancer Centre Singapore ( Site 0650) | 2025-07-16 – 2030-10-27 |
+| [NCT01119144](https://clinicaltrials.gov/study/NCT01119144) | Polycaprolactone / Tricalcium Phosphate (PCL/TCP) v Titanium Orbital Implant : Randomised Trial | Phase 2 | Unknown | 80 | National University Hospital | 2010-04 – 2015-03 |
+| [NCT03327844](https://clinicaltrials.gov/study/NCT03327844) | Regenerative Endodontic Therapy (RET) for the Management of Immature Non-vital Permanent Teeth in Children | Phase 2 | Completed | 40 | School Dental Service, Health Promotion Board · National University Hospital | 2017-03-01 – 2021-07-31 |
+| [NCT04267809](https://clinicaltrials.gov/study/NCT04267809) | Modulate Cellular Stress in the Immune Cells to Reduce Rate of Symptomatic Viral Infection | Phase 2 | Completed | 32 | Singhealth Investigational Medicine Unit | 2021-10-22 – 2023-07-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 7 trials found, 7 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-calcium_gluconate-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -125,6 +145,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 7 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

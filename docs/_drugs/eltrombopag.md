@@ -81,6 +81,20 @@ These studies concern patients who happen to have HIV, not the treatment of HIV 
 | [24128106](https://pubmed.ncbi.nlm.nih.gov/24128106/) | 2013 | Case report | Farm Hosp | Eltrombopag for thrombocytopenia in two patients with chronic hepatitis C |
 | [28043314](https://pubmed.ncbi.nlm.nih.gov/28043314/) | 2016 | Case report | J Coll Physicians Surg Pak | Hepatitis B leading to megaloblastic anaemia and severe thrombocytopenia (background context, not an eltrombopag study) |
 
+<!-- review:begin sg-lt-20261225-eltrombopag-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Eltrombopag as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05653219](https://clinicaltrials.gov/study/NCT05653219) | A Study of Efficacy and Safety of Ianalumab Versus Placebo in Addition to Eltrombopag in Primary Immune Thrombocytopenia Patients Who Failed Steroids | Phase 3 | Active Not Recruiting | 152 | Novartis Investigative Site | 2023-02-02 – 2028-04-08 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 1 trials found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-eltrombopag-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -150,6 +164,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-20 | "Detailed mechanism-of-action text is also missing from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
 | 2026-12-01 | "Both licences are valid single-ingredient products, with oral film-coated tablets as th…" → The products in the table are single-ingredient oral film-coated tablets. The Quick Ove… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

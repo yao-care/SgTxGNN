@@ -72,6 +72,31 @@ Currently no related clinical trials registered for HIV infectious disease.
 | [42430506](https://pubmed.ncbi.nlm.nih.gov/42430506/) | 2026 | Preclinical / in vitro | JCI Insight | Studied the effect of estrogen, fulvestrant and HIV latency-reversing agents on ERα in CD4+ T cells. It supports a mechanistic link between ER signaling and HIV latency. |
 | [40343334](https://pubmed.ncbi.nlm.nih.gov/40343334/) | 2025 | Multi-cohort omics analysis | Research Square | Concerns HTLV-1-associated myelopathy, a different retroviral disease, not HIV. Only indirectly relevant. |
 
+<!-- review:begin sg-lt-20261225-fulvestrant-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Fulvestrant as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT01610284](https://clinicaltrials.gov/study/NCT01610284) | Phase III Study of BKM120/Placebo With Fulvestrant in Postmenopausal Patients With Hormone Receptor Positive HER2-negative Locally Advanced or Metasta… | Phase 3 | Completed | 1147 | Novartis Investigative Site | 2012-08-07 – 2019-04-19 |
+| [NCT06065748](https://clinicaltrials.gov/study/NCT06065748) | A Study to Evaluate Efficacy and Safety of Giredestrant Compared With Fulvestrant (Plus a CDK4/6 Inhibitor), in Participants With ER-Positive, HER2-Ne… | Phase 3 | Active Not Recruiting | 1050 | National University Hospital · National Cancer Centre | 2023-12-11 – 2029-02-12 |
+| [NCT07174336](https://clinicaltrials.gov/study/NCT07174336) | A Study of Tersolisib (LY4064809/STX-478) With Other Anti-Cancer Treatments in Participants With Advanced Breast Cancer With a Genetic Change (PIK3CA) | Phase 3 | Recruiting | 800 | National University Hospital · National Cancer Centre Singapore · Tan Tock Seng Hospital | 2025-12-22 – 2033-05 |
+| [NCT02422615](https://clinicaltrials.gov/study/NCT02422615) | Study of Efficacy and Safety of LEE011 in Men and Postmenopausal Women With Advanced Breast Cancer. | Phase 3 | Completed | 726 | Novartis Investigative Site | 2015-06-09 – 2023-01-11 |
+| [NCT05501886](https://clinicaltrials.gov/study/NCT05501886) | Gedatolisib Plus Fulvestrant With or Without Palbociclib vs Standard-of-Care for the Treatment of Patients With Advanced or Metastatic HR+/HER2- Breas… | Phase 3 | Active Not Recruiting | 701 | Curie Oncology · ICON SOC Farrer Park Medical Clinic · OncoCare Cancer Centre and 2 more | 2022-12-08 – 2026-12-31 |
+| [NCT05696626](https://clinicaltrials.gov/study/NCT05696626) | Evaluation of Lasofoxifene Combined With Abemaciclib Compared With Fulvestrant Combined With Abemaciclib in Locally Advanced or Metastatic ER+/HER2- B… | Phase 3 | Recruiting | 600 | Curie Oncology | 2023-10-31 – 2028-04 |
+| [NCT06982521](https://clinicaltrials.gov/study/NCT06982521) | Phase 3 Study of RLY-2608 + Fulvestrant vs Capivasertib + Fulvestrant as Treatment for Locally Advanced or Metastatic PIK3CA-mutant HR+/HER2- Breast C… | Phase 3 | Recruiting | 540 | Raffles Hospital · Curie Oncology (Farrer) | 2025-08-26 – 2031-12-31 |
+| [NCT05306340](https://clinicaltrials.gov/study/NCT05306340) | A Study Evaluating the Efficacy and Safety of Giredestrant Plus Everolimus Compared With the Physician's Choice of Endocrine Therapy Plus Everolimus i… | Phase 3 | Active Not Recruiting | 373 | National University Hospital · Oncocare Cancer Centre | 2022-08-03 – 2027-06-15 |
+| [NCT04191499](https://clinicaltrials.gov/study/NCT04191499) | A Study Evaluating the Efficacy and Safety of Inavolisib + Palbociclib + Fulvestrant vs Placebo + Palbociclib + Fulvestrant in Participants With PIK3C… | Phase 2/3 | Active Not Recruiting | 325 | National University Hospital · National Cancer Centre | 2020-01-29 – 2027-11-15 |
+| [NCT03056755](https://clinicaltrials.gov/study/NCT03056755) | Study Assessing the Efficacy and Safety of Alpelisib Plus Fulvestrant or Letrozole, Based on Prior Endocrine Therapy, in Patients With PIK3CA Mutant,… | Phase 2 | Completed | 383 | Novartis Investigative Site | 2017-08-29 – 2024-11-12 |
+| [NCT01437566](https://clinicaltrials.gov/study/NCT01437566) | Study of GDC-0941 or GDC-0980 With Fulvestrant Versus Fulvestrant in Advanced or Metastatic Breast Cancer in Participants Resistant to Aromatase Inhib… | Phase 2 | Completed | 318 | Singapore | 2011-10 – 2016-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 23 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-fulvestrant-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -160,6 +185,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-12-01 | Removed: "All 8 are single-ingredient products, and none is cancelled" | Corrected (revised 2026-12-01; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 9 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

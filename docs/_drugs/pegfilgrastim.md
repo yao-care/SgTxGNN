@@ -69,6 +69,22 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin sg-lt-20261225-pegfilgrastim-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Pegfilgrastim as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03036488](https://clinicaltrials.gov/study/NCT03036488) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs Placebo Plus Chemotherapy as Neoadjuvant Therapy and Pembrolizumab vs Placebo as Adjuvant Therap… | Phase 3 | Completed | 1174 | National Cancer Centre Singapore ( Site 2600) | 2017-03-07 – 2025-10-14 |
+| [NCT05870748](https://clinicaltrials.gov/study/NCT05870748) | REFRaME-O1: A Study to Investigate the Efficacy and Safety of Luveltamab Tazevibulin Versus Investigator's Choice (IC) Chemotherapy in Women With Ovar… | Phase 2/3 | Terminated | 600 | Curie Centre, Oncology centre · National University Cancer Institute (NCIS) · National Cancer Center Singapore | 2023-07-12 – 2025-08-26 |
+| [NCT06690775](https://clinicaltrials.gov/study/NCT06690775) | CATALINA-2: A Clinical Study of TORL-1-23 in Platinum-resistant Ovarian Cancer. | Phase 2 | Active Not Recruiting | 230 | National University Cancer Institute · National Cancer Centre · Curie Oncology (Farrer) | 2024-11-20 – 2027-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-pegfilgrastim-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -134,6 +150,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Armlupeg (pegfilgrastim-unne) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c48fe1a7-63d7-4dce-bb53-a913cb0ade83) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 3 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -81,6 +81,31 @@ The clinical picture is less encouraging. A review notes that single-agent dasat
 | [27566104](https://pubmed.ncbi.nlm.nih.gov/27566104/) | 2016 | In vitro | Neoplasia | Microenvironmental stress activates Src-dependent invadopodia and migration in Ewing sarcoma |
 | [31521948](https://pubmed.ncbi.nlm.nih.gov/31521948/) | 2019 | In vitro | Neoplasia | Tenascin C and Src cooperate to promote invadopodia formation in Ewing sarcoma |
 
+<!-- review:begin sg-lt-20261225-dasatinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Dasatinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04877522](https://clinicaltrials.gov/study/NCT04877522) | Asciminib Roll-over Study | Phase 4 | Recruiting | 347 | Novartis Investigative Site | 2022-08-30 – 2030-08-30 |
+| [NCT00123474](https://clinicaltrials.gov/study/NCT00123474) | Chronic Myelogenous Leukemia (CML) - Follow on: Study of BMS-354825 in Subjects With CML | Phase 3 | Completed | 724 | Local Institution | 2005-07 – 2014-07 |
+| [NCT00123487](https://clinicaltrials.gov/study/NCT00123487) | Advanced Chronic Myelogenous Leukemia (CML) - Follow On: Study of BMS-354825 in Subjects With CML | Phase 3 | Completed | 638 | Local Institution | 2005-06 – 2013-06 |
+| [NCT00481247](https://clinicaltrials.gov/study/NCT00481247) | A Phase III Study of Dasatinib vs Imatinib in Patients With Newly Diagnosed Chronic Phase Chronic Myeloid Leukemia | Phase 3 | Completed | 547 | Local Institution | 2007-09 – 2015-12 |
+| [NCT04971226](https://clinicaltrials.gov/study/NCT04971226) | A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP | Phase 3 | Active Not Recruiting | 405 | Novartis Investigative Site | 2021-10-06 – 2031-01-18 |
+| [NCT06336395](https://clinicaltrials.gov/study/NCT06336395) | Ma-Spore ALL 2020 Study | Phase 2 | Recruiting | 500 | KK Women's and Children's Hospital | 2020-03-04 – 2030-03 |
+| [NCT00101660](https://clinicaltrials.gov/study/NCT00101660) | Study of BMS-354825 (Dasatinib) in Patients With Chronic Myeloid Leukemia Who Are Either Resistant or Intolerant to Imatinib | Phase 2 | Completed | 387 | Local Institution | 2005-02 – 2008-04 |
+| [NCT00101647](https://clinicaltrials.gov/study/NCT00101647) | Study of Dasatinib (BMS-354825) in Patients With Accelerated Phase Chronic Myeloid Leukemia | Phase 2 | Completed | 197 | Local Institution | 2004-12 – 2008-03 |
+| [NCT00103844](https://clinicaltrials.gov/study/NCT00103844) | Dasatinib (BMS-354835) Versus Imatinib Mesylate in Subjects With Chronic Myeloid Leukemia | Phase 2 | Completed | 150 | Local Institution | 2005-02 – 2008-03 |
+| [NCT00777036](https://clinicaltrials.gov/study/NCT00777036) | A Phase II Study of Dasatinib in Children and Adolescents With Newly Diagnosed Chronic Phase Chronic Myelogenous Leukemia (CML) or With Ph+ Leukemias… | Phase 2 | Completed | 133 | Local Institution - 0071 · Local Institution | 2009-03-20 – 2025-01-27 |
+| [NCT00101816](https://clinicaltrials.gov/study/NCT00101816) | Dasatinib (BMS-354825) in Subjects With Myeloid Blast Phase Chronic Myeloid Leukemia Resistant to or Intolerant of Imatinib Mesylate | Phase 2 | Completed | 124 | Local Institution | 2004-12 – 2008-03 |
+| [NCT02081378](https://clinicaltrials.gov/study/NCT02081378) | A Phase I Study of Oral Asciminib (ABL001) in Patients With CML or Ph+ ALL | Phase 1 | Completed | 326 | Novartis Investigative Site | 2014-04-24 – 2023-03-14 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 13 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-dasatinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -164,6 +189,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sprycel (dasatinib) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4764f37b-c9e6-4ede-bcc2-8a03b7c521df) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 16 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

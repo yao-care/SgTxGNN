@@ -67,6 +67,22 @@ Currently no related clinical trials registered.
 
 Currently no related literature available for classic stiff person syndrome.
 
+<!-- review:begin sg-lt-20261225-vildagliptin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Vildagliptin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00894868](https://clinicaltrials.gov/study/NCT00894868) | Effect of Vildagliptin on Left Ventricular Function in Patients With Type 2 Diabetes and Congestive Heart Failure | Phase 4 | Completed | 798 | Novartis Investigative Site | 2009-05 – 2012-08 |
+| [NCT01758380](https://clinicaltrials.gov/study/NCT01758380) | Vildagliptin Compared to Gliclazide as Dual Therapy With Metformin in Muslim Patients With Type 2 Diabetes Fasting During Ramadan | Phase 4 | Completed | 557 | Novartis Investigative Site | 2013-01 – 2013-09 |
+| [NCT01582230](https://clinicaltrials.gov/study/NCT01582230) | Efficacy and Safety of Vildagliptin 50mg Bid as an add-on Therapy to Insulin With or Without Metformin, in Patients With Type 2 Diabetes Mellitus | Phase 3 | Completed | 293 | Novartis Investigative Site | 2012-04 – 2013-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-vildagliptin-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -143,6 +159,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "All four are valid registrations, and all are for oral use" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL142703 (vildagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142703) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

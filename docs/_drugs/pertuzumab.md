@@ -82,6 +82,23 @@ Endocrine-therapy combinations are being explored in this subgroup. Examples are
 | [30922805](https://pubmed.ncbi.nlm.nih.gov/30922805/) | 2019 | Phase IIIb trial | Clin Breast Cancer | SAPPHIRE: pertuzumab + subcutaneous trastuzumab + taxane in HER2-positive metastatic breast cancer; safety and tolerability |
 | [41401771](https://pubmed.ncbi.nlm.nih.gov/41401771/) | 2026 | RCT | ESMO Open | Phase III equivalence of pertuzumab biosimilar TQB2440 vs reference pertuzumab in HER2-positive, ER/PgR-negative disease |
 
+<!-- review:begin sg-lt-20261225-pertuzumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Pertuzumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | National University Hospital; National University Cancer Institute, Singapore (NCIS) · National Cancer Centre; Medical Oncology | 2014-01-31 – 2021-06-04 |
+| [NCT00567190](https://clinicaltrials.gov/study/NCT00567190) | A Study to Evaluate Pertuzumab + Trastuzumab + Docetaxel vs. Placebo + Trastuzumab + Docetaxel in Previously Untreated HER2-Positive Metastatic Breast… | Phase 3 | Completed | 808 | National University Hospital; National University Cancer Institute, Singapore (NCIS) · National Cancer Centre; Medical Oncology | 2008-02-12 – 2018-11-23 |
+| [NCT05415215](https://clinicaltrials.gov/study/NCT05415215) | A Study to Evaluate Patient Preference for Home Administration of Fixed-Dose Combination of Pertuzumab and Trastuzumab for Subcutaneous Administration… | Phase 3 | Completed | 346 | National Cancer Centre · Tan Tock Seng Hospital | 2022-07-05 – 2025-11-07 |
+| [NCT02205047](https://clinicaltrials.gov/study/NCT02205047) | Neoadjuvant Study Using Trastuzumab or Trastuzumab With Pertuzumab in Gastric or Gastroesophageal Junction Adenocarcinoma | Phase 2 | Completed | 172 | National Cancer Centre Singapore | 2015-07-15 – 2024-12-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-pertuzumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -157,6 +174,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Perjeta (pertuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 3 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

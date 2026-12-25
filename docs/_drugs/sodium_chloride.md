@@ -70,6 +70,25 @@ The TxGNN model produced no candidate for Sodium Chloride with a score of 0.99 o
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-sodium_chloride-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Sodium Chloride as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03401398](https://clinicaltrials.gov/study/NCT03401398) | Stress Hydrocortisone In Pediatric Septic Shock | Phase 3 | Active Not Recruiting | 500 | KK Women's and Children's Hospital | 2019-03-11 – 2026-12-31 |
+| [NCT01262196](https://clinicaltrials.gov/study/NCT01262196) | Phase IIb Study of MP4OX in Traumatic Hemorrhagic Shock Patients | Phase 2 | Completed | 348 | National University Hospital · Singapore General Hospital · Tan Tock Seng Hospital | 2011-05 – 2012-11 |
+| [NCT03231683](https://clinicaltrials.gov/study/NCT03231683) | Use of S+Ketamine During Target-Controlled Intravenous Anaesthesia After Abdominal Hysterectomy | Phase 2 | Completed | 90 | Kk Women'S and Children'S Hospital | 2014-03 – 2016-05 |
+| [NCT03711903](https://clinicaltrials.gov/study/NCT03711903) | Evaluation of CN-105 in Subject With Acute Supratentorial Intracerebral Hemorrhage | Phase 2 | Completed | 60 | National Neuroscience Institute | 2019-03-24 – 2022-06-16 |
+| [NCT07547228](https://clinicaltrials.gov/study/NCT07547228) | A Study of PRL3-zumab in Neovascular Age-related Macular Degeneration (nAMD) | Phase 1/2 | Recruiting | 15 | NUHS Department of Ophthalmology | 2025-10-11 – 2027-07-07 |
+| [NCT07397754](https://clinicaltrials.gov/study/NCT07397754) | Sodium-rich COndiments Unifying Health and Taste | N/A | Recruiting | 32 | Clinical Nutrition Research Centre | 2025-09-22 – 2026-09-22 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 6 trials found, 6 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-sodium_chloride-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -155,6 +174,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 79 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 6 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

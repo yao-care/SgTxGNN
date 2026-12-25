@@ -68,6 +68,25 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Botulinum To
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-botulinum_toxin_type_a-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Botulinum Toxin Type A as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00234546](https://clinicaltrials.gov/study/NCT00234546) | Asian Botulinum Clinical Trial Designed for Early Stroke Spasticity | Phase 4 | Completed | 162 | TTSH Rehabilitation Centre | 2003-02 – 2007-10 |
+| [NCT02321436](https://clinicaltrials.gov/study/NCT02321436) | Study to Assess Impact of Dysport Injections Early After Stroke on Upper Limb Spasticity Progression | Phase 4 | Completed | 42 | TTSH Rehabilitation Centre Ang Mo Kio Community Hospital | 2014-12 – 2016-03 |
+| [NCT00876447](https://clinicaltrials.gov/study/NCT00876447) | A Long-term Follow-up Study of Botulinum Toxin Type A in Patients With Overactive Bladder as a Result of Spinal Injury or Multiple Sclerosis | Phase 3 | Completed | 397 | Singapore | 2009-01-01 – 2013-09-04 |
+| [NCT00461292](https://clinicaltrials.gov/study/NCT00461292) | Safety and Efficacy Study of Botulinum Toxin Type A for the Treatment of Neurogenic Overactive Bladder | Phase 3 | Completed | 275 | Singapore | 2007-05 – 2010-04 |
+| [NCT04274608](https://clinicaltrials.gov/study/NCT04274608) | Intra-gastric Fundal and Body Injection of Botulinum Toxin A for Weight Loss, a Randomized Controlled Trial | Phase 2/3 | Unknown | 18 | Tan Tock Seng Hospital | 2020-01-01 – 2022-07 |
+| [NCT00564681](https://clinicaltrials.gov/study/NCT00564681) | Study to Evaluate Safety, Efficacy of Botulinum Toxin Type A in Patients With Cervical Dystonia | Phase 2 | Completed | 242 | Singapore | 2007-12 – 2009-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 6 trials found, 6 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-botulinum_toxin_type_a-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -114,6 +133,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 6 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

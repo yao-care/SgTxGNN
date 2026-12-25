@@ -101,6 +101,31 @@ Only trials with direct or partial relevance are listed first. Most of the other
 
 ---
 
+<!-- review:begin sg-lt-20261225-irinotecan-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Irinotecan as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02753127](https://clinicaltrials.gov/study/NCT02753127) | A Study of Napabucasin (BBI-608) in Combination With FOLFIRI in Adult Patients With Previously Treated Metastatic Colorectal Cancer | Phase 3 | Completed | 1253 | National University Cancer Institute · National Cancer Centre · Raffles Hospital | 2016-06 – 2021-05-12 |
+| [NCT00154102](https://clinicaltrials.gov/study/NCT00154102) | Cetuximab Combined With Irinotecan in First-line Therapy for Metastatic Colorectal Cancer (CRYSTAL) | Phase 3 | Completed | 1221 | Research Site | 2004-05 – 2011-03 |
+| [NCT00457691](https://clinicaltrials.gov/study/NCT00457691) | Study Of FOLFIRI Chemotherapy With Or Without Sunitinib In Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 768 | Pfizer Investigational Site | 2007-06 – 2010-03 |
+| [NCT06459180](https://clinicaltrials.gov/study/NCT06459180) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) Monotherapy Versus Treatment of Physician's Choice as Second-line Treatment for Participants With… | Phase 3 | Active Not Recruiting | 686 | National University Hospital ( Site 3301) · National Cancer Centre Singapore ( Site 3300) | 2024-07-24 – 2028-06-15 |
+| [NCT07621718](https://clinicaltrials.gov/study/NCT07621718) | Study of Zoldonrasib + Chemo of Investigator's Choice vs Placebo + Chemo of Investigator's Choice as First-line Treatment in Metastatic KRAS G12D-muta… | Phase 3 | Recruiting | 670 | Curie Oncology | 2026-05-22 – 2030-04-22 |
+| [NCT04697628](https://clinicaltrials.gov/study/NCT04697628) | Tisotumab Vedotin vs Chemotherapy in Recurrent or Metastatic Cervical Cancer | Phase 3 | Completed | 502 | National University Hospital · National Cancer Centre Singapore | 2021-02-22 – 2026-01-15 |
+| [NCT05319730](https://clinicaltrials.gov/study/NCT05319730) | A Study to Evaluate Investigational Agents With or Without Pembrolizumab (MK-3475) in Participants With Advanced Esophageal Cancer Previously Exposed… | Phase 1/2 | Recruiting | 230 | National University Hospital ( Site 3800) | 2023-05-16 – 2029-04-10 |
+| [NCT06219941](https://clinicaltrials.gov/study/NCT06219941) | AZD0901 in Participants With Advanced Solid Tumours Expressing Claudin18.2 | Phase 2 | Recruiting | 226 | Research Site | 2023-12-13 – 2027-06-28 |
+| [NCT07415031](https://clinicaltrials.gov/study/NCT07415031) | A Solid Tumor Study for Long Term Treatment of Cancer Patients Who Participated in Adagrasib Studies | Phase 2 | Recruiting | 170 | National Cancer Centre Singapore | 2026-05-06 – 2028-02-16 |
+| [NCT05342636](https://clinicaltrials.gov/study/NCT05342636) | A Study of Combination Therapies With or Without Pembrolizumab (MK-3475) and/or Chemotherapy in Participants With Advanced Esophageal Cancer (MK-3475-… | Phase 1/2 | Completed | 90 | National University Hospital ( Site 1800) | 2022-07-27 – 2025-12-05 |
+| [NCT01084330](https://clinicaltrials.gov/study/NCT01084330) | Phase II Trial of AUY922 vs. Comparators in Advanced Gastric Cancer | Phase 2 | Completed | 68 | Novartis Investigative Site | 2010-04 – 2012-05 |
+| [NCT05381038](https://clinicaltrials.gov/study/NCT05381038) | Optimizing and Personalising Azacitidine Combination Therapy for Treating Solid Tumours QPOP and CURATE.AI | Phase 1/2 | Recruiting | 10 | National University Hospital | 2023-02-13 – 2027-04-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 17 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-irinotecan-1 -->
+
 ## Singapore Market Information
 
 The registrations are for single-ingredient products. The Quick Overview and the table above show the current number and status of HSA registrations. Approved-indication text is not available in the licence records.
@@ -216,6 +241,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Corrected: "Six further irinotecan licences are registered (…)" → "All irinotecan licences …" | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-01 | "All 11 licences are single-ingredient products with valid status." → The registrations are for single-ingredient products. The Quick Overview and the table … | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 11 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

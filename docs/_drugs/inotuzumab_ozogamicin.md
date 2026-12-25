@@ -70,6 +70,25 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Inotuzumab O
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-inotuzumab_ozogamicin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Inotuzumab Ozogamicin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03677596](https://clinicaltrials.gov/study/NCT03677596) | A Study Of Two Inotuzumab Ozogamicin Doses in Relapsed/ Refractory Acute Lymphoblastic Leukemia Transplant Eligible Patients | Phase 4 | Completed | 102 | National University Hospital · Raffles Hospital · Raffles Radiology | 2019-07-01 – 2023-05-26 |
+| [NCT01232556](https://clinicaltrials.gov/study/NCT01232556) | A Study Of Inotuzumab Ozogamicin Plus Rituximab For Relapsed/Refractory Aggressive Non-Hodgkin Lymphoma Patients Who Are Not Candidates For Intensive… | Phase 3 | Terminated | 338 | National University Hospital · Singapore General Hospital | 2011-04-04 – 2014-03-28 |
+| [NCT01564784](https://clinicaltrials.gov/study/NCT01564784) | A Study Of Inotuzumab Ozogamicin Versus Investigator's Choice Of Chemotherapy In Patients With Relapsed Or Refractory Acute Lymphoblastic Leukemia | Phase 3 | Completed | 326 | National University Hospital/National University Cancer Institute Singapore (NCIS) · Singapore General Hospital | 2012-08-02 – 2017-01-04 |
+| [NCT00868608](https://clinicaltrials.gov/study/NCT00868608) | Study Evaluating Inotuzumab Ozogamicin (CMC-544) In Indolent Non-Hodgkins Lymphoma | Phase 2 | Completed | 81 | Singapore General Hospital | 2009-07-30 – 2013-06-27 |
+| [NCT00867087](https://clinicaltrials.gov/study/NCT00867087) | Study Evaluating Inotuzumab Ozogamicin (CMC-544) Plus Rituximab In Diffuse Large B-Cell Non-Hodgkin's Lymphoma | Phase 2 | Completed | 64 | Singapore General Hospital | 2009-06-08 – 2012-10-31 |
+| [NCT01055496](https://clinicaltrials.gov/study/NCT01055496) | Study Evaluating Chemotherapy in Combination With Inotuzumab Ozogamicin In Subjects With Non-Hodgkin's Lymphoma | Phase 1 | Completed | 103 | Singapore General Hospital | 2010-03 – 2014-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 6 trials found, 6 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-inotuzumab_ozogamicin-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -128,6 +147,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 6 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

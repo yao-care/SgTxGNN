@@ -78,6 +78,20 @@ These findings are early. They show feasibility and biological plausibility, not
 | [7368083](https://pubmed.ncbi.nlm.nih.gov/7368083/) | 1980 | Preclinical | Surgery | Reduced platelet deposition in rabbit arteries after temporary occlusion |
 | [14168822](https://pubmed.ncbi.nlm.nih.gov/14168822/) | 1964 | Historical report | The Practitioner | Parenteral magnesium sulphate in arterial disease (no abstract available) |
 
+<!-- review:begin sg-lt-20261225-magnesium_sulfate-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Magnesium Sulfate as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01226069](https://clinicaltrials.gov/study/NCT01226069) | Effectiveness of Topical Glycerine Sulphate Paste, Hirudoid Cream and Nil Application on Superficial Phlebitis | N/A | Completed | 147 | Tan Tock Seng Hospital | 2009-11 – 2010-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 1 trials found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-magnesium_sulfate-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -152,6 +166,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-01 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

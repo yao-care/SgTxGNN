@@ -91,6 +91,28 @@ Other predictions (hepatitis E, hepatitis A, tick-borne flavivirus diseases, and
 | [32548156](https://pubmed.ncbi.nlm.nih.gov/32548156/) | 2020 | Cohort | World J Clin Cases | Cytokine levels predict virological response during peginterferon alfa-2a therapy |
 | [26188762](https://pubmed.ncbi.nlm.nih.gov/26188762/) | 2016 | Review | J Formos Med Assoc | Perspectives on dual HBV/HCV infection in Taiwan, including peginterferon and ribavirin combination therapy |
 
+<!-- review:begin sg-lt-20261225-peginterferon_alfa-2a-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Peginterferon Alfa-2A as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00435825](https://clinicaltrials.gov/study/NCT00435825) | A Study of PEGASYS (Peginterferon Alfa-2a (40KD)) in Patients With Hepatitis Be Antigen (HBeAg) Positive Chronic Hepatitis B (CHB). | Phase 4 | Completed | 551 | Singapore | 2007-03 – 2010-12 |
+| [NCT00927082](https://clinicaltrials.gov/study/NCT00927082) | A Follow-Up Study to WV19432, to Evaluate Long Term Post-Treatment Effects of PEGASYS (Peginterferon Alfa-2a(40KD))in Patients With HBeAg Positive Chr… | Phase 4 | Completed | 383 | Singapore | 2009-04 – 2014-11 |
+| [NCT00411385](https://clinicaltrials.gov/study/NCT00411385) | Efficacy of Albumin Interferon Alfa-2b With Ribavirin Compared to Peg-IFN Alfa-2a With Ribavirin in IFN Naive Patients Geno2/3 | Phase 3 | Completed | 933 | National University Hospital · Singapore General Hospital · Tan Tock Seng Hospital and 1 more | 2007-02 – 2008-10 |
+| [NCT01616524](https://clinicaltrials.gov/study/NCT01616524) | Safety and Efficacy Study of Pegylated Interferon Lambda With and Without Daclatasvir, Compared to Pegylated Interferon Alfa, Plus Ribavirin in Subjec… | Phase 3 | Completed | 880 | Local Institution | 2012-07 – 2014-09 |
+| [NCT02992704](https://clinicaltrials.gov/study/NCT02992704) | Peg-interferon for Inactive Chronic Hepatitis B Carriers | Phase 2/3 | Completed | 90 | National University Hospital | 2016-08 – 2020-01 |
+| [NCT02573025](https://clinicaltrials.gov/study/NCT02573025) | A Bioequivalence Study of Pegylated Interferon Alfa-2a (PEG-IFN Alfa-2a) Benzyl Alcohol (BA)-Free Formulation Versus PEG-IFN Alfa-2a (Pegasys) Followi… | Phase 1 | Completed | 277 | SingHealth Investigational Medicine Unit; Haematology · Changi General Hospital- Parent; Department of Rheumatology | 2015-09-17 – 2016-04-11 |
+| [NCT02401737](https://clinicaltrials.gov/study/NCT02401737) | Dose-Ranging Study to Assess the Safety, PK and Initial Antiviral Efficacy of NVR 3-778 in Chronic HBV Patients | Phase 1 | Completed | 58 | Singapore | 2015-01-31 – 2016-05-18 |
+| [NCT00962871](https://clinicaltrials.gov/study/NCT00962871) | A Study of Early Immunologic Response in Asian Patients With Chronic Hepatitis B, Treated With Pegasys (Peginterferon Alfa-2a (40KD)), Nucleoside Anal… | Phase 1 | Completed | 30 | Singapore | 2009-08 – 2012-02 |
+| [NCT00962975](https://clinicaltrials.gov/study/NCT00962975) | A Study of Pegasys Monotherapy in Patients With Chronic Hepatitis B Who Have Participated in Previous Studies | Phase 1 | Completed | 29 | Singapore | 2009-09 – 2013-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 9 trials found, 9 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-peginterferon_alfa-2a-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -166,6 +188,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pegasys (peginterferon alfa-2a) prescribing information, pharmaand GmbH](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9290e5b-6d40-2318-e053-2995a90a9916) |
 | 2026-12-01 | "Both licences are valid, single-ingredient products held by F. Hoffmann-La Roche Ltd." → The products in the table are single-ingredient products held by F. Hoffmann-La Roche L… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 9 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -59,6 +59,22 @@ According to the Mechanism of Action section of the US FDA-approved prescribing 
 
 Alopecia mucinosa is an inflammatory hair follicle disorder. The model's high score likely reflects network proximity to other inflammatory alopecias, so an anti-inflammatory drug is conceptually plausible. However, no clinical trials or literature were found for this specific disease, so any benefit remains a computational inference and has not been tested in patients.
 
+<!-- review:begin sg-lt-20261225-methylprednisolone-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Methylprednisolone as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | National University Hospital ( Site 3702) · National Cancer Centre Singapore ( Site 3701) | 2025-01-27 – 2032-03-29 |
+| [NCT00348413](https://clinicaltrials.gov/study/NCT00348413) | Thyroid Treatment Trial | N/A | Completed | 80 | Singapore National Centre | 2003-06 – 2008-07 |
+| [NCT01267201](https://clinicaltrials.gov/study/NCT01267201) | A Study Comparing Drug Availability Of Methylprednisolone In Liquid Form Versus Methylprednisolone In Tablet Form | Phase 1 | Completed | 24 | Pfizer Investigational Site | 2010-11 – 2010-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-methylprednisolone-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -140,6 +156,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Both licences are currently valid, and both are for injectable formulations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: methylprednisolone prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97256c7e-5694-4148-926f-594b9d5c34f4) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,24 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin sg-lt-20261225-ramucirumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Ramucirumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01170663](https://clinicaltrials.gov/study/NCT01170663) | A Study of Paclitaxel With or Without Ramucirumab (IMC-1211B) in Metastatic Gastric Adenocarcinoma | Phase 3 | Completed | 665 | ImClone Investigational Site | 2010-12 – 2017-02 |
+| [NCT04704934](https://clinicaltrials.gov/study/NCT04704934) | Trastuzumab Deruxtecan for Subjects With HER2-Positive Gastric Cancer or Gastro-Esophageal Junction Adenocarcinoma After Progression on or After a Tra… | Phase 3 | Active Not Recruiting | 490 | National Univ Cancer Inst SGP · National Cancer Centre Singapore | 2021-05-21 – 2026-08-31 |
+| [NCT05002127](https://clinicaltrials.gov/study/NCT05002127) | A Study of Evorpacept (ALX148) in Patients With Advanced HER2+ Gastric Cancer (ASPEN-06) | Phase 2/3 | Completed | 127 | National Cancer Centre Singapore · Icon Cancer Centre Farrer Park | 2022-01-15 – 2026-06-30 |
+| [NCT07098338](https://clinicaltrials.gov/study/NCT07098338) | A Study of Novel Combinations in Non-Small Cell Lung Cancer (NSCLC) | Phase 2 | Recruiting | 278 | Research Site | 2025-08-07 – 2029-04-06 |
+| [NCT03798626](https://clinicaltrials.gov/study/NCT03798626) | Gevokizumab With Standard of Care Anti-cancer Therapies for Metastatic Colorectal, Gastroesophageal, and Renal Cancers | Phase 1 | Completed | 167 | Novartis Investigative Site | 2019-05-22 – 2025-02-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-ramucirumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -152,6 +170,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyramza (ramucirumab) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6080942-dee6-423e-b688-1272c2ae90d4) |
 | 2026-12-01 | "Both licences are valid single-ingredient products." → The products in the table are single-ingredient products. The Quick Overview and the ta… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

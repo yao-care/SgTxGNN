@@ -74,6 +74,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin sg-lt-20261225-insulin_human-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Insulin Human as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00605111](https://clinicaltrials.gov/study/NCT00605111) | Efficacy and Safety of Biphasic Insulin Aspart 30 in Subjects With Type 2 Diabetes | Phase 4 | Completed | 193 | Novo Nordisk Investigational Site | 2003-12 – 2004-10 |
+| [NCT00437489](https://clinicaltrials.gov/study/NCT00437489) | A Clinical Trial Comparing The Efficacy And Safety Of 2 Different Initial Dose Prescriptions For Exubera. | Phase 4 | Terminated | 49 | Pfizer Investigational Site | 2007-06 – 2007-12 |
+| [NCT01336023](https://clinicaltrials.gov/study/NCT01336023) | Dual Action of Liraglutide and Insulin Degludec in Type 2 Diabetes: A Trial Comparing the Efficacy and Safety of Insulin Degludec/Liraglutide, Insulin… | Phase 3 | Completed | 1663 | Novo Nordisk Investigational Site | 2011-05-23 – 2012-11-22 |
+| [NCT00331604](https://clinicaltrials.gov/study/NCT00331604) | Safety and Efficacy of Inhaled Insulin in Type 2 Diabetes | Phase 3 | Terminated | 618 | Novo Nordisk Investigational Site | 2006-08-31 – 2008-05-05 |
+| [NCT00600626](https://clinicaltrials.gov/study/NCT00600626) | Basal Bolus of Insulin Aspart Including Insulin NPH and Biphasic Insulin Aspart in Type 2 Diabetes | Phase 3 | Completed | 394 | Novo Nordisk Investigational Site | 2004-01 – 2004-07 |
+| [NCT00157339](https://clinicaltrials.gov/study/NCT00157339) | Safety and Efficacy of Inhaled Insulin in Patients With Diabetes and Asthma or COPD | Phase 3 | Completed | 299 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2005-08 – 2008-05 |
+| [NCT01996189](https://clinicaltrials.gov/study/NCT01996189) | Arterial Puncture Using Insulin Syringe is Less Painful Than Standard Syringe | Phase 2 | Completed | 50 | National University Hospital | 2012-05 – 2013-03 |
+| [NCT03726125](https://clinicaltrials.gov/study/NCT03726125) | A Study of LY3374849 in Healthy Participants | Phase 1 | Completed | 89 | Lilly Centre for Clinical Pharmacology | 2018-11-20 – 2019-09-27 |
+| [NCT01133392](https://clinicaltrials.gov/study/NCT01133392) | Bioequivalence of Two Lispro Formulations | Phase 1 | Completed | 41 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-05 – 2010-08 |
+| [NCT01871493](https://clinicaltrials.gov/study/NCT01871493) | A Study of LY2605541 and Insulin Lispro Mixture in Healthy Participants | Phase 1 | Completed | 40 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2013-06 – 2013-09 |
+| [NCT02111083](https://clinicaltrials.gov/study/NCT02111083) | A Study of 2 Different Formulations of Insulin Lispro in Healthy Participants | Phase 1 | Completed | 38 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2014-05 – 2014-08 |
+| [NCT01638325](https://clinicaltrials.gov/study/NCT01638325) | A Study of Insulin Lispro With BioChaperone Excipient in Healthy Participants | Phase 1 | Completed | 37 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-07 – 2012-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 16 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-insulin_human-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -145,6 +170,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Humulin R U-500 Kwikpen (insulin human) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b60e8dd0-1d48-4dc9-87fd-e14675255e8c) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

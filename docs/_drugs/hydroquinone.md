@@ -105,6 +105,21 @@ It includes a report of **no response** to hydroquinone, so it does not support 
 
 ---
 
+<!-- review:begin sg-lt-20261225-hydroquinone-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Hydroquinone as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT07876323](https://clinicaltrials.gov/study/NCT07876323) | To Evaluate the Effectiveness of Topical Eflornithine 9.58% + Hydroquinone 4% + Fluocinolone 0.01% as Compared to Topical Tretinoin 0.05% + Hydroquino… | Phase 2 | Completed | 30 | National Skin Centre | 2023-06-06 – 2024-07-11 |
+| [NCT06957834](https://clinicaltrials.gov/study/NCT06957834) | Efficacy of Eflornithine Hydrochloride Cream in the Treatment of Melasma: A Randomized, Double-blinded, Split-face Controlled Study | Phase 2 | Completed | 20 | National Skin Centre | 2023-06-06 – 2024-07-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-hydroquinone-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -177,6 +192,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-12-01 | "Hydroquinone is a topical depigmenting agent that inhibits melanin production, and it i…" → Hydroquinone is a topical depigmenting agent that inhibits melanin production; in the H… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-01 | "Hydroquinone is currently available in Singapore only as a topical cream." → In the HSA register data compiled for this report, hydroquinone appears in a topical cr… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

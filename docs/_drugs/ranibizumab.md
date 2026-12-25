@@ -77,6 +77,31 @@ Currently no related clinical trials registered for this predicted indication.
 
 Both publications concern diabetic macular edema, not cataract.
 
+<!-- review:begin sg-lt-20261225-ranibizumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Ranibizumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01846273](https://clinicaltrials.gov/study/NCT01846273) | Visual Outcome in Patients With Symptomatic Macular Polypoidal Choroidal Vasculopathy (PCV) Treated With Either Ranibizumab as Monotherapy or Combined… | Phase 4 | Completed | 321 | Novartis Investigative Site | 2013-08-07 – 2017-03-02 |
+| [NCT00674323](https://clinicaltrials.gov/study/NCT00674323) | Efficacy and Safety of Verteporfin Added to Ranibizumab in the Treatment of Symptomatic Macular Polypoidal Choroidal Vasculopathy | Phase 4 | Completed | 61 | Novartis Investigative Site | 2008-04 |
+| [NCT00637377](https://clinicaltrials.gov/study/NCT00637377) | Vascular Endothelial Growth Factor (VEGF) Trap-Eye: Investigation of Efficacy and Safety in Wet Age-Related Macular Degeneration (AMD) | Phase 3 | Completed | 1240 | Singapore | 2008-04 – 2011-08 |
+| [NCT02462928](https://clinicaltrials.gov/study/NCT02462928) | A Safety and Efficacy Study of Abicipar Pegol in Participants With Neovascular Age-related Macular Degeneration | Phase 3 | Completed | 939 | National University Hospital · Singapore National Eye Centre- Singapore Eye Research Institute (SNECSERI) | 2015-06-25 – 2019-06-19 |
+| [NCT04657289](https://clinicaltrials.gov/study/NCT04657289) | A Study of the Efficacy, Safety, and Pharmacokinetics of a 36-Week Refill Regimen for the Port Delivery System With Ranibizumab in Patients With Neova… | Phase 3 | Active Not Recruiting | 451 | National University Hospital · Singapore Eye Research Institute · Tan Tock Seng Hospital | 2021-07-14 – 2027-02-04 |
+| [NCT04740671](https://clinicaltrials.gov/study/NCT04740671) | A Phase 3 Study to Compare the Efficacy and Safety of HLX04-O with Ranibizumab in Subjects with WAMD | Phase 3 | Completed | 410 | National University Hospital | 2021-07-01 – 2024-12-31 |
+| [NCT00989989](https://clinicaltrials.gov/study/NCT00989989) | Efficacy and Safety of Ranibizumab (Intravitreal Injections) in Patients With Visual Impairment Due to Diabetic Macular Edema | Phase 3 | Completed | 396 | Novartis Investigative Site | 2009-09 – 2011-08 |
+| [NCT06176352](https://clinicaltrials.gov/study/NCT06176352) | A Study to Evaluate the Efficacy and Safety of Faricimab in Patients With Choroidal Neovascularization Secondary to Pathologic Myopia | Phase 3 | Completed | 280 | National University Hospital · Singapore Eye Research Institute · Asia Pacific Eye Centre and 1 more | 2024-03-06 – 2026-05-22 |
+| [NCT01217944](https://clinicaltrials.gov/study/NCT01217944) | Efficacy and Safety of Ranibizumab in Patients With Visual Impairment Due to Choroidal Neovascularization Secondary to Pathologic Myopia | Phase 3 | Completed | 277 | Novartis Investigative Site | 2010-10 – 2012-08 |
+| [NCT01840410](https://clinicaltrials.gov/study/NCT01840410) | Assess the Efficacy/Safety of Intravitreal Ranibizumab in Patients With Vision Loss Due to Choroidal Neovascularization. | Phase 3 | Completed | 183 | Novartis Investigative Site | 2013-09 – 2015-11 |
+| [NCT01846299](https://clinicaltrials.gov/study/NCT01846299) | To Assess the Efficacy and Safety of Intravitreal Ranibizumab in People With Vision Loss Due to Macular Edema | Phase 3 | Completed | 181 | Novartis Investigative Site | 2013-10 – 2015-09 |
+| [NCT07249216](https://clinicaltrials.gov/study/NCT07249216) | Identification of Molecular Signals in Vitreous Humor Associated With Suboptimal Response to Vascular Endothelial Growth Factor (VEGF) Inhibition in N… | N/A | Recruiting | 117 | Singapore National Eye Centre/Singapore Eye Research Institute | 2025-07-18 – 2029-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 12 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-ranibizumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -136,6 +161,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nufymco (ranibizumab-leyk) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05ed75bc-ae21-480b-9be4-cbc51689dd8a) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

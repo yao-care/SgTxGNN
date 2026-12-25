@@ -71,6 +71,21 @@ Currently no related clinical trials registered.
 |------|-----|------|------|---------|
 | [34180023](https://pubmed.ncbi.nlm.nih.gov/34180023/) | 2021 | Cohort | Annals of Hematology | In allogeneic stem cell transplant recipients, rifaximin use favoured micafungin-resistant *Candida* infections. This is a harm signal, not evidence of benefit. |
 
+<!-- review:begin sg-lt-20261225-rifaximin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Rifaximin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03557788](https://clinicaltrials.gov/study/NCT03557788) | Changes in Microbiota and Metabolomic Profile Between Rifaximin Responders and Non-responders In Diarrhoea-Predominant Irritable Bowel Syndrome | Phase 4 | Completed | 33 | Soh Yu Sen, Alex | 2018-05-07 – 2021-08-13 |
+| [NCT04775329](https://clinicaltrials.gov/study/NCT04775329) | Primary Prophylaxis for Spontaneous Bacterial Peritonitis | Phase 2/3 | Terminated | 2 | Wong Yu Jun | 2020-11-01 – 2023-01-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-rifaximin-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -130,6 +145,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xifaxan (rifaximin) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7afafa63-3236-4212-9589-045db6b01c0b) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

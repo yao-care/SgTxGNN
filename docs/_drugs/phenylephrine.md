@@ -74,6 +74,21 @@ Currently no related clinical trials registered for nasal cavity disease.
 | [25133491](https://pubmed.ncbi.nlm.nih.gov/25133491/) | 2014 | Randomized clinical trial | PLoS One | Topical tranexamic acid and bleeding during endoscopic sinus surgery; phenylephrine is not the focus |
 | [7378007](https://pubmed.ncbi.nlm.nih.gov/7378007/) | 1980 | Case report | Archives of Ophthalmology | Toxic reactions after intranasal cocaine, with an additional reaction to intranasal phenylephrine |
 
+<!-- review:begin sg-lt-20261225-phenylephrine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Phenylephrine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02277730](https://clinicaltrials.gov/study/NCT02277730) | A Novel Closed-loop Integrated System for the Maintenance of Haemodynamic Stability | Phase 2/3 | Completed | 252 | KK Women's and Children's Hospital | 2013-05 – 2017-12 |
+| [NCT03620942](https://clinicaltrials.gov/study/NCT03620942) | Development of Advanced Double Intravenous Vasopressor Automated (ADIVA) System | N/A | Active Not Recruiting | 173 | KK Women's and Children's Hospital | 2018-11-07 – 2027-12-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-phenylephrine-1 -->
+
 ## Singapore Market Information
 
 The approved indication text is not available for any of them. Five main authorizations:
@@ -174,6 +189,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Biorphen (phenylephrine hydrochloride) prescribing information, Dr. Reddy's Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2f715e4e-b269-b935-d2c9-003cb29770be) |
 | 2026-11-24 | Removed: "capsules" (no capsule is registered) | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 16 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

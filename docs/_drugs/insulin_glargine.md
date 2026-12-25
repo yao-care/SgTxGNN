@@ -62,6 +62,20 @@ For autoimmune oophoritis, no direct mechanistic link has been established. The 
 
 Other top-ranked predictions show similar patterns. Several (stiff person syndrome, thiamine-responsive dysfunction syndrome) reflect comorbid diabetes. Others (localized lipodystrophies) likely reflect a known adverse effect of insulin injections, which is a harm signal rather than a benefit. Pancreatic agenesis, rank 6, is the only one where insulin replacement is mechanistically rational, but that is hormone replacement for the resulting diabetes, not true repurposing.
 
+<!-- review:begin sg-lt-20261225-insulin_glargine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Insulin Glargine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01374178](https://clinicaltrials.gov/study/NCT01374178) | A Comparison of LY2963016 to a Basal Insulin After a Single Dose in Healthy Subjects | Phase 1 | Completed | 16 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2011-06 – 2011-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 1 trials found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-insulin_glargine-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -153,6 +167,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Langlara (insulin glargine-aldy) prescribing information, Lanexa Biologics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5328761e-59d3-ca7a-e063-6394a90ae810) |
 | 2026-12-01 | "One further registration, SIN15542P (Soliqua 100 units/ml + 33 mcg/ml pre-filled pen), …" → The registrations also include SIN15542P (Soliqua 100 units/ml + 33 mcg/ml pre-filled p… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

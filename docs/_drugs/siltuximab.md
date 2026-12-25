@@ -78,6 +78,22 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin sg-lt-20261225-siltuximab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Siltuximab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00911859](https://clinicaltrials.gov/study/NCT00911859) | A Study to Compare CNTO 328 (Anti-IL-6 Monoclonal Antibody) and VELCADE-Melphalan-Prednisone (VMP) With VMP Alone in Previously Untreated Multiple Mye… | Phase 2 | Completed | 118 | Singapore | 2009-06 – 2013-04 |
+| [NCT01024036](https://clinicaltrials.gov/study/NCT01024036) | A Study to Evaluate the Efficacy and Safety of CNTO328 Plus Best Supportive Care in Multicentric Castleman's Disease | Phase 2 | Completed | 79 | Singapore | 2010-03-18 – 2017-02-24 |
+| [NCT01400503](https://clinicaltrials.gov/study/NCT01400503) | A Study to Evaluate the Safety of Long-term Treatment With Siltuximab in Patients With Multicentric Castleman's Disease | Phase 2 | Completed | 60 | Singapore | 2011-04-01 – 2017-03-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-siltuximab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -153,6 +169,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled records" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sylvant (siltuximab) prescribing information, Recordati Rare Diseases, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d663642-f52e-49c0-a023-2da083fdfc0b) |
 | 2026-12-01 | "Both registrations are valid single-ingredient products from Cilag AG." → The products in the table are single-ingredient products from Cilag AG. The Quick Overv… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

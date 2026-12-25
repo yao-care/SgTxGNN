@@ -73,6 +73,28 @@ The TxGNN deep-learning model (score ≥ 0.99) produced candidates for Trastuzum
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-trastuzumab_emtansine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Trastuzumab Emtansine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | National University Hospital; National University Cancer Institute, Singapore (NCIS) · National Cancer Centre; Medical Oncology | 2014-01-31 – 2021-06-04 |
+| [NCT04622319](https://clinicaltrials.gov/study/NCT04622319) | A Study of Trastuzumab Deruxtecan (T-DXd) Versus Trastuzumab Emtansine (T-DM1) in High-risk HER2-positive Participants With Residual Invasive Breast C… | Phase 3 | Active Not Recruiting | 1600 | National University Cancer Institute · National Cancer Center Singapore | 2020-12-04 – 2028-06-20 |
+| [NCT04873362](https://clinicaltrials.gov/study/NCT04873362) | A Study Evaluating the Efficacy and Safety of Adjuvant Atezolizumab or Placebo and Trastuzumab Emtansine for Participants With HER2-Positive Breast Ca… | Phase 3 | Active Not Recruiting | 1188 | National Cancer Centre | 2021-05-04 – 2034-10-02 |
+| [NCT00829166](https://clinicaltrials.gov/study/NCT00829166) | A Study of Trastuzumab Emtansine Versus Capecitabine + Lapatinib in Participants With HER2-positive Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 991 | Singapore | 2009-02 – 2015-09 |
+| [NCT03975647](https://clinicaltrials.gov/study/NCT03975647) | A Study of Tucatinib vs. Placebo in Combination With Ado-trastuzumab Emtansine (T-DM1) for Patients With Advanced or Metastatic HER2+ Breast Cancer | Phase 3 | Active Not Recruiting | 466 | National Cancer Centre Singapore · National University Hospital | 2019-10-02 – 2029-03-10 |
+| [NCT01641939](https://clinicaltrials.gov/study/NCT01641939) | A Study of Trastuzumab Emtansine Versus Taxane in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive Advanced Gastric Cancer | Phase 2/3 | Terminated | 415 | National Cancer Centre | 2012-09-03 – 2016-04-30 |
+| [NCT05415215](https://clinicaltrials.gov/study/NCT05415215) | A Study to Evaluate Patient Preference for Home Administration of Fixed-Dose Combination of Pertuzumab and Trastuzumab for Subcutaneous Administration… | Phase 3 | Completed | 346 | National Cancer Centre · Tan Tock Seng Hospital | 2022-07-05 – 2025-11-07 |
+| [NCT04589845](https://clinicaltrials.gov/study/NCT04589845) | Tumor-agnostic Precision Immuno-oncology and Somatic Targeting Rational for You (TAPISTRY) Platform Study | Phase 2 | Active Not Recruiting | 920 | National University Hospital · National Cancer Centre | 2021-01-18 – 2032-09-25 |
+| [NCT05081609](https://clinicaltrials.gov/study/NCT05081609) | A Study to Investigate Safety and Tolerability of TransCon IL-2 β/γ Alone or in Combination With Pembrolizumab and/or TransCon TLR7/8 Agonist or Other… | Phase 1/2 | Active Not Recruiting | 320 | Ascendis Pharma Investigational Site | 2022-01-11 – 2029-08 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 9 trials found, 9 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-trastuzumab_emtansine-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -129,6 +151,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 9 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

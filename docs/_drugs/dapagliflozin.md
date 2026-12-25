@@ -74,6 +74,25 @@ The TxGNN deep-learning model has no candidate with a score of 0.99 or higher fo
 | diabetes mellitus |
 | type 2 diabetes mellitus |
 
+<!-- review:begin sg-lt-20261225-dapagliflozin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Dapagliflozin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05440591](https://clinicaltrials.gov/study/NCT05440591) | Effects of Dapagliflozin and Metformin on Vascular Function in Newly-Diagnosed Treatment-Naive Type 2 Diabetes | Phase 4 | Unknown | 150 | Tan Tock Seng Hospital | 2019-04-01 – 2023-05-10 |
+| [NCT04080518](https://clinicaltrials.gov/study/NCT04080518) | Hepato-renal Regulation of Water Conservation in Heart Failure Patients With SGLT-2 Inhibitor Treatment | Phase 4 | Completed | 40 | National Heart Centre Singapore | 2019-11-11 – 2021-11-10 |
+| [NCT06742723](https://clinicaltrials.gov/study/NCT06742723) | A Phase III Renal Outcomes and Cardiovascular Mortality Study to Investigate the Efficacy and Safety of Baxdrostat in Combination With Dapagliflozin i… | Phase 3 | Recruiting | 5000 | Research Site | 2025-03-03 – 2029-12-18 |
+| [NCT05374291](https://clinicaltrials.gov/study/NCT05374291) | The RENAL LIFECYCLE Trial: A RCT to Assess the Effect of Dapagliflozin on Renal and Cardiovascular Outcomes in Patients With Severe CKD | Phase 3 | Active Not Recruiting | 1750 | Changi General Hospital · National University Hospital · Sengkang General Hospital and 1 more | 2022-11-08 – 2027-07 |
+| [NCT00663260](https://clinicaltrials.gov/study/NCT00663260) | Glycemic Efficacy and Renal Safety Study of Dapagliflozin in Subjects With Type 2 Diabetes Mellitus and Moderate Renal Impairment | Phase 2/3 | Completed | 631 | Local Institution | 2008-06 – 2011-06 |
+| [NCT02096705](https://clinicaltrials.gov/study/NCT02096705) | Phase III Insulin Add-On Asia Regional Program - ST | Phase 3 | Completed | 477 | Local Institution | 2014-03-31 – 2016-01-28 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 6 trials found, 6 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-dapagliflozin-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -139,6 +158,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 12 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 6 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

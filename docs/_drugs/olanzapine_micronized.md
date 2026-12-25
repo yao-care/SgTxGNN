@@ -70,6 +70,21 @@ Currently no related clinical trials registered.
 
 Currently no related literature available for benign paroxysmal torticollis of infancy.
 
+<!-- review:begin sg-lt-20261225-olanzapine_micronized-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Olanzapine Micronized as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04833023](https://clinicaltrials.gov/study/NCT04833023) | HALO Trial: Haloperidol vs Olanzapine in Hyperactive Delirium in Palliative Care Patients; A Multi-Centre, Randomised-Controlled Trial | Phase 3 | Completed | 22 | Tan Tock Seng Hospital · Dover Park Hospice · St. Andrew's Community Hospital | 2022-05-18 – 2025-09-25 |
+| [NCT04750395](https://clinicaltrials.gov/study/NCT04750395) | Comparing Haloperidol and Olanzapine in Treating Terminal Delirium | Phase 2 | Unknown | 80 | HCA Hospice Care | 2021-09-01 – 2024-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-olanzapine_micronized-1 -->
+
 ## Singapore Market Information
 
 Olanzapine micronized is marketed in Singapore as single-ingredient products. All 21 registered licences are valid, in film-coated, plain and orally disintegrating tablet forms (oral route). The registered records do not carry approved-indication text.
@@ -140,6 +155,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available for this drug in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Weltruza (olanzapine) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 21 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

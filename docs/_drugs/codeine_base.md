@@ -69,6 +69,20 @@ Currently no related clinical trials registered.
 |------|-----|------|------|---------|
 | [17315836](https://pubmed.ncbi.nlm.nih.gov/17315836/) | 2007 | Case report | Ear, nose, & throat journal | A 21-year-old man had a unilateral rhinolith formed around an impacted foreign body, which turned out to be a hardened codeine and opium mixture. It was removed under local anaesthesia. This is an adverse event, not evidence of efficacy. |
 
+<!-- review:begin sg-lt-20261225-codeine_base-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Codeine Base as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01672112](https://clinicaltrials.gov/study/NCT01672112) | Comparison of the Efficacy of Oral Oxycodone and Oral Codeine in the Treatment of Postcraniotomy Pain | Phase 4 | Completed | 40 | Tan Tock Seng Hospital | 2012-07 – 2015-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 1 trials found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-codeine_base-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -140,6 +154,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available for codeine in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 15 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

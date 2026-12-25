@@ -80,6 +80,31 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin sg-lt-20261225-ipilimumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Ipilimumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02872116](https://clinicaltrials.gov/study/NCT02872116) | Efficacy Study of Nivolumab Plus Ipilimumab or Nivolumab Plus Chemotherapy Against Chemotherapy in Stomach Cancer or Stomach/Esophagus Junction Cancer | Phase 3 | Completed | 2031 | Local Institution - 0193 · Local Institution - 0194 | 2016-10-12 – 2024-06-06 |
+| [NCT03138512](https://clinicaltrials.gov/study/NCT03138512) | A Study Comparing Nivolumab, Nivolumab in Combination With Ipilimumab and Placebo in Participants With Localized Kidney Cancer Who Underwent Surgery t… | Phase 3 | Completed | 1641 | Local Institution - 0018 · Local Institution - 0017 | 2017-07-07 – 2024-02-01 |
+| [NCT03036098](https://clinicaltrials.gov/study/NCT03036098) | Study of Nivolumab in Combination With Ipilimumab or Standard of Care Chemotherapy Compared to the Standard of Care Chemotherapy Alone in Treatment of… | Phase 3 | Completed | 1314 | Local Institution - 0192 | 2017-03-24 – 2026-10-20 |
+| [NCT01285609](https://clinicaltrials.gov/study/NCT01285609) | Phase 3 Trial in Squamous Non Small Cell Lung Cancer Subjects Comparing Ipilimumab Versus Placebo in Addition to Paclitaxel and Carboplatin | Phase 3 | Completed | 1289 | Local Institution | 2011-01-16 – 2017-08-22 |
+| [NCT03143153](https://clinicaltrials.gov/study/NCT03143153) | A Study to Evaluate Efficacy in Subjects With Esophageal Cancer Treated With Nivolumab and Ipilimumab or Nivolumab Combined With Fluorouracil Plus Cis… | Phase 3 | Completed | 970 | Local Institution - 0033 · Local Institution - 0034 | 2017-06-29 – 2025-01-13 |
+| [NCT04026412](https://clinicaltrials.gov/study/NCT04026412) | A Study of Nivolumab and Ipilimumab in Untreated Participants With Stage 3 Non-small Cell Lung Cancer (NSCLC) That is Unable or Not Planned to be Remo… | Phase 3 | Completed | 925 | Local Institution - 0171 | 2019-10-08 – 2024-11-26 |
+| [NCT02538666](https://clinicaltrials.gov/study/NCT02538666) | An Investigational Immuno-therapy Study of Nivolumab, or Nivolumab in Combination With Ipilimumab, or Placebo in Patients With Extensive-Stage Disease… | Phase 3 | Completed | 907 | Local Institution - 0050 | 2015-10-13 – 2021-11-11 |
+| [NCT03937219](https://clinicaltrials.gov/study/NCT03937219) | Study of Cabozantinib in Combination With Nivolumab and Ipilimumab in Patients With Previously Untreated Advanced or Metastatic Renal Cell Carcinoma | Phase 3 | Active Not Recruiting | 855 | Exelixis Clinical Site #77 · Exelixis Clinical Site #40 | 2019-06-25 – 2027-01-31 |
+| [NCT04039607](https://clinicaltrials.gov/study/NCT04039607) | A Study of Nivolumab in Combination With Ipilimumab in Participants With Advanced Hepatocellular Carcinoma | Phase 3 | Completed | 732 | Local Institution - 0048 · Local Institution - 0017 · Local Institution - 0174 | 2019-09-30 – 2026-07-09 |
+| [NCT02864251](https://clinicaltrials.gov/study/NCT02864251) | A Study of Nivolumab + Chemotherapy or Nivolumab + Ipilimumab Versus Chemotherapy in Non-Small Cell Lung Cancer (NSCLC) Participants With Epidermal Gr… | Phase 3 | Completed | 367 | Local Institution - 0042 · Local Institution - 0041 | 2017-03-17 – 2022-10-17 |
+| [NCT02279732](https://clinicaltrials.gov/study/NCT02279732) | Phase 3 Trial in Squamous Non Small Cell Lung Cancer Subjects Comparing Ipilimumab Plus Paclitaxel and Carboplatin Versus Placebo Plus Paclitaxel and… | Phase 3 | Completed | 342 | Local Institution | 2014-10-13 – 2018-05-03 |
+| [NCT04340193](https://clinicaltrials.gov/study/NCT04340193) | A Study of Nivolumab and Ipilimumab and Nivolumab Alone in Combination With Trans-arterial ChemoEmbolization (TACE) in Participants With Intermediate… | Phase 3 | Completed | 26 | Local Institution - 0027 · Local Institution - 0089 · Local Institution - 0011 | 2020-09-14 – 2023-12-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 22 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-ipilimumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -167,6 +192,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Yervoy (ipilimumab) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2265ef30-253e-11df-8a39-0800200c9a66) |
 | 2026-12-01 | "This is a single-ingredient product with a valid registration, and it is an injectable …" → The product in the table is a single-ingredient injectable formulation. The Quick Overv… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

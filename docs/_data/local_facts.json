@@ -21,13 +21,13 @@
   "items_current": 6976
  },
  "reviews": {
-  "records": 2513,
+  "records": 3008,
   "pages": 1173,
   "public_pages_with_records": 1046,
   "by_action": {
    "correct": 683,
    "mechanism": 798,
-   "section": 1032
+   "section": 1527
   }
  },
  "fhir": {
@@ -41,7 +41,7 @@
    "l": "N/A",
    "lt": 101,
    "lv": 101,
-   "r": 1,
+   "r": 2,
    "i": ""
   },
   {
@@ -50,7 +50,7 @@
    "l": "L5",
    "lt": 84,
    "lv": 84,
-   "r": 3,
+   "r": 4,
    "i": "brain stem infarction"
   },
   {
@@ -59,7 +59,7 @@
    "l": "L5",
    "lt": 84,
    "lv": 84,
-   "r": 2,
+   "r": 3,
    "i": "brain stem infarction"
   },
   {
@@ -68,7 +68,7 @@
    "l": "N/A",
    "lt": 79,
    "lv": 79,
-   "r": 1,
+   "r": 2,
    "i": ""
   },
   {
@@ -77,7 +77,7 @@
    "l": "L5",
    "lt": 65,
    "lv": 65,
-   "r": 3,
+   "r": 4,
    "i": "focal stiff limb syndrome"
   },
   {
@@ -86,7 +86,7 @@
    "l": "L5",
    "lt": 63,
    "lv": 63,
-   "r": 3,
+   "r": 4,
    "i": "tendinitis"
   },
   {
@@ -95,7 +95,7 @@
    "l": "L2",
    "lt": 58,
    "lv": 58,
-   "r": 2,
+   "r": 3,
    "i": "HIV infectious disease"
   },
   {
@@ -104,7 +104,7 @@
    "l": "N/A",
    "lt": 58,
    "lv": 58,
-   "r": 1,
+   "r": 2,
    "i": ""
   }
  ],
@@ -117,8 +117,44 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 6,
+   "r": 7,
    "i": "punctate epithelial keratoconjunctivitis"
+  },
+  {
+   "t": "Cabergoline",
+   "u": "/drugs/cabergoline/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 6,
+   "i": "progeria-short stature-pigmented nevi syndrome"
+  },
+  {
+   "t": "Mycophenolate Mofetil",
+   "u": "/drugs/mycophenolate-mofetil/",
+   "l": "L2",
+   "lt": 11,
+   "lv": 11,
+   "r": 6,
+   "i": "HIV infectious disease"
+  },
+  {
+   "t": "Acitretin",
+   "u": "/drugs/acitretin/",
+   "l": "L3",
+   "lt": 6,
+   "lv": 6,
+   "r": 5,
+   "i": "acne (disease)"
+  },
+  {
+   "t": "Adalimumab",
+   "u": "/drugs/adalimumab/",
+   "l": "L5",
+   "lt": 21,
+   "lv": 21,
+   "r": 5,
+   "i": "hypermobility of coccyx"
   },
   {
    "t": "Alpha-Tocopherol",
@@ -128,42 +164,6 @@
    "lv": 1,
    "r": 5,
    "i": "drug-induced osteoporosis"
-  },
-  {
-   "t": "Cabergoline",
-   "u": "/drugs/cabergoline/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 5,
-   "i": "progeria-short stature-pigmented nevi syndrome"
-  },
-  {
-   "t": "Mycophenolate Mofetil",
-   "u": "/drugs/mycophenolate-mofetil/",
-   "l": "L2",
-   "lt": 11,
-   "lv": 11,
-   "r": 5,
-   "i": "HIV infectious disease"
-  },
-  {
-   "t": "Zinc Gluconate",
-   "u": "/drugs/zinc-gluconate/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 5,
-   "i": "anemia of prematurity"
-  },
-  {
-   "t": "Acitretin",
-   "u": "/drugs/acitretin/",
-   "l": "L3",
-   "lt": 6,
-   "lv": 6,
-   "r": 4,
-   "i": "acne (disease)"
   }
  ],
  "example": {
@@ -172,172 +172,160 @@
   "l": "L1",
   "lt": 26,
   "lv": 26,
-  "r": 2,
+  "r": 3,
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
   {
-   "t": "Zopiclone",
-   "u": "/drugs/zopiclone/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 3 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zolmitriptan",
-   "u": "/drugs/zolmitriptan/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 1 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
    "t": "Zoledronic Acid",
    "u": "/drugs/zoledronic-acid/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 13 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zinc Gluconate",
-   "u": "/drugs/zinc-gluconate/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 1 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zinc Chloride",
-   "u": "/drugs/zinc-chloride/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 3 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zinc Acetate",
-   "u": "/drugs/zinc-acetate/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 1 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zidovudine",
-   "u": "/drugs/zidovudine/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 3 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zanubrutinib",
-   "u": "/drugs/zanubrutinib/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 1 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zanamivir",
-   "u": "/drugs/zanamivir/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 1 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Xylometazoline",
-   "u": "/drugs/xylometazoline/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 3 current registrations)",
+   "s": "Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site)",
    "d": "2026-12-25"
   },
   {
    "t": "Warfarin",
    "u": "/drugs/warfarin/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 6 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Voxilaprevir",
-   "u": "/drugs/voxilaprevir/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 1 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vortioxetine",
-   "u": "/drugs/vortioxetine/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 7 current registrations)",
+   "s": "Registered trials in Singapore: 10 (selected from ClinicalTrials.gov by the country of the trial site)",
    "d": "2026-12-25"
   },
   {
    "t": "Voriconazole",
    "u": "/drugs/voriconazole/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 11 current registrations)",
+   "s": "Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site)",
    "d": "2026-12-25"
   },
   {
    "t": "Vonoprazan",
    "u": "/drugs/vonoprazan/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 2 current registrations)",
+   "s": "Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
    "d": "2026-12-25"
   },
   {
    "t": "Vitamin E",
    "u": "/drugs/vitamin-e/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 3 current registrations)",
+   "s": "Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
    "d": "2026-12-25"
   },
   {
    "t": "Vitamin D",
    "u": "/drugs/vitamin-d/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 1 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vitamin A",
-   "u": "/drugs/vitamin-a/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 3 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vinpocetine",
-   "u": "/drugs/vinpocetine/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 1 current registrations)",
+   "s": "Registered trials in Singapore: 6 (selected from ClinicalTrials.gov by the country of the trial site)",
    "d": "2026-12-25"
   },
   {
    "t": "Vinorelbine Base",
    "u": "/drugs/vinorelbine-base/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 5 current registrations)",
+   "s": "Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site)",
    "d": "2026-12-25"
   },
   {
    "t": "Vinorelbine",
    "u": "/drugs/vinorelbine/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 5 current registrations)",
+   "s": "Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site)",
    "d": "2026-12-25"
   },
   {
    "t": "Vincristine",
    "u": "/drugs/vincristine/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 1 current registrations)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vinblastine",
-   "u": "/drugs/vinblastine/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 2 current registrations)",
+   "s": "Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site)",
    "d": "2026-12-25"
   },
   {
    "t": "Vildagliptin",
    "u": "/drugs/vildagliptin/",
-   "s": "Summary of HSA registration facts in Singapore (counted over 6 current registrations)",
+   "s": "Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vilanterol",
+   "u": "/drugs/vilanterol/",
+   "s": "Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Verteporfin",
+   "u": "/drugs/verteporfin/",
+   "s": "Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vedolizumab",
+   "u": "/drugs/vedolizumab/",
+   "s": "Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vasopressin",
+   "u": "/drugs/vasopressin/",
+   "s": "Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Varenicline Tartrate 1 71 Mg Eqv Varenicline",
+   "u": "/drugs/varenicline-tartrate-1-71-mg-eqv-varenicline/",
+   "s": "Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vancomycin",
+   "u": "/drugs/vancomycin/",
+   "s": "Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Valsartan",
+   "u": "/drugs/valsartan/",
+   "s": "Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Valproic Acid",
+   "u": "/drugs/valproic-acid/",
+   "s": "Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Valine",
+   "u": "/drugs/valine/",
+   "s": "Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Valganciclovir",
+   "u": "/drugs/valganciclovir/",
+   "s": "Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Urokinase",
+   "u": "/drugs/urokinase/",
+   "s": "Registered trials in Singapore: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
    "d": "2026-12-25"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Varenicline",
-   "u": "/drugs/varenicline/",
-   "s": "Removed: \"Both licences are valid single-ingredient products from Pfizer Italia S.r.l. and are oral…",
-   "d": "2026-11-24"
-  },
-  {
    "t": "Salicylamide",
    "u": "/drugs/salicylamide/",
    "s": "Removed: \"Approved indication text for the four Singapore licences, to confirm whether sore throat is already…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Pyrazinamide",
-   "u": "/drugs/pyrazinamide/",
-   "s": "Removed: \"Approved indication text for the Singapore licence\"",
    "d": "2026-11-24"
   },
   {
@@ -365,9 +353,21 @@
    "d": "2026-11-24"
   },
   {
-   "t": "Ethambutol",
-   "u": "/drugs/ethambutol/",
-   "s": "Removed: \"Both products are single-ingredient, currently valid, oral tablets made by Sunward Pharmaceutical…",
+   "t": "Duloxetine",
+   "u": "/drugs/duloxetine/",
+   "s": "Removed: \"Confirmation of the approved indications for the registered Singapore products, since the…",
+   "d": "2026-11-24"
+  },
+  {
+   "t": "Deoxycholic Acid",
+   "u": "/drugs/deoxycholic-acid/",
+   "s": "Removed: \"marketed in Singapore as an injectable (BELKYRA) and\"",
+   "d": "2026-11-24"
+  },
+  {
+   "t": "Alpha-Tocopherol Acetate",
+   "u": "/drugs/alpha-tocopherol-acetate/",
+   "s": "Removed: \"since only an injectable multivitamin is registered in Singapore\"",
    "d": "2026-11-24"
   }
  ],

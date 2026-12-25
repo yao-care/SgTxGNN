@@ -110,6 +110,23 @@ Supporting systematic reviews for **HIV** include [26851703](https://pubmed.ncbi
 
 ---
 
+<!-- review:begin sg-lt-20261225-rosuvastatin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Rosuvastatin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04504851](https://clinicaltrials.gov/study/NCT04504851) | Rosuvastatin Evaluation as a Tuberculosis Treatment Adjunct | Phase 2 | Unknown | 154 | National University Hospital, Singapore | 2020-08-12 – 2021-03-31 |
+| [NCT03127631](https://clinicaltrials.gov/study/NCT03127631) | A Study for Cardiovascular and Lifestyle Risk Factors in Prostate Cancer Patients | N/A | Active Not Recruiting | 5000 | National University Hospital | 2015-10-21 – 2026-12-31 |
+| [NCT04749914](https://clinicaltrials.gov/study/NCT04749914) | A Study of Lasmiditan in Healthy Volunteers | Phase 1 | Completed | 97 | Lilly Centre for Clinical Pharmacology | 2021-02-15 – 2021-07-06 |
+| [NCT02075619](https://clinicaltrials.gov/study/NCT02075619) | Relative Bioavailability Study of One Amlodipine 10mg Tablet and One Rosuvastatin 20mg Tablet to Two Fixed Dose Combinations of Amlodipine (10mg) and… | Phase 1 | Completed | 24 | GSK Investigational Site | 2014-03-24 – 2014-07-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-rosuvastatin-1 -->
+
 ## Singapore Market Information
 
 None has approved indication text recorded. The main authorisations are:
@@ -199,6 +216,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "There are 20 valid single-ingredient licences, all film-coated oral tablets" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Crestor (rosuvastatin) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=325a5d0e-9a72-4015-9fcd-1655fb504cee) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 52 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

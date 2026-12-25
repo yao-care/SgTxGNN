@@ -72,6 +72,21 @@ The very high score (0.9985) most likely reflects overlap with those original in
 | [7771054](https://pubmed.ncbi.nlm.nih.gov/7771054/) | 1995 | Basic research | Veterinary Pathology | Lectin histochemistry of normal and herpesvirus-infected bovine nasal mucosa. It does not test glycine. |
 | [29607903](https://pubmed.ncbi.nlm.nih.gov/29607903/) | 2018 | Basic research | Chemical & Pharmaceutical Bulletin | Oligoarginine-polymer conjugates as a nasal mucosal vaccine adjuvant in mice. It does not test glycine as a treatment. |
 
+<!-- review:begin sg-lt-20261225-glycine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Glycine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT07285135](https://clinicaltrials.gov/study/NCT07285135) | Dietary Glycine Supplementation in Metabolic Dysfunction-associated Steatotic Liver Disease | N/A | Recruiting | 90 | Singapore General Hospital | 2025-11-01 – 2029-01 |
+| [NCT04658134](https://clinicaltrials.gov/study/NCT04658134) | Glycine "Deficiency" and the Kinetics of Acylglycine in Morbid Obesity | N/A | Unknown | 20 | Singapore General Hospital | 2021-01-20 – 2021-12-15 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-glycine-1 -->
+
 ## Singapore Market Information
 
 No approved indication text is recorded for these products. Most are parenteral nutrition or amino acid infusion products. Five representative authorizations:
@@ -155,6 +170,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "Glycine has 19 valid single-ingredient registrations, with no cancelled ones" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 19 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

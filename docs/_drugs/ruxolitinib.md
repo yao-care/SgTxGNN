@@ -80,6 +80,23 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin sg-lt-20261225-ruxolitinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Ruxolitinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01969838](https://clinicaltrials.gov/study/NCT01969838) | Momelotinib Versus Ruxolitinib in Subjects With Myelofibrosis | Phase 3 | Completed | 432 | Singapore | 2013-12-06 – 2019-05-02 |
+| [NCT02598297](https://clinicaltrials.gov/study/NCT02598297) | Phase III Study Investigating the Efficacy and Safety of Ruxolitinib in Early Myelofibrosis Patients With High Molecular Risk Mutations. | Phase 3 | Terminated | 49 | Novartis Investigative Site | 2016-02-03 – 2017-10-23 |
+| [NCT04303403](https://clinicaltrials.gov/study/NCT04303403) | Study of Trametinib and Ruxolitinib in Colorectal Cancer and Pancreatic Adenocarcinoma | Phase 1 | Unknown | 48 | National Cancer Centre | 2018-07-31 – 2024-03-31 |
+| [NCT02370706](https://clinicaltrials.gov/study/NCT02370706) | Study of the Safety of PIM447 in Combination With Ruxolitinib (INC424) and LEE011 in Patients With Myelofibrosis | Phase 1 | Completed | 15 | Novartis Investigative Site | 2015-05-21 – 2020-11-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-ruxolitinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -161,6 +178,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
 | 2026-12-01 | "All four registrations are valid single-ingredient oral products from Novartis Pharma S…" → The products in the table are single-ingredient oral products from Novartis Pharma Stei… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

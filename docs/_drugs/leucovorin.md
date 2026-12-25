@@ -87,6 +87,31 @@ All are indirect, since leucovorin appears only as rescue or supportive therapy:
 | [25963703](https://pubmed.ncbi.nlm.nih.gov/25963703/) | 2015 | Case report | Gan to Kagaku Ryoho | Polymyositis associated with transverse colon cancer, responding to tumour resection and chemotherapy |
 | [9787292](https://pubmed.ncbi.nlm.nih.gov/9787292/) | 1998 | Case report | Dtsch Med Wochenschr | Paraneoplastic orbital disease after leucovorin/5-FU chemotherapy for cardia carcinoma |
 
+<!-- review:begin sg-lt-20261225-leucovorin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Leucovorin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02872116](https://clinicaltrials.gov/study/NCT02872116) | Efficacy Study of Nivolumab Plus Ipilimumab or Nivolumab Plus Chemotherapy Against Chemotherapy in Stomach Cancer or Stomach/Esophagus Junction Cancer | Phase 3 | Completed | 2031 | Local Institution - 0193 · Local Institution - 0194 | 2016-10-12 – 2024-06-06 |
+| [NCT00069121](https://clinicaltrials.gov/study/NCT00069121) | A Study of Xeloda (Capecitabine) Plus Oxaliplatin in Patients With Colon Cancer | Phase 3 | Completed | 1886 | National University Hospital; National University Cancer Institute, Singapore (NCIS) · National Cancer Centre; Medical Oncology | 2003-04-18 – 2011-04-21 |
+| [NCT02753127](https://clinicaltrials.gov/study/NCT02753127) | A Study of Napabucasin (BBI-608) in Combination With FOLFIRI in Adult Patients With Previously Treated Metastatic Colorectal Cancer | Phase 3 | Completed | 1253 | National University Cancer Institute · National Cancer Centre · Raffles Hospital | 2016-06 – 2021-05-12 |
+| [NCT03221426](https://clinicaltrials.gov/study/NCT03221426) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants With Gastric or Gastroesophageal Junction (GEJ) Ad… | Phase 3 | Completed | 1007 | National University Hospital ( Site 0095) · National Cancer Centre Singapore ( Site 0097) · Oncocare Cancer Centre ( Site 0096) | 2017-10-09 – 2025-04-23 |
+| [NCT04949256](https://clinicaltrials.gov/study/NCT04949256) | Efficacy and Safety of Pembrolizumab (MK-3475) Plus Lenvatinib (E7080/MK-7902) Plus Chemotherapy in Participants With Metastatic Esophageal Carcinoma… | Phase 3 | Terminated | 863 | National Cancer Centre Singapore ( Site 9201) | 2021-07-28 – 2026-05-20 |
+| [NCT00457691](https://clinicaltrials.gov/study/NCT00457691) | Study Of FOLFIRI Chemotherapy With Or Without Sunitinib In Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 768 | Pfizer Investigational Site | 2007-06 – 2010-03 |
+| [NCT07621718](https://clinicaltrials.gov/study/NCT07621718) | Study of Zoldonrasib + Chemo of Investigator's Choice vs Placebo + Chemo of Investigator's Choice as First-line Treatment in Metastatic KRAS G12D-muta… | Phase 3 | Recruiting | 670 | Curie Oncology | 2026-05-22 – 2030-04-22 |
+| [NCT06997497](https://clinicaltrials.gov/study/NCT06997497) | A Clinical Study of Calderasib (MK-1084) With Targeted Therapy and Chemotherapy in People With Colorectal Cancer (MK-1084-012/KANDLELIT-012) | Phase 3 | Recruiting | 477 | National Cancer Centre Singapore ( Site 0650) | 2025-07-16 – 2030-10-27 |
+| [NCT06780111](https://clinicaltrials.gov/study/NCT06780111) | Substudy 06E: Umbrella Study of Combination Therapies in Esophageal Cancer (MK-3475-06E/KEYMAKER-U06) | Phase 1/2 | Recruiting | 298 | National University Hospital ( Site 9800) | 2025-07-30 – 2032-01-04 |
+| [NCT06219941](https://clinicaltrials.gov/study/NCT06219941) | AZD0901 in Participants With Advanced Solid Tumours Expressing Claudin18.2 | Phase 2 | Recruiting | 226 | Research Site | 2023-12-13 – 2027-06-28 |
+| [NCT07415031](https://clinicaltrials.gov/study/NCT07415031) | A Solid Tumor Study for Long Term Treatment of Cancer Patients Who Participated in Adagrasib Studies | Phase 2 | Recruiting | 170 | National Cancer Centre Singapore | 2026-05-06 – 2028-02-16 |
+| [NCT01896531](https://clinicaltrials.gov/study/NCT01896531) | A Study of Ipatasertib (GDC-0068) in Combination With Fluoropyrimidine Plus Oxaliplatin in Participants With Advanced or Metastatic Gastric or Gastroe… | Phase 2 | Completed | 153 | National Cancer Centre; Medical Oncology · Oncocare Cancer Centre | 2013-08-14 – 2021-01-26 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 13 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-leucovorin-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -171,6 +196,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "All four are single-ingredient products from Korea United Pharmaceutical Inc, and all are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vykoura (leucovorin calcium) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d122b875-435e-4e00-b945-7a0546df95c2) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 5 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

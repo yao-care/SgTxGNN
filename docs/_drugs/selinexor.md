@@ -96,6 +96,24 @@ The top-ranked prediction (drug-induced osteoporosis) has no linked literature. 
 
 None of these publications provides breast cancer-specific or bone-related evidence for selinexor.
 
+<!-- review:begin sg-lt-20261225-selinexor-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Selinexor as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05035745](https://clinicaltrials.gov/study/NCT05035745) | Selinexor & Talazoparib in Advanced Refractory Solid Tumors; Advanced/Metastatic Triple Negative Breast Cancer (START) | Phase 1/2 | Recruiting | 63 | National University Hospital | 2021-03-01 – 2027-11 |
+| [NCT02314247](https://clinicaltrials.gov/study/NCT02314247) | Efficacy and Safety Study of Selinexor in Relapsed or Refractory Peripheral T-cell Lymphoma or Cutaneous T-cell Lymphoma | Phase 2 | Terminated | 16 | National Cancer Centre | 2015-02 – 2016-02 |
+| [NCT02078349](https://clinicaltrials.gov/study/NCT02078349) | Phase I Study of KPT330 in Asian Patients | Phase 1 | Completed | 120 | National University Hospital | 2014-02 – 2020-03-20 |
+| [NCT03212937](https://clinicaltrials.gov/study/NCT03212937) | Phase I Trial of Selinexor (KPT-330) and Ifosfamide, Carboplatin, Etoposide (ICE) in Peripheral T-cell Lymphoma | Phase 1 | Completed | 11 | National Cancer Centre Singapore | 2016-07-01 – 2020-11 |
+| [NCT04850755](https://clinicaltrials.gov/study/NCT04850755) | A Phase I Dose Escalation Study of Selinexor Plus Nivolumab and Ipilimumab in Advanced/Metastatic Solid Malignancies | Phase 1 | Completed | 11 | National University Hospital, Singapore | 2021-03-08 – 2025-03-17 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-selinexor-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -164,6 +182,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xpovio (selinexor) prescribing information, Karyopharm Therapeutics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6dd2682-75a6-4863-90a8-a3197f6f78a8) |
 | 2026-12-01 | "Selinexor is an oral XPO1 (exportin 1) inhibitor marketed in Singapore as XPOVIO, but t…" → Selinexor is an oral XPO1 (exportin 1) inhibitor, listed in the HSA register data compi… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

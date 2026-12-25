@@ -71,6 +71,28 @@ Its efficacy in renal cell carcinoma is well established. Mechanistically, the s
 |------|-----|------|------|---------|
 | [41770651](https://pubmed.ncbi.nlm.nih.gov/41770651/) | 2026 | Phase 1 trial | American Journal of Clinical Oncology | Evaluated the safety of neoadjuvant cabozantinib with radiation therapy in extremity soft tissue sarcoma. The study addressed concerns about fistula or perforation risk with concurrent radiation. |
 
+<!-- review:begin sg-lt-20261225-cabozantinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Cabozantinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT07227402](https://clinicaltrials.gov/study/NCT07227402) | A Clinical Study of Belzutifan and Zanzalintinib in People With Recurrent Kidney Cancer Following Adjuvant Therapy (MK-6482-033) | Phase 3 | Recruiting | 904 | National University Hospital ( Site 2400) · National Cancer Centre Singapore ( Site 2401) | 2025-11-26 – 2033-03-21 |
+| [NCT03937219](https://clinicaltrials.gov/study/NCT03937219) | Study of Cabozantinib in Combination With Nivolumab and Ipilimumab in Patients With Previously Untreated Advanced or Metastatic Renal Cell Carcinoma | Phase 3 | Active Not Recruiting | 855 | Exelixis Clinical Site #77 · Exelixis Clinical Site #40 | 2019-06-25 – 2027-01-31 |
+| [NCT03755791](https://clinicaltrials.gov/study/NCT03755791) | Study of Cabozantinib in Combination With Atezolizumab Versus Sorafenib in Participants With Advanced Hepatocellular Carcinoma (HCC) Who Have Not Rece… | Phase 3 | Active Not Recruiting | 837 | Exelixis Clinical Site #106 · Exelixis Clinical Site #97 · Exelixis Clinical Site #116 | 2018-06-10 – 2026-07-31 |
+| [NCT07011719](https://clinicaltrials.gov/study/NCT07011719) | Study of Casdatifan and Cabozantinib Versus Placebo and Cabozantinib in Patients With Advanced Clear Cell Renal Cell Carcinoma | Phase 3 | Recruiting | 720 | Research Site | 2025-09-08 – 2030-12 |
+| [NCT01908426](https://clinicaltrials.gov/study/NCT01908426) | Study of Cabozantinib (XL184) vs Placebo in Subjects With Hepatocellular Carcinoma Who Have Received Prior Sorafenib | Phase 3 | Completed | 707 | Singapore | 2013-09-26 – 2021-01-12 |
+| [NCT03729245](https://clinicaltrials.gov/study/NCT03729245) | A Study of Bempegaldesleukin (NKTR-214: BEMPEG) in Combination With Nivolumab Compared With the Investigator's Choice of a Tyrosine Kinase Inhibitor (… | Phase 3 | Terminated | 623 | National Cancer Centre · Oncocare Cancer Centre | 2018-12-18 – 2022-10-19 |
+| [NCT04446117](https://clinicaltrials.gov/study/NCT04446117) | Study of Cabozantinib in Combination With Atezolizumab Versus Second NHT in Subjects With mCRPC | Phase 3 | Active Not Recruiting | 575 | Exelixis Clinical Site #50 · Exelixis Clinical Site #87 · Exelixis Clinical Site #181 | 2020-10-19 – 2026-10-16 |
+| [NCT01658878](https://clinicaltrials.gov/study/NCT01658878) | An Immuno-therapy Study to Evaluate the Effectiveness, Safety and Tolerability of Nivolumab or Nivolumab in Combination With Other Agents in Patients… | Phase 1/2 | Completed | 657 | Local Institution - 0017 · Local Institution - 0009 · Local Institution - 0007 | 2012-10-30 – 2024-11-12 |
+| [NCT03798626](https://clinicaltrials.gov/study/NCT03798626) | Gevokizumab With Standard of Care Anti-cancer Therapies for Metastatic Colorectal, Gastroesophageal, and Renal Cancers | Phase 1 | Completed | 167 | Novartis Investigative Site | 2019-05-22 – 2025-02-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 9 trials found, 9 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-cabozantinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -152,6 +174,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cabometyx (cabozantinib) prescribing information, Exelixis, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 3 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 9 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

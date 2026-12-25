@@ -82,6 +82,31 @@ For reference, the neighbouring endocervical carcinoma prediction has these indi
 | [37467967](https://pubmed.ncbi.nlm.nih.gov/37467967/) | 2023 | Review | Biomedical Journal | Molecular basis and treatment advances in small cell neuroendocrine carcinoma of the cervix. Published data are limited to case series and case reports. |
 | [42518016](https://pubmed.ncbi.nlm.nih.gov/42518016/) | 2026 | Non-randomised Phase 1 trial | Oncology and Therapy | Ceralasertib plus durvalumab in Chinese patients with advanced solid tumours (safety, pharmacokinetics and antitumour activity). It is a multi-tumour study, not specific to cervical or uterine cancer. |
 
+<!-- review:begin sg-lt-20261225-durvalumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Durvalumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT06112379](https://clinicaltrials.gov/study/NCT06112379) | A Phase III Randomised Study to Evaluate Dato-DXd and Durvalumab for Neoadjuvant/Adjuvant Treatment of Triple-Negative or Hormone Receptor-low/HER2-ne… | Phase 3 | Active Not Recruiting | 1902 | Research Site | 2023-11-14 – 2032-09-23 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT04026412](https://clinicaltrials.gov/study/NCT04026412) | A Study of Nivolumab and Ipilimumab in Untreated Participants With Stage 3 Non-small Cell Lung Cancer (NSCLC) That is Unable or Not Planned to be Remo… | Phase 3 | Completed | 925 | Local Institution - 0171 | 2019-10-08 – 2024-11-26 |
+| [NCT03847428](https://clinicaltrials.gov/study/NCT03847428) | Assess Efficacy and Safety of Durvalumab Alone or Combined With Bevacizumab in High Risk of Recurrence HCC Patients After Curative Treatment | Phase 3 | Completed | 908 | Research Site | 2019-04-29 – 2026-07-27 |
+| [NCT07361497](https://clinicaltrials.gov/study/NCT07361497) | A Study to Evaluate Pumitamig Versus Durvalumab Following Concurrent Chemoradiation Therapy in Participants With Unresectable Stage III Non-small Cell… | Phase 3 | Recruiting | 850 | National Cancer Centre Singapore · Tan Tock Seng Hospital | 2026-03-16 – 2034-01-13 |
+| [NCT04269200](https://clinicaltrials.gov/study/NCT04269200) | Durvalumab With or Without Olaparib as Maintenance Therapy After First-Line Treatment of Advanced and Recurrent Endometrial Cancer | Phase 3 | Active Not Recruiting | 805 | Research Site | 2020-05-05 – 2027-04-01 |
+| [NCT03778957](https://clinicaltrials.gov/study/NCT03778957) | A Global Study to Evaluate Transarterial Chemoembolization (TACE) in Combination With Durvalumab and Bevacizumab Therapy in Patients With Locoregional… | Phase 3 | Active Not Recruiting | 724 | Research Site | 2018-11-30 – 2026-08-31 |
+| [NCT06103864](https://clinicaltrials.gov/study/NCT06103864) | A Phase III Study of Dato-DXd With or Without Durvalumab Compared With Investigator's Choice of Chemotherapy in Combination With Pembrolizumab in Pati… | Phase 3 | Recruiting | 625 | Research Site | 2023-11-23 – 2030-09-30 |
+| [NCT02352948](https://clinicaltrials.gov/study/NCT02352948) | A Global Study to Assess the Effects of MEDI4736 (Durvalumab), Given as Monotherapy or in Combination With Tremelimumab Determined by PD-L1 Expression… | Phase 3 | Completed | 597 | Research Site | 2015-01-13 – 2023-08-30 |
+| [NCT07195695](https://clinicaltrials.gov/study/NCT07195695) | Beamion LUNG-3: Adjuvant Zongertinib vs Standard Treatment in People With Completely Resected Stage II-IIIB NSCLC Harboring Activating HER2 TKD Mutati… | Phase 3 | Recruiting | 400 | National Cancer Centre Singapore | 2026-01-16 – 2036-09-02 |
+| [NCT05043090](https://clinicaltrials.gov/study/NCT05043090) | Savolitinib Plus Durvalumab Versus Sunitinib and Durvalumab Monotherapy in MET-Driven, Unresectable and Locally Advanced or Metastatic PRCC | Phase 3 | Active Not Recruiting | 148 | Research Site | 2021-10-28 – 2027-02-01 |
+| [NCT05771480](https://clinicaltrials.gov/study/NCT05771480) | Durvalumab With Chemotherapy as First Line Treatment in Patients With Advanced Biliary Tract Cancers (aBTCs) | Phase 3 | Active Not Recruiting | 142 | Research Site | 2023-08-16 – 2026-09-17 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 25 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-durvalumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -155,6 +180,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Imfinzi (durvalumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

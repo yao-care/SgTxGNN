@@ -80,6 +80,24 @@ Currently no related literature available for the predicted indication.
 
 ---
 
+<!-- review:begin sg-lt-20261225-bimatoprost-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Bimatoprost as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02250651](https://clinicaltrials.gov/study/NCT02250651) | Efficacy and Safety of Bimatoprost Sustained-Release (SR) in Patients With Open-Angle Glaucoma or Ocular Hypertension | Phase 3 | Completed | 528 | National University Hospital · Singapore National Eye Centre · Changi General Hospital | 2014-12-15 – 2020-07-22 |
+| [NCT03891446](https://clinicaltrials.gov/study/NCT03891446) | Long-term Safety and Efficacy Extension Trial of Bimatoprost SR | Phase 3 | Completed | 455 | Singapore National Eye Centre /ID# 240224 | 2019-03-27 – 2026-06-19 |
+| [NCT02636946](https://clinicaltrials.gov/study/NCT02636946) | A Comparison of Bimatoprost SR to Selective Laser Trabeculoplasty in Patients With Open-Angle Glaucoma or Ocular Hypertension | Phase 3 | Completed | 144 | Singapore National Eye Centre | 2016-02-24 – 2021-01-26 |
+| [NCT01157364](https://clinicaltrials.gov/study/NCT01157364) | Safety and Efficacy of a New Ophthalmic Formulation of Bimatoprost in Patients With Open Angle Glaucoma and Ocular Hypertension | Phase 1/2 | Completed | 109 | Singapore National Eye Center | 2010-09-23 – 2016-08-09 |
+| [NCT00567788](https://clinicaltrials.gov/study/NCT00567788) | Comparison of Bimatoprost and Latanoprost in Patients With Chronic Angle-Closure Glaucoma: A Randomized Cross-Over Study | N/A | Unknown | 60 | Singapore National Eye Centre | 2006-07 – 2008-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-bimatoprost-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -155,6 +173,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Durysta (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f59da84-0bcc-4c84-b3e2-e215681ef341) |
 | 2026-12-01 | "All four registrations are valid and held by Allergan Pharmaceuticals Ireland." → The products in the table are held by Allergan Pharmaceuticals Ireland. The Quick Overv… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

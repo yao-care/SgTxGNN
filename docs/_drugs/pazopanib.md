@@ -84,6 +84,27 @@ Liposarcoma is a soft tissue sarcoma, so a shared pathway is plausible. The evid
 | [30060824](https://pubmed.ncbi.nlm.nih.gov/30060824/) | 2018 | Preclinical | Tissue Cell | Pazopanib regressed a doxorubicin-resistant, PDGFRA-amplified pleomorphic liposarcoma in a mouse xenograft model |
 | [27434055](https://pubmed.ncbi.nlm.nih.gov/27434055/) | 2016 | Review | Cancer | Chemotherapy for soft tissue sarcoma |
 
+<!-- review:begin sg-lt-20261225-pazopanib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Pazopanib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00347919](https://clinicaltrials.gov/study/NCT00347919) | Pazopanib Plus Lapatinib Compared To Lapatinib Alone In Subjects With Advanced Or Metastatic Breast Cancer | Phase 2 | Completed | 189 | GSK Investigational Site | 2006-07 – 2015-03 |
+| [NCT00558103](https://clinicaltrials.gov/study/NCT00558103) | Pazopanib Plus Lapatinib Compared To Lapatinib Alone In Subjects With Inflammatory Breast Cancer | Phase 2 | Completed | 163 | GSK Investigational Site | 2007-12 – 2011-12 |
+| [NCT00625846](https://clinicaltrials.gov/study/NCT00625846) | Pazopanib Hydrochloride in Treating Patients With Advanced Thyroid Cancer | Phase 2 | Completed | 152 | National University Hospital Singapore · National Cancer Centre · Johns Hopkins Singapore | 2008-02-22 – 2019-08-13 |
+| [NCT00454142](https://clinicaltrials.gov/study/NCT00454142) | Pazopanib Hydrochloride in Treating Patients With Stage IV or Recurrent Nasopharyngeal Cancer | Phase 2 | Completed | 33 | Cancer Therapeutics Research Group · National University Hospital · National Cancer Centre | 2007-08 – 2010-08 |
+| [NCT01340794](https://clinicaltrials.gov/study/NCT01340794) | Pazopanib Hydrochloride in Treating Patients With Advanced or Progressive Malignant Pheochromocytoma or Paraganglioma | Phase 2 | Terminated | 7 | National University Hospital Singapore | 2011-05 – 2014-11 |
+| [NCT00387205](https://clinicaltrials.gov/study/NCT00387205) | Study To Assess Long Term Safety Of Pazopanib | Phase 1 | Completed | 188 | Novartis Investigative Site | 2006-06-20 – 2018-03-08 |
+| [NCT00401583](https://clinicaltrials.gov/study/NCT00401583) | A Study To Test The Effect Of GW786034 (Pazopanib) On P450 Enzymes | Phase 1 | Completed | 24 | GSK Investigational Site | 2006-07-28 – 2008-02-20 |
+| [NCT03275558](https://clinicaltrials.gov/study/NCT03275558) | Clinical Trial of the Use of the Nasal Spray of Patients With Recurrence of Glioblastoma | Phase 1 | Withdrawn | 0 | National University Cancer Institute, | 2018-07-17 – 2018-07-17 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 8 trials found, 8 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-pazopanib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -157,6 +178,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Votrient (pazopanib hydrochloride) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 8 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

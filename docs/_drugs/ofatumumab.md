@@ -93,6 +93,22 @@ Two further trials are not listed: NCT01263418 (withdrawn, 0 enrolled) and NCT01
 | [29934061](https://pubmed.ncbi.nlm.nih.gov/29934061/) | 2018 | Review | Clin Lymphoma Myeloma Leuk | Anti-CD20 regimens in relapsed or refractory CLL, DLBCL and follicular lymphoma |
 | [32933335](https://pubmed.ncbi.nlm.nih.gov/32933335/) | 2021 | Review | Expert Opin Biol Ther | Current status and future directions of anti-CD20 treatment in B-cell malignancies |
 
+<!-- review:begin sg-lt-20261225-ofatumumab-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Ofatumumab as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01014208](https://clinicaltrials.gov/study/NCT01014208) | Ofatumumab Versus Rituximab Salvage Chemoimmunotherapy Followed by Autologous Stem Cell Transplant in Relapsed or Refractory Diffuse Large B Cell Lymp… | Phase 3 | Completed | 447 | GSK Investigational Site | 2010-03 – 2014-11 |
+| [NCT01313689](https://clinicaltrials.gov/study/NCT01313689) | Ofatumumab vs Physician's Choice in Subjects With Bulky Fludarabine-Refractory Chronic Lymphocytic Leukemia | Phase 3 | Completed | 122 | Novartis Investigative Site | 2011-04-14 – 2017-04-24 |
+| [NCT02412267](https://clinicaltrials.gov/study/NCT02412267) | Study of Ofatumomab in Combination With ICE-chemotherapy in Patients With Diffuse Large B-cell Lymphoma (DLBCL) | Phase 2 | Completed | 17 | National Cancer Centre | 2011-04 – 2016-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-ofatumumab-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -170,6 +186,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-20 | "Detailed mechanism of action data is not available in the drug record, so this description comes from the mechanistic analysis compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Kesimpta (ofatumumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3) |
 | 2026-12-01 | "Both licences are valid single-ingredient products from Novartis Pharma Stein AG." → The products in the table are single-ingredient products from Novartis Pharma Stein AG.… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

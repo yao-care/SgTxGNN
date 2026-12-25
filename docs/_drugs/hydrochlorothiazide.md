@@ -73,6 +73,23 @@ The TxGNN model has no candidate indication with a score of 0.99 or higher for H
 |------|
 | hypertensive disorder |
 
+<!-- review:begin sg-lt-20261225-hydrochlorothiazide-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Hydrochlorothiazide as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00500604](https://clinicaltrials.gov/study/NCT00500604) | Efficacy of Irbesartan/Hydrochlorothiazide Versus Valsartan/Hydrochlorothiazide in Mild to Moderate Hypertension | Phase 4 | Completed | 1617 | Sanofi-Aventis Administrative Office | 2007-07 – 2010-01 |
+| [NCT00487123](https://clinicaltrials.gov/study/NCT00487123) | Efficacy of the New Closure Device in Improving Patient Compliance in Treatment of Hypertension With Valsartan+/-Hydrochlorothiazide (HCTZ) at 6 Month… | Phase 4 | Completed | – | Novartis Investigative Site | 2007-09 |
+| [NCT00139698](https://clinicaltrials.gov/study/NCT00139698) | Olmesartan Alone or in Combination With Hydrochlorothiazide in Subjects With Mild to Moderate Essential Hypertension | Phase 3 | Completed | 410 | Pfizer Investigational Site | 2005-09 – 2006-07 |
+| [NCT01365481](https://clinicaltrials.gov/study/NCT01365481) | Safety and Tolerability of Valsartan in Children 6 to 17 Years of Age | Phase 3 | Completed | 150 | Novartis Investigative Site | 2011-08 – 2015-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-hydrochlorothiazide-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -146,6 +163,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 30 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

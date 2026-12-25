@@ -87,6 +87,21 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin sg-lt-20261225-caffeine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Caffeine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05232734](https://clinicaltrials.gov/study/NCT05232734) | CaffeinICU Study - A Study on Oral Caffeine in ICU Patients With Coma | Phase 2 | Suspended | 10 | Singapore General Hospital | 2022-11-24 – 2025-12-31 |
+| [NCT07625358](https://clinicaltrials.gov/study/NCT07625358) | Investigating the Effect of Caffeine and Alcohol on Pupil Dynamics | N/A | Recruiting | 100 | National University of Singapore, E7 Building, Level 7, 15 Kent Ridge Cres | 2026-06-15 – 2027-11-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-caffeine-1 -->
+
 ## Singapore Market Information
 
 The approved indication text is not available for any of them. Five main authorisations are shown below.
@@ -201,6 +216,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: caffeine citrate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f38c395-0093-4afd-89ec-f96e5dc0934a) |
 | 2026-11-24 | Corrected dosage forms: no capsules or sugar-coated tablets are registered | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 13 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

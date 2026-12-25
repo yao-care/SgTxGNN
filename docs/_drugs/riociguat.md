@@ -71,6 +71,22 @@ The TxGNN deep-learning model has no candidate indication with a score of 0.99 o
 | chronic thromboembolic pulmonary hypertension |
 | pulmonary arterial hypertension |
 
+<!-- review:begin sg-lt-20261225-riociguat-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Riociguat as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00810693](https://clinicaltrials.gov/study/NCT00810693) | A Study to Evaluate Efficacy and Safety of Oral BAY63-2521 in Patients With Pulmonary Arterial Hypertension (PAH) | Phase 3 | Completed | 445 | Singapore | 2008-12-17 – 2012-05-14 |
+| [NCT00863681](https://clinicaltrials.gov/study/NCT00863681) | BAY63-2521:Long-term Extension Study in Patients With Pulmonary Arterial Hypertension | Phase 3 | Completed | 396 | Singapore | 2009-03-12 – 2019-08-19 |
+| [NCT01065454](https://clinicaltrials.gov/study/NCT01065454) | A Study to Test the Effects of Riociguat in Patients With Pulmonary Hypertension Associated With Left Ventricular Systolic Dysfunction | Phase 2 | Terminated | 202 | Singapore | 2010-04-14 – 2025-07-23 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-riociguat-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -125,6 +141,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 5 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

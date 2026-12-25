@@ -93,6 +93,21 @@ For reference, the main publications for headache disorder:
 | [39799300](https://pubmed.ncbi.nlm.nih.gov/39799300/) | 2025 | Case report | BMC Anesthesiology | Two cases of obstetric PDPH treated with nebulized dexmedetomidine |
 | [31345663](https://pubmed.ncbi.nlm.nih.gov/31345663/) | 2019 | Editorial | Int J Obstet Anesth | Commentary on dexmedetomidine nebulization for PDPH |
 
+<!-- review:begin sg-lt-20261225-dexmedetomidine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Dexmedetomidine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02353182](https://clinicaltrials.gov/study/NCT02353182) | The T REX Pilot Study: a Study to Investigate the Use of an Alternative Anaesthetic in Infants. | Phase 4 | Completed | 60 | KK Women's and Children's Hospital | 2015-05 – 2016-09 |
+| [NCT02559102](https://clinicaltrials.gov/study/NCT02559102) | Dexmedetomidine Sedation Versus General Anaesthesia for Inguinal Hernia Surgery in Infants | Phase 3 | Completed | 104 | KK Women's and Children's Hospital | 2015-07 – 2021-01-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-dexmedetomidine-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -174,6 +189,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Eight valid single-ingredient registrations exist in total" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Precedex (dexmedetomidine hydrochloride) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92b7ddaa-e45a-4b64-a802-bb5df8771dd6) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 9 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

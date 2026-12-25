@@ -59,6 +59,31 @@ Aflibercept binds VEGF-A, VEGF-B and placental growth factor (PlGF), blocking si
 
 Esotropia is an inward deviation of the eye caused mainly by neuromuscular or refractive factors, not by abnormal blood vessel growth. No plausible mechanistic link between VEGF blockade and esotropia has been identified. The high score (0.9938) is a model output only; it is not backed by any trial or publication, and it should be treated as a hypothesis, not as evidence of benefit.
 
+<!-- review:begin sg-lt-20261225-aflibercept-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Aflibercept as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02120950](https://clinicaltrials.gov/study/NCT02120950) | Aflibercept in Polypoidal Choroidal Vasculopathy | Phase 4 | Completed | 333 | Singapore | 2014-05-29 – 2017-07-07 |
+| [NCT03117634](https://clinicaltrials.gov/study/NCT03117634) | An Open Label-study to Compare the Efficacy of Aflibercept Monotherapy for Polypoidal Choroidal Vasculopathy | Phase 4 | Completed | 54 | Singapore National Eye Centre | 2017-12-01 – 2021-01-31 |
+| [NCT03197480](https://clinicaltrials.gov/study/NCT03197480) | Diabetic Macular Edema Asian Response (DEAR) Study: Biomarkers for Response to Aflibercept in Asian Patients With Center Involving DME | Phase 4 | Unknown | 36 | Singapore National Eye Centre | 2019-04-17 – 2021-03-01 |
+| [NCT00637377](https://clinicaltrials.gov/study/NCT00637377) | Vascular Endothelial Growth Factor (VEGF) Trap-Eye: Investigation of Efficacy and Safety in Wet Age-Related Macular Degeneration (AMD) | Phase 3 | Completed | 1240 | Singapore | 2008-04 – 2011-08 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT03577899](https://clinicaltrials.gov/study/NCT03577899) | Efficacy and Safety Trial of Conbercept Intravitreal Injection for Neovascular AMD (PANDA-1) | Phase 3 | Terminated | 1157 | Kanghong Investigative Site | 2018-09-25 – 2021-05-19 |
+| [NCT04423718](https://clinicaltrials.gov/study/NCT04423718) | Study of the Effects of High Dose Aflibercept Injected Into the Eye of Patients With an Age-related Disorder That Causes Loss of Vision Due to Growth… | Phase 3 | Completed | 1011 | National University Hospital Medical Centre · Singapore National Eye Centre | 2020-08-11 – 2024-08-07 |
+| [NCT03622593](https://clinicaltrials.gov/study/NCT03622593) | A Study to Evaluate the Efficacy and Safety of Faricimab (RO6867461) in Participants With Diabetic Macular Edema | Phase 3 | Completed | 951 | National University Hospital · Singapore Eye Research Institute · Tan Tock Seng Hospital | 2018-10-09 – 2023-05-31 |
+| [NCT00532155](https://clinicaltrials.gov/study/NCT00532155) | A Study of Aflibercept Versus Placebo in Patients With Second-Line Docetaxel for Locally Advanced or Metastatic Non-Small-Cell Lung Cancer | Phase 3 | Completed | 913 | Sanofi-Aventis Administrative Office | 2007-09 – 2011-10 |
+| [NCT04740931](https://clinicaltrials.gov/study/NCT04740931) | A Study to Evaluate the Efficacy and Safety of Faricimab in Participants With Macular Edema Secondary to Central Retinal or Hemiretinal Vein Occlusion | Phase 3 | Completed | 729 | Singapore Eye Research Institute · Tan Tock Seng Hospital; Ophthalmology Department | 2021-03-02 – 2023-07-12 |
+| [NCT03823300](https://clinicaltrials.gov/study/NCT03823300) | A Study to Evaluate the Efficacy and Safety of Faricimab in Participants With Neovascular Age-Related Macular Degeneration (LUCERNE) | Phase 3 | Completed | 658 | National University Hospital · Singapore Eye Research Institute | 2019-03-11 – 2022-01-07 |
+| [NCT04740905](https://clinicaltrials.gov/study/NCT04740905) | A Study to Evaluate the Efficacy and Safety of Faricimab in Participants With Macular Edema Secondary to Branch Retinal Vein Occlusion | Phase 3 | Completed | 553 | Singapore Eye Research Institute · Tan Tock Seng Hospital; Ophthalmology Department | 2021-03-02 – 2023-06-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 19 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-aflibercept-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -122,6 +147,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pavblu (aflibercept-ayyh) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

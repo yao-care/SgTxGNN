@@ -78,6 +78,21 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin sg-lt-20261225-haloperidol-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Haloperidol as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04833023](https://clinicaltrials.gov/study/NCT04833023) | HALO Trial: Haloperidol vs Olanzapine in Hyperactive Delirium in Palliative Care Patients; A Multi-Centre, Randomised-Controlled Trial | Phase 3 | Completed | 22 | Tan Tock Seng Hospital · Dover Park Hospice · St. Andrew's Community Hospital | 2022-05-18 – 2025-09-25 |
+| [NCT04750395](https://clinicaltrials.gov/study/NCT04750395) | Comparing Haloperidol and Olanzapine in Treating Terminal Delirium | Phase 2 | Unknown | 80 | HCA Hospice Care | 2021-09-01 – 2024-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-haloperidol-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -163,6 +178,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: haloperidol decanoate prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d011250-a517-4c27-8ce3-d59d441ea61c) |
 | 2026-12-01 | "All four registrations are valid single-ingredient products, available as oral tablets …" → The products in the table are single-ingredient products, available as oral tablets and… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 4 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -100,6 +100,30 @@ No clinical trials are registered for dermatofibrosarcoma protuberans.
 
 ---
 
+<!-- review:begin sg-lt-20261225-nilotinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Nilotinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT04877522](https://clinicaltrials.gov/study/NCT04877522) | Asciminib Roll-over Study | Phase 4 | Recruiting | 347 | Novartis Investigative Site | 2022-08-30 – 2030-08-30 |
+| [NCT01735955](https://clinicaltrials.gov/study/NCT01735955) | Study to Allow Access to Nilotinib for Patients Who Are on Nilotinib Treatment in a Novartis-sponsored Study | Phase 4 | Completed | 57 | Novartis Investigative Site | 2013-03-29 – 2023-07-07 |
+| [NCT00471497](https://clinicaltrials.gov/study/NCT00471497) | A Study of Imatinib Versus Nilotinib in Adult Patients With Newly Diagnosed Philadelphia Chromosome Positive (Ph+) Chronic Myelogenous Leukemia in Chr… | Phase 3 | Completed | 846 | Novartis Investigative Site | 2007-07-31 – 2019-08-21 |
+| [NCT00785785](https://clinicaltrials.gov/study/NCT00785785) | A Study of Nilotinib Versus Imatinib in GIST Patients | Phase 3 | Completed | 644 | Novartis Investigative Site | 2009-03 – 2014-10 |
+| [NCT05456191](https://clinicaltrials.gov/study/NCT05456191) | A Study to Investigate Tolerability and Efficacy of Asciminib (Oral) Versus Nilotinib (Oral) in Adult Participants (≥18 Years of Age) With Newly Diagn… | Phase 3 | Active Not Recruiting | 568 | Novartis Investigative Site | 2022-11-21 – 2031-07-07 |
+| [NCT04971226](https://clinicaltrials.gov/study/NCT04971226) | A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP | Phase 3 | Active Not Recruiting | 405 | Novartis Investigative Site | 2021-10-06 – 2031-01-18 |
+| [NCT00109707](https://clinicaltrials.gov/study/NCT00109707) | A Study of Oral AMN107 in Adults With Chronic Myelogenous Leukemia (CML) or Other Hematologic Malignancies | Phase 1/2 | Completed | 507 | Novartis Investigative Site | 2005-04 – 2012-09 |
+| [NCT01698905](https://clinicaltrials.gov/study/NCT01698905) | Treatment-free Remission After Achieving Sustained MR4.5 on Nilotinib (ENESTop) | Phase 2 | Completed | 163 | Novartis Investigative Site | 2012-12-20 – 2025-01-29 |
+| [NCT01028222](https://clinicaltrials.gov/study/NCT01028222) | A Study of AMNN107 in the Treatment of Metastatic and/or Inoperable Melanoma Harboring a c-Kit Mutation | Phase 2 | Completed | 55 | Novartis Investigative Site | 2010-06 – 2014-12 |
+| [NCT01179737](https://clinicaltrials.gov/study/NCT01179737) | Efficacy, Safety, Tolerability and Pharmacokinetics (PK) of Nilotinib (AMN107) in Pulmonary Arterial Hypertension (PAH) | Phase 2 | Terminated | 23 | Novartis Investigative Site | 2010-07 – 2013-01 |
+| [NCT02081378](https://clinicaltrials.gov/study/NCT02081378) | A Phase I Study of Oral Asciminib (ABL001) in Patients With CML or Ph+ ALL | Phase 1 | Completed | 326 | Novartis Investigative Site | 2014-04-24 – 2023-03-14 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 11 trials found, 11 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-nilotinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -177,6 +201,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Both licences are valid single-ingredient oral products (manufacturers: Novartis Pharma Stein AG and Novartis Pharmaceutical Manufacturing L" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cavhanza (nilotinib) prescribing information, Cycle Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98b197ea-bca4-427e-8737-97f70a3262bc) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 3 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

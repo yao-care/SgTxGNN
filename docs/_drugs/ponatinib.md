@@ -67,6 +67,22 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin sg-lt-20261225-ponatinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Ponatinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01650805](https://clinicaltrials.gov/study/NCT01650805) | Ponatinib in Newly Diagnosed Chronic Myeloid Leukemia (CML) (EPIC) | Phase 3 | Terminated | 307 | Singapore General Hospital, Site #939 | 2012-06 – 2013-10 |
+| [NCT01207440](https://clinicaltrials.gov/study/NCT01207440) | Ponatinib for Chronic Myeloid Leukemia (CML) Evaluation and Ph+ Acute Lymphoblastic Leukemia (ALL) | Phase 2 | Completed | 449 | Singapore General Hospital | 2010-09-30 – 2019-01-17 |
+| [NCT02467270](https://clinicaltrials.gov/study/NCT02467270) | Ponatinib in Participants With Resistant Chronic Phase Chronic Myeloid Leukemia (CP-CML) to Characterize the Efficacy and Safety of a Range of Doses | Phase 2 | Completed | 283 | Singapore General Hospital | 2015-07-13 – 2025-04-23 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-ponatinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -153,6 +169,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Iclusig (ponatinib hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=16d804b6-4957-43ee-b18c-3b36ec37c5ac) |
 | 2026-12-01 | "Both licences are single-ingredient products, currently valid, and manufactured by Path…" → The products in the table are single-ingredient products manufactured by Patheon Inc. a… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

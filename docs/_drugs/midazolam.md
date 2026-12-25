@@ -91,6 +91,26 @@ Its current relevance is limited by tolerance, dependence, next-day impairment, 
 
 ---
 
+<!-- review:begin sg-lt-20261225-midazolam-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Midazolam as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00808184](https://clinicaltrials.gov/study/NCT00808184) | Pharmacokinetic Study of CPT-11, Raltegravir and Midazolam With Characterisation of UGT1A1 Genotype | Phase 4 | Completed | 25 | National University Hospital · Tan Tock Seng Hospital | 2010-04 – 2012-02 |
+| [NCT05384626](https://clinicaltrials.gov/study/NCT05384626) | A Study of Neladalkib (NVL-655) in Patients With Advanced NSCLC and Other Solid Tumors Harboring ALK Rearrangement or Activating ALK Mutation (ALKOVE-… | Phase 1/2 | Recruiting | 840 | National University Hospital · National Cancer Centre Singapore | 2022-06-09 – 2028-01 |
+| [NCT02952924](https://clinicaltrials.gov/study/NCT02952924) | A Study to Investigate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of Single and Multiple Doses of RO7049389 in Healthy Volunteers… | Phase 1 | Completed | 192 | National University Health System · Singapore General Hospital | 2016-12-14 – 2022-03-16 |
+| [NCT07867340](https://clinicaltrials.gov/study/NCT07867340) | A Study of Single and Multiple Doses of LY5625573 in Healthy Participants, Including Japanese and Chinese Populations, and Participants With Inflammat… | Phase 1 | Recruiting | 96 | Lilly Centre for Clinical Pharmacology | 2026-09-29 – 2027-01 |
+| [NCT01456689](https://clinicaltrials.gov/study/NCT01456689) | A Study of Oral LGH447 in Patients With Relapsed and/or Refractory Multiple Myeloma | Phase 1 | Completed | 79 | Novartis Investigative Site | 2012-04-25 – 2019-06-05 |
+| [NCT05573230](https://clinicaltrials.gov/study/NCT05573230) | A Drug Interaction Study of Cyclosporine and LY3502970 in Healthy Participants | Phase 1 | Completed | 32 | Lilly Centre for Clinical Pharmacology | 2022-10-17 – 2023-01-17 |
+| [NCT04051827](https://clinicaltrials.gov/study/NCT04051827) | Drug-Drug Interaction Study of TAK-788 and Midazolam in Participants With Advanced Non-small Cell Lung Cancer (NSCLC) | Phase 1 | Completed | 26 | The National University Cancer Institute - Singapore · Raffles Hospital | 2019-12-23 – 2021-12-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 7 trials found, 7 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-midazolam-1 -->
+
 ## Singapore Market Information
 
 The main ones are listed below. No approved-indication text is recorded for any of them, so that column is omitted.
@@ -186,6 +206,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "There are 6 valid single-ingredient registrations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 7 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 7 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

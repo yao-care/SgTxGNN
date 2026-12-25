@@ -70,6 +70,24 @@ The TxGNN deep-learning model produced no candidate with a score of 0.99 or high
 |------|
 | plasma cell myeloma |
 
+<!-- review:begin sg-lt-20261225-pomalidomide-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Pomalidomide as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT06615479](https://clinicaltrials.gov/study/NCT06615479) | A Study to Compare the Efficacy and Safety of BMS-986393 Versus Standard Regimens in Adult Participants With Relapsed or Refractory and Lenalidomide-e… | Phase 3 | Recruiting | 440 | National University Hospital · Local Institution - 0181 | 2025-03-12 – 2032-06-22 |
+| [NCT05730036](https://clinicaltrials.gov/study/NCT05730036) | A Trial to Learn How Well Linvoseltamab Works Compared to the Combination of Elotuzumab, Pomalidomide and Dexamethasone for Adult Participants With Re… | Phase 3 | Recruiting | 410 | National University Hospital · Singapore General Hospital | 2023-09-18 – 2033-04-19 |
+| [NCT03539744](https://clinicaltrials.gov/study/NCT03539744) | A Study Designed to Evaluate the Safety and Efficacy of Venetoclax Plus Dexamethasone (VenDex) Compared With Pomalidomide Plus Dexamethasone (PomDex)… | Phase 3 | Active Not Recruiting | 265 | Tan Tock Seng Hospital /ID# 204374 · National University Hospital /ID# 203988 · Singapore General Hospital /ID# 202131 | 2018-10-22 – 2027-11 |
+| [NCT04973605](https://clinicaltrials.gov/study/NCT04973605) | A Phase 1b/2 Study of Sonrotoclax (BGB-11417) as Monotherapy and in Various Combinations With Dexamethasone Plus Carfilzomib, Dexamethasone Plus Darat… | Phase 1/2 | Recruiting | 246 | National University Hospital Singapore | 2021-09-16 – 2029-09 |
+| [NCT02158702](https://clinicaltrials.gov/study/NCT02158702) | Efficacy and Toxicity Study of Pomalidomide and Dexamethasone in Patients Who Have Relapsed After Exposure to Lenalidomide and Bortezomib | Phase 2 | Unknown | 100 | National University Hospital · Singapore General Hospital | 2014-11 – 2018-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-pomalidomide-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -140,6 +158,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 8 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

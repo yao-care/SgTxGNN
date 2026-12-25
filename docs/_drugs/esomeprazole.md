@@ -97,6 +97,22 @@ Several of these trials address reflux esophagitis or NSAID-associated ulcers ra
 | [11060758](https://pubmed.ncbi.nlm.nih.gov/11060758/) | 2000 | Review | Expert Opin Investig Drugs | Update on therapeutic approaches to gastric and duodenal ulcers |
 | [10983736](https://pubmed.ncbi.nlm.nih.gov/10983736/) | 2000 | Review | Drugs | Esomeprazole gave better intragastric pH control than comparator PPIs |
 
+<!-- review:begin sg-lt-20261225-esomeprazole-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Esomeprazole as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03908619](https://clinicaltrials.gov/study/NCT03908619) | A RCT of Triple Therapy With Proton Pump Inhibitor vs Vonoprazan for Helicobacter Pylori Gastritis | Phase 4 | Unknown | 252 | Clinical Trials & Research Unit | 2019-04-16 – 2021-03-31 |
+| [NCT00251914](https://clinicaltrials.gov/study/NCT00251914) | Nexium Dyspepsia/AST | Phase 3 | Completed | 1500 | Research Site | 2002-12 – 2005-01 |
+| [NCT00786695](https://clinicaltrials.gov/study/NCT00786695) | Study Using Esomeprazole as a Diagnostic Test for GERD in Patients With NCCP | N/A | Completed | 60 | National University Hospital | 2006-05 – 2009-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-esomeprazole-1 -->
+
 ## Singapore Market Information
 
 The main authorizations are listed below. No approved-indication text is recorded for any of them.
@@ -187,6 +203,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "Sixteen valid single-ingredient licences are registered, and none has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nexium (esomeprazole magnesium) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4853677-1622-4037-688b-fdf533a11d96) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 18 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

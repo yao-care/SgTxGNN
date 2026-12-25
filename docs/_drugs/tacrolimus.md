@@ -86,6 +86,25 @@ Results of these trials were not included in the compiled data.
 | [11770914](https://pubmed.ncbi.nlm.nih.gov/11770914/) | 2001 | Review | Seminars in Cutaneous Medicine and Surgery | Topical tacrolimus and pimecrolimus for psoriasis, seborrheic dermatitis, lichen planus and other conditions |
 | [15461548](https://pubmed.ncbi.nlm.nih.gov/15461548/) | 2004 | Review | Expert Opinion on Pharmacotherapy | Tacrolimus ointment for atopic dermatitis and other inflammatory skin diseases |
 
+<!-- review:begin sg-lt-20261225-tacrolimus-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Tacrolimus as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05252754](https://clinicaltrials.gov/study/NCT05252754) | Rectal Indomethacin and Oral Tacrolimus Versus Combination to Prevent Post-ERCP Pancreatitis | Phase 3 | Recruiting | 4874 | Singapore General Hospital | 2023-01-18 – 2028-12 |
+| [NCT01187953](https://clinicaltrials.gov/study/NCT01187953) | Double-Blind,Double-Dummy,Efficacy/Safety,LCP-Tacro™ Vs Prograf®,Prevention Rejection,De Novo Adult Kidney Tx | Phase 3 | Completed | 543 | Clinical Site 65127 · Clinical Site 65126 | 2010-09 – 2014-03 |
+| [NCT01888432](https://clinicaltrials.gov/study/NCT01888432) | Efficacy and Safety of Everolimus in Liver Transplant Recipients of Living Donor Liver Transplants | Phase 3 | Completed | 285 | Novartis Investigative Site | 2013-09-25 – 2018-04-21 |
+| [NCT03527238](https://clinicaltrials.gov/study/NCT03527238) | Optimizing Immunosuppression Drug Dosing Via Phenotypic Precision Medicine | Phase 2 | Completed | 62 | National University of Singapore | 2018-09-21 – 2021-08-31 |
+| [NCT04825262](https://clinicaltrials.gov/study/NCT04825262) | Efficacy of Achieving Early Target Trough Levels of Tacrolimus Using CYP3A5 Guided Dosing Versus Weight-based Dosing in a Multi-ethnic Population of K… | N/A | Completed | 74 | Singapore General Hospital | 2021-02-01 – 2024-04-09 |
+| [NCT00860496](https://clinicaltrials.gov/study/NCT00860496) | A Phase I Open-Label Study of the Effects of Tacrolimus and Cyclosporine on CP-690,555 in Healthy Volunteers | Phase 1 | Completed | 24 | Pfizer Investigational Site | 2009-06 – 2009-08 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 6 trials found, 6 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-tacrolimus-1 -->
+
 ## Singapore Market Information
 
 The licence records contain no approved indication text. Five main authorisations are shown below, including the topical ointments most relevant to this prediction.
@@ -181,6 +200,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "There are 20 valid single-ingredient licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 26 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 6 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

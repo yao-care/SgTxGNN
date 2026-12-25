@@ -86,6 +86,31 @@ Currently no related clinical trials registered.
 | [32779249](https://pubmed.ncbi.nlm.nih.gov/32779249/) | 2020 | Retrospective study | J Eur Acad Dermatol Venereol | Continuation rates of steroid-sparing agents (azathioprine, methotrexate, cyclosporine) in 138 patients with chronic disease |
 | [30294905](https://pubmed.ncbi.nlm.nih.gov/30294905/) | 2019 | Mechanistic study | J Cosmet Dermatol | Oral pulse steroids alter serum and tissue TNF-α levels, a possible mechanism of action |
 
+<!-- review:begin sg-lt-20261225-prednisolone-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Prednisolone as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02894645](https://clinicaltrials.gov/study/NCT02894645) | Malaysia-Singapore Acute Lymphoblastic Leukemia 2010 Study | Phase 4 | Unknown | 500 | National University Hospital · KK Women's and Children's Hospital | 2008-10 |
+| [NCT06943482](https://clinicaltrials.gov/study/NCT06943482) | Comparing Effectiveness of Steroids and Methotrexate in Treatment of Chronic Inflammatory Breast Disease | Phase 4 | Not Yet Recruiting | 40 | National University Hospital | 2025-07-01 – 2028-02-01 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | National University Hospital ( Site 3702) · National Cancer Centre Singapore ( Site 3701) | 2025-01-27 – 2032-03-29 |
+| [NCT06091865](https://clinicaltrials.gov/study/NCT06091865) | A Study to Compare How Well Odronextamab Combined With Chemotherapy Works and How Safe it is Against Rituximab Combined With Chemotherapy, in Adult Pa… | Phase 3 | Recruiting | 904 | National University Hospital Singapore · National Cancer Centre of Singapore · Tan Tock Seng Hospital | 2023-12-13 – 2029-09-12 |
+| [NCT02043678](https://clinicaltrials.gov/study/NCT02043678) | Radium-223 Dichloride and Abiraterone Acetate Compared to Placebo and Abiraterone Acetate for Men With Cancer of the Prostate When Medical or Surgical… | Phase 3 | Completed | 806 | Singapore | 2014-03-30 – 2024-02-08 |
+| [NCT01200758](https://clinicaltrials.gov/study/NCT01200758) | A Study of Rituximab (MabThera) Subcutaneous (SC) Versus Rituximab (MabThera) Intravenous in Participannts With Follicular Non-Hodgkin's Lymphoma | Phase 3 | Completed | 410 | National University Hospital; National University Cancer Institute, Singapore (NCIS) · Singapore General Hospital; Department of Haematology · National Cancer Centre; Medical Oncology | 2011-02-15 – 2017-10-31 |
+| [NCT05888493](https://clinicaltrials.gov/study/NCT05888493) | A Phase III Trial Comparing Tisagenlecleucel to Standard of Care (SoC) in Adult Participants With r/r Follicular Lymphoma | Phase 3 | Active Not Recruiting | 109 | Novartis Investigative Site | 2023-10-02 – 2031-02-20 |
+| [NCT06336395](https://clinicaltrials.gov/study/NCT06336395) | Ma-Spore ALL 2020 Study | Phase 2 | Recruiting | 500 | KK Women's and Children's Hospital | 2020-03-04 – 2030-03 |
+| [NCT00687648](https://clinicaltrials.gov/study/NCT00687648) | Cyclophosphamide, Methotrexate, and Prednisolone With or Without Aromatase Inhibitor Therapy in Treating Postmenopausal Women With Metastatic Breast C… | Phase 2 | Unknown | 70 | National Cancer Centre - Singapore | 2008-05 |
+| [NCT07091175](https://clinicaltrials.gov/study/NCT07091175) | Dupilumab Therapy in Nephrotic Syndrome in Children | Phase 2 | Recruiting | 66 | National University Hospital · KK Women's and Children's Hospital | 2025-11-27 – 2028-02-28 |
+| [NCT03286634](https://clinicaltrials.gov/study/NCT03286634) | ASIA Down Syndrome Acute Lymphoblastic Leukemia 2016 | Phase 2 | Active Not Recruiting | 60 | National University Hospital · KK Women's and Children's Hospital | 2017-04-18 – 2033-03-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 14 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-prednisolone-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -170,6 +195,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "There are 10 valid single-ingredient licences in total, in tablet and syrup forms" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 9 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

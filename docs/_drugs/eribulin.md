@@ -78,6 +78,28 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin sg-lt-20261225-eribulin-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Eribulin as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00337103](https://clinicaltrials.gov/study/NCT00337103) | E7389 Versus Capecitabine in Patients With Locally Advanced or Metastatic Breast Cancer Previously Treated With Anthracyclines and Taxanes | Phase 3 | Completed | 1276 | Singapore | 2006-09-20 – 2017-12-11 |
+| [NCT05374512](https://clinicaltrials.gov/study/NCT05374512) | A Study of Dato-DXd Versus Investigator's Choice Chemotherapy in Patients With Locally Recurrent Inoperable or Metastatic Triple-negative Breast Cance… | Phase 3 | Active Not Recruiting | 644 | Research Site | 2022-05-16 – 2026-12-31 |
+| [NCT07173751](https://clinicaltrials.gov/study/NCT07173751) | ROSETTA Breast-01: The Effects and Safety of Pumitamig in Patients With Triple-Negative Breast Cancer | Phase 3 | Recruiting | 558 | National Cancer Centre Singapore · Tan Tock Seng Hospital · Curie Oncology | 2025-10-30 – 2030-09 |
+| [NCT01454934](https://clinicaltrials.gov/study/NCT01454934) | A Randomized, Open-label, Multicenter, Phase 3 Study to Compare the Efficacy and Safety of Eribulin With Treatment of Physician's Choice in Subjects W… | Phase 3 | Completed | 540 | Singapore | 2011-12-09 – 2016-05-02 |
+| [NCT01327885](https://clinicaltrials.gov/study/NCT01327885) | Phase 3 Study to Compare the Efficacy and Safety of Eribulin With Dacarbazine in Subjects With Soft Tissue Sarcoma | Phase 3 | Completed | 452 | Singapore | 2011-03-10 – 2016-08-10 |
+| [NCT01104155](https://clinicaltrials.gov/study/NCT01104155) | Eribulin Mesylate in Combination With Intermittent Erlotinib in Patients With Previously Treated, Advanced Non-Small Cell Lung Cancer | Phase 2 | Completed | 123 | Singapore | 2010-02-22 – 2017-01-18 |
+| [NCT07007559](https://clinicaltrials.gov/study/NCT07007559) | ASPEN-09-03: A Study of Evorpacept in Combination With Trastuzumab and Chemotherapy in Metastatic HER2-Positive Breast Cancer | Phase 2 | Recruiting | 120 | National Cancer Centre Singapore · Curie Oncology - Farrer | 2025-12-10 – 2028-12 |
+| [NCT03412955](https://clinicaltrials.gov/study/NCT03412955) | A Pilot Study of Eribulin in Breast Cancer (BC) Patients With Brain Metastases Previously Treated With Anthracyclines and Taxanes | Phase 2 | Unknown | 14 | Tan Tock Seng Hospital | 2017-03-08 – 2020-04-30 |
+| [NCT02215876](https://clinicaltrials.gov/study/NCT02215876) | Neoadjuvant Doxorubicin/Cyclophosphamide Followed by Eribulin Chemotherapy (ACE) in Operable HER2-negative Breast Cancer | Phase 2 | Withdrawn | 0 | Johns Hopkins Singapore | 2014-09 – 2020-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 9 trials found, 9 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-eribulin-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -177,6 +199,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description is based on the drug's known pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Halaven (eribulin mesylate) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=31ce4750-ded5-4a0b-95e9-f229fa6bc822) |
 | 2026-12-01 | "The product is a valid single-ingredient registration." → The products in the table are single-ingredient products. The Quick Overview and the ta… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 2 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 9 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

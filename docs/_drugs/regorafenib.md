@@ -80,6 +80,29 @@ However, the efficacy signal in liposarcoma appears **weaker** than in other sar
 | [25884155](https://pubmed.ncbi.nlm.nih.gov/25884155/) | 2015 | Study protocol | BMC Cancer | REGOSARC trial protocol |
 | [33290314](https://pubmed.ncbi.nlm.nih.gov/33290314/) | 2021 | Retrospective study (different drug) | Anti-Cancer Drugs | Anlotinib in liposarcoma; indirect evidence only |
 
+<!-- review:begin sg-lt-20261225-regorafenib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Regorafenib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT05425940](https://clinicaltrials.gov/study/NCT05425940) | Study of XL092 + Atezolizumab vs Regorafenib in Participants With Metastatic Colorectal Cancer | Phase 3 | Active Not Recruiting | 901 | Exelixis Clinical Site #132 · Exelixis Clinical Site #100 · Exelixis Clinical Site #39 and 2 more | 2022-09-07 – 2027-01-31 |
+| [NCT05328908](https://clinicaltrials.gov/study/NCT05328908) | A Study of Nivolumab-relatlimab Fixed-dose Combination Versus Regorafenib or TAS-102 in Participants With Later-lines of Metastatic Colorectal Cancer | Phase 3 | Terminated | 769 | Local Institution - 0109 · Local Institution - 0087 | 2022-04-28 – 2025-07-14 |
+| [NCT01774344](https://clinicaltrials.gov/study/NCT01774344) | Study of Regorafenib After Sorafenib in Patients With Hepatocellular Carcinoma | Phase 3 | Completed | 573 | Singapore | 2013-05-14 – 2019-07-05 |
+| [NCT03465722](https://clinicaltrials.gov/study/NCT03465722) | (VOYAGER) Study of Avapritinib vs Regorafenib in Patients With Locally Advanced Unresectable or Metastatic GIST | Phase 3 | Completed | 476 | National Cancer Centre Singapore | 2018-03-26 – 2021-09-15 |
+| [NCT01271712](https://clinicaltrials.gov/study/NCT01271712) | Study of Regorafenib as a 3rd-line or Beyond Treatment for Gastrointestinal Stromal Tumors (GIST) | Phase 3 | Completed | 199 | Singapore | 2011-01-04 – 2019-04-15 |
+| [NCT01189903](https://clinicaltrials.gov/study/NCT01189903) | Clinical Evaluation - A Phase IIA Proof of Concept Study of Regorafenib (Bayer 73-4506) in Biopsy-amenable Asian Colorectal Cancer Patients | Phase 2/3 | Unknown | – | National University Hospital | 2011-01 |
+| [NCT02365441](https://clinicaltrials.gov/study/NCT02365441) | A Randomised Trial of Imatinib Alternating With Regorafenib Compared to Imatinib Alone for the First Line Treatment of Advanced Gastrointestinal Strom… | Phase 2 | Unknown | 78 | National Cancer Centre Singapore | 2015-06-30 – 2023-12-31 |
+| [NCT02736305](https://clinicaltrials.gov/study/NCT02736305) | Use of Regorafenib in Recurrent Epithelial Ovarian Cancer | Phase 2 | Completed | 21 | National Cancer Centre Singapore | 2016-02-03 – 2019-11-18 |
+| [NCT01096030](https://clinicaltrials.gov/study/NCT01096030) | Phase I Study of BAY73-4506 in Chinese Patients With Advanced, Refractory Solid Tumors | Phase 1 | Completed | 33 | Singapore | 2010-07 – 2012-11 |
+| [NCT03081494](https://clinicaltrials.gov/study/NCT03081494) | Phase Ib Study of PDR001 in Combination With Regorafenib in Adult Patients With Previously Treated Metastatic Colorectal Cancer | Phase 1 | Completed | 10 | Novartis Investigative Site | 2017-06-09 – 2019-05-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 10 trials found, 10 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-regorafenib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -165,6 +188,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-20 | "Detailed mechanism-of-action data were not available from the drug database, so this description comes from the published literature" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Stivarga (regorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7) |
 | 2026-12-01 | "Regorafenib is marketed in Singapore and has randomised Phase 2 data in sarcoma." → Regorafenib has randomised Phase 2 data in sarcoma. | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

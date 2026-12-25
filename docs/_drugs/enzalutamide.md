@@ -105,6 +105,28 @@ The top prediction has no related publications. The table below shows key public
 
 ---
 
+<!-- review:begin sg-lt-20261225-enzalutamide-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Enzalutamide as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01977651](https://clinicaltrials.gov/study/NCT01977651) | A Study to Evaluate the Potential Increased Risk of Seizures Among Metastatic Castration-Resistant Prostate Cancer (mCRPC) Patients Treated With Enzal… | Phase 4 | Completed | 424 | Site SG65002 | 2013-09-25 – 2019-01-11 |
+| [NCT01212991](https://clinicaltrials.gov/study/NCT01212991) | A Safety and Efficacy Study of Oral MDV3100 in Chemotherapy-Naive Patients With Progressive Metastatic Prostate Cancer | Phase 3 | Completed | 1717 | Department of Urology, National University Hospital · Singapore General Hospital | 2010-09-16 – 2019-02-14 |
+| [NCT02003924](https://clinicaltrials.gov/study/NCT02003924) | Safety and Efficacy Study of Enzalutamide in Patients With Nonmetastatic Castration-Resistant Prostate Cancer | Phase 3 | Completed | 1401 | National University Hospital · National Cancer Centre Singapore | 2013-10-31 – 2025-11-28 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | National University Hospital ( Site 1201) · National Cancer Centre Singapore ( Site 1202) · Singapore General Hospital ( Site 1204) and 1 more | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | National University Hospital ( Site 1376) · National Cancer Centre Singapore ( Site 1377) · Tan Tock Seng Hospital-Medical Oncology ( Site 1378) | 2023-12-31 – 2030-03-29 |
+| [NCT06691984](https://clinicaltrials.gov/study/NCT06691984) | Phase 3 Study of Xaluritamig vs Cabazitaxel or Second Androgen Receptor-Directed Therapy in Participants With Progressive Metastatic Castration-Resist… | Phase 3 | Active Not Recruiting | 707 | National University Hospital · National Cancer Centre Singapore · Tan Tock Seng Hospital | 2024-12-09 – 2029-07-30 |
+| [NCT04446117](https://clinicaltrials.gov/study/NCT04446117) | Study of Cabozantinib in Combination With Atezolizumab Versus Second NHT in Subjects With mCRPC | Phase 3 | Active Not Recruiting | 575 | Exelixis Clinical Site #50 · Exelixis Clinical Site #87 · Exelixis Clinical Site #181 | 2020-10-19 – 2026-10-16 |
+| [NCT06991556](https://clinicaltrials.gov/study/NCT06991556) | An Open-label Study of JSB462 (Luxdegalutamide) in Combination With Abiraterone in Adult Male Patients With Metastatic Hormone-sensitive Prostate Canc… | Phase 2 | Active Not Recruiting | 168 | Novartis Investigative Site | 2025-07-07 – 2035-10-18 |
+| [NCT02204072](https://clinicaltrials.gov/study/NCT02204072) | BI836845 Plus Enzalutamide in Castrate Resistant Prostate Cancer (CRPC) | Phase 1 | Completed | 120 | National Cancer Centre Singapore · OncoCare Cancer Centre · Tan Tock Seng Hospital | 2014-11-11 – 2023-06-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 9 trials found, 9 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-enzalutamide-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -189,6 +211,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xtandi (enzalutamide) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 9 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

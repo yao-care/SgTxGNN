@@ -72,6 +72,23 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Oseltamivir,
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-oseltamivir-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Oseltamivir as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00298233](https://clinicaltrials.gov/study/NCT00298233) | High-Dose Versus Standard-Dose Oseltamivir to Treat Severe Influenza and Avian Influenza | Phase 2 | Completed | 326 | Changi General Hospital · National University Hospital, National University of Singapore · Tan Tock Seng Hospital | 2006-02 – 2010-01 |
+| [NCT00453999](https://clinicaltrials.gov/study/NCT00453999) | Evaluation of Efficacy and Safety of Peramivir in Adults With Acute Serious or Potentially Life-threatening Influenza | Phase 2 | Completed | 137 | National University Hospital · Tan Tock Seng Hospital | 2007-07 – 2009-08 |
+| [NCT02532283](https://clinicaltrials.gov/study/NCT02532283) | A Study to Evaluate the Pharmacokinetics, Safety, and Antiviral Activity of JNJ-63623872 in Combination With Oseltamivir in Adult, and Elderly Hospita… | Phase 2 | Completed | 102 | Singapore | 2015-12-11 – 2017-03-15 |
+| [NCT00979251](https://clinicaltrials.gov/study/NCT00979251) | Oral Triple Combination Antiviral Drug Therapy for Treatment of Influenza A in Immunocompromised Subjects | Phase 2 | Completed | 2 | Adamas Investigational Site | 2009-09 – 2011-08 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-oseltamivir-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -132,6 +149,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 11 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

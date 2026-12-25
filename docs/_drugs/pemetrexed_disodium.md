@@ -96,6 +96,31 @@ The compiled data list 18 publications; the most relevant are shown below (up to
 | [22352060](https://pubmed.ncbi.nlm.nih.gov/22352060/) | 2011 | Case report | Nihon Kokyuki Gakkai Zasshi | Autopsied case of primary malignant pericardial mesothelioma |
 | [18280176](https://pubmed.ncbi.nlm.nih.gov/18280176/) | 2008 | Case report | Eur J Cardiothorac Surg | Pericardial malignant mesothelioma as a possible late complication of radiotherapy |
 
+<!-- review:begin sg-lt-20261225-pemetrexed_disodium-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Pemetrexed Disodium as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02576574](https://clinicaltrials.gov/study/NCT02576574) | Avelumab in First-line NSCLC (JAVELIN Lung 100) | Phase 3 | Completed | 1214 | National University Cancer Institute · National Cancer Centre · Tan Tock Seng Hospital | 2015-10-29 – 2024-01-29 |
+| [NCT05502237](https://clinicaltrials.gov/study/NCT05502237) | Zimberelimab and Domvanalimab in Combination With Chemotherapy Versus Pembrolizumab With Chemotherapy in Patients With Untreated Metastatic Non-Small… | Phase 3 | Active Not Recruiting | 1021 | Tang Tock Seng Hospital | 2022-10-12 – 2029-01 |
+| [NCT03178552](https://clinicaltrials.gov/study/NCT03178552) | A Study to Evaluate the Efficacy and Safety of Multiple Targeted Therapies as Treatments for Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2/3 | Active Not Recruiting | 1000 | National University Hospital · National Cancer Centre | 2017-09-22 – 2027-06-30 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT07005102](https://clinicaltrials.gov/study/NCT07005102) | A Study to Assess Adverse Events, Change in Disease Activity of Intravenous Telisotuzumab Adizutecan in Combination With Osimertinib as First-Line Tre… | Phase 2/3 | Recruiting | 854 | National Cancer Centre Singapore /ID# 275986 · National University Hospital /ID# 275988 | 2025-08-03 – 2036-11 |
+| [NCT06417814](https://clinicaltrials.gov/study/NCT06417814) | A Study to Investigate the Efficacy and Safety of Dato-DXd With or Without Osimertinib Compared With Platinum Based Doublet Chemotherapy in Participan… | Phase 3 | Active Not Recruiting | 768 | Research Site | 2024-10-04 – 2028-09-27 |
+| [NCT06459180](https://clinicaltrials.gov/study/NCT06459180) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) Monotherapy Versus Treatment of Physician's Choice as Second-line Treatment for Participants With… | Phase 3 | Active Not Recruiting | 686 | National University Hospital ( Site 3301) · National Cancer Centre Singapore ( Site 3300) | 2024-07-24 – 2028-06-15 |
+| [NCT06623422](https://clinicaltrials.gov/study/NCT06623422) | A Study of Pembrolizumab (MK-3475) With or Without Intismeran Autogene (V940) in Participants With Non-small Cell Lung Cancer (V940-009/INTerpath-009) | Phase 3 | Recruiting | 680 | National Cancer Centre Singapore ( Site 2251) · Tan Tock Seng Hospital ( Site 2252) | 2024-10-21 – 2038-01-26 |
+| [NCT03631199](https://clinicaltrials.gov/study/NCT03631199) | Study of Efficacy and Safety of Pembrolizumab Plus Platinum-based Doublet Chemotherapy With or Without Canakinumab in Previously Untreated Locally Adv… | Phase 3 | Terminated | 673 | Novartis Investigative Site | 2018-12-21 – 2026-01-26 |
+| [NCT07100080](https://clinicaltrials.gov/study/NCT07100080) | Study of Izalontamab Brengitecan (BMS-986507) Versus Platinum-based Chemotherapy With or Without Amivantamab for EGFR-mutated Non-small Cell Lung Canc… | Phase 2/3 | Recruiting | 661 | National Cancer Centre Singapore · Tan Tock Seng Hospital | 2025-11-05 – 2030-11-15 |
+| [NCT06793215](https://clinicaltrials.gov/study/NCT06793215) | A Study Evaluating the Efficacy and Safety of Divarasib and Pembrolizumab Versus Pembrolizumab and Pemetrexed and Carboplatin or Cisplatin in Particip… | Phase 3 | Recruiting | 600 | National University Hospital · National Cancer Centre | 2025-10-24 – 2030-10-31 |
+| [NCT01454934](https://clinicaltrials.gov/study/NCT01454934) | A Randomized, Open-label, Multicenter, Phase 3 Study to Compare the Efficacy and Safety of Eribulin With Treatment of Physician's Choice in Subjects W… | Phase 3 | Completed | 540 | Singapore | 2011-12-09 – 2016-05-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 34 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-pemetrexed_disodium-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -179,6 +204,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-12-22 | Duplicate report title removed | Corrected | [TxGNN pharmacist report generation (page on this site)](https://sgtxgnn.yao.care/drugs/pemetrexed-disodium/) |
 | 2026-12-22 | Duplicate report title removed | Corrected | [TxGNN pharmacist report generation (page on this site)](https://sgtxgnn.yao.care/drugs/pemetrexed-disodium/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 15 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

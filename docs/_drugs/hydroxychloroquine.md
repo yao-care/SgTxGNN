@@ -80,6 +80,22 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Hydroxychlor
 | rheumatoid arthritis |
 | systemic lupus erythematosus |
 
+<!-- review:begin sg-lt-20261225-hydroxychloroquine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Hydroxychloroquine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00422227](https://clinicaltrials.gov/study/NCT00422227) | Study Comparing Etanercept With Usual DMARD Therapy in Subjects With Rheumatoid Arthritis in the Asia Pacific Region | Phase 4 | Completed | 300 | Singapore | 2007-06 – 2009-03 |
+| [NCT04446104](https://clinicaltrials.gov/study/NCT04446104) | A Preventive Treatment for Migrant Workers at High-risk of COVID-19 | Phase 3 | Completed | 4257 | Tuas South Dormitory | 2020-05-13 – 2020-08-31 |
+| [NCT00809237](https://clinicaltrials.gov/study/NCT00809237) | Hydroxychloroquine and Gefitinib to Treat Lung Cancer | Phase 1/2 | Unknown | 71 | National University Hospital | 2008-11 – 2014-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-hydroxychloroquine-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -139,6 +155,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

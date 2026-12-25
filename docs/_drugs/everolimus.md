@@ -87,6 +87,31 @@ The evidence is still early. The one directly relevant trial is a single-arm Pha
 
 ---
 
+<!-- review:begin sg-lt-20261225-everolimus-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Everolimus as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00402272](https://clinicaltrials.gov/study/NCT00402272) | SPIRIT V: Post-marketing Evaluation of the XIENCE V® Everolimus Eluting Coronary Stent System in Europe | Phase 4 | Completed | 2700 | National University Hospital | 2006-11 – 2010-06 |
+| [NCT00790036](https://clinicaltrials.gov/study/NCT00790036) | Phase III Study of RAD001 Adjuvant Therapy in Poor Risk Patients With Diffuse Large B-Cell Lymphoma (DLBCL) of RAD001 Versus Matching Placebo After Pa… | Phase 3 | Completed | 742 | Novartis Investigative Site | 2009-07-24 – 2016-06-15 |
+| [NCT01007942](https://clinicaltrials.gov/study/NCT01007942) | Daily Everolimus in Combination With Trastuzumab and Vinorelbine in HER2/Neu Positive Women With Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 569 | Novartis Investigative Site | 2009-10 – 2015-06 |
+| [NCT05306340](https://clinicaltrials.gov/study/NCT05306340) | A Study Evaluating the Efficacy and Safety of Giredestrant Plus Everolimus Compared With the Physician's Choice of Endocrine Therapy Plus Everolimus i… | Phase 3 | Active Not Recruiting | 373 | National University Hospital · Oncocare Cancer Centre | 2022-08-03 – 2027-06-15 |
+| [NCT01888432](https://clinicaltrials.gov/study/NCT01888432) | Efficacy and Safety of Everolimus in Liver Transplant Recipients of Living Donor Liver Transplants | Phase 3 | Completed | 285 | Novartis Investigative Site | 2013-09-25 – 2018-04-21 |
+| [NCT00719264](https://clinicaltrials.gov/study/NCT00719264) | Safety and Efficacy of Bevacizumab Plus RAD001 Versus Interferon Alfa-2a and Bevacizumab for the First-line Treatment in Adult Patients With Kidney Ca… | Phase 2 | Completed | 365 | Novartis Investigative Site | 2008-11-12 – 2013-04-15 |
+| [NCT02258451](https://clinicaltrials.gov/study/NCT02258451) | Study of Radium-223 Dichloride in Combination With Exemestane and Everolimus Versus Placebo in Combination With Exemestane and Everolimus in Subjects… | Phase 2 | Completed | 283 | Singapore | 2015-06-04 – 2022-10-28 |
+| [NCT00820911](https://clinicaltrials.gov/study/NCT00820911) | Efficacy and Safety of AEB071 Versus Cyclosporine in de Novo Renal Transplant Recipients | Phase 2 | Completed | 175 | Novartis Investigative Site | 2008-09 – 2012-07 |
+| [NCT01034631](https://clinicaltrials.gov/study/NCT01034631) | BNC105P in Combination With Everolimus/Following Everolimus For Progressive Metastatic Clear Cell Renal Cell Carcinoma | Phase 1/2 | Completed | 154 | National Cancer Centre Singapore | 2010-01 – 2016-12 |
+| [NCT04236609](https://clinicaltrials.gov/study/NCT04236609) | Randomized Comparison of Abluminus DES+ Sirolimus-Eluting Stents Versus Everolimus-Eluting Stents in Coronary Artery Disease Patients With Diabetes Me… | N/A | Completed | 3050 | Changi General Hospital | 2020-06-15 – 2024-11-30 |
+| [NCT00968591](https://clinicaltrials.gov/study/NCT00968591) | Pharmacokinetics of Everolimus in Subjects With Hepatic Insufficiency | Phase 1 | Completed | 34 | Novartis Investigative Site | 2009-11 |
+| [NCT01308346](https://clinicaltrials.gov/study/NCT01308346) | ABSORB PHYSIOLOGY Clinical Investigation | N/A | Terminated | 1 | National Heart Centre Singapore | 2011-11 – 2013-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 12 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-everolimus-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -178,6 +203,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
 | 2026-12-01 | "All five registrations are valid single-ingredient oral tablets from Novartis." → The products in the table are single-ingredient oral tablets from Novartis. The Quick O… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 5 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

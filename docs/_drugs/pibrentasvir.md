@@ -81,6 +81,21 @@ No hepatitis B-specific studies of pibrentasvir were found. The publications ret
 | [35579223](https://pubmed.ncbi.nlm.nih.gov/35579223/) | 2022 | Review | Eur J Gen Pract | Diagnosis and treatment of chronic hepatitis C for primary care |
 | [42127258](https://pubmed.ncbi.nlm.nih.gov/42127258/) | 2026 | Conference report | Top Antivir Med | CROI 2026 overview of viral hepatitis; general, with no pibrentasvir-specific HBV data |
 
+<!-- review:begin sg-lt-20261225-pibrentasvir-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Pibrentasvir as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT03222583](https://clinicaltrials.gov/study/NCT03222583) | A Study to Evaluate the Efficacy and Safety of Glecaprevir/Pibrentasvir (ABT-493/ABT-530) in Treatment-Naive and Treatment-Experienced, Non-Cirrhotic… | Phase 3 | Completed | 546 | National University Hospital ( /ID# 163272 · Singapore General Hospital /ID# 163271 · Changi General Hospital /ID# 163270 | 2017-10-04 – 2019-02-15 |
+| [NCT02966795](https://clinicaltrials.gov/study/NCT02966795) | A Study of of Glecaprevir/Pibrentasvir in Adults With Chronic Hepatitis C Virus (HCV) Genotype 5 or 6 Infection | Phase 3 | Completed | 84 | National University Hospital /ID# 156855 · Singapore General Hospital /ID# 157037 | 2017-01-25 – 2018-08-29 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-pibrentasvir-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -140,6 +155,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3545123 (pibrentasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545123) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

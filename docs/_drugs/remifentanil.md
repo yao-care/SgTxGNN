@@ -70,6 +70,23 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Remifentanil
 |------|
 | none |
 
+<!-- review:begin sg-lt-20261225-remifentanil-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Remifentanil as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT02353182](https://clinicaltrials.gov/study/NCT02353182) | The T REX Pilot Study: a Study to Investigate the Use of an Alternative Anaesthetic in Infants. | Phase 4 | Completed | 60 | KK Women's and Children's Hospital | 2015-05 – 2016-09 |
+| [NCT02733835](https://clinicaltrials.gov/study/NCT02733835) | VPIA Remifentanil for Labour Pain to Reduce Maternal Desaturation and Improve Analgesic Titration | Phase 4 | Unknown | 25 | KK Women's and Children's Hospital | 2016-12 – 2018-03 |
+| [NCT03167905](https://clinicaltrials.gov/study/NCT03167905) | CODEPAD (Collaborative Outcomes of DEpression and Pain Associated With Delivery) | Phase 2/3 | Active Not Recruiting | 881 | KK Women's and Children's Hospital | 2017-06-15 – 2027-12-31 |
+| [NCT03231683](https://clinicaltrials.gov/study/NCT03231683) | Use of S+Ketamine During Target-Controlled Intravenous Anaesthesia After Abdominal Hysterectomy | Phase 2 | Completed | 90 | Kk Women'S and Children'S Hospital | 2014-03 – 2016-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-remifentanil-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -116,6 +133,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

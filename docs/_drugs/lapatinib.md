@@ -68,6 +68,29 @@ Currently no related clinical trials registered.
 
 Currently no related literature available for dermatofibrosarcoma protuberans.
 
+<!-- review:begin sg-lt-20261225-lapatinib-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Lapatinib as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT00490139](https://clinicaltrials.gov/study/NCT00490139) | ALTTO (Adjuvant Lapatinib And/Or Trastuzumab Treatment Optimisation) Study; BIG 2-06/N063D | Phase 3 | Completed | 8381 | Novartis Investigative Site | 2007-05-16 – 2021-07-01 |
+| [NCT00829166](https://clinicaltrials.gov/study/NCT00829166) | A Study of Trastuzumab Emtansine Versus Capecitabine + Lapatinib in Participants With HER2-positive Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 991 | Singapore | 2009-02 – 2015-09 |
+| [NCT01808573](https://clinicaltrials.gov/study/NCT01808573) | A Study of Neratinib Plus Capecitabine Versus Lapatinib Plus Capecitabine in Patients With HER2+ Metastatic Breast Cancer Who Have Received Two or Mor… | Phase 3 | Completed | 621 | National University Hospital · National Cancer Centre Singapore, Department of Medical Oncology · Raffles Hospital and 4 more | 2013-03-29 – 2019-12-09 |
+| [NCT01160211](https://clinicaltrials.gov/study/NCT01160211) | A Study to Compare the Safety and Efficacy of an Aromatase Inhibitor in Combination With Lapatinib, Trastuzumab or Both for the Treatment of Hormone R… | Phase 3 | Completed | 369 | Novartis Investigative Site | 2011-05-05 – 2022-06-06 |
+| [NCT00777101](https://clinicaltrials.gov/study/NCT00777101) | Study Evaluating Neratinib Versus Lapatinib Plus Capecitabine For ErbB2 Positive Advanced Breast Cancer | Phase 2 | Completed | 233 | Johns Hopkins Singapore International Medical Centre | 2009-02-04 – 2018-06-03 |
+| [NCT02338245](https://clinicaltrials.gov/study/NCT02338245) | Study of ASLAN001 in Combination With Capecitabine in MBC That Has Failed on Prior Trastuzumab | Phase 2 | Completed | 200 | Singapore | 2014-12-29 – 2016-08-25 |
+| [NCT00347919](https://clinicaltrials.gov/study/NCT00347919) | Pazopanib Plus Lapatinib Compared To Lapatinib Alone In Subjects With Advanced Or Metastatic Breast Cancer | Phase 2 | Completed | 189 | GSK Investigational Site | 2006-07 – 2015-03 |
+| [NCT00558103](https://clinicaltrials.gov/study/NCT00558103) | Pazopanib Plus Lapatinib Compared To Lapatinib Alone In Subjects With Inflammatory Breast Cancer | Phase 2 | Completed | 163 | GSK Investigational Site | 2007-12 – 2011-12 |
+| [NCT00089999](https://clinicaltrials.gov/study/NCT00089999) | Lapatinib In Chemotherapy-Naive Or Metastatic Breast Cancer | Phase 2 | Completed | 138 | GSK Investigational Site | 2004-06 – 2008-03 |
+| [NCT01309607](https://clinicaltrials.gov/study/NCT01309607) | Study of Preoperative Weekly Paclitaxel and Carboplatin With Lapatinib (Tykerb®) in Patients With ErbB2-Positive Stage I-III Breast Cancer | Phase 2 | Unknown | 34 | National University Hospital | 2011-04 – 2015-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 10 trials found, 10 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-lapatinib-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -141,6 +164,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tykerb (lapatinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee37f88-ec6a-4c30-b8aa-e2c71f93088c) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -85,6 +85,22 @@ For reference, the most mechanistically relevant item among the other predicted 
 |------|-----|------|------|---------|
 | [32404410](https://pubmed.ncbi.nlm.nih.gov/32404410/) | 2020 | Preclinical/Mechanistic | Molecular Cancer Therapeutics | Autocrine CCL5 drives trastuzumab resistance through ERK pathway activation in HER2-positive breast cancer (predicted indication rank 10) |
 
+<!-- review:begin sg-lt-20261225-maraviroc-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Maraviroc as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT01140412](https://clinicaltrials.gov/study/NCT01140412) | Pharmacokinetic Interaction Between Maraviroc And Fosamprenavir/Ritonavir In Healthy Subjects | Phase 1 | Terminated | 14 | Pfizer Investigational Site | 2010-07 – 2010-10 |
+| [NCT00821535](https://clinicaltrials.gov/study/NCT00821535) | Investigation Of Safety And Pharmacokinetics Following A Single Oral Dose Of 300 Mg Maraviroc In Healthy Male Japanese Volunteers | Phase 1 | Completed | 12 | Pfizer Investigational Site | 2009-02 – 2009-05 |
+| [NCT01056874](https://clinicaltrials.gov/study/NCT01056874) | Effect Of Maraviroc On The Pharmacokinetics Of Digoxin | Phase 1 | Completed | 12 | Pfizer Investigational Site | 2010-03 – 2010-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-maraviroc-1 -->
+
 ## Singapore Market Information
 
 <!-- licenses:begin -->
@@ -157,6 +173,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Selzentry (maraviroc) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3c52dddd-0457-41cd-99e0-d30d4fd00ec5) |
 | 2026-12-01 | "Maraviroc is a CCR5 antagonist marketed in Singapore as an oral film-coated tablet." → Maraviroc is a CCR5 antagonist; in the HSA register data compiled for this report it ap… | Corrected | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 1 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

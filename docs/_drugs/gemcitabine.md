@@ -95,6 +95,31 @@ No randomised controlled trials were retrieved. The list below is mostly narrati
 | [16001951](https://pubmed.ncbi.nlm.nih.gov/16001951/) | 2005 | Review | Expert Rev Anticancer Ther | Gemcitabine's mechanism (self-potentiation, masked chain termination, DNA repair inhibition) and Phase II activity in metastatic breast cancer |
 | [12057039](https://pubmed.ncbi.nlm.nih.gov/12057039/) | 2002 | Preclinical | Clin Breast Cancer | Gemcitabine with trastuzumab in breast and lung cancer cell lines |
 
+<!-- review:begin sg-lt-20261225-gemcitabine-1 -->
+
+## Clinical Trials Registered in Singapore
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Gemcitabine as a studied intervention and that have at least one trial site in Singapore. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in Singapore. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in Singapore | Period |
+|------|------|------|------|------|------|------|
+| [NCT07213804](https://clinicaltrials.gov/study/NCT07213804) | A Three-Part Phase 3 Study of Sofetabart Mipitecan in Participants With Platinum-Resistant (Part A) and Platinum-Sensitive (Parts B and C) Ovarian Can… | Phase 3 | Recruiting | 1630 | National University Hospital · National Cancer Centre Singapore · Curie Oncology - Farrer | 2025-10-22 – 2031-08 |
+| [NCT03036098](https://clinicaltrials.gov/study/NCT03036098) | Study of Nivolumab in Combination With Ipilimumab or Standard of Care Chemotherapy Compared to the Standard of Care Chemotherapy Alone in Treatment of… | Phase 3 | Completed | 1314 | Local Institution - 0192 | 2017-03-24 – 2026-10-20 |
+| [NCT02576574](https://clinicaltrials.gov/study/NCT02576574) | Avelumab in First-line NSCLC (JAVELIN Lung 100) | Phase 3 | Completed | 1214 | National University Cancer Institute · National Cancer Centre · Tan Tock Seng Hospital | 2015-10-29 – 2024-01-29 |
+| [NCT02807636](https://clinicaltrials.gov/study/NCT02807636) | Study of Atezolizumab as Monotherapy and in Combination With Platinum-Based Chemotherapy in Participants With Untreated Locally Advanced or Metastatic… | Phase 3 | Completed | 1213 | National University Hospital · National Cancer Centre · Oncocare Cancer Centre | 2016-06-30 – 2024-02-12 |
+| [NCT02993731](https://clinicaltrials.gov/study/NCT02993731) | A Study of Napabucasin Plus Nab-Paclitaxel With Gemcitabine in Adult Patients With Metastatic Pancreatic Adenocarcinoma | Phase 3 | Completed | 1134 | National Cancer Centre Singapore · Tan Tock Seng Hospital | 2016-12 – 2020-03 |
+| [NCT00981058](https://clinicaltrials.gov/study/NCT00981058) | First-line Treatment of Participants With Stage IV Squamous Non-Small Cell Lung Cancer With Necitumumab and Gemcitabine-Cisplatin | Phase 3 | Completed | 1093 | ImClone Investigational Site | 2010-01-07 – 2024-05-30 |
+| [NCT03178552](https://clinicaltrials.gov/study/NCT03178552) | A Study to Evaluate the Efficacy and Safety of Multiple Targeted Therapies as Treatments for Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2/3 | Active Not Recruiting | 1000 | National University Hospital · National Cancer Centre | 2017-09-22 – 2027-06-30 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT02135042](https://clinicaltrials.gov/study/NCT02135042) | Individualized Treatment in Treating Patients With Stage II-IVB Nasopharyngeal Cancer Based on EBV DNA | Phase 2/3 | Active Not Recruiting | 924 | National Cancer Centre Singapore | 2014-07-01 – 2034-01-01 |
+| [NCT07491445](https://clinicaltrials.gov/study/NCT07491445) | Study of Daraxonrasib and Daraxonrasib + GnP as First-line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma | Phase 3 | Recruiting | 900 | National Cancer Centre Singapore · Curie Oncology Pte Ltd | 2026-03-09 – 2029-03 |
+| [NCT04223856](https://clinicaltrials.gov/study/NCT04223856) | Enfortumab Vedotin and Pembrolizumab vs. Chemotherapy Alone in Untreated Locally Advanced or Metastatic Urothelial Cancer | Phase 3 | Active Not Recruiting | 886 | Site SG65001 · Site SG65002 · Site SG65003 | 2020-03-30 – 2028-03-01 |
+| [NCT01964430](https://clinicaltrials.gov/study/NCT01964430) | Nab-paclitaxel and Gemcitabine vs Gemcitabine Alone as Adjuvant Therapy for Patients With Resected Pancreatic Cancer (the "Apact" Study) | Phase 3 | Completed | 866 | Local Institution - 610 · National University Hospital · Local Institution - 611 and 1 more | 2014-03-28 – 2022-06-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Singapore AND AREA[StudyType]INTERVENTIONAL); 64 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end sg-lt-20261225-gemcitabine-1 -->
+
 ## Singapore Market Information
 
 The table lists 5 of them.
@@ -192,6 +217,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "All 11 licences are valid single-ingredient injectables, and none carries approved indication text in the data compiled for this report" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 12 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2026-12-25 | Registered trials in Singapore: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
