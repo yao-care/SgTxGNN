@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 33 articles, 2 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 34 articles, 2 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Hirai, the former KT Rolster and current South Korea head coach, reveals blood cancer battle in documentary - Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
 
@@ -61,6 +61,14 @@ Source: [Nine.com.au](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmw2T
 2026-12-23
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWFGVGZHci1NLWwteGtvQ3R4MGpsM2hKYm1nUDJxY080a3k1bVBMUnB5WGZIa2pMUmZmV0d0bjh1cTZVUW55aGpReWx1VXZWTExkdUp1WWtITEk5NmFtT0tkOFdaZTBDSExmc3BHMTFrRnVGWDBMNVpKbjBESGhLQ25wd0cweXlsZHlIMHdibEZZeDhqaVRMWW82eTJmXzVXQ2c?oc=5)
+
+---
+
+### [US FDA approves Gilead’s blood cancer therapy: what to know - The News International](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW1FdDdPMHdaWlRSeEFKUzl0ejhra1cwU09LczU4MG1TTG9rU09KQmpBei1kcnREQWstWHFRR2FXV2R2SWt4cUxpV1Z6V0RsZDZDRDQ1bEZOR05ReGVWZzU0cGtNT2wtalNscDctbXNhbEIwcVA5aERWTjNOY2xVb0JSRTNLVkJSdUpfZFBHTnR1X09zNUZ4YVlSYTh1cFVW0gGcAUFVX3lxTE93TTltaVpPNXZieW1UeXVwQmNWeWg5WGtyUTd3R1lWZFNaRTJ2a1h5Y08yVE51LWpjWXFHYlhNdkVWZzJ0SUM3dkRodnJEMXB3RDNvR3B1YlBlMGVsLXhIZ0pTaWdqR1RPclhLSG1FX2EzWFNKeFo0WXB2TGJYUlZ5RW1lYTV4cmc2Si1fRmNLbnFsYW4xTXhtYm1tRA?oc=5)
+
+2026-12-22
+
+Source: [The News International](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW1FdDdPMHdaWlRSeEFKUzl0ejhra1cwU09LczU4MG1TTG9rU09KQmpBei1kcnREQWstWHFRR2FXV2R2SWt4cUxpV1Z6V0RsZDZDRDQ1bEZOR05ReGVWZzU0cGtNT2wtalNscDctbXNhbEIwcVA5aERWTjNOY2xVb0JSRTNLVkJSdUpfZFBHTnR1X09zNUZ4YVlSYTh1cFVW0gGcAUFVX3lxTE93TTltaVpPNXZieW1UeXVwQmNWeWg5WGtyUTd3R1lWZFNaRTJ2a1h5Y08yVE51LWpjWXFHYlhNdkVWZzJ0SUM3dkRodnJEMXB3RDNvR3B1YlBlMGVsLXhIZ0pTaWdqR1RPclhLSG1FX2EzWFNKeFo0WXB2TGJYUlZ5RW1lYTV4cmc2Si1fRmNLbnFsYW4xTXhtYm1tRA?oc=5)
 
 ---
 

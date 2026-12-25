@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Allopurinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Allopurinol?">
-<strong>Allopurinol</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
+<strong>Allopurinol</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <li>idiopathic copper-associated cirrhosis</li>
 <li>hepatopulmonary syndrome</li>
 <li>hepatoportal sclerosis</li>
-<li>disorder of phenylalanine metabolism</li>
+<li class="indication-matched">disorder of phenylalanine metabolism<span class="indication-tag">📰 phenylketonuria</span></li>
 <li>immune-mediated necrotizing myopathy</li>
 <li>antisynthetase syndrome</li>
 <li>inflammatory myopathy with abundant macrophages</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
 
 ### [5 mistakes in cold weather that trigger acute gout attacks.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSU
 <span class="news-basis">Link: “uric acid” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmlWZTZfMWs4SF9wVkR6dFhoOU1WNTlKOVN1MUFUcVdLNUJyZ1RhNlBkcV9kcUpTWjJHc3ZvaUNudjNmbmliVnR2bTdqRlRrencxWWJOTS1scjdHVk1SZmNuV0NHRUhOSE83T3JHU1pfV2NPSXdid0FXNjhvUmYySHRaZ3pjRXB3NUE?oc=5)
+
+---
+
+### [Why must people with phenylketonuria avoid the sweetener aspartame?](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3FqZW81Zi1fUUdxUmNjNGdzbkQxRHRlMGU4TWw0N0FVZ3EzdE93Vm9mZWt6SV9lbEN5NGdRUldFTVVqYWphRE5zYk9wVHFHbDR4dFY3eDNxYVpyVVhSMVpFU3pUMUFqN0RBU0U1M1pYT194TmdaZ1h0NFhmaUpqTmVob1BIa0NPaFdhakxsV0ZPMS1iUUEySDNkR0Z5bFdwVGJF?oc=5)
+
+2026-12-20 <span class="news-indication-tag">phenylketonuria</span>
+
+<span class="news-basis">Link: “phenylketonuria” → predicted indication “disorder of phenylalanine metabolism” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3FqZW81Zi1fUUdxUmNjNGdzbkQxRHRlMGU4TWw0N0FVZ3EzdE93Vm9mZWt6SV9lbEN5NGdRUldFTVVqYWphRE5zYk9wVHFHbDR4dFY3eDNxYVpyVVhSMVpFU3pUMUFqN0RBU0U1M1pYT194TmdaZ1h0NFhmaUpqTmVob1BIa0NPaFdhakxsV0ZPMS1iUUEySDNkR0Z5bFdwVGJF?oc=5)
 
 ---
 

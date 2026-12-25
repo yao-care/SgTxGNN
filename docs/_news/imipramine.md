@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipramine. 7 predicted indications."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Imipramine News
@@ -43,7 +43,7 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 
 ### [This is how ADHD feels](https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels)
 
-2026-12-24 <span class="news-indication-tag">ADHD</span>
+2026-12-25 <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 

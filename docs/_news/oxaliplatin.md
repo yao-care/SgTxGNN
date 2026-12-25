@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxaliplatin. 4 predicted indications."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Oxaliplatin News
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Oxaliplatin with the latest 
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-24 <span class="news-indication-tag">cancer</span>
+2026-12-25 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 
@@ -50,7 +50,7 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 
 ### [New AI-assisted cancer scan cuts radiation exposure for pregnant women](https://www.straitstimes.com/singapore/health/new-method-cuts-radiation-exposure-for-pregnant-women-with-cancer)
 
-2026-12-24 <span class="news-indication-tag">cancer</span>
+2026-12-25 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Natalizumab News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 
 ## Related News (50)
 
+### [Why Topicals Aren't Enough for Moderate-to-Severe Plaque Psoriasis, with Omar Noor, MD - Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkRIclg3eUtsZ3hfQjluWHNKcU5vOWVyYlpNX3gxcENhbzBuNmZBcXNGVzJvLUFSMmdPVWI5ZE1TU3RaSUttSzgtVVZ4S2t0Z0ZvSDVFU2d1c3ZwY2xfWTUtZjAyYld4Nk1HZmFTOWZuWWtJTlQxNXEtUTVjbE83amlrTHJRdkppNGh1OVRVT1Z2Tkt3QWg4LVdiaGFvTldXX21Zc2FaQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkRIclg3eUtsZ3hfQjluWHNKcU5vOWVyYlpNX3gxcENhbzBuNmZBcXNGVzJvLUFSMmdPVWI5ZE1TU3RaSUttSzgtVVZ4S2t0Z0ZvSDVFU2d1c3ZwY2xfWTUtZjAyYld4Nk1HZmFTOWZuWWtJTlQxNXEtUTVjbE83amlrTHJRdkppNGh1OVRVT1Z2Tkt3QWg4LVdiaGFvTldXX21Zc2FaQQ?oc=5)
+
+---
+
 ### [Woman with bronchitis transported to hospital in stable condition, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">bronchitis</span>
@@ -46,6 +56,56 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+---
+
+### [Coultreon Gains EU Clearance to Expand COL-5671 Psoriasis Trial](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXpUWTJrMm15c1o5U095eXNyaW5fRzhyMnRPN1o4WmYwN1JaNUY5UW40MEVqTFFybHhSOVVEbHoxNDBUN1VnTkNPR182OUpSbVh5WkN1aXNlM1RmQkFKUE1xbC0zcVczdnpGR0JEVXJkV1hCU2NZMGhuSEJnaXhodjRNRjMwNGpaSktWcldiZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXpUWTJrMm15c1o5U095eXNyaW5fRzhyMnRPN1o4WmYwN1JaNUY5UW40MEVqTFFybHhSOVVEbHoxNDBUN1VnTkNPR182OUpSbVh5WkN1aXNlM1RmQkFKUE1xbC0zcVczdnpGR0JEVXJkV1hCU2NZMGhuSEJnaXhodjRNRjMwNGpaSktWcldiZw?oc=5)
+
+---
+
+### [sNDA filed for roflumilast foam in psoriasis for children aged 2-11 - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJWM2RkMFFScVBEQmxhYzlyRHI5cHRpOF91dmItRVVCTldabjRuRlV5ZDRTSVlpQmdaZEZ3T1hONjhvd2hMbV8zLXIyc2JBZVBSemhmcFNUaGJIbjM4THBhRmtucVF2MTBucXY1MERjNnVCVm1iTEVValhYR0hnbUgwWm9FREIwSUVwTENSMUxPaXJicGYwX2M1M09pbllqdjl2dk5RbkprZFZsWlRBeg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJWM2RkMFFScVBEQmxhYzlyRHI5cHRpOF91dmItRVVCTldabjRuRlV5ZDRTSVlpQmdaZEZ3T1hONjhvd2hMbV8zLXIyc2JBZVBSemhmcFNUaGJIbjM4THBhRmtucVF2MTBucXY1MERjNnVCVm1iTEVValhYR0hnbUgwWm9FREIwSUVwTENSMUxPaXJicGYwX2M1M09pbllqdjl2dk5RbkprZFZsWlRBeg?oc=5)
+
+---
+
+### [Arcutis Files sNDA for Roflumilast Foam in Children Aged 2 to 11 With Psoriasis - The Dermatology Digest](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWVIQzJwVnZfa3FoZVhJdjg3SEdHN2xlUEFDWWlkTTViYWdTS1RBeU9laE9sR2gwQWlZR1I5ckE4QTgyUmhvdU9SV0t5d1NSV2FnUURNMnNoTVUwYmlDdWpvV0FWd3lsLWpnRkl1VEpnU2IzV01qXzhLTFUxdDdmdUl6OUY5SlAwa0JEUFhiT0I0MFh6YWM0VEIyNXpBMHRxYkNfSXAwSVVqQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWVIQzJwVnZfa3FoZVhJdjg3SEdHN2xlUEFDWWlkTTViYWdTS1RBeU9laE9sR2gwQWlZR1I5ckE4QTgyUmhvdU9SV0t5d1NSV2FnUURNMnNoTVUwYmlDdWpvV0FWd3lsLWpnRkl1VEpnU2IzV01qXzhLTFUxdDdmdUl6OUY5SlAwa0JEUFhiT0I0MFh6YWM0VEIyNXpBMHRxYkNfSXAwSVVqQQ?oc=5) · [HCP Live](https://news.google.com/rss/articles/CBMinwFBVV95cUxONHZxVzFteWFFLVphMjhMXzBVdmRCSjZ4MWFEU2tLaEFJQTlyb0djbWt5RHhoWldPdDNkR05mNmk1U0c1QmJiMW9PWTN0Sk00c2s2aHJIRUtMTnNXaTB3X194cDNkX19mTHQ5cV9oV3FTZ0F4ckVCMDNLdVdiS21IU3FHYTBURzctckJTRm5sRm9JallVNnlYaWVvaVgzck0?oc=5)
+
+---
+
+### [Pediatric Psoriasis: Arcutis Files sNDA for Roflumilast Foam Down to Age 2 - Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVE04Y2NPZWlraVY0MkYwS1diRVRaa2dUeHE2ME1MdFluOXIyOTk4cEVhM2tkcDZMbVI4SUVpdW84RmRZWkt1Z1N3SzhXczVZU2JKZHpyaWZ2Y0VqUGxPOTEyOXZxaV83UWFndGhPU00yZEFwZHVNSklOaVlTdWFIR2NkODlJRkV4SUx4SkdIVU42ekpzT0ZPQzVLRlk3M010eTUzcHQ3UQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVE04Y2NPZWlraVY0MkYwS1diRVRaa2dUeHE2ME1MdFluOXIyOTk4cEVhM2tkcDZMbVI4SUVpdW84RmRZWkt1Z1N3SzhXczVZU2JKZHpyaWZ2Y0VqUGxPOTEyOXZxaV83UWFndGhPU00yZEFwZHVNSklOaVlTdWFIR2NkODlJRkV4SUx4SkdIVU42ekpzT0ZPQzVLRlk3M010eTUzcHQ3UQ?oc=5)
+
+---
+
+### [Brodalumab effective for psoriasis patients with skin of color - Dermatology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHZzcjQzd3ZlMC1jTWM3MjFyeUtUZGtEWm84V0dZVWNLbklOelpwaFplM3YySUpjdVNvRG9Pb2lrSUdHMzU5TWlwMF9FSjFfdy1KUmJrWmlsZkZGRnVCMFRDcDRiWHVBaVBzTzRObFhpNUhxazh2cDFEdElZNVpBYmxtZWQyQjI0VHlmTWt1MmRsZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHZzcjQzd3ZlMC1jTWM3MjFyeUtUZGtEWm84V0dZVWNLbklOelpwaFplM3YySUpjdVNvRG9Pb2lrSUdHMzU5TWlwMF9FSjFfdy1KUmJrWmlsZkZGRnVCMFRDcDRiWHVBaVBzTzRObFhpNUhxazh2cDFEdElZNVpBYmxtZWQyQjI0VHlmTWt1MmRsZw?oc=5)
 
 ---
 
@@ -476,66 +536,6 @@ Source: [Pluang](https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3lmbmdaek
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3QyV3UxUFJ3T1djUkptUGQtUVNkbU5kQWUzY0dUdFdqYmdhWmtkaS1jNEpvWnd3emlVWDlheGNUeXlzamlOaEhJRURRdUVFWDk2MU9QcWpjUkdyTDdoRHVJd2ZtZXVpaTVhOFQzRU9qdjZ4bWIweFBNaFI5Q21hQjRRZXVGdjQxOXJhV1UtalVrOXNfRXZqalRoUHRkeVo1?oc=5)
-
----
-
-### [Envudeucitinib for Psoriasis: What ONWARD1 and ONWARD2 Showed - Dermatology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW5KOWc4enhfY0J0aEhRNThqaVlYVk5Ec1lLNkM1amdIOVhGV29uZWJMVkNnNlBiTzJ6eTc5cU1Ub1FSVEExbk0yV3pabXlkMmlMSG9xWXNZZHNHeElCUUtpSW9jRDJsU0M4Zy1wSXBRNG1PUndmZTVIY1M3YTQ5bjZZamdGczluMWJnWEVIcG9yNS1H?oc=5)
-
-2026-12-12 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW5KOWc4enhfY0J0aEhRNThqaVlYVk5Ec1lLNkM1amdIOVhGV29uZWJMVkNnNlBiTzJ6eTc5cU1Ub1FSVEExbk0yV3pabXlkMmlMSG9xWXNZZHNHeElCUUtpSW9jRDJsU0M4Zy1wSXBRNG1PUndmZTVIY1M3YTQ5bjZZamdGczluMWJnWEVIcG9yNS1H?oc=5)
-
----
-
-### [Zydus sets sights on J&J's psoriasis stronghold with Tremfya biosimilar](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMmU5U1NvMzEzNjI4MnI5TFVkNUJyUURmRUUyUERpODE3WHdlNW9vVV9WV2tqN1d1dmtWcU9hU3pMNFg1WEZzTmQtdDQxTXR1aF9nS0JNbG1tcE1vbndYQkZGYzZBejF6c3FFdHdtd0gyeUUwTjBfVlR2QmVyN0VuYVNMX2E4em8zdGFnbVd3ZkswQ1ZDZWs0Rm1NMURVOFV5bkVUSGROTkpkWVIwSWdVQl9XT3UwQ3Y0WXRrT1lOVUx1WklHNFJkWWs2cElqMHJTVmlPT1RldTJHTzND0gHiAUFVX3lxTE03dEZkSTN4YnUzTUZSWXFjTk5tb2w5WHRHcDQyaEx1Q0lraFZhZDgyRHVqcVp6dUoycFZER0g0REVicF9ReGxsUjVqdVN5V1VaMVZSNGFUZ01kcUZxdzFxSW5mS1RrSjdta2ZoSldtNklBWWtXSnhrYUY4NHhQNmtiSnBLWUZpUkxQUlBpa05GWjF2VE1vZ2tjUXB5TWlQS3BhaV9BbFhNbGNxYlNFTldhVzFUZ1RvMVpmdU10ZG1OUk5GenVVNUpQSjhVR0JzOHBMZXJVdGpPNkhaSzFkbGVObkE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [ETPharma](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMmU5U1NvMzEzNjI4MnI5TFVkNUJyUURmRUUyUERpODE3WHdlNW9vVV9WV2tqN1d1dmtWcU9hU3pMNFg1WEZzTmQtdDQxTXR1aF9nS0JNbG1tcE1vbndYQkZGYzZBejF6c3FFdHdtd0gyeUUwTjBfVlR2QmVyN0VuYVNMX2E4em8zdGFnbVd3ZkswQ1ZDZWs0Rm1NMURVOFV5bkVUSGROTkpkWVIwSWdVQl9XT3UwQ3Y0WXRrT1lOVUx1WklHNFJkWWs2cElqMHJTVmlPT1RldTJHTzND0gHiAUFVX3lxTE03dEZkSTN4YnUzTUZSWXFjTk5tb2w5WHRHcDQyaEx1Q0lraFZhZDgyRHVqcVp6dUoycFZER0g0REVicF9ReGxsUjVqdVN5V1VaMVZSNGFUZ01kcUZxdzFxSW5mS1RrSjdta2ZoSldtNklBWWtXSnhrYUY4NHhQNmtiSnBLWUZpUkxQUlBpa05GWjF2VE1vZ2tjUXB5TWlQS3BhaV9BbFhNbGNxYlNFTldhVzFUZ1RvMVpmdU10ZG1OUk5GenVVNUpQSjhVR0JzOHBMZXJVdGpPNkhaSzFkbGVObkE?oc=5)
-
----
-
-### [Oruka Therapeutics to Report Week 52 EVERLAST-A Phase 2a Data for ORKA-001 in Moderate-to-Severe Plaque Psoriasis on December 14, 2026 - Quiver Quantitative](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQM0hyTHd1aHNjcTJkS2dtRE93Ti1qdzlXcXFwaXg2NVF3NmFnMGpDWmpIcjJ4ZDVHT0JYQTlGbzNfZkZkXzVMY2FsZ0tHMFR4cFQxandScm5DOXI0ZE1qY3dPRkNKdEVaeG92M1R1WnBwN1dSUmtITE0zQXdTc1FNWGNZZWFMdXV1eW92VlExVTlzYzdOX3BISlktbU5zNTdBeXAybVpRSkcxLWpDVm1OTFk4OG12ZlZQc0RsSy1tODU0elpaZkJtb2hYcUVxc3hEcGZnQ3g3emZ2WDcyeE90aXlMWU5IWVNOQzlRRllCOHBhdm9jTy1ySHBweUF4Zw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQM0hyTHd1aHNjcTJkS2dtRE93Ti1qdzlXcXFwaXg2NVF3NmFnMGpDWmpIcjJ4ZDVHT0JYQTlGbzNfZkZkXzVMY2FsZ0tHMFR4cFQxandScm5DOXI0ZE1qY3dPRkNKdEVaeG92M1R1WnBwN1dSUmtITE0zQXdTc1FNWGNZZWFMdXV1eW92VlExVTlzYzdOX3BISlktbU5zNTdBeXAybVpRSkcxLWpDVm1OTFk4OG12ZlZQc0RsSy1tODU0elpaZkJtb2hYcUVxc3hEcGZnQ3g3emZ2WDcyeE90aXlMWU5IWVNOQzlRRllCOHBhdm9jTy1ySHBweUF4Zw?oc=5)
-
----
-
-### [Simone Biles reveals her years long silent battle with a frustrating skin condition: “I Googled it!”](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHpQYjRGX2FMLWFvSmM4WGR4TG5IYjVZZWd4bUhtTFZZWlZPUDg0dUFMd0FXSTd3VmJMTjZiNWJCTS1Ub0tDY21lOUY3YjhPclptNGd5NEdESnpDLTFGX2dvZ09QNWs4WFJOWW05b05uT0ZsMDRHRGxNeFFDRlNqbmdGazhldw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">skin condition</span>
-
-<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L4)</span>
-
-Source: [https://latination.com/](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHpQYjRGX2FMLWFvSmM4WGR4TG5IYjVZZWd4bUhtTFZZWlZPUDg0dUFMd0FXSTd3VmJMTjZiNWJCTS1Ub0tDY21lOUY3YjhPclptNGd5NEdESnpDLTFGX2dvZ09QNWs4WFJOWW05b05uT0ZsMDRHRGxNeFFDRlNqbmdGazhldw?oc=5)
-
----
-
-### [Alumis Submits Envudeucitinib Psoriasis Drug Application to FDA as It Cuts Workforce by One-Third](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWNqeFZRZGxDZGZFYk1FdnRkUm1tUjBlU0luNGtYZ2ozczhzTi1hakM1RGcyajZaSHBBN3FGcnRRYzIxU0tiWUZ2RFFISUl1ejBPTjY4M1Q5Z2ZwV1VjOE5OSUVuVkd1VlloQUVjcGQ3dnB6X0ZoVkRRaTRjaTNndzVwUnRDV05FMTNJd3paRDExYnhoejIzanFB?oc=5)
-
-2026-12-09 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWNqeFZRZGxDZGZFYk1FdnRkUm1tUjBlU0luNGtYZ2ozczhzTi1hakM1RGcyajZaSHBBN3FGcnRRYzIxU0tiWUZ2RFFISUl1ejBPTjY4M1Q5Z2ZwV1VjOE5OSUVuVkd1VlloQUVjcGQ3dnB6X0ZoVkRRaTRjaTNndzVwUnRDV05FMTNJd3paRDExYnhoejIzanFB?oc=5)
-
----
-
-### [Alumis files NDA for psoriasis drug, cuts workforce by a third - Investing.com India](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXItLWlZZ0JHY1JqOG9ZQUpYcEpmSE9Cc21GbS1qWWREWUZFYTIzMnA4bVZuV0JCdXJfWFFTZndpdEtxSWdfMzRSODNac2x1bk53SW5HajFnNEFFNFk5X0lIY2FRT2lzdFBjMkNaQ2hQWjZqQ0EzaVBBbmItcWFhdDM5LVdKZUhmdWtva0ZReDVwa3lRaTBVY29oWlc1clJKSFR1enlJVnBZaC1aR0tVX0ZRUXhuUU8yaUxZdEdsdw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [Investing.com India](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXItLWlZZ0JHY1JqOG9ZQUpYcEpmSE9Cc21GbS1qWWREWUZFYTIzMnA4bVZuV0JCdXJfWFFTZndpdEtxSWdfMzRSODNac2x1bk53SW5HajFnNEFFNFk5X0lIY2FRT2lzdFBjMkNaQ2hQWjZqQ0EzaVBBbmItcWFhdDM5LVdKZUhmdWtva0ZReDVwa3lRaTBVY29oWlc1clJKSFR1enlJVnBZaC1aR0tVX0ZRUXhuUU8yaUxZdEdsdw?oc=5)
 
 ---
 

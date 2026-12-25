@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisdexamfetamine. 9 predicted indications."
 permalink: /news/lisdexamfetamine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 ---
 
 # Lisdexamfetamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Lisdexamfetamine?">
-<strong>Lisdexamfetamine</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Lisdexamfetamine</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Lisdexamfetamine with the la
 <li>specific developmental disorder</li>
 <li>faciodigitogenital syndrome</li>
 <li>chondromyxoid fibroma</li>
-<li>autosomal dominant cerebellar ataxia</li>
+<li class="indication-matched">autosomal dominant cerebellar ataxia<span class="indication-tag">📰 spinocerebellar ataxia</span></li>
 <li>cerebellar ataxia</li>
 <li>spinocerebellar degeneration with slow eye movements</li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Lisdexamfetamine with the la
 <p><a href="{{ '/drugs/lisdexamfetamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Equine Juvenile Spinocerebellar Ataxia - The Horse – Your Guide to Equine Health Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5)
+
+2026-12-24 <span class="news-indication-tag">spinocerebellar ataxia</span>
+
+<span class="news-basis">Link: “spinocerebellar ataxia” → predicted indication “autosomal dominant cerebellar ataxia” (L5)</span>
+
+Source: [The Horse – Your Guide to Equine Health Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5)
+
+---
 
 ### [In A Nutshell Storytelling - Frances Southwick Struggles with Narcolepsy - CBS News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWVIelBmd21yMk1VcGtHTGoyWWxpcFQ3WlhoVWR1elJxa1FSRElEd2xieTN6UTRxYXZKNE1HcHUxekQ0cGpSRW9pRFdfVWgtYmRkb3EycVdxTXlDS0pzbW96RFc0Yzd6U3JxR0tJTjRuWmRQZHVOdWs2ODZId3EwLU5VQ1kzTVlDY3NJOW1iVHh2cFZqNWNUWFRTVTlIMHgyZTBabjVtd0VyS2JvVHEwUFdLOVF0M0FUYzdv?oc=5)
 

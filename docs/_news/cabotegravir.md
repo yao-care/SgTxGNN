@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabotegravir. 5 predicted indications."
 permalink: /news/cabotegravir/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Cabotegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Cabotegravir?">
-<strong>Cabotegravir</strong> currently has <strong>38 news articles</strong>, with 5 predicted indications.
+<strong>Cabotegravir</strong> currently has <strong>39 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Cabotegravir with the latest
 <p><a href="{{ '/drugs/cabotegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
 
 ### [Childhood adversity linked to rheumatoid arthritis in later life among 44,000 Canadians - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
 
@@ -76,6 +76,16 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0FrR
 <span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+---
+
+### [HIV-Associated TB Mortality Varied by Site in Abidjan Cohort](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSDNTU3Z3aUZ3cHI4UUlvR1NmRVo0czUxdS0tWENMWWY3eG9KZVZGMDY2a092bDhMTlVCb21ZQzlKaVpjSDEzcHhZZGVZM3MzUHlXRjJuYnEtR3FyQVVBSUhBVjQ3UjI5d3BLblZ1V1ZNUk1jYlhRbGFpa2Y1X1NzTklXZzh0UjRKV1lCN2FB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSDNTU3Z3aUZ3cHI4UUlvR1NmRVo0czUxdS0tWENMWWY3eG9KZVZGMDY2a092bDhMTlVCb21ZQzlKaVpjSDEzcHhZZGVZM3MzUHlXRjJuYnEtR3FyQVVBSUhBVjQ3UjI5d3BLblZ1V1ZNUk1jYlhRbGFpa2Y1X1NzTklXZzh0UjRKV1lCN2FB?oc=5)
 
 ---
 

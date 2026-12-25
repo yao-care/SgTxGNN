@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbocisteine. 1 predicted indications."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Carbocisteine News
@@ -92,6 +92,16 @@ Source: [KATU](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGQ2LUxpbHhD
 <span class="news-basis">Link: “lung disease” → original (approved) indication</span>
 
 Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiekFVX3lxTFA0RXJlWnoxYkpTaE1obTdlWGU5T3JxX2dUOE1pSWpkNnU1MURRWFBGcDdaSFVoS2lDVk1QaTBubUpFYlFJR0xIU2hZWHpRdlNXRk1FNHUxRHJfUzMybjNOems1RUF6TlZaM0ktdFBKeHFmVkhCcUNDLUh3?oc=5)
+
+---
+
+### [Request for Proposals: VAC CAN Respiratory Disease Prevention IME for Adult Vaccination (Canada)](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY0xEcFBvNzRkMFlmYldSWGxuTXQyNmRhMlkxUFE0Skg2blY2RW83clRJMGFHMXBpSHBGYTk4RG92bmM2ZUhGRHJNTmtYcUtFT0FNTTB2emY5ME1CSmRKcVh5eUd4cGtKRjZnTnYyMHFmeXVSTkRWaUZpSXlFRVlSN0ktMFdHU3diTGZoTFdYeXppSlZZOXppZ1NsWWU5RERtNEE4VnFNVnd1b1lIU0tZS0VpR0dhSnhGandsWUgzZTVqVXNXTlJQVHh1RzNIb0RkU2g0clpZUlBrUi1oQWJQNlRn0gHnAUFVX3lxTE1Mb3lIYWpDUF9aVXpaSnBOUnhpVDVMVTByQk1YMDh6ZnlTS3JQVThsWDdoTm42T09CV1VfcGZFSlJiZUY4VWcwMDhhamViSDBYQTVQODlBN0pXNWtaelRReENUOXdSeV9FRWxnWWpCYzNDMzhBMHp6MklWU05BNWpuLVVqcTRIMG1XMWlzOUl5czVwNG1QeU5RRWZqSzB4RlQwdWdFYlBjN3A5cENlNC13M0ctb0RJU2duZ0luUWgzTkFaQmpWaTQ5SlBWU0V6cWhZU1dFMFYzcVhxZHRzTk04NGZfS29ncw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [fundsforNGOs](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY0xEcFBvNzRkMFlmYldSWGxuTXQyNmRhMlkxUFE0Skg2blY2RW83clRJMGFHMXBpSHBGYTk4RG92bmM2ZUhGRHJNTmtYcUtFT0FNTTB2emY5ME1CSmRKcVh5eUd4cGtKRjZnTnYyMHFmeXVSTkRWaUZpSXlFRVlSN0ktMFdHU3diTGZoTFdYeXppSlZZOXppZ1NsWWU5RERtNEE4VnFNVnd1b1lIU0tZS0VpR0dhSnhGandsWUgzZTVqVXNXTlJQVHh1RzNIb0RkU2g0clpZUlBrUi1oQWJQNlRn0gHnAUFVX3lxTE1Mb3lIYWpDUF9aVXpaSnBOUnhpVDVMVTByQk1YMDh6ZnlTS3JQVThsWDdoTm42T09CV1VfcGZFSlJiZUY4VWcwMDhhamViSDBYQTVQODlBN0pXNWtaelRReENUOXdSeV9FRWxnWWpCYzNDMzhBMHp6MklWU05BNWpuLVVqcTRIMG1XMWlzOUl5czVwNG1QeU5RRWZqSzB4RlQwdWdFYlBjN3A5cENlNC13M0ctb0RJU2duZ0luUWgzTkFaQmpWaTQ5SlBWU0V6cWhZU1dFMFYzcVhxZHRzTk04NGZfS29ncw?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxN
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [American Lung Association](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Dems5b0VwVjRyRGZWYWZJVkdieXZwM3pSM3VyTzkwbkhpYXNnS1gzMFdyd1JYTlVJOUIxblZKNS1vQmUxQkFlMVdWcGRtZ1BfNHFMUVZ0XzY2YUdnVDdNODVLdG5rQQ?oc=5)
-
----
-
-### [COPD Pain’s Mortality Link Fades After Accounting for Disease Burden](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
-
-2026-12-13 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
 
 ---
 

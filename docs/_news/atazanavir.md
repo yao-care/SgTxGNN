@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atazanavir. 4 predicted indications."
 permalink: /news/atazanavir/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Atazanavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Atazanavir?">
-<strong>Atazanavir</strong> currently has <strong>32 news articles</strong>, with 4 predicted indications.
+<strong>Atazanavir</strong> currently has <strong>33 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Atazanavir with the latest h
 <p><a href="{{ '/drugs/atazanavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [Antiretroviral Therapy Reduces HML-2 Levels in ALS | Rare Diseases Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0FrRDNOTWtLUlgtZkNsVEh4c1poWExHc3dQejhCeHJKUnhyZmJoeDRxZjlsWjJlUjBFTzVUTHdBaklETDl6OWdlWE55eTI3YjJWeHFhN1VYWlFYeUFNaVRUZlhWS2kxNjl3TGFNOXRiSzlnYmszOVZnZkFRbUxVSkR3?oc=5)
 
@@ -45,6 +45,16 @@ This page combines the AI-predicted indications for Atazanavir with the latest h
 <span class="news-basis">Link: “antiretroviral” → original (approved) indication</span>
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0FrRDNOTWtLUlgtZkNsVEh4c1poWExHc3dQejhCeHJKUnhyZmJoeDRxZjlsWjJlUjBFTzVUTHdBaklETDl6OWdlWE55eTI3YjJWeHFhN1VYWlFYeUFNaVRUZlhWS2kxNjl3TGFNOXRiSzlnYmszOVZnZkFRbUxVSkR3?oc=5)
+
+---
+
+### [HIV-Associated TB Mortality Varied by Site in Abidjan Cohort](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSDNTU3Z3aUZ3cHI4UUlvR1NmRVo0czUxdS0tWENMWWY3eG9KZVZGMDY2a092bDhMTlVCb21ZQzlKaVpjSDEzcHhZZGVZM3MzUHlXRjJuYnEtR3FyQVVBSUhBVjQ3UjI5d3BLblZ1V1ZNUk1jYlhRbGFpa2Y1X1NzTklXZzh0UjRKV1lCN2FB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSDNTU3Z3aUZ3cHI4UUlvR1NmRVo0czUxdS0tWENMWWY3eG9KZVZGMDY2a092bDhMTlVCb21ZQzlKaVpjSDEzcHhZZGVZM3MzUHlXRjJuYnEtR3FyQVVBSUhBVjQ3UjI5d3BLblZ1V1ZNUk1jYlhRbGFpa2Y1X1NzTklXZzh0UjRKV1lCN2FB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Revefenacin. 1 predicted indications."
 permalink: /news/revefenacin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Revefenacin News
@@ -102,6 +102,16 @@ Source: [KATU](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGQ2LUxpbHhD
 <span class="news-basis">Link: “lung disease” → original (approved) indication</span>
 
 Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiekFVX3lxTFA0RXJlWnoxYkpTaE1obTdlWGU5T3JxX2dUOE1pSWpkNnU1MURRWFBGcDdaSFVoS2lDVk1QaTBubUpFYlFJR0xIU2hZWHpRdlNXRk1FNHUxRHJfUzMybjNOems1RUF6TlZaM0ktdFBKeHFmVkhCcUNDLUh3?oc=5)
+
+---
+
+### [Request for Proposals: VAC CAN Respiratory Disease Prevention IME for Adult Vaccination (Canada)](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY0xEcFBvNzRkMFlmYldSWGxuTXQyNmRhMlkxUFE0Skg2blY2RW83clRJMGFHMXBpSHBGYTk4RG92bmM2ZUhGRHJNTmtYcUtFT0FNTTB2emY5ME1CSmRKcVh5eUd4cGtKRjZnTnYyMHFmeXVSTkRWaUZpSXlFRVlSN0ktMFdHU3diTGZoTFdYeXppSlZZOXppZ1NsWWU5RERtNEE4VnFNVnd1b1lIU0tZS0VpR0dhSnhGandsWUgzZTVqVXNXTlJQVHh1RzNIb0RkU2g0clpZUlBrUi1oQWJQNlRn0gHnAUFVX3lxTE1Mb3lIYWpDUF9aVXpaSnBOUnhpVDVMVTByQk1YMDh6ZnlTS3JQVThsWDdoTm42T09CV1VfcGZFSlJiZUY4VWcwMDhhamViSDBYQTVQODlBN0pXNWtaelRReENUOXdSeV9FRWxnWWpCYzNDMzhBMHp6MklWU05BNWpuLVVqcTRIMG1XMWlzOUl5czVwNG1QeU5RRWZqSzB4RlQwdWdFYlBjN3A5cENlNC13M0ctb0RJU2duZ0luUWgzTkFaQmpWaTQ5SlBWU0V6cWhZU1dFMFYzcVhxZHRzTk04NGZfS29ncw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [fundsforNGOs](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY0xEcFBvNzRkMFlmYldSWGxuTXQyNmRhMlkxUFE0Skg2blY2RW83clRJMGFHMXBpSHBGYTk4RG92bmM2ZUhGRHJNTmtYcUtFT0FNTTB2emY5ME1CSmRKcVh5eUd4cGtKRjZnTnYyMHFmeXVSTkRWaUZpSXlFRVlSN0ktMFdHU3diTGZoTFdYeXppSlZZOXppZ1NsWWU5RERtNEE4VnFNVnd1b1lIU0tZS0VpR0dhSnhGandsWUgzZTVqVXNXTlJQVHh1RzNIb0RkU2g0clpZUlBrUi1oQWJQNlRn0gHnAUFVX3lxTE1Mb3lIYWpDUF9aVXpaSnBOUnhpVDVMVTByQk1YMDh6ZnlTS3JQVThsWDdoTm42T09CV1VfcGZFSlJiZUY4VWcwMDhhamViSDBYQTVQODlBN0pXNWtaelRReENUOXdSeV9FRWxnWWpCYzNDMzhBMHp6MklWU05BNWpuLVVqcTRIMG1XMWlzOUl5czVwNG1QeU5RRWZqSzB4RlQwdWdFYlBjN3A5cENlNC13M0ctb0RJU2duZ0luUWgzTkFaQmpWaTQ5SlBWU0V6cWhZU1dFMFYzcVhxZHRzTk04NGZfS29ncw?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
-
----
-
-### [Pneumococcal Vaccine Linked to Fewer Hospitalizations in Chronic Respiratory Disease, Review Finds](https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pObU1PUUhoY0FjR0Q3ZnZ5ZEhpdlhpMEFoQTlGcm04VGJ1eElFalZyQThFWVJvQTRmOFp2emE1VVMway1lQVNMZDN6V1lRcGE1eHdzTjRmQldhV1FxMWZtMG1uRU9DZmNvSFpVdHEyQjN2QWRQMHNxc000YWI1c3RPWUxub1poVGxXQ2V4OEJNdkczcGczNUp3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pObU1PUUhoY0FjR0Q3ZnZ5ZEhpdlhpMEFoQTlGcm04VGJ1eElFalZyQThFWVJvQTRmOFp2emE1VVMway1lQVNMZDN6V1lRcGE1eHdzTjRmQldhV1FxMWZtMG1uRU9DZmNvSFpVdHEyQjN2QWRQMHNxc000YWI1c3RPWUxub1poVGxXQ2V4OEJNdkczcGczNUp3?oc=5)
 
 ---
 

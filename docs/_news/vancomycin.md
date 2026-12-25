@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMV
 <span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObktYWjhic0R3YTEwR1JCbkgtYmNzQndqY0ZtaU5mckMwRGhkZXdHYzVMdGY5OTNlV0FyWTBRNVdzR2Zrdk5DVm45bkZFSTdLWXhCbW1JYzU0bkM0b0pQeDRhSFJ3S3hvT2tTQkxPMHFNSTczdnVyaW54YWJzZmRBWVpCYnRaeEFRaTVVRE9aZExtRWxpVVBpZ2tFRlA?oc=5)
+
+---
+
+### [Vaccine-Type Pneumococcal Disease Persists in Vaccinated Older Adults - Drug Topics](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdV9fbU9jcHVVNnd4RWFWeTliU2pqNGIxU2ZVMi1FaWRrZUQzcy1RSy1GbldPV09oYm95aVRVZGFuNzFnQzBFZ3pSVXVxSHBKcFlDM1NWYlZkRTMyclFtU1BvVGhMYkZKcDJmUmFmb0VPWVpLNlloSTNHdTFRTUVBWmFrNlQ5Ym9qcXU3ekpOaVRzQURXRm95cFlSb3YxZ2hqZnVr?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pneumococcal disease</span>
+
+<span class="news-basis">Link: “pneumococcal disease” → predicted indication “streptococcal pneumonia” (L5)</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdV9fbU9jcHVVNnd4RWFWeTliU2pqNGIxU2ZVMi1FaWRrZUQzcy1RSy1GbldPV09oYm95aVRVZGFuNzFnQzBFZ3pSVXVxSHBKcFlDM1NWYlZkRTMyclFtU1BvVGhMYkZKcDJmUmFmb0VPWVpLNlloSTNHdTFRTUVBWmFrNlQ5Ym9qcXU3ekpOaVRzQURXRm95cFlSb3YxZ2hqZnVr?oc=5)
 
 ---
 

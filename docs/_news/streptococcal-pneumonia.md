@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "pneumococcal pneumonia (streptococcal pneumonia) News"
+title: "pneumococcal disease (streptococcal pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumococcal pneumonia (streptococcal pneumonia). 2 articles, 1 related drugs."
+description: "Health news about pneumococcal disease (streptococcal pneumonia). 3 articles, 1 related drugs."
 permalink: /news/streptococcal-pneumonia/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-25
 ---
 
-# pneumococcal pneumonia (streptococcal pneumonia) News
+# pneumococcal disease (streptococcal pneumonia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about pneumococcal pneumonia (streptococcal pneumonia)?">
-<strong>pneumococcal pneumonia (streptococcal pneumonia)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about pneumococcal disease (streptococcal pneumonia)?">
+<strong>pneumococcal disease (streptococcal pneumonia)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “pneumococcal pneumonia” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “pneumococcal disease” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “pneumococcal pneumonia
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Vaccine-Type Pneumococcal Disease Persists in Vaccinated Older Adults - Drug Topics](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdV9fbU9jcHVVNnd4RWFWeTliU2pqNGIxU2ZVMi1FaWRrZUQzcy1RSy1GbldPV09oYm95aVRVZGFuNzFnQzBFZ3pSVXVxSHBKcFlDM1NWYlZkRTMyclFtU1BvVGhMYkZKcDJmUmFmb0VPWVpLNlloSTNHdTFRTUVBWmFrNlQ5Ym9qcXU3ekpOaVRzQURXRm95cFlSb3YxZ2hqZnVr?oc=5)
+
+2026-12-18
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdV9fbU9jcHVVNnd4RWFWeTliU2pqNGIxU2ZVMi1FaWRrZUQzcy1RSy1GbldPV09oYm95aVRVZGFuNzFnQzBFZ3pSVXVxSHBKcFlDM1NWYlZkRTMyclFtU1BvVGhMYkZKcDJmUmFmb0VPWVpLNlloSTNHdTFRTUVBWmFrNlQ5Ym9qcXU3ekpOaVRzQURXRm95cFlSb3YxZ2hqZnVr?oc=5)
+
+---
 
 ### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
 
