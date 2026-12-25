@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sorafenib. 6 predicted indications."
 permalink: /news/sorafenib/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Sorafenib News
@@ -77,6 +77,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1kXy1GdXJ
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uR2txY3VEVm9NWVpTczdJRG02Y1pZYXgxVks2TjBTOElYdkhLdE1MQ0NFSEJ3aEx3b2xqRzNpZ2ktMi1maHY5anhReTBmaGY4VEpXMWhDR0xESzlSeDFtaFZmZVQ0UFVraFhpblh3?oc=5)
+
+---
+
+### [Case Report Classifies Cerebellar Syndrome as Probable Breast Cancer-Related PNS](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM4clNrMFJYYjhHVUZrVW5jdGE0ZE5HYjRXS0tvUmFteDNBXzBUb1hhOVhYMjZSaU5lbmN0RTdXX2J2V0U2WW9kamF3SjJjLUl1dEExX2pqOGxWT2F3R2JYbFJCZlQ5NmNJWjZSTGdndEQ4RHlpTzk1ZElKV3l5MEJmdkppMS1kLWtLM3lIYWZ6MWVubkFMWkdscHE0dFgycExpd0psREc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM4clNrMFJYYjhHVUZrVW5jdGE0ZE5HYjRXS0tvUmFteDNBXzBUb1hhOVhYMjZSaU5lbmN0RTdXX2J2V0U2WW9kamF3SjJjLUl1dEExX2pqOGxWT2F3R2JYbFJCZlQ5NmNJWjZSTGdndEQ4RHlpTzk1ZElKV3l5MEJmdkppMS1kLWtLM3lIYWZ6MWVubkFMWkdscHE0dFgycExpd0psREc?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5qN1k3eVJ
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQenVSSlNsNmVNTTZvSE1mUEp1VDkxS2NlY21SckZqSGpsdFdwNVo5VHRIblYxZ3M5dEpCTGZkdGxNVUFEVUlhNnpBeWE3M2w4dVJxaFhpdU1MUXZVeTZHNTBwQWtrd0hIYkVlSzNmbDM3eG1KMUt2TnBoM1RuNVJBU0Fza2d4Rm1jdWRMQjBHbzZLUjRBNlRzX2lVd21sY2VfekxZZGczdnhRdVJwcTFIQ2Q4Z0hQUldwSkFkYXNScU55SER3Y29SSG8wR2h5cWdLdHFiM3BGaXhQSDA?oc=5)
-
----
-
-### [Enhertu showed brain-tumor responses in 39.3% of patients with HER2-low breast cancer—but the 28-patient trial cannot replace surgery or radiation - Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNllWTEZXTW1OTktnN1Y3MXp6a1VGLTF5bVpnSVZTamFCam1RdFZkdXlGMDVvNF8tWnVReGhXTEZNWG1YRWNCcDM2ZmtTVlZUTmVGeUltc3lIX3RCc19tZ1Y1ZmkyMms1bWRTV05XUHE1cExpNURtNFgyd0NSX3I1S1NPWHlOZG00cHRRcHQ0a0dhRjQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNllWTEZXTW1OTktnN1Y3MXp6a1VGLTF5bVpnSVZTamFCam1RdFZkdXlGMDVvNF8tWnVReGhXTEZNWG1YRWNCcDM2ZmtTVlZUTmVGeUltc3lIX3RCc19tZ1Y1ZmkyMms1bWRTV05XUHE1cExpNURtNFgyd0NSX3I1S1NPWHlOZG00cHRRcHQ0a0dhRjQ?oc=5)
 
 ---
 

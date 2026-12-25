@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Cabotegravir?">
-<strong>Cabotegravir</strong> currently has <strong>39 news articles</strong>, with 5 predicted indications.
+<strong>Cabotegravir</strong> currently has <strong>40 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Cabotegravir with the latest
 <p><a href="{{ '/drugs/cabotegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Advanced Human Immunodeficiency Virus Infection Presenting With Subacute Behavioral and Cognitive Decline](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cognitive decline</span> <span class="news-indication-tag">human immunodeficiency virus</span>
+
+<span class="news-basis">Link: “human immunodeficiency virus” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+---
 
 ### [Childhood adversity linked to rheumatoid arthritis in later life among 44,000 Canadians - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
 

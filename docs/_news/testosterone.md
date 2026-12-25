@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Testosterone. 0 predicted indications."
 permalink: /news/testosterone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Testosterone News
@@ -32,6 +32,16 @@ This page combines the AI-predicted indications for Testosterone with the latest
 
 ## Related News (2)
 
+### [NY Man Files Testosterone Product Lawsuit After Dangerous Side Effects - Top Class Actions](https://news.google.com/rss/articles/CBMixAFBVV95cUxNdk5uYVY2V0k3SjBrdUJ5NnFTTnM5VFh5M0d3U3o2UEJSRGlDRU1EUXFjQVg4OHdITUcxNzNIdHdGeWQtU2JRZjFQa0RxVERPVm8zOUsxWUc2R01LeDhwX3BBYzl4azY0T3NzMDVadGNqUWpRTU45aE5zOWpWQXZTOVhlZ2tlcE5tQ1FRZHRmbHp6S2VBbVF5Sjl5dlo5bTIzNzhnVmNEMWxUdUJXZkdkR2lBRUpPVE9hS25TaWNIX0FlTlF6?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Testosterone</span>
+
+<span class="news-basis">Link: “testosterone” → the news mentions this drug</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMixAFBVV95cUxNdk5uYVY2V0k3SjBrdUJ5NnFTTnM5VFh5M0d3U3o2UEJSRGlDRU1EUXFjQVg4OHdITUcxNzNIdHdGeWQtU2JRZjFQa0RxVERPVm8zOUsxWUc2R01LeDhwX3BBYzl4azY0T3NzMDVadGNqUWpRTU45aE5zOWpWQXZTOVhlZ2tlcE5tQ1FRZHRmbHp6S2VBbVF5Sjl5dlo5bTIzNzhnVmNEMWxUdUJXZkdkR2lBRUpPVE9hS25TaWNIX0FlTlF6?oc=5)
+
+---
+
 ### [Testosterone Lawsuit: AndroGel Caused Serious Blood Clot Injury - Top Class Actions](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1Facmg4TGZ0VjQ5MjEzenRhb1ZSMGVJOTlYQnZpWXE4UU9EUTFmQk45TlNFcXFoUEhhdGF5NkpwREJUeFhlOFUtdjk2NEpIY3VIaGJkX2t4ZkNINVJRcjBTeFQzdEwzNUZBZDNUUU80bmhleGd1WFFLcnAxN1FGLWdOOVpQQ1RvNk1PdG5KdnJpTjFiU1N5a211cXVGQzlXUDE4LXRVV3FFVC1hZi1xRWduSkFNZXloOEpmRkZ4UjB4UQ?oc=5)
 
 2026-12-18 <span class="news-drug-tag">Testosterone</span>
@@ -39,16 +49,6 @@ This page combines the AI-predicted indications for Testosterone with the latest
 <span class="news-basis">Link: “testosterone” → the news mentions this drug</span>
 
 Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1Facmg4TGZ0VjQ5MjEzenRhb1ZSMGVJOTlYQnZpWXE4UU9EUTFmQk45TlNFcXFoUEhhdGF5NkpwREJUeFhlOFUtdjk2NEpIY3VIaGJkX2t4ZkNINVJRcjBTeFQzdEwzNUZBZDNUUU80bmhleGd1WFFLcnAxN1FGLWdOOVpQQ1RvNk1PdG5KdnJpTjFiU1N5a211cXVGQzlXUDE4LXRVV3FFVC1hZi1xRWduSkFNZXloOEpmRkZ4UjB4UQ?oc=5)
-
----
-
-### [NY Man Files Testosterone Product Lawsuit After Dangerous Side Effects - Top Class Actions](https://news.google.com/rss/articles/CBMixAFBVV95cUxNdk5uYVY2V0k3SjBrdUJ5NnFTTnM5VFh5M0d3U3o2UEJSRGlDRU1EUXFjQVg4OHdITUcxNzNIdHdGeWQtU2JRZjFQa0RxVERPVm8zOUsxWUc2R01LeDhwX3BBYzl4azY0T3NzMDVadGNqUWpRTU45aE5zOWpWQXZTOVhlZ2tlcE5tQ1FRZHRmbHp6S2VBbVF5Sjl5dlo5bTIzNzhnVmNEMWxUdUJXZkdkR2lBRUpPVE9hS25TaWNIX0FlTlF6?oc=5)
-
-2026-12-18 <span class="news-drug-tag">Testosterone</span>
-
-<span class="news-basis">Link: “testosterone” → the news mentions this drug</span>
-
-Source: [Top Class Actions](https://news.google.com/rss/articles/CBMixAFBVV95cUxNdk5uYVY2V0k3SjBrdUJ5NnFTTnM5VFh5M0d3U3o2UEJSRGlDRU1EUXFjQVg4OHdITUcxNzNIdHdGeWQtU2JRZjFQa0RxVERPVm8zOUsxWUc2R01LeDhwX3BBYzl4azY0T3NzMDVadGNqUWpRTU45aE5zOWpWQXZTOVhlZ2tlcE5tQ1FRZHRmbHp6S2VBbVF5Sjl5dlo5bTIzNzhnVmNEMWxUdUJXZkdkR2lBRUpPVE9hS25TaWNIX0FlTlF6?oc=5)
 
 ---
 

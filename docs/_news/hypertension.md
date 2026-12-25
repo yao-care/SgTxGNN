@@ -3,9 +3,9 @@ layout: default
 title: "hypertensive (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hypertensive (hypertension). 48 articles, 13 related drugs."
+description: "Health news about hypertensive (hypertension). 49 articles, 13 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # hypertensive (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about hypertensive (hypertension)?">
-<strong>hypertensive (hypertension)</strong> currently has <strong>48 news articles</strong> and 13 related drugs.
+<strong>hypertensive (hypertension)</strong> currently has <strong>49 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “hypertensive” and li
 </ul>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
+
+2026-12-24
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
+
+---
 
 ### [Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
 

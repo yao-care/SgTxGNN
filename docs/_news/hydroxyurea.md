@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Hydroxyurea News
@@ -77,6 +77,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1kXy1GdXJ
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uR2txY3VEVm9NWVpTczdJRG02Y1pZYXgxVks2TjBTOElYdkhLdE1MQ0NFSEJ3aEx3b2xqRzNpZ2ktMi1maHY5anhReTBmaGY4VEpXMWhDR0xESzlSeDFtaFZmZVQ0UFVraFhpblh3?oc=5)
+
+---
+
+### [Case Report Classifies Cerebellar Syndrome as Probable Breast Cancer-Related PNS](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM4clNrMFJYYjhHVUZrVW5jdGE0ZE5HYjRXS0tvUmFteDNBXzBUb1hhOVhYMjZSaU5lbmN0RTdXX2J2V0U2WW9kamF3SjJjLUl1dEExX2pqOGxWT2F3R2JYbFJCZlQ5NmNJWjZSTGdndEQ4RHlpTzk1ZElKV3l5MEJmdkppMS1kLWtLM3lIYWZ6MWVubkFMWkdscHE0dFgycExpd0psREc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM4clNrMFJYYjhHVUZrVW5jdGE0ZE5HYjRXS0tvUmFteDNBXzBUb1hhOVhYMjZSaU5lbmN0RTdXX2J2V0U2WW9kamF3SjJjLUl1dEExX2pqOGxWT2F3R2JYbFJCZlQ5NmNJWjZSTGdndEQ4RHlpTzk1ZElKV3l5MEJmdkppMS1kLWtLM3lIYWZ6MWVubkFMWkdscHE0dFgycExpd0psREc?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVE4VmFEalItSDVoQzZDZmZZd2hua0hCNGQ5a2RyZ0QzOFpydm1kaW9JbE5PZGZ6S0JCbnY4Y0pidFNvc2d0YXRKY3RwUzBUQm1PZzZUQzZFQkZDYXVpT3IzMGlCWThmQ3FZbFZmVlFjMUpTUGwwUFVJUm9RSmRVMU9sNWp6VlE5MVBIa0s4TGRvaXhNUTNiQkYtUDc4UHY5X3k2aTIyVlBabDJwX1JNNUhlTW5CX3FsWVBTRkd1NFE0SWtPbjJJWWtJWUFwWmpabHF1eHFn?oc=5)
-
----
-
-### [Tennis legend Chris Evert says ovarian cancer has returned, will skip Wimbledon - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUlNreXl3bjZBQXRoNTU3Nzk1ODNzdDJtdGJZbHZhbEp4VzlEejJBZ0tqMnlzWmFzSnlMR2FFREo1RW5SVmJnT3dSRGdGM1RNUHlsSjU5aEQwdlBQdFI0OGtycWp6MmI1a0tvMVBjRDRCc0tvSWI5eExMX2VQM0tjSU5YZlhwWjk3MGg5RFRaQzM3UlpHVTdvd0tkNlhFa3VlYXRzVmRta0HSAa4BQVVfeXFMTjlrMkRadG5ORVR6OFlweXNjaENHQXNEeDdXY25tQzEybVZXbVpyVGVnVXdWTW1iTlhIVWU2OFBkeUMxRGFzSWtVbHI3Nk55aklpbTBTbkNKcnM4WTZyQjdETzM5ZmNyeVl0OHR1UkdUcnFaWmNMOWJybFNBYUZvbTRfSWJlbGU5dTVvZC1BZF84Y1V2U1l0d2JSMjgtXzl0eUhWV0dWai1aQUpJYjNR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUlNreXl3bjZBQXRoNTU3Nzk1ODNzdDJtdGJZbHZhbEp4VzlEejJBZ0tqMnlzWmFzSnlMR2FFREo1RW5SVmJnT3dSRGdGM1RNUHlsSjU5aEQwdlBQdFI0OGtycWp6MmI1a0tvMVBjRDRCc0tvSWI5eExMX2VQM0tjSU5YZlhwWjk3MGg5RFRaQzM3UlpHVTdvd0tkNlhFa3VlYXRzVmRta0HSAa4BQVVfeXFMTjlrMkRadG5ORVR6OFlweXNjaENHQXNEeDdXY25tQzEybVZXbVpyVGVnVXdWTW1iTlhIVWU2OFBkeUMxRGFzSWtVbHI3Nk55aklpbTBTbkNKcnM4WTZyQjdETzM5ZmNyeVl0OHR1UkdUcnFaWmNMOWJybFNBYUZvbTRfSWJlbGU5dTVvZC1BZF84Y1V2U1l0d2JSMjgtXzl0eUhWV0dWai1aQUpJYjNR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifaximin. 6 predicted indications."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Rifaximin News
@@ -187,6 +187,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPN
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYlZvVlk3UmgzX0hkOEthamtXODNDRktnRlIyTUFYSm5ISWtBS3BWckExU1BwTGhjVV9lS2g0WHFSRTRWRkdfcHdPSjVUa2xsbzRMRE5QRXlYbGI3cFZj?oc=5)
+
+---
+
+### [Madrigal’s Rezdiffra shows 2-year liver improvements in cirrhosis By Investing.com - Investing.com Australia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOEU2MzdsZFJYSXpUbzVIckRtT2Zvc29IVXNXM0I0V0lHOV8xVXJPT3p3YWl4eUlIZ3Vka2xrcGlYaUZja1RmTnZBODl6XzJnOU5xdHlqa3Ffdk5vMERNd3ZneDg3dlEyQlNLSk1ZWnBJcVVCa1JTMVVtTTBXa3RjZ3JmSHpvTXRZckZ4c1FYQWZqb25KUXQzc09URUdTWDhRUXBoQXM5bDcxeGUtbWdhTEtTNTUxQnVLY3N1bVRFMGZzZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cirrhosis</span>
+
+<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
+
+Source: [Investing.com Australia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOEU2MzdsZFJYSXpUbzVIckRtT2Zvc29IVXNXM0I0V0lHOV8xVXJPT3p3YWl4eUlIZ3Vka2xrcGlYaUZja1RmTnZBODl6XzJnOU5xdHlqa3Ffdk5vMERNd3ZneDg3dlEyQlNLSk1ZWnBJcVVCa1JTMVVtTTBXa3RjZ3JmSHpvTXRZckZ4c1FYQWZqb25KUXQzc09URUdTWDhRUXBoQXM5bDcxeGUtbWdhTEtTNTUxQnVLY3N1bVRFMGZzZw?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTTVlb0
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Modern Ghana](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcTRVN3FwbGR0UmVjYUpyNE54MUpxQk03dWNfSl9fbVdvMmVhQ3F2YVNQa1E4dVRuVXpVUGNaeU9zRkxSMWtnd04tdlppcml6d1NNVWJMMkI1YkdrcldPRmI3YUx4MjM3YVlpRk82eEczZWFsOGxlOGpUczlDMGxzcHNlUjVFRThFSk91ZVBQRmxEOWR3cmdwMdIBlwFBVV95cUxQcnlXaWJ3eHYzVE10VUtxc29MVmdsYlU1YV9hc01PMy11VFNQOVhXMFB4b0xhZDdpV01kLVhhV1FyZnd6c1dfbldqeklWb3pnbkRFSzFTWjZQTkZGcllPTHdEZS13TmlhMEFTRVVXRDdiWENwZ3hzMDRja2JkbEg3amlzU0x1TUdUNEg5Sl85Yk10ZV9CX0RF?oc=5)
-
----
-
-### [British scientist aims to develop first vaccine for hepatitis C in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [South China Morning Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5)
 
 ---
 

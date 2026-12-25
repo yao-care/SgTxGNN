@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about cardiac (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # cardiac (heart disease) News
@@ -32,11 +32,27 @@ This page brings together the latest health news about “cardiac” and lists t
 
 ## Related News (50)
 
+### [Top 10 Diseases Killing the Most Australians: Dementia Now Causes One in 10 Deaths as Heart Disease Falls - International Business Times Australia](https://news.google.com/rss/articles/CBMihAFBVV95cUxNblJPb2J4RjdGRHJDMWNWTE9WakpFV05XVDItZjBka3Z2MExkQ1NVY2Q3bFJUTkd0VF9OelJvS2d3TjhCbW42SlItQ2V1aDZoOGZQcXlBd1JXSTktc0pINi0zVTZFWWpQLUZFOXVwZ1Y4czBvUUZkdVNWd0hpV0FEaE5sQWs?oc=5)
+
+2026-12-25
+
+Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMihAFBVV95cUxNblJPb2J4RjdGRHJDMWNWTE9WakpFV05XVDItZjBka3Z2MExkQ1NVY2Q3bFJUTkd0VF9OelJvS2d3TjhCbW42SlItQ2V1aDZoOGZQcXlBd1JXSTktc0pINi0zVTZFWWpQLUZFOXVwZ1Y4czBvUUZkdVNWd0hpV0FEaE5sQWs?oc=5)
+
+---
+
 ### [Kefah Mokbel: How Much Cardiac Risk Can We Attribute to Modern Breast Cancer Radiotherapy?](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
 
 2026-12-23
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
+
+---
+
+### [Chronic illness resource utilization, cardiac anxiety, and cardiac health behaviors among older adults with coronary heart disease: a cross-sectional path analysis](https://news.google.com/rss/articles/CBMikwJBVV95cUxPLWtNZGppS2stZ3U4YllUNXY4NHUxVEFWR3lseFFsWEU5dVdkcDRzSzVvMWhMbGZ0NDBiSUcyTHZQT2g2c2xqNjJzWWZ4dllQa2FNZE5xZ3gxVGR4YzROWkRsVGZISE1iaDdnTG8wMlQ2bTdWYTBraGZsSHA3cmp0OWdOeFZNcXA5YksyRWJVbFpNMzZRNlFsMjNaTjl4QnMzeHhvZEd0ckM3V0FLS3dxczFuZW9oNEprN0xSeUpxeDZnM3dZQUpwSVhDLXVaQU1pUVQ4S0NxN1BKcHNSYlM4UDJ6aDhzR0lTbG40MWJSU2xQdnd6MmczcnRVZmxtRnZjaEtiRG1oX09yTFZhUHpERVM2RQ?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwJBVV95cUxPLWtNZGppS2stZ3U4YllUNXY4NHUxVEFWR3lseFFsWEU5dVdkcDRzSzVvMWhMbGZ0NDBiSUcyTHZQT2g2c2xqNjJzWWZ4dllQa2FNZE5xZ3gxVGR4YzROWkRsVGZISE1iaDdnTG8wMlQ2bTdWYTBraGZsSHA3cmp0OWdOeFZNcXA5YksyRWJVbFpNMzZRNlFsMjNaTjl4QnMzeHhvZEd0ckM3V0FLS3dxczFuZW9oNEprN0xSeUpxeDZnM3dZQUpwSVhDLXVaQU1pUVQ4S0NxN1BKcHNSYlM4UDJ6aDhzR0lTbG40MWJSU2xQdnd6MmczcnRVZmxtRnZjaEtiRG1oX09yTFZhUHpERVM2RQ?oc=5)
 
 ---
 
@@ -120,6 +136,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxQRlZyN29uZW
 
 ---
 
+### [Breastfeeding may lower mothers’ long-term heart disease risk](https://news.google.com/rss/articles/CBMid0FVX3lxTE05cS1zRzJQV2VqU0J5UWlUa1QtaHp2bFczdS1JLXF6TWR2ZFljeWJ0dzZiaWtvWVAyd093M2VQTHJScWpsV0RyZXA5QXBiMGlUenNHUDZIbnlxWnByejdkTUh3Si1pQkNfUkhVOF8wWnF1aldlbVVv?oc=5)
+
+2026-12-20
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE05cS1zRzJQV2VqU0J5UWlUa1QtaHp2bFczdS1JLXF6TWR2ZFljeWJ0dzZiaWtvWVAyd093M2VQTHJScWpsV0RyZXA5QXBiMGlUenNHUDZIbnlxWnByejdkTUh3Si1pQkNfUkhVOF8wWnF1aldlbVVv?oc=5)
+
+---
+
 ### [Dr. Soliman Fakeeh Hospital – Jeddah achieves Cardiac Cath Lab PCI accreditation from the American College of Cardiology](https://news.google.com/rss/articles/CBMijAJBVV95cUxPQWZfaGlvbEhtLTN0UVVJNVV3ODhvTG5qOWpjcEgtMUttTV9CaktBWGNyRlBxUzNabXRULTRYSXUxOGZob1hkUFgyMVhad3o1alR3cUdpWThNcHV5UU1KQXY2MkNUcWhqRUNxVGh6TllVRGZIek9JOU5BbjQ2WVgxa0VjZmtjLWxuTVdtdEl4bnRKLURwdEVDejZiWlJwTlFfZXRVYjFKbGFmbndwc21jRGFWOGtScnVEU1VETHZkVXF0ZC1jWV91bVBuZGdzQS1obU9FT0c2VDBPTTBrWjZERkhYaUxJOVBVNHVKNkJXd1pxblpUVmN3V1d1cDVQaVAtd3N2UlViVWNxbHE0?oc=5)
 
 2026-12-20
@@ -133,6 +157,14 @@ Source: [Zawya](https://news.google.com/rss/articles/CBMijAJBVV95cUxPQWZfaGlvbEh
 2026-12-19
 
 Source: [Firehouse.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNLVdvdzVtZ3o4WGpnTWNPYUFPS2xxUVhrT3Z6MkljZURFb0RiWUgzTzFvckY1WlpFZ0lKWUdNblZySmdfWWdtZ1lWVTJUY0VOeG1ZTWFHa0VTa0xHUGRXZHVoR19QVnJ2UDA2SEF4Umd1VEl6ZTk4Ny1GMjNjLXFESWM4YVJpTVZzWFhJMWJ3T2RBWnhZT1VIY2lmN0VWaS1oR09aNzZlTDNEX0pCSmQ2ZktTZGVLSnJqMWJJUy1IMkhTYXN5ejdF?oc=5)
+
+---
+
+### [Westfield Health Bulletin: AHA, ACC issue new heart disease prevention guidelines](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
+
+2026-12-19
+
+Source: [MassLive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [Healthcare | Ascension](https://news.google.com/rss/articles/CBMi4wFBVV
 2026-12-11
 
 Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSUtmQjVNWGVQVHZ6TzFFQk4tSTEtUU9WcTE3OHNIUU1FSkVybFpSV1NtZUxvX2xNS2hrYVdITnZ3Rk13WS1BTTRWLWxWdGpmNGQzazZGYmNpa05aMjFLclhjLUZBYTlJRkRIR3c3TnhBampKN1YzaDluMzkzd3pTYWxBOExQaG9COTJCODNIMXpMTk8xYWtEQXZNQTZEN2xvWGJwT21IcV9NRnFKdkZXQzRxS3VhZFhZOVhEVDVxTFE4Mzda?oc=5)
-
----
-
-### [Association of Global and Segmental Longitudinal Strain With Angiographic Characteristics of Coronary Artery Disease in Preserved Left Ventricular Ejection Fraction](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNOFZnUnZqVDBjNXZGaHlYSkJUWFJLN0dJWVVhRXU4SWR3R3E1SnRVX1BrcDRUNXFWem56WDhyZGd3WFFIX21rRk4tRnFMdmFVcmplNGVLdVRqamQwbmFHUEhpczZqMDM4MmtMdXJ3VFZkQUFwRU82TkEyNDNDSDlOcml1MlR5UHRyVnBfamRPVF9EV3ZBU05kWGttX2FlQ29JdW9EUW5JMDROMWJtakY1QkQ5OVRPcEVfZ2o5bFRjbHlOQlR2T0V5SEszdjhQaHJLVmFSWG9TY01CUnBnZkVjRzBLOVg0VEQyTHhtSDRUc0ZpblAwME5nNkRuUkdhdi05Q2NnMkZ6SjlJMWhSeVRxMkRJWlk1cGxQWVdhR09CS2huekE0S05fUHFoWQ?oc=5)
-
-2026-12-11
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNOFZnUnZqVDBjNXZGaHlYSkJUWFJLN0dJWVVhRXU4SWR3R3E1SnRVX1BrcDRUNXFWem56WDhyZGd3WFFIX21rRk4tRnFMdmFVcmplNGVLdVRqamQwbmFHUEhpczZqMDM4MmtMdXJ3VFZkQUFwRU82TkEyNDNDSDlOcml1MlR5UHRyVnBfamRPVF9EV3ZBU05kWGttX2FlQ29JdW9EUW5JMDROMWJtakY1QkQ5OVRPcEVfZ2o5bFRjbHlOQlR2T0V5SEszdjhQaHJLVmFSWG9TY01CUnBnZkVjRzBLOVg0VEQyTHhtSDRUc0ZpblAwME5nNkRuUkdhdi05Q2NnMkZ6SjlJMWhSeVRxMkRJWlk1cGxQWVdhR09CS2huekE0S05fUHFoWQ?oc=5)
-
----
-
-### [Where Bumetanide Nasal Spray Fits in Heart Failure: Andrew Ambrosy, MD - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5)
-
-2026-12-11
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5)
-
----
-
-### [Closing the research gaps in pediatric heart failure: from the 2025 ISHLT guideline to an actionable research roadmap](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rZFJzU0tjOVlEa2w2UVNFM2xyLXktNjBPb09xaUNCSnFaMVN6TF84SGs2TVlmeHN4SUJHdG9mSzZQR1o5MGRpR2JiQVlhb0lTbTVaTktBMHBtbDd1MGFF?oc=5)
-
-2026-12-11
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rZFJzU0tjOVlEa2w2UVNFM2xyLXktNjBPb09xaUNCSnFaMVN6TF84SGs2TVlmeHN4SUJHdG9mSzZQR1o5MGRpR2JiQVlhb0lTbTVaTktBMHBtbDd1MGFF?oc=5)
-
----
-
-### [Exercise as medicine: Cardiac rehab as a core treatment for heart disease - VCU Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWJMWjh3V0FuOGhoa3F1MkdZZkdEdWdpQjFfVFFINXdnWWdoUzBhSTVWalNqVjQ2Y1RMeG9OVDQ2cFl4UElRQThkOWM1U3NDM0NqNFpnNzViQ3NleDc4Q3hQTzNsaEhBakFLeTN6c3VlR195SVpIZHRSX2RnTlE4OXd5b3BtWXF6M3BKazUyeFRqLW1HZUNfU1Myck5kTTFIN1BfZHpmOA?oc=5)
-
-2026-12-11
-
-Source: [VCU Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWJMWjh3V0FuOGhoa3F1MkdZZkdEdWdpQjFfVFFINXdnWWdoUzBhSTVWalNqVjQ2Y1RMeG9OVDQ2cFl4UElRQThkOWM1U3NDM0NqNFpnNzViQ3NleDc4Q3hQTzNsaEhBakFLeTN6c3VlR195SVpIZHRSX2RnTlE4OXd5b3BtWXF6M3BKazUyeFRqLW1HZUNfU1Myck5kTTFIN1BfZHpmOA?oc=5)
 
 ---
 

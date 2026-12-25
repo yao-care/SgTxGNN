@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Bosentan News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
+
+---
 
 ### [Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
 
@@ -529,16 +539,6 @@ Source: [The Australian](https://news.google.com/rss/articles/CBMihAJBVV95cUxNQU
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
-
----
-
-### [Cold weather, what to eat for people with gout to avoid joint pain?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
-
-2026-12-10 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
 
 ---
 

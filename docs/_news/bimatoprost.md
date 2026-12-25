@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Bimatoprost News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 </div>
 
 ## Related News (50)
+
+### [Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
+
+---
 
 ### [Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMG
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [The Labor Tribune](https://news.google.com/rss/articles/CBMingFBVV95cUxOaFZqTmFpTjlabUp0a25EMlo0TjZSN0EwMzBuNWFQcHpxWWd1T3NMTWtodnpFY2djeHFHS25MQXZpY0JqUm1MMTBWVVRxQXRyTDRJczdoNUhhM0h1SFh3QjloZ3oweUVEX25XbmMxYTlzMk95WmdCRDJ2WE1jMTNlUWNLS29YODhNNUxyNUs4MVhQR3ROYlFtZFZsMHFzUQ?oc=5)
-
----
-
-### [The Silent Nature of Glaucoma - Why Most Patients Don’t Notice It Early - The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkRyekEzWWZrQkpXLUpLTnVvbkg4ZkZUcGJ0ZVNrUGw5R2lZUEhzMUZoT0U1RjhVZl9JNUYtVlpTa3I1bUEzazVyLUVvWVF5Q2Q2QXV0VDhjdTA2ZUp6U19hX2F4ZXFrYTV0a2tTTUxSN2JlQlZXV3pGX25xcVA0WjNEb01ZSGFyRXQzbzdveDZWZ3c4cUg5SE0zS2hSWnd6YklBQm1DaXdKQ0Rxa3QzV3U5R1h3Z0tZenBNRkI0ZmvSAcYBQVVfeXFMTkJLOVpsNW1TOWl6VUc0RHFhRjN0Nko2MmMtVW9KWjhSRnNwQXY2c2VUVzEyd3FyNlVfR2JGdmhuUWVHMXVMSEdpVllOTmtQakpVSE9RYzZBVVoxa1NpaWZGUi0zWmROZkJyazhqZ1dPcVoxYkNTdGNyQmRnT3hhRFgtaTY5b01PVm9wdWVZVjYwNUQ3TTRZeDVVNlgyZkNzUGhibmMwZGZSTlg2SkdXUXBKTkpOOFc5d2lRQVIwR3hRSEozR3RB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkRyekEzWWZrQkpXLUpLTnVvbkg4ZkZUcGJ0ZVNrUGw5R2lZUEhzMUZoT0U1RjhVZl9JNUYtVlpTa3I1bUEzazVyLUVvWVF5Q2Q2QXV0VDhjdTA2ZUp6U19hX2F4ZXFrYTV0a2tTTUxSN2JlQlZXV3pGX25xcVA0WjNEb01ZSGFyRXQzbzdveDZWZ3c4cUg5SE0zS2hSWnd6YklBQm1DaXdKQ0Rxa3QzV3U5R1h3Z0tZenBNRkI0ZmvSAcYBQVVfeXFMTkJLOVpsNW1TOWl6VUc0RHFhRjN0Nko2MmMtVW9KWjhSRnNwQXY2c2VUVzEyd3FyNlVfR2JGdmhuUWVHMXVMSEdpVllOTmtQakpVSE9RYzZBVVoxa1NpaWZGUi0zWmROZkJyazhqZ1dPcVoxYkNTdGNyQmRnT3hhRFgtaTY5b01PVm9wdWVZVjYwNUQ3TTRZeDVVNlgyZkNzUGhibmMwZGZSTlg2SkdXUXBKTkpOOFc5d2lRQVIwR3hRSEozR3RB?oc=5)
 
 ---
 

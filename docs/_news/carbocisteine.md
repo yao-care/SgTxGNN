@@ -205,6 +205,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wUzJleUxJMU
 
 ---
 
+### [Know the Warning Signs of Parainfluenza: Parainfluenza is a common respiratory virus that can cause anything from mild, cold-like symptoms to serious respiratory illness. Despite its similar name, parainfluenza is different from the flu. While anyone can beco](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JcDcwa0tjams1S1RBQzJDcThqT0REeks2UjhOVDBmQTZWYlotMXZ3Y2ppc1NoSzFocWJlTy0xNjhlRURYcEtEa1VGamMtcHBlUmc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JcDcwa0tjams1S1RBQzJDcThqT0REeks2UjhOVDBmQTZWYlotMXZ3Y2ppc1NoSzFocWJlTy0xNjhlRURYcEtEa1VGamMtcHBlUmc?oc=5)
+
+---
+
 ### [Respiratory virus is circulating in Southern California this holiday season. What to know](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZEEzclpEcExPY3pMQkxpbjRtWWdnamtqMDBMdEI2MzNVVE5HTVJIeXpsRjg3OTRaSDNtVXJlTUFBeXMxS3lJdENTaVk3YXQ0SFp4Q29aYkZEaHp0WTVzb0ZtMlZPdmlKNXlJWlBfTXloNEhR0gF6QVVfeXFMTV9yVnZKc3dJenlqUFVjZXVLeEN6Qi1rS2E5T1JzTHUzV2FfTXgyeENEbGgyVEFxUmt4UlBzeExuNlh5X2JZOThpREFrc1dsRmx0Y2tVTjRGbklrNHVHNmxfc0praUJSZlVfZG9lNGVFR2JObHJQbHJEZFE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">respiratory</span>
@@ -522,16 +532,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNT
 <span class="news-basis">Link: “copd” → original (approved) indication</span>
 
 Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
-
----
-
-### [How to Stay Healthy on Campus This Respiratory Virus Season - American Lung Association](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Dems5b0VwVjRyRGZWYWZJVkdieXZwM3pSM3VyTzkwbkhpYXNnS1gzMFdyd1JYTlVJOUIxblZKNS1vQmUxQkFlMVdWcGRtZ1BfNHFMUVZ0XzY2YUdnVDdNODVLdG5rQQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [American Lung Association](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Dems5b0VwVjRyRGZWYWZJVkdieXZwM3pSM3VyTzkwbkhpYXNnS1gzMFdyd1JYTlVJOUIxblZKNS1vQmUxQkFlMVdWcGRtZ1BfNHFMUVZ0XzY2YUdnVDdNODVLdG5rQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biotin. 2 predicted indications."
 permalink: /news/biotin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-25
 ---
 
 # Biotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Biotin?">
-<strong>Biotin</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
+<strong>Biotin</strong> currently has <strong>14 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Herbal Formulas May Improve Short-Term Dyspepsia Response, Review Finds](https://news.google.com/rss/articles/CBMimwFBVV95cUxQby10dTJnVzdOSVF6b0ZYSGxfaUZ4TnRqWEVXbzNZXzNsVTFzeUoyaFAtSTdOUk00TTQtR0NIVUljZG8tUVR6QTkyLUdlaS1KeWs1VktmM2NYci04SlJHSENJSnpDeXpSQXJJMlFqNXBYLXBIZHc1WTdSQnNCdWJ1eTZkNFJaaGY2ZUo2Y0Y1Q21JeWNBTWR6Zlo1OA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQby10dTJnVzdOSVF6b0ZYSGxfaUZ4TnRqWEVXbzNZXzNsVTFzeUoyaFAtSTdOUk00TTQtR0NIVUljZG8tUVR6QTkyLUdlaS1KeWs1VktmM2NYci04SlJHSENJSnpDeXpSQXJJMlFqNXBYLXBIZHc1WTdSQnNCdWJ1eTZkNFJaaGY2ZUo2Y0Y1Q21JeWNBTWR6Zlo1OA?oc=5)
+
+---
+
+### [Baiyunshan's Wanglaoji Pharmaceutical Wins China NMPA Approval for Pediatric Functional Dyspepsia Clinical Trial of Baoji Oral Liquid - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UWlZR2lieDdiZ2ZLQ2MydnItR2U3RTYxYWl3TDBOYjA5amI5X0VWUk54N25zVmR3X3k3eDh4aUVWNG05dThlM3VqZ2dDR3loNkFSZERjS292XzlVQVFUc3NLS1RpTF90cVBqQ1J4RWliWGRKMUE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UWlZR2lieDdiZ2ZLQ2MydnItR2U3RTYxYWl3TDBOYjA5amI5X0VWUk54N25zVmR3X3k3eDh4aUVWNG05dThlM3VqZ2dDR3loNkFSZERjS292XzlVQVFUc3NLS1RpTF90cVBqQ1J4RWliWGRKMUE?oc=5)
+
+---
 
 ### [Former Iron Maiden Singer Recalls Mistaking His Heart Attack for Indigestion](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcllZSUtidFoxRE9KekUtcmJsRmhpbkRlQWF5TFRRRlRpSGNWaW9Zd05ZSFJmclhJclo1ME5rdE5hMHl4SC16dVRlTFczUHdZcGxncXFVbklRalpjeUV6RmswUUJoNE9OMndCQ0pIX3VpSGtQeURISGR2a200TmdHN0VkZ052WXI1c1c2SUJoZWZVakhGSEN1X3RsRUdwVHo3MXdjclBzV1k5Q3lLQXc?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "parkinsonism (parkinson disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about parkinsonism (parkinson disease). 6 articles, 4 related drugs."
+description: "Health news about parkinsonism (parkinson disease). 7 articles, 4 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 ---
 
 # parkinsonism (parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about parkinsonism (parkinson disease)?">
-<strong>parkinsonism (parkinson disease)</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
+<strong>parkinsonism (parkinson disease)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “parkinsonism” and li
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Os Mutantes Co-Founder Sérgio Dias Retires From Music Following Atypical Parkinsonism Diagnosis - Rolling Stone](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWwwZGluNWRhWmFUTXQycHlIbV9hcnkxYjFCdFdNRF9JMUtvcnRLVk5TSEVNeXgyUWdUZU14SEJtcVhON2hRcE1kRi0yYnpTaWZwWDEtTkwtMVRlOEpLdEcyMjRmV1RtdU9HLWlrcXMwckMzNlBMRTFjc1NQT3RFWllTTzVGZjRWanhTd05ySFlLWHhtQ3VFb085MlNOUnhGRlJmSmtRaFp3MUVWcXloUEhPY1o?oc=5)
+
+2026-12-21
+
+Source: [Rolling Stone](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWwwZGluNWRhWmFUTXQycHlIbV9hcnkxYjFCdFdNRF9JMUtvcnRLVk5TSEVNeXgyUWdUZU14SEJtcVhON2hRcE1kRi0yYnpTaWZwWDEtTkwtMVRlOEpLdEcyMjRmV1RtdU9HLWlrcXMwckMzNlBMRTFjc1NQT3RFWllTTzVGZjRWanhTd05ySFlLWHhtQ3VFb085MlNOUnhGRlJmSmtRaFp3MUVWcXloUEhPY1o?oc=5)
+
+---
 
 ### [AI assistance improved neurologists’ parkinsonism diagnoses in a controlled rater study](https://news.google.com/rss/articles/CBMisAFBVV95cUxORll0V1o0LUZwUERDUzBQSXZBRWpWNmZfWE9yM0Z2R2dzMF82WGF1UnRRejJ2RjVEWUFQOXhKa0FybzlEbks4WGR5dW51TVRKX29faEhZTXJ5TWxQNHNQLWtFaEdDLUhualF4TTdaVWZ5MjBDNjcycjRuSEE1Y1dmTDE3NkpyaWpqclkwcFd5QnFKMnVmc3E5NXVjUXpPSkkwS2NzYlpjU0NnUGprRHhZVA?oc=5)
 

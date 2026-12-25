@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "anaphylactic shock (anaphylaxis) News"
+title: "anaphylactic reaction (anaphylaxis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaphylactic shock (anaphylaxis). 14 articles, 6 related drugs."
+description: "Health news about anaphylactic reaction (anaphylaxis). 15 articles, 6 related drugs."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
-# anaphylactic shock (anaphylaxis) News
+# anaphylactic reaction (anaphylaxis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about anaphylactic shock (anaphylaxis)?">
-<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>14 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about anaphylactic reaction (anaphylaxis)?">
+<strong>anaphylactic reaction (anaphylaxis)</strong> currently has <strong>15 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “anaphylactic shock” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “anaphylactic reaction” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “anaphylactic shock” 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+2026-12-25
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
 
 ### [AEPNAA seeks for more communities to approve school measures against anaphylaxis in 2027](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaV91OXhYU2t5aWxrZnJmSXVxY0taclRydVVtSk0waHdwdEJid21OWlJ4T011MVVub3lBc3FVU0dKZjNPd0dqcDI3cmtHX2k5OTdKRUtGU0QtOUpNREhFLXdjNDlyVFFwYUdWVXMzUFhTVWhRbExiRWJMLUJ5QTM5Ml9ka2Y1MDNhNUpaaldoNlo3eUcyd2h5X2dGTDJBM1E1TTE4ZUVwdnlDVW9PTlRKUHUxMjUyczBmaTVWdW5vSTg4Z9IBxwFBVV95cUxQbjI1Vk1vWlBPSzdQOUV0elJWdTZ6T05uWVhyMVdCb0llRHEwRGgyRWhJTlF3b2JHV3dwdVhJaEt6LUpCX1k3ejE0MTViUERaMjFNaDlVbDZ3cjlfdkZGNzlLRDZmOWp6V1ZYNFprY0pBbWFURC15VWJodW92cjFCYjdabElUMF9YYTM3ampaLVREWTU3UTZsUmRGNDRQaVkxemdkcVdTbVRNcjVKLWtBdC01cVZMSGVOSi1hMUhCYUFwTi1RbTV3?oc=5)
 

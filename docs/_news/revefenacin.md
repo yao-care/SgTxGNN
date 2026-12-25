@@ -195,6 +195,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wUzJleUxJMU
 
 ---
 
+### [Know the Warning Signs of Parainfluenza: Parainfluenza is a common respiratory virus that can cause anything from mild, cold-like symptoms to serious respiratory illness. Despite its similar name, parainfluenza is different from the flu. While anyone can beco](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JcDcwa0tjams1S1RBQzJDcThqT0REeks2UjhOVDBmQTZWYlotMXZ3Y2ppc1NoSzFocWJlTy0xNjhlRURYcEtEa1VGamMtcHBlUmc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JcDcwa0tjams1S1RBQzJDcThqT0REeks2UjhOVDBmQTZWYlotMXZ3Y2ppc1NoSzFocWJlTy0xNjhlRURYcEtEa1VGamMtcHBlUmc?oc=5)
+
+---
+
 ### [Respiratory virus is circulating in Southern California this holiday season. What to know](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZEEzclpEcExPY3pMQkxpbjRtWWdnamtqMDBMdEI2MzNVVE5HTVJIeXpsRjg3OTRaSDNtVXJlTUFBeXMxS3lJdENTaVk3YXQ0SFp4Q29aYkZEaHp0WTVzb0ZtMlZPdmlKNXlJWlBfTXloNEhR0gF6QVVfeXFMTV9yVnZKc3dJenlqUFVjZXVLeEN6Qi1rS2E5T1JzTHUzV2FfTXgyeENEbGgyVEFxUmt4UlBzeExuNlh5X2JZOThpREFrc1dsRmx0Y2tVTjRGbklrNHVHNmxfc0praUJSZlVfZG9lNGVFR2JObHJQbHJEZFE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">respiratory</span>
@@ -522,16 +532,6 @@ Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rs
 <span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmU1Z2lWRVg2RFFfVm45Rm56T0laVkkwN2NqUkhoeHBFRVlLdzBtZ0x1T2tlcU1FWFYxNG5BQ3ZiTEY2LWRFcm0xWWNYaUdqMnk3dWV5UzhvSG4tOG1NTDZqN1UtenNabENDN3Rfc3pyTlV1Vkh4bUttUUZrWTRJRkVJc0dnRkFjZmlzME0zZ0RKUWozM1hHZ1NySWE0MWVISl95MVFaQlZ5M3picHZfYmhvQTlzOTg5NWtMdFRGLVk2V0MtV1Y3ZlpHeUhSNU1hYloxSVVldXhoLTQ?oc=5)
-
----
-
-### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
 
 ---
 

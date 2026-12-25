@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Ocrelizumab News
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGV2ZEd3em9TZ0JYMjZOd0Nwalg0WXY2Rl85eG1jRDV3V2xYbTN6VldvSzRqM0ZENzUxTmNLZ1FIaXh6cU5FejQwa3J3ZXUzZlBBUzlyYjAzQWp4THpnRFpCZHl1QlVVc2xRaElLMGlGSTY5ZjBtNy03czRtTkVvWUdpamJMNVNJQUt4c2ozWjA1SDVFUFppdVowSG5DRDJxcVR2LUVEVEcxM1BwNm82MExHNkVfNXNfV1IweFkwVGlNUWRDUlRuSWlpWG93TE1RYk1KeTFkdw?oc=5)
+
+---
+
+### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNODBzeC1aZV
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGM2Z0M1eTJaQWFyUW80OEw2ZDIwLWVsWjVHY0JjYXp4dFBMU1A1UkdoU1BNMkRhZlpreGVoMXR0MGpRSDlqUVdZOGhTUEdGajUtbDVOZEdWOWRPb21GQ3dlcDd3RVhhQ0NRalJxeXAzUlVnWWozVzNTYmwzNHQtWF9NNEFxRTJRTlJveWRzMkNQUHFTbVJ1dnFFLUJCUm56?oc=5)
-
----
-
-### ['The time is now': Startup raises $118 million to tackle autoimmune diseases - San Francisco Business Times - The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxONzJZQzI1REhSVnQ0QWxaY2l4cFpKLTFDc3hjdmxoYTRfX2ZCd2wySWt3ZFp0d01XVC02MHFybnVnWXU5dFZTMm9WZndGLWtOVDdpRDhHVHJ1R1pNdGhLNGpiNkJRdGYwdl9IR1VZdHBKMzN3QTgzdG5OYkFrT0ZBNUNpclBKVmx1RnlIUWVydjQyU2o3U2lMQXFpYmlrYnhZSGVid19Cdw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxONzJZQzI1REhSVnQ0QWxaY2l4cFpKLTFDc3hjdmxoYTRfX2ZCd2wySWt3ZFp0d01XVC02MHFybnVnWXU5dFZTMm9WZndGLWtOVDdpRDhHVHJ1R1pNdGhLNGpiNkJRdGYwdl9IR1VZdHBKMzN3QTgzdG5OYkFrT0ZBNUNpclBKVmx1RnlIUWVydjQyU2o3U2lMQXFpYmlrYnhZSGVid19Cdw?oc=5)
 
 ---
 

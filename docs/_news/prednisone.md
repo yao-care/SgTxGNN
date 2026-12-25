@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prednisone. 9 predicted indications."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Prednisone News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGV2ZEd3em9TZ0JYMjZOd0Nwalg0WXY2Rl85eG1jRDV3V2xYbTN6VldvSzRqM0ZENzUxTmNLZ1FIaXh6cU5FejQwa3J3ZXUzZlBBUzlyYjAzQWp4THpnRFpCZHl1QlVVc2xRaElLMGlGSTY5ZjBtNy03czRtTkVvWUdpamJMNVNJQUt4c2ozWjA1SDVFUFppdVowSG5DRDJxcVR2LUVEVEcxM1BwNm82MExHNkVfNXNfV1IweFkwVGlNUWRDUlRuSWlpWG93TE1RYk1KeTFkdw?oc=5)
+
+---
+
+### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1
 <span class="news-basis">Link: “neurological” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWRZMlBkYWt3S1FQcEdOYUlOY0o1bjR6dEZNSGJ5ZDIxUTE4YjZWWTZwaGJmWnpQOTdOWjg2aTViNnoxWjM1Um9YT0ZwT1VURFhlaDVWX1piSnlBSFp2dERoTkVJQUpvZVdPOXNwVDJ5Wl9odk5GRUpTNjkyekU0RzJZVGF6QnVLdVJheExjV3JNb0hKeFdGbENja3J6UWZkdDRDd0kwLWlJTVU?oc=5)
-
----
-
-### [Women with autoimmune diseases face higher misdiagnosis rates - Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnVuLTRBdmVhSmhyNDhuT0F1TlZRYm9RT2xNTTllRWlJX0U1dEZEQVdYRWx3eUYtTFBvakdma00wRzlhR1hGSHNJM1UzZVRqa3VHbEZqeFF2eFllWFJTNENmWUt2N3J6a2o3VDVEeUEtNzZvR3h2X0FWMU4tZVIwX3JfbEJVRGpyazRkaXcyZGZ2cXVFdjczLVBnMG83MXl0U3lVS1Y0TQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnVuLTRBdmVhSmhyNDhuT0F1TlZRYm9RT2xNTTllRWlJX0U1dEZEQVdYRWx3eUYtTFBvakdma00wRzlhR1hGSHNJM1UzZVRqa3VHbEZqeFF2eFllWFJTNENmWUt2N3J6a2o3VDVEeUEtNzZvR3h2X0FWMU4tZVIwX3JfbEJVRGpyazRkaXcyZGZ2cXVFdjczLVBnMG83MXl0U3lVS1Y0TQ?oc=5)
 
 ---
 

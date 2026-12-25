@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orphenadrine. 7 predicted indications."
 permalink: /news/orphenadrine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Orphenadrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Orphenadrine?">
-<strong>Orphenadrine</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
+<strong>Orphenadrine</strong> currently has <strong>27 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Orphenadrine with the latest
 <p><a href="{{ '/drugs/orphenadrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Former Lakers Champion Shannon Brown’s Schizophrenia Diagnosis Revealed As Family Searches For Him - Fadeaway World](https://news.google.com/rss/articles/CBMixgFBVV95cUxNRG9FSjZJOWhlOUFweFVJTXVCSHRCUzZtUW9WS0NuYjItUUdZbU1LcElKSXR4OGFlbDdBTmV6bGlPanpJYUFPcEt2OGl1cEdGcDJrcUZLRFdYYmx4WWVVRDIxNmNaWWhBb0JiRFhSYXhmMDNjSU9NZkdBY2VQcjU2NDctOGNVVDFfQ0g5SWJUd25wLXFodjdfMkFEZWtRNXBwSVM5NzJmdXlYS3dyQ3R4UDVFUTJGZlJaX3YySFA5VmdTSFVrdlE?oc=5)
 
@@ -118,6 +118,16 @@ Source: [BollywoodShaadis](https://news.google.com/rss/articles/CBMiogFBVV95cUxN
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [BollywoodShaadis](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZE54UUQwR0xsS0Zlc0lWMHR2S3dLck1MdkdMZ2taUWRPM294TVFVUEpmXzdNeWlCaFBfcUxIZ0pVcklybmczSW0zOHR4azJWak5KSjR1RERTS29ESzFiQk51ZkI2NzFMNHd1ZThPMlI5dXVqN29ldFpKMjExTlVYM2d0OV_SAYoBQVVfeXFMUHBIcGtjWXRKa0lKdlkzcWl6RjZmZ3UxdUJ2RjV5dWlrSWhKU1QzT1BlSm1EMEtZRllOSG82bHZUU2xVaUxhZDVZSVZUNUpwZXpzbm5LSkNvNUhIaExaMXgyOWxGQUNMLUJsenBiUTNQMDJhM3VVeUV4Wlc4UmcxajhmSU9FZmtuMmln?oc=5)
+
+---
+
+### [Os Mutantes Co-Founder Sérgio Dias Retires From Music Following Atypical Parkinsonism Diagnosis - Rolling Stone](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWwwZGluNWRhWmFUTXQycHlIbV9hcnkxYjFCdFdNRF9JMUtvcnRLVk5TSEVNeXgyUWdUZU14SEJtcVhON2hRcE1kRi0yYnpTaWZwWDEtTkwtMVRlOEpLdEcyMjRmV1RtdU9HLWlrcXMwckMzNlBMRTFjc1NQT3RFWllTTzVGZjRWanhTd05ySFlLWHhtQ3VFb085MlNOUnhGRlJmSmtRaFp3MUVWcXloUEhPY1o?oc=5)
+
+2026-12-21 <span class="news-indication-tag">parkinsonism</span>
+
+<span class="news-basis">Link: “parkinsonism” → original (approved) indication</span>
+
+Source: [Rolling Stone](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWwwZGluNWRhWmFUTXQycHlIbV9hcnkxYjFCdFdNRF9JMUtvcnRLVk5TSEVNeXgyUWdUZU14SEJtcVhON2hRcE1kRi0yYnpTaWZwWDEtTkwtMVRlOEpLdEcyMjRmV1RtdU9HLWlrcXMwckMzNlBMRTFjc1NQT3RFWllTTzVGZjRWanhTd05ySFlLWHhtQ3VFb085MlNOUnhGRlJmSmtRaFp3MUVWcXloUEhPY1o?oc=5)
 
 ---
 

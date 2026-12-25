@@ -3,9 +3,9 @@ layout: default
 title: "anxious (anxiety) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxious (anxiety). 37 articles, 2 related drugs."
+description: "Health news about anxious (anxiety). 38 articles, 2 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # anxious (anxiety) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about anxious (anxiety)?">
-<strong>anxious (anxiety)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
+<strong>anxious (anxiety)</strong> currently has <strong>38 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “anxious” and lists t
 </ul>
 </div>
 
-## Related News (37)
+## Related News (38)
 
 ### [Acute Social Anxiety Disorder Market Set for Steady Growth Through 2036 as Awareness Rises - DelveInsight](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkFYUUo2XzZKVTlQcGxHN2JSN005Wng1SFFRb1ZuTlItejNEVVUxSVhtRnlkcXV3RTVwdS1nM2RraUhfd1ZiMC05ak5JaDdtWHcwUFdWalBObGJWNHZLYS0xUTF0Vk9JOExSZTREVDFrYWNqcXFrTFlDWlh0eWlXUDUyd2lZVnBnclM1YmJLZ2FVUnFiV3FWNnBR?oc=5)
 
@@ -94,6 +94,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzck
 2026-12-21
 
 Source: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+---
+
+### [Chronic illness resource utilization, cardiac anxiety, and cardiac health behaviors among older adults with coronary heart disease: a cross-sectional path analysis](https://news.google.com/rss/articles/CBMikwJBVV95cUxPLWtNZGppS2stZ3U4YllUNXY4NHUxVEFWR3lseFFsWEU5dVdkcDRzSzVvMWhMbGZ0NDBiSUcyTHZQT2g2c2xqNjJzWWZ4dllQa2FNZE5xZ3gxVGR4YzROWkRsVGZISE1iaDdnTG8wMlQ2bTdWYTBraGZsSHA3cmp0OWdOeFZNcXA5YksyRWJVbFpNMzZRNlFsMjNaTjl4QnMzeHhvZEd0ckM3V0FLS3dxczFuZW9oNEprN0xSeUpxeDZnM3dZQUpwSVhDLXVaQU1pUVQ4S0NxN1BKcHNSYlM4UDJ6aDhzR0lTbG40MWJSU2xQdnd6MmczcnRVZmxtRnZjaEtiRG1oX09yTFZhUHpERVM2RQ?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwJBVV95cUxPLWtNZGppS2stZ3U4YllUNXY4NHUxVEFWR3lseFFsWEU5dVdkcDRzSzVvMWhMbGZ0NDBiSUcyTHZQT2g2c2xqNjJzWWZ4dllQa2FNZE5xZ3gxVGR4YzROWkRsVGZISE1iaDdnTG8wMlQ2bTdWYTBraGZsSHA3cmp0OWdOeFZNcXA5YksyRWJVbFpNMzZRNlFsMjNaTjl4QnMzeHhvZEd0ckM3V0FLS3dxczFuZW9oNEprN0xSeUpxeDZnM3dZQUpwSVhDLXVaQU1pUVQ4S0NxN1BKcHNSYlM4UDJ6aDhzR0lTbG40MWJSU2xQdnd6MmczcnRVZmxtRnZjaEtiRG1oX09yTFZhUHpERVM2RQ?oc=5)
 
 ---
 

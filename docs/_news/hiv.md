@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "antiretroviral (hiv) News"
+title: "human immunodeficiency virus (hiv) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about antiretroviral (hiv). 33 articles, 12 related drugs."
+description: "Health news about human immunodeficiency virus (hiv). 34 articles, 12 related drugs."
 permalink: /news/hiv/
 last_modified_at: 2026-12-25
 ---
 
-# antiretroviral (hiv) News
+# human immunodeficiency virus (hiv) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about antiretroviral (hiv)?">
-<strong>antiretroviral (hiv)</strong> currently has <strong>33 news articles</strong> and 12 related drugs.
+<p class="key-answer" data-question="What news is there about human immunodeficiency virus (hiv)?">
+<strong>human immunodeficiency virus (hiv)</strong> currently has <strong>34 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “antiretroviral” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “human immunodeficiency virus” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “antiretroviral” and 
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Advanced Human Immunodeficiency Virus Infection Presenting With Subacute Behavioral and Cognitive Decline](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+2026-12-24
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+---
 
 ### [Antiretroviral Therapy Reduces HML-2 Levels in ALS | Rare Diseases Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0FrRDNOTWtLUlgtZkNsVEh4c1poWExHc3dQejhCeHJKUnhyZmJoeDRxZjlsWjJlUjBFTzVUTHdBaklETDl6OWdlWE55eTI3YjJWeHFhN1VYWlFYeUFNaVRUZlhWS2kxNjl3TGFNOXRiSzlnYmszOVZnZkFRbUxVSkR3?oc=5)
 
