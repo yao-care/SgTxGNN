@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfasalazine. 8 predicted indications."
 permalink: /news/sulfasalazine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Sulfasalazine News
@@ -41,6 +41,66 @@ This page combines the AI-predicted indications for Sulfasalazine with the lates
 </div>
 
 ## Related News (50)
+
+### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication; “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+---
+
+### [Does Winter Smog Aggravate Arthritis? - Times Now](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGRYQzBUcjdCaWZuMlNPby1HaVBQUV8zZlIxUVRNcU0zVUl3ejY1RVFrOENITENGaFdYUFVQSlQyTnY4QUI3aFZhbi1aQVM3WWlQMWZGMjJIYVNWRTN2a0NnTlB0dDQtbmJXU0lFYjNGeTBjRVFKdDlrcWZGWElWTkZwMnV0WDFZZWxCQVhub05nanBq0gGaAUFVX3lxTE93YzZRNTV1T1Jsd0NkTWQzSFpkal9nUExzSnFTZzRBNGRuTVlVOVJtNGt3NXlqVlZfeW8zZXJTbEhHN3ZwcHRtMkppTWlFbWVJNWwyeXhMZ2tPQlFQMm5vMnNmREMzX2tINFJyTTNaMjZpRnpuaXZOeThscE1PUmIxUW90M05peXVaVkJLX1cwd1pIT2Qta3cyOUE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGRYQzBUcjdCaWZuMlNPby1HaVBQUV8zZlIxUVRNcU0zVUl3ejY1RVFrOENITENGaFdYUFVQSlQyTnY4QUI3aFZhbi1aQVM3WWlQMWZGMjJIYVNWRTN2a0NnTlB0dDQtbmJXU0lFYjNGeTBjRVFKdDlrcWZGWElWTkZwMnV0WDFZZWxCQVhub05nanBq0gGaAUFVX3lxTE93YzZRNTV1T1Jsd0NkTWQzSFpkal9nUExzSnFTZzRBNGRuTVlVOVJtNGt3NXlqVlZfeW8zZXJTbEhHN3ZwcHRtMkppTWlFbWVJNWwyeXhMZ2tPQlFQMm5vMnNmREMzX2tINFJyTTNaMjZpRnpuaXZOeThscE1PUmIxUW90M05peXVaVkJLX1cwd1pIT2Qta3cyOUE?oc=5)
+
+---
+
+### [Perforated Diverticulitis With Normal C-reactive Protein Levels During Tocilizumab Treatment for Rheumatoid Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Tocilizumab</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication; “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
+
+---
+
+### [Canadian survivors of severe childhood sexual abuse reported arthritis nearly twice as often—but researchers stress the study does not prove abuse caused the disease - Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxPczh0clU5a2JZMzd3a2VGWUhfb2lvVFdiOVpsRzdZQWw4MmpfSnZKTXVRVnRaRHJYLXRZdUc1ZGJTREUteFg3bVgwak1lSm1TUVJWR0l6SHhtdS1RRnBkUUJkLVFRaTBIYWRacThDRjYzVjU3YTFGWV9XLUgyVnpKSHZ6YnJhZm9taU45aGpDekZRa0Zh?oc=5)
+
+2026-12-24 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxPczh0clU5a2JZMzd3a2VGWUhfb2lvVFdiOVpsRzdZQWw4MmpfSnZKTXVRVnRaRHJYLXRZdUc1ZGJTREUteFg3bVgwak1lSm1TUVJWR0l6SHhtdS1RRnBkUUJkLVFRaTBIYWRacThDRjYzVjU3YTFGWV9XLUgyVnpKSHZ6YnJhZm9taU45aGpDekZRa0Zh?oc=5)
+
+---
+
+### [Adults with childhood trauma report higher rates of rheumatoid arthritis](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFk0aHdxejA1a0hmR0E2MlFjazg1M1FZVXFDNGhGTnZoU210cFBza2ZmVmhqS0JSbmZ6bE9Hb0IyV1JWQlFxWTVydlJra0Rpc1k1VzN0SGg0ZDhmQXVxdUlWeGEyMjFDcURFVndaR0xFTllybXB4TUpxa0hxSHNVcjlzcERiZWdQWHFlYnFJT0pPMk1iMG9sU3pHOW9MdXdQUUEyQTRzM09sYXB2eTNTczA5cllaS0lHNW1GMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication; “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFk0aHdxejA1a0hmR0E2MlFjazg1M1FZVXFDNGhGTnZoU210cFBza2ZmVmhqS0JSbmZ6bE9Hb0IyV1JWQlFxWTVydlJra0Rpc1k1VzN0SGg0ZDhmQXVxdUlWeGEyMjFDcURFVndaR0xFTllybXB4TUpxa0hxSHNVcjlzcERiZWdQWHFlYnFJT0pPMk1iMG9sU3pHOW9MdXdQUUEyQTRzM09sYXB2eTNTczA5cllaS0lHNW1GMA?oc=5)
+
+---
+
+### [Computational Analysis Links Macrophages to Rheumatoid Arthritis Genetic Risk](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication; “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+---
 
 ### [Scientists Grow Human Cartilage on a Chip To Test Arthritis Treatments - Technology Networks](https://news.google.com/rss/articles/CBMivAFBVV95cUxPU0hmQU0zOWRWSlFEcjZDMFZuLWVlN3RnRGRCQmE4RzNsNGNmMWh5LWJmbU1hdndiS2lYMVZDcDR1N09vampMcWhOYkt0d3d3cXkyX3hBQ1RDQ2tYQnpEOUlQRGZrcUluZncteGNSNFczMmRvVWRubmVoNnlMZGZNWjJzSGNBUVNDQ01HY1EwWm9MUHJGWU84ZzBLUTBiTFFuVURLOXc5VnhLcWg0U1JBV0h4emJMZl9zNGFOTA?oc=5)
 
@@ -479,66 +539,6 @@ Source: [The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9s
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [InYourArea](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09wSUxXQzhZeUpVVkFNbnloSkZhV3hXcWR2S1d3NVo0S294djlQNFg3TXlEVzZhMGJBQkh3azFGUjJJRnFQS0haMTd4Znd2UTM4T3BacUx2LUZUbC1kOGV4TnVTSzB0WlRxUEVhb2R5bldkTDE0UjZVV1BGb3VRQklwUEQtYXlQMWQxV2dlTlVCVGJ5bGVpdXlmeEZDNTRiakdZV3ZCMDQzU3ZrbElwVFJ3?oc=5)
-
----
-
-### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
-
----
-
-### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
-
-2026-12-06 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">septic arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
-
----
-
-### [Lizzo Opens Up About Weight, Joint Pain And Finding A Healthier Balance - Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
-
-Source: [Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
-
----
-
-### [Researchers identify ‘hugely exciting’ osteoarthritis treatment - Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
-
----
-
-### [Arthritis Foundation to Honor Hazel Ross at Nashville Run](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQng4WmZDYXNZQ3JlS05ld3hYbFdZTl9hQUZJeGkzYUJ2V09KclhoU0w2TnFzUEJwOHc5VlFqQzRVM1QtTWdTNjdZR21aY1Rwdmw4WmNHTGYzbi1oYzNZNEU1TnJvQXUwaGFaRzhBeTJuWjgzS3R0Q0NDWkV5TWVCeXR0WUl3VmstNGhSR0pIb0tSRXhlbGluT25yRXFhRXhS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQng4WmZDYXNZQ3JlS05ld3hYbFdZTl9hQUZJeGkzYUJ2V09KclhoU0w2TnFzUEJwOHc5VlFqQzRVM1QtTWdTNjdZR21aY1Rwdmw4WmNHTGYzbi1oYzNZNEU1TnJvQXUwaGFaRzhBeTJuWjgzS3R0Q0NDWkV5TWVCeXR0WUl3VmstNGhSR0pIb0tSRXhlbGluT25yRXFhRXhS?oc=5)
-
----
-
-### [Joint Pain Is Not Always Rheumatoid, Rheumatology Professor Says - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2JselZEMERhRUVqT2M1M0g3RTZUNEtPR1V3TWFaVGJta1U5djlDS2tWWWwtNmhRLVROajIxMWF0aXloV3c2TF8tT2FyY0ltY2U5OEZScUh3RUJlZFhOSnpDa0JMRzl1S1NLSjVpcVRXSlVTR1ZfelNDc2NpbzRTX1dlZFBfQm9EZ0pYODhBNFI4OS1PZmNoVms4N3JITGxKT1BZ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
-
-Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2JselZEMERhRUVqT2M1M0g3RTZUNEtPR1V3TWFaVGJta1U5djlDS2tWWWwtNmhRLVROajIxMWF0aXloV3c2TF8tT2FyY0ltY2U5OEZScUh3RUJlZFhOSnpDa0JMRzl1S1NLSjVpcVRXSlVTR1ZfelNDc2NpbzRTX1dlZFBfQm9EZ0pYODhBNFI4OS1PZmNoVms4N3JITGxKT1BZ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ofatumumab. 4 predicted indications."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Ofatumumab News
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-25 <span class="news-indication-tag">cancer</span>
+2026-12-26 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
 
@@ -50,11 +50,81 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 
 ### [New AI-assisted cancer scan cuts radiation exposure for pregnant women](https://www.straitstimes.com/singapore/health/new-method-cuts-radiation-exposure-for-pregnant-women-with-cancer)
 
-2026-12-25 <span class="news-indication-tag">cancer</span>
+2026-12-26 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/new-method-cuts-radiation-exposure-for-pregnant-women-with-cancer)
+
+---
+
+### [Gaurav Jaswal: Is SBRT Ready to Stand Alongside RFA in Small Hepatocellular Carcinoma?](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSREwwMWZYZjQxbTNuZHZFa0ZQRzd1amowSWtFb1poSFpfY2txMHhhNnhfd0kxS0pyLUZ0b0NudFdPNXRkRXMzUEFHYjJQTk16QlZ6cWZWNFdpSkJHMUlUdEtfeVE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSREwwMWZYZjQxbTNuZHZFa0ZQRzd1amowSWtFb1poSFpfY2txMHhhNnhfd0kxS0pyLUZ0b0NudFdPNXRkRXMzUEFHYjJQTk16QlZ6cWZWNFdpSkJHMUlUdEtfeVE?oc=5)
+
+---
+
+### [Moldova to expand cancer care with new radiotherapy, screening - Radio Moldova](https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUFSTUZDX2t2OWVzYzVOSXZNTk9FaFZpc21laWtlY0hwRnNYODVDOUttUHJNRHZqTk1wVmhlS0dxWHFmVEFPNDlBaWtWN1NKNXdrN2pUVlRob2VOMjJIdWZkekFXa25xanRmNm16LTdMaUhhSWxzcVEzc1RFSG1ydXVzaUhKeTJPcjhuLWxtNFZuVEVFQXh2Vg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [Radio Moldova](https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUFSTUZDX2t2OWVzYzVOSXZNTk9FaFZpc21laWtlY0hwRnNYODVDOUttUHJNRHZqTk1wVmhlS0dxWHFmVEFPNDlBaWtWN1NKNXdrN2pUVlRob2VOMjJIdWZkekFXa25xanRmNm16LTdMaUhhSWxzcVEzc1RFSG1ydXVzaUhKeTJPcjhuLWxtNFZuVEVFQXh2Vg?oc=5)
+
+---
+
+### [Switch or Stay? Informing Metastatic Treatment Decisions with Signatera](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9idE54a1ViYjdhQTNGa2FUaGxhSmlEN1BpbkdELVpuNzJRQWNvWjhFWWh1NWdmaDdoNVh1em1LUE4yS3R5ay02OVNSWDNJOTFLVmFkbHdjVQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">metastatic</span>
+
+<span class="news-basis">Link: “metastatic” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9idE54a1ViYjdhQTNGa2FUaGxhSmlEN1BpbkdELVpuNzJRQWNvWjhFWWh1NWdmaDdoNVh1em1LUE4yS3R5ay02OVNSWDNJOTFLVmFkbHdjVQ?oc=5)
+
+---
+
+### [Patrizia Cornacchione Contributes to ESTRO Guidelines on Radiotherapy for Merkel Cell Carcinoma](https://news.google.com/rss/articles/CBMidEFVX3lxTE5PYmpZRV96eFdOTDhfUVRMWTRQelNUaU9pOEQtM3ZVLW0xWm9KQWVuY0puczMtLU5VVnI5bjlqUmdjbGUxMnl2a3h5VElXU1FzOVdiMEo4Y1VCeVp2dDMtMHlQMkt2ZWRLcTJ5RjNMY1ZlbHpN?oc=5)
+
+2026-12-25 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5PYmpZRV96eFdOTDhfUVRMWTRQelNUaU9pOEQtM3ZVLW0xWm9KQWVuY0puczMtLU5VVnI5bjlqUmdjbGUxMnl2a3h5VElXU1FzOVdiMEo4Y1VCeVp2dDMtMHlQMkt2ZWRLcTJ5RjNMY1ZlbHpN?oc=5)
+
+---
+
+### [Leptomeningeal Metastases: Integrating Radiotherapy with Molecularly Directed Therapies](https://news.google.com/rss/articles/CBMibEFVX3lxTE1fdjRzcE1NQklFM3FvN0JONnZ3c005dzdpU0NiUzlxdXk3NXBPa01VM1QtenJzaVVTS0hiNTIteTQzZkFyUWNNR25pUEZSdkI0LXpGUE1SZzBicVJGLUd5c0pjMVBNYlZ6RHBhaw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">radiotherapy</span>
+
+<span class="news-basis">Link: “radiotherapy” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE1fdjRzcE1NQklFM3FvN0JONnZ3c005dzdpU0NiUzlxdXk3NXBPa01VM1QtenJzaVVTS0hiNTIteTQzZkFyUWNNR25pUEZSdkI0LXpGUE1SZzBicVJGLUd5c0pjMVBNYlZ6RHBhaw?oc=5)
+
+---
+
+### [Surgery Linked to Better Local Control in Hypopharyngeal Cancer Cohort](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTdZR0VZQWUtSV90dnNJclFOVlVBTVU4NDl1cXdhZ0FFR3VRdWZESXlxUGlvUlQwRl9lemkwTy1jalk5TzJYLTRuRXZhdWRqWVVpVmg4T3R2d3ZrRGEwWlNPeDF0S2pYR1BaT2RnWTJxYmhxaUVoZWh5OHh2TWlUWTVHU0IzV2gyanVlT1dNQ2tDNmRJVEpCc0k0Zw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTdZR0VZQWUtSV90dnNJclFOVlVBTVU4NDl1cXdhZ0FFR3VRdWZESXlxUGlvUlQwRl9lemkwTy1jalk5TzJYLTRuRXZhdWRqWVVpVmg4T3R2d3ZrRGEwWlNPeDF0S2pYR1BaT2RnWTJxYmhxaUVoZWh5OHh2TWlUWTVHU0IzV2gyanVlT1dNQ2tDNmRJVEpCc0k0Zw?oc=5)
+
+---
+
+### [Mateusz Bilski: 3 Radiotherapy Studies in Gynaecological Oncology at ESGO 2027 in London](https://news.google.com/rss/articles/CBMiZkFVX3lxTE03aE4wMWR6ZXJpUHh1eEJMcWx3aF9CN01rdVAtR05pZkszdzhLQlJPOGItZ0hDT1pKZTRkQVJNS3Q3SUVKN2lkME9OeDlhUHR3NHVUYUVyNENYVzFxcjdiakM0cVBEdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE03aE4wMWR6ZXJpUHh1eEJMcWx3aF9CN01rdVAtR05pZkszdzhLQlJPOGItZ0hDT1pKZTRkQVJNS3Q3SUVKN2lkME9OeDlhUHR3NHVUYUVyNENYVzFxcjdiakM0cVBEdw?oc=5)
 
 ---
 
@@ -465,76 +535,6 @@ Source: [National Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX19
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWxpVDFCUFRWeW1ta1hmbFdMUVlUZ3hCLWVCWHh5c3h4QWtTTmE0TkM3WllfNGFteG50dW9ROFpEOEtCM3JLNTlrMV9sM0hFdzF2S3hVelQxWmJSbTA4VkVmM3BIdDA0TEVFVl9kLW9OaVV5NFdtOUJ0T1ItMzAxUERJOHZjcUsyQnBjdDh2TkhOTXZ6Wkp6MmVMLXNZTmdP?oc=5)
-
----
-
-### [ASH 2026 AML Highlights: The Power of Mutation-Targeted Combinations - Oncology News Central](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1dTWkdEc2R3WnBxRlNHeW5fYWIwNVlyeG5XYm9hSFZmWS1pbm41aDBsRG81VVpQVkY5MWp1c2Rld2liRDd2NkxQckxDcGhudzloM3FrVWRhUXNyS3M4Wl9SekhMa1hveVhoUGVrVzhCcXVfSWNOZ2RmYnhDZ1NaT3YwUDBZdWhtc1BPRjY4ekVUOXRIcGExMGtQUHNfRHBMVjd1RGhMeVhqc2dpVXU0bGZQQQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [Oncology News Central](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1dTWkdEc2R3WnBxRlNHeW5fYWIwNVlyeG5XYm9hSFZmWS1pbm41aDBsRG81VVpQVkY5MWp1c2Rld2liRDd2NkxQckxDcGhudzloM3FrVWRhUXNyS3M4Wl9SekhMa1hveVhoUGVrVzhCcXVfSWNOZ2RmYnhDZ1NaT3YwUDBZdWhtc1BPRjY4ekVUOXRIcGExMGtQUHNfRHBMVjd1RGhMeVhqc2dpVXU0bGZQQQ?oc=5)
-
----
-
-### [personalized tumor DNA melanoma recurrence death risk - Startup Fortune](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdm9hMXYzMUlNQWRwNGZVSGxuN0NMQk9INVFaWWwzdUJrR3UyOUFZNUNmUXRlUTV0cHoySEhuNE1UM18wRm1YU2l6ZGtYWFRzRG5NZnJvVjZaVjE0VnFxN2VybkxqZ3IyQXE3WmVRNGpDaHpBMzdnQkpqdUs4RDJSUnFVNW9pRmh1dlBJcnlB?oc=5)
-
-2026-12-23 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [Startup Fortune](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdm9hMXYzMUlNQWRwNGZVSGxuN0NMQk9INVFaWWwzdUJrR3UyOUFZNUNmUXRlUTV0cHoySEhuNE1UM18wRm1YU2l6ZGtYWFRzRG5NZnJvVjZaVjE0VnFxN2VybkxqZ3IyQXE3WmVRNGpDaHpBMzdnQkpqdUs4RDJSUnFVNW9pRmh1dlBJcnlB?oc=5)
-
----
-
-### [Breast Cancer Found Within Atypical Meningioma Guides Radiation Decision](https://news.google.com/rss/articles/CBMingFBVV95cUxQV2h4U2duWmFZM1ROTnF6eTVZbFNpNzdSNW5MOG44MFZrVTEtS29sNVIyMWJBMHc1dmhiX0dEY1NDUG9Pb19kR2tDS2dYMlZGSlRtSGVWUlRmZ0hQWlBJSWFQSmJIRkpvdkJ1T1pGTEl6Q2lVcFg2RS1kTnNocTlaVkU1dTN2OTVoVHpmd1JzTnREOGxBamtER0VENGZuQQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQV2h4U2duWmFZM1ROTnF6eTVZbFNpNzdSNW5MOG44MFZrVTEtS29sNVIyMWJBMHc1dmhiX0dEY1NDUG9Pb19kR2tDS2dYMlZGSlRtSGVWUlRmZ0hQWlBJSWFQSmJIRkpvdkJ1T1pGTEl6Q2lVcFg2RS1kTnNocTlaVkU1dTN2OTVoVHpmd1JzTnREOGxBamtER0VENGZuQQ?oc=5)
-
----
-
-### [Moderna leads the S&P 500 after its personalized cancer vaccine succeeds in a Phase 3 melanoma trial with Merck.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGNPVmlrZU82LWZmYVRmYVBwQWMtZzhocmYycjlXcGdTdmR2bGp0bXhBOG1neXR6T280T0VTbnB4ZW5hVldjeVl0azlNLW8zM1JubGkxYjJ5eE05WDVkNlduTVdwZmNfaEpyZnBoQTlYaFdPZnNfYzdfbVgtSDQtLXdOc0thNE1pSW1sR3JrcVY?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [Pluang](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGNPVmlrZU82LWZmYVRmYVBwQWMtZzhocmYycjlXcGdTdmR2bGp0bXhBOG1neXR6T280T0VTbnB4ZW5hVldjeVl0azlNLW8zM1JubGkxYjJ5eE05WDVkNlduTVdwZmNfaEpyZnBoQTlYaFdPZnNfYzdfbVgtSDQtLXdOc0thNE1pSW1sR3JrcVY?oc=5)
-
----
-
-### [Merck, Moderna's Personalized mRNA Cancer Vaccine Gets USFDA Priority Review for Melanoma - Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRURxVXplTWpVdVZxU2MxalpJeS1pbDN5UlJodVZ5Wms5cldiYmRpdFcyWXd4OExIbFdjTUxaQlVPRmNJaWxodVRSb0N5RkFMN1FRalRMaFBsRkY1dmVnOHl1UDdGeVNVV3FFRDlPd1AzQ3Q2bVB1Vkh1MjY4aEF3VW41cjMzdlRQbV9CeTRiZHNEblE3U3ZWY1Mzc0VwQzV5VmdySFRmdGJTN2hsR1p3WEZ5cUEtVE1QSzFYN3gxZTRWRTlfS1plTjRKV1ktVVZ2Qi1PcHBYOUhZRlXSAeABQVVfeXFMUEtFSWtVenVpMS1Lckp4VjY1QnJ1UzFfM2tRcU5pVDhuWXpfQnpPU3ZlZDZoMjRMZkVoNV9QRWItY2JlOHZOejFBbFkyZWZid1F1dWlITzNuLWllUWVnUGEtVnBXRVFKNFM2THF4S3cyZHFHRHlsZWZzZURKOEJhV1pSeFRiNnZhX3VWYTRtWTdQWHRPV2xGU1hlcFVLVk4yQnVKR21nUUlac1dpaGxpU0d4SElacW8xZUVWdlJCR3JSeFJwbUVZMmYtaS1uajlWVHR3a1BhMVBja3VyUHdPYzQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRURxVXplTWpVdVZxU2MxalpJeS1pbDN5UlJodVZ5Wms5cldiYmRpdFcyWXd4OExIbFdjTUxaQlVPRmNJaWxodVRSb0N5RkFMN1FRalRMaFBsRkY1dmVnOHl1UDdGeVNVV3FFRDlPd1AzQ3Q2bVB1Vkh1MjY4aEF3VW41cjMzdlRQbV9CeTRiZHNEblE3U3ZWY1Mzc0VwQzV5VmdySFRmdGJTN2hsR1p3WEZ5cUEtVE1QSzFYN3gxZTRWRTlfS1plTjRKV1ktVVZ2Qi1PcHBYOUhZRlXSAeABQVVfeXFMUEtFSWtVenVpMS1Lckp4VjY1QnJ1UzFfM2tRcU5pVDhuWXpfQnpPU3ZlZDZoMjRMZkVoNV9QRWItY2JlOHZOejFBbFkyZWZid1F1dWlITzNuLWllUWVnUGEtVnBXRVFKNFM2THF4S3cyZHFHRHlsZWZzZURKOEJhV1pSeFRiNnZhX3VWYTRtWTdQWHRPV2xGU1hlcFVLVk4yQnVKR21nUUlac1dpaGxpU0d4SElacW8xZUVWdlJCR3JSeFJwbUVZMmYtaS1uajlWVHR3a1BhMVBja3VyUHdPYzQ?oc=5)
-
----
-
-### [Doctor reveals common night-time symptom could be an early warning sign of cancer - The News International](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWw5bDRCelVsM2VnTmNZMHNMejR1NEk3S3VHZFFjY3ljUk5UZFk5UlhoSkNjTFd4b3VEUXdnNWdrYW0xWS1wcmw3YW95WkpuYzNJaDhFWHBSbWVxNDNiM1pFSFl2dkZsQi1FV1EwRWpHTW9tS0RoQWo0NlFLOHp2ZmZDT0REWWxaXzJlbnZlcHJiRkFHUl90Q3E5d3hYUWJ3SHRtS0dPSjFwc0pMa2ZNYnRjVHZjdUc5bm5DampWcU7SAbwBQVVfeXFMTjZLM25xUHVNY0dDR0cwT2JPaHNhTW1jVF9PWkRNVmxtWEEteXFkNzM0blotN0xKbWRGbWRmMEpFR3I4UVVTZklkQnRuaWhQTFdvbUdHZ0hMNlFmUW9uWm9udjlzcWJPZ0JRai05VHA4ZTZWdVBFTEFSLXdqTEFqX21PcnhfdFo3ZW45aWRvTlNHWHlMaGtKem5INXBmTTZxQ1VRalRfRHl2ZDREd0l3M2ZJSVVVd1FhNzZuV0U?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [The News International](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWw5bDRCelVsM2VnTmNZMHNMejR1NEk3S3VHZFFjY3ljUk5UZFk5UlhoSkNjTFd4b3VEUXdnNWdrYW0xWS1wcmw3YW95WkpuYzNJaDhFWHBSbWVxNDNiM1pFSFl2dkZsQi1FV1EwRWpHTW9tS0RoQWo0NlFLOHp2ZmZDT0REWWxaXzJlbnZlcHJiRkFHUl90Q3E5d3hYUWJ3SHRtS0dPSjFwc0pMa2ZNYnRjVHZjdUc5bm5DampWcU7SAbwBQVVfeXFMTjZLM25xUHVNY0dDR0cwT2JPaHNhTW1jVF9PWkRNVmxtWEEteXFkNzM0blotN0xKbWRGbWRmMEpFR3I4UVVTZklkQnRuaWhQTFdvbUdHZ0hMNlFmUW9uWm9udjlzcWJPZ0JRai05VHA4ZTZWdVBFTEFSLXdqTEFqX21PcnhfdFo3ZW45aWRvTlNHWHlMaGtKem5INXBmTTZxQ1VRalRfRHl2ZDREd0l3M2ZJSVVVd1FhNzZuV0U?oc=5)
-
----
-
-### [When youth suddenly faces blood cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWFGVGZHci1NLWwteGtvQ3R4MGpsM2hKYm1nUDJxY080a3k1bVBMUnB5WGZIa2pMUmZmV0d0bjh1cTZVUW55aGpReWx1VXZWTExkdUp1WWtITEk5NmFtT0tkOFdaZTBDSExmc3BHMTFrRnVGWDBMNVpKbjBESGhLQ25wd0cweXlsZHlIMHdibEZZeDhqaVRMWW82eTJmXzVXQ2c?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWFGVGZHci1NLWwteGtvQ3R4MGpsM2hKYm1nUDJxY080a3k1bVBMUnB5WGZIa2pMUmZmV0d0bjh1cTZVUW55aGpReWx1VXZWTExkdUp1WWtITEk5NmFtT0tkOFdaZTBDSExmc3BHMTFrRnVGWDBMNVpKbjBESGhLQ25wd0cweXlsZHlIMHdibEZZeDhqaVRMWW82eTJmXzVXQ2c?oc=5)
 
 ---
 

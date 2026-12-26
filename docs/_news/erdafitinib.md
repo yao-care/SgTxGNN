@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Erdafitinib. 6 predicted indications."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Erdafitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Erdafitinib?">
-<strong>Erdafitinib</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
+<strong>Erdafitinib</strong> currently has <strong>28 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,87 @@ This page combines the AI-predicted indications for Erdafitinib with the latest 
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (28)
+
+### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+---
+
+### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+
+---
+
+### [Perforated Diverticulitis With Normal C-reactive Protein Levels During Tocilizumab Treatment for Rheumatoid Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Tocilizumab</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
+
+---
+
+### [Adults with childhood trauma report higher rates of rheumatoid arthritis](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFk0aHdxejA1a0hmR0E2MlFjazg1M1FZVXFDNGhGTnZoU210cFBza2ZmVmhqS0JSbmZ6bE9Hb0IyV1JWQlFxWTVydlJra0Rpc1k1VzN0SGg0ZDhmQXVxdUlWeGEyMjFDcURFVndaR0xFTllybXB4TUpxa0hxSHNVcjlzcERiZWdQWHFlYnFJT0pPMk1iMG9sU3pHOW9MdXdQUUEyQTRzM09sYXB2eTNTczA5cllaS0lHNW1GMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFk0aHdxejA1a0hmR0E2MlFjazg1M1FZVXFDNGhGTnZoU210cFBza2ZmVmhqS0JSbmZ6bE9Hb0IyV1JWQlFxWTVydlJra0Rpc1k1VzN0SGg0ZDhmQXVxdUlWeGEyMjFDcURFVndaR0xFTllybXB4TUpxa0hxSHNVcjlzcERiZWdQWHFlYnFJT0pPMk1iMG9sU3pHOW9MdXdQUUEyQTRzM09sYXB2eTNTczA5cllaS0lHNW1GMA?oc=5)
+
+---
+
+### [New Blood Test May Predict Pulmonary Hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTktYUTVld0JOY0F2aXpnSmVCOHpfNnBrek1zYnpRRHZoSUQ5TUtYblpRU2tNOEdyT2tmUm4yOEp6OWM4X2toZl9wdkVLNTg0SjJWc0pFWG1JVG9MUXNfemtMQzNYV19QX0cweHZoNWktblNaQ25tdzNmV0pPSnVBMGdYUGdPUmdIOC1XNVJKZC1VbHk0MjJsQlVWRDBrWE1rai1KcUF0RnJMZzN2VDdlZEVIRjBzejA4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTktYUTVld0JOY0F2aXpnSmVCOHpfNnBrek1zYnpRRHZoSUQ5TUtYblpRU2tNOEdyT2tmUm4yOEp6OWM4X2toZl9wdkVLNTg0SjJWc0pFWG1JVG9MUXNfemtMQzNYV19QX0cweHZoNWktblNaQ25tdzNmV0pPSnVBMGdYUGdPUmdIOC1XNVJKZC1VbHk0MjJsQlVWRDBrWE1rai1KcUF0RnJMZzN2VDdlZEVIRjBzejA4?oc=5)
+
+---
+
+### [London researchers identify lung-vessel growth mechanism in pulmonary hypertension study - London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
+
+---
+
+### [Computational Analysis Links Macrophages to Rheumatoid Arthritis Genetic Risk](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+---
+
+### [Researchers discovered a cause of pulmonary hypertension, and a possible treatment with an existing drug](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
+
+---
 
 ### [Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5)
 
@@ -50,6 +130,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE
 
 ---
 
+### [My end-of-year wrap-up: Chronic illness edition - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+---
+
 ### [Childhood adversity linked to rheumatoid arthritis in later life among 44,000 Canadians - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
 
 2026-12-23 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -57,6 +147,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+---
+
+### [CalciMedica to Host Virtual KOL Event on January 6, 2027: Auxora for Chronic Thromboembolic Pulmonary Hypertension - The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
 
 ---
 

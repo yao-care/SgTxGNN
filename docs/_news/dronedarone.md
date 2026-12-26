@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Dronedarone News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 </div>
 
 ## Related News (50)
+
+### [Warning of increased risk of stroke, heart attack, and respiratory failure during days of intense cold.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+---
 
 ### [I thought I'd had an allergic reaction to an éclair - but common daily medication had triggered a stroke at 21](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
----
-
-### [Pediatric Stroke: What Makes Early Diagnosis so Difficult?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUhmNUpwMDRkYmxuRTRiS1lCSjdtdFNCZWRYUndGU2o5dG5hakYtRm91U3AzZWt1R1FYcXN5UU5YRzd1YWh4MkptdkYxbXZhbkc5QWRWX0IwRkFWZFQyS1JIaXc1NDFCUGswVXljM1BKcTNOVUFmOGdHMWhaMndaRGxubWl4akpuTFp3MWNydm5wR2NlYm5senFVSXVMMy1tX0JIb29aVEZKUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUhmNUpwMDRkYmxuRTRiS1lCSjdtdFNCZWRYUndGU2o5dG5hakYtRm91U3AzZWt1R1FYcXN5UU5YRzd1YWh4MkptdkYxbXZhbkc5QWRWX0IwRkFWZFQyS1JIaXc1NDFCUGswVXljM1BKcTNOVUFmOGdHMWhaMndaRGxubWl4akpuTFp3MWNydm5wR2NlYm5senFVSXVMMy1tX0JIb29aVEZKUQ?oc=5)
 
 ---
 

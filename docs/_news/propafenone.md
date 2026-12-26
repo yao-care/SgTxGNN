@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Propafenone News
@@ -60,6 +60,16 @@ Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yW
 
 ---
 
+### [Two-month-old boy rescued after suffering ruptured congenital cyst and two cardiac arrests.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHJnMGhiLXZzSDh1UmpVV3NCelpJUW9jNmVZSHMzWkg2RjMzZFFTOU91ZGR3NVdCcWk4cl9SRnRKREFZMjNxN2xjTXVoRlN6UWw1VV9yU1ZFNU5LbndOTEF4WW8tT2d6UGF3ZVMyM2JlTldXWkYySjlOekR3aGE1YmtoUzQ4ZGNmbzVCenYxakQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHJnMGhiLXZzSDh1UmpVV3NCelpJUW9jNmVZSHMzWkg2RjMzZFFTOU91ZGR3NVdCcWk4cl9SRnRKREFZMjNxN2xjTXVoRlN6UWw1VV9yU1ZFNU5LbndOTEF4WW8tT2d6UGF3ZVMyM2JlTldXWkYySjlOekR3aGE1YmtoUzQ4ZGNmbzVCenYxakQ?oc=5)
+
+---
+
 ### [Kefah Mokbel: How Much Cardiac Risk Can We Attribute to Modern Breast Cancer Radiotherapy?](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiac</span> <span class="news-indication-tag">breast cancer</span>
@@ -67,6 +77,16 @@ Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yW
 <span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
+
+---
+
+### [Correlation Between Cerebral Oximetry and Peripheral Oxygenation Measures in Mechanically Ventilated Adults With Cardiovascular Disease and Acute Hypoxemic Respiratory Failure](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [St. Lucia Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb
 <span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
-
----
-
-### [Ten Genetic Clusters Span Type 2 Diabetes and Coronary Artery Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkJRNVBiU0IxRXNxYWswU01XME9VWmxmbXNYZVI0SE53aHU4bnpDcWl5WDhYalE4dG40THVsX3Z4ZlFrcGFiaXo0Wi1Nd2dQbldERTlNVm5HeDZ2Mm51TTBFZGNOOHpCc3V3UHN5UkVDSXlGRTUxVmdJYVg4NkdJaHc4RXdRc1E1eG5WRkY2WnNMdXdjLXRRODd3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">coronary artery disease</span>
-
-<span class="news-basis">Link: “coronary artery disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkJRNVBiU0IxRXNxYWswU01XME9VWmxmbXNYZVI0SE53aHU4bnpDcWl5WDhYalE4dG40THVsX3Z4ZlFrcGFiaXo0Wi1Nd2dQbldERTlNVm5HeDZ2Mm51TTBFZGNOOHpCc3V3UHN5UkVDSXlGRTUxVmdJYVg4NkdJaHc4RXdRc1E1eG5WRkY2WnNMdXdjLXRRODd3?oc=5)
-
----
-
-### [Lance Reddick Cause of Death: Coronary Artery Disease - The Union Star](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbElqSXJMREJVQkZkekdRU2Q5dGlIOXVaYnM0c3N0V216VjBmSFUzT0JIalhIYkp6OVd6VDB0emstdUtfMUI4Q2JnSEFDdF96cmVzWlhnMndEbmZjb0pnQUhDQnRpTXhDSVRBWkctaGFNUmJOSGJkNzhXb2pUTjdxcnZEYldhOVpGaHc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">coronary artery disease</span>
-
-<span class="news-basis">Link: “coronary artery disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [The Union Star](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbElqSXJMREJVQkZkekdRU2Q5dGlIOXVaYnM0c3N0V216VjBmSFUzT0JIalhIYkp6OVd6VDB0emstdUtfMUI4Q2JnSEFDdF96cmVzWlhnMndEbmZjb0pnQUhDQnRpTXhDSVRBWkctaGFNUmJOSGJkNzhXb2pUTjdxcnZEYldhOVpGaHc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [David Walline on funding research for a Sanfilippo Syndrome cure for daughter Elle. - The Detroit News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTFAzT0R3YzZVUVBuMk8zYVFPZjNib0lVTENVWTlZX0dmX01xbzBZUG12bzM5U0dvMTkwU01VM053SHllb2lHWFdhTklTNVEtMG5tMlZzdDNSNXdHSk16WHFMSERYQjkwc2RXQ3pLdVlzYzZRck5hVWpCY1dKNHZIQWdrVVNXNzUzQUxubW85VHFMRjVKZ3JMMDA1WUVXOUZqNFBKRmZJZ3NsYm9DcFdmeGNPbndZVUR5X1ZnUm9EQ01fZjJXdmQzYmVDQlN6clJZSVhyNnZqbFBqYkp5T01rek5EaW1DMzdKZVRPYQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTFAzT0R3YzZVUVBuMk8zYVFPZjNib0lVTENVWTlZX0dmX01xbzBZUG12bzM5U0dvMTkwU01VM053SHllb2lHWFdhTklTNVEtMG5tMlZzdDNSNXdHSk16WHFMSERYQjkwc2RXQ3pLdVlzYzZRck5hVWpCY1dKNHZIQWdrVVNXNzUzQUxubW85VHFMRjVKZ3JMMDA1WUVXOUZqNFBKRmZJZ3NsYm9DcFdmeGNPbndZVUR5X1ZnUm9EQ01fZjJXdmQzYmVDQlN6clJZSVhyNnZqbFBqYkp5T01rek5EaW1DMzdKZVRPYQ?oc=5)
+
+---
 
 ### [Villena's 20th San Silvestre Christmas race to raise funds for Sanfilippo syndrome - Euro Weekly News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNXRhNEdENXNDcHlRWnRoZHZfYURVeDlDX08wMzA1WkpmUjhEdG1UeVNibXZHcm9rR1dwMXI2eWZ0aG1zUFpaY3RGZVFCb1V5R1VtZ1hVemFDaFNJRzNMMGtiTFdBdEl3X1JJNVdBVnJYNFIxYTJKZzk5ZzRWb1VKZ25TVElQazFJbUlEU0Q4S0RmWlJlcmliNFJ2TUhqd285QW13dHkzSzRzZ29rN2xTZEtZWFh6ZmtzMExaWU55RU9WTEhuS1hJNnppbDF1XzZXZGYxMW5ORjFfendtdGxhaXFlQ24?oc=5)
 

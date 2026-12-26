@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prednisone. 9 predicted indications."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Prednisone News
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 </div>
 
 ## Related News (50)
+
+### [Autoimmune Risk Peaks Within A Year After Viral Infection: Study](https://news.google.com/rss/articles/CBMiogFBVV95cUxNenFkNkNQX25tSUE5M3BteXU0TkJHT3ltS0NSUVJHcVhqRkY5VFg3UlBIUFhTY211M094Skc4dmUxb1JGaDExaWtaRUdzRVpnTGpEMm5ocGtMZFpPMExaMy10cjBXa21SQ2NScGc4VWd4LTJ6RXZZNUhwTjlNLWVWeGJxMFh2Rm44RnBFTUxpLU10R2hpWHJZaVQ1MzV2SFN6VEE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiogFBVV95cUxNenFkNkNQX25tSUE5M3BteXU0TkJHT3ltS0NSUVJHcVhqRkY5VFg3UlBIUFhTY211M094Skc4dmUxb1JGaDExaWtaRUdzRVpnTGpEMm5ocGtMZFpPMExaMy10cjBXa21SQ2NScGc4VWd4LTJ6RXZZNUhwTjlNLWVWeGJxMFh2Rm44RnBFTUxpLU10R2hpWHJZaVQ1MzV2SFN6VEE?oc=5)
+
+---
+
+### [Autoimmune risk peaks within a year after viral infection: Study - The Hans India](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGZGdDJ1NjdnQW9kTmlIUVl3MFNXUEp4cnZRYmRCd2duM3ozemFpVHIxQnBsc2hhSmNXN1FneVNDZmdpbkZBbTdvajBLZnowTjZIZUdKRUZBOGQ3b0FGWWxlSlllamZaVWp4WTd3WkhPZzNiTWtySk1EX3NhdkVWOW1DZGl2d2hFbnpVU1BnSVBTQ3IzQVV4cVZ3amJGZ29YeUpiUWVvbDhGbEZvcE1YVVEwVy1LZHZwSFJVcGpBanFBdGk20gHEAUFVX3lxTE5wZkZ0MnU2N2dBb2ROaUhRWXcwU1dQSnhydlFiZEJ3Z24zejN6YWlUcjFCcGxzaGFKY1c3UWd5U0NmZ2luRkFtN29qMEtmejBONkhlR0pFRkE4ZDdvQUZZbGVKWWVqZlpVanhZN3daSE9nM2JNa3JKTURfc2F2RVY5bUNkaXZ3aEVuelVTUGdJUFNDcjNBVXhxVndqYkZnb1h5SmJRZW9sOEZsRm9wTVhVUTBXLUtkdnBIUlVwakFqcUF0aTY?oc=5)
+
+2026-12-24 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [The Hans India](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGZGdDJ1NjdnQW9kTmlIUVl3MFNXUEp4cnZRYmRCd2duM3ozemFpVHIxQnBsc2hhSmNXN1FneVNDZmdpbkZBbTdvajBLZnowTjZIZUdKRUZBOGQ3b0FGWWxlSlllamZaVWp4WTd3WkhPZzNiTWtySk1EX3NhdkVWOW1DZGl2d2hFbnpVU1BnSVBTQ3IzQVV4cVZ3amJGZ29YeUpiUWVvbDhGbEZvcE1YVVEwVy1LZHZwSFJVcGpBanFBdGk20gHEAUFVX3lxTE5wZkZ0MnU2N2dBb2ROaUhRWXcwU1dQSnhydlFiZEJ3Z24zejN6YWlUcjFCcGxzaGFKY1c3UWd5U0NmZ2luRkFtN29qMEtmejBONkhlR0pFRkE4ZDdvQUZZbGVKWWVqZlpVanhZN3daSE9nM2JNa3JKTURfc2F2RVY5bUNkaXZ3aEVuelVTUGdJUFNDcjNBVXhxVndqYkZnb1h5SmJRZW9sOEZsRm9wTVhVUTBXLUtkdnBIUlVwakFqcUF0aTY?oc=5)
+
+---
+
+### [New Research Identifies Potential Multiple Sclerosis Treatment Target For Myelin Repair - Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxONTlpZ1NUVkhPcEMya0xqN0lFdUEtQXVzY3N5YnJVcDNXNWpTcGtvclVPOHNXRnlnU2VjLTh2eWdaNkhpbHhnZkExUGxwcTY5MWlHR2NidHV5c1pLRVhRNFlSOWNyaVZYdElJVUp4UWZLVlpvdVhDZ2lPekNxWFJNYUR1LTJwTWM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxONTlpZ1NUVkhPcEMya0xqN0lFdUEtQXVzY3N5YnJVcDNXNWpTcGtvclVPOHNXRnlnU2VjLTh2eWdaNkhpbHhnZkExUGxwcTY5MWlHR2NidHV5c1pLRVhRNFlSOWNyaVZYdElJVUp4UWZLVlpvdVhDZ2lPekNxWFJNYUR1LTJwTWM?oc=5)
+
+---
 
 ### [New Research Identifies Potential Multiple Sclerosis Treatment Target For Myelin Repair - Yahoo Health](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGV2ZEd3em9TZ0JYMjZOd0Nwalg0WXY2Rl85eG1jRDV3V2xYbTN6VldvSzRqM0ZENzUxTmNLZ1FIaXh6cU5FejQwa3J3ZXUzZlBBUzlyYjAzQWp4THpnRFpCZHl1QlVVc2xRaElLMGlGSTY5ZjBtNy03czRtTkVvWUdpamJMNVNJQUt4c2ozWjA1SDVFUFppdVowSG5DRDJxcVR2LUVEVEcxM1BwNm82MExHNkVfNXNfV1IweFkwVGlNUWRDUlRuSWlpWG93TE1RYk1KeTFkdw?oc=5)
 
@@ -510,36 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNS
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZDVUT1FJNVdORjFQMUZzd0FTSW9sTkVuQzc1UnN0a2lBZWdja0ZfbjRMT09VODlVYk5kLU9DV2U2RWF2TEZpX1QzUld5cDR4QVBxUlU3TlMzX0RFb2IwenpWTUZoNzlJRFEySG1pR0NFTk9mMUJ0VkpITXJkUW9sWGRTWWpWS0JqRkpGZ01SZW1QNlc4a2pRRndlSGtrU3RXTE93Qlh3?oc=5)
-
----
-
-### [MRI Study Finds Regional Gray-Matter Differences in Multiple Sclerosis](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHFWakx5QW92SlU0MEhiMFZqNlA5cjJwbXB3MHZTYXdwQmlzeS02S1dEZUFPWmdySHVycjVuRDd5dDMxdnY4UzNrWS1tdjZLRERyZzdva3g4bjd4Qy1JaDRLVURSTGR5UURMWEdzVi1CbUR5Z3BWZzNpbHp1RVVxNUFvYW1KWnNlM0VLOUtJU3ZNV3R3Q2xvS1Q3RQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHFWakx5QW92SlU0MEhiMFZqNlA5cjJwbXB3MHZTYXdwQmlzeS02S1dEZUFPWmdySHVycjVuRDd5dDMxdnY4UzNrWS1tdjZLRERyZzdva3g4bjd4Qy1JaDRLVURSTGR5UURMWEdzVi1CbUR5Z3BWZzNpbHp1RVVxNUFvYW1KWnNlM0VLOUtJU3ZNV3R3Q2xvS1Q3RQ?oc=5)
-
----
-
-### [my Functional Neurological Disorder starterpack | /r/starterpacks - Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">neurological</span> <span class="news-indication-tag">functional neurological disorder</span>
-
-<span class="news-basis">Link: “neurological” → original (approved) indication</span>
-
-Source: [Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
-
----
-
-### [South Korean Study Finds Different Neurological Risks Across Checkpoint Inhibitors](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWRZMlBkYWt3S1FQcEdOYUlOY0o1bjR6dEZNSGJ5ZDIxUTE4YjZWWTZwaGJmWnpQOTdOWjg2aTViNnoxWjM1Um9YT0ZwT1VURFhlaDVWX1piSnlBSFp2dERoTkVJQUpvZVdPOXNwVDJ5Wl9odk5GRUpTNjkyekU0RzJZVGF6QnVLdVJheExjV3JNb0hKeFdGbENja3J6UWZkdDRDd0kwLWlJTVU?oc=5)
-
-2026-12-13 <span class="news-indication-tag">neurological</span>
-
-<span class="news-basis">Link: “neurological” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWRZMlBkYWt3S1FQcEdOYUlOY0o1bjR6dEZNSGJ5ZDIxUTE4YjZWWTZwaGJmWnpQOTdOWjg2aTViNnoxWjM1Um9YT0ZwT1VURFhlaDVWX1piSnlBSFp2dERoTkVJQUpvZVdPOXNwVDJ5Wl9odk5GRUpTNjkyekU0RzJZVGF6QnVLdVJheExjV3JNb0hKeFdGbENja3J6UWZkdDRDd0kwLWlJTVU?oc=5)
 
 ---
 

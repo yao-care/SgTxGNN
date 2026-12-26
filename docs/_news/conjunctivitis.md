@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sore eyes (conjunctivitis) News"
+title: "red eye (conjunctivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sore eyes (conjunctivitis). 4 articles, 7 related drugs."
+description: "Health news about red eye (conjunctivitis). 5 articles, 7 related drugs."
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
-# sore eyes (conjunctivitis) News
+# red eye (conjunctivitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sore eyes (conjunctivitis)?">
-<strong>sore eyes (conjunctivitis)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
+<p class="key-answer" data-question="What news is there about red eye (conjunctivitis)?">
+<strong>red eye (conjunctivitis)</strong> currently has <strong>5 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sore eyes” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “red eye” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “sore eyes” and lists
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Target Dog: Her Name, Her Breed and That Red Eye - Digital Boom](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0alllbEF1eUFkYS1NUl9hYi1FZ2c1NWpyTDZJcDE5eE10dDZpVDl5N1hPMmhUTV9nQzF0akZ6U0haOWFjWnAwLTgwS1BDT0pVU0daRVBwdTdzdw?oc=5)
+
+2026-12-24
+
+Source: [Digital Boom](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0alllbEF1eUFkYS1NUl9hYi1FZ2c1NWpyTDZJcDE5eE10dDZpVDl5N1hPMmhUTV9nQzF0akZ6U0haOWFjWnAwLTgwS1BDT0pVU0daRVBwdTdzdw?oc=5)
+
+---
 
 ### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
 

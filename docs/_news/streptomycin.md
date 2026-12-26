@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Target Dog: Her Name, Her Breed and That Red Eye - Digital Boom](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0alllbEF1eUFkYS1NUl9hYi1FZ2c1NWpyTDZJcDE5eE10dDZpVDl5N1hPMmhUTV9nQzF0akZ6U0haOWFjWnAwLTgwS1BDT0pVU0daRVBwdTdzdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">red eye</span>
+
+<span class="news-basis">Link: “red eye” → predicted indication “conjunctivitis” (L4)</span>
+
+Source: [Digital Boom](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0alllbEF1eUFkYS1NUl9hYi1FZ2c1NWpyTDZJcDE5eE10dDZpVDl5N1hPMmhUTV9nQzF0akZ6U0haOWFjWnAwLTgwS1BDT0pVU0daRVBwdTdzdw?oc=5)
+
+---
 
 ### [mRNA Influenza Vaccines, Lyme Disease, and the 2027 Vaccine Outlook - Patient Care Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxPeS1uUTAzcVhpVU9kVUphbkRfMEVmMmhLYzNoazNjazQxaWkxSkZVMDROS0NGZ0VubE1GdkNBUkItaldHcnhEWk85cUlBdDNJNWk2OURsWGNlMHFCYXU5akM4UUQzSllUSC1BUnRrNlFJYk9JdVZLZWdEZ1p6ZldBQnJMcERXWlZMeUUxUE5GeWVEc0gzWC1zYlF2VXZQTHR1aW5EdG4zcw?oc=5)
 

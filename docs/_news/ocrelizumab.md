@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Ocrelizumab News
@@ -38,6 +38,36 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Autoimmune Risk Peaks Within A Year After Viral Infection: Study](https://news.google.com/rss/articles/CBMiogFBVV95cUxNenFkNkNQX25tSUE5M3BteXU0TkJHT3ltS0NSUVJHcVhqRkY5VFg3UlBIUFhTY211M094Skc4dmUxb1JGaDExaWtaRUdzRVpnTGpEMm5ocGtMZFpPMExaMy10cjBXa21SQ2NScGc4VWd4LTJ6RXZZNUhwTjlNLWVWeGJxMFh2Rm44RnBFTUxpLU10R2hpWHJZaVQ1MzV2SFN6VEE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiogFBVV95cUxNenFkNkNQX25tSUE5M3BteXU0TkJHT3ltS0NSUVJHcVhqRkY5VFg3UlBIUFhTY211M094Skc4dmUxb1JGaDExaWtaRUdzRVpnTGpEMm5ocGtMZFpPMExaMy10cjBXa21SQ2NScGc4VWd4LTJ6RXZZNUhwTjlNLWVWeGJxMFh2Rm44RnBFTUxpLU10R2hpWHJZaVQ1MzV2SFN6VEE?oc=5)
+
+---
+
+### [Autoimmune risk peaks within a year after viral infection: Study - The Hans India](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGZGdDJ1NjdnQW9kTmlIUVl3MFNXUEp4cnZRYmRCd2duM3ozemFpVHIxQnBsc2hhSmNXN1FneVNDZmdpbkZBbTdvajBLZnowTjZIZUdKRUZBOGQ3b0FGWWxlSlllamZaVWp4WTd3WkhPZzNiTWtySk1EX3NhdkVWOW1DZGl2d2hFbnpVU1BnSVBTQ3IzQVV4cVZ3amJGZ29YeUpiUWVvbDhGbEZvcE1YVVEwVy1LZHZwSFJVcGpBanFBdGk20gHEAUFVX3lxTE5wZkZ0MnU2N2dBb2ROaUhRWXcwU1dQSnhydlFiZEJ3Z24zejN6YWlUcjFCcGxzaGFKY1c3UWd5U0NmZ2luRkFtN29qMEtmejBONkhlR0pFRkE4ZDdvQUZZbGVKWWVqZlpVanhZN3daSE9nM2JNa3JKTURfc2F2RVY5bUNkaXZ3aEVuelVTUGdJUFNDcjNBVXhxVndqYkZnb1h5SmJRZW9sOEZsRm9wTVhVUTBXLUtkdnBIUlVwakFqcUF0aTY?oc=5)
+
+2026-12-24 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [The Hans India](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGZGdDJ1NjdnQW9kTmlIUVl3MFNXUEp4cnZRYmRCd2duM3ozemFpVHIxQnBsc2hhSmNXN1FneVNDZmdpbkZBbTdvajBLZnowTjZIZUdKRUZBOGQ3b0FGWWxlSlllamZaVWp4WTd3WkhPZzNiTWtySk1EX3NhdkVWOW1DZGl2d2hFbnpVU1BnSVBTQ3IzQVV4cVZ3amJGZ29YeUpiUWVvbDhGbEZvcE1YVVEwVy1LZHZwSFJVcGpBanFBdGk20gHEAUFVX3lxTE5wZkZ0MnU2N2dBb2ROaUhRWXcwU1dQSnhydlFiZEJ3Z24zejN6YWlUcjFCcGxzaGFKY1c3UWd5U0NmZ2luRkFtN29qMEtmejBONkhlR0pFRkE4ZDdvQUZZbGVKWWVqZlpVanhZN3daSE9nM2JNa3JKTURfc2F2RVY5bUNkaXZ3aEVuelVTUGdJUFNDcjNBVXhxVndqYkZnb1h5SmJRZW9sOEZsRm9wTVhVUTBXLUtkdnBIUlVwakFqcUF0aTY?oc=5)
+
+---
+
+### [New Research Identifies Potential Multiple Sclerosis Treatment Target For Myelin Repair - Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxONTlpZ1NUVkhPcEMya0xqN0lFdUEtQXVzY3N5YnJVcDNXNWpTcGtvclVPOHNXRnlnU2VjLTh2eWdaNkhpbHhnZkExUGxwcTY5MWlHR2NidHV5c1pLRVhRNFlSOWNyaVZYdElJVUp4UWZLVlpvdVhDZ2lPekNxWFJNYUR1LTJwTWM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxONTlpZ1NUVkhPcEMya0xqN0lFdUEtQXVzY3N5YnJVcDNXNWpTcGtvclVPOHNXRnlnU2VjLTh2eWdaNkhpbHhnZkExUGxwcTY5MWlHR2NidHV5c1pLRVhRNFlSOWNyaVZYdElJVUp4UWZLVlpvdVhDZ2lPekNxWFJNYUR1LTJwTWM?oc=5)
+
+---
 
 ### [New Research Identifies Potential Multiple Sclerosis Treatment Target For Myelin Repair - Yahoo Health](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGV2ZEd3em9TZ0JYMjZOd0Nwalg0WXY2Rl85eG1jRDV3V2xYbTN6VldvSzRqM0ZENzUxTmNLZ1FIaXh6cU5FejQwa3J3ZXUzZlBBUzlyYjAzQWp4THpnRFpCZHl1QlVVc2xRaElLMGlGSTY5ZjBtNy03czRtTkVvWUdpamJMNVNJQUt4c2ozWjA1SDVFUFppdVowSG5DRDJxcVR2LUVEVEcxM1BwNm82MExHNkVfNXNfV1IweFkwVGlNUWRDUlRuSWlpWG93TE1RYk1KeTFkdw?oc=5)
 
@@ -506,36 +536,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnVuLTRBdmVhSmhyNDhuT0F1TlZRYm9RT2xNTTllRWlJX0U1dEZEQVdYRWx3eUYtTFBvakdma00wRzlhR1hGSHNJM1UzZVRqa3VHbEZqeFF2eFllWFJTNENmWUt2N3J6a2o3VDVEeUEtNzZvR3h2X0FWMU4tZVIwX3JfbEJVRGpyazRkaXcyZGZ2cXVFdjczLVBnMG83MXl0U3lVS1Y0TQ?oc=5)
-
----
-
-### [Review surveys early in vivo CAR-T evidence for autoimmune disease](https://news.google.com/rss/articles/CBMilgFBVV95cUxQS2NsQUtMcGcyTTFvcGhMdENxQk1PVnhPT0tTYkxkb2lxM3kzcE1za3dEVEVPZHhQel9Hc05jTjk0RkNLTlB4aFFxaDd6Y1RQZDhTeDcxcFI5OGdKNkpGdkg1VUFoNTlSUVgtUk9KNHdjMUdsT1ZJQ2x5a2ZxYWg4MFl4Zlg1RzY0R2wySjlaalNQYWdUbEE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQS2NsQUtMcGcyTTFvcGhMdENxQk1PVnhPT0tTYkxkb2lxM3kzcE1za3dEVEVPZHhQel9Hc05jTjk0RkNLTlB4aFFxaDd6Y1RQZDhTeDcxcFI5OGdKNkpGdkg1VUFoNTlSUVgtUk9KNHdjMUdsT1ZJQ2x5a2ZxYWg4MFl4Zlg1RzY0R2wySjlaalNQYWdUbEE?oc=5)
-
----
-
-### [Non-cerebral Malaria: A Case of Severe Anaemia and Acute Neurological Symptoms in Pregnancy](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNODBzeC1aZVVqRGUzdlBFU0ZuNHIxdDM3V1hqWGFUZWhTcnlJbWl4WDdFNzNpRHZGUG04NUZQVkZUTDUxLUFqUi10UjhnYkJxNnRveWpzUmJlTzNMZk9taWJtcmktLWNkckx4VFRfWGs4UFBlRmRHNFBBQVRndEJicm1oaXZsMzczR2plZUNXMW5hNHNsSldpTkRaR2tYNWY2NExmbjhIRElGTmdqWUFDLU15SGJ1al9xV1FMVFotOWhkZ2tYcXcwOXFvb0c2QU9IR3NJSFozS0liaEZNMWVscGZ3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">neurological</span>
-
-<span class="news-basis">Link: “neurological” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNODBzeC1aZVVqRGUzdlBFU0ZuNHIxdDM3V1hqWGFUZWhTcnlJbWl4WDdFNzNpRHZGUG04NUZQVkZUTDUxLUFqUi10UjhnYkJxNnRveWpzUmJlTzNMZk9taWJtcmktLWNkckx4VFRfWGs4UFBlRmRHNFBBQVRndEJicm1oaXZsMzczR2plZUNXMW5hNHNsSldpTkRaR2tYNWY2NExmbjhIRElGTmdqWUFDLU15SGJ1al9xV1FMVFotOWhkZ2tYcXcwOXFvb0c2QU9IR3NJSFozS0liaEZNMWVscGZ3?oc=5)
-
----
-
-### [Novartis Now Suspects Immunosuppressant Interactions, Not Its Manufacturing Process, in Three Deaths From Autoimmune CAR-T Trials - Medical Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGM2Z0M1eTJaQWFyUW80OEw2ZDIwLWVsWjVHY0JjYXp4dFBMU1A1UkdoU1BNMkRhZlpreGVoMXR0MGpRSDlqUVdZOGhTUEdGajUtbDVOZEdWOWRPb21GQ3dlcDd3RVhhQ0NRalJxeXAzUlVnWWozVzNTYmwzNHQtWF9NNEFxRTJRTlJveWRzMkNQUHFTbVJ1dnFFLUJCUm56?oc=5)
-
-2026-12-11 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGM2Z0M1eTJaQWFyUW80OEw2ZDIwLWVsWjVHY0JjYXp4dFBMU1A1UkdoU1BNMkRhZlpreGVoMXR0MGpRSDlqUVdZOGhTUEdGajUtbDVOZEdWOWRPb21GQ3dlcDd3RVhhQ0NRalJxeXAzUlVnWWozVzNTYmwzNHQtWF9NNEFxRTJRTlJveWRzMkNQUHFTbVJ1dnFFLUJCUm56?oc=5)
 
 ---
 

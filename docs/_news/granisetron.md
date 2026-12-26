@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Granisetron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
+
+### [Target Dog: Her Name, Her Breed and That Red Eye - Digital Boom](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0alllbEF1eUFkYS1NUl9hYi1FZ2c1NWpyTDZJcDE5eE10dDZpVDl5N1hPMmhUTV9nQzF0akZ6U0haOWFjWnAwLTgwS1BDT0pVU0daRVBwdTdzdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">red eye</span>
+
+<span class="news-basis">Link: “red eye” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [Digital Boom](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0alllbEF1eUFkYS1NUl9hYi1FZ2c1NWpyTDZJcDE5eE10dDZpVDl5N1hPMmhUTV9nQzF0akZ6U0haOWFjWnAwLTgwS1BDT0pVU0daRVBwdTdzdw?oc=5)
 
 ---
 

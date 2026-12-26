@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about cardiac (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # cardiac (heart disease) News
@@ -40,11 +40,27 @@ Source: [International Business Times Australia](https://news.google.com/rss/art
 
 ---
 
+### [Two-month-old boy rescued after suffering ruptured congenital cyst and two cardiac arrests.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHJnMGhiLXZzSDh1UmpVV3NCelpJUW9jNmVZSHMzWkg2RjMzZFFTOU91ZGR3NVdCcWk4cl9SRnRKREFZMjNxN2xjTXVoRlN6UWw1VV9yU1ZFNU5LbndOTEF4WW8tT2d6UGF3ZVMyM2JlTldXWkYySjlOekR3aGE1YmtoUzQ4ZGNmbzVCenYxakQ?oc=5)
+
+2026-12-24
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHJnMGhiLXZzSDh1UmpVV3NCelpJUW9jNmVZSHMzWkg2RjMzZFFTOU91ZGR3NVdCcWk4cl9SRnRKREFZMjNxN2xjTXVoRlN6UWw1VV9yU1ZFNU5LbndOTEF4WW8tT2d6UGF3ZVMyM2JlTldXWkYySjlOekR3aGE1YmtoUzQ4ZGNmbzVCenYxakQ?oc=5)
+
+---
+
 ### [Kefah Mokbel: How Much Cardiac Risk Can We Attribute to Modern Breast Cancer Radiotherapy?](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
 
 2026-12-23
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
+
+---
+
+### [Correlation Between Cerebral Oximetry and Peripheral Oxygenation Measures in Mechanically Ventilated Adults With Cardiovascular Disease and Acute Hypoxemic Respiratory Failure](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
+
+2026-12-23
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQel9JZUZtM
 2026-12-11
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
-
----
-
-### [Ascension St. Vincent Evansville Opens Fourth Cardiac Catheterization Lab to Expand Regional Heart Care - Healthcare | Ascension](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY2tmSUpKRGwxa1dJR3p0RHhYQUNVbnhpbHdPZE93RGRuaWptNndWZGYzUVYxT3RuTUZ4R1F0dGdYLU5DQUQ0S1RKUTc3YTducGZ0RnlER2xrR09ITkhWLVoyWlMyWDNhVTk3LWtnb3R1c0dqbWZtVk9aQWp1c1VnQmw2TWxmYlR5ek54Vm5ncU56Z0lBekZrWG82S3hIUGlSWjh6R2p5eFZVbHN5UlMzaGVhRDJNZENiZW5vcE5HRmdrVDBPaG9JMTZ5MzlpQUtBUnFFbzEzeEZBLVowMVFCQXl1WQ?oc=5)
-
-2026-12-11
-
-Source: [Healthcare | Ascension](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY2tmSUpKRGwxa1dJR3p0RHhYQUNVbnhpbHdPZE93RGRuaWptNndWZGYzUVYxT3RuTUZ4R1F0dGdYLU5DQUQ0S1RKUTc3YTducGZ0RnlER2xrR09ITkhWLVoyWlMyWDNhVTk3LWtnb3R1c0dqbWZtVk9aQWp1c1VnQmw2TWxmYlR5ek54Vm5ncU56Z0lBekZrWG82S3hIUGlSWjh6R2p5eFZVbHN5UlMzaGVhRDJNZENiZW5vcE5HRmdrVDBPaG9JMTZ5MzlpQUtBUnFFbzEzeEZBLVowMVFCQXl1WQ?oc=5)
-
----
-
-### [Urolithin A in HFpEF: targeting the mechanisms of cardiac relaxation - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSUtmQjVNWGVQVHZ6TzFFQk4tSTEtUU9WcTE3OHNIUU1FSkVybFpSV1NtZUxvX2xNS2hrYVdITnZ3Rk13WS1BTTRWLWxWdGpmNGQzazZGYmNpa05aMjFLclhjLUZBYTlJRkRIR3c3TnhBampKN1YzaDluMzkzd3pTYWxBOExQaG9COTJCODNIMXpMTk8xYWtEQXZNQTZEN2xvWGJwT21IcV9NRnFKdkZXQzRxS3VhZFhZOVhEVDVxTFE4Mzda?oc=5)
-
-2026-12-11
-
-Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSUtmQjVNWGVQVHZ6TzFFQk4tSTEtUU9WcTE3OHNIUU1FSkVybFpSV1NtZUxvX2xNS2hrYVdITnZ3Rk13WS1BTTRWLWxWdGpmNGQzazZGYmNpa05aMjFLclhjLUZBYTlJRkRIR3c3TnhBampKN1YzaDluMzkzd3pTYWxBOExQaG9COTJCODNIMXpMTk8xYWtEQXZNQTZEN2xvWGJwT21IcV9NRnFKdkZXQzRxS3VhZFhZOVhEVDVxTFE4Mzda?oc=5)
 
 ---
 

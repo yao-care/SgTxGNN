@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sildenafil. 0 predicted indications."
 permalink: /news/sildenafil/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Sildenafil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Sildenafil?">
-<strong>Sildenafil</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Sildenafil</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Sildenafil with the latest h
 <p><a href="{{ '/drugs/sildenafil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Sildenafil for PAH: Pulmonary Arterial Hypertension Review - View UM66xPPFC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Sildenafil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
+
+<span class="news-basis">Link: “sildenafil” → the news mentions this drug</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
+
+---
 
 ### [Generic Viagra Teva: What You Need to Know About This Sildenafil Option - View hz4hyQPSX](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcm1QS3pzdS15NUlDSkN4QlM1VWtXeENXWGVQVGdURkEyZDd3ckNkZ0tGZE1LbmRpQVNoWl9WcGpJa0M5NUlsNHdXN3JjakNqTDRCRHphQWRTWDVfYzNNYndOdGxmSXk4QkEzekZkQVJRRTJaVE1TZWpXWmRfZFB1X05XdnRNbTlwX3JpaGtxZ0JhM1drWmdn?oc=5)
 

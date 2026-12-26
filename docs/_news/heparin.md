@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Heparin. 2 predicted indications."
 permalink: /news/heparin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Heparin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Heparin?">
-<strong>Heparin</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Heparin</strong> currently has <strong>17 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,67 @@ This page combines the AI-predicted indications for Heparin with the latest heal
 <p><a href="{{ '/drugs/heparin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (17)
+
+### [Right Heart Thrombus in Transit Revealed by Echocardiography in Bilateral Pulmonary Embolism: Echocardiographic Resolution During Anticoagulation Alone](https://news.google.com/rss/articles/CBMimAJBVV95cUxPekdpVVYyb0NYMUQ2RGVyM0FMeEVfamV3dHhxX1E2QjJSY3NoUmJsNTlqZUpMS1lTUzZxdE5uWl8xRFJpQ0NFbDRSZWtBdnYtUjNRanpCekJ4bGtJY3NrV3U3Mmh1VlJEZThuSm0xM1VPaldfWnJBX3RHZnlWbGJWeHR1Q054WHNNeFpSaVpyT0R6ZWZycXJ5RklqaXJlNk1pZFpibS1JcVM3aDV0MVRadUsxQlJtTTNTNzZTVFFzenI2UlItSVdlWFhOcTlNZWV6a2F1dXpGY05UOGRLaGVvWENWRExtdEo1ejM2TWlKVW13aGQ3M3VLeDM1UzJVdHlxUXNXUjVGN3Jodl9aRDZuOUk4MTdISlFo?oc=5)
+
+2026-12-25 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPekdpVVYyb0NYMUQ2RGVyM0FMeEVfamV3dHhxX1E2QjJSY3NoUmJsNTlqZUpMS1lTUzZxdE5uWl8xRFJpQ0NFbDRSZWtBdnYtUjNRanpCekJ4bGtJY3NrV3U3Mmh1VlJEZThuSm0xM1VPaldfWnJBX3RHZnlWbGJWeHR1Q054WHNNeFpSaVpyT0R6ZWZycXJ5RklqaXJlNk1pZFpibS1JcVM3aDV0MVRadUsxQlJtTTNTNzZTVFFzenI2UlItSVdlWFhOcTlNZWV6a2F1dXpGY05UOGRLaGVvWENWRExtdEo1ejM2TWlKVW13aGQ3M3VLeDM1UzJVdHlxUXNXUjVGN3Jodl9aRDZuOUk4MTdISlFo?oc=5)
+
+---
+
+### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">uveitis</span> <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
+
+---
+
+### [Man with possible pulmonary embolism transported to hospital, Frederick MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbWljc1RGUlc2Y0dmMjFHa3lzdjBEQ3NpdlFiVnhsSFA2azdHUFFSSnRsNmdyYzJMU1Y0YWtEOW41VHpycl9sV2ZCQlBpM1FJOXNlOEstcTdtLWNCd1dWQnNRVkdfWHFaOU9JM0VyVjE4TEVPQzNNTVRHOEFLT2tJb3FzQzQ5SGpjQkI3NDlVMk1GcWthWktKQjlsZEcwOGFUN1Rnc3N2NG1ic2JWRWpqaG5yYUZ3QUt6RFFVS2dyeTh6R0hoeUxuT2hLTGszVmtP?oc=5)
+
+2026-12-24 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbWljc1RGUlc2Y0dmMjFHa3lzdjBEQ3NpdlFiVnhsSFA2azdHUFFSSnRsNmdyYzJMU1Y0YWtEOW41VHpycl9sV2ZCQlBpM1FJOXNlOEstcTdtLWNCd1dWQnNRVkdfWHFaOU9JM0VyVjE4TEVPQzNNTVRHOEFLT2tJb3FzQzQ5SGpjQkI3NDlVMk1GcWthWktKQjlsZEcwOGFUN1Rnc3N2NG1ic2JWRWpqaG5yYUZ3QUt6RFFVS2dyeTh6R0hoeUxuT2hLTGszVmtP?oc=5)
+
+---
+
+### [Clinically Silent Bilateral Pulmonary Embolism With Early Right Ventricular Strain Incidentally Detected on Abdominal Computed Tomography in a Woman With Suspected Diverticulitis](https://news.google.com/rss/articles/CBMivgJBVV95cUxNWDQzMHNJamxDYmdaNUtUZ3JDdlhtMU5GX3NDUktPVXNXdjRNVmlXSXA1S0dSVDZIdFcyVWlMRnFXNGZBVndaRnRscGFzb0R2N1pnV05RaF9Ecjl5Q0xUQnV0OG1WUUhVLWVZQW1Pcmt1MEREbFZIZUt0ZUVsMmlTNWp2REQybUY2U3VzTlg2WllZZTFoT3ZzcmRMNnJDbDR5WExEdjBmN1FvdGxGRnF0VVY3T2tvd0RMZHpWQ0gxRTh1NFdoWngyQ1JDa2VUMk1PY0JqWmwwZVZ4QnZWUTdjQVpqYlRuR0YybjFQeEVKNWgxelVtNG1YaTJEUXZGb3B6RFZqRUhJTlhXT2FLZHd1VFFyYVhBWjNHbHU3LUVPN0JYWFVoWlJyNmZhSVRKMlFqS0NZZndOVkMwOGNuOVE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMivgJBVV95cUxNWDQzMHNJamxDYmdaNUtUZ3JDdlhtMU5GX3NDUktPVXNXdjRNVmlXSXA1S0dSVDZIdFcyVWlMRnFXNGZBVndaRnRscGFzb0R2N1pnV05RaF9Ecjl5Q0xUQnV0OG1WUUhVLWVZQW1Pcmt1MEREbFZIZUt0ZUVsMmlTNWp2REQybUY2U3VzTlg2WllZZTFoT3ZzcmRMNnJDbDR5WExEdjBmN1FvdGxGRnF0VVY3T2tvd0RMZHpWQ0gxRTh1NFdoWngyQ1JDa2VUMk1PY0JqWmwwZVZ4QnZWUTdjQVpqYlRuR0YybjFQeEVKNWgxelVtNG1YaTJEUXZGb3B6RFZqRUhJTlhXT2FLZHd1VFFyYVhBWjNHbHU3LUVPN0JYWFVoWlJyNmZhSVRKMlFqS0NZZndOVkMwOGNuOVE?oc=5)
+
+---
+
+### [FV Hospital saves 72-year-old woman with bilateral pulmonary embolism using innovative low-dose thrombolysis - Bệnh viện FV](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTTZLdXZhUUlZYU5STi1MUHV5TnpkRmVVdWV3SDdiaFA4Sk9Xa2QxeVRwZzYyOEwxbUROd3lsaERwLXJ2UXhZQW1vS191aGtHSUFxMVZ3Yk9SX0JPYzJXdzVhX002SE80NXNseHJjdzBpb2RCVV9wM3luMXZJMXlnLTI4X0NBWE9FSVkzQkhrbkJVOG4ydS1iQnBXTG5nMEJOemNuSFljdGg3bDZxMHZ6SnZhMVA5cEREaFQ4SGNjc0JJZF9hbXpMLUw0VE5RdExUWnI1MjFhSmNWMURM?oc=5)
+
+2026-12-24 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [Bệnh viện FV](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTTZLdXZhUUlZYU5STi1MUHV5TnpkRmVVdWV3SDdiaFA4Sk9Xa2QxeVRwZzYyOEwxbUROd3lsaERwLXJ2UXhZQW1vS191aGtHSUFxMVZ3Yk9SX0JPYzJXdzVhX002SE80NXNseHJjdzBpb2RCVV9wM3luMXZJMXlnLTI4X0NBWE9FSVkzQkhrbkJVOG4ydS1iQnBXTG5nMEJOemNuSFljdGg3bDZxMHZ6SnZhMVA5cEREaFQ4SGNjc0JJZF9hbXpMLUw0VE5RdExUWnI1MjFhSmNWMURM?oc=5)
+
+---
+
+### [68-year-old woman with lung pulmonary embolism transported, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYy1GWklOZVc4YUgyNmVyZ2tYX0ZDNEVzYlhiYjczaGtQYkdaNGcxOW01dEFVV1Fwa29qWlBZMEtRMFVSZF9keDVVUl9lWDkwT0ZCT2JrYkhjNkxTOU44WlcxQ2hHVWN5NUh3NUQ4RExVc1dnbUtwNWNIcTVCT0FnNEEzeUFGTVpHLWVVUnQ2SHlkUW9IY1pfRkxJenNYcENtLXFuYjZoVmFtbGxOZ3dNRHlMdXppLTFKdXBJYnQzb2ZYOHJyMmJiUw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYy1GWklOZVc4YUgyNmVyZ2tYX0ZDNEVzYlhiYjczaGtQYkdaNGcxOW01dEFVV1Fwa29qWlBZMEtRMFVSZF9keDVVUl9lWDkwT0ZCT2JrYkhjNkxTOU44WlcxQ2hHVWN5NUh3NUQ4RExVc1dnbUtwNWNIcTVCT0FnNEEzeUFGTVpHLWVVUnQ2SHlkUW9IY1pfRkxJenNYcENtLXFuYjZoVmFtbGxOZ3dNRHlMdXppLTFKdXBJYnQzb2ZYOHJyMmJiUw?oc=5)
+
+---
 
 ### [Adult with deep vein thrombosis moved to intensive care unit, Rocky Mount NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
 
