@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ranibizumab. 9 predicted indications."
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Ranibizumab News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ranibizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Celiac Disease Screening in Type 1 Diabetes: When to Test - Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSlpYX2FuUGZyQ2R3QnZQXzVKZDFTb3hsT3oxR0ppejctN0Q5RHo0d0NaQmtLWDlGM1hrZDAtZ2FsZmNrLVgybjZhX1VtVHNnOGZ5MkZxY0tvMFg5NVB6akpmTUNaR3lQUHhqTTc0RXZxVW14dFRLMmdWNU9yS2JFVg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSlpYX2FuUGZyQ2R3QnZQXzVKZDFTb3hsT3oxR0ppejctN0Q5RHo0d0NaQmtLWDlGM1hrZDAtZ2FsZmNrLVgybjZhX1VtVHNnOGZ5MkZxY0tvMFg5NVB6akpmTUNaR3lQUHhqTTc0RXZxVW14dFRLMmdWNU9yS2JFVg?oc=5)
+
+---
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMie0FVX3lxT
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
-
----
-
-### [FDA Approves Oral GLP-1 Drug for Type 2 Diabetes​‌ - Technology Networks](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcE9wSzdfemNEM3dJRUhPVVU1V0gzVnFaVWM1M1FHMTdyenF5Y2VQQlRJV0ZZUUZnQ2Fzd09Yc2hYcXg2WlplN2ZjZGdTckVucjFMTWdLNEdqcFZrd3lFSWt4RWh6a1FYZFBuYTVmZmxwZUhjYmZEOEN1VDk3MmltaUUzZE9kc3d0WlZNN3J5ZTkyajlKZVZScHBfX3NMdGc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Technology Networks](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcE9wSzdfemNEM3dJRUhPVVU1V0gzVnFaVWM1M1FHMTdyenF5Y2VQQlRJV0ZZUUZnQ2Fzd09Yc2hYcXg2WlplN2ZjZGdTckVucjFMTWdLNEdqcFZrd3lFSWt4RWh6a1FYZFBuYTVmZmxwZUhjYmZEOEN1VDk3MmltaUUzZE9kc3d0WlZNN3J5ZTkyajlKZVZScHBfX3NMdGc?oc=5)
 
 ---
 

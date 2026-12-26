@@ -94,6 +94,16 @@ Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUx
 
 ---
 
+### [Scientists Develop Electric Comb That Could Help Treat Baldness - SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+---
+
 ### [Researchers discovered a cause of pulmonary hypertension, and a possible treatment with an existing drug](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -121,6 +131,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+---
+
+### [RuneScape: Dragonwilds outlines January plans for new side quests and the end of hat baldness - Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
+
+2026-12-23 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [HealthDay](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQlZiaEs
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [www.unian.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
-
----
-
-### [Can a Tailored Food Program Help Adults With Hypertension?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY01WM1FPN0VIOGpoaFBsMmtERVREY01YSExfemdObS10LTI1dHNiNlRTMGkxTVl6NWxybDgyRVVhQlJ1Wk0xZWNuWjJ4WUVoaDFpR3oybjEzTXFyQ285Vk5aUm9RTVlNQWxxQ3BrczFXRE5mOUpnYWpNb09jVDNqY2ZESGNhZ3hDd2hXVUhUWldSQzl5TmpWdlp6T0t6VC1FWFQya3dlVjFjcjQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY01WM1FPN0VIOGpoaFBsMmtERVREY01YSExfemdObS10LTI1dHNiNlRTMGkxTVl6NWxybDgyRVVhQlJ1Wk0xZWNuWjJ4WUVoaDFpR3oybjEzTXFyQ285Vk5aUm9RTVlNQWxxQ3BrczFXRE5mOUpnYWpNb09jVDNqY2ZESGNhZ3hDd2hXVUhUWldSQzl5TmpWdlp6T0t6VC1FWFQya3dlVjFjcjQ?oc=5)
-
----
-
-### [Insilico AI platform repurposes glaucoma drug as eye drop - Drug Target Review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxON01Da1NpM2N3MU9SNlZkYk1EbG56TVRzUVE2dHQzS3h0WHViRU9XNXhIRVdUek1sdGJiTllvdll1bmEzMWg4akJOMExkaEVOYW5va2pSamQ5MVdhbHF1QVJqTkRocW04VkpIbTZiaTFfSGc3dVRwaXgyT2xnN0E5Yi1BYXF5MWNvWjJUQXB0Z1pXcFlFMGpTaWVXemlwbWlGMGJrQWd5LURYQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Drug Target Review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxON01Da1NpM2N3MU9SNlZkYk1EbG56TVRzUVE2dHQzS3h0WHViRU9XNXhIRVdUek1sdGJiTllvdll1bmEzMWg4akJOMExkaEVOYW5va2pSamQ5MVdhbHF1QVJqTkRocW04VkpIbTZiaTFfSGc3dVRwaXgyT2xnN0E5Yi1BYXF5MWNvWjJUQXB0Z1pXcFlFMGpTaWVXemlwbWlGMGJrQWd5LURYQQ?oc=5)
 
 ---
 

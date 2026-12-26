@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "hair loss (alopecia) News"
+title: "baldness (alopecia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hair loss (alopecia). 50 articles, 16 related drugs."
+description: "Health news about baldness (alopecia). 50 articles, 16 related drugs."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
-# hair loss (alopecia) News
+# baldness (alopecia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about hair loss (alopecia)?">
-<strong>hair loss (alopecia)</strong> currently has <strong>50 news articles</strong> and 16 related drugs.
+<p class="key-answer" data-question="What news is there about baldness (alopecia)?">
+<strong>baldness (alopecia)</strong> currently has <strong>50 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “hair loss” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “baldness” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -50,6 +50,22 @@ This page brings together the latest health news about “hair loss” and lists
 </div>
 
 ## Related News (50)
+
+### [Scientists Develop Electric Comb That Could Help Treat Baldness - SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+2026-12-24
+
+Source: [SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+---
+
+### [RuneScape: Dragonwilds outlines January plans for new side quests and the end of hat baldness - Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
+
+2026-12-23
+
+Source: [Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
+
+---
 
 ### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
 
@@ -432,22 +448,6 @@ Source: [Wareable](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hn
 2026-12-01
 
 Source: [SMH.com.au](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5)
-
----
-
-### [Design and in vitro-ex vivo performance evaluation of nanoformulations of Urtica dioica L. extracts in the treatment of androgenic alopecia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SXzBXbW1sOVEzRGVOdENESjdwSjVMV1VoVEVfRUJhOEV0NmhRcWVldGZub0ZnRlpXWHdrajNmZk1sbEdXV2lmSkh0WU12NU9XTFVWWjRuWWlaZzlUVUVj?oc=5)
-
-2026-11-30
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SXzBXbW1sOVEzRGVOdENESjdwSjVMV1VoVEVfRUJhOEV0NmhRcWVldGZub0ZnRlpXWHdrajNmZk1sbEdXV2lmSkh0WU12NU9XTFVWWjRuWWlaZzlUVUVj?oc=5)
-
----
-
-### [The 4 Best DHT-Blocking Shampoos to Fight Hair Loss](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mWThNOEtvT3oyTkUxekZlTXJ4VUl0MklPT2w5SmZSOEJuSG02RHZxWVFRVFAzOWNhdzZGNm01S2V0aUQ1ZFZFZ19pWUs2Qi15RkxXRjA1UGdFTmI5QTVWNzYtYS1qN0prWVdv?oc=5)
-
-2026-11-30
-
-Source: [Healthline](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mWThNOEtvT3oyTkUxekZlTXJ4VUl0MklPT2w5SmZSOEJuSG02RHZxWVFRVFAzOWNhdzZGNm01S2V0aUQ1ZFZFZ19pWUs2Qi15RkxXRjA1UGdFTmI5QTVWNzYtYS1qN0prWVdv?oc=5)
 
 ---
 

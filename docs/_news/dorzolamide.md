@@ -71,6 +71,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Scientists Develop Electric Comb That Could Help Treat Baldness - SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+---
+
 ### [Adult patient with respiratory failure transferred to ICU, Roxboro NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlV2U2lYd2YyS3lYMGZDQTVHMjh2U2NmSW1UY3FhMG1VT25HQUVXREl2V1pndVg1VU81UHpRSUtGZnUzeVBtSWU2OTJoUE5GME90M2NScWNHY1lROXFrR3M1ZFU5RktMTUZyVEtfRkpKTjNJRzRxRTc4NEpwUUYxbkhfU25zUVk5UEFkUU4tdGtEWk84WmRFdW9vVWdsRHJZX1dWN0o4VGY4ekRWQUE3M0lVTzVkRFdtYVZwaHFDdXJ5NTB0N2JyZHFIOA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
@@ -88,6 +98,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
+
+---
+
+### [RuneScape: Dragonwilds outlines January plans for new side quests and the end of hat baldness - Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
+
+2026-12-23 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMipAFBVV95
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNanF6UXAzVFhTOG9sNTV6OUZsb2hUYlZyV2tUZjlNZHhwY3hiWVhaVmdDOXZQYTFobFVrZzV4QVhoWkdSRnppWXRobDJQc2ZQT3pMdHFnWGhwSl9yUlFNQi1EcC1jclNteGV5aEFtMTU2Ykg4N3pnUjBwU2hqUEw5blhtRktETTllMG5pZndPSThpYlRCWXVJbDRNT0NPdUxXekVmYkFXYUxOYjlVbzd0Nm9nRm5MUHFmdUhyeFB5X29weHRlbjllXzR1TllYZHJ4NDk5X2tJYk1CaXpsN2hmQkRB?oc=5) · [themercury.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5) · [Shelby News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSEpJbHdLU3EzbEpzSWVBSHk0UDV3MnJDSVdSQ1FJcnRFdS1OVWZMXzBtNFFQWmRmQlZHODQzazJnM29ZZ2d0LVZmeFliWUxpcDNtRWJFNUhfRzI4RjY0RjNUZFMxa0JYUmVwc3ZpRkFwcVFqV01CdExPWHgzUlZFbWQ2VHREc01HMEUwOTlidEp3QVNCZ0Z3MTZHb0ljazhWZ2JIY0FTX0xpNUdDSVlxQTdOd3o5OEt2UHFiRGhMVnBtYnVWZ2g4TkRiU1VZazRNWUktVnhSVTF4ZGlQTTQxS0ZnZw?oc=5)
-
----
-
-### [GLP-1 hair loss: Causes, treatment, and how to prevent it - Santa Fe New Mexican](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRXdUQUZ4eXZzb0k1YVdjMUVGQUxBMFlWdDh2d19OWjl3V3VZQjRSUjBMRGxWVU9KdzJqQVZ1NTZpRVhDX0FFUVFKV2tla21iTHdCdDVGYTd4MHgxcWE1TWsyajZVaC1MOGgwQ3NSSllGeDFXdWY3RWM0QlZxY29teUxDVGFmcTBsT1ktZEN3SkJ2YUk1QUJWU3g0YkdHYzBibGZucmlfQ3l6V1ZvSGl2dDQ0cEhCam8tWkxmSW9ldnhPVTFleUQxSVF3R0tJTVlqTS1UTTZsbndfNktaMmNZTkVhaHdrbGc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Santa Fe New Mexican](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRXdUQUZ4eXZzb0k1YVdjMUVGQUxBMFlWdDh2d19OWjl3V3VZQjRSUjBMRGxWVU9KdzJqQVZ1NTZpRVhDX0FFUVFKV2tla21iTHdCdDVGYTd4MHgxcWE1TWsyajZVaC1MOGgwQ3NSSllGeDFXdWY3RWM0QlZxY29teUxDVGFmcTBsT1ktZEN3SkJ2YUk1QUJWU3g0YkdHYzBibGZucmlfQ3l6V1ZvSGl2dDQ0cEhCam8tWkxmSW9ldnhPVTFleUQxSVF3R0tJTVlqTS1UTTZsbndfNktaMmNZTkVhaHdrbGc?oc=5)
-
----
-
-### [Top 10 Hair Transplant Clinics in Turkey 2027 for Advanced Hair Loss - The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "anxiety disorders (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety disorders (anxiety disorder). 3 articles, 4 related drugs."
+description: "Health news about anxiety disorders (anxiety disorder). 4 articles, 4 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # anxiety disorders (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety disorders (anxiety disorder)?">
-<strong>anxiety disorders (anxiety disorder)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
+<strong>anxiety disorders (anxiety disorder)</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “anxiety disorders” a
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+2026-12-24
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+---
 
 ### [Acute Social Anxiety Disorder Market Set for Steady Growth Through 2036 as Awareness Rises - DelveInsight](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkFYUUo2XzZKVTlQcGxHN2JSN005Wng1SFFRb1ZuTlItejNEVVUxSVhtRnlkcXV3RTVwdS1nM2RraUhfd1ZiMC05ak5JaDdtWHcwUFdWalBObGJWNHZLYS0xUTF0Vk9JOExSZTREVDFrYWNqcXFrTFlDWlh0eWlXUDUyd2lZVnBnclM1YmJLZ2FVUnFiV3FWNnBR?oc=5)
 

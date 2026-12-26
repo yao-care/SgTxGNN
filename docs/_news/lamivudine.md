@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamivudine. 5 predicted indications."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Lamivudine News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Lamivudine with the latest h
 </div>
 
 ## Related News (50)
+
+### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">liver disease</span> <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+---
 
 ### [NYC Reports First Drop in Chronic Hepatitis B Cases in Five Years - Bushwick Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmZKTmdZY0ZBbzdVNDlHZWEzaTBmTFV6bDZQTk5INURlNnVaQUgxX0VPRHJqVnVpLXlRYWpRc2h2OUxha1hiaHdTdjRuS3JxbXBCZUJSeU00eDM4UnFLMU1TVjJRZ0NRdHdrNDNNQW1nSW4xWU1rVElJeXF1RW1vNFBUTy1nMkgwZHU3NGdxVU51LUh0MlQzR0FtRkxOMWdiSjFJSGw2OTdkR2Nk?oc=5)
 
@@ -526,16 +536,6 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwAFB
 <span class="news-basis">Link: “liver disease” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnJ5VEhFUlljUzMwcTRlbjJjcGxYMUR3a0NIX2d2XzRyWC1Qd2lXY2FMQzVqelV4VnlwZmhvYUZqZzJubGlUaDlCRkZtYTYzRWpHQW0xU3pLcTlnWEk2emQzM19UMzlka3lnZXhlWEdCNkxuZ3ZnT2x4aFB0LXZjRzZwYkxaNmN6YmQwTEp3Mkh4alU4M1hsMW1lWXhOLU9SZm45aTd0R3ZtSEEtN21QZklyYndtQm1UcEdVRm5kU3NSYklRLTduZ0VGRGo3eXhBLWhEVEpjZHVRM1hqenc0RVMyMXQ?oc=5)
-
----
-
-### [Aligos Therapeutics Slashes 60% of Workforce to Preserve Cash, Prioritize Hepatitis B Drugs](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ19JT1lQZUdmM0RsS2dEeEtMUWM2S1ZYT2xqWm90YnNHb2VyRGFaM2ZnMVQ2alM0U2N2MG1lQ0ZOdElMbzNJWVhIUFhFVDk1NXRsbVljLUpZNEhJSDN4MlFVaUExZ0pUSjZ3VmJ5OUFYb0p6S2NYc05rXzFQMmtFcmMtMlRuQ2ZpQURuZXhacXQyN3VOdjU3T1JsNkNIWXVWT1RjSDdfSGM1VFUyNkNVWGNfYjRTSHB3V01oOXUzY3B0RmpKSS1YTERWY0RJMnBzTFVQdzltMGNJcm1DVGNlZ0F3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ19JT1lQZUdmM0RsS2dEeEtMUWM2S1ZYT2xqWm90YnNHb2VyRGFaM2ZnMVQ2alM0U2N2MG1lQ0ZOdElMbzNJWVhIUFhFVDk1NXRsbVljLUpZNEhJSDN4MlFVaUExZ0pUSjZ3VmJ5OUFYb0p6S2NYc05rXzFQMmtFcmMtMlRuQ2ZpQURuZXhacXQyN3VOdjU3T1JsNkNIWXVWT1RjSDdfSGM1VFUyNkNVWGNfYjRTSHB3V01oOXUzY3B0RmpKSS1YTERWY0RJMnBzTFVQdzltMGNJcm1DVGNlZ0F3?oc=5) · [Benzinga](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZjNHdVVFd2VSbDZxMVpmaDV5SjdBellqZ29JUTFPbG9pdmtPZzJIMVUtWVpCMnJveWV0c0xna2xXZU5UZHYwWU1mU1dmdGU4YUllTC1DSVFrMnAxN09SX245aWJFMkp1OFhzZXYyUzA0dlQ4Qnl5QTBHWE9LUFpwUjFKandva3JvRmdJNmJ1Vm5CMEhYb2NuUDNROXp2VjBYUEkxLWNGWGp1RW9LbF9OdTlmZjZhYnFEY1pCci1hbnpRYWI0VVZTZ2M1T2s1SkcyNldTS0hucG0wQkZ4MkE?oc=5)
 
 ---
 

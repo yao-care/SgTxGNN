@@ -1,0 +1,54 @@
+---
+layout: default
+title: "bilharzia (urinary schistosomiasis) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about bilharzia (urinary schistosomiasis). 2 articles, 1 related drugs."
+permalink: /news/urinary-schistosomiasis/
+last_modified_at: 2026-12-26
+---
+
+# bilharzia (urinary schistosomiasis) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about bilharzia (urinary schistosomiasis)?">
+<strong>bilharzia (urinary schistosomiasis)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “bilharzia” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/avibactam/' | relative_url }}">Avibactam</a></li>
+</ul>
+</div>
+
+## Related News (2)
+
+### [Health: Bilharzia outbreak reported in Jinja](https://news.google.com/rss/articles/CBMingFBVV95cUxPRWRTNkY2SXhVeW4tOVdmaUpNeHdvQXA1UnJUT19nX295TkRPZEZLU1hWU1dxbDNXWjJKUE1qZ3JxWlFkc2xjdW05MjZ4SXdudEVENFoxLXhSekctNWFtWXc4c0QtTDhIVEFUVWFoa0JsRzZKUUN5MHlnWTZTeTQ5b0x4QTNtaHRrRjIyRC0zMi16aHJLRV8wWHdFb2ZEdw?oc=5)
+
+2026-12-23
+
+Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMingFBVV95cUxPRWRTNkY2SXhVeW4tOVdmaUpNeHdvQXA1UnJUT19nX295TkRPZEZLU1hWU1dxbDNXWjJKUE1qZ3JxWlFkc2xjdW05MjZ4SXdudEVENFoxLXhSekctNWFtWXc4c0QtTDhIVEFUVWFoa0JsRzZKUUN5MHlnWTZTeTQ5b0x4QTNtaHRrRjIyRC0zMi16aHJLRV8wWHdFb2ZEdw?oc=5)
+
+---
+
+### [Health: Bilharzia still public health concern for Uganda](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDVNVDdKbFVENWdaSzJ6c2otZl85c1BucXNma3JnX3NMQ283enBaUzVtbVhaTjJvRTFVR1I0MUhHdEF2QVdCVDVlaDlNXzBRV1ljZG1rOTRRY3hGaWQxQkxjVUozUko5eHoyN1hkM0F4UV9JNTR6dFJaQWE2YlI0R0pya2I2SU9fQ01qUjE3NG9pcmlEbE40ZFB0WjBMeU5lMExzdnhtTm1BZw?oc=5)
+
+2026-12-23
+
+Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDVNVDdKbFVENWdaSzJ6c2otZl85c1BucXNma3JnX3NMQ283enBaUzVtbVhaTjJvRTFVR1I0MUhHdEF2QVdCVDVlaDlNXzBRV1ljZG1rOTRRY3hGaWQxQkxjVUozUko5eHoyN1hkM0F4UV9JNTR6dFJaQWE2YlI0R0pya2I2SU9fQ01qUjE3NG9pcmlEbE40ZFB0WjBMeU5lMExzdnhtTm1BZw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

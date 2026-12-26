@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Trazodone News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 
 ## Related News (50)
 
+### [How social media affects mental health and whether scrolling can lead to depression - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+2026-12-26 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+---
+
+### [5 Best Online Psychiatry Clinics for Anxiety and Depression](https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [aboutboulder.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5)
+
+---
+
+### [Cymbalta Lawsuits Allege Severe Antidepressant Withdrawal - Top Class Actions](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0YzLTZhcDl5aDVJN0F5SnloNXh2SjlncTJRLVl4b2xsN1hCV1Nxc3d6WU5uUUFpVUtPUmd2am9GemtmengwU0w4eDZQQU5scWxDRmVBZGU5d3BlUnA2cGotYWNTdzdfWVBLaDJCUWRXenpyZXlxRjlJN1MtR0ZkYkN4UUt6T0JISmtMZ3hxMUg5bjlOLWF5cG00d1YtcGJKSDhxeV9hVTFUdWJPMk9EcVc1ZXo3LTI5M2tz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">antidepressant</span>
+
+<span class="news-basis">Link: “antidepressant” → original (approved) indication</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0YzLTZhcDl5aDVJN0F5SnloNXh2SjlncTJRLVl4b2xsN1hCV1Nxc3d6WU5uUUFpVUtPUmd2am9GemtmengwU0w4eDZQQU5scWxDRmVBZGU5d3BlUnA2cGotYWNTdzdfWVBLaDJCUWRXenpyZXlxRjlJN1MtR0ZkYkN4UUt6T0JISmtMZ3hxMUg5bjlOLWF5cG00d1YtcGJKSDhxeV9hVTFUdWJPMk9EcVc1ZXo3LTI5M2tz?oc=5)
+
+---
+
 ### [Genetic risk for depression shows most consistent links to heart and metabolic disease, Nordic-Baltic study finds](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">depression</span>
@@ -50,6 +80,56 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [ThinkPol](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
+
+---
+
+### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+---
+
+### [How To Take Care Of Your Mental Health - U.S. News & World Report](https://news.google.com/rss/articles/CBMinwFBVV95cUxNLU9PdlZzbmZrdmFiVkV3QlZLLV9VcUNFZlJadEFWRVpLVkM0QjBtdHFqcFAtZ3dxZ2VMOEpCR1R3WGNWSkRaVFlMR2tWVkc1anZ0S1I5bzE0QzBpRWg2LTJ4V2xGcDNTNEpjbnBQNGF4ZzFIcEpNRmdzU0JwSC1GWlZjMzFDMXpZbXdzdEw5dEdsdzc1b2tnRERWR1l5UnM?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMinwFBVV95cUxNLU9PdlZzbmZrdmFiVkV3QlZLLV9VcUNFZlJadEFWRVpLVkM0QjBtdHFqcFAtZ3dxZ2VMOEpCR1R3WGNWSkRaVFlMR2tWVkc1anZ0S1I5bzE0QzBpRWg2LTJ4V2xGcDNTNEpjbnBQNGF4ZzFIcEpNRmdzU0JwSC1GWlZjMzFDMXpZbXdzdEw5dEdsdzc1b2tnRERWR1l5UnM?oc=5)
+
+---
+
+### [Can Menstruation Exacerbate Mental Health Disorders?](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnA0WWlLV2Ryb0VUcnVDZUFOVjNsazd5a294aV9jaUF6dllIU284OUJkcU54ZmVrSjBqTXh2dWNMUVNyQnFxQ2xQRG5rbHpvcllHVGk0WDk3M2NjSERGY2tSNjRCdTItZzJvcndPLWRaTHJUQkJmbkFubkE4SkI2SXktQkM3UG8xMmRVSmFfb0dTZ3R5T2xVOUpwc1gtM0x4VHNz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnA0WWlLV2Ryb0VUcnVDZUFOVjNsazd5a294aV9jaUF6dllIU284OUJkcU54ZmVrSjBqTXh2dWNMUVNyQnFxQ2xQRG5rbHpvcllHVGk0WDk3M2NjSERGY2tSNjRCdTItZzJvcndPLWRaTHJUQkJmbkFubkE4SkI2SXktQkM3UG8xMmRVSmFfb0dTZ3R5T2xVOUpwc1gtM0x4VHNz?oc=5)
+
+---
+
+### [Mental health diversion hearing postponed for former Stockton council candidate Desiree Lynch - Stocktonia News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTUUyUFZMQU5jYmw1bXBoVkt3cEZLb0ZJSExxMUlZenRDcVhDNDhFcDlPV095RERFWTRxMHNiVXpiUDBWaVM3SF9ENWJMQUYwMWdDVmRsdVhKVS1NdG5UMm5SYjBhcU53VkJWWFo4aFdBU3NzQ3hGUzhSd28yWkRTMXgxSjFwZVcxelhIMjgzU3FhVk9UZ3g3ajE5Y3BoX0c0UlFEOVFrOGtlSm1TYWtkempJZlE1Qnl6bWlmcFFOa0wtMW9EOUNSVFFaYUpXQ3hhTDhQUnc1U1k5ck0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Stocktonia News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTUUyUFZMQU5jYmw1bXBoVkt3cEZLb0ZJSExxMUlZenRDcVhDNDhFcDlPV095RERFWTRxMHNiVXpiUDBWaVM3SF9ENWJMQUYwMWdDVmRsdVhKVS1NdG5UMm5SYjBhcU53VkJWWFo4aFdBU3NzQ3hGUzhSd28yWkRTMXgxSjFwZVcxelhIMjgzU3FhVk9UZ3g3ajE5Y3BoX0c0UlFEOVFrOGtlSm1TYWtkempJZlE1Qnl6bWlmcFFOa0wtMW9EOUNSVFFaYUpXQ3hhTDhQUnc1U1k5ck0?oc=5)
+
+---
+
+### [Higher triglyceride-glucose index linked to depression, anxiety in patients with lupus - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy03SFpFUVZpZWI4OUkwYmdZS05WZTlnN1JrSV83eDFqdVFGRzAtYnBVMzFxZmdtTUtFYU4zVEdxMVZka0NqWGQzSjd4SGpaVkpfdnZOUnVGeDIwYWdtbUJHdmhWbEdhb3N0RHpySWx3TEptanlsRmR6NG1aUEEtX2hhdlBHckdfaE5jcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy03SFpFUVZpZWI4OUkwYmdZS05WZTlnN1JrSV83eDFqdVFGRzAtYnBVMzFxZmdtTUtFYU4zVEdxMVZka0NqWGQzSjd4SGpaVkpfdnZOUnVGeDIwYWdtbUJHdmhWbEdhb3N0RHpySWx3TEptanlsRmR6NG1aUEEtX2hhdlBHckdfaE5jcw?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkIxOGdrbWdtYjQ0VEUyNVo2M0NrWHp5NjQxdWJIT2s4bzJFY3FqRHV5RDZtbXVkeUVwOEUwSm90R2tZU1pJSWlUaW92TVpjRmhlNHVPamM4TWZra1FrdnR4eWZaWVMwTEw4eFNZYVc5Sk11Z0FwZi1HdWNuUzR0SGFjYy1HajVjNW9KVTZFU2J6aVdOWndZNHRBaXFySHRIa2k0QVk1V2JMc2NjQ1VGYzUzSFdqYldHTzFyOEJoUzU1ZXNnZ3o5RnBRa3ZmRkR3bDQ1YndFTFJwSlE?oc=5)
 
 ---
 
@@ -460,86 +540,6 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlk
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
-
----
-
-### [Maternal Perinatal Depression Tied to Higher Childhood Allergy Risk - Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLVFvV2FMV1RwZTFfZjJ6MnhQaEpLYTU2aDVpYVBzMUhrTkpLUFFZOFR0bTU3cGZwei1CQ1d5QnlhRVNzbjRyX2lPUUcycFF2c2dqU00tc2tuMk5RYW5FS1E3NUlPQWg4a3ZCOC1jYm9GNmFyOXhBekJpZTRSa2JETWpxTTBMZy1TdVFqY0lCWTE5VmtycjVhZ05NOFBXRV9XbjFlWlFnazU?oc=5)
-
-2026-12-11 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLVFvV2FMV1RwZTFfZjJ6MnhQaEpLYTU2aDVpYVBzMUhrTkpLUFFZOFR0bTU3cGZwei1CQ1d5QnlhRVNzbjRyX2lPUUcycFF2c2dqU00tc2tuMk5RYW5FS1E3NUlPQWg4a3ZCOC1jYm9GNmFyOXhBekJpZTRSa2JETWpxTTBMZy1TdVFqY0lCWTE5VmtycjVhZ05NOFBXRV9XbjFlWlFnazU?oc=5)
-
----
-
-### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
-
----
-
-### [Montreal hospital leads Quebec efforts to improve mental health care for moms - CTV News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVBqMDNCVWdpTXFaN2RuTENCNmVwbkFwUHlTWjJaajhqU3IzUU1rdTJBSWdxdEtPYnd0ZWsyNk04Y3g2Xzlac1JLSWJGcUhEbkl4RFZVbERsRGllNzBHU2trLXNtekhrTGdjMjJsVWdLUEZURi1TYklCVENCUnF0LUZMZzcwQlBSTlA4cGgzYmdqdUF3d05Oc3MxY0dST2NETzV6UmNmdEhaQ092Q1Blc3ctWGFaWlVuS2VaVzlsUWc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [CTV News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVBqMDNCVWdpTXFaN2RuTENCNmVwbkFwUHlTWjJaajhqU3IzUU1rdTJBSWdxdEtPYnd0ZWsyNk04Y3g2Xzlac1JLSWJGcUhEbkl4RFZVbERsRGllNzBHU2trLXNtekhrTGdjMjJsVWdLUEZURi1TYklCVENCUnF0LUZMZzcwQlBSTlA4cGgzYmdqdUF3d05Oc3MxY0dST2NETzV6UmNmdEhaQ092Q1Blc3ctWGFaWlVuS2VaVzlsUWc?oc=5)
-
----
-
-### [Overland Recovery Outlines Mental Health Treatment for Adults During the Holiday Season - EIN Presswire](https://news.google.com/rss/articles/CBMizwFBVV95cUxPTnFJdEZWaXdISksyaDhDS2trcFU4cDNJNzItUm5LNy1HMFdnSWpqSGNVeW4xOE03eXhUb29sWG42QjNRLUxkNjE4ZlgtN2NSbjFVbjVCdHdQREppWXJBUkFmNGRZdnoxcGhqZ2JYczVNdWlneTdOcGVUXzl6aXd0Z2NLUXN0bkw1MFRDRW9UdTk0bFYxNm1ITEVBUkdxZEhoeGlwUVRIbF9TVXF0eWJLWHdrZjd4WnRvSjdYODhUVjFpS05nTklUc1BaOUpGZHc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMizwFBVV95cUxPTnFJdEZWaXdISksyaDhDS2trcFU4cDNJNzItUm5LNy1HMFdnSWpqSGNVeW4xOE03eXhUb29sWG42QjNRLUxkNjE4ZlgtN2NSbjFVbjVCdHdQREppWXJBUkFmNGRZdnoxcGhqZ2JYczVNdWlneTdOcGVUXzl6aXd0Z2NLUXN0bkw1MFRDRW9UdTk0bFYxNm1ITEVBUkdxZEhoeGlwUVRIbF9TVXF0eWJLWHdrZjd4WnRvSjdYODhUVjFpS05nTklUc1BaOUpGZHc?oc=5)
-
----
-
-### [Opinion: Judges buy into the state’s Krampus-phobia - The Gazette](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTS1LaVI4blhMT1pDVDBGblp1NmtkR0VCRVdscGJoc25HZUN4RWRSR29wRGJXZF9tYXkteDltSjlFbnM0b3hUTWFrUmdIc2FhMXYzeVVYb1JiSTVITlZ3elV1aGtSOHdwTjZrYWE5SUZseHE4ZUd5X2ZwOG5Qa2t4SFFNRzgtdzR4M3hfcU93eWNoZHJIbHZGazdmR2p0Q0xEZzU0OXhOTXVEc2ljeU9oM3pDakNueDFzTnJ3c2VEaklUdFVRSE9IdXVSYVpEUy16?oc=5)
-
-2026-12-09 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [The Gazette](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTS1LaVI4blhMT1pDVDBGblp1NmtkR0VCRVdscGJoc25HZUN4RWRSR29wRGJXZF9tYXkteDltSjlFbnM0b3hUTWFrUmdIc2FhMXYzeVVYb1JiSTVITlZ3elV1aGtSOHdwTjZrYWE5SUZseHE4ZUd5X2ZwOG5Qa2t4SFFNRzgtdzR4M3hfcU93eWNoZHJIbHZGazdmR2p0Q0xEZzU0OXhOTXVEc2ljeU9oM3pDakNueDFzTnJ3c2VEaklUdFVRSE9IdXVSYVpEUy16?oc=5)
-
----
-
-### [Lily-Rose Depp Explains Her Cheese Phobia, Chopping Wood for WERWULF](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGJfX2hBTk9TOVZhWEZoaGF4VjRfYnFLY0RlUVUyUEhUbmV0TE9IeHJ5WUsxckY4OXgzdms3cEthZUtrekZ2QTdKRUl5eEdiVi16dXZGd3FDeEhoRGhuVXFfYzhpNE0wVWt6bm9kdDhGYkphM1RxcG5DUEtxcUlCX0pNV0JvS25VWGltT25OTl9JTUpGeWY4T2Myd0h6YVFjMmM4YzZsODhDMjI1RXZfRXNtSnFnWTdNTnlXVQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGJfX2hBTk9TOVZhWEZoaGF4VjRfYnFLY0RlUVUyUEhUbmV0TE9IeHJ5WUsxckY4OXgzdms3cEthZUtrekZ2QTdKRUl5eEdiVi16dXZGd3FDeEhoRGhuVXFfYzhpNE0wVWt6bm9kdDhGYkphM1RxcG5DUEtxcUlCX0pNV0JvS25VWGltT25OTl9JTUpGeWY4T2Myd0h6YVFjMmM4YzZsODhDMjI1RXZfRXNtSnFnWTdNTnlXVQ?oc=5)
-
----
-
-### [Lily-Rose Depp sparks debate over unusual food phobia](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0xKVEk5dnNPSmhrSktGcGlQeFQxXzVMaG4ycVhUTzF3cmlkVlJqS0FXVlhWR0g5Z0NZVURVLWpVNG9oMF9FLUpPaVdod3hSbTh5ZWJTTTZYa21TcWhydkpsWlRDaHR0cHNKNmtCOVhxdmdMVzRIRElBbUc2enF3Y3VGOGlPQnlpd2JVWjRyVzJjVTVNZnZNUDJpQ1FteUkxTmpkdQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [Tyla](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0xKVEk5dnNPSmhrSktGcGlQeFQxXzVMaG4ycVhUTzF3cmlkVlJqS0FXVlhWR0g5Z0NZVURVLWpVNG9oMF9FLUpPaVdod3hSbTh5ZWJTTTZYa21TcWhydkpsWlRDaHR0cHNKNmtCOVhxdmdMVzRIRElBbUc2enF3Y3VGOGlPQnlpd2JVWjRyVzJjVTVNZnZNUDJpQ1FteUkxTmpkdQ?oc=5)
-
----
-
-### [Red lipstick phobia? Soft mauve is the sophisticated alternative trending this winter: 9 of the best to buy - Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTFBNcWlodnBYc1pwc0xKMnV0T09Hb0RfcThCSHJkUExWblozUGstOUZyUmlYOUVxODNzX1RoSGJCMFJYWXNpS3I2OVl1cHBsU2wxLWxrdnV0NHBsYnN4SlN4QVZ1d1lxb005RWc0cHdhS00yUENFOHZESy1NeHA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTFBNcWlodnBYc1pwc0xKMnV0T09Hb0RfcThCSHJkUExWblozUGstOUZyUmlYOUVxODNzX1RoSGJCMFJYWXNpS3I2OVl1cHBsU2wxLWxrdnV0NHBsYnN4SlN4QVZ1d1lxb005RWc0cHdhS00yUENFOHZESy1NeHA?oc=5)
 
 ---
 

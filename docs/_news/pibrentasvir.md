@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pibrentasvir. 10 predicted indications."
 permalink: /news/pibrentasvir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Pibrentasvir News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Pibrentasvir with the latest
 </div>
 
 ## Related News (50)
+
+### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">liver disease</span> <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+---
 
 ### [NYC Reports First Drop in Chronic Hepatitis B Cases in Five Years - Bushwick Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmZKTmdZY0ZBbzdVNDlHZWEzaTBmTFV6bDZQTk5INURlNnVaQUgxX0VPRHJqVnVpLXlRYWpRc2h2OUxha1hiaHdTdjRuS3JxbXBCZUJSeU00eDM4UnFLMU1TVjJRZ0NRdHdrNDNNQW1nSW4xWU1rVElJeXF1RW1vNFBUTy1nMkgwZHU3NGdxVU51LUh0MlQzR0FtRkxOMWdiSjFJSGw2OTdkR2Nk?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Black Doctor](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVBi
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5)
-
----
-
-### [Assessment of Vitamin D Levels in Adult Sudanese Patients With Chronic Liver Disease at Kosti Teaching Hospital](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnJ5VEhFUlljUzMwcTRlbjJjcGxYMUR3a0NIX2d2XzRyWC1Qd2lXY2FMQzVqelV4VnlwZmhvYUZqZzJubGlUaDlCRkZtYTYzRWpHQW0xU3pLcTlnWEk2emQzM19UMzlka3lnZXhlWEdCNkxuZ3ZnT2x4aFB0LXZjRzZwYkxaNmN6YmQwTEp3Mkh4alU4M1hsMW1lWXhOLU9SZm45aTd0R3ZtSEEtN21QZklyYndtQm1UcEdVRm5kU3NSYklRLTduZ0VGRGo3eXhBLWhEVEpjZHVRM1hqenc0RVMyMXQ?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Vitamin D</span> <span class="news-indication-tag">liver disease</span>
-
-<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnJ5VEhFUlljUzMwcTRlbjJjcGxYMUR3a0NIX2d2XzRyWC1Qd2lXY2FMQzVqelV4VnlwZmhvYUZqZzJubGlUaDlCRkZtYTYzRWpHQW0xU3pLcTlnWEk2emQzM19UMzlka3lnZXhlWEdCNkxuZ3ZnT2x4aFB0LXZjRzZwYkxaNmN6YmQwTEp3Mkh4alU4M1hsMW1lWXhOLU9SZm45aTd0R3ZtSEEtN21QZklyYndtQm1UcEdVRm5kU3NSYklRLTduZ0VGRGo3eXhBLWhEVEpjZHVRM1hqenc0RVMyMXQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levothyroxine. 4 predicted indications."
 permalink: /news/levothyroxine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Levothyroxine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Levothyroxine?">
-<strong>Levothyroxine</strong> currently has <strong>11 news articles</strong>, with 4 predicted indications.
+<strong>Levothyroxine</strong> currently has <strong>12 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Levothyroxine with the lates
 <p><a href="{{ '/drugs/levothyroxine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Hypothyroidism Cohort Shows Psychiatric Diagnosis Patterns Vary by Age and Sex](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWko2VllUb2k2VmR6ek1Zc2huOEFaaHFPamxMTVVIN3dNNElxcnVLbjZ0YzNKeEEwYUpqUjhMWjlXeWtkbl91WTVqaEV4MGtBaW4zNVBSSTVPNm5GTkJBS1ktODJ4b2luX2lFS2JGSGRic0l5RUxfOFBia1ZKU05uZVI4eE51LUxRZkMwUUQzb0xicTJ6bW1ITGZyeXRkR0E4MTJuTzdR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hypothyroidism</span>
+
+<span class="news-basis">Link: “hypothyroidism” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWko2VllUb2k2VmR6ek1Zc2huOEFaaHFPamxMTVVIN3dNNElxcnVLbjZ0YzNKeEEwYUpqUjhMWjlXeWtkbl91WTVqaEV4MGtBaW4zNVBSSTVPNm5GTkJBS1ktODJ4b2luX2lFS2JGSGRic0l5RUxfOFBia1ZKU05uZVI4eE51LUxRZkMwUUQzb0xicTJ6bW1ITGZyeXRkR0E4MTJuTzdR?oc=5)
+
+---
 
 ### [Gareth.T and “Hyperthyroidism Guy” Sing Together; Netizens Wildly Comment: Was He Late?](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
 

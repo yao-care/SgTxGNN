@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 
 ## Related News (50)
 
+### [Viral Infections Linked to Higher Autoimmune Disease Risk - Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZqOXR2VUpueFhrYXJoaDU0V2M0eFlGT1p6TFlGVFdlZF91TTVPME1SMkk2YklYaURpamNTVE5ySlpRd0NwU0puYl9ManRVTEtCMWpPSWdua3lPdjBrd1ZmSVEzM3ZXcW5xajZLVmZaanRXY2VIcDZGTnBodFZkOGxVWkZFeEV1?oc=5)
+
+2026-12-26 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZqOXR2VUpueFhrYXJoaDU0V2M0eFlGT1p6TFlGVFdlZF91TTVPME1SMkk2YklYaURpamNTVE5ySlpRd0NwU0puYl9ManRVTEtCMWpPSWdua3lPdjBrd1ZmSVEzM3ZXcW5xajZLVmZaanRXY2VIcDZGTnBodFZkOGxVWkZFeEV1?oc=5)
+
+---
+
 ### [Autoimmune Risk Peaks Within A Year After Viral Infection: Study](https://news.google.com/rss/articles/CBMiogFBVV95cUxNenFkNkNQX25tSUE5M3BteXU0TkJHT3ltS0NSUVJHcVhqRkY5VFg3UlBIUFhTY211M094Skc4dmUxb1JGaDExaWtaRUdzRVpnTGpEMm5ocGtMZFpPMExaMy10cjBXa21SQ2NScGc4VWd4LTJ6RXZZNUhwTjlNLWVWeGJxMFh2Rm44RnBFTUxpLU10R2hpWHJZaVQ1MzV2SFN6VEE?oc=5)
 
 2026-12-25 <span class="news-indication-tag">autoimmune</span>
@@ -50,6 +60,26 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMiogFBVV95cUxNenFkNkNQX25tSUE5M3BteXU0TkJHT3ltS0NSUVJHcVhqRkY5VFg3UlBIUFhTY211M094Skc4dmUxb1JGaDExaWtaRUdzRVpnTGpEMm5ocGtMZFpPMExaMy10cjBXa21SQ2NScGc4VWd4LTJ6RXZZNUhwTjlNLWVWeGJxMFh2Rm44RnBFTUxpLU10R2hpWHJZaVQ1MzV2SFN6VEE?oc=5)
+
+---
+
+### [Mona Zaki Reveals Autoimmune Disease and Opens Up About the Pain of Losing Seven Pregnancies](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkJfd3Y4Q205UlpxclJGVk1oZUZpa0gwMDF5ME5WQzBvU0VFdUZDNVZUQ1NvSi16enZULVRyWnlOTkpCQnotNHJJRU1lVmc3U2JxZFdMdEhFMEdlX3FOd1VjdGVfXzAyZ3ZrLTA5NGZnTkVEeG84ZldmUGtDaG0taUg0Mi00SXctRlVtSTRuVXZtSHktY0hLam9UYmE5V2JiYllWcGJFRzNDSmZQUjk1TDNRczlqMWR4MFMta2ZHeUNFNG1LbXc0RGpQRHNrLTlPTkMycTRDNEgzQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [aljadeed](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkJfd3Y4Q205UlpxclJGVk1oZUZpa0gwMDF5ME5WQzBvU0VFdUZDNVZUQ1NvSi16enZULVRyWnlOTkpCQnotNHJJRU1lVmc3U2JxZFdMdEhFMEdlX3FOd1VjdGVfXzAyZ3ZrLTA5NGZnTkVEeG84ZldmUGtDaG0taUg0Mi00SXctRlVtSTRuVXZtSHktY0hLam9UYmE5V2JiYllWcGJFRzNDSmZQUjk1TDNRczlqMWR4MFMta2ZHeUNFNG1LbXc0RGpQRHNrLTlPTkMycTRDNEgzQQ?oc=5)
+
+---
+
+### [Be wary of autoimmune diseases, including Raynaud's syndrome, which can cause gangrene in severe cold weather.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlpNdjBRcHJENzJNSlpZOHEtNXlVTTFwYkx1WE5wSDVPN1JLR09xcEJJSkk3TDdUdkpUcXZtMjh0YTZ6MzlCaVZoMmVGb29KLXVFNFRGVzJNXzJRamI1cmJ3X3Z0amxmYlpQSGdTNHJjUHhBeXR2cUxIV25kSVNHYkRvWGR0VEpsaGUwRUtDTWY2NHBMQVFaamxLSQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlpNdjBRcHJENzJNSlpZOHEtNXlVTTFwYkx1WE5wSDVPN1JLR09xcEJJSkk3TDdUdkpUcXZtMjh0YTZ6MzlCaVZoMmVGb29KLXVFNFRGVzJNXzJRamI1cmJ3X3Z0amxmYlpQSGdTNHJjUHhBeXR2cUxIV25kSVNHYkRvWGR0VEpsaGUwRUtDTWY2NHBMQVFaamxLSQ?oc=5)
 
 ---
 
@@ -63,6 +93,26 @@ Source: [The Hans India](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcG
 
 ---
 
+### [FDA Puts Clinical Hold on Cabaletta's Autoimmune Drug Application After Patient Death](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXFLakp6M0J2eld5LWtkbUR1UGprOFFkN2pkSHBqWDljTENMaWk3R1dkVDRNR0dZWUlQbl9Xbi1sckc0X0tyTWswb21CeVB4d21McUhCb29iYzlxNlZHcktoajJUbGIwQVdkaWZYbUpRTEp6LXktWlVDZzVLYWdiZGh5VUYtTzhsWFhMaTVUZ3JKanVYT1VNY1RIeHVTVmRTZ3hRcm9YZEduYi03blE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Moomoo](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXFLakp6M0J2eld5LWtkbUR1UGprOFFkN2pkSHBqWDljTENMaWk3R1dkVDRNR0dZWUlQbl9Xbi1sckc0X0tyTWswb21CeVB4d21McUhCb29iYzlxNlZHcktoajJUbGIwQVdkaWZYbUpRTEp6LXktWlVDZzVLYWdiZGh5VUYtTzhsWFhMaTVUZ3JKanVYT1VNY1RIeHVTVmRTZ3hRcm9YZEduYi03blE?oc=5)
+
+---
+
+### [Be vigilant for autoimmune diseases and chronic allergies during intensely cold weather.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3JPemtNcWxBOVlrcTBuM1pIUFZlN29faXJic2JzWGRfMVZVQ1IxSWtrMUxLdHU5bTVoMm5VUWhTYTQ0RWRoNGhNMjQ1UTc3LUNUeFcxak9BWVQxZnBSNGZwaUZDT2JDaG1TRnVLZTcwODRDczFJY1hTa1p4VVMtcjFoanVHOE1C?oc=5)
+
+2026-12-24 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3JPemtNcWxBOVlrcTBuM1pIUFZlN29faXJic2JzWGRfMVZVQ1IxSWtrMUxLdHU5bTVoMm5VUWhTYTQ0RWRoNGhNMjQ1UTc3LUNUeFcxak9BWVQxZnBSNGZwaUZDT2JDaG1TRnVLZTcwODRDczFJY1hTa1p4VVMtcjFoanVHOE1C?oc=5)
+
+---
+
 ### [New Research Identifies Potential Multiple Sclerosis Treatment Target For Myelin Repair - Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxONTlpZ1NUVkhPcEMya0xqN0lFdUEtQXVzY3N5YnJVcDNXNWpTcGtvclVPOHNXRnlnU2VjLTh2eWdaNkhpbHhnZkExUGxwcTY5MWlHR2NidHV5c1pLRVhRNFlSOWNyaVZYdElJVUp4UWZLVlpvdVhDZ2lPekNxWFJNYUR1LTJwTWM?oc=5)
 
 2026-12-23 <span class="news-indication-tag">multiple sclerosis</span>
@@ -70,6 +120,16 @@ Source: [The Hans India](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcG
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxONTlpZ1NUVkhPcEMya0xqN0lFdUEtQXVzY3N5YnJVcDNXNWpTcGtvclVPOHNXRnlnU2VjLTh2eWdaNkhpbHhnZkExUGxwcTY5MWlHR2NidHV5c1pLRVhRNFlSOWNyaVZYdElJVUp4UWZLVlpvdVhDZ2lPekNxWFJNYUR1LTJwTWM?oc=5)
+
+---
+
+### [Autoimmune Rheumatic Diseases After COVID-19 Nearly Twice as Common](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Source: [findarticles.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQ
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
-
----
-
-### [How Long to Wait Before Switching JAK Inhibitors in Alopecia Areata](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
-
-2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
-
----
-
-### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata - HCP Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
-
-Source: [HCP Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
-
----
-
-### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
-
-Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
-
----
-
-### [Roche gains experimental MS myelin repair treatment in Progentos deal - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0dMUzFWOGlhdjV5S2lDZkx6dnNvamc3Q2J2XzhTMlMwNzdmdGI0TDZtT1dxaWhUeVlZT1RZNGV1YWNCSDE0bWVsOF91OGk0Q0xXRnk4WmNzWjd1YW9OX1Q0ZS1tLXhjZG4xUl9KeEg3ZFNqaWZPTDVHcTFtY2hlS0EwWnVnalFiNFBScURtWmgybWZ5VWlYeGNwRHdFRmplRlRxT3BtaVkyV0xuRjB5Tmoyb2w?oc=5)
-
-2026-12-14 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0dMUzFWOGlhdjV5S2lDZkx6dnNvamc3Q2J2XzhTMlMwNzdmdGI0TDZtT1dxaWhUeVlZT1RZNGV1YWNCSDE0bWVsOF91OGk0Q0xXRnk4WmNzWjd1YW9OX1Q0ZS1tLXhjZG4xUl9KeEg3ZFNqaWZPTDVHcTFtY2hlS0EwWnVnalFiNFBScURtWmgybWZ5VWlYeGNwRHdFRmplRlRxT3BtaVkyV0xuRjB5Tmoyb2w?oc=5)
-
----
-
-### [HAV and HEV Show Clearest, Still Unproven Links to Autoimmune Hepatitis](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmwzTDF1UFdhd3ZZaXdBWDd3YUl6ZG4yYVZNYzZEWEFwTTJpTU5XdkZPbG1rR3M2ZEIxc1A1by1qQU5rTFlmMVZ6clRxRmM3WVZuYU5Bd2xfOGZKbjFfNTJIZFR2ZzZ4R25DVzRjY0RNSWMtZEtpV0tqVEZyb3lXMXA1WTB6eE94SmQ3dmFLZzVreWhubGFPTjRlMA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmwzTDF1UFdhd3ZZaXdBWDd3YUl6ZG4yYVZNYzZEWEFwTTJpTU5XdkZPbG1rR3M2ZEIxc1A1by1qQU5rTFlmMVZ6clRxRmM3WVZuYU5Bd2xfOGZKbjFfNTJIZFR2ZzZ4R25DVzRjY0RNSWMtZEtpV0tqVEZyb3lXMXA1WTB6eE94SmQ3dmFLZzVreWhubGFPTjRlMA?oc=5)
-
----
-
-### [Exercise Linked to Lower Relapse Risk in Multiple Sclerosis](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZDVUT1FJNVdORjFQMUZzd0FTSW9sTkVuQzc1UnN0a2lBZWdja0ZfbjRMT09VODlVYk5kLU9DV2U2RWF2TEZpX1QzUld5cDR4QVBxUlU3TlMzX0RFb2IwenpWTUZoNzlJRFEySG1pR0NFTk9mMUJ0VkpITXJkUW9sWGRTWWpWS0JqRkpGZ01SZW1QNlc4a2pRRndlSGtrU3RXTE93Qlh3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZDVUT1FJNVdORjFQMUZzd0FTSW9sTkVuQzc1UnN0a2lBZWdja0ZfbjRMT09VODlVYk5kLU9DV2U2RWF2TEZpX1QzUld5cDR4QVBxUlU3TlMzX0RFb2IwenpWTUZoNzlJRFEySG1pR0NFTk9mMUJ0VkpITXJkUW9sWGRTWWpWS0JqRkpGZ01SZW1QNlc4a2pRRndlSGtrU3RXTE93Qlh3?oc=5)
 
 ---
 

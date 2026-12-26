@@ -3,9 +3,9 @@ layout: default
 title: "b-cell lymphoma (b-cell neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about b-cell lymphoma (b-cell neoplasm). 9 articles, 2 related drugs."
+description: "Health news about b-cell lymphoma (b-cell neoplasm). 10 articles, 2 related drugs."
 permalink: /news/b-cell-neoplasm/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # b-cell lymphoma (b-cell neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about b-cell lymphoma (b-cell neoplasm)?">
-<strong>b-cell lymphoma (b-cell neoplasm)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>b-cell lymphoma (b-cell neoplasm)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “b-cell lymphoma” and
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Miguel Bronchud: End of Methotrexate for CNS Prophylaxis in Diffuse Large B-Cell Lymphoma?](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBcFBKSEN6aEgxa2dIUW1zS1Axc1NMeG1TbW1iQjlBT3dOMi1LdXpFNWdaeUVzMVcwckJEdVdkVlRLbTlEOXAyQjV4QkJpVWstT251WlVOdHh6ZGZaOWF6NUtR?oc=5)
+
+2026-12-24
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBcFBKSEN6aEgxa2dIUW1zS1Axc1NMeG1TbW1iQjlBT3dOMi1LdXpFNWdaeUVzMVcwckJEdVdkVlRLbTlEOXAyQjV4QkJpVWstT251WlVOdHh6ZGZaOWF6NUtR?oc=5)
+
+---
 
 ### [MYC/BCL6 Linked to More CNS Relapse in High-Grade B-Cell Lymphoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0dSZ0NpcjU1REhBNWoxYlZVa1p2RklUZHJkX3VxSTRlVWpFWjhsaE1wTHBERzV4OFNhZ0NLUXhQb3N6dEtsU3dvd3ZCdVVrRDlxUVROejRlVGlkS2VJQzhQTng5NHd3VGthX2JjMWh3Q3ZtaFZyUENpUUJ1YmM1RW00ZlVudTB1d0dWaXdUaENhWTJqdlE?oc=5)
 

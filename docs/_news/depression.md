@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "mental health (depression) News"
+title: "antidepressant (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mental health (depression). 37 articles, 2 related drugs."
+description: "Health news about antidepressant (depression). 45 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
-# mental health (depression) News
+# antidepressant (depression) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about mental health (depression)?">
-<strong>mental health (depression)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about antidepressant (depression)?">
+<strong>antidepressant (depression)</strong> currently has <strong>45 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “mental health” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “antidepressant” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,77 @@ This page brings together the latest health news about “mental health” and l
 </ul>
 </div>
 
-## Related News (37)
+## Related News (45)
+
+### [How social media affects mental health and whether scrolling can lead to depression - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+2026-12-26
+
+Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+---
+
+### [5 Best Online Psychiatry Clinics for Anxiety and Depression](https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5)
+
+2026-12-24
+
+Source: [aboutboulder.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5)
+
+---
+
+### [Cymbalta Lawsuits Allege Severe Antidepressant Withdrawal - Top Class Actions](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0YzLTZhcDl5aDVJN0F5SnloNXh2SjlncTJRLVl4b2xsN1hCV1Nxc3d6WU5uUUFpVUtPUmd2am9GemtmengwU0w4eDZQQU5scWxDRmVBZGU5d3BlUnA2cGotYWNTdzdfWVBLaDJCUWRXenpyZXlxRjlJN1MtR0ZkYkN4UUt6T0JISmtMZ3hxMUg5bjlOLWF5cG00d1YtcGJKSDhxeV9hVTFUdWJPMk9EcVc1ZXo3LTI5M2tz?oc=5)
+
+2026-12-24
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0YzLTZhcDl5aDVJN0F5SnloNXh2SjlncTJRLVl4b2xsN1hCV1Nxc3d6WU5uUUFpVUtPUmd2am9GemtmengwU0w4eDZQQU5scWxDRmVBZGU5d3BlUnA2cGotYWNTdzdfWVBLaDJCUWRXenpyZXlxRjlJN1MtR0ZkYkN4UUt6T0JISmtMZ3hxMUg5bjlOLWF5cG00d1YtcGJKSDhxeV9hVTFUdWJPMk9EcVc1ZXo3LTI5M2tz?oc=5)
+
+---
 
 ### [Genetic risk for depression shows most consistent links to heart and metabolic disease, Nordic-Baltic study finds](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
 
 2026-12-24
 
 Source: [ThinkPol](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
+
+---
+
+### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+2026-12-24
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+---
+
+### [How To Take Care Of Your Mental Health - U.S. News & World Report](https://news.google.com/rss/articles/CBMinwFBVV95cUxNLU9PdlZzbmZrdmFiVkV3QlZLLV9VcUNFZlJadEFWRVpLVkM0QjBtdHFqcFAtZ3dxZ2VMOEpCR1R3WGNWSkRaVFlMR2tWVkc1anZ0S1I5bzE0QzBpRWg2LTJ4V2xGcDNTNEpjbnBQNGF4ZzFIcEpNRmdzU0JwSC1GWlZjMzFDMXpZbXdzdEw5dEdsdzc1b2tnRERWR1l5UnM?oc=5)
+
+2026-12-24
+
+Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMinwFBVV95cUxNLU9PdlZzbmZrdmFiVkV3QlZLLV9VcUNFZlJadEFWRVpLVkM0QjBtdHFqcFAtZ3dxZ2VMOEpCR1R3WGNWSkRaVFlMR2tWVkc1anZ0S1I5bzE0QzBpRWg2LTJ4V2xGcDNTNEpjbnBQNGF4ZzFIcEpNRmdzU0JwSC1GWlZjMzFDMXpZbXdzdEw5dEdsdzc1b2tnRERWR1l5UnM?oc=5)
+
+---
+
+### [Can Menstruation Exacerbate Mental Health Disorders?](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnA0WWlLV2Ryb0VUcnVDZUFOVjNsazd5a294aV9jaUF6dllIU284OUJkcU54ZmVrSjBqTXh2dWNMUVNyQnFxQ2xQRG5rbHpvcllHVGk0WDk3M2NjSERGY2tSNjRCdTItZzJvcndPLWRaTHJUQkJmbkFubkE4SkI2SXktQkM3UG8xMmRVSmFfb0dTZ3R5T2xVOUpwc1gtM0x4VHNz?oc=5)
+
+2026-12-24
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnA0WWlLV2Ryb0VUcnVDZUFOVjNsazd5a294aV9jaUF6dllIU284OUJkcU54ZmVrSjBqTXh2dWNMUVNyQnFxQ2xQRG5rbHpvcllHVGk0WDk3M2NjSERGY2tSNjRCdTItZzJvcndPLWRaTHJUQkJmbkFubkE4SkI2SXktQkM3UG8xMmRVSmFfb0dTZ3R5T2xVOUpwc1gtM0x4VHNz?oc=5)
+
+---
+
+### [Mental health diversion hearing postponed for former Stockton council candidate Desiree Lynch - Stocktonia News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTUUyUFZMQU5jYmw1bXBoVkt3cEZLb0ZJSExxMUlZenRDcVhDNDhFcDlPV095RERFWTRxMHNiVXpiUDBWaVM3SF9ENWJMQUYwMWdDVmRsdVhKVS1NdG5UMm5SYjBhcU53VkJWWFo4aFdBU3NzQ3hGUzhSd28yWkRTMXgxSjFwZVcxelhIMjgzU3FhVk9UZ3g3ajE5Y3BoX0c0UlFEOVFrOGtlSm1TYWtkempJZlE1Qnl6bWlmcFFOa0wtMW9EOUNSVFFaYUpXQ3hhTDhQUnc1U1k5ck0?oc=5)
+
+2026-12-24
+
+Source: [Stocktonia News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTUUyUFZMQU5jYmw1bXBoVkt3cEZLb0ZJSExxMUlZenRDcVhDNDhFcDlPV095RERFWTRxMHNiVXpiUDBWaVM3SF9ENWJMQUYwMWdDVmRsdVhKVS1NdG5UMm5SYjBhcU53VkJWWFo4aFdBU3NzQ3hGUzhSd28yWkRTMXgxSjFwZVcxelhIMjgzU3FhVk9UZ3g3ajE5Y3BoX0c0UlFEOVFrOGtlSm1TYWtkempJZlE1Qnl6bWlmcFFOa0wtMW9EOUNSVFFaYUpXQ3hhTDhQUnc1U1k5ck0?oc=5)
+
+---
+
+### [Higher triglyceride-glucose index linked to depression, anxiety in patients with lupus - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy03SFpFUVZpZWI4OUkwYmdZS05WZTlnN1JrSV83eDFqdVFGRzAtYnBVMzFxZmdtTUtFYU4zVEdxMVZka0NqWGQzSjd4SGpaVkpfdnZOUnVGeDIwYWdtbUJHdmhWbEdhb3N0RHpySWx3TEptanlsRmR6NG1aUEEtX2hhdlBHckdfaE5jcw?oc=5)
+
+2026-12-23
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy03SFpFUVZpZWI4OUkwYmdZS05WZTlnN1JrSV83eDFqdVFGRzAtYnBVMzFxZmdtTUtFYU4zVEdxMVZka0NqWGQzSjd4SGpaVkpfdnZOUnVGeDIwYWdtbUJHdmhWbEdhb3N0RHpySWx3TEptanlsRmR6NG1aUEEtX2hhdlBHckdfaE5jcw?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkIxOGdrbWdtYjQ0VEUyNVo2M0NrWHp5NjQxdWJIT2s4bzJFY3FqRHV5RDZtbXVkeUVwOEUwSm90R2tZU1pJSWlUaW92TVpjRmhlNHVPamM4TWZra1FrdnR4eWZaWVMwTEw4eFNZYVc5Sk11Z0FwZi1HdWNuUzR0SGFjYy1HajVjNW9KVTZFU2J6aVdOWndZNHRBaXFySHRIa2k0QVk1V2JMc2NjQ1VGYzUzSFdqYldHTzFyOEJoUzU1ZXNnZ3o5RnBRa3ZmRkR3bDQ1YndFTFJwSlE?oc=5)
 
 ---
 

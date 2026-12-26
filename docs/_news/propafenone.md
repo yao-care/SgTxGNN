@@ -90,6 +90,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNn
 
 ---
 
+### [Fit, Active And Suddenly Gone: What’s Behind Heart Attacks & Cardiac Arrests During Morning Runs And Exerci](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWVRmcXFVYkpISGJNSTJZYWZJZ18yTk9LaDc5WHFvV0ZYT2lPbzZXejhzVTgzaENpWlFORVo1SElybmdIWjlWVFF0V1hveWxtVXU4d3hZbUdoLS1uMkVwMG9aWmFhQ0I1Ujlna0ZNVTVpYmNPOGM2a25NcjFOdEQ1Yi16WmZfWnRGT3g0emlkZm9JdEtWRkNZZk55SkNKVmEtYUhTbkc2R0dXUjJ3RENHdkhXajZOU0dfV2Zmb3B3azRieDM3akhuRlI2bkhJU0lSenBkX2IzbnVTcm11NllGeC1aNmp4aTBoT0JNMndrTHdhb3Nv0gH6AUFVX3lxTE4wY1QyRGN0Rl9VTEZxUWNDWmJWSE1fNG5PZFVxczhVY2hzT1FHazlvVnpRV1k4bUlwbmJuQ2p0VXJiZ2ZDM2p0SE5tYndhSkVYc3hXTUpXSkRjdnpaMHUySDBzV0JQRW5MTGxfNFRzVWRSc1loS2phT0tVODV5YzdwcDdrdFZyX3ZWTnpoM3BoVnVuTURXZWxaZ0k2TmpmdFN2V2FzcWhvSUhWUUduRThhWi1SeG5zMW04T1hHM3MxU2FkZ0xLTTFzV2ZDcWtjWHF6aWg1YW9Qbnc4a0MzdlJKNUlBdWxSeVp5VFptdW0ySnhUOHRmakU1NVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWVRmcXFVYkpISGJNSTJZYWZJZ18yTk9LaDc5WHFvV0ZYT2lPbzZXejhzVTgzaENpWlFORVo1SElybmdIWjlWVFF0V1hveWxtVXU4d3hZbUdoLS1uMkVwMG9aWmFhQ0I1Ujlna0ZNVTVpYmNPOGM2a25NcjFOdEQ1Yi16WmZfWnRGT3g0emlkZm9JdEtWRkNZZk55SkNKVmEtYUhTbkc2R0dXUjJ3RENHdkhXajZOU0dfV2Zmb3B3azRieDM3akhuRlI2bkhJU0lSenBkX2IzbnVTcm11NllGeC1aNmp4aTBoT0JNMndrTHdhb3Nv0gH6AUFVX3lxTE4wY1QyRGN0Rl9VTEZxUWNDWmJWSE1fNG5PZFVxczhVY2hzT1FHazlvVnpRV1k4bUlwbmJuQ2p0VXJiZ2ZDM2p0SE5tYndhSkVYc3hXTUpXSkRjdnpaMHUySDBzV0JQRW5MTGxfNFRzVWRSc1loS2phT0tVODV5YzdwcDdrdFZyX3ZWTnpoM3BoVnVuTURXZWxaZ0k2TmpmdFN2V2FzcWhvSUhWUUduRThhWi1SeG5zMW04T1hHM3MxU2FkZ0xLTTFzV2ZDcWtjWHF6aWg1YW9Qbnc4a0MzdlJKNUlBdWxSeVp5VFptdW0ySnhUOHRmakU1NVE?oc=5)
+
+---
+
 ### [Using ECG only may fail to detect blocked arteries in heart attacks - Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
 
 2026-12-22 <span class="news-indication-tag">blocked arteries</span>
@@ -527,16 +537,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwYkJRV
 <span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [St. Lucia Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHZvaURxWGJxdklxdHVRT1VIOWNJVEVFeDhzeXEwRVBKTFE1RkJRRC1YT05jR2RRZlB6a3Z2ZjJMc0hYU2JNQXZ2bjg0TnNBZV9ic0QwcmlBeHlhM3QybkNHNGMyMDZ1Ukc2WkxsXzcxZktLUmYyU2MxeUdVdEV3bkx4TlE3RUQxc2hRRkNVM3E0bVBnLU1GVjVVSUxXRnZhMy11cVUzV1JJUXRi?oc=5)
-
----
-
-### [Coil Embolization for Bilateral Internal Thoracic Artery Bleeding After Brief Chest Compressions During Cardiac Arrest Following Suspected Protamine-Associated Anaphylaxis: A Case Report](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cardiac</span> <span class="news-indication-tag">anaphylaxis</span>
-
-<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
 
 ---
 
