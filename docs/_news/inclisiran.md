@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Inclisiran. 9 predicted indications."
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Inclisiran News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Inclisiran?">
-<strong>Inclisiran</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Inclisiran</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Inclisiran with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>potassium deficiency disease</li>
+<li class="indication-matched">potassium deficiency disease<span class="indication-tag">📰 low potassium</span></li>
 <li>esophageal disease</li>
 <li>atypical coarctation of aorta</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Inclisiran with the latest h
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (10)
+
+### [83-year-old male with heart failure and low potassium needs transfer, Jeffersonville IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxObGkxN2VUVEQ3WldaaVFvQkhvdnRrRTF4UkZFWkpZbW14MzY3TkE5aVBybzk0cDNkenFFR3ZaSm5qLTQxT2h3UkUwajczbmFqN2NjMHZzZkxHXzRKbkwzZVA3UGE2NWFvLVJCUllkcndWSXdKelMxRVRpQndvZnI3blpnUjFrbDVERGZTeTA3RDJnWHlGTERMZWR6WC1fOG5hUW0wQ3ExVHpLZGJ5TkwxMXJNVHpCR3lyYk5XRlA4d3I0SmpWNGRHOGFyX0J5S1lzaVpqQlc3ejR3ME0y?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">low potassium</span>
+
+<span class="news-basis">Link: “low potassium” → predicted indication “potassium deficiency disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxObGkxN2VUVEQ3WldaaVFvQkhvdnRrRTF4UkZFWkpZbW14MzY3TkE5aVBybzk0cDNkenFFR3ZaSm5qLTQxT2h3UkUwajczbmFqN2NjMHZzZkxHXzRKbkwzZVA3UGE2NWFvLVJCUllkcndWSXdKelMxRVRpQndvZnI3blpnUjFrbDVERGZTeTA3RDJnWHlGTERMZWR6WC1fOG5hUW0wQ3ExVHpLZGJ5TkwxMXJNVHpCR3lyYk5XRlA4d3I0SmpWNGRHOGFyX0J5S1lzaVpqQlc3ejR3ME0y?oc=5)
+
+---
+
+### [Elderly woman found confused, possible low potassium, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalZ6TFNXWFJPZEMwTFFybjFlZDBPTVM1cXFXVU5qOVBOaERkZ0ZuSV96YU9XdHZ0c0otckhPZTA1dzJ2NDlaamZYaV9QUWhnaU1UU1IxMFk5QlRzRkF1M0FVVGlSNk9Hak1OR2E3TUYwWHVHRnJxS2lJSWxhOUFDdUdudnJEVDM0VFJYelUtVHAtYldTQldRU05LenBQLU1wREhjZ2IzRmQzanpWUkdVRW45ejhhZXA2YzdJRTZzWTU3dw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">low potassium</span>
+
+<span class="news-basis">Link: “low potassium” → predicted indication “potassium deficiency disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalZ6TFNXWFJPZEMwTFFybjFlZDBPTVM1cXFXVU5qOVBOaERkZ0ZuSV96YU9XdHZ0c0otckhPZTA1dzJ2NDlaamZYaV9QUWhnaU1UU1IxMFk5QlRzRkF1M0FVVGlSNk9Hak1OR2E3TUYwWHVHRnJxS2lJSWxhOUFDdUdudnJEVDM0VFJYelUtVHAtYldTQldRU05LenBQLU1wREhjZ2IzRmQzanpWUkdVRW45ejhhZXA2YzdJRTZzWTU3dw?oc=5)
+
+---
+
+### [Young female with low potassium at nursing home, Newburgh NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxONzM4U21lSkJaYlBodmhCVEt0ZFdZQk1Dd0VBQ2VFd3gxX1VNb0dUVnp0U0NxalNJSnFyWm40Tjd0YVBvZXZnNGdnUXY5WGJqU2FGVXpSQ0J5b1dXeHJTWFh1amg3emRuY1JOdmFacndrTDk0TlZlOUdManV2ZjJHX2ppdENWOXdDbU1sa09NNmRNdkNHSUs3ZHhDRWxLeHEzYlBKTlYyTkxfekpVZGExekZVY2FMaTdjaWl5aVRR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">low potassium</span>
+
+<span class="news-basis">Link: “low potassium” → predicted indication “potassium deficiency disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxONzM4U21lSkJaYlBodmhCVEt0ZFdZQk1Dd0VBQ2VFd3gxX1VNb0dUVnp0U0NxalNJSnFyWm40Tjd0YVBvZXZnNGdnUXY5WGJqU2FGVXpSQ0J5b1dXeHJTWFh1amg3emRuY1JOdmFacndrTDk0TlZlOUdManV2ZjJHX2ppdENWOXdDbU1sa09NNmRNdkNHSUs3ZHhDRWxLeHEzYlBKTlYyTkxfekpVZGExekZVY2FMaTdjaWl5aVRR?oc=5)
+
+---
+
+### [Man with low potassium at Westland Villa, Westland MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHNTWHRVU2hlLThkVkhYRlg3UE5tZ2FMZ3dCOFlyVnAzckhNemRHMVNNQi1OMTJORGhjZjc2X0NzRXZLdXF0MTBKbjRad21wcE9WdERhYkh3b0VCck4zS2hyNi02MTd6bVBVV3VWT3FQMFhDRXZHZjUyYzZGck5CSERQU0Q0SnYyLXpoazRfWEl3cG1ULU1CLS0tbTZXc0tlVzdDOTdUanFIUEtGcmVlOS1lME0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">low potassium</span>
+
+<span class="news-basis">Link: “low potassium” → predicted indication “potassium deficiency disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHNTWHRVU2hlLThkVkhYRlg3UE5tZ2FMZ3dCOFlyVnAzckhNemRHMVNNQi1OMTJORGhjZjc2X0NzRXZLdXF0MTBKbjRad21wcE9WdERhYkh3b0VCck4zS2hyNi02MTd6bVBVV3VWT3FQMFhDRXZHZjUyYzZGck5CSERQU0Q0SnYyLXpoazRfWEl3cG1ULU1CLS0tbTZXc0tlVzdDOTdUanFIUEtGcmVlOS1lME0?oc=5)
+
+---
 
 ### [Migraines & challenges for kids to have illnesses taken seriously (Enable: The Disability Podcast)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
 

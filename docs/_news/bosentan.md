@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 
 ## Related News (50)
 
+### [92-year-old man with hypertension and low blood pressure, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+---
+
 ### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
 
 2026-12-25 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -529,16 +539,6 @@ Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
-
----
-
-### [Review Examines Uric Acid, Inflammation and Calcification in CKD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2hqOUJGUTFOUnZKMnJELXBsdzBxRzhmNnloLUtEYXdGdFlUVFR5M1Jvc0FfX3V5NGdqTkU3V1VLWUJJQXpxWUZKQjhUSmFmNXVZQ3dCMkdlcDd0UVZrSDVLcldYbk5EVGJ4WkxiMGJzV0pxVkFOZGJCbUszNjd4NU0tT2F1dS1SaVJWQVZrdklSUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2hqOUJGUTFOUnZKMnJELXBsdzBxRzhmNnloLUtEYXdGdFlUVFR5M1Jvc0FfX3V5NGdqTkU3V1VLWUJJQXpxWUZKQjhUSmFmNXVZQ3dCMkdlcDd0UVZrSDVLcldYbk5EVGJ4WkxiMGJzV0pxVkFOZGJCbUszNjd4NU0tT2F1dS1SaVJWQVZrdklSUQ?oc=5)
 
 ---
 

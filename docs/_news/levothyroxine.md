@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Levothyroxine?">
-<strong>Levothyroxine</strong> currently has <strong>12 news articles</strong>, with 4 predicted indications.
+<strong>Levothyroxine</strong> currently has <strong>13 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Levothyroxine with the lates
 <p><a href="{{ '/drugs/levothyroxine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [Hypothyroidism Cohort Shows Psychiatric Diagnosis Patterns Vary by Age and Sex](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWko2VllUb2k2VmR6ek1Zc2huOEFaaHFPamxMTVVIN3dNNElxcnVLbjZ0YzNKeEEwYUpqUjhMWjlXeWtkbl91WTVqaEV4MGtBaW4zNVBSSTVPNm5GTkJBS1ktODJ4b2luX2lFS2JGSGRic0l5RUxfOFBia1ZKU05uZVI4eE51LUxRZkMwUUQzb0xicTJ6bW1ITGZyeXRkR0E4MTJuTzdR?oc=5)
 
@@ -45,6 +45,16 @@ This page combines the AI-predicted indications for Levothyroxine with the lates
 <span class="news-basis">Link: “hypothyroidism” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWko2VllUb2k2VmR6ek1Zc2huOEFaaHFPamxMTVVIN3dNNElxcnVLbjZ0YzNKeEEwYUpqUjhMWjlXeWtkbl91WTVqaEV4MGtBaW4zNVBSSTVPNm5GTkJBS1ktODJ4b2luX2lFS2JGSGRic0l5RUxfOFBia1ZKU05uZVI4eE51LUxRZkMwUUQzb0xicTJ6bW1ITGZyeXRkR0E4MTJuTzdR?oc=5)
+
+---
+
+### [Five-Millimeter Cutoff Better Predicted Node Metastasis in Differentiated Thyroid Cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTc0TWFwa1pkQXRUWjU1WGdUdlVSV0trS2pfWHdxM082TndHMzREVHk0Q0pjd1NPc2xTNl92ZmdtYnY0T19lak81NmxVcWtfWFdvRllyNFBpeTA5V3VpUmRpcUtpNlVGNUc3SVZaNnQ1UWtnOTFMWDJBdDl1RW9wN3plWlZuTVBReG1FQmdic0VMZGNUVHR0ZDBRdW5FaUEyaEV3Zm45MHNLX3RSM1pOTmdyTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">thyroid</span>
+
+<span class="news-basis">Link: “thyroid” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTc0TWFwa1pkQXRUWjU1WGdUdlVSV0trS2pfWHdxM082TndHMzREVHk0Q0pjd1NPc2xTNl92ZmdtYnY0T19lak81NmxVcWtfWFdvRllyNFBpeTA5V3VpUmRpcUtpNlVGNUc3SVZaNnQ1UWtnOTFMWDJBdDl1RW9wN3plWlZuTVBReG1FQmdic0VMZGNUVHR0ZDBRdW5FaUEyaEV3Zm45MHNLX3RSM1pOTmdyTQ?oc=5)
 
 ---
 

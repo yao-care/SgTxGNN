@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nintedanib. 3 predicted indications."
 permalink: /news/nintedanib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Nintedanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Nintedanib?">
-<strong>Nintedanib</strong> currently has <strong>33 news articles</strong>, with 3 predicted indications.
+<strong>Nintedanib</strong> currently has <strong>35 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ This page combines the AI-predicted indications for Nintedanib with the latest h
 <p><a href="{{ '/drugs/nintedanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (35)
+
+### [When Imaging Guides Complex Visceral Surgery in a Giant Dedifferentiated Retroperitoneal Liposarcoma: A Case Report](https://news.google.com/rss/articles/CBMiggJBVV95cUxPU0wyU09sd1hRUXZhc0s3TDY2X0dGd0UxbzlrZmI4MU1JTVVnVHNxc0RURWJpMERFVnh5Yll6bEZaakt2OGVIektwYlVZV0I2LW91Q2JmQjV5NkV5WGEza3NsTTM2Um5pMEQtcUNyXzY0TkYwbnJ3NVlNTGtZZ1JWZS0xaEl0bWhHUHNISWwyTVM0aFBHWVJQR3dacnZzZTFPbTV5UXBQc21uZEl5MlVZTGhZUUxfaTlWWTRaQW9fSWlObHBHSXZVenM2aWhhckc3OWc1NllCUUltTkh5NDhCa25YX0xNamVRYlhqdXhmVnFVQTNZMnJvVTdJazZ1cTFUWWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxPU0wyU09sd1hRUXZhc0s3TDY2X0dGd0UxbzlrZmI4MU1JTVVnVHNxc0RURWJpMERFVnh5Yll6bEZaakt2OGVIektwYlVZV0I2LW91Q2JmQjV5NkV5WGEza3NsTTM2Um5pMEQtcUNyXzY0TkYwbnJ3NVlNTGtZZ1JWZS0xaEl0bWhHUHNISWwyTVM0aFBHWVJQR3dacnZzZTFPbTV5UXBQc21uZEl5MlVZTGhZUUxfaTlWWTRaQW9fSWlObHBHSXZVenM2aWhhckc3OWc1NllCUUltTkh5NDhCa25YX0xNamVRYlhqdXhmVnFVQTNZMnJvVTdJazZ1cTFUWWc?oc=5)
+
+---
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
+
+### [Antoine Italiano: Important Advances and Unresolved Challenges in Liposarcoma Treatment](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5)
+
+---
 
 ### [Meta-analysis Links PCI to Fewer Brain Metastases in Extensive-Stage SCLC](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1FHbjgwRFRVYUlIYUZUUjYtQkFjZ0JHTEdYWjFqbmNLek9sa1d6Y0RMbWMzZ0Q1ZTRTVzRadE1lR3hqaHRqQ3NJNzU3QWt0ekFZZDVmRmpDeWY0alBOY1pkTnlzeThJQWpxZVUxZEdfXzViaUVJX3BDLUptRWtSZHZhc29fai1lUjJzb1Ayd0JNTUFOVDM3b2FROHp3YWM?oc=5)
 
@@ -114,16 +144,6 @@ Source: [MDLinx](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDZhcmVncl
 <span class="news-basis">Link: “SCLC” → original (approved) indication</span>
 
 Source: [MDLinx](https://news.google.com/rss/articles/CBMizwFBVV95cUxNcFUwR3BwbG41ME5YTVp5TXZFQVB2MG1ycnZmX1VWQXY1MlBOVThaRks5cEpiemZlQXktUVVkWFhKMjJrbVdKa3QtZkY1amN2N3o1c0ZTOXdqbkxhbnlOdm44VlJrZklpb1hKNE05TFA3Vi1lckF5UnZlckhJU3Q1VzBoR1FtUGhmSHZvWXdDZlg4UnVXZ01oRURRVmtPVl91TWI1NlJvcldOc1lrTlBGeFY5VEFWUkxmZVJHLUtWa3E4N0sxVWN0bVlNR3JpMkk?oc=5)
-
----
-
-### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">liposarcoma</span>
-
-<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 
 ---
 

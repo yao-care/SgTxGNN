@@ -3,7 +3,7 @@ layout: default
 title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 33 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 34 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
+<strong>dementia (alzheimer disease)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [All Saints Home marks 40 years with shift to more personalised eldercare, expanded dementia care](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
 
@@ -45,6 +45,14 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-ol
 2026-12-25
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
+
+---
+
+### [Pneumonia and Other Lung Illness Led Final Causes of Death in Dementia and Parkinson's, Finnish Records Show - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQUw0YzlfdTNzS09fR1hPLUlVYUhZclZ3TjdJTTV5OEdiWFFYZ3JhSzQ4LXBRak8wMEUwa0pSMUpuYTJjWkswQ09Nc1ZzYmp1emh4UE9VSTdsWm1ZN1pOX1poNWZ4d2RVZnJNV2FKSE16S3hLWnotSFYxWjFjeTJiV19QVldYdw?oc=5)
+
+2026-12-25
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQUw0YzlfdTNzS09fR1hPLUlVYUhZclZ3TjdJTTV5OEdiWFFYZ3JhSzQ4LXBRak8wMEUwa0pSMUpuYTJjWkswQ09Nc1ZzYmp1emh4UE9VSTdsWm1ZN1pOX1poNWZ4d2RVZnJNV2FKSE16S3hLWnotSFYxWjFjeTJiV19QVldYdw?oc=5)
 
 ---
 

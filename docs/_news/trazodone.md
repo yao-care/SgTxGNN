@@ -53,6 +53,16 @@ Source: [Українські Національні Новини (УНН)](http
 
 ---
 
+### [Person with manic depression requests transport to hospital, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQT0NxeWktT1BlWHVqM1ZRUk9Wdm5mTEhhMW5YU0Z6dHlyQTJhdk1vNFBYbVl1SnkxellEMzU2YVp2ay0tbVpmMnNXNUk0cENkSFU4MTFoRFdMd1RfZ3dhbmR1QjZaNG82Q3dXeVZwZ09HUzNBX3ZwY0kxamRuYUo5el9GUy13UlltYk94bkViaDFBWmVDYWhkSk5qY2ZSTkRHd3VYNGZ4QXkzX1VNSG40MzJWenA5SXNsMGF4MGRqWUZ0cFpT?oc=5)
+
+2026-12-25 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">manic depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQT0NxeWktT1BlWHVqM1ZRUk9Wdm5mTEhhMW5YU0Z6dHlyQTJhdk1vNFBYbVl1SnkxellEMzU2YVp2ay0tbVpmMnNXNUk0cENkSFU4MTFoRFdMd1RfZ3dhbmR1QjZaNG82Q3dXeVZwZ09HUzNBX3ZwY0kxamRuYUo5el9GUy13UlltYk94bkViaDFBWmVDYWhkSk5qY2ZSTkRHd3VYNGZ4QXkzX1VNSG40MzJWenA5SXNsMGF4MGRqWUZ0cFpT?oc=5)
+
+---
+
 ### [5 Best Online Psychiatry Clinics for Anxiety and Depression](https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5)
 
 2026-12-24 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -530,16 +540,6 @@ Source: [Geo News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZo
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlkOHNiLXJwcHBoNEs1aTg5YXlvNHhtd3hPUTJZRmh0bVM3X1Etd1lfUjVrLVBWRkpPNUhsOWl0WmdFMHpFRzNYV09IalZGQ0xsb3BIdUxxck1FOGoyVEpwVFZ4N3JwREhxX1RLVmVpVk9TQjBYT0FWLWg2emtpbXpLbHc?oc=5)
-
----
-
-### [Kim Woo-bin Confesses Attention Phobia During Filming](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
 
 ---
 

@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 
 ## Related News (50)
 
+### [92-year-old man with hypertension and low blood pressure, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+---
+
 ### [Sildenafil for PAH: Pulmonary Arterial Hypertension Review - View UM66xPPFC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
 
 2026-12-24 <span class="news-drug-tag">Sildenafil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
@@ -527,16 +537,6 @@ Source: [American Heart Association Journals](https://news.google.com/rss/articl
 <span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlhETzQ2Z0hPQzVBSWczT0p5Y1dFbE1kZENmMDNac2sxTHVXakZqckZrS3lxUVZnS2t6MGtkYTZXSTN6OXFTdGVnSEJpY2FNQTdndEp4a01VMEFDX3cwc0dUaThuazhibThmN254T0dlc0tzQzNDaW5NNDRucU5NOXN3?oc=5)
-
----
-
-### [Hypertensive pregnancy signals higher cardiovascular risk across ethnic groups, Perspective notes](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTBQcGNIQ1lVOUpoQVFrUXY1S2UyTjFKNTg5aHQ1Umt6d2g5U2pHSmV6aG9BNUFGdm0zRzV1U3ZUeHYycnFvVUM4NGliYndjbS15dGJJQXVaa3BGM3ZkcTV3RFdET2duYTRiTkFsYXRMLTlyTkxrcWJqOGRVaExndkZOejBXTmQ0OFBlSU03VjB1WDFLLU1vR3N5ak96YXVjY2NaR2ZKbk9iYlhaNVZTTmFqTGROWjlxSWl1Q3Jn?oc=5)
-
-2026-12-06 <span class="news-indication-tag">hypertensive</span>
-
-<span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTBQcGNIQ1lVOUpoQVFrUXY1S2UyTjFKNTg5aHQ1Umt6d2g5U2pHSmV6aG9BNUFGdm0zRzV1U3ZUeHYycnFvVUM4NGliYndjbS15dGJJQXVaa3BGM3ZkcTV3RFdET2duYTRiTkFsYXRMLTlyTkxrcWJqOGRVaExndkZOejBXTmQ0OFBlSU03VjB1WDFLLU1vR3N5ak96YXVjY2NaR2ZKbk9iYlhaNVZTTmFqTGROWjlxSWl1Q3Jn?oc=5)
 
 ---
 

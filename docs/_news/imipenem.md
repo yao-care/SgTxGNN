@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Imipenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Imipenem?">
-<strong>Imipenem</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Imipenem</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Global Warming Raises Infection Risks, With Cryptosporidiosis, Legionellosis and Salmonellosis Most Affected](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">salmonellosis</span>
+
+<span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5)
+
+---
 
 ### [Case Report Links Salmonellosis to Intestinal Hyperammonemia in a Horse](https://news.google.com/rss/articles/CBMinAFBVV95cUxObktYWjhic0R3YTEwR1JCbkgtYmNzQndqY0ZtaU5mckMwRGhkZXdHYzVMdGY5OTNlV0FyWTBRNVdzR2Zrdk5DVm45bkZFSTdLWXhCbW1JYzU0bkM0b0pQeDRhSFJ3S3hvT2tTQkxPMHFNSTczdnVyaW54YWJzZmRBWVpCYnRaeEFRaTVVRE9aZExtRWxpVVBpZ2tFRlA?oc=5)
 

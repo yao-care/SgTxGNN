@@ -3,9 +3,9 @@ layout: default
 title: "manic episode (manic bipolar affective disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about manic episode (manic bipolar affective disorder). 4 articles, 12 related drugs."
+description: "Health news about manic episode (manic bipolar affective disorder). 5 articles, 12 related drugs."
 permalink: /news/manic-bipolar-affective-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # manic episode (manic bipolar affective disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about manic episode (manic bipolar affective disorder)?">
-<strong>manic episode (manic bipolar affective disorder)</strong> currently has <strong>4 news articles</strong> and 12 related drugs.
+<strong>manic episode (manic bipolar affective disorder)</strong> currently has <strong>5 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “manic episode” and l
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [‘I had a complete mental breakdown’: Georgina Njenga opens up about her worst manic episode - TV47 Digital](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGxFWHBDdmRSVmF2VXRod1R0RzRLendiNE5EczNaR1p3amxPTTR1c0dZZ3pWMmRHdUV3d2tGU21iUkNCZy1GR09KcFgwNUdDOER4M3lJanZvM2VtTU1vSTNKc3h5NktxZWNjU2c0dWdvTGtYOXlSMnRvNC1HX3B0dms5NmRvYnRUaEtlSHFTdzdTOGswZDVWR3NmRmdNZlJVRXF4enpFX2Q5WUYzNXQwVDdNdlVGcVZtaDBzaEF3?oc=5)
+
+2026-12-24
+
+Source: [TV47 Digital](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGxFWHBDdmRSVmF2VXRod1R0RzRLendiNE5EczNaR1p3amxPTTR1c0dZZ3pWMmRHdUV3d2tGU21iUkNCZy1GR09KcFgwNUdDOER4M3lJanZvM2VtTU1vSTNKc3h5NktxZWNjU2c0dWdvTGtYOXlSMnRvNC1HX3B0dms5NmRvYnRUaEtlSHFTdzdTOGswZDVWR3NmRmdNZlJVRXF4enpFX2Q5WUYzNXQwVDdNdlVGcVZtaDBzaEF3?oc=5)
+
+---
 
 ### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
 

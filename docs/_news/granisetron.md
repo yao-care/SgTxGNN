@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZU
 <span class="news-basis">Link: “red eye” → predicted indication “conjunctivitis” (L5)</span>
 
 Source: [Digital Boom](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0alllbEF1eUFkYS1NUl9hYi1FZ2c1NWpyTDZJcDE5eE10dDZpVDl5N1hPMmhUTV9nQzF0akZ6U0haOWFjWnAwLTgwS1BDT0pVU0daRVBwdTdzdw?oc=5)
+
+---
+
+### [‘I had a complete mental breakdown’: Georgina Njenga opens up about her worst manic episode - TV47 Digital](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGxFWHBDdmRSVmF2VXRod1R0RzRLendiNE5EczNaR1p3amxPTTR1c0dZZ3pWMmRHdUV3d2tGU21iUkNCZy1GR09KcFgwNUdDOER4M3lJanZvM2VtTU1vSTNKc3h5NktxZWNjU2c0dWdvTGtYOXlSMnRvNC1HX3B0dms5NmRvYnRUaEtlSHFTdzdTOGswZDVWR3NmRmdNZlJVRXF4enpFX2Q5WUYzNXQwVDdNdlVGcVZtaDBzaEF3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [TV47 Digital](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGxFWHBDdmRSVmF2VXRod1R0RzRLendiNE5EczNaR1p3amxPTTR1c0dZZ3pWMmRHdUV3d2tGU21iUkNCZy1GR09KcFgwNUdDOER4M3lJanZvM2VtTU1vSTNKc3h5NktxZWNjU2c0dWdvTGtYOXlSMnRvNC1HX3B0dms5NmRvYnRUaEtlSHFTdzdTOGswZDVWR3NmRmdNZlJVRXF4enpFX2Q5WUYzNXQwVDdNdlVGcVZtaDBzaEF3?oc=5)
 
 ---
 

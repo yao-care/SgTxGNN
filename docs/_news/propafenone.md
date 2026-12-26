@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 
 ## Related News (50)
 
+### [83-year-old male with heart failure and low potassium needs transfer, Jeffersonville IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxObGkxN2VUVEQ3WldaaVFvQkhvdnRrRTF4UkZFWkpZbW14MzY3TkE5aVBybzk0cDNkenFFR3ZaSm5qLTQxT2h3UkUwajczbmFqN2NjMHZzZkxHXzRKbkwzZVA3UGE2NWFvLVJCUllkcndWSXdKelMxRVRpQndvZnI3blpnUjFrbDVERGZTeTA3RDJnWHlGTERMZWR6WC1fOG5hUW0wQ3ExVHpLZGJ5TkwxMXJNVHpCR3lyYk5XRlA4d3I0SmpWNGRHOGFyX0J5S1lzaVpqQlc3ejR3ME0y?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">low potassium</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxObGkxN2VUVEQ3WldaaVFvQkhvdnRrRTF4UkZFWkpZbW14MzY3TkE5aVBybzk0cDNkenFFR3ZaSm5qLTQxT2h3UkUwajczbmFqN2NjMHZzZkxHXzRKbkwzZVA3UGE2NWFvLVJCUllkcndWSXdKelMxRVRpQndvZnI3blpnUjFrbDVERGZTeTA3RDJnWHlGTERMZWR6WC1fOG5hUW0wQ3ExVHpLZGJ5TkwxMXJNVHpCR3lyYk5XRlA4d3I0SmpWNGRHOGFyX0J5S1lzaVpqQlc3ejR3ME0y?oc=5)
+
+---
+
 ### [Top 10 Diseases Killing the Most Australians: Dementia Now Causes One in 10 Deaths as Heart Disease Falls - International Business Times Australia](https://news.google.com/rss/articles/CBMihAFBVV95cUxNblJPb2J4RjdGRHJDMWNWTE9WakpFV05XVDItZjBka3Z2MExkQ1NVY2Q3bFJUTkd0VF9OelJvS2d3TjhCbW42SlItQ2V1aDZoOGZQcXlBd1JXSTktc0pINi0zVTZFWWpQLUZFOXVwZ1Y4czBvUUZkdVNWd0hpV0FEaE5sQWs?oc=5)
 
 2026-12-25 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">dementia</span>
@@ -47,6 +57,16 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMihAFBVV95cUxNblJPb2J4RjdGRHJDMWNWTE9WakpFV05XVDItZjBka3Z2MExkQ1NVY2Q3bFJUTkd0VF9OelJvS2d3TjhCbW42SlItQ2V1aDZoOGZQcXlBd1JXSTktc0pINi0zVTZFWWpQLUZFOXVwZ1Y4czBvUUZkdVNWd0hpV0FEaE5sQWs?oc=5)
+
+---
+
+### [‘I had a complete mental breakdown’: Georgina Njenga opens up about her worst manic episode - TV47 Digital](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGxFWHBDdmRSVmF2VXRod1R0RzRLendiNE5EczNaR1p3amxPTTR1c0dZZ3pWMmRHdUV3d2tGU21iUkNCZy1GR09KcFgwNUdDOER4M3lJanZvM2VtTU1vSTNKc3h5NktxZWNjU2c0dWdvTGtYOXlSMnRvNC1HX3B0dms5NmRvYnRUaEtlSHFTdzdTOGswZDVWR3NmRmdNZlJVRXF4enpFX2Q5WUYzNXQwVDdNdlVGcVZtaDBzaEF3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [TV47 Digital](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGxFWHBDdmRSVmF2VXRod1R0RzRLendiNE5EczNaR1p3amxPTTR1c0dZZ3pWMmRHdUV3d2tGU21iUkNCZy1GR09KcFgwNUdDOER4M3lJanZvM2VtTU1vSTNKc3h5NktxZWNjU2c0dWdvTGtYOXlSMnRvNC1HX3B0dms5NmRvYnRUaEtlSHFTdzdTOGswZDVWR3NmRmdNZlJVRXF4enpFX2Q5WUYzNXQwVDdNdlVGcVZtaDBzaEF3?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles
 <span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1U0ajRqUjRzMUFMWHJTU29RZi0tTzQyOExXbkdaeU9KVFNSU0JKcFlXSE95M2pnZWRYaUxLVmJUelNraTVNMlRqZThYZ3lwYU53SUc2ak5RcHlFdDRDbVc3ZFJPWUcwZTIwMG1PNWJJZUl6VUVMVmx2QkJMQnpBbU8wazB2bjJrLWNyWEhxNWhHNU5hYVFRbUNodGFYeEpzelJGeTZhNA?oc=5)
-
----
-
-### [Ultraprocessed food consumption associated with risk of heart failure, study finds](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwYkJRVjdXX0p4Y3lYbUlLZVJrdmVqUmNZZmpRc2x4UXlfX091aUhtU1hUd0gwWUVocGpoOFNadHZ2cXVMdTBRT25lZ1J4YUNYNmZTaVJ5WEdvMy1W?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwYkJRVjdXX0p4Y3lYbUlLZVJrdmVqUmNZZmpRc2x4UXlfX091aUhtU1hUd0gwWUVocGpoOFNadHZ2cXVMdTBRT25lZ1J4YUNYNmZTaVJ5WEdvMy1W?oc=5)
-
----
-
-### [Japan-funded beds and cardiac equipment now in use at OKEU Hospital - St. Lucia Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHZvaURxWGJxdklxdHVRT1VIOWNJVEVFeDhzeXEwRVBKTFE1RkJRRC1YT05jR2RRZlB6a3Z2ZjJMc0hYU2JNQXZ2bjg0TnNBZV9ic0QwcmlBeHlhM3QybkNHNGMyMDZ1Ukc2WkxsXzcxZktLUmYyU2MxeUdVdEV3bkx4TlE3RUQxc2hRRkNVM3E0bVBnLU1GVjVVSUxXRnZhMy11cVUzV1JJUXRi?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cardiac</span>
-
-<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [St. Lucia Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHZvaURxWGJxdklxdHVRT1VIOWNJVEVFeDhzeXEwRVBKTFE1RkJRRC1YT05jR2RRZlB6a3Z2ZjJMc0hYU2JNQXZ2bjg0TnNBZV9ic0QwcmlBeHlhM3QybkNHNGMyMDZ1Ukc2WkxsXzcxZktLUmYyU2MxeUdVdEV3bkx4TlE3RUQxc2hRRkNVM3E0bVBnLU1GVjVVSUxXRnZhMy11cVUzV1JJUXRi?oc=5)
 
 ---
 

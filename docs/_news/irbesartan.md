@@ -47,6 +47,16 @@ Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95c
 
 ---
 
+### [92-year-old man with hypertension and low blood pressure, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+---
+
 ### [Sildenafil for PAH: Pulmonary Arterial Hypertension Review - View UM66xPPFC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
 
 2026-12-24 <span class="news-drug-tag">Sildenafil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
@@ -524,16 +534,6 @@ Source: [GreaterGood](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhW
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
-
----
-
-### [Long-Term Smoking Cessation Linked to Reduced Risk of Diabetic Microvascular Complications: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYi13c3NESzNwMXNOUDZ6Zi00eEJHZUdGR0xMZVNROXdQRGtjSm1WSU1ZZmFzWXFlQjhZWWhrWXpMaTQ4TTZIb1N2ZDRJNGRIdmp2Z2FGbHVCN2VrSnp6VmJqa25ja3JyWTZURm84SEduRTc1eUp0Q2NfaldZRFJuaGxGYVF4dUdELV9IYlIyelN3b1Y2UDgzQWVwUjB5bmRWMkZjcGhjU3gyYXJyaWc0a2p1TVJWNkpZLWxLRE1GUTRXM2ZHckFGSU03TGdOR2RjaEJMR29xMnh3ZG5OM1pyVkZQRnRjRmNhczlKMHBrVdIB9AFBVV95cUxORXh1bk5JWGtscUZZdzVQanlNSTFVR1BFZkZUOGl4cjRtR0ZTTEdacjVoRlRCOXZrWjE0aG9hUXBHbmpYSEYyZ2VjbV9KZy1zRU1NZDBmRFl5TzFvSnNna3N2blV3X3pWS2QyYTk4aTc3X21Fa0lGUGktbC14MEx0ZU9zMWJxZklwYUVtYjlULVpRWkZPX0wyR0c2X0J3c25wX1Byc2l3Q0FYM0cwTzQwOEFsT0lwLTFUYl9RQW9KVXg1bXVQaENqRnF4YUoyeE9OaTlRY0JQUWFsTHlmam1XVTFVRXJBcDhMbTZJckdHMEQxVm9L?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYi13c3NESzNwMXNOUDZ6Zi00eEJHZUdGR0xMZVNROXdQRGtjSm1WSU1ZZmFzWXFlQjhZWWhrWXpMaTQ4TTZIb1N2ZDRJNGRIdmp2Z2FGbHVCN2VrSnp6VmJqa25ja3JyWTZURm84SEduRTc1eUp0Q2NfaldZRFJuaGxGYVF4dUdELV9IYlIyelN3b1Y2UDgzQWVwUjB5bmRWMkZjcGhjU3gyYXJyaWc0a2p1TVJWNkpZLWxLRE1GUTRXM2ZHckFGSU03TGdOR2RjaEJMR29xMnh3ZG5OM1pyVkZQRnRjRmNhczlKMHBrVdIB9AFBVV95cUxORXh1bk5JWGtscUZZdzVQanlNSTFVR1BFZkZUOGl4cjRtR0ZTTEdacjVoRlRCOXZrWjE0aG9hUXBHbmpYSEYyZ2VjbV9KZy1zRU1NZDBmRFl5TzFvSnNna3N2blV3X3pWS2QyYTk4aTc3X21Fa0lGUGktbC14MEx0ZU9zMWJxZklwYUVtYjlULVpRWkZPX0wyR0c2X0J3c25wX1Byc2l3Q0FYM0cwTzQwOEFsT0lwLTFUYl9RQW9KVXg1bXVQaENqRnF4YUoyeE9OaTlRY0JQUWFsTHlmam1XVTFVRXJBcDhMbTZJckdHMEQxVm9L?oc=5)
 
 ---
 

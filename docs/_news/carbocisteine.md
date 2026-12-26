@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 
 ## Related News (50)
 
+### [ROLAND (2027) Movie Trailer: A Schlager Singer Battles Hidden Lung Disease to Save His Career](https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTFEMHVWbUF3NTBtVVdiRkdhX3huZ1JBaDhCYzBGVkNuN01ZSDNkVE94WmRhbzdtQndITUs5NEM4S2NQY3hSVXVINlJpU0tSSDVkQmNZUG9VSHR4UjJiOGl3VWpvTlpLbGFqUzllTXBFUFBaajlNU2VqLVdqa0ZVX1R6Ny13MDVIcWJVWGc4b3pmeUJrYnhsZkdYRzBNejdkY09LWDBMYkswcmdWeEhMal94b9IBuAFBVV95cUxQYVNaRENkYzkyY251M0JCYlJFcFVxZE11WWEtV2RkWTRTUU4weXB4STN2VlhOU1JCU2pobnVQekphS0NVbUlhX0pnRHItRkVINl9ZSjJuU0s0TW9ZUlVKUUktdXBIc01YWXh2aGNlSk5QNzl4dndlb2VXWl91VEFnc2ljeWxyVG9IRE9pY1doUjZnbWNfQ0pjMzNjb2dNNFpnZ0NKSW9wSXcwWTBYNWtDbkxjeEtObDh4?oc=5)
+
+2026-12-26 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → original (approved) indication</span>
+
+Source: [Film-Book.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTFEMHVWbUF3NTBtVVdiRkdhX3huZ1JBaDhCYzBGVkNuN01ZSDNkVE94WmRhbzdtQndITUs5NEM4S2NQY3hSVXVINlJpU0tSSDVkQmNZUG9VSHR4UjJiOGl3VWpvTlpLbGFqUzllTXBFUFBaajlNU2VqLVdqa0ZVX1R6Ny13MDVIcWJVWGc4b3pmeUJrYnhsZkdYRzBNejdkY09LWDBMYkswcmdWeEhMal94b9IBuAFBVV95cUxQYVNaRENkYzkyY251M0JCYlJFcFVxZE11WWEtV2RkWTRTUU4weXB4STN2VlhOU1JCU2pobnVQekphS0NVbUlhX0pnRHItRkVINl9ZSjJuU0s0TW9ZUlVKUUktdXBIc01YWXh2aGNlSk5QNzl4dndlb2VXWl91VEFnc2ljeWxyVG9IRE9pY1doUjZnbWNfQ0pjMzNjb2dNNFpnZ0NKSW9wSXcwWTBYNWtDbkxjeEtObDh4?oc=5)
+
+---
+
 ### [Warning of increased risk of stroke, heart attack, and respiratory failure during days of intense cold.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
 
 2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
@@ -42,6 +52,26 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+---
+
+### [“Thought It Was Just Age...” If You Get Short of Breath Climbing Stairs, Suspect COPD](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “copd” → original (approved) indication</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
+
+---
+
+### [Dean Martin Cause of Death Revealed After King of Cool Died on Christmas Day Aged 78 Following Emphysema and Lung Cancer](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFZaTVp5NkROVkM3TVhHYTdsWHJwYjltM0lRdzloWmhlYXVmR3JUWURmZkRVdHVOU3c0dzR5alNJRGxnMXB4R3BsWlFvQmhoUVVDQzkydlJSVjFWTmxWZnQzNE5vZlBYeXFiMXNMS3dVZVNSRndFRTZsU2FWNDFaOUs5TjBlNUpWTmxJRUotYXB6Y2VzN0NSQXVob29sLXhkaEdZT1k2NmxxX2NRMzYxbS1qbnJ5MUNyc1ZPYnhIbkxYSElXcU9HX2ZyUXZOeWs3d1dEbDJfLThiQVE0bG5V?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">emphysema</span>
+
+<span class="news-basis">Link: “emphysema” → original (approved) indication</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFZaTVp5NkROVkM3TVhHYTdsWHJwYjltM0lRdzloWmhlYXVmR3JUWURmZkRVdHVOU3c0dzR5alNJRGxnMXB4R3BsWlFvQmhoUVVDQzkydlJSVjFWTmxWZnQzNE5vZlBYeXFiMXNMS3dVZVNSRndFRTZsU2FWNDFaOUs5TjBlNUpWTmxJRUotYXB6Y2VzN0NSQXVob29sLXhkaEdZT1k2NmxxX2NRMzYxbS1qbnJ5MUNyc1ZPYnhIbkxYSElXcU9HX2ZyUXZOeWs3d1dEbDJfLThiQVE0bG5V?oc=5)
 
 ---
 
@@ -502,36 +532,6 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPa
 <span class="news-basis">Link: “lung disease” → original (approved) indication</span>
 
 Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
----
-
-### [Respiratory diseases are leading immediate cause of death in people with progressive neurodegenerative disorders - Medical Xpress](https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3NIRVdrdDVMM25WWU1CcHZLcDZsOTkwMjFKRGJpRXlzaHhSYllOeWYwQnFrdWlDWjlRYktVQWtaYWE3VnhOXzU3ZVlxUHQwYTZmZHlGaGRZNnNwOWx4UDA1QkVIZjFwU0w2WXM0em5mYTE5bGo4cXk3SF9BaDJUX0p1TUtlZ0FPTlEtdzVnanB4M1d2ODl2Ml9UOA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">neurodegenerative</span> <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3NIRVdrdDVMM25WWU1CcHZLcDZsOTkwMjFKRGJpRXlzaHhSYllOeWYwQnFrdWlDWjlRYktVQWtaYWE3VnhOXzU3ZVlxUHQwYTZmZHlGaGRZNnNwOWx4UDA1QkVIZjFwU0w2WXM0em5mYTE5bGo4cXk3SF9BaDJUX0p1TUtlZ0FPTlEtdzVnanB4M1d2ODl2Ml9UOA?oc=5)
-
----
-
-### [Review Examines Uric Acid, Inflammation and Calcification in CKD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2hqOUJGUTFOUnZKMnJELXBsdzBxRzhmNnloLUtEYXdGdFlUVFR5M1Jvc0FfX3V5NGdqTkU3V1VLWUJJQXpxWUZKQjhUSmFmNXVZQ3dCMkdlcDd0UVZrSDVLcldYbk5EVGJ4WkxiMGJzV0pxVkFOZGJCbUszNjd4NU0tT2F1dS1SaVJWQVZrdklSUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2hqOUJGUTFOUnZKMnJELXBsdzBxRzhmNnloLUtEYXdGdFlUVFR5M1Jvc0FfX3V5NGdqTkU3V1VLWUJJQXpxWUZKQjhUSmFmNXVZQ3dCMkdlcDd0UVZrSDVLcldYbk5EVGJ4WkxiMGJzV0pxVkFOZGJCbUszNjd4NU0tT2F1dS1SaVJWQVZrdklSUQ?oc=5)
-
----
-
-### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lung disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “lung disease” → original (approved) indication</span>
-
-Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
 
 ---
 

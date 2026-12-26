@@ -3,9 +3,9 @@ layout: default
 title: "thrombocytopenia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about thrombocytopenia. 5 articles, 1 related drugs."
+description: "Health news about thrombocytopenia. 6 articles, 1 related drugs."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # thrombocytopenia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about thrombocytopenia?">
-<strong>thrombocytopenia</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>thrombocytopenia</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “thrombocytopenia” an
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Novartis closes out 2026 with another late-stage failure in immune thrombocytopenia](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnlUSExKd3JMc0NwT1lNOWhUcG5ldWM3cWh5SmVScUhCUk10UXU4TkJMcGwxeHNoUnJxVkNyV24zQUx0YVNnQlMzSUxCc3FRMGc3SXlMSWc4UFBwalQwNHNCN2xsQmY3NkpvanNCMjFjNWJsMndESkcxSGJ5WUNPc0VQdExvbjBNUXNrdEpKWWpZdjJtbTB2RjktOTlGSnhhZ2pVc2UwbFB2Z1FaLUV3NzZKaXBnQlRHNmtmZFdrS1JUSHc?oc=5)
+
+2026-12-21
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnlUSExKd3JMc0NwT1lNOWhUcG5ldWM3cWh5SmVScUhCUk10UXU4TkJMcGwxeHNoUnJxVkNyV24zQUx0YVNnQlMzSUxCc3FRMGc3SXlMSWc4UFBwalQwNHNCN2xsQmY3NkpvanNCMjFjNWJsMndESkcxSGJ5WUNPc0VQdExvbjBNUXNrdEpKWWpZdjJtbTB2RjktOTlGSnhhZ2pVc2UwbFB2Z1FaLUV3NzZKaXBnQlRHNmtmZFdrS1JUSHc?oc=5)
+
+---
 
 ### [Scientists identify additional risk factors for bleeding in dogs with thrombocytopenia - Ветеринария и жизнь](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUTNFamdZVUFiVlVXRUd0Y3VBeGd5OHgwVEVsRnVVZVc5c0FWZXZCaGtiNW8xai1ZZXE5WVpHTTNScjNlU2ZqRUtWTzM5bTNyaGwtWW1ZOGJjek9qSTk5eWNBaTJKN3dkUnJ2cXBBRGtNZmZjOExXaGgxV29hS0RiMmRVZGRVbkxfcnNQTjVBc3d1NW1zMko0VHBFbHdFVDd4NFRlakY5cVFDVUhzcXE4S3FIQ2ZCeGJhaTlEWQ?oc=5)
 

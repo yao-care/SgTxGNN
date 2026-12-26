@@ -3,7 +3,7 @@ layout: default
 title: "hypothyroidism (thyroid disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hypothyroidism (thyroid disease). 10 articles, 1 related drugs."
+description: "Health news about hypothyroidism (thyroid disease). 11 articles, 1 related drugs."
 permalink: /news/thyroid-disease/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about hypothyroidism (thyroid disease)?">
-<strong>hypothyroidism (thyroid disease)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>hypothyroidism (thyroid disease)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “hypothyroidism” and 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Hypothyroidism Cohort Shows Psychiatric Diagnosis Patterns Vary by Age and Sex](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWko2VllUb2k2VmR6ek1Zc2huOEFaaHFPamxMTVVIN3dNNElxcnVLbjZ0YzNKeEEwYUpqUjhMWjlXeWtkbl91WTVqaEV4MGtBaW4zNVBSSTVPNm5GTkJBS1ktODJ4b2luX2lFS2JGSGRic0l5RUxfOFBia1ZKU05uZVI4eE51LUxRZkMwUUQzb0xicTJ6bW1ITGZyeXRkR0E4MTJuTzdR?oc=5)
 
 2026-12-26
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWko2VllUb2k2VmR6ek1Zc2huOEFaaHFPamxMTVVIN3dNNElxcnVLbjZ0YzNKeEEwYUpqUjhMWjlXeWtkbl91WTVqaEV4MGtBaW4zNVBSSTVPNm5GTkJBS1ktODJ4b2luX2lFS2JGSGRic0l5RUxfOFBia1ZKU05uZVI4eE51LUxRZkMwUUQzb0xicTJ6bW1ITGZyeXRkR0E4MTJuTzdR?oc=5)
+
+---
+
+### [Five-Millimeter Cutoff Better Predicted Node Metastasis in Differentiated Thyroid Cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTc0TWFwa1pkQXRUWjU1WGdUdlVSV0trS2pfWHdxM082TndHMzREVHk0Q0pjd1NPc2xTNl92ZmdtYnY0T19lak81NmxVcWtfWFdvRllyNFBpeTA5V3VpUmRpcUtpNlVGNUc3SVZaNnQ1UWtnOTFMWDJBdDl1RW9wN3plWlZuTVBReG1FQmdic0VMZGNUVHR0ZDBRdW5FaUEyaEV3Zm45MHNLX3RSM1pOTmdyTQ?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTc0TWFwa1pkQXRUWjU1WGdUdlVSV0trS2pfWHdxM082TndHMzREVHk0Q0pjd1NPc2xTNl92ZmdtYnY0T19lak81NmxVcWtfWFdvRllyNFBpeTA5V3VpUmRpcUtpNlVGNUc3SVZaNnQ1UWtnOTFMWDJBdDl1RW9wN3plWlZuTVBReG1FQmdic0VMZGNUVHR0ZDBRdW5FaUEyaEV3Zm45MHNLX3RSM1pOTmdyTQ?oc=5)
 
 ---
 

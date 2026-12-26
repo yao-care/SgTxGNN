@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma. 20 articles, 4 related drugs."
+description: "Health news about melanoma. 28 articles, 4 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>20 news articles</strong> and 4 related drugs.
+<strong>melanoma</strong> currently has <strong>28 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,71 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (20)
+## Related News (28)
+
+### [Family of late Northumberland mum who battled melanoma takes on Boxing Day dip - Chronicle Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZW53c3NRUzR5VlRTUm1kTGtGYzdoVVlEUmJGSTlJSWE0VlZQX3RpYU5pYnRWV2d3NTIwODF4dW12dVk3OEI4YlZ5UUhkVXRPbG9Ub0h4SldHdkYwcE1iYkI2anBaMXdlZVJYanlCZXVVMUZOWk13Q3VmNDRTcVpUbFpRcnpad1VRWC1MSldkSlpXVDNKUkRPNGQ1V1TSAaIBQVVfeXFMTWRPVVVmdFJFR0NIOUFfWThPa0N2NkxNTmJrU2VsVmtNRFUyNUpMWkp4RzBBTUVEaS01MjFoVDFUanUwa2RiN3RjNi14bmtNOG1lZ3JWeU0zYTJLb0htMVFwaDdoNHhlakpib2U2djRxMEJsTFZURC1Kb3hEU0xaYVNGbXNkOS1GYzU4MlMxZ1FlR2djdVEtY1RsLWR6dFREY3d3?oc=5)
+
+2026-12-26
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZW53c3NRUzR5VlRTUm1kTGtGYzdoVVlEUmJGSTlJSWE0VlZQX3RpYU5pYnRWV2d3NTIwODF4dW12dVk3OEI4YlZ5UUhkVXRPbG9Ub0h4SldHdkYwcE1iYkI2anBaMXdlZVJYanlCZXVVMUZOWk13Q3VmNDRTcVpUbFpRcnpad1VRWC1MSldkSlpXVDNKUkRPNGQ1V1TSAaIBQVVfeXFMTWRPVVVmdFJFR0NIOUFfWThPa0N2NkxNTmJrU2VsVmtNRFUyNUpMWkp4RzBBTUVEaS01MjFoVDFUanUwa2RiN3RjNi14bmtNOG1lZ3JWeU0zYTJLb0htMVFwaDdoNHhlakpib2U2djRxMEJsTFZURC1Kb3hEU0xaYVNGbXNkOS1GYzU4MlMxZ1FlR2djdVEtY1RsLWR6dFREY3d3?oc=5)
+
+---
+
+### [Review Finds Uneven Melanoma Prevention Knowledge and Diagnostic Skills in Medical Students](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVViRWEybExYX2F1TFowSGFOTTRzUGdremFJOUtJdUJJbC1fU1IzM1NRdUlXcG1iT1RIczZXbDNkTmR2NHdBekFfQWVYSHRjVTRxeWE3aGQxSXV2Y2VpdkdMUWVvTHVrZjFJcDBxUGtoUDlEeTRYa3NRaTN1SFd5RjJsdnhrR2N3b3RzdnBZWTRVY2FYY0YzcEkyWmxqMUhvMmdaQmU2YzN6SVFiOGZMbVFzblFBcUE?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVViRWEybExYX2F1TFowSGFOTTRzUGdremFJOUtJdUJJbC1fU1IzM1NRdUlXcG1iT1RIczZXbDNkTmR2NHdBekFfQWVYSHRjVTRxeWE3aGQxSXV2Y2VpdkdMUWVvTHVrZjFJcDBxUGtoUDlEeTRYa3NRaTN1SFd5RjJsdnhrR2N3b3RzdnBZWTRVY2FYY0YzcEkyWmxqMUhvMmdaQmU2YzN6SVFiOGZMbVFzblFBcUE?oc=5)
+
+---
+
+### [Machine Learning-Assisted Multispectral, Hyperspectral, and Autofluorescence Imaging for Melanoma Detection: A Systematic Review and Diagnostic Test Accuracy Meta-Analysis](https://news.google.com/rss/articles/CBMisAJBVV95cUxOMnk1ZFEtNW1HdDFaRUttU25nMFpIUlZkNGxlb2hWQVNtcXdIZnQxQ3A0MUZERUFKQTdJdnA4b0gwSlJYV2tYVWo2WDFZQ3dkYzZxZk13dmg2dE5lVVBqRzl6QV9HM0xVR2h4M0MteGZCMUpvQWNzdVNpRTJ2RzdTNGVfSjRGUTVrVVkzaFBPUDBBNFh2NWlaNGdVWWlBSUsyTXcxRlRZYWdMVTdCS2M4VmFiRldfMmxrdGpiblBxQlJSQ0c2TVkzWTA0QlZydjNUZVBuRHBqNlhDNDhwS21kNk5YeTdUS0RRTEx4T29kclh6YkJUU2JPX3JyRzNLR3RfUzc5N3VBaExlUWY3NEN0UWdqSjYybk5PTnV0QVQybGh1d3dPLXJLaG9RcjF3LWNY?oc=5)
+
+2026-12-26
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisAJBVV95cUxOMnk1ZFEtNW1HdDFaRUttU25nMFpIUlZkNGxlb2hWQVNtcXdIZnQxQ3A0MUZERUFKQTdJdnA4b0gwSlJYV2tYVWo2WDFZQ3dkYzZxZk13dmg2dE5lVVBqRzl6QV9HM0xVR2h4M0MteGZCMUpvQWNzdVNpRTJ2RzdTNGVfSjRGUTVrVVkzaFBPUDBBNFh2NWlaNGdVWWlBSUsyTXcxRlRZYWdMVTdCS2M4VmFiRldfMmxrdGpiblBxQlJSQ0c2TVkzWTA0QlZydjNUZVBuRHBqNlhDNDhwS21kNk5YeTdUS0RRTEx4T29kclh6YkJUU2JPX3JyRzNLR3RfUzc5N3VBaExlUWY3NEN0UWdqSjYybk5PTnV0QVQybGh1d3dPLXJLaG9RcjF3LWNY?oc=5)
+
+---
+
+### [Rare Colon Melanoma Case Highlights Diagnostic and Treatment Challenges](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmNQU2Rfek9FYjRyUkVWZG5fSDQ1RXJtRURwZHFhT3BlTFR3WWRqclBweVpDbF9idFFqWW9mYkY3Y0pGYW4xTlhFRmU0THJzUy1Mb0E4LWZNWmpITWJhVXBzVXpucFU4VXk0MFZJUkFKbllpTnd2aUxpcUFNN2JzOTlSbDRZell6dnpGZjVXVXJfcE1VYUFVdE4xRkQ?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmNQU2Rfek9FYjRyUkVWZG5fSDQ1RXJtRURwZHFhT3BlTFR3WWRqclBweVpDbF9idFFqWW9mYkY3Y0pGYW4xTlhFRmU0THJzUy1Mb0E4LWZNWmpITWJhVXBzVXpucFU4VXk0MFZJUkFKbllpTnd2aUxpcUFNN2JzOTlSbDRZell6dnpGZjVXVXJfcE1VYUFVdE4xRkQ?oc=5)
+
+---
+
+### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
+
+2026-12-26
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
+
+---
+
+### [A personalized vaccine from Moderna reduces melanoma recurrence in an advanced trial - Aurora Israel](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdjZLM0JWaE1NVlNkRXo3MkJSeVNlQmh2X21QNmF6RXR1MmZEVzNEMVFwTm5HT01kUTc2b1lWMHdkcXZwY3o1LVpLakp3VGVRZXdBX1ROT0dDWXFvUTduLXEyZXVYMmJBZWttMDE5dU5UZGFReWpsbU56NW1EUUxXRzdNSXV2VmhFWGZYMEVLWGtOMFIwenhQQ3F5RTB5azJ1d1VNX3FaeERFUlRKa0dCVkRnck9XRW9oSnh3ZkRsMA?oc=5)
+
+2026-12-26
+
+Source: [Aurora Israel](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdjZLM0JWaE1NVlNkRXo3MkJSeVNlQmh2X21QNmF6RXR1MmZEVzNEMVFwTm5HT01kUTc2b1lWMHdkcXZwY3o1LVpLakp3VGVRZXdBX1ROT0dDWXFvUTduLXEyZXVYMmJBZWttMDE5dU5UZGFReWpsbU56NW1EUUxXRzdNSXV2VmhFWGZYMEVLWGtOMFIwenhQQ3F5RTB5azJ1d1VNX3FaeERFUlRKa0dCVkRnck9XRW9oSnh3ZkRsMA?oc=5)
+
+---
+
+### [Itch Receptor Emerges as Potential Melanoma Drug Target](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzRZajQ2M3pMSjVsODBkT2F6MWhwcHB4RjBaYVVPRnlwb2dZM2JWb3A1U25vOWhyaGh3MEh5Y1FDX1lIcGRYMEV2YUhueFcxR3RxeDdGOTBkOGJ3SGNUZEFJZ1RHYXAyamFySVRwamVFbG1BdGVSOVBneTcyU0x2aXkwZ1h2cVZUcUhxYTVYTjBSYk1KdHc2VnlUbG9CcUxzM2c?oc=5)
+
+2026-12-25
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzRZajQ2M3pMSjVsODBkT2F6MWhwcHB4RjBaYVVPRnlwb2dZM2JWb3A1U25vOWhyaGh3MEh5Y1FDX1lIcGRYMEV2YUhueFcxR3RxeDdGOTBkOGJ3SGNUZEFJZ1RHYXAyamFySVRwamVFbG1BdGVSOVBneTcyU0x2aXkwZ1h2cVZUcUhxYTVYTjBSYk1KdHc2VnlUbG9CcUxzM2c?oc=5)
+
+---
+
+### [Pfizer May Face Viagra Melanoma Lawsuits Next Year - Top Class Actions](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG1heTBWNzFnR3JCX29DZG1fV0M2MkhUMDJuaHJpQkdMdWViX3RNOE44MFZzUFFDYXg1X1pYQThWUjZiUHgxZlp5czhXNkpfT0ZkSzZaOVRQa1hCNEFfampiaDJ1QW5xQTllZFAwNlQ4cmo3YVRDbXBwQWRWMTJDSTVkaHpEUm44N2M2QmUtZEY3U2VBRlJlLVhZWXF6UFpOcHVxYWRVdmNsaVBfM2FHeVV3?oc=5)
+
+2026-12-25
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG1heTBWNzFnR3JCX29DZG1fV0M2MkhUMDJuaHJpQkdMdWViX3RNOE44MFZzUFFDYXg1X1pYQThWUjZiUHgxZlp5czhXNkpfT0ZkSzZaOVRQa1hCNEFfampiaDJ1QW5xQTllZFAwNlQ4cmo3YVRDbXBwQWRWMTJDSTVkaHpEUm44N2M2QmUtZEY3U2VBRlJlLVhZWXF6UFpOcHVxYWRVdmNsaVBfM2FHeVV3?oc=5)
+
+---
 
 ### [Primary Anorectal Malignant Melanoma: A Case Report and Review of the Literature](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdfdWduN0IxNnptS1l4d2J5TkZsSlRVMl93LTZPejNzYThKTlA2NkhMQk1STE5DalZuLWxmQkYtVldEdHZVZDE0UG9LMkN0dDZjTEdGUW9saE9OSi1wS1NXSUp2V3lGdmV6RU52MjQ3bHVFX2RXYktBbUdnVTMxbUJNMjRLUDJ6Y29ENXNLVkRNbGdaa0pYX1hFejR5cDRQRWxib0VsS21CWGVtWjBYd2U3SU9TQldHX0E?oc=5)
 

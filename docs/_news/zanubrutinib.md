@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Zanubrutinib?">
-<strong>Zanubrutinib</strong> currently has <strong>29 news articles</strong>, with 6 predicted indications.
+<strong>Zanubrutinib</strong> currently has <strong>31 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (31)
+
+### [Study links chemotherapy plus radiation to longer survival in early mantle cell lymphoma—but cannot prove radiation caused the benefit - Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnVuUUVNN2pRbmtyRWx1clRTU3E1enF3dHFGemhfQWx0VEF0S3pGQjRWa2o5ekl3WXBiTnk4RFdjYUpQelN0NjhmV2NLMmlzcF9rVG1IQ2RSejRabWN3VXlfa21ZMktubXljSUhkRmJ0Nlg5ZUtBcWgyNWNmLUE5cDVxZFpWb1c1bVhqbVRlTFc4WlFDYm9pT3J3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">chemotherapy</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnVuUUVNN2pRbmtyRWx1clRTU3E1enF3dHFGemhfQWx0VEF0S3pGQjRWa2o5ekl3WXBiTnk4RFdjYUpQelN0NjhmV2NLMmlzcF9rVG1IQ2RSejRabWN3VXlfa21ZMktubXljSUhkRmJ0Nlg5ZUtBcWgyNWNmLUE5cDVxZFpWb1c1bVhqbVRlTFc4WlFDYm9pT3J3?oc=5)
+
+---
 
 ### [Miguel Bronchud: End of Methotrexate for CNS Prophylaxis in Diffuse Large B-Cell Lymphoma?](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBcFBKSEN6aEgxa2dIUW1zS1Axc1NMeG1TbW1iQjlBT3dOMi1LdXpFNWdaeUVzMVcwckJEdVdkVlRLbTlEOXAyQjV4QkJpVWstT251WlVOdHh6ZGZaOWF6NUtR?oc=5)
 
@@ -57,6 +67,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBcFBKSEN
 <span class="news-basis">Link: “mantle cell lymphoma” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmlXMThDYzVWYlJFNXZkNGs2aFZTUTUzX0xWbGI4c1EzQklUSlFIdXdSVjFBcVVqcmVRelotaHZuR1Y3ODB5ck9KV3l5c2plc1Z0cF9PdkwzNUE0bjBwZXc3QXFVQnlxRDUySVRjc2F5OGdmNnNRYTl4YjdJZTY3X01KcHdJUk5hdzduUGtKei01eWZZZGtOUm94QmlQT21xeUE?oc=5)
+
+---
+
+### [From Mantle Cell Lymphoma to Half-Marathon Finisher - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxONWFTSG9wZ3JCc0tPU2VGcFkzTGRCUnJycDd4Y19QWTUwS1JoZzJRclpqbmh6RDV4bE91eGVKUjhnZEpQWjM0OWZ2TXJwNm5fWDdJMGZYcFJ0blpqcDRfdldzcVo0NTREVFpoV0pDOGl4VjRzWlFJQzRzczc2VGhZT1pRNG9iQ3NuakdEU3JBWkVjOEpqMVZTMjJVLWZBa0k0c000OTZIOW5HS1VYMjYwb0xaVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxONWFTSG9wZ3JCc0tPU2VGcFkzTGRCUnJycDd4Y19QWTUwS1JoZzJRclpqbmh6RDV4bE91eGVKUjhnZEpQWjM0OWZ2TXJwNm5fWDdJMGZYcFJ0blpqcDRfdldzcVo0NTREVFpoV0pDOGl4VjRzWlFJQzRzczc2VGhZT1pRNG9iQ3NuakdEU3JBWkVjOEpqMVZTMjJVLWZBa0k0c000OTZIOW5HS1VYMjYwb0xaVQ?oc=5)
 
 ---
 

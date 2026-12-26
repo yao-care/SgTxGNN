@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketamine. 1 predicted indications."
 permalink: /news/ketamine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-26
 ---
 
 # Ketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Ketamine?">
-<strong>Ketamine</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Ketamine</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Ketamine May Ease Long COVID Brain Fog And Fatigue, Early Trial Finds - Yahoo Health](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaVJlenQ3eUNZcmJMU3J0QzBkQjN1QTFac0VRN3FCRER5UVA2OWFDZGFsUkJod3BVNGotVjFRcms2TVJBMUJ1a05Mbk5XazkxaGpWQ21XMUNYMVdRRWp3aEZfeGQyLWdCckFQUXhPTkVJX1owMzdMUTBUQ01oWXFfS1pHUmZhcXE0NjlZLWhpcnp0WTlVZjVaT0xnZFl0V3k0VkExbQ?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Ketamine</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaVJlenQ3eUNZcmJMU3J0QzBkQjN1QTFac0VRN3FCRER5UVA2OWFDZGFsUkJod3BVNGotVjFRcms2TVJBMUJ1a05Mbk5XazkxaGpWQ21XMUNYMVdRRWp3aEZfeGQyLWdCckFQUXhPTkVJX1owMzdMUTBUQ01oWXFfS1pHUmZhcXE0NjlZLWhpcnp0WTlVZjVaT0xnZFl0V3k0VkExbQ?oc=5)
+
+---
 
 ### [Ketamine as a Friend or Foe to the Heart: A Review of the Literature](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYzNQS09Ja0pNbm9GcHVGeHdqTVpwX3ZlV1VoaURIcTY1d1BCMTB1a2txaDNJcFUxbWYtQllNZmJqeks1UnRncktlZE11c1lvekJwUGUwc2NGRGtoQ1FORzRhb1RFTnlYNk9NNjE1d0R5WUxpNE5nQlE4RkFxR1drZDBFUUxBNVNvTzBvZnVPZmNXbzZvanYzTGxKekl0eURyLWJUV28xSDdIZw?oc=5)
 

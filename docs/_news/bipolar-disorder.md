@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "bipolar (bipolar disorder) News"
+title: "manic depression (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 20 articles, 3 related drugs."
+description: "Health news about manic depression (bipolar disorder). 21 articles, 3 related drugs."
 permalink: /news/bipolar-disorder/
 last_modified_at: 2026-12-26
 ---
 
-# bipolar (bipolar disorder) News
+# manic depression (bipolar disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about manic depression (bipolar disorder)?">
+<strong>manic depression (bipolar disorder)</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “bipolar” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “manic depression” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -38,13 +38,21 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Person with bipolar disorder in mental crisis near Detroit, Detroit MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQN3dTcGlXZ2k0SFdLTGRZTDVraTM3dE9EZldpeGhvdmNhRVpqT19zMm1NY2d6RmtvVFNRSGdjQUpCVkRyWVA3ZklJSzQwUzB5WFR3TTF2d2h4NElhczMyV1FUX25uY3pwWkJrd3ZBNThfN0lKcXlyUnZyU2ZyVjg5UmJMX2xaOFVkSWlEcG9kZHRNOExQQlVrcDVMSEVIU1lmV2Y1TFNvUmpFZ2F3cUU5SV9KdC1zNzVuN0Jta0pjWmY4ODd5Tnc?oc=5)
 
 2026-12-25
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQN3dTcGlXZ2k0SFdLTGRZTDVraTM3dE9EZldpeGhvdmNhRVpqT19zMm1NY2d6RmtvVFNRSGdjQUpCVkRyWVA3ZklJSzQwUzB5WFR3TTF2d2h4NElhczMyV1FUX25uY3pwWkJrd3ZBNThfN0lKcXlyUnZyU2ZyVjg5UmJMX2xaOFVkSWlEcG9kZHRNOExQQlVrcDVMSEVIU1lmV2Y1TFNvUmpFZ2F3cUU5SV9KdC1zNzVuN0Jta0pjWmY4ODd5Tnc?oc=5)
+
+---
+
+### [Person with manic depression requests transport to hospital, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQT0NxeWktT1BlWHVqM1ZRUk9Wdm5mTEhhMW5YU0Z6dHlyQTJhdk1vNFBYbVl1SnkxellEMzU2YVp2ay0tbVpmMnNXNUk0cENkSFU4MTFoRFdMd1RfZ3dhbmR1QjZaNG82Q3dXeVZwZ09HUzNBX3ZwY0kxamRuYUo5el9GUy13UlltYk94bkViaDFBWmVDYWhkSk5qY2ZSTkRHd3VYNGZ4QXkzX1VNSG40MzJWenA5SXNsMGF4MGRqWUZ0cFpT?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQT0NxeWktT1BlWHVqM1ZRUk9Wdm5mTEhhMW5YU0Z6dHlyQTJhdk1vNFBYbVl1SnkxellEMzU2YVp2ay0tbVpmMnNXNUk0cENkSFU4MTFoRFdMd1RfZ3dhbmR1QjZaNG82Q3dXeVZwZ09HUzNBX3ZwY0kxamRuYUo5el9GUy13UlltYk94bkViaDFBWmVDYWhkSk5qY2ZSTkRHd3VYNGZ4QXkzX1VNSG40MzJWenA5SXNsMGF4MGRqWUZ0cFpT?oc=5)
 
 ---
 

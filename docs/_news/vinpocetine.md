@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>43 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>44 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
 
 ### [All Saints Home marks 40 years with shift to more personalised eldercare, expanded dementia care](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
 
@@ -58,6 +58,16 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-ol
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
+
+---
+
+### [Pneumonia and Other Lung Illness Led Final Causes of Death in Dementia and Parkinson's, Finnish Records Show - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQUw0YzlfdTNzS09fR1hPLUlVYUhZclZ3TjdJTTV5OEdiWFFYZ3JhSzQ4LXBRak8wMEUwa0pSMUpuYTJjWkswQ09Nc1ZzYmp1emh4UE9VSTdsWm1ZN1pOX1poNWZ4d2RVZnJNV2FKSE16S3hLWnotSFYxWjFjeTJiV19QVldYdw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQUw0YzlfdTNzS09fR1hPLUlVYUhZclZ3TjdJTTV5OEdiWFFYZ3JhSzQ4LXBRak8wMEUwa0pSMUpuYTJjWkswQ09Nc1ZzYmp1emh4UE9VSTdsWm1ZN1pOX1poNWZ4d2RVZnJNV2FKSE16S3hLWnotSFYxWjFjeTJiV19QVldYdw?oc=5)
 
 ---
 

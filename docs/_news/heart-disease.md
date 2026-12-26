@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiac (heart disease) News"
+title: "heart failure (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiac (heart disease). 50 articles, 1 related drugs."
+description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-26
 ---
 
-# cardiac (heart disease) News
+# heart failure (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiac (heart disease)?">
-<strong>cardiac (heart disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
+<strong>heart failure (heart disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiac” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “heart failure” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “cardiac” and lists t
 </div>
 
 ## Related News (50)
+
+### [83-year-old male with heart failure and low potassium needs transfer, Jeffersonville IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxObGkxN2VUVEQ3WldaaVFvQkhvdnRrRTF4UkZFWkpZbW14MzY3TkE5aVBybzk0cDNkenFFR3ZaSm5qLTQxT2h3UkUwajczbmFqN2NjMHZzZkxHXzRKbkwzZVA3UGE2NWFvLVJCUllkcndWSXdKelMxRVRpQndvZnI3blpnUjFrbDVERGZTeTA3RDJnWHlGTERMZWR6WC1fOG5hUW0wQ3ExVHpLZGJ5TkwxMXJNVHpCR3lyYk5XRlA4d3I0SmpWNGRHOGFyX0J5S1lzaVpqQlc3ejR3ME0y?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxObGkxN2VUVEQ3WldaaVFvQkhvdnRrRTF4UkZFWkpZbW14MzY3TkE5aVBybzk0cDNkenFFR3ZaSm5qLTQxT2h3UkUwajczbmFqN2NjMHZzZkxHXzRKbkwzZVA3UGE2NWFvLVJCUllkcndWSXdKelMxRVRpQndvZnI3blpnUjFrbDVERGZTeTA3RDJnWHlGTERMZWR6WC1fOG5hUW0wQ3ExVHpLZGJ5TkwxMXJNVHpCR3lyYk5XRlA4d3I0SmpWNGRHOGFyX0J5S1lzaVpqQlc3ejR3ME0y?oc=5)
+
+---
 
 ### [Top 10 Diseases Killing the Most Australians: Dementia Now Causes One in 10 Deaths as Heart Disease Falls - International Business Times Australia](https://news.google.com/rss/articles/CBMihAFBVV95cUxNblJPb2J4RjdGRHJDMWNWTE9WakpFV05XVDItZjBka3Z2MExkQ1NVY2Q3bFJUTkd0VF9OelJvS2d3TjhCbW42SlItQ2V1aDZoOGZQcXlBd1JXSTktc0pINi0zVTZFWWpQLUZFOXVwZ1Y4czBvUUZkdVNWd0hpV0FEaE5sQWs?oc=5)
 
@@ -421,14 +429,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOW
 2026-12-11
 
 Source: [The Union Star](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbElqSXJMREJVQkZkekdRU2Q5dGlIOXVaYnM0c3N0V216VjBmSFUzT0JIalhIYkp6OVd6VDB0emstdUtfMUI4Q2JnSEFDdF96cmVzWlhnMndEbmZjb0pnQUhDQnRpTXhDSVRBWkctaGFNUmJOSGJkNzhXb2pUTjdxcnZEYldhOVpGaHc?oc=5)
-
----
-
-### [Longtime Patient’s Estate Helps Fund New Cardiac Imaging Center At Glen Cove Hospital](https://news.google.com/rss/articles/CBMihAFBVV95cUxQel9JZUZtMlNkeGd1eWNPUmg2eFdLQ3Y4ckZjdmlYZ1Fad3pqczl0WFJsVk9obUdoNzNzeG4yOC05NURtdWVYcGNnOFZDMW5yV252T2Z0Ym9adXdwOFJYQ1JhdVF4ajZPVWVDTEpvMGhaQkhzOW1SWV9ZQklHMXEzZmZlSjk?oc=5)
-
-2026-12-11
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQel9JZUZtMlNkeGd1eWNPUmg2eFdLQ3Y4ckZjdmlYZ1Fad3pqczl0WFJsVk9obUdoNzNzeG4yOC05NURtdWVYcGNnOFZDMW5yV252T2Z0Ym9adXdwOFJYQ1JhdVF4ajZPVWVDTEpvMGhaQkhzOW1SWV9ZQklHMXEzZmZlSjk?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "respiratory (copd) News"
+title: "lung disease (copd) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory (copd). 50 articles, 2 related drugs."
+description: "Health news about lung disease (copd). 50 articles, 2 related drugs."
 permalink: /news/copd/
 last_modified_at: 2026-12-26
 ---
 
-# respiratory (copd) News
+# lung disease (copd) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about respiratory (copd)?">
-<strong>respiratory (copd)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about lung disease (copd)?">
+<strong>lung disease (copd)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “respiratory” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “lung disease” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,11 +33,35 @@ This page brings together the latest health news about “respiratory” and lis
 
 ## Related News (50)
 
+### [ROLAND (2027) Movie Trailer: A Schlager Singer Battles Hidden Lung Disease to Save His Career](https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTFEMHVWbUF3NTBtVVdiRkdhX3huZ1JBaDhCYzBGVkNuN01ZSDNkVE94WmRhbzdtQndITUs5NEM4S2NQY3hSVXVINlJpU0tSSDVkQmNZUG9VSHR4UjJiOGl3VWpvTlpLbGFqUzllTXBFUFBaajlNU2VqLVdqa0ZVX1R6Ny13MDVIcWJVWGc4b3pmeUJrYnhsZkdYRzBNejdkY09LWDBMYkswcmdWeEhMal94b9IBuAFBVV95cUxQYVNaRENkYzkyY251M0JCYlJFcFVxZE11WWEtV2RkWTRTUU4weXB4STN2VlhOU1JCU2pobnVQekphS0NVbUlhX0pnRHItRkVINl9ZSjJuU0s0TW9ZUlVKUUktdXBIc01YWXh2aGNlSk5QNzl4dndlb2VXWl91VEFnc2ljeWxyVG9IRE9pY1doUjZnbWNfQ0pjMzNjb2dNNFpnZ0NKSW9wSXcwWTBYNWtDbkxjeEtObDh4?oc=5)
+
+2026-12-26
+
+Source: [Film-Book.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTFEMHVWbUF3NTBtVVdiRkdhX3huZ1JBaDhCYzBGVkNuN01ZSDNkVE94WmRhbzdtQndITUs5NEM4S2NQY3hSVXVINlJpU0tSSDVkQmNZUG9VSHR4UjJiOGl3VWpvTlpLbGFqUzllTXBFUFBaajlNU2VqLVdqa0ZVX1R6Ny13MDVIcWJVWGc4b3pmeUJrYnhsZkdYRzBNejdkY09LWDBMYkswcmdWeEhMal94b9IBuAFBVV95cUxQYVNaRENkYzkyY251M0JCYlJFcFVxZE11WWEtV2RkWTRTUU4weXB4STN2VlhOU1JCU2pobnVQekphS0NVbUlhX0pnRHItRkVINl9ZSjJuU0s0TW9ZUlVKUUktdXBIc01YWXh2aGNlSk5QNzl4dndlb2VXWl91VEFnc2ljeWxyVG9IRE9pY1doUjZnbWNfQ0pjMzNjb2dNNFpnZ0NKSW9wSXcwWTBYNWtDbkxjeEtObDh4?oc=5)
+
+---
+
 ### [Warning of increased risk of stroke, heart attack, and respiratory failure during days of intense cold.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
 
 2026-12-26
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+---
+
+### [“Thought It Was Just Age...” If You Get Short of Breath Climbing Stairs, Suspect COPD](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
+
+2026-12-26
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
+
+---
+
+### [Dean Martin Cause of Death Revealed After King of Cool Died on Christmas Day Aged 78 Following Emphysema and Lung Cancer](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFZaTVp5NkROVkM3TVhHYTdsWHJwYjltM0lRdzloWmhlYXVmR3JUWURmZkRVdHVOU3c0dzR5alNJRGxnMXB4R3BsWlFvQmhoUVVDQzkydlJSVjFWTmxWZnQzNE5vZlBYeXFiMXNMS3dVZVNSRndFRTZsU2FWNDFaOUs5TjBlNUpWTmxJRUotYXB6Y2VzN0NSQXVob29sLXhkaEdZT1k2NmxxX2NRMzYxbS1qbnJ5MUNyc1ZPYnhIbkxYSElXcU9HX2ZyUXZOeWs3d1dEbDJfLThiQVE0bG5V?oc=5)
+
+2026-12-25
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFZaTVp5NkROVkM3TVhHYTdsWHJwYjltM0lRdzloWmhlYXVmR3JUWURmZkRVdHVOU3c0dzR5alNJRGxnMXB4R3BsWlFvQmhoUVVDQzkydlJSVjFWTmxWZnQzNE5vZlBYeXFiMXNMS3dVZVNSRndFRTZsU2FWNDFaOUs5TjBlNUpWTmxJRUotYXB6Y2VzN0NSQXVob29sLXhkaEdZT1k2NmxxX2NRMzYxbS1qbnJ5MUNyc1ZPYnhIbkxYSElXcU9HX2ZyUXZOeWs3d1dEbDJfLThiQVE0bG5V?oc=5)
 
 ---
 
@@ -406,30 +430,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWZ0Tn
 2026-12-14
 
 Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFNqMzEyYjNsVkhrYWxXTmNveVdmUm85MFZZMmxkcngzMjMweUlXaUJMTkQ3b1ZraTNXTGxxZGlKNEYtLTI2Z0RDdEZqNDlxNDNUMkJkQVVrdnZfdHlGU0JfZDA5cGhjcmZoUlU2OGxLSW5kZlNaeG5OQ2s2S29wSnQwM21zVURJdmFibmxFSUFDLVJsUURWWFZLeXpjd2l6RjdqWG42OXdtdWpSSkdOMzBsa1FpMXdBVFRaak40T0FzOHR2NUlWdmdUbw?oc=5)
-
----
-
-### [Respiratory Disease Led Recorded Immediate Death Causes in Finnish Neurodegenerative Cohort](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDlxcDNNNkcxTk01UUpQZVYyTkZxRGlUZUM0WFExSmhZRkxWOHJGVzdJRTRiamhUV2h3dkhpSm5mYzIweWp0NUFJYUd2NU0wdWNyOTc3Y1NCRnVJOGY0VjRGVV9ad3dtc01UTEtKTXlsYnNBdjl2NThXUVpGMndFMU5xdTZUTnA2d1U0LVFSbk5OSzlfdzBOcTRTSGFDWVlUZUZiWEY0R0FrSkh2dDA4YnJkaEhCV2M?oc=5)
-
-2026-12-14
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDlxcDNNNkcxTk01UUpQZVYyTkZxRGlUZUM0WFExSmhZRkxWOHJGVzdJRTRiamhUV2h3dkhpSm5mYzIweWp0NUFJYUd2NU0wdWNyOTc3Y1NCRnVJOGY0VjRGVV9ad3dtc01UTEtKTXlsYnNBdjl2NThXUVpGMndFMU5xdTZUTnA2d1U0LVFSbk5OSzlfdzBOcTRTSGFDWVlUZUZiWEY0R0FrSkh2dDA4YnJkaEhCV2M?oc=5)
-
----
-
-### [Platelet-Related Biomarkers in COPD: Associations with Systemic Inflammation and Prognosis](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
-
-2026-12-14
-
-Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
-
----
-
-### [How to Stay Healthy on Campus This Respiratory Virus Season - American Lung Association](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Dems5b0VwVjRyRGZWYWZJVkdieXZwM3pSM3VyTzkwbkhpYXNnS1gzMFdyd1JYTlVJOUIxblZKNS1vQmUxQkFlMVdWcGRtZ1BfNHFMUVZ0XzY2YUdnVDdNODVLdG5rQQ?oc=5)
-
-2026-12-14
-
-Source: [American Lung Association](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Dems5b0VwVjRyRGZWYWZJVkdieXZwM3pSM3VyTzkwbkhpYXNnS1gzMFdyd1JYTlVJOUIxblZKNS1vQmUxQkFlMVdWcGRtZ1BfNHFMUVZ0XzY2YUdnVDdNODVLdG5rQQ?oc=5)
 
 ---
 
