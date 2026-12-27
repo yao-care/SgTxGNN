@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # Siltuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>39 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>40 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [‘Death-traps for our children’: Kilifi residents cry out over dangers of sand harvesting - Daily Nation](https://news.google.com/rss/articles/CBMiygFBVV95cUxOazBJLU1iVkRLaVNEbGd0YkFRb3Uxc0J0VElQN3FCR3JxZDdQdU9rWUw0ck1EaUw5RFZsOUJEZV9Fc1dxOVIxVHJaQS1ESVVyYkF4UTFkVXdKUmhJWDhjRjJ0b2VxOGJ3eGZtZW1qbk1Ca20za0tnX3hIY0FsemZobWkyaUlpLXY3cXgyLW45Rm13d3lVdzFLS0t4N3BVMUhGSXN4MHRwbWNLbjNXVWJlQmJYSU9lTmhSdTBoTnRVbWUxei1GWXJaU0h3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Daily Nation](https://news.google.com/rss/articles/CBMiygFBVV95cUxOazBJLU1iVkRLaVNEbGd0YkFRb3Uxc0J0VElQN3FCR3JxZDdQdU9rWUw0ck1EaUw5RFZsOUJEZV9Fc1dxOVIxVHJaQS1ESVVyYkF4UTFkVXdKUmhJWDhjRjJ0b2VxOGJ3eGZtZW1qbk1Ca20za0tnX3hIY0FsemZobWkyaUlpLXY3cXgyLW45Rm13d3lVdzFLS0t4N3BVMUhGSXN4MHRwbWNLbjNXVWJlQmJYSU9lTmhSdTBoTnRVbWUxei1GWXJaU0h3?oc=5)
+
+---
 
 ### [Camera Traps Reveal Elevation and Activity Differences Among Tibetan Pheasants](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcXpZSGR6WmI5N3doR01HMGZOVlBPRWVweGJfWnI4TWZUbjhMdmt0dElhbS1VaEJDNjNFcGRzTzZrVWN6eGNKSmZ1Mm50dnZkcnktbHdzUE9Dc0hCYTYzN2cyUm9odDJScHRiWXdNSGNsaERISk9lYVg2bS0xNWgzQ2tJXzItRzVzbGlQOWdCcHVZWVU3XzY3VzY1RlJmTkJnbUlLMllB?oc=5)
 

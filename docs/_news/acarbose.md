@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acarbose. 9 predicted indications."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Acarbose News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Diabetic Ketoacidosis With Severe Hypertriglyceridemia, Acute Pancreatitis, and Catheter-Associated Thrombosis in a Three-Year-Old Girl](https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkFBYjRJQnhCY0NnOXV4bDNEbm5YRjBOUWRwOWZUU0NkbG1UNGY4MER0b245Z1BjMUF6QkF1bW55Q19rV3lmajloVVpRcE1kd29WVTJ6QXQ1TVpqX1hGUzNwQjVEem1YVjQ3RDhVUEtuUlFwSDM1NzhieUtSeXZnSnJac2VhWVdYZHZHWHEwNzY1dl9FVDFlN0NEYWZaWDR0bkdRNHllNW9uU1NHUDRNZkRoRzliLTRlX3R1RjFNeWs0bzh0LXlUdmJQNGlSNmFFZFVKN0w3YjNUYkV6OG9tbVdidUZRUVIxQm9UVUNWU3NnclRyOUdNS1ZDVU1SMkV0NEE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkFBYjRJQnhCY0NnOXV4bDNEbm5YRjBOUWRwOWZUU0NkbG1UNGY4MER0b245Z1BjMUF6QkF1bW55Q19rV3lmajloVVpRcE1kd29WVTJ6QXQ1TVpqX1hGUzNwQjVEem1YVjQ3RDhVUEtuUlFwSDM1NzhieUtSeXZnSnJac2VhWVdYZHZHWHEwNzY1dl9FVDFlN0NEYWZaWDR0bkdRNHllNW9uU1NHUDRNZkRoRzliLTRlX3R1RjFNeWs0bzh0LXlUdmJQNGlSNmFFZFVKN0w3YjNUYkV6OG9tbVdidUZRUVIxQm9UVUNWU3NnclRyOUdNS1ZDVU1SMkV0NEE?oc=5)
+
+---
+
+### [Recent Advances in the Management of Diabetic Retinopathy: A Comprehensive Review](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUZ5bzktMnZSTlNDNUo4VjNQcF9rWXN0RWpIcHo0RnM1MGRwMENLZU5MZHpocV9JMW1sQWNfU2k3LXN0LW84NzJPX1dlNFpBTE96MHJpOFM3TEJjTlAxY0VxWlFUYTNWanR6ZVBJTkx2MmljWEZSZjNnUGRtaXJFbTlpZkJLLUNQOVBycHhYeDdNWWlOSkJHTmxBSkcwYkg1X3Q3dUJHMzRUZmN6RDZ0MGJnSnpVak83ZWZJ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">retinopathy</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUZ5bzktMnZSTlNDNUo4VjNQcF9rWXN0RWpIcHo0RnM1MGRwMENLZU5MZHpocV9JMW1sQWNfU2k3LXN0LW84NzJPX1dlNFpBTE96MHJpOFM3TEJjTlAxY0VxWlFUYTNWanR6ZVBJTkx2MmljWEZSZjNnUGRtaXJFbTlpZkJLLUNQOVBycHhYeDdNWWlOSkJHTmxBSkcwYkg1X3Q3dUJHMzRUZmN6RDZ0MGJnSnpVak83ZWZJ?oc=5)
+
+---
 
 ### [Celiac Disease Screening in Type 1 Diabetes: When to Test - Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSlpYX2FuUGZyQ2R3QnZQXzVKZDFTb3hsT3oxR0ppejctN0Q5RHo0d0NaQmtLWDlGM1hrZDAtZ2FsZmNrLVgybjZhX1VtVHNnOGZ5MkZxY0tvMFg5NVB6akpmTUNaR3lQUHhqTTc0RXZxVW14dFRLMmdWNU9yS2JFVg?oc=5)
 
@@ -109,7 +129,7 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUNGcm
 
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
-Source: [New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjNDdsMVczdW9TUnlDYTRzWnJPUUdVN0h3Q1RmSnQ3aUd1MW00ZjNFU2ZuVkZvNzFzVE5yRmhUVUlxT1JLVm05UE15OEhsbEgtYkxDcHp5WVhrc3BmZ04zTWc5bGk2a1M2TUZtSzZ1LVVET0lKaS14S01wYXFjbzNmSXFPRXYtd3dnZDl4cktPZTRkaVE?oc=5) · [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
+Source: [New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjNDdsMVczdW9TUnlDYTRzWnJPUUdVN0h3Q1RmSnQ3aUd1MW00ZjNFU2ZuVkZvNzFzVE5yRmhUVUlxT1JLVm05UE15OEhsbEgtYkxDcHp5WVhrc3BmZ04zTWc5bGk2a1M2TUZtSzZ1LVVET0lKaS14S01wYXFjbzNmSXFPRXYtd3dnZDl4cktPZTRkaVE?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [NYOOOZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6Vz
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [kalkine.co.uk](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeE1ZM3hhbzlIUVU0akJRcE1PakxQSGZpa3F5SnJvN1duZkJrckkwdHNpRHVEcEM0SHpkbXdsM1lFbkJwTWdCeEVSV21RNW5LblhJaDVHblNfbXZlNzNra0kxTFdPWGxGMnhqOThnNXpQYWVoTFg1dWdWcTdyTHBISUp4QnBIWU1ieEFZV2Y1b295QmtNQ1BDc25uQjF0ZTBJMTVxcmtpUnljaWRKS2xOOWNkT28xSGpabk9LeE9BaWRoc25RQ19FRTVSMGNZMUx5cFNXckVPMllQNVBDcmVlZ3g4OEh0cGg3SVV2NF91NTRpLWhjbnM1ajk4dw?oc=5)
-
----
-
-### [Vivoryon Therapeutics Raises approximately EUR 7.0 million in Private Placement to Fund Varoglutamstat Development in Diabetic Kidney Disease (DKD) through to Phase 2b Clinical Readout - Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORC1Ga2hzNUpPZ3JwYVkwS21JTVkwcm1ZcDFnQ2pYdFV1MXNuZnhJNlM4QkJTbmg1OTZQWnIzMzZ6OTRmdGhtWWdaVzhRVUxPc0pLelVZek4tNmJ6ankzeGNVNWZjR0xibHRYY05GRi10R1p5YUcwbV9HWmctX1NkR1FUaXhQRXpjcS1TdFd6MmhGQVhmQzNfVEZBdDNESTFDQm9mZEtCXzROVG8?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORC1Ga2hzNUpPZ3JwYVkwS21JTVkwcm1ZcDFnQ2pYdFV1MXNuZnhJNlM4QkJTbmg1OTZQWnIzMzZ6OTRmdGhtWWdaVzhRVUxPc0pLelVZek4tNmJ6ankzeGNVNWZjR0xibHRYY05GRi10R1p5YUcwbV9HWmctX1NkR1FUaXhQRXpjcS1TdFd6MmhGQVhmQzNfVEZBdDNESTFDQm9mZEtCXzROVG8?oc=5)
-
----
-
-### [Walkathon held in Chennai to raise awareness on diabetic retinopathy - The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">retinopathy</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5)
 
 ---
 

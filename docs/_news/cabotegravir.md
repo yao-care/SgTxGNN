@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabotegravir. 5 predicted indications."
 permalink: /news/cabotegravir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Cabotegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Cabotegravir?">
-<strong>Cabotegravir</strong> currently has <strong>45 news articles</strong>, with 5 predicted indications.
+<strong>Cabotegravir</strong> currently has <strong>48 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Cabotegravir with the latest
 <p><a href="{{ '/drugs/cabotegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (48)
+
+### [Older Hospitalized People With HIV Had More Multimorbidity in Chongqing](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcXh6MkpHNVN5bThXXzBpSXlNT0JickY1M256dlp3ZTVjZzNaa3RkNy1mTmM3OEpLeG9ZbG0zaC1fSVhzcmdYWjdiT0xkbC1fZVR0ZkFGeUNxN0NxTGtvOWNsWktIWWlWMUc5SUJuSmFQbURGQVdwY1dfZmVSZHZVOF9KamJZQWdnZzYyTm4xVGZIQkZpUlE2anlTVU4?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcXh6MkpHNVN5bThXXzBpSXlNT0JickY1M256dlp3ZTVjZzNaa3RkNy1mTmM3OEpLeG9ZbG0zaC1fSVhzcmdYWjdiT0xkbC1fZVR0ZkFGeUNxN0NxTGtvOWNsWktIWWlWMUc5SUJuSmFQbURGQVdwY1dfZmVSZHZVOF9KamJZQWdnZzYyTm4xVGZIQkZpUlE2anlTVU4?oc=5)
+
+---
 
 ### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
 
@@ -116,6 +126,26 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRV
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+---
+
+### [AIDS - HIV Life Cycle](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+---
+
+### [AIDS - HIV Origin, Retrovirus, Pandemic](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
 
 ---
 

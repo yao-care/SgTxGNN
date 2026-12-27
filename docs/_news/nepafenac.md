@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [Doctor explains symptom that could be common eye condition - Teesside Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxOazh5YnhIUlFhb3lxRmU1Y1FJNVBLYWVfdDdNU0FLWHlKZWtuWHVIQmNvNTRDZmYybzdTT0VaV3hZZ19rakQxcTBwdGdEQzZkMHVabGswbktNUElQTHp0ck93bHdUakRCSTV2WDc4bEU0WDFiRnpfWmpDRU93emxwTnF3ak5sc3ZLSkZpOTU1MDQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L1)</span>
+
+Source: [Teesside Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxOazh5YnhIUlFhb3lxRmU1Y1FJNVBLYWVfdDdNU0FLWHlKZWtuWHVIQmNvNTRDZmYybzdTT0VaV3hZZ19rakQxcTBwdGdEQzZkMHVabGswbktNUElQTHp0ck93bHdUakRCSTV2WDc4bEU0WDFiRnpfWmpDRU93emxwTnF3ak5sc3ZLSkZpOTU1MDQ?oc=5)
+
+---
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 

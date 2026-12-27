@@ -186,6 +186,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy
 
 ---
 
+### [FDA Path for COMP360 Psilocybin in Depression Treatment - Psychiatric Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2ljRVVuWF9jMWhwc3ZIWGkzZmJfbGxhYzlVMUlPdG1DZTV0N3M1dGFiVHpPMVh6ejBlWWtaRTQ0OVZwV0ZVRi1rdDBWckd1STY4RjBudmRzRjRRbUwtNGN5SE9VbHFod2VHbEw2azA5Z29rVnR5YzRJMzQ1d3RvR2MxZ2lhNk5tWWFBa3R0czJmRjdkY2ZoZ05jOA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2ljRVVuWF9jMWhwc3ZIWGkzZmJfbGxhYzlVMUlPdG1DZTV0N3M1dGFiVHpPMVh6ejBlWWtaRTQ0OVZwV0ZVRi1rdDBWckd1STY4RjBudmRzRjRRbUwtNGN5SE9VbHFod2VHbEw2azA5Z29rVnR5YzRJMzQ1d3RvR2MxZ2lhNk5tWWFBa3R0czJmRjdkY2ZoZ05jOA?oc=5)
+
+---
+
 ### [Westland caller requests rescue after not taking bipolar medication, Westland MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWlN0b205NXdPd29qQ210YW50eGYtV3ZJbDlINVY1b1FscWJDeXpTdTY5amFjcXRiM2FtWWFBMjZSUjFkWlBxemhkai1vdFJ6TTFyUWVlaEtiVFJlblVJaGV6d1p5VXRfdGNOSEtqQW9ZUFdscEJnaEl5SzAzR2dBQzFwVS1zdFExLW9HVkVaSmdjUThfXzJZWDMzYURFVnpzYnZ0NFdZM1NJTTNiTmJhQmdnUmpvZkRIclFYcGJqc3dGU1Rwb2d0OUNTdHJjZ01hSVRrekdXcG8?oc=5)
 
 2026-12-23 <span class="news-indication-tag">bipolar</span>
@@ -523,16 +533,6 @@ Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMj
 <span class="news-basis">Link: “major depressive disorder” → original (approved) indication</span>
 
 Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96RXo0eTh5Y3JpZlYxNWF3WlhndG9rTThpRTU2LUtMbVdrclpScWJCMmgxRWw3aTQ5SXIyVkZHc2tlVGgyTDdIWVlkeVhWNktPckFB?oc=5)
-
----
-
-### [This Mental Health Condition Is on the Rise—But It Takes an Average of 12 Years to Get a Diagnosis - Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzdHQWozQnMzbmh0S3VNQ3Y0RVhPMjM0QjNuUFcxa244bWNKenJkYm1Tdk41WHdZSlVTaDE2RG1VWWRLeTMzSGwta1p6bzRKNkM5cnhPLXBFTnNwWWpRMXpkb3FIcWRHdEhKUHNuM0tFNmZZZjg5ZGtUVjVBUnJVbmtoMmxhWHJ0Uy1fNGNfU2Y5UHAxTlhpbUZKV0VSdVNRS0M0ckIzSFBnY0hobE5sNktB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzdHQWozQnMzbmh0S3VNQ3Y0RVhPMjM0QjNuUFcxa244bWNKenJkYm1Tdk41WHdZSlVTaDE2RG1VWWRLeTMzSGwta1p6bzRKNkM5cnhPLXBFTnNwWWpRMXpkb3FIcWRHdEhKUHNuM0tFNmZZZjg5ZGtUVjVBUnJVbmtoMmxhWHJ0Uy1fNGNfU2Y5UHAxTlhpbUZKV0VSdVNRS0M0ckIzSFBnY0hobE5sNktB?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "seborrheic dermatitis News"
+title: "seborrhoeic dermatitis (seborrheic dermatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seborrheic dermatitis. 6 articles, 4 related drugs."
+description: "Health news about seborrhoeic dermatitis (seborrheic dermatitis). 7 articles, 4 related drugs."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
-# seborrheic dermatitis News
+# seborrhoeic dermatitis (seborrheic dermatitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about seborrheic dermatitis?">
-<strong>seborrheic dermatitis</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about seborrhoeic dermatitis (seborrheic dermatitis)?">
+<strong>seborrhoeic dermatitis (seborrheic dermatitis)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “seborrheic dermatitis” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “seborrhoeic dermatitis” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “seborrheic dermatitis�
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
+
+2026-12-26
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
+
+---
 
 ### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lomefloxacin. 10 predicted indications."
 permalink: /news/lomefloxacin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Lomefloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Lomefloxacin?">
-<strong>Lomefloxacin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Lomefloxacin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>laryngotracheitis</li>
+<li class="indication-matched">laryngotracheitis<span class="indication-tag">📰 croup</span></li>
 <li class="indication-matched">heart valve disease<span class="indication-tag">📰 heart valve disease</span></li>
 <li class="indication-matched">heart conduction disease<span class="indication-tag">📰 heart block</span></li>
 <li>congenital anomaly of ventricular septum</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <p><a href="{{ '/drugs/lomefloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Patient transferred for croup to Children’s Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0QybWNKZGRQWmxNWVpsNUFieWhITkxJR2I1MjhPTFEyS2RmbkFtb2lSdUtIR0M1S3FxeWM5VXBwdmxKeGh1Y2JxOWREaVlxb1pYSjYzM3JEV3lwNmRRYVhTejgxWVh0eG5zMmx6b0VJb2JweTNPRk5Od2ItREhRSFlnQTRFQXgwMDduLTBPOHV2U1ZSVzZneHVFbkVVbUJ5QUJ3RjFGLWlySWFMTUtVM0J0MVBQY3NXb2xEUWQ2VEZPNmU5bHNsQXBsSHI?oc=5)
+
+2026-12-26 <span class="news-indication-tag">croup</span>
+
+<span class="news-basis">Link: “croup” → predicted indication “laryngotracheitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0QybWNKZGRQWmxNWVpsNUFieWhITkxJR2I1MjhPTFEyS2RmbkFtb2lSdUtIR0M1S3FxeWM5VXBwdmxKeGh1Y2JxOWREaVlxb1pYSjYzM3JEV3lwNmRRYVhTejgxWVh0eG5zMmx6b0VJb2JweTNPRk5Od2ItREhRSFlnQTRFQXgwMDduLTBPOHV2U1ZSVzZneHVFbkVVbUJ5QUJ3RjFGLWlySWFMTUtVM0J0MVBQY3NXb2xEUWQ2VEZPNmU5bHNsQXBsSHI?oc=5)
+
+---
 
 ### [Woman with bronchitis transported to hospital in stable condition, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
 

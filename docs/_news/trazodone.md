@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Trazodone News
@@ -140,6 +140,16 @@ Source: [Stocktonia News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy03SFpFUVZpZWI4OUkwYmdZS05WZTlnN1JrSV83eDFqdVFGRzAtYnBVMzFxZmdtTUtFYU4zVEdxMVZka0NqWGQzSjd4SGpaVkpfdnZOUnVGeDIwYWdtbUJHdmhWbEdhb3N0RHpySWx3TEptanlsRmR6NG1aUEEtX2hhdlBHckdfaE5jcw?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkIxOGdrbWdtYjQ0VEUyNVo2M0NrWHp5NjQxdWJIT2s4bzJFY3FqRHV5RDZtbXVkeUVwOEUwSm90R2tZU1pJSWlUaW92TVpjRmhlNHVPamM4TWZra1FrdnR4eWZaWVMwTEw4eFNZYVc5Sk11Z0FwZi1HdWNuUzR0SGFjYy1HajVjNW9KVTZFU2J6aVdOWndZNHRBaXFySHRIa2k0QVk1V2JMc2NjQ1VGYzUzSFdqYldHTzFyOEJoUzU1ZXNnZ3o5RnBRa3ZmRkR3bDQ1YndFTFJwSlE?oc=5)
+
+---
+
+### [FDA Path for COMP360 Psilocybin in Depression Treatment - Psychiatric Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2ljRVVuWF9jMWhwc3ZIWGkzZmJfbGxhYzlVMUlPdG1DZTV0N3M1dGFiVHpPMVh6ejBlWWtaRTQ0OVZwV0ZVRi1rdDBWckd1STY4RjBudmRzRjRRbUwtNGN5SE9VbHFod2VHbEw2azA5Z29rVnR5YzRJMzQ1d3RvR2MxZ2lhNk5tWWFBa3R0czJmRjdkY2ZoZ05jOA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2ljRVVuWF9jMWhwc3ZIWGkzZmJfbGxhYzlVMUlPdG1DZTV0N3M1dGFiVHpPMVh6ejBlWWtaRTQ0OVZwV0ZVRi1rdDBWckd1STY4RjBudmRzRjRRbUwtNGN5SE9VbHFod2VHbEw2azA5Z29rVnR5YzRJMzQ1d3RvR2MxZ2lhNk5tWWFBa3R0czJmRjdkY2ZoZ05jOA?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [The Seattle Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFB
 <span class="news-basis">Link: “mental health” → original (approved) indication</span>
 
 Source: [Geo News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZodXhWM1dfeWNDbXpuQV9raFNrSFhJc2lSLWttVzNHc3VsNjdnZ29SdGxRbnpqVkh3bXppaXZLYmJwLVptRmlOX1hYUS1xT1ZjTE1mQmc4bUVyaU5XVjlCeTlqZEM3ZFhGek9BV25GNjhKQms1MVFxNUtuR213cnpLVGVFVHUzbUVGWnFiRmxsd0dfOWtoSEI5TlFCYW1jNk5HSzJQUllqNTdMeGtjbl9uZw?oc=5)
-
----
-
-### [Home of Phobia (2004)](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlkOHNiLXJwcHBoNEs1aTg5YXlvNHhtd3hPUTJZRmh0bVM3X1Etd1lfUjVrLVBWRkpPNUhsOWl0WmdFMHpFRzNYV09IalZGQ0xsb3BIdUxxck1FOGoyVEpwVFZ4N3JwREhxX1RLVmVpVk9TQjBYT0FWLWg2emtpbXpLbHc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [IMDb](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlkOHNiLXJwcHBoNEs1aTg5YXlvNHhtd3hPUTJZRmh0bVM3X1Etd1lfUjVrLVBWRkpPNUhsOWl0WmdFMHpFRzNYV09IalZGQ0xsb3BIdUxxck1FOGoyVEpwVFZ4N3JwREhxX1RLVmVpVk9TQjBYT0FWLWg2emtpbXpLbHc?oc=5)
 
 ---
 

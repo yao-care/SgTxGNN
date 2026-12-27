@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about lung disease (copd). 50 articles, 2 related drugs."
 permalink: /news/copd/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # lung disease (copd) News
@@ -198,6 +198,14 @@ Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMiuwFBVV95cUx
 2026-12-22
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
+
+---
+
+### [VDH confirms there’s no ‘mystery virus,’ other respiratory viruses spreading](https://news.google.com/rss/articles/CBMifkFVX3lxTE1YWGFlck9VNTlQeEFPb1M0V2E4VGNwYzZQNzdvbWFEb2ZSa0Jla2I3YkJEeEhXWTNmakFQNGhEa0dVOHE4eXBfTGVyQnBkeGJHWHhvLXdQR2pBSzVsNGNHWFFrbXRqdlZjODZyS0FEYm1VRVdDZjFfaVVHVng4Zw?oc=5)
+
+2026-12-22
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE1YWGFlck9VNTlQeEFPb1M0V2E4VGNwYzZQNzdvbWFEb2ZSa0Jla2I3YkJEeEhXWTNmakFQNGhEa0dVOHE4eXBfTGVyQnBkeGJHWHhvLXdQR2pBSzVsNGNHWFFrbXRqdlZjODZyS0FEYm1VRVdDZjFfaVVHVng4Zw?oc=5)
 
 ---
 
@@ -422,14 +430,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2
 2026-12-15
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWZ0TnluQjdSREJLdlNjZG1EV2VqWE5IWF9CWW5UOFp3SEd4aDhzaDdjblBuOEtHQXZ0UTh4dFU5ZU4zZkc4SHY0Q2RXbmpqU3VROURZOWRWNzF3QjE0aTlwTzF0enVjSkZyODZOSmN6ZHBjX1MzSDZVdS1jMThlQW9GR2pTd9IBiwFBVV95cUxQVzU1VHhsUVJJZ3daMUdDU1BBaExLSWQ1bkJMQWxuTlZUclRwWU5WbkswUllMZW9YYWJFNjhWMldjd09oMGROaGRYbkFmS19rVk9IQm5xR211VjRFQ0szSEt3YW80UmhESFR6bE05WGlvQmhIWTVaYXFWdTBYVXg4SllrSlRlb0NpUlBZ?oc=5)
-
----
-
-### [Lung Cancer Drug Candidate May Shrink Tumors - Respiratory Therapy](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFNqMzEyYjNsVkhrYWxXTmNveVdmUm85MFZZMmxkcngzMjMweUlXaUJMTkQ3b1ZraTNXTGxxZGlKNEYtLTI2Z0RDdEZqNDlxNDNUMkJkQVVrdnZfdHlGU0JfZDA5cGhjcmZoUlU2OGxLSW5kZlNaeG5OQ2s2S29wSnQwM21zVURJdmFibmxFSUFDLVJsUURWWFZLeXpjd2l6RjdqWG42OXdtdWpSSkdOMzBsa1FpMXdBVFRaak40T0FzOHR2NUlWdmdUbw?oc=5)
-
-2026-12-14
-
-Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFNqMzEyYjNsVkhrYWxXTmNveVdmUm85MFZZMmxkcngzMjMweUlXaUJMTkQ3b1ZraTNXTGxxZGlKNEYtLTI2Z0RDdEZqNDlxNDNUMkJkQVVrdnZfdHlGU0JfZDA5cGhjcmZoUlU2OGxLSW5kZlNaeG5OQ2s2S29wSnQwM21zVURJdmFibmxFSUFDLVJsUURWWFZLeXpjd2l6RjdqWG42OXdtdWpSSkdOMzBsa1FpMXdBVFRaak40T0FzOHR2NUlWdmdUbw?oc=5)
 
 ---
 
