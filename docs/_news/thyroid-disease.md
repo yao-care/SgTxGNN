@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "hypothyroidism (thyroid disease) News"
+title: "thyroid (thyroid disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hypothyroidism (thyroid disease). 11 articles, 1 related drugs."
+description: "Health news about thyroid (thyroid disease). 16 articles, 1 related drugs."
 permalink: /news/thyroid-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
-# hypothyroidism (thyroid disease) News
+# thyroid (thyroid disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about hypothyroidism (thyroid disease)?">
-<strong>hypothyroidism (thyroid disease)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about thyroid (thyroid disease)?">
+<strong>thyroid (thyroid disease)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “hypothyroidism” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “thyroid” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “hypothyroidism” and 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (16)
+
+### [MediSave Limits Rise From 1 January 2027: Up to S$1,000 a Year for Chronic Care, Thyroid Conditions Added](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTndldmY4Wmo3RGEyQU5hdW0ydkJhMUtSQXJld0ZCeE9NWHA3WF8yQ2hFb09nT01xV0I2Z3FYUExobVIwT0hFTndhNEFOTVFURDFfSXlQQkt0NUt5dlRCbTdsSGUtN1BNZkZmb1kxOFd1U21FVUs3N25qWm5TTWhSNjB5Z3lZN2tpTWE4?oc=5)
+
+2026-12-27
+
+Source: [https://www.misslobang.com/](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTndldmY4Wmo3RGEyQU5hdW0ydkJhMUtSQXJld0ZCeE9NWHA3WF8yQ2hFb09nT01xV0I2Z3FYUExobVIwT0hFTndhNEFOTVFURDFfSXlQQkt0NUt5dlRCbTdsSGUtN1BNZkZmb1kxOFd1U21FVUs3N25qWm5TTWhSNjB5Z3lZN2tpTWE4?oc=5)
+
+---
 
 ### [Hypothyroidism Cohort Shows Psychiatric Diagnosis Patterns Vary by Age and Sex](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWko2VllUb2k2VmR6ek1Zc2huOEFaaHFPamxMTVVIN3dNNElxcnVLbjZ0YzNKeEEwYUpqUjhMWjlXeWtkbl91WTVqaEV4MGtBaW4zNVBSSTVPNm5GTkJBS1ktODJ4b2luX2lFS2JGSGRic0l5RUxfOFBia1ZKU05uZVI4eE51LUxRZkMwUUQzb0xicTJ6bW1ITGZyeXRkR0E4MTJuTzdR?oc=5)
 
@@ -45,6 +53,38 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQW
 2026-12-26
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTc0TWFwa1pkQXRUWjU1WGdUdlVSV0trS2pfWHdxM082TndHMzREVHk0Q0pjd1NPc2xTNl92ZmdtYnY0T19lak81NmxVcWtfWFdvRllyNFBpeTA5V3VpUmRpcUtpNlVGNUc3SVZaNnQ1UWtnOTFMWDJBdDl1RW9wN3plWlZuTVBReG1FQmdic0VMZGNUVHR0ZDBRdW5FaUEyaEV3Zm45MHNLX3RSM1pOTmdyTQ?oc=5)
+
+---
+
+### [Thyroid tests decoded: What do TSH, T3 and T4 levels mean to you? - The Indian Express](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3NkcDdEMmdoOS1kRFI0RnNESEJHMTlTZm5UZXFmMzdkTC0zaVR3RG0wVU9VVDFTbzl2VEtGMXd1Xy1wdnF4djhycGxyVzhHWlR6OWJvUzlmWGdwTFE1UVFMTVRPWnJWcjJpWlZ6T1ZhaW1JRmZNVG9xY3gwdFR6NVBFZW8zajNPS3dIVHM5TzRTT3pMVU4wTVBsUUZCNnBRM2pLVWFFekIyYWJQ0gGzAUFVX3lxTFA5VkVyX2pyQXhKWjE3ak1xYXlLbmMyNzI4S0k4SkJ5UUFudWVtdTlIWGdBZ0dMZ25BVGJBN0xhcngzZXNVWUd5dGpHN0did2t5UUJZRnZPcTRxbjduWTE2SjIySW43c1FjUkpmUXkzVURGZURCek5IUWF6Z2ZoOGd6bWI3TnlyUGhCVFRZV3RrcjAtV01vZV9TQWFGWTVrRUFmQjZjWmFubGtlU3R4c21IZmpv?oc=5)
+
+2026-12-24
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3NkcDdEMmdoOS1kRFI0RnNESEJHMTlTZm5UZXFmMzdkTC0zaVR3RG0wVU9VVDFTbzl2VEtGMXd1Xy1wdnF4djhycGxyVzhHWlR6OWJvUzlmWGdwTFE1UVFMTVRPWnJWcjJpWlZ6T1ZhaW1JRmZNVG9xY3gwdFR6NVBFZW8zajNPS3dIVHM5TzRTT3pMVU4wTVBsUUZCNnBRM2pLVWFFekIyYWJQ0gGzAUFVX3lxTFA5VkVyX2pyQXhKWjE3ak1xYXlLbmMyNzI4S0k4SkJ5UUFudWVtdTlIWGdBZ0dMZ25BVGJBN0xhcngzZXNVWUd5dGpHN0did2t5UUJZRnZPcTRxbjduWTE2SjIySW43c1FjUkpmUXkzVURGZURCek5IUWF6Z2ZoOGd6bWI3TnlyUGhCVFRZV3RrcjAtV01vZV9TQWFGWTVrRUFmQjZjWmFubGtlU3R4c21IZmpv?oc=5)
+
+---
+
+### [A 37-Year-Old Woman Lived on Fruit Juice and Sea Moss for 6 Days and Ended Up in Intensive Care With Thyroid Storm - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMijAJBVV95cUxPeU9XMk44NllnanVKMnd3aGFMQWp1SUM4VDM4Z3dCazZjZ2tsYk1CR1c0RG04OW5TMnJXcFVCY2ZTSEVYdC1RMFYyVElCTlhrNlp5eXNLQUNGQy12WGFYamMwcHpHU29VOWdFc3duZDltRVRvd2d4TFc2eWJiREZnYjVRQTlhekJic2Z0djdXeU91U3NVWGJhVXZReUJ2QWc1TVNKN2w1OHVnbWZwSm5Vd3B0VzZ1MUYwd1VIWEtwM3FMVHdUYjFVWWg1amFraEtpVnNNNElmMnNteFBTemlZNDhYNWZZOVljcjdtc091MjZtMlZMN1lsZk51MVFiQ1IxdERHSG1PbVNtQ1Nk?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMijAJBVV95cUxPeU9XMk44NllnanVKMnd3aGFMQWp1SUM4VDM4Z3dCazZjZ2tsYk1CR1c0RG04OW5TMnJXcFVCY2ZTSEVYdC1RMFYyVElCTlhrNlp5eXNLQUNGQy12WGFYamMwcHpHU29VOWdFc3duZDltRVRvd2d4TFc2eWJiREZnYjVRQTlhekJic2Z0djdXeU91U3NVWGJhVXZReUJ2QWc1TVNKN2w1OHVnbWZwSm5Vd3B0VzZ1MUYwd1VIWEtwM3FMVHdUYjFVWWg1amFraEtpVnNNNElmMnNteFBTemlZNDhYNWZZOVljcjdtc091MjZtMlZMN1lsZk51MVFiQ1IxdERHSG1PbVNtQ1Nk?oc=5)
+
+---
+
+### [13 Thyroid Symptoms to Watch Out For](https://news.google.com/rss/articles/CBMieEFVX3lxTE0wNGV4OFBxSmJITmk5N0pBME5kcjJDaGRURVZod2J2alpDc1ZDZURMNTBWQXNuY0E4V0JWTVhtRG5OVVBOT25HY0xwZ01sdV9FNW9HVUdPOXVIZmVWRjJjQTRuM1NtcE9sV0lCQXZUQ3dwbUdmQnRhUQ?oc=5)
+
+2026-12-22
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE0wNGV4OFBxSmJITmk5N0pBME5kcjJDaGRURVZod2J2alpDc1ZDZURMNTBWQXNuY0E4V0JWTVhtRG5OVVBOT25HY0xwZ01sdV9FNW9HVUdPOXVIZmVWRjJjQTRuM1NtcE9sV0lCQXZUQ3dwbUdmQnRhUQ?oc=5)
+
+---
+
+### [A 10-centimeter neck cyst looked like thyroid disease—but it was producing excess parathyroid hormone - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWU1LUDZydHJRUm5UV1RWdXBOZXFMUDVZSXMydHhQRm95bkhkWGpHaUk1U0pub3J4eDdtemRZU0hnZDJiUVJUUm85QmxGNkFFLWVKNzlsODZxZ0dsUTJYWnVzTkJqaEpnR1BfODdyWXd0eGdoaVpsNXlhN0NWZ1JscDAydkRiSDN6VkdB?oc=5)
+
+2026-12-22
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWU1LUDZydHJRUm5UV1RWdXBOZXFMUDVZSXMydHhQRm95bkhkWGpHaUk1U0pub3J4eDdtemRZU0hnZDJiUVJUUm85QmxGNkFFLWVKNzlsODZxZ0dsUTJYWnVzTkJqaEpnR1BfODdyWXd0eGdoaVpsNXlhN0NWZ1JscDAydkRiSDN6VkdB?oc=5)
 
 ---
 

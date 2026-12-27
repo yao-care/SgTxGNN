@@ -146,6 +146,16 @@ Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMinwFB
 
 ---
 
+### [Can Menstruation Exacerbate Mental Health Disorders?](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUUyV3lSVGs2TkhHZkJBQ05rNGd2b0hnVU16NVB6ODZxV05SUVZQYUhVb1RORlgzUkJPMWplQzlkcjg1UWNaaVFMa1NILWhfYzd6NzVIUHdHVWhHczVLa0hSWW1uSTNtZjhSLW5EUzVJODk3RjJVWnhZc2tsa1drbm43YzNjaEJaYnYtNW5jTkpWYVQtZUdkbUtBNnBZay1FQTRtNlBTR01lVU9Va1E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUUyV3lSVGs2TkhHZkJBQ05rNGd2b0hnVU16NVB6ODZxV05SUVZQYUhVb1RORlgzUkJPMWplQzlkcjg1UWNaaVFMa1NILWhfYzd6NzVIUHdHVWhHczVLa0hSWW1uSTNtZjhSLW5EUzVJODk3RjJVWnhZc2tsa1drbm43YzNjaEJaYnYtNW5jTkpWYVQtZUdkbUtBNnBZay1FQTRtNlBTR01lVU9Va1E?oc=5)
+
+---
+
 ### [Can Menstruation Exacerbate Mental Health Disorders?](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnA0WWlLV2Ryb0VUcnVDZUFOVjNsazd5a294aV9jaUF6dllIU284OUJkcU54ZmVrSjBqTXh2dWNMUVNyQnFxQ2xQRG5rbHpvcllHVGk0WDk3M2NjSERGY2tSNjRCdTItZzJvcndPLWRaTHJUQkJmbkFubkE4SkI2SXktQkM3UG8xMmRVSmFfb0dTZ3R5T2xVOUpwc1gtM0x4VHNz?oc=5)
 
 2026-12-24 <span class="news-indication-tag">mental health</span>
@@ -303,6 +313,16 @@ Source: [The Times-Independent](https://news.google.com/rss/articles/CBMi4gFBVV9
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxQczdnSkFOcUw1eS1YRlNNQXRoN3Mwd0NKczg1aTk1SUU3S3FKVEJGV3NJam9sRV9vbmM5TWwtcnNHUk9oSzNTaUE4amt5OFR5WWtnQldZdjhZM2J4Q3o1d090QlJfWVE0cFZtaDFFczdTcGd3R0dYbXdpanZyejlpS2xn?oc=5)
+
+---
+
+### [Mental health conditions contributed to more than 1 in 5 Mississippi pregnancy-related deaths - Tippah News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNd09xb0gxZ1ExdExmLUNHaGw5SFBZNnRjS1Y1YnBGbEtqdk9PbTlkY1Uzb01QYzVTRndSa3BsWUZ0M0lYY0MtRDRCVGJFNVZVNC1zSWhyRjZVZXg3SjdubXpBSWF0YjhFUURxQVdoNS1vbzViX1pNX3ZaQ3dZemUtOFVCLVJXZzdKOUhXV0hwajV2SXBUbzVjM2dCaFcxNGx6LWdJdFpaYVlaQnZ4U1NPaktld1lueS1zSUVYamlNUUtjOVdTel82SnR4TzBYVUU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Tippah News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNd09xb0gxZ1ExdExmLUNHaGw5SFBZNnRjS1Y1YnBGbEtqdk9PbTlkY1Uzb01QYzVTRndSa3BsWUZ0M0lYY0MtRDRCVGJFNVZVNC1zSWhyRjZVZXg3SjdubXpBSWF0YjhFUURxQVdoNS1vbzViX1pNX3ZaQ3dZemUtOFVCLVJXZzdKOUhXV0hwajV2SXBUbzVjM2dCaFcxNGx6LWdJdFpaYVlaQnZ4U1NPaktld1lueS1zSUVYamlNUUtjOVdTel82SnR4TzBYVUU?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ Source: [The Washington Post](https://news.google.com/rss/articles/CBMivAFBVV95c
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmpZd0VXVDNZNVVDSml3TG9YZTVWZ3hveERDZ2NaLVpOMjhYV0J1aVd1THdrTTZOWFhkczQ4am1fZld4VWVZeUlmSUdGOU45bHNIYTczVlNWbnNvSXZYLW9PSlA0cXQyNWlGYTE4b1lQMFVBQ25yYTZ3emxrbHBaODJpSEMzQ3h4TmdUUm1FV3cwUQ?oc=5)
-
----
-
-### [Xenon’s phase 3 win for depression drug soothes analysts’ safety concerns after enrollment pause - Fierce Biotech](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjRhTXNSQjNXV1AwSFEyby1XdlVrYmhFS1ZOeVRCZnRicTNFOG0zOGx6QXZua053WGtWbkVqQnV5N21OUTZQWENCaUxCY2ZTZlBkOFh6N3hTU2lvRFZMTTVzU0V1NFBJbjA3NE1zbXVFWl9xa1dlQ0E4X3FZUXU0clhRYlpmUk1WNlpMaE5aRUxNamNVVFpKTnFmTndJaG5peFBLZ0pkNnc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjRhTXNSQjNXV1AwSFEyby1XdlVrYmhFS1ZOeVRCZnRicTNFOG0zOGx6QXZua053WGtWbkVqQnV5N21OUTZQWENCaUxCY2ZTZlBkOFh6N3hTU2lvRFZMTTVzU0V1NFBJbjA3NE1zbXVFWl9xa1dlQ0E4X3FZUXU0clhRYlpmUk1WNlpMaE5aRUxNamNVVFpKTnFmTndJaG5peFBLZ0pkNnc?oc=5)
-
----
-
-### [Xenon's azetukalner succeeds in pivotal major depressive disorder study - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96RXo0eTh5Y3JpZlYxNWF3WlhndG9rTThpRTU2LUtMbVdrclpScWJCMmgxRWw3aTQ5SXIyVkZHc2tlVGgyTDdIWVlkeVhWNktPckFB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">major depressive disorder</span>
-
-<span class="news-basis">Link: “major depressive disorder” → original (approved) indication</span>
-
-Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96RXo0eTh5Y3JpZlYxNWF3WlhndG9rTThpRTU2LUtMbVdrclpScWJCMmgxRWw3aTQ5SXIyVkZHc2tlVGgyTDdIWVlkeVhWNktPckFB?oc=5)
 
 ---
 

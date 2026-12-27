@@ -40,6 +40,56 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 
 ## Related News (50)
 
+### [Artem Stepanyan: My Surgical Video on the Technical Challenges of Ovarian Cancer Cytoreductive Surgery Published on ESGO eAcademy](https://news.google.com/rss/articles/CBMidEFVX3lxTE5yaHo2T1Y0WnFYcE90SS1EUGhxMzVfbEYxMkpWbXdKWlFESFBMX19uWDFHaVdBbWdMZm54RFRKZXV4WmhJdFY0Tll4bzRCSVlKVUctdjJuVVc4R3NRMGlxMV9UZExvcWZCaFRIRjdmb3Y0eXlY?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5yaHo2T1Y0WnFYcE90SS1EUGhxMzVfbEYxMkpWbXdKWlFESFBMX19uWDFHaVdBbWdMZm54RFRKZXV4WmhJdFY0Tll4bzRCSVlKVUctdjJuVVc4R3NRMGlxMV9UZExvcWZCaFRIRjdmb3Y0eXlY?oc=5)
+
+---
+
+### [Niraparib (Zejula): A PARP Inhibitor for Ovarian Cancer – Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kaWlSYXdrR3VZc0NYMDNVcFY1bzZkaGNuOThJcnVRUWxBRVl5UWhIcUxrZVdBNHlZbExKRkpGajVNcXJOb210S3FETDdhdFRVdjZSU1I3Tk9jSWpl?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Niraparib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kaWlSYXdrR3VZc0NYMDNVcFY1bzZkaGNuOThJcnVRUWxBRVl5UWhIcUxrZVdBNHlZbExKRkpGajVNcXJOb210S3FETDdhdFRVdjZSU1I3Tk9jSWpl?oc=5) · [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNVWFSX0M1SnpxWWJrTEVoNjVFS1E5VGk0ejRwcVUxY3Y2OWFUa1dhUnpKdUFacnJPcFBmV3Z4VWJzdU4tNXhZZVgteWt5Tm1ma2RtQXVENkdYSFByalE?oc=5)
+
+---
+
+### [Ovarian cancer diagnosis: What every woman should know about treatment - The Week](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWo1Z09WWDlzNEoxd3hoeUdQRjFjNkx2MktJTVpvaGFsN1RmSWFpRTQ1aUphRVhMVzN1V01FVnlENE9HSEE5SVhwWGZPcU82elJTQ2g4a3VDYnpZRXF1WjlHd0ZmQWFhTVI4WlFyejdDTmZKS2QzVlNaZFhod0NSS1BXU05hanlFSV9maS1YaW1JVUItZUxMaTBjR3Y0VU1sTWtqYV9YRmRKSFdjc3NTRFNmUHJvdHdCZDcwLdIBwgFBVV95cUxNU21FczNWUTNKMk9BbE1pakhoZWFkd3otNlhkbXI1Z1NSVmFfdE1hR3JEWkpNSWhVTGNSanVRa2NYc1RRMXZhdEp6eHFTdWl5VC1uRUhqc3BfTDB1MFVxb20teDV3T3VCOTZvUHFqUTdGTEh5QmJBdkFJNE0tUlowalNWU0tEbDlRUU5TdEZzY3RwX1B2bnVaZndDcTA5X21tbFA3aG8xcEdPNUwxeU5seVJhVlN5aTRDZE9XUThsMFF5UQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWo1Z09WWDlzNEoxd3hoeUdQRjFjNkx2MktJTVpvaGFsN1RmSWFpRTQ1aUphRVhMVzN1V01FVnlENE9HSEE5SVhwWGZPcU82elJTQ2g4a3VDYnpZRXF1WjlHd0ZmQWFhTVI4WlFyejdDTmZKS2QzVlNaZFhod0NSS1BXU05hanlFSV9maS1YaW1JVUItZUxMaTBjR3Y0VU1sTWtqYV9YRmRKSFdjc3NTRFNmUHJvdHdCZDcwLdIBwgFBVV95cUxNU21FczNWUTNKMk9BbE1pakhoZWFkd3otNlhkbXI1Z1NSVmFfdE1hR3JEWkpNSWhVTGNSanVRa2NYc1RRMXZhdEp6eHFTdWl5VC1uRUhqc3BfTDB1MFVxb20teDV3T3VCOTZvUHFqUTdGTEh5QmJBdkFJNE0tUlowalNWU0tEbDlRUU5TdEZzY3RwX1B2bnVaZndDcTA5X21tbFA3aG8xcEdPNUwxeU5seVJhVlN5aTRDZE9XUThsMFF5UQ?oc=5)
+
+---
+
+### [Fatostatin Sensitized Resistant Ovarian Cancer Cells to Paclitaxel in Lab Models](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeU5ZMEVjWFdBX2VIUEpJRXJoTC1pLWF5ZnhjQlVNRGtQT0hTd01qcWZiNWZmTlZzbWJGUWwwV3d5S2JrMm0tVkx4X1dDcVI3YjgzMHpFMlNtX1RxTnNka2QtLXJIUW1jcWtTd1pNV0huaURvd1RlS243TXBVdUg0cXhqSk9xR2lkdTBpUWJ0eE9pTVVIXzl4TTYxa2x1b05mVVEwd09sNXA?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeU5ZMEVjWFdBX2VIUEpJRXJoTC1pLWF5ZnhjQlVNRGtQT0hTd01qcWZiNWZmTlZzbWJGUWwwV3d5S2JrMm0tVkx4X1dDcVI3YjgzMHpFMlNtX1RxTnNka2QtLXJIUW1jcWtTd1pNV0huaURvd1RlS243TXBVdUg0cXhqSk9xR2lkdTBpUWJ0eE9pTVVIXzl4TTYxa2x1b05mVVEwd09sNXA?oc=5)
+
+---
+
+### [Ovarian cancer patients "forced to pay £35,000 for treatment and travel to England" - Daily Record](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmp5LXBqLWtMMElBNFh1UjBsX29TZzE1WGlUdkg1bTZSVVU2MzE5czRweWNnQ1AzSi1RSURwbkxlcExoRXBCY0txNG9rSjY4dVhpWTRPRDF4U0NkdXc1UWM3VUVqeTFvR2dXVmhEVzNkYmxQQTkyVTAxb1VsWDVocVAxcG9WVnhjczBQVUI0VFJyajIwQVBz0gGcAUFVX3lxTE5zWk5BT2NlNXJiU25SSll0ZzdXNWhNc0wtVWhoZm9telBGYUlZRXg3TnZqbW1LQmNvaERSZ3F5cEVOclV4UjlyTjh6aTFrZEtHd0F2UUs5RGpDVDRlaXktVHZtZGJDX1NDWTNWWEFHYlFrejVkUnZiQUxYMG9Hb0MtTEEyV1dyRnpGMWw5d0pwUl9GX2lPdnFCc0l6eQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Daily Record](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmp5LXBqLWtMMElBNFh1UjBsX29TZzE1WGlUdkg1bTZSVVU2MzE5czRweWNnQ1AzSi1RSURwbkxlcExoRXBCY0txNG9rSjY4dVhpWTRPRDF4U0NkdXc1UWM3VUVqeTFvR2dXVmhEVzNkYmxQQTkyVTAxb1VsWDVocVAxcG9WVnhjczBQVUI0VFJyajIwQVBz0gGcAUFVX3lxTE5zWk5BT2NlNXJiU25SSll0ZzdXNWhNc0wtVWhoZm9telBGYUlZRXg3TnZqbW1LQmNvaERSZ3F5cEVOclV4UjlyTjh6aTFrZEtHd0F2UUs5RGpDVDRlaXktVHZtZGJDX1NDWTNWWEFHYlFrejVkUnZiQUxYMG9Hb0MtTEEyV1dyRnpGMWw5d0pwUl9GX2lPdnFCc0l6eQ?oc=5)
+
+---
+
 ### [Family of late Northumberland mum who battled melanoma takes on Boxing Day dip - Chronicle Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZW53c3NRUzR5VlRTUm1kTGtGYzdoVVlEUmJGSTlJSWE0VlZQX3RpYU5pYnRWV2d3NTIwODF4dW12dVk3OEI4YlZ5UUhkVXRPbG9Ub0h4SldHdkYwcE1iYkI2anBaMXdlZVJYanlCZXVVMUZOWk13Q3VmNDRTcVpUbFpRcnpad1VRWC1MSldkSlpXVDNKUkRPNGQ1V1TSAaIBQVVfeXFMTWRPVVVmdFJFR0NIOUFfWThPa0N2NkxNTmJrU2VsVmtNRFUyNUpMWkp4RzBBTUVEaS01MjFoVDFUanUwa2RiN3RjNi14bmtNOG1lZ3JWeU0zYTJLb0htMVFwaDdoNHhlakpib2U2djRxMEJsTFZURC1Kb3hEU0xaYVNGbXNkOS1GYzU4MlMxZ1FlR2djdVEtY1RsLWR6dFREY3d3?oc=5)
 
 2026-12-26 <span class="news-indication-tag">melanoma</span>
@@ -487,56 +537,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0hpSkdnd3pxRDJtSnZ4TkgtdDVXSTZXVHJ6em93dzhGdEpqMHRkTDFNVV9GRHU4eFZDWnh3YmlqM2xMQmM5OHFFUzdjcFJpanlUcGlEYVIwSzJMUjZVaEtBcVRBYi03dWdQZm13UFJENUhRRzluVnEta29PQ2U1VExKUWkzOGc?oc=5)
-
----
-
-### [Detecting ovarian cancer early](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51WUhLRnlWaEt6VnQyNTFFUS1ZUFBkUFB6dHJiek15RURUMVJieE5yVzFpVXE2RDRZR1M4bjZqOVZlanJqSFUzbDdtV3RyMkJwU0RMNlVFbFFnOVNPWE9F?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51WUhLRnlWaEt6VnQyNTFFUS1ZUFBkUFB6dHJiek15RURUMVJieE5yVzFpVXE2RDRZR1M4bjZqOVZlanJqSFUzbDdtV3RyMkJwU0RMNlVFbFFnOVNPWE9F?oc=5)
-
----
-
-### [New Data Inform About Breast Cancer Locoregional Recurrence - Cleveland Clinic](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2ZLMG1ZamIwUmRuMkdiS19ZSTFXMEo3bVc1cWlXb05IYXVlTG93MEZBOGNoUzFrbndxNmdCTWxKeExjbXMxeHdiZUlLV0drajRCMEtHdDdldmNLZU95NFcxaEVIUDJCckJac09samVTMDJqVHcyNG9RSGNaS0stamhFdVBmWGpNQkVXQm8yY2xJSFZHUGo3SllzYlE3Zw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2ZLMG1ZamIwUmRuMkdiS19ZSTFXMEo3bVc1cWlXb05IYXVlTG93MEZBOGNoUzFrbndxNmdCTWxKeExjbXMxeHdiZUlLV0drajRCMEtHdDdldmNLZU95NFcxaEVIUDJCckJac09samVTMDJqVHcyNG9RSGNaS0stamhFdVBmWGpNQkVXQm8yY2xJSFZHUGo3SllzYlE3Zw?oc=5)
-
----
-
-### [Majority of ovarian cancer cases in Malaysia detected at stage 3 or above - NST Online](https://news.google.com/rss/articles/CBMi6wFBVV95cUxORGJOaExvdFQxY3RNZjJycC1XbHVaYmJLemlRcktTaUdhUVV5LU1GNTRkbUZUdnB2bnJjdS0tcERLVDZqZkoydzY4UjluaGRLaHlES185elotdWhxSUNYWG13TWxBLWlkUjRkUWV5Mzl1Wk9jdlM3T1Q5b015M1JsbHJ6alNrVEUwejNaVHJnUlp5ejdWZ29qQU5nNjNTbTV3bHlxcl9YaldjWmpWaG9uSjludmh4cVB1a3hDb2hTOHp0QlRHb04zR3RqSl92OHFUVExObWpLY2ZPY1hnNmowTzdXRG5YNEQ1S19j0gG6AUFVX3lxTE9yZTRJWC11X2RsdkJ2S24tNzdxem95V0N1U2l4bFNXdlZTZUFxQy1GRHN0UXZ3NmVTcEhWMEFTbW5Cd2Z3dF94My1CVVF5U2czRE9lWWNwMU9Zbkd5bXdaeHJhT0h6UXg0SGdidnhrMy04REphVVhpZll3eFNjMVJfX2ZOdTBkNE9zZkcyTHFnRjRZWVNvMm1mU0FkNVhCLW9sNWk0czVpaGRTY2RNVndpa1lQWVBzLWwyUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [NST Online](https://news.google.com/rss/articles/CBMi6wFBVV95cUxORGJOaExvdFQxY3RNZjJycC1XbHVaYmJLemlRcktTaUdhUVV5LU1GNTRkbUZUdnB2bnJjdS0tcERLVDZqZkoydzY4UjluaGRLaHlES185elotdWhxSUNYWG13TWxBLWlkUjRkUWV5Mzl1Wk9jdlM3T1Q5b015M1JsbHJ6alNrVEUwejNaVHJnUlp5ejdWZ29qQU5nNjNTbTV3bHlxcl9YaldjWmpWaG9uSjludmh4cVB1a3hDb2hTOHp0QlRHb04zR3RqSl92OHFUVExObWpLY2ZPY1hnNmowTzdXRG5YNEQ1S19j0gG6AUFVX3lxTE9yZTRJWC11X2RsdkJ2S24tNzdxem95V0N1U2l4bFNXdlZTZUFxQy1GRHN0UXZ3NmVTcEhWMEFTbW5Cd2Z3dF94My1CVVF5U2czRE9lWWNwMU9Zbkd5bXdaeHJhT0h6UXg0SGdidnhrMy04REphVVhpZll3eFNjMVJfX2ZOdTBkNE9zZkcyTHFnRjRZWVNvMm1mU0FkNVhCLW9sNWk0czVpaGRTY2RNVndpa1lQWVBzLWwyUQ?oc=5)
-
----
-
-### [Jason R. Williams: Chemotherapy Linked to Accelerated Cellular Aging in Breast Cancer Survivors](https://news.google.com/rss/articles/CBMidkFVX3lxTE96VTlxc0RnOXZENWFBTWRKcWpFaUxXSDh4UWJuSkRTOVQ3NGZEeGd2T0Z1WVdsSTZiYUdYRlNvbTVta1B2cXJDcmdZQkxGZl9RaUFoMFlDRDU2cDZwb0VXc0NOQXB3em5mQUVLbkcwSzhlQjBHT1E?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE96VTlxc0RnOXZENWFBTWRKcWpFaUxXSDh4UWJuSkRTOVQ3NGZEeGd2T0Z1WVdsSTZiYUdYRlNvbTVta1B2cXJDcmdZQkxGZl9RaUFoMFlDRDU2cDZwb0VXc0NOQXB3em5mQUVLbkcwSzhlQjBHT1E?oc=5)
-
----
-
-### [“I'm thankful,” says this triple negative breast cancer patient in remission](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDJTaGxxVUxQZ0plTVRWejNYaDlMYlBfV1MzQnNfUEwzT0tRZ3FpSUUyaFE5eFd0QW9YTDdqbnF2M2pGb0RrUjNoNXctMFFzMC15QUZIclRmeVlaOTYybmVnbXFIT1l0Ul9JTUFJVWV1M3I3TTJ0S1dFUTFQQ3dnWkJ0Q3hFQjh4M1lGMjhyZTY?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDJTaGxxVUxQZ0plTVRWejNYaDlMYlBfV1MzQnNfUEwzT0tRZ3FpSUUyaFE5eFd0QW9YTDdqbnF2M2pGb0RrUjNoNXctMFFzMC15QUZIclRmeVlaOTYybmVnbXFIT1l0Ul9JTUFJVWV1M3I3TTJ0S1dFUTFQQ3dnWkJ0Q3hFQjh4M1lGMjhyZTY?oc=5)
 
 ---
 

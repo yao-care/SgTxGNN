@@ -3,7 +3,7 @@ layout: default
 title: "antidepressant (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about antidepressant (depression). 47 articles, 2 related drugs."
+description: "Health news about antidepressant (depression). 49 articles, 2 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about antidepressant (depression)?">
-<strong>antidepressant (depression)</strong> currently has <strong>47 news articles</strong> and 2 related drugs.
+<strong>antidepressant (depression)</strong> currently has <strong>49 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “antidepressant” and 
 </ul>
 </div>
 
-## Related News (47)
+## Related News (49)
 
 ### [How social media affects mental health and whether scrolling can lead to depression - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
 
@@ -89,6 +89,14 @@ Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMinwFB
 
 ---
 
+### [Can Menstruation Exacerbate Mental Health Disorders?](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUUyV3lSVGs2TkhHZkJBQ05rNGd2b0hnVU16NVB6ODZxV05SUVZQYUhVb1RORlgzUkJPMWplQzlkcjg1UWNaaVFMa1NILWhfYzd6NzVIUHdHVWhHczVLa0hSWW1uSTNtZjhSLW5EUzVJODk3RjJVWnhZc2tsa1drbm43YzNjaEJaYnYtNW5jTkpWYVQtZUdkbUtBNnBZay1FQTRtNlBTR01lVU9Va1E?oc=5)
+
+2026-12-24
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUUyV3lSVGs2TkhHZkJBQ05rNGd2b0hnVU16NVB6ODZxV05SUVZQYUhVb1RORlgzUkJPMWplQzlkcjg1UWNaaVFMa1NILWhfYzd6NzVIUHdHVWhHczVLa0hSWW1uSTNtZjhSLW5EUzVJODk3RjJVWnhZc2tsa1drbm43YzNjaEJaYnYtNW5jTkpWYVQtZUdkbUtBNnBZay1FQTRtNlBTR01lVU9Va1E?oc=5)
+
+---
+
 ### [Can Menstruation Exacerbate Mental Health Disorders?](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnA0WWlLV2Ryb0VUcnVDZUFOVjNsazd5a294aV9jaUF6dllIU284OUJkcU54ZmVrSjBqTXh2dWNMUVNyQnFxQ2xQRG5rbHpvcllHVGk0WDk3M2NjSERGY2tSNjRCdTItZzJvcndPLWRaTHJUQkJmbkFubkE4SkI2SXktQkM3UG8xMmRVSmFfb0dTZ3R5T2xVOUpwc1gtM0x4VHNz?oc=5)
 
 2026-12-24
@@ -126,6 +134,14 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMimwFBVV95cUx
 2026-12-23
 
 Source: [SoaplandTV](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbURFdno5QW1PbDR4dEQzd1JVdFQyQURjQWZDdHJKR3A0UG1vSXhGMXlJWk02bGxtWXN1cGtXNi1aNjVOQjl1Ny1lVDJ5WTNhNUhEYzNqdEV1bkZ2cTF5aFJnWWtPX0o1bUtiZXJ2V09BWjVrSzZJOVVNai1rRnJGdHB3eWtxZEpmN1cwRHoybkN5WXRoQ1IxbjFCVmtEdGg2dEpJMUdR?oc=5)
+
+---
+
+### [Mental health conditions contributed to more than 1 in 5 Mississippi pregnancy-related deaths - Tippah News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNd09xb0gxZ1ExdExmLUNHaGw5SFBZNnRjS1Y1YnBGbEtqdk9PbTlkY1Uzb01QYzVTRndSa3BsWUZ0M0lYY0MtRDRCVGJFNVZVNC1zSWhyRjZVZXg3SjdubXpBSWF0YjhFUURxQVdoNS1vbzViX1pNX3ZaQ3dZemUtOFVCLVJXZzdKOUhXV0hwajV2SXBUbzVjM2dCaFcxNGx6LWdJdFpaYVlaQnZ4U1NPaktld1lueS1zSUVYamlNUUtjOVdTel82SnR4TzBYVUU?oc=5)
+
+2026-12-23
+
+Source: [Tippah News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNd09xb0gxZ1ExdExmLUNHaGw5SFBZNnRjS1Y1YnBGbEtqdk9PbTlkY1Uzb01QYzVTRndSa3BsWUZ0M0lYY0MtRDRCVGJFNVZVNC1zSWhyRjZVZXg3SjdubXpBSWF0YjhFUURxQVdoNS1vbzViX1pNX3ZaQ3dZemUtOFVCLVJXZzdKOUhXV0hwajV2SXBUbzVjM2dCaFcxNGx6LWdJdFpaYVlaQnZ4U1NPaktld1lueS1zSUVYamlNUUtjOVdTel82SnR4TzBYVUU?oc=5)
 
 ---
 

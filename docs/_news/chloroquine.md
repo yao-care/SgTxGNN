@@ -38,6 +38,56 @@ This page combines the AI-predicted indications for Chloroquine with the latest 
 
 ## Related News (50)
 
+### [Pacira Pharmaceuticals Updates ZILRETTA Prescribing Information for Osteoarthritis Knee Pain Treatment](https://news.google.com/rss/articles/CBMiygFBVV95cUxPQThwVlpQVjV1M09QcFJFdG1QblY4SThISUtnSlJqX2ZUT3JRYlEzYmpjbldjekdYS3dvTnJBaHIzOE9FamU0dHhsazJIUDlZTVM2UmdUX3ltdGZvaFNrSFFRRkc1Y2h3cTJJV3dOYThPeE16bHNOZkhSTVhfR1QydWpvMjB6YlpjaXZsM2xzbDlWTUhXQ2k1ZEplRWgtR3hpaXg1NndBdy1oV3lKcUhuX3FtS0p5RkZoWURrVk9ITEpJMnlTdzJpa3VB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiygFBVV95cUxPQThwVlpQVjV1M09QcFJFdG1QblY4SThISUtnSlJqX2ZUT3JRYlEzYmpjbldjekdYS3dvTnJBaHIzOE9FamU0dHhsazJIUDlZTVM2UmdUX3ltdGZvaFNrSFFRRkc1Y2h3cTJJV3dOYThPeE16bHNOZkhSTVhfR1QydWpvMjB6YlpjaXZsM2xzbDlWTUhXQ2k1ZEplRWgtR3hpaXg1NndBdy1oV3lKcUhuX3FtS0p5RkZoWURrVk9ITEpJMnlTdzJpa3VB?oc=5)
+
+---
+
+### [Sudden Drop of 1,000 Daily Steps May Signal Knee Osteoarthritis - Seoul Economic Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTEhRN3g5LWVfcDd3Um1VVHJwakVTbk9IZ3pKejZmZm0tT3p5Z1NXR0ZzU19nb1dIQW4xbXpOeFk2TllHTGJ6ZGlBdVVlRWl0YzA3bXNHLUd0YXc0bGRWX0pMRjVvaGlkTUlsVTBLQUpKbzB2bkVOZEtHRmhwbzJPNGdXRjJreHkzZmJ5MDVuX3FzdUVU?oc=5)
+
+2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTEhRN3g5LWVfcDd3Um1VVHJwakVTbk9IZ3pKejZmZm0tT3p5Z1NXR0ZzU19nb1dIQW4xbXpOeFk2TllHTGJ6ZGlBdVVlRWl0YzA3bXNHLUd0YXc0bGRWX0pMRjVvaGlkTUlsVTBLQUpKbzB2bkVOZEtHRmhwbzJPNGdXRjJreHkzZmJ5MDVuX3FzdUVU?oc=5)
+
+---
+
+### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZkWVQ4cHhFTWxpUFozVlUtTmRFY1RNZWtyOFE2blZoUFNWbEVHUHJNQ3d2aktWQ0Jrd3lFUmxQU2ozcklSckNaVWUyTXozZU5sSm1LbXRyT3NLMk8yeWs0Q1Z3YnBZcVJ6N0JvbHk4SEFGLVNRSWpVZVlETVBEdkhLdzZHZW81N21QTXVpblJtWmM2SmRLT2FIakVBa3p2aW5KRDNvM0ZyOHY3OEh5RUxLaw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZkWVQ4cHhFTWxpUFozVlUtTmRFY1RNZWtyOFE2blZoUFNWbEVHUHJNQ3d2aktWQ0Jrd3lFUmxQU2ozcklSckNaVWUyTXozZU5sSm1LbXRyT3NLMk8yeWs0Q1Z3YnBZcVJ6N0JvbHk4SEFGLVNRSWpVZVlETVBEdkhLdzZHZW81N21QTXVpblJtWmM2SmRLT2FIakVBa3p2aW5KRDNvM0ZyOHY3OEh5RUxLaw?oc=5)
+
+---
+
+### [Exercise Linked to Better Function in Knee Osteoarthritis Review](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOUtSY0stRzh3U1lUb0t2ZkRpei00ODhodnA0Wk9lM2lhZm1Bcmx5TmtibnlqTUZCQjV0RnZyMjRfNU5EVU54enFYTVdmWTZ0U2RkbEo0dEU4NXB3SDg5bzRDQ3dqMjVRdVhzS0FFVWZNRGdPdzVnVWhoUmNFRWFuRDlSVXZVOEJyTWFMZ3k0b2JwQmc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOUtSY0stRzh3U1lUb0t2ZkRpei00ODhodnA0Wk9lM2lhZm1Bcmx5TmtibnlqTUZCQjV0RnZyMjRfNU5EVU54enFYTVdmWTZ0U2RkbEo0dEU4NXB3SDg5bzRDQ3dqMjVRdVhzS0FFVWZNRGdPdzVnVWhoUmNFRWFuRDlSVXZVOEJyTWFMZ3k0b2JwQmc?oc=5)
+
+---
+
+### [osteoarthritis drug pipeline 2026 - Startup Fortune](https://news.google.com/rss/articles/CBMic0FVX3lxTE44NzhFUnFVMVk0a0lFWURiUklsN0lNOFFkV2g5RzJJaGU1ajg5bXNsM1lRNnBaZUw1SC1EUWhQOWpSWEdkVy0tanFidG5rVm9COVBUSUxJOF9hOFJWdm9XRWt2ajJkX2ZCU1oxbldqY2xQM0U?oc=5)
+
+2026-12-25 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Startup Fortune](https://news.google.com/rss/articles/CBMic0FVX3lxTE44NzhFUnFVMVk0a0lFWURiUklsN0lNOFFkV2g5RzJJaGU1ajg5bXNsM1lRNnBaZUw1SC1EUWhQOWpSWEdkVy0tanFidG5rVm9COVBUSUxJOF9hOFJWdm9XRWt2ajJkX2ZCU1oxbldqY2xQM0U?oc=5)
+
+---
+
 ### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
 
 2026-12-25 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -45,6 +95,16 @@ This page combines the AI-predicted indications for Chloroquine with the latest 
 <span class="news-basis">Link: “arthritis” → original (approved) indication; “rheumatoid arthritis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+---
+
+### [Arch Support Insoles Cost More but Do Not Improve Midfoot Osteoarthritis Pain and May Increase Hip Pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHNaQlcwVWZ1S0pVQ0JSNURQU1RRQU9YdTdmQUlfSnU4djJ2WGtBZmNTbGNTc3lBNmlxem5UZUl5NUxUWFVudlVJaW9FblBLd2I1OGhHSW9UUFc5VEpFRk8zNWV0cVdJV2dua25WdXFyY2pJWDBrYzNnd2MtWUNXLWg5SFJEQmNua2c?oc=5)
+
+2026-12-25 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHNaQlcwVWZ1S0pVQ0JSNURQU1RRQU9YdTdmQUlfSnU4djJ2WGtBZmNTbGNTc3lBNmlxem5UZUl5NUxUWFVudlVJaW9FblBLd2I1OGhHSW9UUFc5VEpFRk8zNWV0cVdJV2dua25WdXFyY2pJWDBrYzNnd2MtWUNXLWg5SFJEQmNua2c?oc=5)
 
 ---
 
@@ -105,6 +165,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQV
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0U5R3RPb3dnR0ttMDM1cGJhWGxHbHRIbVp3QUVDMDBRUmt2a29taW9EcnJFX1I5a0ZkdEhDNVVtQS1WR0t1dWVzVzFFY3A1b3RmX3gtRGxtaUdrcExRR1dqQnZKZFFOQzVXUjVHeHB4dURiVXlfWHFKdzNERE41OWpmejczM1FkMkhIdkNpNi1vRGNqS25GOXpIYk5jaEpSdUE?oc=5)
+
+---
+
+### [Exercise May Be the Best First-Line Treatment for Osteoarthritis, Experts Say](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
 
 ---
 
@@ -465,76 +535,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pi
 <span class="news-basis">Link: “joint pain” → original (approved) indication</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
-
----
-
-### [MemorialCare First in South LA County to Offer Non-Surgical Minimally Invasive Treatment GAE for Knee Osteoarthritis - PR Newswire](https://news.google.com/rss/articles/CBMiggJBVV95cUxOQWhQcDM0R0lJZzRvSUVuMTFBckFHZlIteDBrNEFBVl9XS05XdmZNRmU4blNjQWlHLUwtYWc2WGRtWi1JZWNvSFZOeTZmQUVHempGX0lHdG1sOS1MTGdpb2JKWjdxOUo0blN4T1hSOFlHUjczVDBFQUo4Mi1HVUs0d1RuM0RvaUdJZTNoUUpxRG1DOTlTZXJ0T1IwdmY2cnM1bWUwRHprcjJXclN2VzEwZUxIclQ4aGtOVElWWFZSdkRpdl9ZOGlnckNoV3Z6NVhVZGZKN2xnOXd3YUp3TjJBZEJDNTlzeWd2R0dzLWVKMkJYdTMzLUxPLTRDaUNkcllmaGc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMiggJBVV95cUxOQWhQcDM0R0lJZzRvSUVuMTFBckFHZlIteDBrNEFBVl9XS05XdmZNRmU4blNjQWlHLUwtYWc2WGRtWi1JZWNvSFZOeTZmQUVHempGX0lHdG1sOS1MTGdpb2JKWjdxOUo0blN4T1hSOFlHUjczVDBFQUo4Mi1HVUs0d1RuM0RvaUdJZTNoUUpxRG1DOTlTZXJ0T1IwdmY2cnM1bWUwRHprcjJXclN2VzEwZUxIclQ4aGtOVElWWFZSdkRpdl9ZOGlnckNoV3Z6NVhVZGZKN2xnOXd3YUp3TjJBZEJDNTlzeWd2R0dzLWVKMkJYdTMzLUxPLTRDaUNkcllmaGc?oc=5)
-
----
-
-### [Jeff Deminski's Cold Weather Reminder: You Don't Have to Live with Arthritis Pain. OrthoNJ Can Help. - New Jersey 101.5](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hZVdweGk2MW40NlNUbVRORm9idE5jUllDQ0FOUWJiZXRLdlVyaWZOR1JKbW44ekxZd3pVSWdqTEx0Q0cxR0FmMnBmdmVfaFNXN2R2bktINkd2LW1UTXFabWd0cEc4Tko4amZr?oc=5)
-
-2026-12-10 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [New Jersey 101.5](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hZVdweGk2MW40NlNUbVRORm9idE5jUllDQ0FOUWJiZXRLdlVyaWZOR1JKbW44ekxZd3pVSWdqTEx0Q0cxR0FmMnBmdmVfaFNXN2R2bktINkd2LW1UTXFabWd0cEc4Tko4amZr?oc=5)
-
----
-
-### [Osteoarthritis doesn’t have to mean a steady decline in mobility](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2ZqY0VDQmJ3bW9nN0ZaaEpDOEFUcUdqMkU4QUNCRUItRVN6amxCOHBRZjdlaFZYTldnc3YwSi00Zk5zeXRreGpuMm1HdW02ZG9RYWJwOUpPNk03U256UnJSS0hhQkhKWEN4WWRCdUZMZ3ZzSnkzejg1a21GM05MUnNhZ1I5RXRnSENrWHd2NkNSanljZnJGZTRFSkZFNUVjZ19ONk42S05CY0Znc3BvbEJBcXJvMzFC?oc=5)
-
-2026-12-10 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2ZqY0VDQmJ3bW9nN0ZaaEpDOEFUcUdqMkU4QUNCRUItRVN6amxCOHBRZjdlaFZYTldnc3YwSi00Zk5zeXRreGpuMm1HdW02ZG9RYWJwOUpPNk03U256UnJSS0hhQkhKWEN4WWRCdUZMZ3ZzSnkzejg1a21GM05MUnNhZ1I5RXRnSENrWHd2NkNSanljZnJGZTRFSkZFNUVjZ19ONk42S05CY0Znc3BvbEJBcXJvMzFC?oc=5)
-
----
-
-### [Decline of chaperone-mediated autophagy with aging contributes to the pathogenesis of osteoarthritis](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBQUtZS3lyeVpzeVFpRy1IRUxRWFZfelhGa0tfNEgySHhqZHZPNExvb25tVl9PTGxPNGdSLTBvLW16VS1iWjQ0UmpQWE9SWjZUek1sTjlqMGkxOGJVc01J?oc=5)
-
-2026-12-09 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBQUtZS3lyeVpzeVFpRy1IRUxRWFZfelhGa0tfNEgySHhqZHZPNExvb25tVl9PTGxPNGdSLTBvLW16VS1iWjQ0UmpQWE9SWjZUek1sTjlqMGkxOGJVc01J?oc=5)
-
----
-
-### [Osteoarthritis Therapeutics Market Analysis Reveals Major Growth Prospects](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWE5EZFhiV19fVWNYLTljUnUtRHFNTDRQSVY5LTVQQ092ZHdqOEdLcHQ4Sk5jQ08tamoxeUo4M3JBRU1KLWEtR18ybUY0VWlkUnlob1ZjRzU2V2NzcGNWN0xud1F1WmIxZmZ3VV9VTnpHYTNiLUxvTktVZDR1aHd6UHNTU3dpWnpjRDgtMFA0TG4xMnlwa2o1UQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWE5EZFhiV19fVWNYLTljUnUtRHFNTDRQSVY5LTVQQ092ZHdqOEdLcHQ4Sk5jQ08tamoxeUo4M3JBRU1KLWEtR18ybUY0VWlkUnlob1ZjRzU2V2NzcGNWN0xud1F1WmIxZmZ3VV9VTnpHYTNiLUxvTktVZDR1aHd6UHNTU3dpWnpjRDgtMFA0TG4xMnlwa2o1UQ?oc=5)
-
----
-
-### [Taiwan Bio and Terumo Blood and Cell Technologies expand collaboration to late-stage MSC manufacturing for knee osteoarthritis - BioSpectrum Asia](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNUDVMWVZSSWRQSTRDMU9DaTd1UjBHV1V1ZG1JUGhmVkthdzY2Rk1EU2dCSHhkTjM3Rk05RHpPdzExdzVkdFdqakd3WVBLOWluNlJUUmpUZkpRZmhFTFJPNC1ZSjZOaWJXTGx3NmZvekR4Q2VxZkJ6VWI2T3ZsUFh1WnI1SUhMNzhDekd4VWI4bWZjbFRETFAxUDV4T1RLVUxEN3JKMXZPZ2p5Yzd4WG9wTlk5REdfYzl5N0xURkdjSWNrTklpcTlqNk5uSkJwRlhTaU1QQWpMWklSTnVPVEpqbzZCX2h5US14aVdOb3I1N3BibXEwV2xaM01IclcxVVpzZTZwT1puY3c?oc=5)
-
-2026-12-09 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [BioSpectrum Asia](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNUDVMWVZSSWRQSTRDMU9DaTd1UjBHV1V1ZG1JUGhmVkthdzY2Rk1EU2dCSHhkTjM3Rk05RHpPdzExdzVkdFdqakd3WVBLOWluNlJUUmpUZkpRZmhFTFJPNC1ZSjZOaWJXTGx3NmZvekR4Q2VxZkJ6VWI2T3ZsUFh1WnI1SUhMNzhDekd4VWI4bWZjbFRETFAxUDV4T1RLVUxEN3JKMXZPZ2p5Yzd4WG9wTlk5REdfYzl5N0xURkdjSWNrTklpcTlqNk5uSkJwRlhTaU1QQWpMWklSTnVPVEpqbzZCX2h5US14aVdOb3I1N3BibXEwV2xaM01IclcxVVpzZTZwT1puY3c?oc=5)
-
----
-
-### [Kolon TissueGene seeks US trial comeback for osteoarthritis treatment after two setbacks - The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sU3lsQXlIcjcyaDFzSXFzTkFoUmtsR241MGFQbHZkeVVwakNjLXNMbndYWFEyRzgtOXM4TGJDSjNoTmlROWxmUklQVXQzOWlkajNjeXNsZw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sU3lsQXlIcjcyaDFzSXFzTkFoUmtsR241MGFQbHZkeVVwakNjLXNMbndYWFEyRzgtOXM4TGJDSjNoTmlROWxmUklQVXQzOWlkajNjeXNsZw?oc=5)
 
 ---
 

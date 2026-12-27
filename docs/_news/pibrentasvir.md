@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Pibrentasvir with the latest
 
 ## Related News (50)
 
+### [Bronchial Mucosal Petechiae in Chronic Liver Disease: An Unusual Bronchoscopic Presentation](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORjFQODJJcFZESmRQVHJIcmxvMmN5WS1JRVlMRVp2eXNfNUZVWWc3eVZ5STZEOF9KOThQbXF4bU5GOFJ4UDlITm04emJ2THhNLVY4a0Q5aUJ2M3VFSGdMcHhlcWRJLTJURjdUdEk0V195OERMVWhVbmhOV215Q29qMnhMRnBkNnBaRmFjUE1TWGxNSW84TFI5bExGQjVMWEZ2VlpRZXZjSGxBWmozUTVUWWdjODNFRy1melZteDhoRHlmeUcwRVpTbg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORjFQODJJcFZESmRQVHJIcmxvMmN5WS1JRVlMRVp2eXNfNUZVWWc3eVZ5STZEOF9KOThQbXF4bU5GOFJ4UDlITm04emJ2THhNLVY4a0Q5aUJ2M3VFSGdMcHhlcWRJLTJURjdUdEk0V195OERMVWhVbmhOV215Q29qMnhMRnBkNnBaRmFjUE1TWGxNSW84TFI5bExGQjVMWEZ2VlpRZXZjSGxBWmozUTVUWWdjODNFRy1melZteDhoRHlmeUcwRVpTbg?oc=5)
+
+---
+
 ### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">liver disease</span> <span class="news-indication-tag">sclerosing cholangitis</span>
@@ -531,16 +541,6 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcTRV
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5)
-
----
-
-### [British scientist aims to develop first vaccine for hepatitis C in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdktjeVFZUjhRMjQyQmgtazJSMkhhUEdoZUVEQ0V6cVFRa3hGdGNNY3BBQXJWTzNndncxN2VJWVhjWXNtNS1DN3ZZY0M1bGtmS01Pd21KNG52LThacHdGMXVJUWFsOVRsVWplakRoT2dySjhzMWd5enRhcThCTVFsc3NBR0RZNHUwbjljWlV3UVlWbURUS2tOOE5OcWdJSXM4UERMWG1WejhZaTY4QTRWb011U2tVeUozaXkzSjFDaUs1QQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdktjeVFZUjhRMjQyQmgtazJSMkhhUEdoZUVEQ0V6cVFRa3hGdGNNY3BBQXJWTzNndncxN2VJWVhjWXNtNS1DN3ZZY0M1bGtmS01Pd21KNG52LThacHdGMXVJUWFsOVRsVWplakRoT2dySjhzMWd5enRhcThCTVFsc3NBR0RZNHUwbjljWlV3UVlWbURUS2tOOE5OcWdJSXM4UERMWG1WejhZaTY4QTRWb011U2tVeUozaXkzSjFDaUs1QQ?oc=5)
 
 ---
 

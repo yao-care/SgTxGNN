@@ -113,6 +113,16 @@ Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMinwFB
 
 ---
 
+### [Can Menstruation Exacerbate Mental Health Disorders?](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUUyV3lSVGs2TkhHZkJBQ05rNGd2b0hnVU16NVB6ODZxV05SUVZQYUhVb1RORlgzUkJPMWplQzlkcjg1UWNaaVFMa1NILWhfYzd6NzVIUHdHVWhHczVLa0hSWW1uSTNtZjhSLW5EUzVJODk3RjJVWnhZc2tsa1drbm43YzNjaEJaYnYtNW5jTkpWYVQtZUdkbUtBNnBZay1FQTRtNlBTR01lVU9Va1E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUUyV3lSVGs2TkhHZkJBQ05rNGd2b0hnVU16NVB6ODZxV05SUVZQYUhVb1RORlgzUkJPMWplQzlkcjg1UWNaaVFMa1NILWhfYzd6NzVIUHdHVWhHczVLa0hSWW1uSTNtZjhSLW5EUzVJODk3RjJVWnhZc2tsa1drbm43YzNjaEJaYnYtNW5jTkpWYVQtZUdkbUtBNnBZay1FQTRtNlBTR01lVU9Va1E?oc=5)
+
+---
+
 ### [Can Menstruation Exacerbate Mental Health Disorders?](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnA0WWlLV2Ryb0VUcnVDZUFOVjNsazd5a294aV9jaUF6dllIU284OUJkcU54ZmVrSjBqTXh2dWNMUVNyQnFxQ2xQRG5rbHpvcllHVGk0WDk3M2NjSERGY2tSNjRCdTItZzJvcndPLWRaTHJUQkJmbkFubkE4SkI2SXktQkM3UG8xMmRVSmFfb0dTZ3R5T2xVOUpwc1gtM0x4VHNz?oc=5)
 
 2026-12-24 <span class="news-indication-tag">mental health</span>
@@ -210,6 +220,16 @@ Source: [ThePrint](https://news.google.com/rss/articles/CBMingFBVV95cUxNTGQwRGN5
 <span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjNpODU5VjFtVEhTZjU4enNPTDBMc1VfeXl6RGVrSjZ6M25SSy14N0N2cVF1NmZGWDZfdXhsVjNOeWhnUWcxZ0M1eU1abDF6SWNVRGFkNGw1V2huNUVJR3VNUGlhSHBfLUZ6MUMtR093NEc2QkFaNVg5ZHZ2d0Z0d0F3Tk55bmgwQ2I4VmFfUkkwREgycEhnMzhRbUVhNzg?oc=5)
+
+---
+
+### [Mental health conditions contributed to more than 1 in 5 Mississippi pregnancy-related deaths - Tippah News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNd09xb0gxZ1ExdExmLUNHaGw5SFBZNnRjS1Y1YnBGbEtqdk9PbTlkY1Uzb01QYzVTRndSa3BsWUZ0M0lYY0MtRDRCVGJFNVZVNC1zSWhyRjZVZXg3SjdubXpBSWF0YjhFUURxQVdoNS1vbzViX1pNX3ZaQ3dZemUtOFVCLVJXZzdKOUhXV0hwajV2SXBUbzVjM2dCaFcxNGx6LWdJdFpaYVlaQnZ4U1NPaktld1lueS1zSUVYamlNUUtjOVdTel82SnR4TzBYVUU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Tippah News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNd09xb0gxZ1ExdExmLUNHaGw5SFBZNnRjS1Y1YnBGbEtqdk9PbTlkY1Uzb01QYzVTRndSa3BsWUZ0M0lYY0MtRDRCVGJFNVZVNC1zSWhyRjZVZXg3SjdubXpBSWF0YjhFUURxQVdoNS1vbzViX1pNX3ZaQ3dZemUtOFVCLVJXZzdKOUhXV0hwajV2SXBUbzVjM2dCaFcxNGx6LWdJdFpaYVlaQnZ4U1NPaktld1lueS1zSUVYamlNUUtjOVdTel82SnR4TzBYVUU?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Head Topics](https://news.google.com/rss/articles/CBMingFBVV95cUxNTHB6d
 <span class="news-basis">Link: “mental health” → original (approved) indication</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMiekFVX3lxTE9jcmw5NHdITTVyV1FqYVItcUpQM0Q4UW1mQzluck9oSHoyejJrdGlxTFlZUlBMdDgxLWhOcUdvMmpaVWYwcFdWQTdJaVdmdHdBS1FqeWticFZhYUxYNkpKR0k2T1FXS1REUGxEdkNMM1lUU2ZBRkxieEp3?oc=5)
-
----
-
-### [What getting rid of stuff can do for your mental health | Op-Ed - The Seattle Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFBLc3N2N0U2R0lKYlBValMxeV9wYlhtWVpvQUQyR1FhSUo1WDJQRW4wY1Bna3JEQkFCVlU3TG00WWRGdjRYRm1xUWVxMEdjSVpJeE1YazhfbnJZTlR3QVA3eVBiLVZiWXpIb0dHWjJqZW5TUUhYTG5jWl9iSnI?oc=5)
-
-2026-12-12 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [The Seattle Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFBLc3N2N0U2R0lKYlBValMxeV9wYlhtWVpvQUQyR1FhSUo1WDJQRW4wY1Bna3JEQkFCVlU3TG00WWRGdjRYRm1xUWVxMEdjSVpJeE1YazhfbnJZTlR3QVA3eVBiLVZiWXpIb0dHWjJqZW5TUUhYTG5jWl9iSnI?oc=5)
-
----
-
-### [Paris Fury admits Tyson's mental health struggles pushed marriage to breaking point - Geo News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZodXhWM1dfeWNDbXpuQV9raFNrSFhJc2lSLWttVzNHc3VsNjdnZ29SdGxRbnpqVkh3bXppaXZLYmJwLVptRmlOX1hYUS1xT1ZjTE1mQmc4bUVyaU5XVjlCeTlqZEM3ZFhGek9BV25GNjhKQms1MVFxNUtuR213cnpLVGVFVHUzbUVGWnFiRmxsd0dfOWtoSEI5TlFCYW1jNk5HSzJQUllqNTdMeGtjbl9uZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [Geo News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZodXhWM1dfeWNDbXpuQV9raFNrSFhJc2lSLWttVzNHc3VsNjdnZ29SdGxRbnpqVkh3bXppaXZLYmJwLVptRmlOX1hYUS1xT1ZjTE1mQmc4bUVyaU5XVjlCeTlqZEM3ZFhGek9BV25GNjhKQms1MVFxNUtuR213cnpLVGVFVHUzbUVGWnFiRmxsd0dfOWtoSEI5TlFCYW1jNk5HSzJQUllqNTdMeGtjbl9uZw?oc=5)
 
 ---
 
