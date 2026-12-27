@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Camphor. 9 predicted indications."
 permalink: /news/camphor/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Camphor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Camphor?">
-<strong>Camphor</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Camphor</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Camphor with the latest heal
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (36)
+
+### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
 
 ### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
 
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Camphor with the latest heal
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+
+---
+
+### [A woman with Tourette syndrome is pulled over and has a warm conversation with Officer Morgan They laugh discuss their experiences with tics and brighten each others day #audit #firstamendment - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPOU5ZcVRKTkVPUDdGUjdSSXpSN3JfVTV0YmV0WTE3b1RUUkdSRlVvSjNLcE5oamxqZDRzN0UyTW5MY1k4bGRkMVBiV0RGSmxKVERiZjc0UUVvb2IyYkcxbTVBRFIzX0hYVVgzX0pKVE04RGNvSWdLcm5vMHZ5UF8tRE85LWZONk1QelpfZ3ROeVpXemstMlIxcUJrVi1VTjJiR3VBcnkwbHAzSTloX3NSOVJYMUswT0Rsc3BYdnVIa3lHWm5YN2VTeFZVbGNsSFh1UHo0bUlWSUNoWFNvRDhSdVNIcXAwS0pTdklmdEtzVUpiZXR3am9xWnNiN1MwM0tmcExhNExHQTI1cFh2cXhKMS1pVTEyUkdmbFoya2EtazVIc3ZNSWljY3hUUlNoaTk5aGxtX3lFdlFrNl9aYm5iT0cyekd3eGxtSFEzb2lGc2xOaFBaNUxTQnVZb0NKa1J0aTczUnd0Q3lRQUJ2QW11cVNybw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPOU5ZcVRKTkVPUDdGUjdSSXpSN3JfVTV0YmV0WTE3b1RUUkdSRlVvSjNLcE5oamxqZDRzN0UyTW5MY1k4bGRkMVBiV0RGSmxKVERiZjc0UUVvb2IyYkcxbTVBRFIzX0hYVVgzX0pKVE04RGNvSWdLcm5vMHZ5UF8tRE85LWZONk1QelpfZ3ROeVpXemstMlIxcUJrVi1VTjJiR3VBcnkwbHAzSTloX3NSOVJYMUswT0Rsc3BYdnVIa3lHWm5YN2VTeFZVbGNsSFh1UHo0bUlWSUNoWFNvRDhSdVNIcXAwS0pTdklmdEtzVUpiZXR3am9xWnNiN1MwM0tmcExhNExHQTI1cFh2cXhKMS1pVTEyUkdmbFoya2EtazVIc3ZNSWljY3hUUlNoaTk5aGxtX3lFdlFrNl9aYm5iT0cyekd3eGxtSFEzb2lGc2xOaFBaNUxTQnVZb0NKa1J0aTczUnd0Q3lRQUJ2QW11cVNybw?oc=5)
 
 ---
 
@@ -70,6 +90,16 @@ Source: [Labroots](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTktYUTVl
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
+
+---
+
+### ["I swear to God, I'm not doing c*caine": Ethan Klein shuts down drug use allegations and addresses his Tourette syndrome](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
 
 ---
 
@@ -130,6 +160,16 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxN
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM21XX0lwWXJLaDdsZkc4Nk9PRGViN2JFLUxHa0VpbDFWaC1kLU5VTDVsOGpTNW9uX2FQbXgwTUlnZ25aaTVqOTl2alppZ2p6OV90UGluX0VhR2poWFpWMVhtb0RtVWoxVEI2Vi1LSEhHUjBwSVBzRXBQSE1vN21mejJBZ1pfZFU?oc=5)
+
+---
+
+### [Targeted DBS May Improve Tic Severity in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
 
 ---
 

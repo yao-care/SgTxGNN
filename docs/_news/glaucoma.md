@@ -3,9 +3,9 @@ layout: default
 title: "intraocular pressure (glaucoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about intraocular pressure (glaucoma). 48 articles, 4 related drugs."
+description: "Health news about intraocular pressure (glaucoma). 49 articles, 4 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # intraocular pressure (glaucoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about intraocular pressure (glaucoma)?">
-<strong>intraocular pressure (glaucoma)</strong> currently has <strong>48 news articles</strong> and 4 related drugs.
+<strong>intraocular pressure (glaucoma)</strong> currently has <strong>49 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about â€œintraocular pressureâ€
 </ul>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
+
+2026-12-22
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
+
+---
 
 ### [Anterior segment changes and intraocular pressure 12 months after phac | OPTH - Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWkFmc1MzeW9ZOG9YUzlyQnpsbUdxT0hNQjEyMTV3UFZncDhjcmJnOWlKa05vRUdIeWZLbmxBb1p1YnRaQW5IVFRaOUQxaFFFZlh5MmViQy1iMlNtQTlMNmVfT1p4OXgzNE9hcjBlem85VVBuUWJTMzlzelpZYk1SNnhIMGRKTTFxVldXZlRPal9Id3VZMDZGR0tQU2xqOGhobFViUlRXT1VhbVU1V1RNc2V5ZVA5dWhORk5NVmVkdFVtalJ6RUFlUmJKODU?oc=5)
 

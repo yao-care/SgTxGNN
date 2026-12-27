@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludrocortisone. 8 predicted indications."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Fludrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>25 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -59,6 +59,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
 
 Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+---
+
+### [Paley receives funding to study connection between gut inflammation, eye disease](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjlrU0FpTG9nc1RNLUVORUpMS2xvektDcFlhLXlEeVpuV19pRVhZNnc5TDFjNmtVME1CMDNwLXdQa0s4czNSN2E4VjFmVUVxQ1l2TEZ4cFhrR1EwWWdLRjFSVk9PTktUVGQ3SWNPcTVvQTNyU2JnZ2l1TVdqdWlmbEZXU3MxY2E2ZWxqTWRNV040NXhCdEgyVmM2QlFEVUZvMTlXU2otN2RnOG5vTFN5c1Bnbw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [WashU](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjlrU0FpTG9nc1RNLUVORUpMS2xvektDcFlhLXlEeVpuV19pRVhZNnc5TDFjNmtVME1CMDNwLXdQa0s4czNSN2E4VjFmVUVxQ1l2TEZ4cFhrR1EwWWdLRjFSVk9PTktUVGQ3SWNPcTVvQTNyU2JnZ2l1TVdqdWlmbEZXU3MxY2E2ZWxqTWRNV040NXhCdEgyVmM2QlFEVUZvMTlXU2otN2RnOG5vTFN5c1Bnbw?oc=5)
 
 ---
 

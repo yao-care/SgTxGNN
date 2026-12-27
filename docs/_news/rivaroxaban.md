@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivaroxaban. 4 predicted indications."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Rivaroxaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Rivaroxaban?">
-<strong>Rivaroxaban</strong> currently has <strong>42 news articles</strong>, with 4 predicted indications.
+<strong>Rivaroxaban</strong> currently has <strong>47 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (47)
+
+### [Experts guide eating oatmeal for people with high blood fat and uric acid](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmZCQXcwSG9jbFZEM3Rmckd6Si02SWN5ZzBPUWVqdjM4aV90LTJJQ0FZS0xWcy1Fdzd1cXZGeDlGbmpXYnVJb1c0RGdKNUpYYWN4ZkhpMjdpQTJxTXMwajZuV2k4RGs5UkREcUN0NGllNHI5dElYa01FWk9OdzB1bE5uYmliVGYtLTJOeG9wMURCODdYS194SmtuU2VlMm0wNUN6UVo1WlJmVk5seGJKaQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmZCQXcwSG9jbFZEM3Rmckd6Si02SWN5ZzBPUWVqdjM4aV90LTJJQ0FZS0xWcy1Fdzd1cXZGeDlGbmpXYnVJb1c0RGdKNUpYYWN4ZkhpMjdpQTJxTXMwajZuV2k4RGs5UkREcUN0NGllNHI5dElYa01FWk9OdzB1bE5uYmliVGYtLTJOeG9wMURCODdYS194SmtuU2VlMm0wNUN6UVo1WlJmVk5seGJKaQ?oc=5)
+
+---
+
+### [The drinking session caused the 40-year-old man to suffer an acute gout attack and impaired kidney function.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
+
+2026-12-25 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
+
+---
 
 ### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
 
@@ -78,6 +98,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQV
 
 ---
 
+### [Cold season gout: 7 care tips to help reduce pain and control uric acid](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
+
+---
+
+### [Young Gout Patients Face Higher Kidney and Bladder Cancer Risk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQejVJNl83NkNGUDF2dlNMSnd5NkM4WV9nNXNXaUFHWXdmeUs3bkJDR1NtQ3ZyTEZBSzZsdnpxSURUY05ES3NZNGhqQ2liWTI2VXQ2ZFc5NzVpVlZwREtFSmFGQjNMWmxVSGdjdk1hdFY5Z0d6eHJidlFoS0xmenVDNFJUS2VtWWtYR1cxVg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxQejVJNl83NkNGUDF2dlNMSnd5NkM4WV9nNXNXaUFHWXdmeUs3bkJDR1NtQ3ZyTEZBSzZsdnpxSURUY05ES3NZNGhqQ2liWTI2VXQ2ZFc5NzVpVlZwREtFSmFGQjNMWmxVSGdjdk1hdFY5Z0d6eHJidlFoS0xmenVDNFJUS2VtWWtYR1cxVg?oc=5)
+
+---
+
 ### [Childhood adversity linked to rheumatoid arthritis in later life among 44,000 Canadians - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
 
 2026-12-23 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -105,6 +145,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSU
 <span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmlWZTZfMWs4SF9wVkR6dFhoOU1WNTlKOVN1MUFUcVdLNUJyZ1RhNlBkcV9kcUpTWjJHc3ZvaUNudjNmbmliVnR2bTdqRlRrencxWWJOTS1scjdHVk1SZmNuV0NHRUhOSE83T3JHU1pfV2NPSXdid0FXNjhvUmYySHRaZ3pjRXB3NUE?oc=5)
+
+---
+
+### [Meta-analysis Links Higher Uric Acid to Several STEMI Outcomes](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ1doN3lkdEJ1ZTczVVdHcGR3bjgtY2t0X3I5RjJGQWdFdXFZOUlKckZMQW9mYS14M2pXOGdqLXhTTGdHY0JHNUYwZ3JVanFaNVV2Wkd2WmVHQURuRnU4eVJMb29NUjRlMVhKMEtOdlg5TFVzaHV5WTVKNnRMX1U0UHpGa3NJbHFJQkVRNUNUNFE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ1doN3lkdEJ1ZTczVVdHcGR3bjgtY2t0X3I5RjJGQWdFdXFZOUlKckZMQW9mYS14M2pXOGdqLXhTTGdHY0JHNUYwZ3JVanFaNVV2Wkd2WmVHQURuRnU4eVJMb29NUjRlMVhKMEtOdlg5TFVzaHV5WTVKNnRMX1U0UHpGa3NJbHFJQkVRNUNUNFE?oc=5)
 
 ---
 

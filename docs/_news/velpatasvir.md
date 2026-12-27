@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Velpatasvir. 10 predicted indications."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Velpatasvir News
@@ -204,6 +204,16 @@ Source: [Investing.com Australia](https://news.google.com/rss/articles/CBMiwgFBV
 
 ---
 
+### [Madrigal Announces Publication of Positive Two-Year Rezdiffra Data in Patients with Well-Compensated MASH Cirrhosis in Hepatology - The Manila Times](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPZmhtZ2E0UnZrdVY3d1JWaDlvNGd3SFRaUmNreUNoQUdscGlYazVnNDdENTJvN1B5OXN0ckJ3cE9FNnpuVE9wZ211cnlCWGFCSlFFMDlwUUdFaUVBUDRYeF9yNmtSTncwNXRTdDdFakwwMDZwTlV5ajJ0LWpXYW1iRDlVYkNHV0VuOVRNUElaYmVHUUtNdVV4VTExc19EQmJzeDBjNVRIMlFITG44cTVRSC1QTEpIOGdlakk5MkNna0o4UTVEblBzd2JCd1NxdVNOTGNHMkdqdV83eF9MZzBfTjI5VXNObENqNElkYlZ5NVV1YWZtSDE1LUFiU196U1NKSWFydmhob0JZVHh3WWdsMGx4QVZxSzQwM2kyOGhrajJ0NHl0SGdtb1oxQdIBsAJBVV95cUxOVXdPZ19yR01SRl9mb0ZkeFdmZ0ZMS1JHSUM5TkN3aktUODdZb0lqVjBqWERpcE9RdGV1OXg1dXBYMERNQ1ZOZlJaTDJ5Zk1JM1Z1U1lXejFEMnVqLTM2UTM0cVBXd1ZzQTFodHd2MWxWaHFfUnpiWl8yRXRISkJqbTNpek5nam5UQjN2Y1hNb1RuOWdVQUVWZ1pacjN5NVBmRTBMalZaNUJhR2o2emlvaVNiYldQYUc4aU5QTkVVS2E2ZEU2dEdBdmZNYVpzVml5UWtLTVlYNW9FOEJ2T1d6R2tFUGYxZU5mMTdJRUo5TkVOOHZsSzk0NFFHUW53Qko5bm4xV2VvQlVBUVhJaExHZlhNejVRM1JBZnpOYnBmbFZXazBpOWJHOS1NRnpRZmVJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cirrhosis</span>
+
+<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPZmhtZ2E0UnZrdVY3d1JWaDlvNGd3SFRaUmNreUNoQUdscGlYazVnNDdENTJvN1B5OXN0ckJ3cE9FNnpuVE9wZ211cnlCWGFCSlFFMDlwUUdFaUVBUDRYeF9yNmtSTncwNXRTdDdFakwwMDZwTlV5ajJ0LWpXYW1iRDlVYkNHV0VuOVRNUElaYmVHUUtNdVV4VTExc19EQmJzeDBjNVRIMlFITG44cTVRSC1QTEpIOGdlakk5MkNna0o4UTVEblBzd2JCd1NxdVNOTGNHMkdqdV83eF9MZzBfTjI5VXNObENqNElkYlZ5NVV1YWZtSDE1LUFiU196U1NKSWFydmhob0JZVHh3WWdsMGx4QVZxSzQwM2kyOGhrajJ0NHl0SGdtb1oxQdIBsAJBVV95cUxOVXdPZ19yR01SRl9mb0ZkeFdmZ0ZMS1JHSUM5TkN3aktUODdZb0lqVjBqWERpcE9RdGV1OXg1dXBYMERNQ1ZOZlJaTDJ5Zk1JM1Z1U1lXejFEMnVqLTM2UTM0cVBXd1ZzQTFodHd2MWxWaHFfUnpiWl8yRXRISkJqbTNpek5nam5UQjN2Y1hNb1RuOWdVQUVWZ1pacjN5NVBmRTBMalZaNUJhR2o2emlvaVNiYldQYUc4aU5QTkVVS2E2ZEU2dEdBdmZNYVpzVml5UWtLTVlYNW9FOEJ2T1d6R2tFUGYxZU5mMTdJRUo5TkVOOHZsSzk0NFFHUW53Qko5bm4xV2VvQlVBUVhJaExHZlhNejVRM1JBZnpOYnBmbFZXazBpOWJHOS1NRnpRZmVJ?oc=5)
+
+---
+
 ### [Madrigal publishes two-year Rezdiffra data for MASH cirrhosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbERYYlpranppa3E1ZDhRVEZMejE5MUt2U284ZnhrQjhfT09vT2pyOEYyQ3lkT0V5WTFBY1BISE11UU1VRXAzOU84by1kZUR4QjN1UlhNc21KT25WTmZnR0M4bHVGRng4a2gtQkVfVlJxVXQ3VHhSMTJoaWFhbl8wckJWcFZoOW14ejI5T1VRWDg5TFdXMWFJLV9aOEdnVFpxbVg0LTJ6aXQ3bXNpaEVyUVZ4cDZzNnc3MzdDMg?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cirrhosis</span>
@@ -211,6 +221,16 @@ Source: [Investing.com Australia](https://news.google.com/rss/articles/CBMiwgFBV
 <span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
 
 Source: [StreetInsider](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbERYYlpranppa3E1ZDhRVEZMejE5MUt2U284ZnhrQjhfT09vT2pyOEYyQ3lkT0V5WTFBY1BISE11UU1VRXAzOU84by1kZUR4QjN1UlhNc21KT25WTmZnR0M4bHVGRng4a2gtQkVfVlJxVXQ3VHhSMTJoaWFhbl8wckJWcFZoOW14ejI5T1VRWDg5TFdXMWFJLV9aOEdnVFpxbVg0LTJ6aXQ3bXNpaEVyUVZ4cDZzNnc3MzdDMg?oc=5)
+
+---
+
+### [Spectral CT Model Distinguishes Severe Child-Pugh Class C Cirrhosis](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmJudXR2alNTSV9pWFRDaHRFRGZ0UlRqTWJFcEZZeUJqaGVKWU0zakt6ZVlIOGNjT0tmd3MtOXk4dVhObTR1VXR2ZEMwWUdxZ1BtcXRUMF9uSWtVNzNVQm42eDhoTUVnVEFoZ0d1dHYyVWtHRWtsaXZ6RHdqUm9lcG5xaDByQmVYTDdzX285WmRXNmJsQ0JV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cirrhosis</span>
+
+<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmJudXR2alNTSV9pWFRDaHRFRGZ0UlRqTWJFcEZZeUJqaGVKWU0zakt6ZVlIOGNjT0tmd3MtOXk4dVhObTR1VXR2ZEMwWUdxZ1BtcXRUMF9uSWtVNzNVQm42eDhoTUVnVEFoZ0d1dHYyVWtHRWtsaXZ6RHdqUm9lcG5xaDByQmVYTDdzX285WmRXNmJsQ0JV?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMizwFB
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdktjeVFZUjhRMjQyQmgtazJSMkhhUEdoZUVEQ0V6cVFRa3hGdGNNY3BBQXJWTzNndncxN2VJWVhjWXNtNS1DN3ZZY0M1bGtmS01Pd21KNG52LThacHdGMXVJUWFsOVRsVWplakRoT2dySjhzMWd5enRhcThCTVFsc3NBR0RZNHUwbjljWlV3UVlWbURUS2tOOE5OcWdJSXM4UERMWG1WejhZaTY4QTRWb011U2tVeUozaXkzSjFDaUs1QQ?oc=5)
-
----
-
-### [An Expert Explains: Recognizing the Signs and Symptoms of Autoimmune Hepatitis - Black Doctor](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVBidzFLRUtuQnRIUk40MUV0SUhxbS1iazlPay1FNGFSZzZXTHRRRFF2RGtJN1dKRmpCbS1YM1BxSnoxd0tKaXM0Yld1Mk5SVEp1RlFCT05qYnlhUE84aFdCTjVKR1RQOHZhNUNqU1Z0SVZnT0NmVUg1SzEzVU1sM1FNemRQYW8tUF9QYVphUGJMRXlNOUtuWktIWFRTdEVYYlVaeg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Black Doctor](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVBidzFLRUtuQnRIUk40MUV0SUhxbS1iazlPay1FNGFSZzZXTHRRRFF2RGtJN1dKRmpCbS1YM1BxSnoxd0tKaXM0Yld1Mk5SVEp1RlFCT05qYnlhUE84aFdCTjVKR1RQOHZhNUNqU1Z0SVZnT0NmVUg1SzEzVU1sM1FNemRQYW8tUF9QYVphUGJMRXlNOUtuWktIWFRTdEVYYlVaeg?oc=5)
-
----
-
-### [British Nobel winner launches hepatitis C vaccine research in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5)
 
 ---
 

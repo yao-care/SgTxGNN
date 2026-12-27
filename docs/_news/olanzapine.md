@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Olanzapine News
@@ -336,6 +336,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaE
 
 ---
 
+### [How Does the Thalamus Shape Cognition in Schizophrenia? - Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTBGeTBpckVmS0lfV01SYmFOdGhtNkFpbGs3NHBLSFlBZnFzMlJsWHFOMjFBOTNpY0FfQ1pQdVByVW5NVzQ4VXVzOTA0eXp2d2hYM044YXZkZXdlcUgxQlZHN1hlQXVySmZCRE5xWEstWEl0ZnpZdHMzUTZGSnVaY3pzUjR5SERTQ1hXdExMcHRNb3YwZkZv?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTBGeTBpckVmS0lfV01SYmFOdGhtNkFpbGs3NHBLSFlBZnFzMlJsWHFOMjFBOTNpY0FfQ1pQdVByVW5NVzQ4VXVzOTA0eXp2d2hYM044YXZkZXdlcUgxQlZHN1hlQXVySmZCRE5xWEstWEl0ZnpZdHMzUTZGSnVaY3pzUjR5SERTQ1hXdExMcHRNb3YwZkZv?oc=5)
+
+---
+
 ### [Childhood Appraisals and Social Support Associate With Anxiety in Untreated Depression](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWpEQ2ZzWkdaenpGSjYySmFJbjIxU0QwQnhvTjFzWG1pTzNVSDU2WE55TURyYVN2SXRyMGcyNG1Tb0I4eGs2b3VoYnZ2OGNBdmt6ZjZmcEtsUzhVQlBHUVZJWVNBWFYxRU5OOEs0WEJCTFF3WmJxZDZKTXpPN1J1eWVWTFd0dElJSGR1bGlPUy1NQVhsWndCWVBMMV9rR2F5ejdPQndHdktGam9iT0tLMw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -523,16 +533,6 @@ Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96
 <span class="news-basis">Link: “mental health” → original (approved) indication</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzdHQWozQnMzbmh0S3VNQ3Y0RVhPMjM0QjNuUFcxa244bWNKenJkYm1Tdk41WHdZSlVTaDE2RG1VWWRLeTMzSGwta1p6bzRKNkM5cnhPLXBFTnNwWWpRMXpkb3FIcWRHdEhKUHNuM0tFNmZZZjg5ZGtUVjVBUnJVbmtoMmxhWHJ0Uy1fNGNfU2Y5UHAxTlhpbUZKV0VSdVNRS0M0ckIzSFBnY0hobE5sNktB?oc=5)
-
----
-
-### [Bell disciplines technician for time theft after mental health leave - Canadian HR Reporter](https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXNzMmkxY0ZocFVmd1JuMER1cHRWMVdtSTZ6cWFiRzdBeGxmNE9GeFU0VGdiMTFlZGxLT2lOdHQ5c0J1SjNQWG5HbnZmdlFfYmU1aXNIRkdBclFNSjZaNS1HVGhtdF85T3ItUkd0R3VoaTI1UkFlb0x4TW5WTWtfUnkyd3ctMGsxUHhPSnBJSWFjTTh0dE1PQkJDNV9OZzlibnNpUXVYeXliR3BZQ0p5Q0s0YUdLZWoxVmw1NkxHYTVJWS1kbHc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [Canadian HR Reporter](https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXNzMmkxY0ZocFVmd1JuMER1cHRWMVdtSTZ6cWFiRzdBeGxmNE9GeFU0VGdiMTFlZGxLT2lOdHQ5c0J1SjNQWG5HbnZmdlFfYmU1aXNIRkdBclFNSjZaNS1HVGhtdF85T3ItUkd0R3VoaTI1UkFlb0x4TW5WTWtfUnkyd3ctMGsxUHhPSnBJSWFjTTh0dE1PQkJDNV9OZzlibnNpUXVYeXliR3BZQ0p5Q0s0YUdLZWoxVmw1NkxHYTVJWS1kbHc?oc=5)
 
 ---
 

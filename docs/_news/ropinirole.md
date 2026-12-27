@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ropinirole News
@@ -211,6 +211,16 @@ Source: [BollywoodShaadis](https://news.google.com/rss/articles/CBMihAFBVV95cUxQ
 <span class="news-basis">Link: “restless legs syndrome” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
+
+---
+
+### [How Does the Thalamus Shape Cognition in Schizophrenia? - Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTBGeTBpckVmS0lfV01SYmFOdGhtNkFpbGs3NHBLSFlBZnFzMlJsWHFOMjFBOTNpY0FfQ1pQdVByVW5NVzQ4VXVzOTA0eXp2d2hYM044YXZkZXdlcUgxQlZHN1hlQXVySmZCRE5xWEstWEl0ZnpZdHMzUTZGSnVaY3pzUjR5SERTQ1hXdExMcHRNb3YwZkZv?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTBGeTBpckVmS0lfV01SYmFOdGhtNkFpbGs3NHBLSFlBZnFzMlJsWHFOMjFBOTNpY0FfQ1pQdVByVW5NVzQ4VXVzOTA0eXp2d2hYM044YXZkZXdlcUgxQlZHN1hlQXVySmZCRE5xWEstWEl0ZnpZdHMzUTZGSnVaY3pzUjR5SERTQ1hXdExMcHRNb3YwZkZv?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [The Telegraph](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ1N
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnVNMjNYUkNlYjZzTHF1OHNoaE1sQ1ZDazB3Um1DRjQ0dXBBbFdKODlXdEVkSHRpNDRWaGg0S2tSakt6VHIydEFZU3B2al9ERUFsdHZYZFJPUDU4enl3c284V250U0pvd1VyYldfaENlYkRPYkEybXpmakpXYmtuYXliSkJSaEo1U2VCOWNWbG1MbzNGTUFaRklB?oc=5)
-
----
-
-### [12 celebrities living with ADHD: Solange Knowles, Simone Biles, and more - Revolt TV](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UUnE3NDdxZkNSTWxRR1REYm9sd0pUZGpnZU9OVkRNSXBtdlR0MjFCZ2JtZXczdjlCZUVPNDdFanBBNFkzdy1CYzlxdno5LUpuSGdBU0dNbERCbjFZY0p2QQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Revolt TV](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UUnE3NDdxZkNSTWxRR1REYm9sd0pUZGpnZU9OVkRNSXBtdlR0MjFCZ2JtZXczdjlCZUVPNDdFanBBNFkzdy1CYzlxdno5LUpuSGdBU0dNbERCbjFZY0p2QQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotatercept. 10 predicted indications."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Sotatercept News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Sotatercept?">
-<strong>Sotatercept</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Sotatercept</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sotatercept with the latest 
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (22)
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -84,6 +84,16 @@ Source: [New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjND
 
 ---
 
+### [Trastuzumab brengitecan enters phase 3 trial for HER2-expressing metastatic urothelial cancer - Urology Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjh0Yjh0WDJmQlpkWnpfT3VfQ2ZIMXJtb0NOUmtEeHVXal9valZxWUxrcUVDQVZyZkJ4eENSZ282cmkxS2VIdFRYM0lMQ1lhbVJtVlo4ZFptQmRNc1Azc3VkbWUtTE5ua2owT3FLNUdoSGNrR3lHQUZEWUhXcmdPY241OTlHanR0dE1ORFRwNFI2SGFtcGc0QzZGOEFzVmUycVRIck95WlJUUWo2WnlVMk5SeG82MXp4U1BHOUkwbHZPR1JSRlE?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “urothelial cancer” → predicted indication “transitional cell carcinoma” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjh0Yjh0WDJmQlpkWnpfT3VfQ2ZIMXJtb0NOUmtEeHVXal9valZxWUxrcUVDQVZyZkJ4eENSZ282cmkxS2VIdFRYM0lMQ1lhbVJtVlo4ZFptQmRNc1Azc3VkbWUtTE5ua2owT3FLNUdoSGNrR3lHQUZEWUhXcmdPY241OTlHanR0dE1ORFRwNFI2SGFtcGc0QzZGOEFzVmUycVRIck95WlJUUWo2WnlVMk5SeG82MXp4U1BHOUkwbHZPR1JSRlE?oc=5)
+
+---
+
 ### [BMU holds seminar on prevention, treatment of diabetic retinopathy - The Business Standard](https://news.google.com/rss/articles/CBMirwFBVV95cUxNaklmQ3pYVUFvejh1dnZ6UVQ4eWwyaUNSbHlzblNvcWNaMV9xdUdHOE5VNEpJTWowRGR4M1hOd2FZLUhvc1FTbmxhbDVGVWhaSTg3azd2VWhmQXdKV3p6SW5FMTV1NGtmVUsyT2pOS0Y1RkRlS1FLZVBSRExNeEtPSVQyMUxDSWZUamhZRkxmdDgzSWh3UEpEYzhyZVJSM3FqRmk1VTFZTGRvMU9qMElV?oc=5)
 
 2026-12-21 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">retinopathy</span> <span class="news-indication-tag">diabetic retinopathy</span>
@@ -91,6 +101,16 @@ Source: [New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjND
 <span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
 
 Source: [The Business Standard](https://news.google.com/rss/articles/CBMirwFBVV95cUxNaklmQ3pYVUFvejh1dnZ6UVQ4eWwyaUNSbHlzblNvcWNaMV9xdUdHOE5VNEpJTWowRGR4M1hOd2FZLUhvc1FTbmxhbDVGVWhaSTg3azd2VWhmQXdKV3p6SW5FMTV1NGtmVUsyT2pOS0Y1RkRlS1FLZVBSRExNeEtPSVQyMUxDSWZUamhZRkxmdDgzSWh3UEpEYzhyZVJSM3FqRmk1VTFZTGRvMU9qMElV?oc=5)
+
+---
+
+### [SystImmune Announces First Patient Dosed in Global Phase 3 Trial of Trastuzumab Brengitecan in Second Line Metastatic Urothelial Cancer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ29nSUNUMWFRZTlnQmVqUHJuSmJzRE5wV0o0eTIyTDlpTVpySm5fOEhkT1gwaXBTTjhib0xXSUx2S2NIVjRBYmN5SDFDOE05eUxWVVRFUzBvbmpJWHJBTjJKOXJYbDVReFVYeVprb3ptbTF1LVhDNlVveXMyX0NXcE94OG1ITV9aMzBLcExkTElJWnIxQzExQkFCcFExQl9BNGNuOEJNTG1pbjZHRTVlaHJmNTIzSk9kWW1PVnZSU0p0Q0hrODRxaWlRY2lxa3Y0RjFmaGNoa3B2cGZ1eElzM1EwQ09HZkRKa3Zxc25vdW1iVVEwZGowQVIzTXlTSV9EcFhQZTZ1b1lsTkJ1VmRScWIyT3Nad1Jwc01SelZ3R3NUZw?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “urothelial cancer” → predicted indication “transitional cell carcinoma” (L5)</span>
+
+Source: [Morningstar](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ29nSUNUMWFRZTlnQmVqUHJuSmJzRE5wV0o0eTIyTDlpTVpySm5fOEhkT1gwaXBTTjhib0xXSUx2S2NIVjRBYmN5SDFDOE05eUxWVVRFUzBvbmpJWHJBTjJKOXJYbDVReFVYeVprb3ptbTF1LVhDNlVveXMyX0NXcE94OG1ITV9aMzBLcExkTElJWnIxQzExQkFCcFExQl9BNGNuOEJNTG1pbjZHRTVlaHJmNTIzSk9kWW1PVnZSU0p0Q0hrODRxaWlRY2lxa3Y0RjFmaGNoa3B2cGZ1eElzM1EwQ09HZkRKa3Zxc25vdW1iVVEwZGowQVIzTXlTSV9EcFhQZTZ1b1lsTkJ1VmRScWIyT3Nad1Jwc01SelZ3R3NUZw?oc=5)
 
 ---
 

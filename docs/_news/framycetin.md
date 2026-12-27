@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Framycetin. 7 predicted indications."
 permalink: /news/framycetin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Framycetin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Framycetin?">
-<strong>Framycetin</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
+<strong>Framycetin</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Framycetin with the latest h
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>urinary tract infection (disease)</li>
 <li>congenital prothrombin deficiency</li>
-<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhoea</span></li>
+<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhea</span></li>
 <li>Ureaplasma urethritis</li>
 <li>uterine inflammatory disease</li>
 <li>xanthogranulomatous pyelonephritis</li>
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Framycetin with the latest h
 <p><a href="{{ '/drugs/framycetin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
 
@@ -158,16 +158,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbWJRZXlCdkl3a1R1WXRGa3REX3lLWm1sMkV6OEpuSFpUME91ODlILWVxb0JYYUV1V19HNDVZV3duVTR4cHBaRXhsaElTOWNiSDdfb2tlSnl3ZUh0Zm5KbGZQc2piQUxoWVA3czlIU3NtMFZUZEY5bG16Ny02YkhkQzZpdjlOMlUyMFB2YnNSdVEtaHZhSEo5Q3dzQ2FUZ19NeFVGOUN6UTlxYS0yVklERmlWVkprZ2gzQkY0LThBSjJTdw?oc=5)
-
----
-
-### [WHO Conditionally Recommends Single-Dose Oral Zoliflodacin for Gonorrhoea - Medical Dialogues](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHRfV1p4YnZWV284WHNzZHlDTmNZVTRvMVFMbVB0VUFwWGVEckJZS1RiLTJ3MlR3aWxHZFRoNHpFbW9XbFN4RjF6YTJPNTZkVmtPcEhhQjVFYUxoaVRCUFpmTnVWbGFhbTY2NFV2MG9FY2pqem5WNVJGdWw0bUVvT2JBMk00VHdjcEhqZDZWTFo1ZkpDSzZWRTU5VHNrRE5Jbjdha0hUSGFsNnRoT1RhS19VZVoyMU1na29sRGh2c9IBxAFBVV95cUxPajQwUlc0RTB5VnBQZHd4Y0d6SEh1Z2VvTmxxYjVhYWMyRUlYUjhGUms4cEE4Z2VlQU1QTjE3UC1ERmpwU0JtSXpnbnVlZ1RWNWJ2ZnAtSmhtUV9NRklKS1F3a2kzeEpnRUo1QkN4dlVmQ19Ia19VTjE4WDBVVktZUkoteEVWVUp1S21QWjJtejk0UmNWckpmT0tWYkpRVC1YYkJvbFh2c0c5UGlHSEs1R3lBckdaVzJsSDhwRmhhdVFWRk5y?oc=5)
-
-2026-11-27 <span class="news-indication-tag">gonorrhoea</span>
-
-<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHRfV1p4YnZWV284WHNzZHlDTmNZVTRvMVFMbVB0VUFwWGVEckJZS1RiLTJ3MlR3aWxHZFRoNHpFbW9XbFN4RjF6YTJPNTZkVmtPcEhhQjVFYUxoaVRCUFpmTnVWbGFhbTY2NFV2MG9FY2pqem5WNVJGdWw0bUVvT2JBMk00VHdjcEhqZDZWTFo1ZkpDSzZWRTU5VHNrRE5Jbjdha0hUSGFsNnRoT1RhS19VZVoyMU1na29sRGh2c9IBxAFBVV95cUxPajQwUlc0RTB5VnBQZHd4Y0d6SEh1Z2VvTmxxYjVhYWMyRUlYUjhGUms4cEE4Z2VlQU1QTjE3UC1ERmpwU0JtSXpnbnVlZ1RWNWJ2ZnAtSmhtUV9NRklKS1F3a2kzeEpnRUo1QkN4dlVmQ19Ia19VTjE4WDBVVktZUkoteEVWVUp1S21QWjJtejk0UmNWckpmT0tWYkpRVC1YYkJvbFh2c0c5UGlHSEs1R3lBckdaVzJsSDhwRmhhdVFWRk5y?oc=5)
 
 ---
 

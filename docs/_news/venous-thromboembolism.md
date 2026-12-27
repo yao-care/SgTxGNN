@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 17 articles, 2 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 18 articles, 2 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [Right Heart Thrombus in Transit Revealed by Echocardiography in Bilateral Pulmonary Embolism: Echocardiographic Resolution During Anticoagulation Alone](https://news.google.com/rss/articles/CBMimAJBVV95cUxPekdpVVYyb0NYMUQ2RGVyM0FMeEVfamV3dHhxX1E2QjJSY3NoUmJsNTlqZUpMS1lTUzZxdE5uWl8xRFJpQ0NFbDRSZWtBdnYtUjNRanpCekJ4bGtJY3NrV3U3Mmh1VlJEZThuSm0xM1VPaldfWnJBX3RHZnlWbGJWeHR1Q054WHNNeFpSaVpyT0R6ZWZycXJ5RklqaXJlNk1pZFpibS1JcVM3aDV0MVRadUsxQlJtTTNTNzZTVFFzenI2UlItSVdlWFhOcTlNZWV6a2F1dXpGY05UOGRLaGVvWENWRExtdEo1ejM2TWlKVW13aGQ3M3VLeDM1UzJVdHlxUXNXUjVGN3Jodl9aRDZuOUk4MTdISlFo?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPekdpVVYyb0
 2026-12-25
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
+
+---
+
+### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMinwJBVV95cUxPcUZyczNUWkpBSmtaY0ktZTRuUVlDQ3lVSXM4NWkwZHdrWEgyQnpGd2UtUnR5LVUxUmYxQmczeWQxOHgySjJfZUlQVTlBa1RHSS1GeFg2NlRMNDVLRWtMN1pNQnM5dnVmeUhMcExHRWpyS01lV3ZQVlAxZ2w0VEJaYlc3NTJsVzZhYlR3VnpBT1ZkVV83YlNSVmRtRVF5SHFVR0lzOVpRa3pNQW5lTW5WWk9UTmNFaVJBbTA0Z0NBSUpJNWpQUmx5aGR5STFxRTJSaVBNOXBMbE1JR2VJNzQ5LVA4WHJha2sxVkRvMXdzdGdCemUwSVpsUDRveWtHbXRIVDFJOHJlZzl1ZDFCTTRWODMzbC1STmQtM1RqT25paw?oc=5)
+
+2026-12-25
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxPcUZyczNUWkpBSmtaY0ktZTRuUVlDQ3lVSXM4NWkwZHdrWEgyQnpGd2UtUnR5LVUxUmYxQmczeWQxOHgySjJfZUlQVTlBa1RHSS1GeFg2NlRMNDVLRWtMN1pNQnM5dnVmeUhMcExHRWpyS01lV3ZQVlAxZ2w0VEJaYlc3NTJsVzZhYlR3VnpBT1ZkVV83YlNSVmRtRVF5SHFVR0lzOVpRa3pNQW5lTW5WWk9UTmNFaVJBbTA0Z0NBSUpJNWpQUmx5aGR5STFxRTJSaVBNOXBMbE1JR2VJNzQ5LVA4WHJha2sxVkRvMXdzdGdCemUwSVpsUDRveWtHbXRIVDFJOHJlZzl1ZDFCTTRWODMzbC1STmQtM1RqT25paw?oc=5)
 
 ---
 

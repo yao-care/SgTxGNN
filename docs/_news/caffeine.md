@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Caffeine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Depo jab victim suffered 8-hour migraine before brain tumour bulged out forehead - Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">tumour</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
+
+---
 
 ### [Smaller surgery helps MU Health Care doctors treat back, nerve pain with fewer side effect](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
 
@@ -142,6 +152,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOa
 
 ---
 
+### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMitAJBVV95cUxNYVdGdGItdTZMcUFmSDFoblVnLXhSaVZfckl1TkNnZ2hyS084cG44UExwbVljNXhSa0JtT1pidkw4dE5tZi1kSm51SWgwSjhqei15NlRra1h6cVM5MFhXQ2kzdVZLUHRfS1gzNmhNUi16aHdiZTdmaGdVaFJMZExsYVRxVmZPWFVnYndwbHF5ODFfN1BLdDNGY0kyRE8zSE1xUnZWZjFBdGxadzlodjctd2J0Wm9LTGpobENLeUpGUkFUMGMzR3NDVnVBSEZlM216MGtwMVVuaEotVTBYOE9fZjFxallpcGh0enNrMDFJcGdqaGJkbTBGSURfQi1CUXRtSDlsLU16VjZsbG9qUW1WY1NiMDdocUY5TWdQZFF4UVlKaWFkOWFSNnJqTGRiUkg5c3dRMA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitAJBVV95cUxNYVdGdGItdTZMcUFmSDFoblVnLXhSaVZfckl1TkNnZ2hyS084cG44UExwbVljNXhSa0JtT1pidkw4dE5tZi1kSm51SWgwSjhqei15NlRra1h6cVM5MFhXQ2kzdVZLUHRfS1gzNmhNUi16aHdiZTdmaGdVaFJMZExsYVRxVmZPWFVnYndwbHF5ODFfN1BLdDNGY0kyRE8zSE1xUnZWZjFBdGxadzlodjctd2J0Wm9LTGpobENLeUpGUkFUMGMzR3NDVnVBSEZlM216MGtwMVVuaEotVTBYOE9fZjFxallpcGh0enNrMDFJcGdqaGJkbTBGSURfQi1CUXRtSDlsLU16VjZsbG9qUW1WY1NiMDdocUY5TWdQZFF4UVlKaWFkOWFSNnJqTGRiUkg5c3dRMA?oc=5)
+
+---
+
 ### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMipgJBVV95cUxOcTRyV3lZYmpIVmV5cS1BaWpkR0Zrd2I4VjFTRkJSOU1sc2xVamhMTFgtNGtXLUtNSWlVNUR6VGpuQnpiS1hYazBzSUJrR3NmcHV0dndVMGFKMDEzTVBlSjNPUVhiVXBUV1dyM2lkWV8xX1RuMUFlZ3Q5Yno1YTctM1dWZ250eWpJZEIwSEp5VGt4N1I1RGJPb2toaHMtQ1M5MXE5dlpNUFRyX1JTenI0M1YzYTNFaWlqZ29jSlhUZzYzaENpdTJiQV9VMTlwMl9md1phUWlNVmh1bUY3dXNKakZaTHVXRjNOZkVGdC04eDkxSHNkeU43OEdtMUZjN3AxZ3V1NkYxM0RXYU9tVDNqOEpUcS1TOUFqMUpHQnkzTmtJNWlnSnc?oc=5)
 
 2026-12-20 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">brain haemorrhage</span>
@@ -149,6 +169,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOa
 <span class="news-basis">Link: “migraine” → original (approved) indication</span>
 
 Source: [Herald Sun](https://news.google.com/rss/articles/CBMipgJBVV95cUxOcTRyV3lZYmpIVmV5cS1BaWpkR0Zrd2I4VjFTRkJSOU1sc2xVamhMTFgtNGtXLUtNSWlVNUR6VGpuQnpiS1hYazBzSUJrR3NmcHV0dndVMGFKMDEzTVBlSjNPUVhiVXBUV1dyM2lkWV8xX1RuMUFlZ3Q5Yno1YTctM1dWZ250eWpJZEIwSEp5VGt4N1I1RGJPb2toaHMtQ1M5MXE5dlpNUFRyX1JTenI0M1YzYTNFaWlqZ29jSlhUZzYzaENpdTJiQV9VMTlwMl9md1phUWlNVmh1bUY3dXNKakZaTHVXRjNOZkVGdC04eDkxSHNkeU43OEdtMUZjN3AxZ3V1NkYxM0RXYU9tVDNqOEpUcS1TOUFqMUpHQnkzTmtJNWlnSnc?oc=5)
+
+---
+
+### [Phoenix Woman Finds Relief From Trigeminal Neuralgia Pain](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFVDN3JRSG9BYVZIOGpqY0FKMERtS0ktd0NjTVJkdFJQbzBxcGJ3c0dQMXhha1FHcUdzRi1LelBZaHRfZXlpd3VlTmxJYjNUOXloSUhYQzE0Zk02NFJmSlZEbVV1eGJYUGtoVmVnVW40TG4tNmtMTEpsNkRkbThkcjJSV3BTWXpGaENDUllGZTF6a2xsclk4?oc=5)
+
+2026-12-20 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L4)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFVDN3JRSG9BYVZIOGpqY0FKMERtS0ktd0NjTVJkdFJQbzBxcGJ3c0dQMXhha1FHcUdzRi1LelBZaHRfZXlpd3VlTmxJYjNUOXloSUhYQzE0Zk02NFJmSlZEbVV1eGJYUGtoVmVnVW40TG4tNmtMTEpsNkRkbThkcjJSV3BTWXpGaENDUllGZTF6a2xsclk4?oc=5)
+
+---
+
+### [Short-Term Pain Relief After Combined Arachnoid Dissection and Internal Neurolysis for Trigeminal Neuralgia Without Neurovascular Compression: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkJ1Nk5lNzJBVHRtWmFGZUpGWVpNNE4zdzlUbGtfRmlZcEM3QjVqcUp4ZjNIWlY2c0QzUVpXbmdZMlpZZ2F2MlhyY1FHSnFoSWZBSm5rY0p2R3NoVUJjS1RsUjNETjYzd3lwZTBlY1pjbjg3amZiRmd5ZTg4UTVBNjFmbFFlNzgwSXFZbWR0cUJwMUxSNHhxbTFmenRKTzFrWlJPV2MzMGgyZEVCY2EwX09hZEg2MHl0TVBrQ1dUTHczR2NPR2N4V3ZmeVFROEgzcFpuVHpIcE9QVjFuWWdVeDVfa0lteVZBMFZIQWJ5UjFYVG9nazkzOElZWTA5N1BFTktQOV95TUhGZlpyTlJ1Mm9QLVVxRUNKX1MxVVVjbw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkJ1Nk5lNzJBVHRtWmFGZUpGWVpNNE4zdzlUbGtfRmlZcEM3QjVqcUp4ZjNIWlY2c0QzUVpXbmdZMlpZZ2F2MlhyY1FHSnFoSWZBSm5rY0p2R3NoVUJjS1RsUjNETjYzd3lwZTBlY1pjbjg3amZiRmd5ZTg4UTVBNjFmbFFlNzgwSXFZbWR0cUJwMUxSNHhxbTFmenRKTzFrWlJPV2MzMGgyZEVCY2EwX09hZEg2MHl0TVBrQ1dUTHczR2NPR2N4V3ZmeVFROEgzcFpuVHpIcE9QVjFuWWdVeDVfa0lteVZBMFZIQWJ5UjFYVG9nazkzOElZWTA5N1BFTktQOV95TUhGZlpyTlJ1Mm9QLVVxRUNKX1MxVVVjbw?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1
 <span class="news-basis">Link: “migraine” → original (approved) indication</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
-
----
-
-### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
----
-
-### [Lundbeck starts Phase III program for PACAP antibody bocunebart in chronic migraine - The Pharma Letter](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSzBIeEtEdlVIU243T0s4UDhnOWxobFUzWnJVZVJTd0V3STZENTJNc2tuSDRVQXg2c0xISlhDLXFDWUVsUU9oOUIwa081NVBqS0doZk5DczMzRFdNUVRPcnphVUpndks2d2lGekxDMmM3aWlzV2doTjYtNEVpUVo4ZUxNd0pnaTNUVnFud0ZqRmFXX0U3Z19VeHU3NUVaclNIZlg0ZGtqcUdIY2g0cTBRVGRIQXhUdmNyR28wb2pUTGlxTkdHbHZ3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSzBIeEtEdlVIU243T0s4UDhnOWxobFUzWnJVZVJTd0V3STZENTJNc2tuSDRVQXg2c0xISlhDLXFDWUVsUU9oOUIwa081NVBqS0doZk5DczMzRFdNUVRPcnphVUpndks2d2lGekxDMmM3aWlzV2doTjYtNEVpUVo4ZUxNd0pnaTNUVnFud0ZqRmFXX0U3Z19VeHU3NUVaclNIZlg0ZGtqcUdIY2g0cTBRVGRIQXhUdmNyR28wb2pUTGlxTkdHbHZ3?oc=5)
-
----
-
-### [Skull Bone Marrow PET Signal Linked to Migraine Frequency](https://news.google.com/rss/articles/CBMirgFBVV95cUxQblhlSzFfdnJMNU5BMmppc3hQbWxHMWJ6UmpzQW1PSnB5LW9VRGNIYmRoc1Q1VlRyVmxLTUJDbzJWaXRYXzdzS2NtMUFPYXFwY3BmM2JBMDRaZUJiVks2S0VzY2lfRkZoQWdlLXU0WG04enNjUkxhNVJ5cThHamVkcWRVWi0xUVFWSGx3T0FQdDVGMXVlOWE2RGN6VUFMdTYyTnF5QmZFbVQ1Tmtaa3c?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQblhlSzFfdnJMNU5BMmppc3hQbWxHMWJ6UmpzQW1PSnB5LW9VRGNIYmRoc1Q1VlRyVmxLTUJDbzJWaXRYXzdzS2NtMUFPYXFwY3BmM2JBMDRaZUJiVks2S0VzY2lfRkZoQWdlLXU0WG04enNjUkxhNVJ5cThHamVkcWRVWi0xUVFWSGx3T0FQdDVGMXVlOWE2RGN6VUFMdTYyTnF5QmZFbVQ1Tmtaa3c?oc=5)
-
----
-
-### [Lundbeck takes PACAP migraine drug into phase 3](https://news.google.com/rss/articles/CBMifEFVX3lxTE4zc2paakI1dG4yUUtZY3RIdGVkdnlrVlVmZ2ZlWk5LRlFtUmV1VGdwVkM2eXRCOXR3MW8wUnIxT3ItRWVZTWRLYlBaX3NwbldOUTZRb095U0xGbE5fV0RGSXFGVmE2by1GVHBaZDJ2ZGhGUjNOV05NRUdLQjM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [pharmaphorum](https://news.google.com/rss/articles/CBMifEFVX3lxTE4zc2paakI1dG4yUUtZY3RIdGVkdnlrVlVmZ2ZlWk5LRlFtUmV1VGdwVkM2eXRCOXR3MW8wUnIxT3ItRWVZTWRLYlBaX3NwbldOUTZRb095U0xGbE5fV0RGSXFGVmE2by1GVHBaZDJ2ZGhGUjNOV05NRUdLQjM?oc=5)
 
 ---
 

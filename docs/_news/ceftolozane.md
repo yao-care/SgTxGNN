@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceftolozane. 10 predicted indications."
 permalink: /news/ceftolozane/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-27
 ---
 
 # Ceftolozane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Ceftolozane?">
-<strong>Ceftolozane</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Ceftolozane</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Ceftolozane with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>Ureaplasma urethritis</li>
-<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhoea</span></li>
+<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhea</span></li>
 <li>uterine inflammatory disease</li>
 <li>xanthogranulomatous pyelonephritis</li>
 <li>polyclonal hyperviscosity syndrome</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Ceftolozane with the latest 
 <p><a href="{{ '/drugs/ceftolozane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
 
@@ -131,16 +131,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbWJRZXlCdkl3a1R1WXRGa3REX3lLWm1sMkV6OEpuSFpUME91ODlILWVxb0JYYUV1V19HNDVZV3duVTR4cHBaRXhsaElTOWNiSDdfb2tlSnl3ZUh0Zm5KbGZQc2piQUxoWVA3czlIU3NtMFZUZEY5bG16Ny02YkhkQzZpdjlOMlUyMFB2YnNSdVEtaHZhSEo5Q3dzQ2FUZ19NeFVGOUN6UTlxYS0yVklERmlWVkprZ2gzQkY0LThBSjJTdw?oc=5)
-
----
-
-### [WHO Conditionally Recommends Single-Dose Oral Zoliflodacin for Gonorrhoea - Medical Dialogues](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHRfV1p4YnZWV284WHNzZHlDTmNZVTRvMVFMbVB0VUFwWGVEckJZS1RiLTJ3MlR3aWxHZFRoNHpFbW9XbFN4RjF6YTJPNTZkVmtPcEhhQjVFYUxoaVRCUFpmTnVWbGFhbTY2NFV2MG9FY2pqem5WNVJGdWw0bUVvT2JBMk00VHdjcEhqZDZWTFo1ZkpDSzZWRTU5VHNrRE5Jbjdha0hUSGFsNnRoT1RhS19VZVoyMU1na29sRGh2c9IBxAFBVV95cUxPajQwUlc0RTB5VnBQZHd4Y0d6SEh1Z2VvTmxxYjVhYWMyRUlYUjhGUms4cEE4Z2VlQU1QTjE3UC1ERmpwU0JtSXpnbnVlZ1RWNWJ2ZnAtSmhtUV9NRklKS1F3a2kzeEpnRUo1QkN4dlVmQ19Ia19VTjE4WDBVVktZUkoteEVWVUp1S21QWjJtejk0UmNWckpmT0tWYkpRVC1YYkJvbFh2c0c5UGlHSEs1R3lBckdaVzJsSDhwRmhhdVFWRk5y?oc=5)
-
-2026-11-27 <span class="news-indication-tag">gonorrhoea</span>
-
-<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHRfV1p4YnZWV284WHNzZHlDTmNZVTRvMVFMbVB0VUFwWGVEckJZS1RiLTJ3MlR3aWxHZFRoNHpFbW9XbFN4RjF6YTJPNTZkVmtPcEhhQjVFYUxoaVRCUFpmTnVWbGFhbTY2NFV2MG9FY2pqem5WNVJGdWw0bUVvT2JBMk00VHdjcEhqZDZWTFo1ZkpDSzZWRTU5VHNrRE5Jbjdha0hUSGFsNnRoT1RhS19VZVoyMU1na29sRGh2c9IBxAFBVV95cUxPajQwUlc0RTB5VnBQZHd4Y0d6SEh1Z2VvTmxxYjVhYWMyRUlYUjhGUms4cEE4Z2VlQU1QTjE3UC1ERmpwU0JtSXpnbnVlZ1RWNWJ2ZnAtSmhtUV9NRklKS1F3a2kzeEpnRUo1QkN4dlVmQ19Ia19VTjE4WDBVVktZUkoteEVWVUp1S21QWjJtejk0UmNWckpmT0tWYkpRVC1YYkJvbFh2c0c5UGlHSEs1R3lBckdaVzJsSDhwRmhhdVFWRk5y?oc=5)
 
 ---
 

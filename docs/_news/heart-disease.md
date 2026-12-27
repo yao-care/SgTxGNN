@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # heart failure (heart disease) News
@@ -93,6 +93,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwJBVV95cUxPL
 2026-12-21
 
 Source: [Times Now](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGQ0YkRoVDBRYXNwWkhNcU9xYnd3MVdLZXphSXpuLVNoYmZnOXhwNzE2bDRDZGpjblRVZTRvTUprY3Jya3VoSmVoaThZcVpvLTZwbVBabjNUZkxOTTdORXNUUEpFNVREcmstczFQWE9nQ0RzOXdsWk1wekQ1R3JsUGt1aUVSczFjUDdDZ0hadV9hRVBqRjJHTFNKMkQ2NUZXSkVhWjJ5eHU0enhBaDRZQ1VSb0pFOGJidUVKN0RQb1Zqajk4SDRiNm1SSUNucVBOaGhJWlNScE80dXdrX3NwTmpkcmtYQdIB6wFBVV95cUxOdEUzNG1PMEM3M1FjTVhKRDh2SG1ZYjMyQndFLTBqcEdEeGt2Q2JBOHFVSktFUWJfc0k0SGFmMFktazU5djNId241ZFZ4a0RTbDdqN2Iza01ZYzd3aXJ2ZnJaY2RhQUNGaHhPZENMYWM0bnJJcFZFVXhuUmQyYWRLSlBTUi1weTdjdVZLVnVkSTEtWVl2MFZSYXhXYVVPandZOWRBTXFYRjVoYU9vZ0VKVklFNDRvVU1tUG9iOExjMWRKdFFjS2lqX18tLTB5YlJ0SkFkbGNHREFQN2M4LXJfRFRYY3NxdEk5RHZB?oc=5)
+
+---
+
+### [Without the need for open surgery, a 73-year-old patient with severe heart disease recovered quickly after a 3-hour procedure.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGcwTUZ4T3NqU01Hd2ttTG9QWXlJQk9nVTRZVlc4YnI0MWl0Z0xSM1ZCSEpPcWE5MWZ6RnQ5X1dxTDFfa09SX0U2M2R5aUtKTDZrQlBlbTFJNVh2T0VLUXJ6eVZidlNZOGgwNkdrUUJzaFJ6SHdiZEJqeGR3Y3ZEVFA5WmUwaXpvOGJKMVRPaDY5bDhENzRra3RVLVAwZllkWnhWZnFacHVNOHd2enhlUFp6bmNKU1RwWFhzUUdGTWcxSTVVS0tmNw?oc=5)
+
+2026-12-21
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGcwTUZ4T3NqU01Hd2ttTG9QWXlJQk9nVTRZVlc4YnI0MWl0Z0xSM1ZCSEpPcWE5MWZ6RnQ5X1dxTDFfa09SX0U2M2R5aUtKTDZrQlBlbTFJNVh2T0VLUXJ6eVZidlNZOGgwNkdrUUJzaFJ6SHdiZEJqeGR3Y3ZEVFA5WmUwaXpvOGJKMVRPaDY5bDhENzRra3RVLVAwZllkWnhWZnFacHVNOHd2enhlUFp6bmNKU1RwWFhzUUdGTWcxSTVVS0tmNw?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92OD
 2026-12-11
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkJRNVBiU0IxRXNxYWswU01XME9VWmxmbXNYZVI0SE53aHU4bnpDcWl5WDhYalE4dG40THVsX3Z4ZlFrcGFiaXo0Wi1Nd2dQbldERTlNVm5HeDZ2Mm51TTBFZGNOOHpCc3V3UHN5UkVDSXlGRTUxVmdJYVg4NkdJaHc4RXdRc1E1eG5WRkY2WnNMdXdjLXRRODd3?oc=5)
-
----
-
-### [Lance Reddick Cause of Death: Coronary Artery Disease - The Union Star](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbElqSXJMREJVQkZkekdRU2Q5dGlIOXVaYnM0c3N0V216VjBmSFUzT0JIalhIYkp6OVd6VDB0emstdUtfMUI4Q2JnSEFDdF96cmVzWlhnMndEbmZjb0pnQUhDQnRpTXhDSVRBWkctaGFNUmJOSGJkNzhXb2pUTjdxcnZEYldhOVpGaHc?oc=5)
-
-2026-12-11
-
-Source: [The Union Star](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbElqSXJMREJVQkZkekdRU2Q5dGlIOXVaYnM0c3N0V216VjBmSFUzT0JIalhIYkp6OVd6VDB0emstdUtfMUI4Q2JnSEFDdF96cmVzWlhnMndEbmZjb0pnQUhDQnRpTXhDSVRBWkctaGFNUmJOSGJkNzhXb2pUTjdxcnZEYldhOVpGaHc?oc=5)
 
 ---
 

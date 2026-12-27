@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ustekinumab. 10 predicted indications."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ustekinumab News
@@ -121,6 +121,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUx
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+---
+
+### [Omega-3-rich foods help reduce arthritis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0U5R3RPb3dnR0ttMDM1cGJhWGxHbHRIbVp3QUVDMDBRUmt2a29taW9EcnJFX1I5a0ZkdEhDNVVtQS1WR0t1dWVzVzFFY3A1b3RmX3gtRGxtaUdrcExRR1dqQnZKZFFOQzVXUjVHeHB4dURiVXlfWHFKdzNERE41OWpmejczM1FkMkhIdkNpNi1vRGNqS25GOXpIYk5jaEpSdUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0U5R3RPb3dnR0ttMDM1cGJhWGxHbHRIbVp3QUVDMDBRUmt2a29taW9EcnJFX1I5a0ZkdEhDNVVtQS1WR0t1dWVzVzFFY3A1b3RmX3gtRGxtaUdrcExRR1dqQnZKZFFOQzVXUjVHeHB4dURiVXlfWHFKdzNERE41OWpmejczM1FkMkhIdkNpNi1vRGNqS25GOXpIYk5jaEpSdUE?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 <span class="news-basis">Link: “arthritis” → original (approved) indication; “psoriatic” → original (approved) indication</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVJ1eUpYTktVY01SMWhGM3FUcXJnVlRxUGRJVzdJdFBUaVowYXpPcVFkTy1ST1JLVGtHZTN0RFFZOGd5ZVgyUEpmM3J0NnVzQ3ZkYWNCTExhRFBPVWphNWd0SVU2ZDN4cUVSMFlWYk9ta21HaEMwbkptRTBqcFRIbDZadXlJZFUxSDBQOVJIV2NMLUFKRzdGSjJ4QVdNdEpmNEtEdkVWN0wzUQ?oc=5)
-
----
-
-### [Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">seborrheic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
 
 ---
 

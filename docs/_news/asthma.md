@@ -3,9 +3,9 @@ layout: default
 title: "airway (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about airway (asthma). 24 articles, 2 related drugs."
+description: "Health news about airway (asthma). 25 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # airway (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about airway (asthma)?">
-<strong>airway (asthma)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
+<strong>airway (asthma)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “airway” and lists th
 </ul>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [Viagra and Asthma: Understanding the Clinical Intersection and Safety Realities - View Yz9h5lKxT](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5)
 
@@ -45,6 +45,14 @@ Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2
 2026-12-22
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMWFVOWg3bks1LURLX3BxNkxITngySU44OVpvZjJWZW1NYWxwai1NZTByLUt0TGxqLTJLSkJGdWY2MTYtbDVMZFAtS2dzWnRraTU3cW5mY3RscXM4V2xTZnpzOGU3S08tTnduOFUwVU1QNjdxODdnaWRudTZPRTZuS2p3RGVhZw?oc=5)
+
+---
+
+### [EIT Guided Jet Ventilation Reached Targets in One Pig With Airway Stenosis](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVk1KbkM4VTMzQ0JrMFVuMUpjMy1CREdYeEVRMnJxRU1tUUpMUy1GaVdkd3NpeDlhZ3JHaFR3V05iakNzQnNYMFVjTm1XZEU1bUtuTEZUbWFUcW8xMXJSZ0stOGlHRUhrZEpsbWpUZHJLTmpBY2FHR0Zvc2RSWFdGNXhWMGJWZXIzalJhajBFTzRWcl8tR2hiWUdIQlJyTFlX?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVk1KbkM4VTMzQ0JrMFVuMUpjMy1CREdYeEVRMnJxRU1tUUpMUy1GaVdkd3NpeDlhZ3JHaFR3V05iakNzQnNYMFVjTm1XZEU1bUtuTEZUbWFUcW8xMXJSZ0stOGlHRUhrZEpsbWpUZHJLTmpBY2FHR0Zvc2RSWFdGNXhWMGJWZXIzalJhajBFTzRWcl8tR2hiWUdIQlJyTFlX?oc=5)
 
 ---
 

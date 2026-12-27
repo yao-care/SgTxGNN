@@ -3,9 +3,9 @@ layout: default
 title: "urothelial carcinoma (transitional cell carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about urothelial carcinoma (transitional cell carcinoma). 9 articles, 1 related drugs."
+description: "Health news about urothelial carcinoma (transitional cell carcinoma). 11 articles, 1 related drugs."
 permalink: /news/transitional-cell-carcinoma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # urothelial carcinoma (transitional cell carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about urothelial carcinoma (transitional cell carcinoma)?">
-<strong>urothelial carcinoma (transitional cell carcinoma)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>urothelial carcinoma (transitional cell carcinoma)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about â€œurothelial carcinomaâ€
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
 
 ### [The VOLGA Trial: A Multidisciplinary Perspective on Urothelial Carcinoma Care](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkRnMUhhblRqcXhHdVRnaHZJUkJOWnE4STBxWWk1bHhxRHczMXNDelVDLTNrcDFkMlVyRnFPUjVveGJOb2JxMXI1QThVbFh3T1l0R3VkRTNzQjVyN0ptZ2lFeHp6V251SlZVZGFJbnFMeW1pVVNEbTRHc0tsQlprdll2Mjl4SmdJR0RocGk3dnVuQUJiWFIzemRoVURoYXVKcW5VZkVobF91UXZKRDdIQQ?oc=5)
 
 2026-12-23
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkRnMUhhblRqcXhHdVRnaHZJUkJOWnE4STBxWWk1bHhxRHczMXNDelVDLTNrcDFkMlVyRnFPUjVveGJOb2JxMXI1QThVbFh3T1l0R3VkRTNzQjVyN0ptZ2lFeHp6V251SlZVZGFJbnFMeW1pVVNEbTRHc0tsQlprdll2Mjl4SmdJR0RocGk3dnVuQUJiWFIzemRoVURoYXVKcW5VZkVobF91UXZKRDdIQQ?oc=5)
+
+---
+
+### [Trastuzumab brengitecan enters phase 3 trial for HER2-expressing metastatic urothelial cancer - Urology Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjh0Yjh0WDJmQlpkWnpfT3VfQ2ZIMXJtb0NOUmtEeHVXal9valZxWUxrcUVDQVZyZkJ4eENSZ282cmkxS2VIdFRYM0lMQ1lhbVJtVlo4ZFptQmRNc1Azc3VkbWUtTE5ua2owT3FLNUdoSGNrR3lHQUZEWUhXcmdPY241OTlHanR0dE1ORFRwNFI2SGFtcGc0QzZGOEFzVmUycVRIck95WlJUUWo2WnlVMk5SeG82MXp4U1BHOUkwbHZPR1JSRlE?oc=5)
+
+2026-12-21
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjh0Yjh0WDJmQlpkWnpfT3VfQ2ZIMXJtb0NOUmtEeHVXal9valZxWUxrcUVDQVZyZkJ4eENSZ282cmkxS2VIdFRYM0lMQ1lhbVJtVlo4ZFptQmRNc1Azc3VkbWUtTE5ua2owT3FLNUdoSGNrR3lHQUZEWUhXcmdPY241OTlHanR0dE1ORFRwNFI2SGFtcGc0QzZGOEFzVmUycVRIck95WlJUUWo2WnlVMk5SeG82MXp4U1BHOUkwbHZPR1JSRlE?oc=5)
+
+---
+
+### [SystImmune Announces First Patient Dosed in Global Phase 3 Trial of Trastuzumab Brengitecan in Second Line Metastatic Urothelial Cancer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ29nSUNUMWFRZTlnQmVqUHJuSmJzRE5wV0o0eTIyTDlpTVpySm5fOEhkT1gwaXBTTjhib0xXSUx2S2NIVjRBYmN5SDFDOE05eUxWVVRFUzBvbmpJWHJBTjJKOXJYbDVReFVYeVprb3ptbTF1LVhDNlVveXMyX0NXcE94OG1ITV9aMzBLcExkTElJWnIxQzExQkFCcFExQl9BNGNuOEJNTG1pbjZHRTVlaHJmNTIzSk9kWW1PVnZSU0p0Q0hrODRxaWlRY2lxa3Y0RjFmaGNoa3B2cGZ1eElzM1EwQ09HZkRKa3Zxc25vdW1iVVEwZGowQVIzTXlTSV9EcFhQZTZ1b1lsTkJ1VmRScWIyT3Nad1Jwc01SelZ3R3NUZw?oc=5)
+
+2026-12-21
+
+Source: [Morningstar](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ29nSUNUMWFRZTlnQmVqUHJuSmJzRE5wV0o0eTIyTDlpTVpySm5fOEhkT1gwaXBTTjhib0xXSUx2S2NIVjRBYmN5SDFDOE05eUxWVVRFUzBvbmpJWHJBTjJKOXJYbDVReFVYeVprb3ptbTF1LVhDNlVveXMyX0NXcE94OG1ITV9aMzBLcExkTElJWnIxQzExQkFCcFExQl9BNGNuOEJNTG1pbjZHRTVlaHJmNTIzSk9kWW1PVnZSU0p0Q0hrODRxaWlRY2lxa3Y0RjFmaGNoa3B2cGZ1eElzM1EwQ09HZkRKa3Zxc25vdW1iVVEwZGowQVIzTXlTSV9EcFhQZTZ1b1lsTkJ1VmRScWIyT3Nad1Jwc01SelZ3R3NUZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifaximin. 6 predicted indications."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Rifaximin News
@@ -210,6 +210,16 @@ Source: [Investing.com Australia](https://news.google.com/rss/articles/CBMiwgFBV
 
 ---
 
+### [Madrigal Announces Publication of Positive Two-Year Rezdiffra Data in Patients with Well-Compensated MASH Cirrhosis in Hepatology - The Manila Times](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPZmhtZ2E0UnZrdVY3d1JWaDlvNGd3SFRaUmNreUNoQUdscGlYazVnNDdENTJvN1B5OXN0ckJ3cE9FNnpuVE9wZ211cnlCWGFCSlFFMDlwUUdFaUVBUDRYeF9yNmtSTncwNXRTdDdFakwwMDZwTlV5ajJ0LWpXYW1iRDlVYkNHV0VuOVRNUElaYmVHUUtNdVV4VTExc19EQmJzeDBjNVRIMlFITG44cTVRSC1QTEpIOGdlakk5MkNna0o4UTVEblBzd2JCd1NxdVNOTGNHMkdqdV83eF9MZzBfTjI5VXNObENqNElkYlZ5NVV1YWZtSDE1LUFiU196U1NKSWFydmhob0JZVHh3WWdsMGx4QVZxSzQwM2kyOGhrajJ0NHl0SGdtb1oxQdIBsAJBVV95cUxOVXdPZ19yR01SRl9mb0ZkeFdmZ0ZMS1JHSUM5TkN3aktUODdZb0lqVjBqWERpcE9RdGV1OXg1dXBYMERNQ1ZOZlJaTDJ5Zk1JM1Z1U1lXejFEMnVqLTM2UTM0cVBXd1ZzQTFodHd2MWxWaHFfUnpiWl8yRXRISkJqbTNpek5nam5UQjN2Y1hNb1RuOWdVQUVWZ1pacjN5NVBmRTBMalZaNUJhR2o2emlvaVNiYldQYUc4aU5QTkVVS2E2ZEU2dEdBdmZNYVpzVml5UWtLTVlYNW9FOEJ2T1d6R2tFUGYxZU5mMTdJRUo5TkVOOHZsSzk0NFFHUW53Qko5bm4xV2VvQlVBUVhJaExHZlhNejVRM1JBZnpOYnBmbFZXazBpOWJHOS1NRnpRZmVJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cirrhosis</span>
+
+<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPZmhtZ2E0UnZrdVY3d1JWaDlvNGd3SFRaUmNreUNoQUdscGlYazVnNDdENTJvN1B5OXN0ckJ3cE9FNnpuVE9wZ211cnlCWGFCSlFFMDlwUUdFaUVBUDRYeF9yNmtSTncwNXRTdDdFakwwMDZwTlV5ajJ0LWpXYW1iRDlVYkNHV0VuOVRNUElaYmVHUUtNdVV4VTExc19EQmJzeDBjNVRIMlFITG44cTVRSC1QTEpIOGdlakk5MkNna0o4UTVEblBzd2JCd1NxdVNOTGNHMkdqdV83eF9MZzBfTjI5VXNObENqNElkYlZ5NVV1YWZtSDE1LUFiU196U1NKSWFydmhob0JZVHh3WWdsMGx4QVZxSzQwM2kyOGhrajJ0NHl0SGdtb1oxQdIBsAJBVV95cUxOVXdPZ19yR01SRl9mb0ZkeFdmZ0ZMS1JHSUM5TkN3aktUODdZb0lqVjBqWERpcE9RdGV1OXg1dXBYMERNQ1ZOZlJaTDJ5Zk1JM1Z1U1lXejFEMnVqLTM2UTM0cVBXd1ZzQTFodHd2MWxWaHFfUnpiWl8yRXRISkJqbTNpek5nam5UQjN2Y1hNb1RuOWdVQUVWZ1pacjN5NVBmRTBMalZaNUJhR2o2emlvaVNiYldQYUc4aU5QTkVVS2E2ZEU2dEdBdmZNYVpzVml5UWtLTVlYNW9FOEJ2T1d6R2tFUGYxZU5mMTdJRUo5TkVOOHZsSzk0NFFHUW53Qko5bm4xV2VvQlVBUVhJaExHZlhNejVRM1JBZnpOYnBmbFZXazBpOWJHOS1NRnpRZmVJ?oc=5)
+
+---
+
 ### [Madrigal publishes two-year Rezdiffra data for MASH cirrhosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbERYYlpranppa3E1ZDhRVEZMejE5MUt2U284ZnhrQjhfT09vT2pyOEYyQ3lkT0V5WTFBY1BISE11UU1VRXAzOU84by1kZUR4QjN1UlhNc21KT25WTmZnR0M4bHVGRng4a2gtQkVfVlJxVXQ3VHhSMTJoaWFhbl8wckJWcFZoOW14ejI5T1VRWDg5TFdXMWFJLV9aOEdnVFpxbVg0LTJ6aXQ3bXNpaEVyUVZ4cDZzNnc3MzdDMg?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cirrhosis</span>
@@ -217,6 +227,16 @@ Source: [Investing.com Australia](https://news.google.com/rss/articles/CBMiwgFBV
 <span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
 
 Source: [StreetInsider](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbERYYlpranppa3E1ZDhRVEZMejE5MUt2U284ZnhrQjhfT09vT2pyOEYyQ3lkT0V5WTFBY1BISE11UU1VRXAzOU84by1kZUR4QjN1UlhNc21KT25WTmZnR0M4bHVGRng4a2gtQkVfVlJxVXQ3VHhSMTJoaWFhbl8wckJWcFZoOW14ejI5T1VRWDg5TFdXMWFJLV9aOEdnVFpxbVg0LTJ6aXQ3bXNpaEVyUVZ4cDZzNnc3MzdDMg?oc=5)
+
+---
+
+### [Spectral CT Model Distinguishes Severe Child-Pugh Class C Cirrhosis](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmJudXR2alNTSV9pWFRDaHRFRGZ0UlRqTWJFcEZZeUJqaGVKWU0zakt6ZVlIOGNjT0tmd3MtOXk4dVhObTR1VXR2ZEMwWUdxZ1BtcXRUMF9uSWtVNzNVQm42eDhoTUVnVEFoZ0d1dHYyVWtHRWtsaXZ6RHdqUm9lcG5xaDByQmVYTDdzX285WmRXNmJsQ0JV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cirrhosis</span>
+
+<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmJudXR2alNTSV9pWFRDaHRFRGZ0UlRqTWJFcEZZeUJqaGVKWU0zakt6ZVlIOGNjT0tmd3MtOXk4dVhObTR1VXR2ZEMwWUdxZ1BtcXRUMF9uSWtVNzNVQm42eDhoTUVnVEFoZ0d1dHYyVWtHRWtsaXZ6RHdqUm9lcG5xaDByQmVYTDdzX285WmRXNmJsQ0JV?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQS0E0VWpZ
 <span class="news-basis">Link: “liver disease” → original (approved) indication</span>
 
 Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXZMeFBXT2h3V2Z6SWU2T3UySGMydW1QVFBGVXZERmtQYWpxdXhOd18xZnNITnA1WWpFdUpBcjJKU0VXVzFxUFZQTTR5emdlenBGU2ZhN3AybFFQY1dUYVR2Mll1eXUxcWFCTzVwOXVzcW4zUUM3RENsUWpsYktURE01N2hsSGhwN19uRVBVNWR1SXPSAaIBQVVfeXFMT1hzUzhxMFhrRFlPQW5UYU9kNm5VQnp3VVRTa0ZFLUlxblFTN2VVOEU2MWtVb19sQ2htS0NlNW11cDM2U2F2WE82RE15SllNQ3ZfbS0wTk5PVGhuMVhTSTNKQmY5RFdFeTd5RFNzWTM0YWhaME4wTUZ4aTdOVURJQWpaNHBxSDVwYXdoWkxBcUpoSlJ3VFVIQVRFRlUzWnQ5Zlpn?oc=5)
-
----
-
-### [Small Study Tests Cytokine Profiles for Hepatitis B Fibrosis Stratification](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG1LV285aFR2dmZEN2RCbDYzcHJjelhrazJUQXc3TTRDYTVvaXQtUlZNaE44MUFHaW9nZWdIWEFzU1RsRDV6VzlwNmxVSm9ma1JyOEp3cGt1cFhsWTRuVnBuMkVXTjNHUHpXX1NzS25tS05aNEN4X2ZSbHQxLWdWX1ZtYjlRY0JCQkM5YzdrcDNaaDRycXRMeDhxRG43eHBaUFE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG1LV285aFR2dmZEN2RCbDYzcHJjelhrazJUQXc3TTRDYTVvaXQtUlZNaE44MUFHaW9nZWdIWEFzU1RsRDV6VzlwNmxVSm9ma1JyOEp3cGt1cFhsWTRuVnBuMkVXTjNHUHpXX1NzS25tS05aNEN4X2ZSbHQxLWdWX1ZtYjlRY0JCQkM5YzdrcDNaaDRycXRMeDhxRG43eHBaUFE?oc=5)
-
----
-
-### [Hepatitis B Treatment Market to Reach US$6.51 Billion by 2033 as](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTTVlb0x6WXJMZUtySkpiUlBUR2lpYUhKbmNoVkpoUFhYRzFxMWpLSkNud2VJSW43TVhHWnFCTkF4ZnRtbmpJQVhUdnQxRThYVW9VMk1WdmRQM3NwTUhKZUl6QlJjTWhXejhNU2xoa2hQbnk5RWpZcU55QWRSVVJ2VXljcjZ1eVhnTWRqNEZ5dVVXaVVKaGRJZVQwR1B5dF9wUFE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTTVlb0x6WXJMZUtySkpiUlBUR2lpYUhKbmNoVkpoUFhYRzFxMWpLSkNud2VJSW43TVhHWnFCTkF4ZnRtbmpJQVhUdnQxRThYVW9VMk1WdmRQM3NwTUhKZUl6QlJjTWhXejhNU2xoa2hQbnk5RWpZcU55QWRSVVJ2VXljcjZ1eVhnTWRqNEZ5dVVXaVVKaGRJZVQwR1B5dF9wUFE?oc=5)
 
 ---
 

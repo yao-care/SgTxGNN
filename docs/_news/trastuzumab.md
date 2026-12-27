@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # Trastuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab?">
-<strong>Trastuzumab</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
+<strong>Trastuzumab</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Trastuzumab brengitecan enters phase 3 trial for HER2-expressing metastatic urothelial cancer - Urology Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjh0Yjh0WDJmQlpkWnpfT3VfQ2ZIMXJtb0NOUmtEeHVXal9valZxWUxrcUVDQVZyZkJ4eENSZ282cmkxS2VIdFRYM0lMQ1lhbVJtVlo4ZFptQmRNc1Azc3VkbWUtTE5ua2owT3FLNUdoSGNrR3lHQUZEWUhXcmdPY241OTlHanR0dE1ORFRwNFI2SGFtcGc0QzZGOEFzVmUycVRIck95WlJUUWo2WnlVMk5SeG82MXp4U1BHOUkwbHZPR1JSRlE?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjh0Yjh0WDJmQlpkWnpfT3VfQ2ZIMXJtb0NOUmtEeHVXal9valZxWUxrcUVDQVZyZkJ4eENSZ282cmkxS2VIdFRYM0lMQ1lhbVJtVlo4ZFptQmRNc1Azc3VkbWUtTE5ua2owT3FLNUdoSGNrR3lHQUZEWUhXcmdPY241OTlHanR0dE1ORFRwNFI2SGFtcGc0QzZGOEFzVmUycVRIck95WlJUUWo2WnlVMk5SeG82MXp4U1BHOUkwbHZPR1JSRlE?oc=5)
+
+---
+
+### [SystImmune Announces First Patient Dosed in Global Phase 3 Trial of Trastuzumab Brengitecan in Second Line Metastatic Urothelial Cancer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ29nSUNUMWFRZTlnQmVqUHJuSmJzRE5wV0o0eTIyTDlpTVpySm5fOEhkT1gwaXBTTjhib0xXSUx2S2NIVjRBYmN5SDFDOE05eUxWVVRFUzBvbmpJWHJBTjJKOXJYbDVReFVYeVprb3ptbTF1LVhDNlVveXMyX0NXcE94OG1ITV9aMzBLcExkTElJWnIxQzExQkFCcFExQl9BNGNuOEJNTG1pbjZHRTVlaHJmNTIzSk9kWW1PVnZSU0p0Q0hrODRxaWlRY2lxa3Y0RjFmaGNoa3B2cGZ1eElzM1EwQ09HZkRKa3Zxc25vdW1iVVEwZGowQVIzTXlTSV9EcFhQZTZ1b1lsTkJ1VmRScWIyT3Nad1Jwc01SelZ3R3NUZw?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
+
+Source: [Morningstar](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ29nSUNUMWFRZTlnQmVqUHJuSmJzRE5wV0o0eTIyTDlpTVpySm5fOEhkT1gwaXBTTjhib0xXSUx2S2NIVjRBYmN5SDFDOE05eUxWVVRFUzBvbmpJWHJBTjJKOXJYbDVReFVYeVprb3ptbTF1LVhDNlVveXMyX0NXcE94OG1ITV9aMzBLcExkTElJWnIxQzExQkFCcFExQl9BNGNuOEJNTG1pbjZHRTVlaHJmNTIzSk9kWW1PVnZSU0p0Q0hrODRxaWlRY2lxa3Y0RjFmaGNoa3B2cGZ1eElzM1EwQ09HZkRKa3Zxc25vdW1iVVEwZGowQVIzTXlTSV9EcFhQZTZ1b1lsTkJ1VmRScWIyT3Nad1Jwc01SelZ3R3NUZw?oc=5)
+
+---
 
 ### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
 

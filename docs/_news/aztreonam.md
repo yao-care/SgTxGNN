@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aztreonam. 10 predicted indications."
 permalink: /news/aztreonam/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-27
 ---
 
 # Aztreonam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Aztreonam?">
-<strong>Aztreonam</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Aztreonam</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <li>polyclonal hyperviscosity syndrome</li>
 <li>congenital analbuminemia</li>
 <li>Ureaplasma urethritis</li>
-<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhoea</span></li>
+<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhea</span></li>
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
 <li>epiglottitis</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <p><a href="{{ '/drugs/aztreonam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Post-Pandemic Gonorrhea Positivity Rates More Than Double, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hZRXVabGVHWHJXakV4VEs1NjlaTFAzcUNTeUJhdkJhVlY5RVExQ1Q4dWZ6Tk5NMzFjSW9Ga05YMWh3LWNRRlNKdUV1MHFGV2hIZGhPY1JPb3hyblk3bkJfM0FHUXdtQ2I2Q3ExMHNLSEI4eDNzelA2Q1IzaHIyUmdqM2l4cUROQjduTXd6YnFYMWtyTWU0ZjMyTllVYWlkTFdnUHFKREc5bnUybUhQZUZHS2dzZWY0d21tcHVn0gHDAUFVX3lxTE1tTC1LWkczTkltMjk2dUJvMzA3cDVEUi0tNW1TaEVBcUNDV1QwbFlpVHMta3BHYnBXQU1halNGNE1qUmM4WU5QUVZZOURGR1lqb2lVTUFXakhWNkdVdlZHSEdGeTJMaXZ6S2tRWnNpbm9zWE5oeGc0WkVTSkNYZmJtcVV0VEx6emswTHphSkpST1Z2VEtPVVN3WEJLYmhxNmRmSnAzMWVZV1R0YUc1aG9aaVltU1I5WTd5LUtqNmVQRkR5bw?oc=5)
 
@@ -141,16 +141,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbWJRZXlCdkl3a1R1WXRGa3REX3lLWm1sMkV6OEpuSFpUME91ODlILWVxb0JYYUV1V19HNDVZV3duVTR4cHBaRXhsaElTOWNiSDdfb2tlSnl3ZUh0Zm5KbGZQc2piQUxoWVA3czlIU3NtMFZUZEY5bG16Ny02YkhkQzZpdjlOMlUyMFB2YnNSdVEtaHZhSEo5Q3dzQ2FUZ19NeFVGOUN6UTlxYS0yVklERmlWVkprZ2gzQkY0LThBSjJTdw?oc=5)
-
----
-
-### [WHO Conditionally Recommends Single-Dose Oral Zoliflodacin for Gonorrhoea - Medical Dialogues](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHRfV1p4YnZWV284WHNzZHlDTmNZVTRvMVFMbVB0VUFwWGVEckJZS1RiLTJ3MlR3aWxHZFRoNHpFbW9XbFN4RjF6YTJPNTZkVmtPcEhhQjVFYUxoaVRCUFpmTnVWbGFhbTY2NFV2MG9FY2pqem5WNVJGdWw0bUVvT2JBMk00VHdjcEhqZDZWTFo1ZkpDSzZWRTU5VHNrRE5Jbjdha0hUSGFsNnRoT1RhS19VZVoyMU1na29sRGh2c9IBxAFBVV95cUxPajQwUlc0RTB5VnBQZHd4Y0d6SEh1Z2VvTmxxYjVhYWMyRUlYUjhGUms4cEE4Z2VlQU1QTjE3UC1ERmpwU0JtSXpnbnVlZ1RWNWJ2ZnAtSmhtUV9NRklKS1F3a2kzeEpnRUo1QkN4dlVmQ19Ia19VTjE4WDBVVktZUkoteEVWVUp1S21QWjJtejk0UmNWckpmT0tWYkpRVC1YYkJvbFh2c0c5UGlHSEs1R3lBckdaVzJsSDhwRmhhdVFWRk5y?oc=5)
-
-2026-11-27 <span class="news-indication-tag">gonorrhoea</span>
-
-<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHRfV1p4YnZWV284WHNzZHlDTmNZVTRvMVFMbVB0VUFwWGVEckJZS1RiLTJ3MlR3aWxHZFRoNHpFbW9XbFN4RjF6YTJPNTZkVmtPcEhhQjVFYUxoaVRCUFpmTnVWbGFhbTY2NFV2MG9FY2pqem5WNVJGdWw0bUVvT2JBMk00VHdjcEhqZDZWTFo1ZkpDSzZWRTU5VHNrRE5Jbjdha0hUSGFsNnRoT1RhS19VZVoyMU1na29sRGh2c9IBxAFBVV95cUxPajQwUlc0RTB5VnBQZHd4Y0d6SEh1Z2VvTmxxYjVhYWMyRUlYUjhGUms4cEE4Z2VlQU1QTjE3UC1ERmpwU0JtSXpnbnVlZ1RWNWJ2ZnAtSmhtUV9NRklKS1F3a2kzeEpnRUo1QkN4dlVmQ19Ia19VTjE4WDBVVktZUkoteEVWVUp1S21QWjJtejk0UmNWckpmT0tWYkpRVC1YYkJvbFh2c0c5UGlHSEs1R3lBckdaVzJsSDhwRmhhdVFWRk5y?oc=5)
 
 ---
 

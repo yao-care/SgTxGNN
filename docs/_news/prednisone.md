@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prednisone. 9 predicted indications."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Prednisone News
@@ -73,6 +73,16 @@ Source: [aljadeed](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkJfd3Y4
 
 ---
 
+### [Senior Neurosurgeon Dr. Rajiv Jha Discusses Winter Neurological Issues](https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkxzdGtmOXAtem5iWTVPU0VqTzBpVmRCWjlVU21Odl9vcXltR28xZnRjTlNpRjVzNnQtNXNjR3pyMTJ0YjFIUUZST3VnVzNNLW43NzdwTUJtZlFpc0VhVGlzWlFJYWdhVGJUSlhFVURPMnhpYXdBZUhpSVpOeElsbUZhanE2ejg5YlJnNUsxNmQ5d2tLUnFBUmlmaWlLRnFVNm1IUlZ2UlRweU5jVHRYRElxRlFVMVd2NXNBbnR3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Ratopati](https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkxzdGtmOXAtem5iWTVPU0VqTzBpVmRCWjlVU21Odl9vcXltR28xZnRjTlNpRjVzNnQtNXNjR3pyMTJ0YjFIUUZST3VnVzNNLW43NzdwTUJtZlFpc0VhVGlzWlFJYWdhVGJUSlhFVURPMnhpYXdBZUhpSVpOeElsbUZhanE2ejg5YlJnNUsxNmQ5d2tLUnFBUmlmaWlLRnFVNm1IUlZ2UlRweU5jVHRYRElxRlFVMVd2NXNBbnR3?oc=5) · [Hamro Patro](https://news.google.com/rss/articles/CBMi0gFBVV95cUxORlNrVV9zOU9kNEdRbU0ybXBRQkNydGNkbTVNY1VMMUhXY0djVDJ6Ry1NWXRCRlc5NGVUZ25SVU81U256QXhnbHd6UzFXajVySFVVRXpjWlppUnd3QjFNRFhjYVJtVXREZ29Bc0ZoNWZra2txMDEwVENDMmxiVUVnbnRwZHY2M3BwMHl3VmxOZzFkR0RJYkJSalRQemJXTVl4NlltUF9GWEJrY3FpX3BRRzhpeXpGaGgxWU1UVTBQNENXcTRMUkZ0X3p6VG5LTGVuUWc?oc=5)
+
+---
+
 ### [Be wary of autoimmune diseases, including Raynaud's syndrome, which can cause gangrene in severe cold weather.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlpNdjBRcHJENzJNSlpZOHEtNXlVTTFwYkx1WE5wSDVPN1JLR09xcEJJSkk3TDdUdkpUcXZtMjh0YTZ6MzlCaVZoMmVGb29KLXVFNFRGVzJNXzJRamI1cmJ3X3Z0amxmYlpQSGdTNHJjUHhBeXR2cUxIV25kSVNHYkRvWGR0VEpsaGUwRUtDTWY2NHBMQVFaamxLSQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">autoimmune</span>
@@ -130,6 +140,16 @@ Source: [Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxONTlp
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+---
+
+### [Teen’s Recurrent Neurological Symptoms Coincided With Persistent Brain-Artery Occlusion](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmZkZTBqVW5LM1pKaEJiMHFDcWlmdGVpcnhsR0s4UVNsc3JhNDE2Vk1VX3RiR0tEUHFYTmRVVloxZHpkZVRNQW1tTlhOSVFWc3V1dEFGTENsd3NLNkQta3VYN2VycTRvTmdmMU0tSDhGMjZXaFJJMlRKa2VoUVhWM3dCakNwVEVsR05NeklVUG5oN1NRc1VrS3JUTTV6VjVHSkktdk9PVzZHZkpiLVZPMA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmZkZTBqVW5LM1pKaEJiMHFDcWlmdGVpcnhsR0s4UVNsc3JhNDE2Vk1VX3RiR0tEUHFYTmRVVloxZHpkZVRNQW1tTlhOSVFWc3V1dEFGTENsd3NLNkQta3VYN2VycTRvTmdmMU0tSDhGMjZXaFJJMlRKa2VoUVhWM3dCakNwVEVsR05NeklVUG5oN1NRc1VrS3JUTTV6VjVHSkktdk9PVzZHZkpiLVZPMA?oc=5)
 
 ---
 
@@ -250,6 +270,16 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY2Z
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [Nasdaq](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFotZWlPN0FtQ0pHcVB6bVltZ2N1aDRQZzRXQ2ctU1Q2MHA1YXZOUUtBWW5KUjlOOWtvUWVxN0dyU2RQTFdZTUhIMG1yVGVZYUJDSlB5ckJPd21CcElGa21OMXVXT09SeFYwcTgyS2Z6dGRDMnlkRDYyZFNJdC1DSmNsdmxldElXV0M5bFFFMDh6Uy1iaFBNX0Fvams5aG5IMmUxekd4NmM2ZEdBNWNUVjZZdEo?oc=5)
+
+---
+
+### [St. Luke’s Launches Autoimmune Neurology Program to Diagnose and Treat Complex Neurological Disorders](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdEtyS3hqLVYxOVJCOEx4RkhleUlhbE9HN2F2SGZiRTgxTTBTd2JJNmpDWVdaM0NOZC1UOHpDVFQ4NXB2Y0ZTQTJEY3VON0IwUklPTDBaOGNEeEN4ajZTTzRYNGdRbGFfUmNXSHdZTUhyZU1lM1VDaVp0b3dTRlRCNkk4Zld2dERMd3lPU00yRHh5OUZfV2JrR0luRWI0SzBGM3BraGltejJMQUZpRVY3MlpfT3BlSGtQd1B5Y2xBM2RTb1ZTeHB0dmctbGJJYnhiOGwzZUszbjc2LUJuUWkwNExLcFNHVW9FQ1Fr?oc=5)
+
+2026-12-21 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [TAPinto](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdEtyS3hqLVYxOVJCOEx4RkhleUlhbE9HN2F2SGZiRTgxTTBTd2JJNmpDWVdaM0NOZC1UOHpDVFQ4NXB2Y0ZTQTJEY3VON0IwUklPTDBaOGNEeEN4ajZTTzRYNGdRbGFfUmNXSHdZTUhyZU1lM1VDaVp0b3dTRlRCNkk4Zld2dERMd3lPU00yRHh5OUZfV2JrR0luRWI0SzBGM3BraGltejJMQUZpRVY3MlpfT3BlSGtQd1B5Y2xBM2RTb1ZTeHB0dmctbGJJYnhiOGwzZUszbjc2LUJuUWkwNExLcFNHVW9FQ1Fr?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcU
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Journal of Neuroscience](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jLUVfeHdBQ1k2YXkwZXFSMHRnQUN6aGxINUNqQWl1U1RTZnJJYzZWcmN5bFlaeWw2YUhvdXBHZXc4THJ0NmktQWJqWm5EVUhBTkt3Q2VKSnI5RmZE?oc=5)
-
----
-
-### [Christina Applegate Shares Daily Pain After MS Misdiagnosis: Can Multiple Sclerosis Be Misdiagnosed?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVJSWU5EWVhBemhOeTQ0T01QbFdfVjlVeHpmYUVzNEtMSnlEeFZMNjc4RWpGMGFQZWhWTEJEbFpNdk93dlNaYkZ6Ti1MV3h5bWpmRE5oUXc1ZkRPQlJzVWhMX055Um43Tm1jNV83NTBrTkVwdWppVmg0M1A5UmltTWtDcE1Bb3dHUGVKY3h6UXdlYVpVSFV2QW90SDVtbWg4QkhmdF9OWkFrdGVGNnFpSlpMVjREdw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVJSWU5EWVhBemhOeTQ0T01QbFdfVjlVeHpmYUVzNEtMSnlEeFZMNjc4RWpGMGFQZWhWTEJEbFpNdk93dlNaYkZ6Ti1MV3h5bWpmRE5oUXc1ZkRPQlJzVWhMX055Um43Tm1jNV83NTBrTkVwdWppVmg0M1A5UmltTWtDcE1Bb3dHUGVKY3h6UXdlYVpVSFV2QW90SDVtbWg4QkhmdF9OWkFrdGVGNnFpSlpMVjREdw?oc=5)
-
----
-
-### [Cabaletta Pauses Autoimmune CAR T Trials After Patient Death](https://news.google.com/rss/articles/CBMijAFBVV95cUxQb0swV2ExMDRSZkY3SWpVSmg1YkRHNXJHNUVZZWdZZy1uRk1Rc1U4SzI0SVc1Qi16OGQ4NUVPZmV1eENPSTJoa1YzT0NpZHZyOHQzM3d3SGhlOGFTN3k1WEFmS3Y3amZzTjh0SlNlVm0wOEFaZ2paa2ZqOVJoS3I5R0huNWk2WVY2c2JxLQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [findarticles.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQb0swV2ExMDRSZkY3SWpVSmg1YkRHNXJHNUVZZWdZZy1uRk1Rc1U4SzI0SVc1Qi16OGQ4NUVPZmV1eENPSTJoa1YzT0NpZHZyOHQzM3d3SGhlOGFTN3k1WEFmS3Y3amZzTjh0SlNlVm0wOEFaZ2paa2ZqOVJoS3I5R0huNWk2WVY2c2JxLQ?oc=5)
-
----
-
-### [Autoimmune Hepatitis Followed by Cholestatic Liver Injury in an Older Adult: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
 
 ---
 

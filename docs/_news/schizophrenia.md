@@ -3,9 +3,9 @@ layout: default
 title: "schizophrenia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenia. 20 articles, 9 related drugs."
+description: "Health news about schizophrenia. 21 articles, 9 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # schizophrenia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about schizophrenia?">
-<strong>schizophrenia</strong> currently has <strong>20 news articles</strong> and 9 related drugs.
+<strong>schizophrenia</strong> currently has <strong>21 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ This page brings together the latest health news about “schizophrenia” and l
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Former Lakers Champion Shannon Brown’s Schizophrenia Diagnosis Revealed As Family Searches For Him - Fadeaway World](https://news.google.com/rss/articles/CBMixgFBVV95cUxNRG9FSjZJOWhlOUFweFVJTXVCSHRCUzZtUW9WS0NuYjItUUdZbU1LcElKSXR4OGFlbDdBTmV6bGlPanpJYUFPcEt2OGl1cEdGcDJrcUZLRFdYYmx4WWVVRDIxNmNaWWhBb0JiRFhSYXhmMDNjSU9NZkdBY2VQcjU2NDctOGNVVDFfQ0g5SWJUd25wLXFodjdfMkFEZWtRNXBwSVM5NzJmdXlYS3dyQ3R4UDVFUTJGZlJaX3YySFA5VmdTSFVrdlE?oc=5)
 
@@ -107,6 +107,14 @@ Source: [BollywoodShaadis](https://news.google.com/rss/articles/CBMiogFBVV95cUxN
 2026-12-23
 
 Source: [BollywoodShaadis](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZE54UUQwR0xsS0Zlc0lWMHR2S3dLck1MdkdMZ2taUWRPM294TVFVUEpmXzdNeWlCaFBfcUxIZ0pVcklybmczSW0zOHR4azJWak5KSjR1RERTS29ESzFiQk51ZkI2NzFMNHd1ZThPMlI5dXVqN29ldFpKMjExTlVYM2d0OV_SAYoBQVVfeXFMUHBIcGtjWXRKa0lKdlkzcWl6RjZmZ3UxdUJ2RjV5dWlrSWhKU1QzT1BlSm1EMEtZRllOSG82bHZUU2xVaUxhZDVZSVZUNUpwZXpzbm5LSkNvNUhIaExaMXgyOWxGQUNMLUJsenBiUTNQMDJhM3VVeUV4Wlc4UmcxajhmSU9FZmtuMmln?oc=5)
+
+---
+
+### [How Does the Thalamus Shape Cognition in Schizophrenia? - Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTBGeTBpckVmS0lfV01SYmFOdGhtNkFpbGs3NHBLSFlBZnFzMlJsWHFOMjFBOTNpY0FfQ1pQdVByVW5NVzQ4VXVzOTA0eXp2d2hYM044YXZkZXdlcUgxQlZHN1hlQXVySmZCRE5xWEstWEl0ZnpZdHMzUTZGSnVaY3pzUjR5SERTQ1hXdExMcHRNb3YwZkZv?oc=5)
+
+2026-12-22
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTBGeTBpckVmS0lfV01SYmFOdGhtNkFpbGs3NHBLSFlBZnFzMlJsWHFOMjFBOTNpY0FfQ1pQdVByVW5NVzQ4VXVzOTA0eXp2d2hYM044YXZkZXdlcUgxQlZHN1hlQXVySmZCRE5xWEstWEl0ZnpZdHMzUTZGSnVaY3pzUjR5SERTQ1hXdExMcHRNb3YwZkZv?oc=5)
 
 ---
 

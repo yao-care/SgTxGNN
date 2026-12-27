@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma. 28 articles, 4 related drugs."
+description: "Health news about melanoma. 29 articles, 4 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>28 news articles</strong> and 4 related drugs.
+<strong>melanoma</strong> currently has <strong>29 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [Family of late Northumberland mum who battled melanoma takes on Boxing Day dip - Chronicle Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZW53c3NRUzR5VlRTUm1kTGtGYzdoVVlEUmJGSTlJSWE0VlZQX3RpYU5pYnRWV2d3NTIwODF4dW12dVk3OEI4YlZ5UUhkVXRPbG9Ub0h4SldHdkYwcE1iYkI2anBaMXdlZVJYanlCZXVVMUZOWk13Q3VmNDRTcVpUbFpRcnpad1VRWC1MSldkSlpXVDNKUkRPNGQ1V1TSAaIBQVVfeXFMTWRPVVVmdFJFR0NIOUFfWThPa0N2NkxNTmJrU2VsVmtNRFUyNUpMWkp4RzBBTUVEaS01MjFoVDFUanUwa2RiN3RjNi14bmtNOG1lZ3JWeU0zYTJLb0htMVFwaDdoNHhlakpib2U2djRxMEJsTFZURC1Kb3hEU0xaYVNGbXNkOS1GYzU4MlMxZ1FlR2djdVEtY1RsLWR6dFREY3d3?oc=5)
 
@@ -175,6 +175,14 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWDN
 2026-12-22
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSUlOdUJGd0NxRVVWWTV5SnlsX1N6WjBfcjRNV2FTeHpVMmhvQTQxOFNzZmVUd21EbHE1cV9tQ1Z6emlkWXIybEVVeDlzRVR6SnpsUmtaSDFabWx2XzBEUTAybXJfNjdGck1MS1Z0b2ptX3lCdTRyLWhNb0c5a2JTZUkxREZFZW5qNjV5TFNjT0tmVnowWHlJbHpXOXNfUklmaUpfVjdzZzI1MVNJOGdR?oc=5)
+
+---
+
+### [Merck and Moderna Get FDA Priority Review for Melanoma Combo](https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGRyMTNXdGROVkplX3VKby02aDJkSV8xSTNuRFhMajZoNS1SUGc1NG1xcDgwQ1VDUHVTNEdjdEpmc3ozNms1NGMyQ24zdWVFTW1YbWJtUEswLWxTQ1VnQU5GQ2tuaWhFamtGNmlESEtlMVhOcUNjT2lNdGk2OUVJTUJkSWtJd3FVSk51UzQtR2ZBcDFUMTNxVWNwcmJDbF9lelJVdEVuaHJiLTdLUWt0eXRHN2lCTklobHc?oc=5)
+
+2026-12-22
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGRyMTNXdGROVkplX3VKby02aDJkSV8xSTNuRFhMajZoNS1SUGc1NG1xcDgwQ1VDUHVTNEdjdEpmc3ozNms1NGMyQ24zdWVFTW1YbWJtUEswLWxTQ1VnQU5GQ2tuaWhFamtGNmlESEtlMVhOcUNjT2lNdGk2OUVJTUJkSWtJd3FVSk51UzQtR2ZBcDFUMTNxVWNwcmJDbF9lelJVdEVuaHJiLTdLUWt0eXRHN2lCTklobHc?oc=5)
 
 ---
 

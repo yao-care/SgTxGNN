@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cerebral infarction (stroke) News"
+title: "transient ischemic (stroke) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cerebral infarction (stroke). 50 articles, 1 related drugs."
+description: "Health news about transient ischemic (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
-# cerebral infarction (stroke) News
+# transient ischemic (stroke) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cerebral infarction (stroke)?">
-<strong>cerebral infarction (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about transient ischemic (stroke)?">
+<strong>transient ischemic (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cerebral infarction” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “transient ischemic” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,11 +40,43 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC
 
 ---
 
+### [85-year-old woman with possible transient ischemic attack, Ypsilanti MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOLW9FbWh5UTNPUC1Td3pZcFlkMTVVa3Z0c0xJMC15OHNqRUNHWDZTMTJzZW9qV0lEZ1JhWTlZYWliay1YcnYwV0RVc3RKX19jNW03ZU8tRXdOZXgxTHNoalpKd05ycjg3SFZoRy1lNnV6QWl5dm5uVDBwSi1fLTdUVkNnS1VkcmEwTWZwSTRjVnZMRURfTFZYSmdSUUIxWGVpMWJobmE1VEhpaERsQjFSRWR4VWVxOVVYbDN3bzI2a05WYVB3amx0UUY5Zw?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOLW9FbWh5UTNPUC1Td3pZcFlkMTVVa3Z0c0xJMC15OHNqRUNHWDZTMTJzZW9qV0lEZ1JhWTlZYWliay1YcnYwV0RVc3RKX19jNW03ZU8tRXdOZXgxTHNoalpKd05ycjg3SFZoRy1lNnV6QWl5dm5uVDBwSi1fLTdUVkNnS1VkcmEwTWZwSTRjVnZMRURfTFZYSmdSUUIxWGVpMWJobmE1VEhpaERsQjFSRWR4VWVxOVVYbDN3bzI2a05WYVB3amx0UUY5Zw?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeHBZdEVZMnRGY0dLY2taX05rYzlGVEZod2pvU1gwU1I2aVhtdFJvZWxlcWZaSkxKaFo2UWFBX3V5Y3NNM1ZGcTlta1p2d2h4d0VJcEt1NWJFTS1FVjY4ZE1IRFpESU9VVmNqdzZ4N3FLVi11ODJrX1NBNU9XRXR6MTh6QXlmWUFlZVBvZmFwaG9IaWZVYk5KLUNfYmdGalB4cTljX3B4MmF1UlJGQVdDcFdGeUxkX09IMlhzVXZ5empuVkxBVm9aY3IxSlgtdlNHQWVFSElycnNPRXVzbGR2OA?oc=5)
+
+---
+
+### [Woman transported for possible transient ischemic attack, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNUVl1V0l3SzVmSEd5MFpfSXhhclZTM2hyc0FDVy1XS3hNc210SXZwTDVJakVSb2pMZVNXa3B2S09qbmhIYjBybFFULVhFZUQ0d24wenJiWWtYTnRmLW1IRU8xMTNRLVlDY2VvZERjcGlGNVlydFpzZnhDYWh5cG9PSm5UUG02b21EcEdJX0RlX3RDMzZLMDRabkV1LVlSR2JvOFpxQmxDbDZXamN2dG5YY3RybkV2RkwzeDBUMWQ0VURra0xzcE45dkJaQjNDZw?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNUVl1V0l3SzVmSEd5MFpfSXhhclZTM2hyc0FDVy1XS3hNc210SXZwTDVJakVSb2pMZVNXa3B2S09qbmhIYjBybFFULVhFZUQ0d24wenJiWWtYTnRmLW1IRU8xMTNRLVlDY2VvZERjcGlGNVlydFpzZnhDYWh5cG9PSm5UUG02b21EcEdJX0RlX3RDMzZLMDRabkV1LVlSR2JvOFpxQmxDbDZXamN2dG5YY3RybkV2RkwzeDBUMWQ0VURra0xzcE45dkJaQjNDZw?oc=5)
+
+---
+
+### [Ribo Submits EU Phase 2 CTA for FXI siRNA RBD1119 in Secondary Stroke Prevention (ORBIT-XI-Stroke) - The Malaysian Reserve](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSkxoaHdqeUtJS084QXdZQW5FUnJ2cWd6WkJ1NE9NUlVGQU90aUl1a2FLUTVtbF9Jc3lzNXZTcVFobjRyTFcyZDEyRmhlVnF5eWJMbzByYUdIamRQcEdvQkpkWDlaT3NPTUxYTnlod1hXT3FiNjZkYzhvdjJtMDMzUFBReXVaNVp4SFpFS3BUai1selpsUzBqcWZXYWNHWGNtc3ltN1EzbGhuZ2VjUzNpakk1UWx2clJmMVU5V05jWGtyU1FtRkFyMUNLQTRPSllPLWw5akNPNA?oc=5)
+
+2026-12-23
+
+Source: [The Malaysian Reserve](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSkxoaHdqeUtJS084QXdZQW5FUnJ2cWd6WkJ1NE9NUlVGQU90aUl1a2FLUTVtbF9Jc3lzNXZTcVFobjRyTFcyZDEyRmhlVnF5eWJMbzByYUdIamRQcEdvQkpkWDlaT3NPTUxYTnlod1hXT3FiNjZkYzhvdjJtMDMzUFBReXVaNVp4SFpFS3BUai1selpsUzBqcWZXYWNHWGNtc3ltN1EzbGhuZ2VjUzNpakk1UWx2clJmMVU5V05jWGtyU1FtRkFyMUNLQTRPSllPLWw5akNPNA?oc=5)
+
+---
+
 ### [I thought I'd had an allergic reaction to an éclair - but common daily medication had triggered a stroke at 21](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5)
 
 2026-12-23
 
 Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5)
+
+---
+
+### [ChatGPT Catches Man's Stroke During Unrelated Computer Chat](https://news.google.com/rss/articles/CBMiekFVX3lxTE5sYzlhRjE0b3Bfdmc3cDVJYmxET1V4VWx5LVJNY3ozMEdFVkNFWkk2WlJuZktta1NoRjFaLWxVUmk1dGpXMXZUVHAxSlFJVFBvZG13NVdnQ3ljd1BuUVFCZG1pWFNfX2pkX2JVa1RyRHFJdUx6Wk1HMlln?oc=5)
+
+2026-12-23
+
+Source: [TechJuice](https://news.google.com/rss/articles/CBMiekFVX3lxTE5sYzlhRjE0b3Bfdmc3cDVJYmxET1V4VWx5LVJNY3ozMEdFVkNFWkk2WlJuZktta1NoRjFaLWxVUmk1dGpXMXZUVHAxSlFJVFBvZG13NVdnQ3ljd1BuUVFCZG1pWFNfX2pkX2JVa1RyRHFJdUx6Wk1HMlln?oc=5)
 
 ---
 
@@ -61,6 +93,14 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNK
 2026-12-22
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMkZiSWQyTzhFcHRxamgyY2lOMEVUcXdvbE5YeVM1TGRlN2dQSmRFZ0FhYmFrNHpfNkpxdEdpOE0zbzZ0TTUzSzJBY0FiTXNlc3MtN0VHSHdXLXc1RG1qMVVjWW9vVUF4NnU5QWV6MThydHhqVEZ0cWVYTUt1MG1vV0dBdmQyNl90WTZsM2JfVElwTlBYaFlibE5fOU8wTUVVX25ndkVCV28wblE5Y1NpcV81dHgzRE9Kb2NURWVlM3l1Q2k0Q0R2VDlWQzdRM2JDTlk5TzQ0U0FQYloycTlyT3lFMHJ6R2JsVXJ0VWtqaXI?oc=5)
+
+---
+
+### [Milvexian Misses Primary Endpoint in Phase 3 LIBREXIA Stroke Trial - Neurology Advisor](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGZicm9MZGpKdldVRUNtbGEwclFlbmR5cXo0ZTlzSUZ3SThqTE1GeU9kRjdSSmxmblRPeTlNRUFyWExHdWd5NEpKeUYyTWFLbTY3NWh5c0g0aHJucmtBdm94ckx4dnppUU5PSzRRczF4ZXo3R2ZEbDczcjNHTS1UeWRHMHF6c0RzZ2lGS0szYnhqd1RYRXAwQWhR?oc=5)
+
+2026-12-21
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGZicm9MZGpKdldVRUNtbGEwclFlbmR5cXo0ZTlzSUZ3SThqTE1GeU9kRjdSSmxmblRPeTlNRUFyWExHdWd5NEpKeUYyTWFLbTY3NWh5c0g0aHJucmtBdm94ckx4dnppUU5PSzRRczF4ZXo3R2ZEbDczcjNHTS1UeWRHMHF6c0RzZ2lGS0szYnhqd1RYRXAwQWhR?oc=5)
 
 ---
 
@@ -389,46 +429,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPO
 2026-12-11
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWE3bmowbThBNlJqdXM3bmdudUtfSnJOLTRaSUY3S2JUdl9LU3dXSkFNM0U4YU0wSXdCdEZSWDJGc2tmQzhXMjR6VVQtY2wtb1Ztem5hV2lORzdxMGd6Si1VT2FFQjJfZWRSX1NJT1BCMjZhQy1RdEF5LUxLRnczV2hOWW5kaXFrVHFOeGk0NEkyQWVhMzNMWjZfVFFMSGM5eW1UVGlCZHZjYW84YzVHSExCTmFGY0xXUE54TU1MRlM1Z1hobks1OVo2cw?oc=5)
-
----
-
-### [Infertility, endometriosis may signal heart disease and stroke risk - experts - The Eastleigh Voice](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWRQN0NJTWFtaGdmUHZYbEE4WUlFQWFUNXJZaUNON1JpNU83OTdXczRBeXd1cER3SjAwUi1rQmsxWkNUTGpzTFQyX3BhajdSdkExUEdTVm8wNDlnYUFpTnNhTXpyU1VfdUNMTUE0YThnZDBiaHRfZWR2d3U3WjVWNjI3Nm9TRFZuaXQyY214bUZ4aXVfWVYwUVg5bEVqcnlaaDJqalBCMXhta1Q2eXFnYV83ODFRLU8y?oc=5)
-
-2026-12-11
-
-Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWRQN0NJTWFtaGdmUHZYbEE4WUlFQWFUNXJZaUNON1JpNU83OTdXczRBeXd1cER3SjAwUi1rQmsxWkNUTGpzTFQyX3BhajdSdkExUEdTVm8wNDlnYUFpTnNhTXpyU1VfdUNMTUE0YThnZDBiaHRfZWR2d3U3WjVWNjI3Nm9TRFZuaXQyY214bUZ4aXVfWVYwUVg5bEVqcnlaaDJqalBCMXhta1Q2eXFnYV83ODFRLU8y?oc=5)
-
----
-
-### [Review Finds Electroacupuncture Evidence for Post-Stroke Insomnia Remains Fragmented](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5)
-
-2026-12-11
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5)
-
----
-
-### [Vanquish vices to prevent heart disease and stroke](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeURtcHl4U1ZsRGgweUU5Y21TQnZEYmVYZ1kwc3R1dGg3WE5FUzhxMTRBUzlTWHNVSWlLX0JpY2lIX21kTnc2YXdqSlhxZUhuLVBmUkxRUUtZdzhPbHdiREYtUFdxaWR5UHhSbUZUbGFJel9vMEh1SW9uZkQ1TzVtRFVJbVZrem9hdFE?oc=5)
-
-2026-12-10
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeURtcHl4U1ZsRGgweUU5Y21TQnZEYmVYZ1kwc3R1dGg3WE5FUzhxMTRBUzlTWHNVSWlLX0JpY2lIX21kTnc2YXdqSlhxZUhuLVBmUkxRUUtZdzhPbHdiREYtUFdxaWR5UHhSbUZUbGFJel9vMEh1SW9uZkQ1TzVtRFVJbVZrem9hdFE?oc=5)
-
----
-
-### [Eamonn Holmes death - doctor's stroke symptom warning to over-35s - Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
-
-2026-12-10
-
-Source: [Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
-
----
-
-### [Stroke awareness and prevention - Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
-2026-12-10
-
-Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
 
 ---
 
