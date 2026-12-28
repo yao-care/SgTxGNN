@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desvenlafaxine. 8 predicted indications."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Desvenlafaxine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Desvenlafaxine</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Desvenlafaxine with the late
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
+
+---
+
+### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+---
 
 ### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
 

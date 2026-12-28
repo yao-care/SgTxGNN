@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moclobemide. 2 predicted indications."
 permalink: /news/moclobemide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Moclobemide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Moclobemide?">
-<strong>Moclobemide</strong> currently has <strong>48 news articles</strong>, with 2 predicted indications.
+<strong>Moclobemide</strong> currently has <strong>50 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 <p><a href="{{ '/drugs/moclobemide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L2)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
+
+---
+
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
 
 ### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
 
@@ -53,6 +73,16 @@ Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJY
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [aboutboulder.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5)
+
+---
+
+### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L2)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
 
 ---
 
@@ -103,6 +133,16 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKV
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0lld1prU3Y4RUxsWGhVQXVtVEdVSk1ZSWVieGVCSTU2S0RadU9NYWxweFFuLUNTME5mVU1abUI2NkJGb1NqcGJMbmhxMklleXFsNmo5cnplZXRkSkxDbE9RV0hrWjAtYTd2THhtZ1NpeUljeFJ2dlFkTFk4WHBnNFduMTRfN3FMZksxOWltN2FUWmNKMmc?oc=5)
+
+---
+
+### [Panic Symptoms Were Linked to Later Severity in an Eight-Week Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDRTbnV2VTZNYjEyZlNsazNnRnlRc0ktaTYzdXlkSzNvckxYQTgwVlN3bkJpRG9yMV85ZjNaVjZna3l0ZGtZUU9Wa0gtWGJ5bE1STHFud21NZGdqX20xRExEX0ZLREhndUlPUlR1OFpEeU1uWTdUcF9icHRZNTVpczNpOVF3QVVuVlJvZmUtbHY2ZDVkYXc4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">panic</span>
+
+<span class="news-basis">Link: “panic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDRTbnV2VTZNYjEyZlNsazNnRnlRc0ktaTYzdXlkSzNvckxYQTgwVlN3bkJpRG9yMV85ZjNaVjZna3l0ZGtZUU9Wa0gtWGJ5bE1STHFud21NZGdqX20xRExEX0ZLREhndUlPUlR1OFpEeU1uWTdUcF9icHRZNTVpczNpOVF3QVVuVlJvZmUtbHY2ZDVkYXc4?oc=5)
 
 ---
 
@@ -511,26 +551,6 @@ Source: [citybuzz -](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUGVkan
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMTS0tUkRZYnF4bVBDRTc4OS12d2g5c0x0OWVjd2oxTHpubmJIQjBWeFljRnM4Y2NQdzRqY2llVDdPN0tmZGxQTDFZdHNKaUdPc1BEenhyaUFtcnJ4eV8wVmt3V29NZk1KbVRjRkN0UG0xenMtQklwNTk4QmFBUU1GZW5sWlVPbWlF?oc=5)
-
----
-
-### [Crying Vessel releases 'Social Panic' single and video](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IU0taRXdISi1TaUY4eC13aDE0anJiSWduS1h2aHV4bDJGRUtpZ3Uza3UxSTFKUXNueVpqMXQ4RTJPeElzOFZuV19CUDJrcndNUmNKbnhaaURTUFZBODNqMVRGMA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">panic</span>
-
-<span class="news-basis">Link: “panic” → original (approved) indication</span>
-
-Source: [SIDE-LINE](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IU0taRXdISi1TaUY4eC13aDE0anJiSWduS1h2aHV4bDJGRUtpZ3Uza3UxSTFKUXNueVpqMXQ4RTJPeElzOFZuV19CUDJrcndNUmNKbnhaaURTUFZBODNqMVRGMA?oc=5)
-
----
-
-### [Duchenne Muscular Dystrophy and Anxiety: 7 Ways to Cope - Everyday Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1Zhd0YzZ3RIVTZsUk5paUtkN2FoamhaSmxtWnVLX0g0MUZCcHJnaGhsb1J2ZjNvMHlsQXhDd2xLTjJWYjNIZXJGOW1COWcyajE4U1pZLV9qTjZtSGxRVllEbmhDNElmYXVDRUk4TlA3ZXgweEIwVW1hMnZ5NlM1T3YwZEM4Y3YzcjlfQUVRcnlDMkpTUlo1Tw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1Zhd0YzZ3RIVTZsUk5paUtkN2FoamhaSmxtWnVLX0g0MUZCcHJnaGhsb1J2ZjNvMHlsQXhDd2xLTjJWYjNIZXJGOW1COWcyajE4U1pZLV9qTjZtSGxRVllEbmhDNElmYXVDRUk4TlA3ZXgweEIwVW1hMnZ5NlM1T3YwZEM4Y3YzcjlfQUVRcnlDMkpTUlo1Tw?oc=5)
 
 ---
 

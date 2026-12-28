@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 18 articles, 2 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 19 articles, 2 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Right Heart Thrombus in Transit Revealed by Echocardiography in Bilateral Pulmonary Embolism: Echocardiographic Resolution During Anticoagulation Alone](https://news.google.com/rss/articles/CBMimAJBVV95cUxPekdpVVYyb0NYMUQ2RGVyM0FMeEVfamV3dHhxX1E2QjJSY3NoUmJsNTlqZUpMS1lTUzZxdE5uWl8xRFJpQ0NFbDRSZWtBdnYtUjNRanpCekJ4bGtJY3NrV3U3Mmh1VlJEZThuSm0xM1VPaldfWnJBX3RHZnlWbGJWeHR1Q054WHNNeFpSaVpyT0R6ZWZycXJ5RklqaXJlNk1pZFpibS1JcVM3aDV0MVRadUsxQlJtTTNTNzZTVFFzenI2UlItSVdlWFhOcTlNZWV6a2F1dXpGY05UOGRLaGVvWENWRExtdEo1ejM2TWlKVW13aGQ3M3VLeDM1UzJVdHlxUXNXUjVGN3Jodl9aRDZuOUk4MTdISlFo?oc=5)
 
@@ -93,6 +93,14 @@ Source: [Bệnh viện FV](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQ
 2026-12-23
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYy1GWklOZVc4YUgyNmVyZ2tYX0ZDNEVzYlhiYjczaGtQYkdaNGcxOW01dEFVV1Fwa29qWlBZMEtRMFVSZF9keDVVUl9lWDkwT0ZCT2JrYkhjNkxTOU44WlcxQ2hHVWN5NUh3NUQ4RExVc1dnbUtwNWNIcTVCT0FnNEEzeUFGTVpHLWVVUnQ2SHlkUW9IY1pfRkxJenNYcENtLXFuYjZoVmFtbGxOZ3dNRHlMdXppLTFKdXBJYnQzb2ZYOHJyMmJiUw?oc=5)
+
+---
+
+### [Inflammatory Arthritis Tied to Higher Risk for Venous Thromboembolism Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+2026-12-22
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
 
 ---
 

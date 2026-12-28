@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midazolam. 1 predicted indications."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Midazolam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>42 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>44 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (44)
+
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
 
 ### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
 
@@ -102,6 +112,16 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKV
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0lld1prU3Y4RUxsWGhVQXVtVEdVSk1ZSWVieGVCSTU2S0RadU9NYWxweFFuLUNTME5mVU1abUI2NkJGb1NqcGJMbmhxMklleXFsNmo5cnplZXRkSkxDbE9RV0hrWjAtYTd2THhtZ1NpeUljeFJ2dlFkTFk4WHBnNFduMTRfN3FMZksxOWltN2FUWmNKMmc?oc=5)
+
+---
+
+### [Panic Symptoms Were Linked to Later Severity in an Eight-Week Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDRTbnV2VTZNYjEyZlNsazNnRnlRc0ktaTYzdXlkSzNvckxYQTgwVlN3bkJpRG9yMV85ZjNaVjZna3l0ZGtZUU9Wa0gtWGJ5bE1STHFud21NZGdqX20xRExEX0ZLREhndUlPUlR1OFpEeU1uWTdUcF9icHRZNTVpczNpOVF3QVVuVlJvZmUtbHY2ZDVkYXc4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">panic</span>
+
+<span class="news-basis">Link: “panic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDRTbnV2VTZNYjEyZlNsazNnRnlRc0ktaTYzdXlkSzNvckxYQTgwVlN3bkJpRG9yMV85ZjNaVjZna3l0ZGtZUU9Wa0gtWGJ5bE1STHFud21NZGdqX20xRExEX0ZLREhndUlPUlR1OFpEeU1uWTdUcF9icHRZNTVpczNpOVF3QVVuVlJvZmUtbHY2ZDVkYXc4?oc=5)
 
 ---
 

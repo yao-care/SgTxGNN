@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Doctor explains symptom that could be common eye condition - Teesside Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxOazh5YnhIUlFhb3lxRmU1Y1FJNVBLYWVfdDdNU0FLWHlKZWtuWHVIQmNvNTRDZmYybzdTT0VaV3hZZ19rakQxcTBwdGdEQzZkMHVabGswbktNUElQTHp0ck93bHdUakRCSTV2WDc4bEU0WDFiRnpfWmpDRU93emxwTnF3ak5sc3ZLSkZpOTU1MDQ?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
 
 Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+---
+
+### [Valerie's dress no longer fits. She discovers age spots spreading across her back. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGJiT1ZySHRVbW52THAtZmNUd1h6bGhvbmZGbWt6Q0ZVc3lKLVV4bEJ3UUtSSXl1TDJzSzJqRENZZVFWaFJmNHU5eGFZNllwVEVzVFl1UUZuSEJVMzhqWWdEWGJmMXQzaGJpaWJEeXhsMnI3SmdZSE9RdEZoY3dWZVI3NW5fQjBoR1IwNDhmNlZHdmxzdHZSQ1phX0tsWXJjMGl3Qm1vVHluS2xOblVZUnlJcVN6OW5ITXJJdnhaWVBxZVVtQVg2VW5UYVAteXhhTW51Ml9tUXZYcjFDQUsw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGJiT1ZySHRVbW52THAtZmNUd1h6bGhvbmZGbWt6Q0ZVc3lKLVV4bEJ3UUtSSXl1TDJzSzJqRENZZVFWaFJmNHU5eGFZNllwVEVzVFl1UUZuSEJVMzhqWWdEWGJmMXQzaGJpaWJEeXhsMnI3SmdZSE9RdEZoY3dWZVI3NW5fQjBoR1IwNDhmNlZHdmxzdHZSQ1phX0tsWXJjMGl3Qm1vVHluS2xOblVZUnlJcVN6OW5ITXJJdnhaWVBxZVVtQVg2VW5UYVAteXhhTW51Ml9tUXZYcjFDQUsw?oc=5)
 
 ---
 

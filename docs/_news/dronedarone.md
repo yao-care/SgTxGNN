@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dronedarone News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 </div>
 
 ## Related News (50)
+
+### [Person possibly having a stroke at Life Revitalization Center, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcFNkZmhWbUhpaDdXUnh3S0NSQXBOWWdBT0lVRHhreUJxUmViUWFzWVFISlFiRnRyUU41ei1Hb0VJbnpjb21JN2dxMEFtRk1sbFU0ZnpYOVlzNVdjNkdQWmtmY0Z6RzFrZGJoWC1UZmNBUUlYTVA2TWJlX3c4M2t0WkpKN2tvUVh6T2xQa0hPZVdaWE1LR25KRG5tM3VRSTNvMGg4Q3dXdU5kUVlENnJRQkZWOTN3Z3g2Y2UxWXBlQ0V3WDUzNFV4bw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcFNkZmhWbUhpaDdXUnh3S0NSQXBOWWdBT0lVRHhreUJxUmViUWFzWVFISlFiRnRyUU41ei1Hb0VJbnpjb21JN2dxMEFtRk1sbFU0ZnpYOVlzNVdjNkdQWmtmY0Z6RzFrZGJoWC1UZmNBUUlYTVA2TWJlX3c4M2t0WkpKN2tvUVh6T2xQa0hPZVdaWE1LR25KRG5tM3VRSTNvMGg4Q3dXdU5kUVlENnJRQkZWOTN3Z3g2Y2UxWXBlQ0V3WDUzNFV4bw?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzNJbzdxLVh6RWNIRGtYY0lieGRSeEZvOGlJZTlxU3Z6ckZjSm11NkF0OFh6MUt4TV81WXROVTEwUTZaTzlmWjhfdUFEZzBjMS04M0NndFh0UFVaejdHaE5TZGFJVW8yLXZ0eWFldU5NcXRMSTBIQTUwbE1PUW56cTU2VzluZWozOXZZOTBIWUpCeDJyMmhWU21tYkVWblFaLVl6bVNpaVpnSE9yNWpZcS1VOU9uZHl1bzFWYm16VlBMWXp4UURyNVl6XzlZbFU?oc=5)
+
+---
 
 ### [Warning of increased risk of stroke, heart attack, and respiratory failure during days of intense cold.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPT
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHlpdUFfcUVWZnVtQUJ3LTJMN1ZRTi1URVYtZkQxdGxrRmwzelphdE96aUhfaWtuMV84Vm1Ndk5Va3VhRVY1a0VYZHU4eGJzU1RCVkdvLVlYRHFnSjNvZFRtWW9QSnNEUmV2by04a3J4b1hoaWNiY2t1SkFrT216UWdzcm5DNklPLVJoU1JvNnpUNEhCUjR6VFdBTQ?oc=5)
-
----
-
-### [Man possibly having stroke at Hampton Inn near FM 102 Road, Wharton TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWE3bmowbThBNlJqdXM3bmdudUtfSnJOLTRaSUY3S2JUdl9LU3dXSkFNM0U4YU0wSXdCdEZSWDJGc2tmQzhXMjR6VVQtY2wtb1Ztem5hV2lORzdxMGd6Si1VT2FFQjJfZWRSX1NJT1BCMjZhQy1RdEF5LUxLRnczV2hOWW5kaXFrVHFOeGk0NEkyQWVhMzNMWjZfVFFMSGM5eW1UVGlCZHZjYW84YzVHSExCTmFGY0xXUE54TU1MRlM1Z1hobks1OVo2cw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWE3bmowbThBNlJqdXM3bmdudUtfSnJOLTRaSUY3S2JUdl9LU3dXSkFNM0U4YU0wSXdCdEZSWDJGc2tmQzhXMjR6VVQtY2wtb1Ztem5hV2lORzdxMGd6Si1VT2FFQjJfZWRSX1NJT1BCMjZhQy1RdEF5LUxLRnczV2hOWW5kaXFrVHFOeGk0NEkyQWVhMzNMWjZfVFFMSGM5eW1UVGlCZHZjYW84YzVHSExCTmFGY0xXUE54TU1MRlM1Z1hobks1OVo2cw?oc=5)
 
 ---
 

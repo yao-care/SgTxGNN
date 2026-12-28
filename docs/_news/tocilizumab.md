@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tocilizumab. 5 predicted indications."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Tocilizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Tocilizumab?">
-<strong>Tocilizumab</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
+<strong>Tocilizumab</strong> currently has <strong>11 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Tocilizumab with the latest 
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Ankylosing Spondylitis Erectile Dysfunction: Causes and Management - View rgnIoaD5p](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEUzbEp2VUh6ZGFCZHlobjZsVS1yM3gyRTFuVHNWSm5mRlppQWZIaVRNU1k3ZENNemlQS1pXZmQtQ05iSUFUbWc3QVFLZ0xEbXBLdlRWMXFMY0pVMkMtR2VPb3p1QVZubm4zQTIzeWtZMDJfU2FZak9Sa3VuWTJaYkxndnNZX1ZVaUhEc0dKZWhlV2MtZXRn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L2)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEUzbEp2VUh6ZGFCZHlobjZsVS1yM3gyRTFuVHNWSm5mRlppQWZIaVRNU1k3ZENNemlQS1pXZmQtQ05iSUFUbWc3QVFLZ0xEbXBLdlRWMXFMY0pVMkMtR2VPb3p1QVZubm4zQTIzeWtZMDJfU2FZak9Sa3VuWTJaYkxndnNZX1ZVaUhEc0dKZWhlV2MtZXRn?oc=5)
+
+---
 
 ### [Perforated Diverticulitis With Normal C-reactive Protein Levels During Tocilizumab Treatment for Rheumatoid Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
 
@@ -56,6 +66,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQl
 <span class="news-basis">Link: “tocilizumab” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjlSRzhmYVZzWnB4MEdVUW1OUTRNRTRGUnpNVXFnRmtJeDUzY2o3N0h5b1d3UXd4Zk1uU3ZjUWUzTTBLVGR4U0lLaUZaVlNQNTFMckNQVGRqRW10TjNLZlB4VWZNRnc4V2lGV2wyZTY4WTJycVVPaTRwVVhSNE5zdnNJbHFXQzhSSDJkRWVSMEY3aTJOLUtMUkNxMGt0SDI0TXF6Q2VXOFVqdw?oc=5)
+
+---
+
+### [Recurrent Prosthetic Aortic Valve Dehiscence and Suspected Inflammatory Aortopathy in Longstanding Ankylosing Spondylitis: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxOV05yX2J3aTNxbndRMzNsMUZ3bDFQcW9SUzBSTkw1VTg2T2tPZjRVSkgxWG5famJPNGtfcS1IMjVtRDVaNWRjTm8waXI4ekJxOHU1THlLdG1pR0h4TDdXcWlUaW54cDc3M1ZqNWk5ay00NEZkU1lCVHU4XzZmRHJjZzdjd1QwcU53c2ZReUZGVzM5QU84aDNIdGV5WENwXzBQcVcwNnBESUtjUm5mYW05NVVydzR3LUNpM2o4dG56MEZKTkR6Nk05TEFTN0FQZkN6ajcybTNpVzhpeG8yY25tM2pUMnNBUTZRbFJCa0ZUTzhqc0hTYjZmOVJ6bkc0Qm9TbGxIQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxOV05yX2J3aTNxbndRMzNsMUZ3bDFQcW9SUzBSTkw1VTg2T2tPZjRVSkgxWG5famJPNGtfcS1IMjVtRDVaNWRjTm8waXI4ekJxOHU1THlLdG1pR0h4TDdXcWlUaW54cDc3M1ZqNWk5ay00NEZkU1lCVHU4XzZmRHJjZzdjd1QwcU53c2ZReUZGVzM5QU84aDNIdGV5WENwXzBQcVcwNnBESUtjUm5mYW05NVVydzR3LUNpM2o4dG56MEZKTkR6Nk05TEFTN0FQZkN6ajcybTNpVzhpeG8yY25tM2pUMnNBUTZRbFJCa0ZUTzhqc0hTYjZmOVJ6bkc0Qm9TbGxIQQ?oc=5)
 
 ---
 

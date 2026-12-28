@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "anxious (anxiety) News"
+title: "panic (anxiety) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxious (anxiety). 42 articles, 2 related drugs."
+description: "Health news about panic (anxiety). 44 articles, 2 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
-# anxious (anxiety) News
+# panic (anxiety) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about anxious (anxiety)?">
-<strong>anxious (anxiety)</strong> currently has <strong>42 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about panic (anxiety)?">
+<strong>panic (anxiety)</strong> currently has <strong>44 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “anxious” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “panic” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “anxious” and lists t
 </ul>
 </div>
 
-## Related News (42)
+## Related News (44)
+
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
 
 ### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
 
@@ -86,6 +94,14 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKV
 2026-12-22
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0lld1prU3Y4RUxsWGhVQXVtVEdVSk1ZSWVieGVCSTU2S0RadU9NYWxweFFuLUNTME5mVU1abUI2NkJGb1NqcGJMbmhxMklleXFsNmo5cnplZXRkSkxDbE9RV0hrWjAtYTd2THhtZ1NpeUljeFJ2dlFkTFk4WHBnNFduMTRfN3FMZksxOWltN2FUWmNKMmc?oc=5)
+
+---
+
+### [Panic Symptoms Were Linked to Later Severity in an Eight-Week Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDRTbnV2VTZNYjEyZlNsazNnRnlRc0ktaTYzdXlkSzNvckxYQTgwVlN3bkJpRG9yMV85ZjNaVjZna3l0ZGtZUU9Wa0gtWGJ5bE1STHFud21NZGdqX20xRExEX0ZLREhndUlPUlR1OFpEeU1uWTdUcF9icHRZNTVpczNpOVF3QVVuVlJvZmUtbHY2ZDVkYXc4?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDRTbnV2VTZNYjEyZlNsazNnRnlRc0ktaTYzdXlkSzNvckxYQTgwVlN3bkJpRG9yMV85ZjNaVjZna3l0ZGtZUU9Wa0gtWGJ5bE1STHFud21NZGdqX20xRExEX0ZLREhndUlPUlR1OFpEeU1uWTdUcF9icHRZNTVpczNpOVF3QVVuVlJvZmUtbHY2ZDVkYXc4?oc=5)
 
 ---
 

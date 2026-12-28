@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prednisone. 9 predicted indications."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Prednisone News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 </div>
 
 ## Related News (50)
+
+### [Review Maps Food-Linked Compounds Across Ten Neurological Disorders](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTS1PZzBDLVRNbm5YMFVITEJGbms4Zm5GVDR3QnJnajdQTG11YktjLTRoZmVVMW1fdGpXLVVNUDNsWEpOa3NTM0NZWjhNbkxucHlDSS1nVlNFNDRudUFaQy03QUNVaFBCS3pFeXJBSDJ6aGdrbG1MUjBRUWxVV3A0Vjdhck10akNqSE85dDI5TDdnRlR1ZW04?oc=5)
+
+2026-12-26 <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTS1PZzBDLVRNbm5YMFVITEJGbms4Zm5GVDR3QnJnajdQTG11YktjLTRoZmVVMW1fdGpXLVVNUDNsWEpOa3NTM0NZWjhNbkxucHlDSS1nVlNFNDRudUFaQy03QUNVaFBCS3pFeXJBSDJ6aGdrbG1MUjBRUWxVV3A0Vjdhck10akNqSE85dDI5TDdnRlR1ZW04?oc=5)
+
+---
 
 ### [Viral Infections Linked to Higher Autoimmune Disease Risk - Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZqOXR2VUpueFhrYXJoaDU0V2M0eFlGT1p6TFlGVFdlZF91TTVPME1SMkk2YklYaURpamNTVE5ySlpRd0NwU0puYl9ManRVTEtCMWpPSWdua3lPdjBrd1ZmSVEzM3ZXcW5xajZLVmZaanRXY2VIcDZGTnBodFZkOGxVWkZFeEV1?oc=5)
 
@@ -100,6 +110,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlpNdj
 <span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
 
 Source: [The Hans India](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGZGdDJ1NjdnQW9kTmlIUVl3MFNXUEp4cnZRYmRCd2duM3ozemFpVHIxQnBsc2hhSmNXN1FneVNDZmdpbkZBbTdvajBLZnowTjZIZUdKRUZBOGQ3b0FGWWxlSlllamZaVWp4WTd3WkhPZzNiTWtySk1EX3NhdkVWOW1DZGl2d2hFbnpVU1BnSVBTQ3IzQVV4cVZ3amJGZ29YeUpiUWVvbDhGbEZvcE1YVVEwVy1LZHZwSFJVcGpBanFBdGk20gHEAUFVX3lxTE5wZkZ0MnU2N2dBb2ROaUhRWXcwU1dQSnhydlFiZEJ3Z24zejN6YWlUcjFCcGxzaGFKY1c3UWd5U0NmZ2luRkFtN29qMEtmejBONkhlR0pFRkE4ZDdvQUZZbGVKWWVqZlpVanhZN3daSE9nM2JNa3JKTURfc2F2RVY5bUNkaXZ3aEVuelVTUGdJUFNDcjNBVXhxVndqYkZnb1h5SmJRZW9sOEZsRm9wTVhVUTBXLUtkdnBIUlVwakFqcUF0aTY?oc=5)
+
+---
+
+### [Factors Associated With Clinical Response to Janus Kinase (JAK) Inhibitors in Adults With Alopecia Areata: A Retrospective Cohort Study](https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQTJXU3V0OVRITndNWnhqZFd3UUU5ZE9PeE14aVAyTFo3UlFBRU5IcWNFYkVmdGJwQWoyUkpnNjJ6b2JtcUU1S0oxMHBaY1d0YUIxMXFLRDlWTGI2VURPSDZnZjJwVDBhbG5MWHVseHVqU2lkU2pPZ0hjOEVSdXgzYzhaYnZtczViRUplZElRaU1NcElxMnZNSFVsSTNyOGFfQnBPdkYxTzBwX0JfMXBhZk9jOWtwNWE2ZXprR1F6blRqLVdmeFE0YUtYeUZLWDkyYmk0Y0lEQjdnVEVjX3F2ejl4Y2NzdVFNQS1aMjRDS3B3VENNTjFpOFZ0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQTJXU3V0OVRITndNWnhqZFd3UUU5ZE9PeE14aVAyTFo3UlFBRU5IcWNFYkVmdGJwQWoyUkpnNjJ6b2JtcUU1S0oxMHBaY1d0YUIxMXFLRDlWTGI2VURPSDZnZjJwVDBhbG5MWHVseHVqU2lkU2pPZ0hjOEVSdXgzYzhaYnZtczViRUplZElRaU1NcElxMnZNSFVsSTNyOGFfQnBPdkYxTzBwX0JfMXBhZk9jOWtwNWE2ZXprR1F6blRqLVdmeFE0YUtYeUZLWDkyYmk0Y0lEQjdnVEVjX3F2ejl4Y2NzdVFNQS1aMjRDS3B3VENNTjFpOFZ0?oc=5)
 
 ---
 
@@ -163,6 +183,26 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGV2
 
 ---
 
+### [Nektar initiates Phase III trial of rezpegaldesleukin for alopecia areata - Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5)
+
+---
+
+### [Nektar’s rezpegaldesleukin enters the phase 3 ZENITH AA trial for severe-to-very-severe alopecia areata - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5)
+
+---
+
 ### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">autoimmune</span>
@@ -180,6 +220,16 @@ Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNE
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQjJzUWg2UnBkWG9MUUhNZGk1Z2x6MFlLclB4WVRRQUxqQ01EdVZZWmFQZXZYUzVLX2NKUkxRZTU0aExPcjdaMGgtY2tXWFItTUN0bDB4MmxlSWxTM3dJ?oc=5)
+
+---
+
+### [Nektar (NKTR) Initiates Phase 3 Study ZENITH AA For Rezpegaldesleukin In Alopecia Areata](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSkR
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0V1czdqOEJMLTllUnJrejlxYWs0WUU3MjRHc1pSLTNQazhnQWNpS1NsQWJmWVFYNUdfdEFMeVZySTBCTGFXYjc1UW1uN3NZOThrWGpNSG5mWTlpcUN4ZmFaTVFKa2gxbXZzNWJ5bTdnTEdFNTFqQkRzZ052NnBINjRxWWc1RkxPdmRMYjgzRFV2dXY5VmxpUTgxWDNjUFB1SVI2cVpKSndjZVI3OXg3WkVVMm5JRzdX?oc=5)
-
----
-
-### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
-
-2026-12-16 <span class="news-drug-tag">Peptide</span> <span class="news-indication-tag">neurological</span> <span class="news-indication-tag">sanfilippo syndrome</span>
-
-<span class="news-basis">Link: “neurological” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
-
----
-
-### [Better brain scans are changing how doctors spot multiple sclerosis – and sometimes overturning old diagnoses - The Conversation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRktLUTNmUTR3UUdRUlVtWjMxek9FeXRmdUdQdzVvRjBxQk1SU1ZMVWdORTlQYS0yVEhmOUEyOXNwM3NfSHRqS1VZVDdBSGFYQ1NvYjBFRjBCSkRlYWZvSGpBQU1rTGRveW5hNXQ1WHlTWE1QZFI3c295VTlvTDFjaVVxWk94cTZ4SklzdW1nSjZVdWt3MEktUDY2NEtrV09uN1d5RDM1X1NPVS1fYnl4MUYxNVFhMzZIMUVwNlRaYmVuaUgzelBVYmdjRWdfb1VURUVJdTdxaEZUUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRktLUTNmUTR3UUdRUlVtWjMxek9FeXRmdUdQdzVvRjBxQk1SU1ZMVWdORTlQYS0yVEhmOUEyOXNwM3NfSHRqS1VZVDdBSGFYQ1NvYjBFRjBCSkRlYWZvSGpBQU1rTGRveW5hNXQ1WHlTWE1QZFI3c295VTlvTDFjaVVxWk94cTZ4SklzdW1nSjZVdWt3MEktUDY2NEtrV09uN1d5RDM1X1NPVS1fYnl4MUYxNVFhMzZIMUVwNlRaYmVuaUgzelBVYmdjRWdfb1VURUVJdTdxaEZUUQ?oc=5)
-
----
-
-### [Analysis suggests regular exercise may lower risk of relapse in MS - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeG9ndl8wUy1oMUNVTmE5SC1GaFdHM2xYUUpJdlVkTDZlSUM5cFIyeGd2N05QaHozMUg2czV4UTR0dGh2SWR5dGc1WC1xWW01bDg2dHlWd3k2Z0hNWDYwTXZVZmJOYjFJQlp0eWQyUnpzZnV2OHJnbnExQUotczd4cmpvbldpeGdvYUt5RnFyQmNUQVZJWGdqeG5QdzRTZFlhajNrZkt1eDNha1AwQm5icWp3QUhEOGN3a0NNVXhCTTR1S2lmRWx0Y0pfdjQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeG9ndl8wUy1oMUNVTmE5SC1GaFdHM2xYUUpJdlVkTDZlSUM5cFIyeGd2N05QaHozMUg2czV4UTR0dGh2SWR5dGc1WC1xWW01bDg2dHlWd3k2Z0hNWDYwTXZVZmJOYjFJQlp0eWQyUnpzZnV2OHJnbnExQUotczd4cmpvbldpeGdvYUt5RnFyQmNUQVZJWGdqeG5QdzRTZFlhajNrZkt1eDNha1AwQm5icWp3QUhEOGN3a0NNVXhCTTR1S2lmRWx0Y0pfdjQ?oc=5)
-
----
-
-### [The Mysterious Jerks: Unmasking the Neurological Masquerade of Hypomagnesemia](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcUllbzViVjQwdnhKZ1hqaURmRFp5b3lOS1l2aVdEU3lZX1Y5eWF3Y0dhWmFlZUFsbUFldnJoRFhBY3k0YUM4cnl5eEJDN2FkVTFYcDRYbFBreDJseGk2REdrbUNLcWd4MDVQRjRuT0p0ZDhFOC0xMzd3ZjJJMHZaWF96YUNFWVl5ZzJ0elpzZE9qbjhXeUNjeWxBdFhCQjRFb2xDajVVNDVQbEpEbEN5UQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">neurological</span>
-
-<span class="news-basis">Link: “neurological” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcUllbzViVjQwdnhKZ1hqaURmRFp5b3lOS1l2aVdEU3lZX1Y5eWF3Y0dhWmFlZUFsbUFldnJoRFhBY3k0YUM4cnl5eEJDN2FkVTFYcDRYbFBreDJseGk2REdrbUNLcWd4MDVQRjRuT0p0ZDhFOC0xMzd3ZjJJMHZaWF96YUNFWVl5ZzJ0elpzZE9qbjhXeUNjeWxBdFhCQjRFb2xDajVVNDVQbEpEbEN5UQ?oc=5)
-
----
-
-### [Mechanisms of Primary Axonal Damage in a Viral Model of Multiple Sclerosis - Journal of Neuroscience](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jLUVfeHdBQ1k2YXkwZXFSMHRnQUN6aGxINUNqQWl1U1RTZnJJYzZWcmN5bFlaeWw2YUhvdXBHZXc4THJ0NmktQWJqWm5EVUhBTkt3Q2VKSnI5RmZE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Journal of Neuroscience](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jLUVfeHdBQ1k2YXkwZXFSMHRnQUN6aGxINUNqQWl1U1RTZnJJYzZWcmN5bFlaeWw2YUhvdXBHZXc4THJ0NmktQWJqWm5EVUhBTkt3Q2VKSnI5RmZE?oc=5)
 
 ---
 

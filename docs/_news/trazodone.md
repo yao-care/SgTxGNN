@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Trazodone News
@@ -42,6 +42,56 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 </div>
 
 ## Related News (50)
+
+### [Review Maps Mental Health Risks Facing Young Elite Athletes](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFJUNEZuSlF3aDdQQkhDX0tLaklIdzlHT2I5TEowWUNDZ0Rpa0x1OElOejNqd3RYd3doUmg3UEFENEFUR0pvQm1VRGpqc2ZZbVpENTR1OVlSaUV4VHVzSzlLTnpNWjJ3TjE0ZUFoTDBXc0FKNjlrclp1cFBnM0Z0cVM1Qlo2ZXU0NmZOdQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFJUNEZuSlF3aDdQQkhDX0tLaklIdzlHT2I5TEowWUNDZ0Rpa0x1OElOejNqd3RYd3doUmg3UEFENEFUR0pvQm1VRGpqc2ZZbVpENTR1OVlSaUV4VHVzSzlLTnpNWjJ3TjE0ZUFoTDBXc0FKNjlrclp1cFBnM0Z0cVM1Qlo2ZXU0NmZOdQ?oc=5)
+
+---
+
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
+
+---
+
+### [Coached mental health app doubles care uptake on U.S. college campuses](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQTdkbV9DTWV0cnlzN2twY0xpLWFUMnBFdktSYmpzNXM3eGRsc0JoV1FCRWJtUHR3d3I3Q3NDQlBJTkZQd3hEemJtZDEya04zZmsyWVRncFNDUjZHNG9TYldwc29ZelpKRi1hNHhRMTlqcXllTDk1Y0RnVy1CcDFzVlk5SjZzSXFfdWY4eWlvZjl0T1FVZXRtbXZyc0xQeGxyVWV3UExlQ3I?oc=5)
+
+2026-12-27 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQTdkbV9DTWV0cnlzN2twY0xpLWFUMnBFdktSYmpzNXM3eGRsc0JoV1FCRWJtUHR3d3I3Q3NDQlBJTkZQd3hEemJtZDEya04zZmsyWVRncFNDUjZHNG9TYldwc29ZelpKRi1hNHhRMTlqcXllTDk1Y0RnVy1CcDFzVlk5SjZzSXFfdWY4eWlvZjl0T1FVZXRtbXZyc0xQeGxyVWV3UExlQ3I?oc=5)
+
+---
+
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
+
+### [DWP - 46 mental health conditions that may qualify for £114.80 weekly PIP - North Wales Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWnFMeUF3RjA5Q3RjNjc5cVp6cFhCemIzOWtzOHZWQlVRS2NGVUxQM3Z2QzNPVTdCV2VRNGZ6U3V1ekRIVGlaSTlaTHAzLVNXb1lOakZHUDh1Y2NyclVDTTdVUXFXV0FfeGFCZ1pTMWgxcExFZ2t2dm45NUsxLXc5U1RYVG9QRlZ5eEtMLVVwOTBsZXQ0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [North Wales Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWnFMeUF3RjA5Q3RjNjc5cVp6cFhCemIzOWtzOHZWQlVRS2NGVUxQM3Z2QzNPVTdCV2VRNGZ6U3V1ekRIVGlaSTlaTHAzLVNXb1lOakZHUDh1Y2NyclVDTTdVUXFXV0FfeGFCZ1pTMWgxcExFZ2t2dm45NUsxLXc5U1RYVG9QRlZ5eEtMLVVwOTBsZXQ0?oc=5)
+
+---
 
 ### [How social media affects mental health and whether scrolling can lead to depression - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
 
@@ -130,6 +180,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUUyV3lS
 <span class="news-basis">Link: “mental health” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnA0WWlLV2Ryb0VUcnVDZUFOVjNsazd5a294aV9jaUF6dllIU284OUJkcU54ZmVrSjBqTXh2dWNMUVNyQnFxQ2xQRG5rbHpvcllHVGk0WDk3M2NjSERGY2tSNjRCdTItZzJvcndPLWRaTHJUQkJmbkFubkE4SkI2SXktQkM3UG8xMmRVSmFfb0dTZ3R5T2xVOUpwc1gtM0x4VHNz?oc=5)
+
+---
+
+### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblk0aFlk
 <span class="news-basis">Link: “mental health” → original (approved) indication</span>
 
 Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1iTUNtUjBlUzVxaXBwQ3h2cHQ1STNRQko4ckVrQXdqNEs2ajZRVzZQcFhCRTNsNm90ZWMw?oc=5)
-
----
-
-### [It’s time to rethink mental health labels](https://news.google.com/rss/articles/CBMieEFVX3lxTFBIdWJCYXBLRk9mdkRyUl8xdDhoWTIwbmpWNkRtT005WDNnOVR2MVhZbTFPT19oWjNfbFhXWl9XVjMweF8tb2FlLVlJc3VQZGRjQUM0RFJlTEMzMXpHV3hjMWhURkZnS3l6ZFR1UWpUVjJOMmR5TU1zbg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [UnHerd](https://news.google.com/rss/articles/CBMieEFVX3lxTFBIdWJCYXBLRk9mdkRyUl8xdDhoWTIwbmpWNkRtT005WDNnOVR2MVhZbTFPT19oWjNfbFhXWl9XVjMweF8tb2FlLVlJc3VQZGRjQUM0RFJlTEMzMXpHV3hjMWhURkZnS3l6ZFR1UWpUVjJOMmR5TU1zbg?oc=5)
-
----
-
-### [Claims are for anxiety, depression, bad backs and ADHD are out of control - The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
-
----
-
-### [Majority of PIP benefit claims mention bad backs, ADHD or mental health - The Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXM1MzBFTDB0MXBMNjRxRkdKajVuSWVmQVJTNWJ4QW16TTB4MnlLMzV2dzNkTFFvMWNBcF8wOUJVRldfZVQ0RHBDN0p0SFhDeWIzbUtsSDFZU1gxSnJIWkowak9rcjZmY1c4MnpZc05ROG1YX1Z0b0RiVlVVRmJseTZwNFVuWThKWnRyQTdOZFBiTDZ5dzNnWElBdmJuc2xsQjFr?oc=5)
-
-2026-12-13 <span class="news-indication-tag">mental health</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXM1MzBFTDB0MXBMNjRxRkdKajVuSWVmQVJTNWJ4QW16TTB4MnlLMzV2dzNkTFFvMWNBcF8wOUJVRldfZVQ0RHBDN0p0SFhDeWIzbUtsSDFZU1gxSnJIWkowak9rcjZmY1c4MnpZc05ROG1YX1Z0b0RiVlVVRmJseTZwNFVuWThKWnRyQTdOZFBiTDZ5dzNnWElBdmJuc2xsQjFr?oc=5)
-
----
-
-### [A phobia toward common sense - The Spectator Australia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5)
-
-2026-12-13 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [The Spectator Australia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5)
-
----
-
-### [Mental health in emergencies: distress, support and when to seek help (WHO) - Head Topics](https://news.google.com/rss/articles/CBMingFBVV95cUxNTHB6d3NkWXhZZFllX1dCTnBFY253WHE2a3Y3N3ZwaVZncld2UnBGa29hSHFoYnhNaGFyNUJyTVNjZFIxUlpoZ3VLTVZUTEc2WWpnTUJrZ0s0aU1zSXFiRlJVdmJjMDlybWRSTzBYTk1JM3BDMTNjaDNzMjZiQzRueFJYeFJhalljTTNYdWxaYzdFV1JWSWJwaWtLRm5MQQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMingFBVV95cUxNTHB6d3NkWXhZZFllX1dCTnBFY253WHE2a3Y3N3ZwaVZncld2UnBGa29hSHFoYnhNaGFyNUJyTVNjZFIxUlpoZ3VLTVZUTEc2WWpnTUJrZ0s0aU1zSXFiRlJVdmJjMDlybWRSTzBYTk1JM3BDMTNjaDNzMjZiQzRueFJYeFJhalljTTNYdWxaYzdFV1JWSWJwaWtLRm5MQQ?oc=5)
-
----
-
-### [Tyson Fury Loses to Anthony Joshua as Fury Discusses Mental Health in Netflix Documentary](https://news.google.com/rss/articles/CBMiekFVX3lxTE9jcmw5NHdITTVyV1FqYVItcUpQM0Q4UW1mQzluck9oSHoyejJrdGlxTFlZUlBMdDgxLWhOcUdvMmpaVWYwcFdWQTdJaVdmdHdBS1FqeWticFZhYUxYNkpKR0k2T1FXS1REUGxEdkNMM1lUU2ZBRkxieEp3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiekFVX3lxTE9jcmw5NHdITTVyV1FqYVItcUpQM0Q4UW1mQzluck9oSHoyejJrdGlxTFlZUlBMdDgxLWhOcUdvMmpaVWYwcFdWQTdJaVdmdHdBS1FqeWticFZhYUxYNkpKR0k2T1FXS1REUGxEdkNMM1lUU2ZBRkxieEp3?oc=5)
 
 ---
 

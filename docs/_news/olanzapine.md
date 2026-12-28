@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Olanzapine News
@@ -35,6 +35,56 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Review Maps Mental Health Risks Facing Young Elite Athletes](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFJUNEZuSlF3aDdQQkhDX0tLaklIdzlHT2I5TEowWUNDZ0Rpa0x1OElOejNqd3RYd3doUmg3UEFENEFUR0pvQm1VRGpqc2ZZbVpENTR1OVlSaUV4VHVzSzlLTnpNWjJ3TjE0ZUFoTDBXc0FKNjlrclp1cFBnM0Z0cVM1Qlo2ZXU0NmZOdQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFJUNEZuSlF3aDdQQkhDX0tLaklIdzlHT2I5TEowWUNDZ0Rpa0x1OElOejNqd3RYd3doUmg3UEFENEFUR0pvQm1VRGpqc2ZZbVpENTR1OVlSaUV4VHVzSzlLTnpNWjJ3TjE0ZUFoTDBXc0FKNjlrclp1cFBnM0Z0cVM1Qlo2ZXU0NmZOdQ?oc=5)
+
+---
+
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
+
+---
+
+### [Coached mental health app doubles care uptake on U.S. college campuses](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQTdkbV9DTWV0cnlzN2twY0xpLWFUMnBFdktSYmpzNXM3eGRsc0JoV1FCRWJtUHR3d3I3Q3NDQlBJTkZQd3hEemJtZDEya04zZmsyWVRncFNDUjZHNG9TYldwc29ZelpKRi1hNHhRMTlqcXllTDk1Y0RnVy1CcDFzVlk5SjZzSXFfdWY4eWlvZjl0T1FVZXRtbXZyc0xQeGxyVWV3UExlQ3I?oc=5)
+
+2026-12-27 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQTdkbV9DTWV0cnlzN2twY0xpLWFUMnBFdktSYmpzNXM3eGRsc0JoV1FCRWJtUHR3d3I3Q3NDQlBJTkZQd3hEemJtZDEya04zZmsyWVRncFNDUjZHNG9TYldwc29ZelpKRi1hNHhRMTlqcXllTDk1Y0RnVy1CcDFzVlk5SjZzSXFfdWY4eWlvZjl0T1FVZXRtbXZyc0xQeGxyVWV3UExlQ3I?oc=5)
+
+---
+
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
+
+### [DWP - 46 mental health conditions that may qualify for £114.80 weekly PIP - North Wales Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWnFMeUF3RjA5Q3RjNjc5cVp6cFhCemIzOWtzOHZWQlVRS2NGVUxQM3Z2QzNPVTdCV2VRNGZ6U3V1ekRIVGlaSTlaTHAzLVNXb1lOakZHUDh1Y2NyclVDTTdVUXFXV0FfeGFCZ1pTMWgxcExFZ2t2dm45NUsxLXc5U1RYVG9QRlZ5eEtMLVVwOTBsZXQ0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [North Wales Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWnFMeUF3RjA5Q3RjNjc5cVp6cFhCemIzOWtzOHZWQlVRS2NGVUxQM3Z2QzNPVTdCV2VRNGZ6U3V1ekRIVGlaSTlaTHAzLVNXb1lOakZHUDh1Y2NyclVDTTdVUXFXV0FfeGFCZ1pTMWgxcExFZ2t2dm45NUsxLXc5U1RYVG9QRlZ5eEtMLVVwOTBsZXQ0?oc=5)
+
+---
 
 ### [How social media affects mental health and whether scrolling can lead to depression - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
 
@@ -163,6 +213,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUUyV3lS
 <span class="news-basis">Link: “mental health” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnA0WWlLV2Ryb0VUcnVDZUFOVjNsazd5a294aV9jaUF6dllIU284OUJkcU54ZmVrSjBqTXh2dWNMUVNyQnFxQ2xQRG5rbHpvcllHVGk0WDk3M2NjSERGY2tSNjRCdTItZzJvcndPLWRaTHJUQkJmbkFubkE4SkI2SXktQkM3UG8xMmRVSmFfb0dTZ3R5T2xVOUpwc1gtM0x4VHNz?oc=5)
+
+---
+
+### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
 
 ---
 
@@ -473,66 +533,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxON
 <span class="news-basis">Link: “bipolar” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalNCWTRzNjJIVVFCcVQzY0lKTG96dW5VQ2NWSG82MjdQbHlGQnBFZ2ZGNGJkby0wUFFDTDVZWHpjeHpiQkNIeEFQV1lhQkw2UEgzSzB0SHREODhSWnBsb0ZvZTBnendBRHQ5N05rcnFIMk54WlRJVU1nTXlyUG1qNnJ0MFdPTFpNZDJKaVRRa3VFZDJRVDBQQV9JU2J1TWtBa1NVQ0ZDSU1ISmwtcmJLMzV1OEdEb1U?oc=5)
-
----
-
-### [Olanzapine Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXRUtPMVNRNlpiVklINzBld3NJenJKWnpaOU40OExQV09EbGlvQklEUEtDWGFIbFhuMnRVcjFPYTk1R2c4aWVDX1QwMlYzMUNHOWlWc1pFYU5qVUE?oc=5)
-
-2026-12-17 <span class="news-drug-tag">Olanzapine</span>
-
-<span class="news-basis">Link: “olanzapine” → the news mentions this drug</span>
-
-Source: [Fact.MR](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXRUtPMVNRNlpiVklINzBld3NJenJKWnpaOU40OExQV09EbGlvQklEUEtDWGFIbFhuMnRVcjFPYTk1R2c4aWVDX1QwMlYzMUNHOWlWc1pFYU5qVUE?oc=5)
-
----
-
-### [Data Trends: Schizophrenia Trends in the US: Burden, Care Gaps, and Treatment Advances](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGZMT0xHM3k2bzFZay11T0ljM2Z0SjBMWl9NTVowY1JSYjlyLUkybDdqWmp5cjdjMjVKcE1WT2w1SGRGbVFxWGlhN3pIaUJDVl9UWjRVZnVBZm5IU0lueUJ4SmZ0WXBLcHVkd2pIOVA0aTl0c29nVlVLRGRETWRrTXh0cGRwQXFtXzZ3WGZQaHpnT19DN1hGdnJmQ1pxZTdLLUd0S0NQaEI?oc=5)
-
-2026-12-17 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGZMT0xHM3k2bzFZay11T0ljM2Z0SjBMWl9NTVowY1JSYjlyLUkybDdqWmp5cjdjMjVKcE1WT2w1SGRGbVFxWGlhN3pIaUJDVl9UWjRVZnVBZm5IU0lueUJ4SmZ0WXBLcHVkd2pIOVA0aTl0c29nVlVLRGRETWRrTXh0cGRwQXFtXzZ3WGZQaHpnT19DN1hGdnJmQ1pxZTdLLUd0S0NQaEI?oc=5)
-
----
-
-### [Observation transport for female with bipolar and autism, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1U3WDZqY21Qek1nVGxwYjlyQWFEZVQ3ZDI0ZmtiTTZUWmRwcjFaTlNYUXBDakw1SkhDaU9QT00takNpUzF4VkxWMG5LbXFyNUpqeGVyZklDN1lqRjN6Y2I2QVZ5T0w5NjRFZ2E1QURidVV5bFNleXpYZFB3WHBNY2VJd09qM1pVSEt5SFNqT0NtbTNkR3hDUy1ZUzNXN2hlRVF0eWNaVElTSDd4aEwzRXdPUlpRRWxVcE9vUHVsMUpIeFNMZXNn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">bipolar</span>
-
-<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1U3WDZqY21Qek1nVGxwYjlyQWFEZVQ3ZDI0ZmtiTTZUWmRwcjFaTlNYUXBDakw1SkhDaU9QT00takNpUzF4VkxWMG5LbXFyNUpqeGVyZklDN1lqRjN6Y2I2QVZ5T0w5NjRFZ2E1QURidVV5bFNleXpYZFB3WHBNY2VJd09qM1pVSEt5SFNqT0NtbTNkR3hDUy1ZUzNXN2hlRVF0eWNaVElTSDd4aEwzRXdPUlpRRWxVcE9vUHVsMUpIeFNMZXNn?oc=5)
-
----
-
-### [Xenon’s azetukalner meets primary endpoint in Phase 3 depression trial](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9pc0I0dVdLTHQ5UjhIMnZtQlFfZVdraGUteGlBY29zMVdwMzNOUkxzTFMzQXhXYmJHYXZWTWZ0RWhLV3djRDZHcGV6bXRrYXRBaHdCTmhLVWc3Y2txRmRDWXJjNVJiWTFrSW15TE4xc2Z2NkN6UVZpYVJ1ZjAtd09XVE1JYW1kMDN0SHJjUzBUaHFXcXVYSnVXbTBkdXdmZGJFQjB3R1J1Vm5pNE1PNQ?oc=5)
-
----
-
-### [Assisted-living murder case in limbo amid Maryland mental health crisis - The Washington Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0p1bVgyOEF5WG1KY2VfYTFBVjFxOEc5S2NEQ2hmMXJ3ODVUd1lmaktuY2x4SFd2enFXNG01UTExMWlORFd0amhseHZtVXFaTlpWZWVTUzQ4WEZfRzdab00tdjM3bzdhLVUxWnNrd19SYUZ2cHBiRmNMU3VYVlhYYUZSbGlUbEY2ck1UYU9vdXlrSVVnRElEcVRoOHZueS1PWGhiSHVrdFlsb3FENDFqd3ZSOUJmQ3YwZzBMSQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [The Washington Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0p1bVgyOEF5WG1KY2VfYTFBVjFxOEc5S2NEQ2hmMXJ3ODVUd1lmaktuY2x4SFd2enFXNG01UTExMWlORFd0amhseHZtVXFaTlpWZWVTUzQ4WEZfRzdab00tdjM3bzdhLVUxWnNrd19SYUZ2cHBiRmNMU3VYVlhYYUZSbGlUbEY2ck1UYU9vdXlrSVVnRElEcVRoOHZueS1PWGhiSHVrdFlsb3FENDFqd3ZSOUJmQ3YwZzBMSQ?oc=5)
-
----
-
-### [Azetukalner Meets Primary Endpoint in Phase 3 Major Depression Trial](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmpZd0VXVDNZNVVDSml3TG9YZTVWZ3hveERDZ2NaLVpOMjhYV0J1aVd1THdrTTZOWFhkczQ4am1fZld4VWVZeUlmSUdGOU45bHNIYTczVlNWbnNvSXZYLW9PSlA0cXQyNWlGYTE4b1lQMFVBQ25yYTZ3emxrbHBaODJpSEMzQ3h4TmdUUm1FV3cwUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmpZd0VXVDNZNVVDSml3TG9YZTVWZ3hveERDZ2NaLVpOMjhYV0J1aVd1THdrTTZOWFhkczQ4am1fZld4VWVZeUlmSUdGOU45bHNIYTczVlNWbnNvSXZYLW9PSlA0cXQyNWlGYTE4b1lQMFVBQ25yYTZ3emxrbHBaODJpSEMzQ3h4TmdUUm1FV3cwUQ?oc=5)
 
 ---
 

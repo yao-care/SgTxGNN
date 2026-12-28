@@ -3,9 +3,9 @@ layout: default
 title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 35 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 37 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # dementia (alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<strong>dementia (alzheimer disease)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (35)
+## Related News (37)
 
 ### [All Saints Home marks 40 years with shift to more personalised eldercare, expanded dementia care](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
 
-2026-12-27
+2026-12-28
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
+
+---
+
+### [Bruce Willis' Wife Asks Congress for a National Dementia Registry: What She Wants - Around Prague](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb29KU0gxNi1SY2hLUTdBVmc2c2YyV0p0bUN4TkhrSEN1WFIxZzdUSGZkMXNUXzBnR3EwN3JfenF3R2VBOXRLQnB2UGpoR0RRNG5yOS1SYTJlVzZzN2Y5V0tRR1k3Q0Y2Vld4cUFuby1PM3ZIbUh6V25DcFRlZlowNFBuR29MbUFYY1VYUmg0Z0Y5Y3FSeDRJVHNMQWtLSUtBMkdRZ0ZEcUVzeXBCZFBJWGgtandGRDRB?oc=5)
+
+2026-12-26
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb29KU0gxNi1SY2hLUTdBVmc2c2YyV0p0bUN4TkhrSEN1WFIxZzdUSGZkMXNUXzBnR3EwN3JfenF3R2VBOXRLQnB2UGpoR0RRNG5yOS1SYTJlVzZzN2Y5V0tRR1k3Q0Y2Vld4cUFuby1PM3ZIbUh6V25DcFRlZlowNFBuR29MbUFYY1VYUmg0Z0Y5Y3FSeDRJVHNMQWtLSUtBMkdRZ0ZEcUVzeXBCZFBJWGgtandGRDRB?oc=5)
 
 ---
 
@@ -45,6 +53,14 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-ol
 2026-12-26
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5)
+
+---
+
+### [Bruce Willis’ wife calls for US dementia registry](https://news.google.com/rss/articles/CBMigwFBVV95cUxObzdMczlaT3NkZHpLWWxDYUZIbmFzRjNUUjVLcF9SNTdfVGJYaXRsZzRpcDBpemRaenJMN2VnYVFVOVBOdG8xdnE3UUZMUEpDLVRFODg2OFRLOHhaUGllZC15Y2gzYWc2a1M1VC1uZVkwNEQtTTg0aFZUa2NCaVR5U0xzdw?oc=5)
+
+2026-12-26
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMigwFBVV95cUxObzdMczlaT3NkZHpLWWxDYUZIbmFzRjNUUjVLcF9SNTdfVGJYaXRsZzRpcDBpemRaenJMN2VnYVFVOVBOdG8xdnE3UUZMUEpDLVRFODg2OFRLOHhaUGllZC15Y2gzYWc2a1M1VC1uZVkwNEQtTTg0aFZUa2NCaVR5U0xzdw?oc=5)
 
 ---
 

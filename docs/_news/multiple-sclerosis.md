@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "autoimmune (multiple sclerosis) News"
+title: "neurological (multiple sclerosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about autoimmune (multiple sclerosis). 50 articles, 4 related drugs."
+description: "Health news about neurological (multiple sclerosis). 50 articles, 4 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
-# autoimmune (multiple sclerosis) News
+# neurological (multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about autoimmune (multiple sclerosis)?">
-<strong>autoimmune (multiple sclerosis)</strong> currently has <strong>50 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about neurological (multiple sclerosis)?">
+<strong>neurological (multiple sclerosis)</strong> currently has <strong>50 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “autoimmune” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “neurological” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,6 +32,14 @@ This page brings together the latest health news about “autoimmune” and list
 </div>
 
 ## Related News (50)
+
+### [Review Maps Food-Linked Compounds Across Ten Neurological Disorders](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTS1PZzBDLVRNbm5YMFVITEJGbms4Zm5GVDR3QnJnajdQTG11YktjLTRoZmVVMW1fdGpXLVVNUDNsWEpOa3NTM0NZWjhNbkxucHlDSS1nVlNFNDRudUFaQy03QUNVaFBCS3pFeXJBSDJ6aGdrbG1MUjBRUWxVV3A0Vjdhck10akNqSE85dDI5TDdnRlR1ZW04?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTS1PZzBDLVRNbm5YMFVITEJGbms4Zm5GVDR3QnJnajdQTG11YktjLTRoZmVVMW1fdGpXLVVNUDNsWEpOa3NTM0NZWjhNbkxucHlDSS1nVlNFNDRudUFaQy03QUNVaFBCS3pFeXJBSDJ6aGdrbG1MUjBRUWxVV3A0Vjdhck10akNqSE85dDI5TDdnRlR1ZW04?oc=5)
+
+---
 
 ### [Viral Infections Linked to Higher Autoimmune Disease Risk - Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZqOXR2VUpueFhrYXJoaDU0V2M0eFlGT1p6TFlGVFdlZF91TTVPME1SMkk2YklYaURpamNTVE5ySlpRd0NwU0puYl9ManRVTEtCMWpPSWdua3lPdjBrd1ZmSVEzM3ZXcW5xajZLVmZaanRXY2VIcDZGTnBodFZkOGxVWkZFeEV1?oc=5)
 
@@ -422,14 +430,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcU
 2026-12-16
 
 Source: [Journal of Neuroscience](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jLUVfeHdBQ1k2YXkwZXFSMHRnQUN6aGxINUNqQWl1U1RTZnJJYzZWcmN5bFlaeWw2YUhvdXBHZXc4THJ0NmktQWJqWm5EVUhBTkt3Q2VKSnI5RmZE?oc=5)
-
----
-
-### [Christina Applegate Shares Daily Pain After MS Misdiagnosis: Can Multiple Sclerosis Be Misdiagnosed?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVJSWU5EWVhBemhOeTQ0T01QbFdfVjlVeHpmYUVzNEtMSnlEeFZMNjc4RWpGMGFQZWhWTEJEbFpNdk93dlNaYkZ6Ti1MV3h5bWpmRE5oUXc1ZkRPQlJzVWhMX055Um43Tm1jNV83NTBrTkVwdWppVmg0M1A5UmltTWtDcE1Bb3dHUGVKY3h6UXdlYVpVSFV2QW90SDVtbWg4QkhmdF9OWkFrdGVGNnFpSlpMVjREdw?oc=5)
-
-2026-12-16
-
-Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVJSWU5EWVhBemhOeTQ0T01QbFdfVjlVeHpmYUVzNEtMSnlEeFZMNjc4RWpGMGFQZWhWTEJEbFpNdk93dlNaYkZ6Ti1MV3h5bWpmRE5oUXc1ZkRPQlJzVWhMX055Um43Tm1jNV83NTBrTkVwdWppVmg0M1A5UmltTWtDcE1Bb3dHUGVKY3h6UXdlYVpVSFV2QW90SDVtbWg4QkhmdF9OWkFrdGVGNnFpSlpMVjREdw?oc=5)
 
 ---
 

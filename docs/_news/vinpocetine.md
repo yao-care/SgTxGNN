@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Vinpocetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>45 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>50 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,15 +39,55 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (50)
 
 ### [All Saints Home marks 40 years with shift to more personalised eldercare, expanded dementia care](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
 
-2026-12-27 <span class="news-indication-tag">dementia</span>
+2026-12-28 <span class="news-indication-tag">dementia</span>
 
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
+
+---
+
+### [“It’s All About What’s Within You”: Alexia Umansky Redefines Beauty After Conquering Special Forces](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdHFvQ24tS1NXQ1RBR0dhaFN2RVVoNGk2TlNOSDRmNnV5WXdfWmpWLU92MW8tUVNGYUh5N3o5MDUwLWpVbXdLdkRMc3BRUGVUdDJzcXVEdFlvTGwzUWtTYnJlZHViZ2ZlRFBPbUpEX3BvRkgxWERYOE1kVy1TRV9MZTY4OHYtaFVJcGhlaEVaaUVJM0dVRnNRWWsyRFVkY3JvcEI0b2VDSU9QMDRSUloxZ1F4RWY3aUJaZnlpOTJ3OA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [Vocal](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdHFvQ24tS1NXQ1RBR0dhaFN2RVVoNGk2TlNOSDRmNnV5WXdfWmpWLU92MW8tUVNGYUh5N3o5MDUwLWpVbXdLdkRMc3BRUGVUdDJzcXVEdFlvTGwzUWtTYnJlZHViZ2ZlRFBPbUpEX3BvRkgxWERYOE1kVy1TRV9MZTY4OHYtaFVJcGhlaEVaaUVJM0dVRnNRWWsyRFVkY3JvcEI0b2VDSU9QMDRSUloxZ1F4RWY3aUJaZnlpOTJ3OA?oc=5)
+
+---
+
+### [Alexia Smalline's Full-Size Photos](https://news.google.com/rss/articles/CBMixwFBVV95cUxOV1BwVEFhUmFUMTdIeDdlRHBoZU5RMy0yUHFkZVhDYzMtVklLZG1LemdhWTFIc2p2Skx2NVh1RWhWUzduZW9TendZRDlZNzIzZE9DMHRDZ2pEUUNXZTFETWx0ejhaYUE0LXVqT2tZaXNpLVo0S1hKdEkwcWY4bUdxZ1B0eHhhT1UxRjA3aWYtMEFBVkdnQlgwb3hiZVkzbWZGamIzYWNJbG5qTm9iYmdUekFPUjYwdEVTaG5hZmJqYXRyUV85Zm1n?oc=5)
+
+2026-12-27 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [MaxPreps](https://news.google.com/rss/articles/CBMixwFBVV95cUxOV1BwVEFhUmFUMTdIeDdlRHBoZU5RMy0yUHFkZVhDYzMtVklLZG1LemdhWTFIc2p2Skx2NVh1RWhWUzduZW9TendZRDlZNzIzZE9DMHRDZ2pEUUNXZTFETWx0ejhaYUE0LXVqT2tZaXNpLVo0S1hKdEkwcWY4bUdxZ1B0eHhhT1UxRjA3aWYtMEFBVkdnQlgwb3hiZVkzbWZGamIzYWNJbG5qTm9iYmdUekFPUjYwdEVTaG5hZmJqYXRyUV85Zm1n?oc=5)
+
+---
+
+### [Bruce Willis' Wife Asks Congress for a National Dementia Registry: What She Wants - Around Prague](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb29KU0gxNi1SY2hLUTdBVmc2c2YyV0p0bUN4TkhrSEN1WFIxZzdUSGZkMXNUXzBnR3EwN3JfenF3R2VBOXRLQnB2UGpoR0RRNG5yOS1SYTJlVzZzN2Y5V0tRR1k3Q0Y2Vld4cUFuby1PM3ZIbUh6V25DcFRlZlowNFBuR29MbUFYY1VYUmg0Z0Y5Y3FSeDRJVHNMQWtLSUtBMkdRZ0ZEcUVzeXBCZFBJWGgtandGRDRB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb29KU0gxNi1SY2hLUTdBVmc2c2YyV0p0bUN4TkhrSEN1WFIxZzdUSGZkMXNUXzBnR3EwN3JfenF3R2VBOXRLQnB2UGpoR0RRNG5yOS1SYTJlVzZzN2Y5V0tRR1k3Q0Y2Vld4cUFuby1PM3ZIbUh6V25DcFRlZlowNFBuR29MbUFYY1VYUmg0Z0Y5Y3FSeDRJVHNMQWtLSUtBMkdRZ0ZEcUVzeXBCZFBJWGgtandGRDRB?oc=5)
+
+---
+
+### [Alexia Adams](https://news.google.com/rss/articles/CBMie0FVX3lxTFA1d1ZyYWVWMFI4Y25rUXlPVjRzbGQ4NDlaOGs3djFGaE5pbDlvVXBwUXVwc2ZVZ1lWT1JLNlh1dVRhZnA5alpFbUNrbWZJajZMWWZrVEc2c1BHOVRwYzlNOGZJeUY0U2JqaXpUUnBXRWJtZ0o5UVF6YlA2VQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [FloWrestling](https://news.google.com/rss/articles/CBMie0FVX3lxTFA1d1ZyYWVWMFI4Y25rUXlPVjRzbGQ4NDlaOGs3djFGaE5pbDlvVXBwUXVwc2ZVZ1lWT1JLNlh1dVRhZnA5alpFbUNrbWZJajZMWWZrVEc2c1BHOVRwYzlNOGZJeUY0U2JqaXpUUnBXRWJtZ0o5UVF6YlA2VQ?oc=5)
 
 ---
 
@@ -58,6 +98,16 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/40-year-ol
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5)
+
+---
+
+### [Bruce Willis’ wife calls for US dementia registry](https://news.google.com/rss/articles/CBMigwFBVV95cUxObzdMczlaT3NkZHpLWWxDYUZIbmFzRjNUUjVLcF9SNTdfVGJYaXRsZzRpcDBpemRaenJMN2VnYVFVOVBOdG8xdnE3UUZMUEpDLVRFODg2OFRLOHhaUGllZC15Y2gzYWc2a1M1VC1uZVkwNEQtTTg0aFZUa2NCaVR5U0xzdw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMigwFBVV95cUxObzdMczlaT3NkZHpLWWxDYUZIbmFzRjNUUjVLcF9SNTdfVGJYaXRsZzRpcDBpemRaenJMN2VnYVFVOVBOdG8xdnE3UUZMUEpDLVRFODg2OFRLOHhaUGllZC15Y2gzYWc2a1M1VC1uZVkwNEQtTTg0aFZUa2NCaVR5U0xzdw?oc=5)
 
 ---
 
@@ -98,6 +148,26 @@ Source: [Daily Mail](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGNRNE
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMihAFBVV95cUxNblJPb2J4RjdGRHJDMWNWTE9WakpFV05XVDItZjBka3Z2MExkQ1NVY2Q3bFJUTkd0VF9OelJvS2d3TjhCbW42SlItQ2V1aDZoOGZQcXlBd1JXSTktc0pINi0zVTZFWWpQLUZFOXVwZ1Y4czBvUUZkdVNWd0hpV0FEaE5sQWs?oc=5)
+
+---
+
+### [Alexia Ulibarri - FashionNetwork France](https://news.google.com/rss/articles/CBMiggFBVV95cUxOR3hpX0dLblB4MGVMcVlWSmQ1a2dGczUyakd4Y1pXcFNmQjEzeENJS3lVb1haeTE0bkZpWkRtdXdia0E5RGxfUXZoQldmdzl3MWk3SUZHNnhaNG5pcHdsMjh3RUxJcUthU3JCSlNWZ1VNUlpfY3R5a1ljRTlfTk5LWlh3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [FashionNetwork France](https://news.google.com/rss/articles/CBMiggFBVV95cUxOR3hpX0dLblB4MGVMcVlWSmQ1a2dGczUyakd4Y1pXcFNmQjEzeENJS3lVb1haeTE0bkZpWkRtdXdia0E5RGxfUXZoQldmdzl3MWk3SUZHNnhaNG5pcHdsMjh3RUxJcUthU3JCSlNWZ1VNUlpfY3R5a1ljRTlfTk5LWlh3?oc=5)
+
+---
+
+### [Alexia Putellas wins third Ballon d'Or in London after leaving Barça for London City](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxTE0wMmI0M25QNmhyMGgwcHlXd25yN3F5SHU1dG0yZm9TbEt0R2Rnc0xGUl9mMHFZRFd1T1ZHeDBPZWlaUkJmS2JQalhCbUU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxTE0wMmI0M25QNmhyMGgwcHlXd25yN3F5SHU1dG0yZm9TbEt0R2Rnc0xGUl9mMHFZRFd1T1ZHeDBPZWlaUkJmS2JQalhCbUU?oc=5)
 
 ---
 
@@ -468,26 +538,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
-
----
-
-### [Stroke Survivors Still Face Elevated Dementia Risk](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
-
----
-
-### [Gut Microbiome May Link Chronic Iron Overload to Cognitive Decline in Thalassemia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGhzMWUteDYyLUdwaFZWRjA2QTZPQjBoTFE5dFd5SElFdDc0QkZuYlJrUlhwQXFYN0xtaC1oZ1dfd2RnNmR0elYybzVjSHllQVlYUTVTMVdDVWFKaFFIRVlYQzlxV3cwWUlyRXI2RVhWQ1ZSTEx3eF9xczhoT2NsbjhTWHJrYVhxTWdRU241YUExNHNnVUdGeThkSHJGQ1gxakY2ajlCclBFZw?oc=5)
-
-2026-11-30 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">cognitive decline</span>
-
-<span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGhzMWUteDYyLUdwaFZWRjA2QTZPQjBoTFE5dFd5SElFdDc0QkZuYlJrUlhwQXFYN0xtaC1oZ1dfd2RnNmR0elYybzVjSHllQVlYUTVTMVdDVWFKaFFIRVlYQzlxV3cwWUlyRXI2RVhWQ1ZSTEx3eF9xczhoT2NsbjhTWHJrYVhxTWdRU241YUExNHNnVUdGeThkSHJGQ1gxakY2ajlCclBFZw?oc=5)
 
 ---
 

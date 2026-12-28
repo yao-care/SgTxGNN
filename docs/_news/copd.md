@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "lung disease (copd) News"
+title: "respiratory (copd) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung disease (copd). 50 articles, 2 related drugs."
+description: "Health news about respiratory (copd). 50 articles, 2 related drugs."
 permalink: /news/copd/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
-# lung disease (copd) News
+# respiratory (copd) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about lung disease (copd)?">
-<strong>lung disease (copd)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about respiratory (copd)?">
+<strong>respiratory (copd)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “lung disease” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “respiratory” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,6 +32,14 @@ This page brings together the latest health news about “lung disease” and li
 </div>
 
 ## Related News (50)
+
+### [How Climate Change Is Contributing to Kashmir’s Growing Respiratory Health Burden - Ground Report](https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2VCMC1UaEVLMy1NdDVDZDhiNzdxaWZnbVNIMFFDYjhGQVMyLV9COTNmLXdWaFhIYy1xRklvT0labnloOXBrVHZPalVNMlFhMElta2s0b1FOaHc1VmFBdFJmS3UzWjVNeGQxRzN2NDZ0NGxOWXpYa3FuRC02YzVWb2Q5VXJsb0hjQjVZMlBxa3BxWjJDYnpISmVsVWIzZFJp?oc=5)
+
+2026-12-27
+
+Source: [Ground Report](https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2VCMC1UaEVLMy1NdDVDZDhiNzdxaWZnbVNIMFFDYjhGQVMyLV9COTNmLXdWaFhIYy1xRklvT0labnloOXBrVHZPalVNMlFhMElta2s0b1FOaHc1VmFBdFJmS3UzWjVNeGQxRzN2NDZ0NGxOWXpYa3FuRC02YzVWb2Q5VXJsb0hjQjVZMlBxa3BxWjJDYnpISmVsVWIzZFJp?oc=5)
+
+---
 
 ### [ROLAND (2027) Movie Trailer: A Schlager Singer Battles Hidden Lung Disease to Save His Career](https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTFEMHVWbUF3NTBtVVdiRkdhX3huZ1JBaDhCYzBGVkNuN01ZSDNkVE94WmRhbzdtQndITUs5NEM4S2NQY3hSVXVINlJpU0tSSDVkQmNZUG9VSHR4UjJiOGl3VWpvTlpLbGFqUzllTXBFUFBaajlNU2VqLVdqa0ZVX1R6Ny13MDVIcWJVWGc4b3pmeUJrYnhsZkdYRzBNejdkY09LWDBMYkswcmdWeEhMal94b9IBuAFBVV95cUxQYVNaRENkYzkyY251M0JCYlJFcFVxZE11WWEtV2RkWTRTUU4weXB4STN2VlhOU1JCU2pobnVQekphS0NVbUlhX0pnRHItRkVINl9ZSjJuU0s0TW9ZUlVKUUktdXBIc01YWXh2aGNlSk5QNzl4dndlb2VXWl91VEFnc2ljeWxyVG9IRE9pY1doUjZnbWNfQ0pjMzNjb2dNNFpnZ0NKSW9wSXcwWTBYNWtDbkxjeEtObDh4?oc=5)
 
@@ -422,14 +430,6 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 2026-12-16
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlNPUDdjdnBySTFOR25zZEw1SXdLUXhIWUl3REo3N0JHU2c3czRzWGFaVW90Z0ZKeHhGOHJ3cGlnMjZMY2NadmdtX3BTMWZBQUNlR3Q4RWhheHdkQkhpbld3cTkyVndlVkVFS05tNUlQS1ZhcXBFQ0lBQ3JJTXF0cm1JWjRITGl1MmdQNFJrLS10NGJJWVY2di1HOGp5ZjA?oc=5)
-
----
-
-### [Adenovirus cases rising as Houston doctor warns of respiratory illness symptoms](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDh1U3ZYRGFGbVgtSWlfRGJMZXJyaHZqRXE2LVNPUm9zX1l3a3JHVURYMHRmejY4LTVTNEk5Mmx2ajNPcFVSSHB6dkxnVHlYMVR2RDhOR3F6OXcyazhyNlZSWDhXUTdzYnBiX3hpREpUZUpuZXpZOVRoSFFEZG1ib09PbU5FajB5M2xEYy1KWXpTQUlObTBSMHY2cC1YV0ViMmFHcTc1OUtrVnE1UFM3M0EwRGlhaEJmb1pfYVdvVEY0Y0ZhOWFTeTYxMUd2R0M3enhicGFZMzdDT0w1WlQyZ1ozcTk2Y1R0czZZ?oc=5)
-
-2026-12-16
-
-Source: [KHOU](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDh1U3ZYRGFGbVgtSWlfRGJMZXJyaHZqRXE2LVNPUm9zX1l3a3JHVURYMHRmejY4LTVTNEk5Mmx2ajNPcFVSSHB6dkxnVHlYMVR2RDhOR3F6OXcyazhyNlZSWDhXUTdzYnBiX3hpREpUZUpuZXpZOVRoSFFEZG1ib09PbU5FajB5M2xEYy1KWXpTQUlObTBSMHY2cC1YV0ViMmFHcTc1OUtrVnE1UFM3M0EwRGlhaEJmb1pfYVdvVEY0Y0ZhOWFTeTYxMUd2R0M3enhicGFZMzdDT0w1WlQyZ1ozcTk2Y1R0czZZ?oc=5)
 
 ---
 

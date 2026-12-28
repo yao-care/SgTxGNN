@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbocisteine. 1 predicted indications."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Carbocisteine News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 </div>
 
 ## Related News (50)
+
+### [How Climate Change Is Contributing to Kashmir’s Growing Respiratory Health Burden - Ground Report](https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2VCMC1UaEVLMy1NdDVDZDhiNzdxaWZnbVNIMFFDYjhGQVMyLV9COTNmLXdWaFhIYy1xRklvT0labnloOXBrVHZPalVNMlFhMElta2s0b1FOaHc1VmFBdFJmS3UzWjVNeGQxRzN2NDZ0NGxOWXpYa3FuRC02YzVWb2Q5VXJsb0hjQjVZMlBxa3BxWjJDYnpISmVsVWIzZFJp?oc=5)
+
+2026-12-27 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Ground Report](https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2VCMC1UaEVLMy1NdDVDZDhiNzdxaWZnbVNIMFFDYjhGQVMyLV9COTNmLXdWaFhIYy1xRklvT0labnloOXBrVHZPalVNMlFhMElta2s0b1FOaHc1VmFBdFJmS3UzWjVNeGQxRzN2NDZ0NGxOWXpYa3FuRC02YzVWb2Q5VXJsb0hjQjVZMlBxa3BxWjJDYnpISmVsVWIzZFJp?oc=5)
+
+---
 
 ### [ROLAND (2027) Movie Trailer: A Schlager Singer Battles Hidden Lung Disease to Save His Career](https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTFEMHVWbUF3NTBtVVdiRkdhX3huZ1JBaDhCYzBGVkNuN01ZSDNkVE94WmRhbzdtQndITUs5NEM4S2NQY3hSVXVINlJpU0tSSDVkQmNZUG9VSHR4UjJiOGl3VWpvTlpLbGFqUzllTXBFUFBaajlNU2VqLVdqa0ZVX1R6Ny13MDVIcWJVWGc4b3pmeUJrYnhsZkdYRzBNejdkY09LWDBMYkswcmdWeEhMal94b9IBuAFBVV95cUxQYVNaRENkYzkyY251M0JCYlJFcFVxZE11WWEtV2RkWTRTUU4weXB4STN2VlhOU1JCU2pobnVQekphS0NVbUlhX0pnRHItRkVINl9ZSjJuU0s0TW9ZUlVKUUktdXBIc01YWXh2aGNlSk5QNzl4dndlb2VXWl91VEFnc2ljeWxyVG9IRE9pY1doUjZnbWNfQ0pjMzNjb2dNNFpnZ0NKSW9wSXcwWTBYNWtDbkxjeEtObDh4?oc=5)
 
@@ -522,16 +532,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk
 <span class="news-basis">Link: “copd” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
-
----
-
-### [The Lancet Respiratory Medicine Publishes Positive Results](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
-
-2026-12-17 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
 
 ---
 

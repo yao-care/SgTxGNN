@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Peptide. 3 predicted indications."
 permalink: /news/peptide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Peptide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Peptide?">
-<strong>Peptide</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Peptide</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Peptide with the latest heal
 <p><a href="{{ '/drugs/peptide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [“If You Want Glass Skin, This Is the Secret,” Say Fans of Medicube’s PDRN Pink Peptide Serum—Now Under $20 - Real Simple](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2g1aHdwQTctMFB1RlpNQmFNSTF1ZGRlRnREWE55OGppeElkSTBVWGdSSW5aWWkzaUU0TDUwVldKTnFWY21vZTI2Q2pZODFSTU11SzQ0UWw5dDlSYkpjRDBjOGlnSVNmUml1TmZpcTlIUFlzWTVDby00bS0xVjZaU0puekZsNVRoV1gzWFNnYWJ2b013eUZlenJVSXcxV1MtajQ0NTA4MlQ?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Peptide</span>
+
+<span class="news-basis">Link: “peptide” → the news mentions this drug</span>
+
+Source: [Real Simple](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2g1aHdwQTctMFB1RlpNQmFNSTF1ZGRlRnREWE55OGppeElkSTBVWGdSSW5aWWkzaUU0TDUwVldKTnFWY21vZTI2Q2pZODFSTU11SzQ0UWw5dDlSYkpjRDBjOGlnSVNmUml1TmZpcTlIUFlzWTVDby00bS0xVjZaU0puekZsNVRoV1gzWFNnYWJ2b013eUZlenJVSXcxV1MtajQ0NTA4MlQ?oc=5)
+
+---
 
 ### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
 

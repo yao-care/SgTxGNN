@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "antidepressant (depression) News"
+title: "mental health (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about antidepressant (depression). 49 articles, 2 related drugs."
+description: "Health news about mental health (depression). 50 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
-# antidepressant (depression) News
+# mental health (depression) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about antidepressant (depression)?">
-<strong>antidepressant (depression)</strong> currently has <strong>49 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about mental health (depression)?">
+<strong>mental health (depression)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “antidepressant” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “mental health” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,39 @@ This page brings together the latest health news about “antidepressant” and 
 </ul>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Review Maps Mental Health Risks Facing Young Elite Athletes](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFJUNEZuSlF3aDdQQkhDX0tLaklIdzlHT2I5TEowWUNDZ0Rpa0x1OElOejNqd3RYd3doUmg3UEFENEFUR0pvQm1VRGpqc2ZZbVpENTR1OVlSaUV4VHVzSzlLTnpNWjJ3TjE0ZUFoTDBXc0FKNjlrclp1cFBnM0Z0cVM1Qlo2ZXU0NmZOdQ?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFJUNEZuSlF3aDdQQkhDX0tLaklIdzlHT2I5TEowWUNDZ0Rpa0x1OElOejNqd3RYd3doUmg3UEFENEFUR0pvQm1VRGpqc2ZZbVpENTR1OVlSaUV4VHVzSzlLTnpNWjJ3TjE0ZUFoTDBXc0FKNjlrclp1cFBnM0Z0cVM1Qlo2ZXU0NmZOdQ?oc=5)
+
+---
+
+### [Coached mental health app doubles care uptake on U.S. college campuses](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQTdkbV9DTWV0cnlzN2twY0xpLWFUMnBFdktSYmpzNXM3eGRsc0JoV1FCRWJtUHR3d3I3Q3NDQlBJTkZQd3hEemJtZDEya04zZmsyWVRncFNDUjZHNG9TYldwc29ZelpKRi1hNHhRMTlqcXllTDk1Y0RnVy1CcDFzVlk5SjZzSXFfdWY4eWlvZjl0T1FVZXRtbXZyc0xQeGxyVWV3UExlQ3I?oc=5)
+
+2026-12-27
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQTdkbV9DTWV0cnlzN2twY0xpLWFUMnBFdktSYmpzNXM3eGRsc0JoV1FCRWJtUHR3d3I3Q3NDQlBJTkZQd3hEemJtZDEya04zZmsyWVRncFNDUjZHNG9TYldwc29ZelpKRi1hNHhRMTlqcXllTDk1Y0RnVy1CcDFzVlk5SjZzSXFfdWY4eWlvZjl0T1FVZXRtbXZyc0xQeGxyVWV3UExlQ3I?oc=5)
+
+---
+
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
+
+### [DWP - 46 mental health conditions that may qualify for £114.80 weekly PIP - North Wales Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWnFMeUF3RjA5Q3RjNjc5cVp6cFhCemIzOWtzOHZWQlVRS2NGVUxQM3Z2QzNPVTdCV2VRNGZ6U3V1ekRIVGlaSTlaTHAzLVNXb1lOakZHUDh1Y2NyclVDTTdVUXFXV0FfeGFCZ1pTMWgxcExFZ2t2dm45NUsxLXc5U1RYVG9QRlZ5eEtMLVVwOTBsZXQ0?oc=5)
+
+2026-12-26
+
+Source: [North Wales Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWnFMeUF3RjA5Q3RjNjc5cVp6cFhCemIzOWtzOHZWQlVRS2NGVUxQM3Z2QzNPVTdCV2VRNGZ6U3V1ekRIVGlaSTlaTHAzLVNXb1lOakZHUDh1Y2NyclVDTTdVUXFXV0FfeGFCZ1pTMWgxcExFZ2t2dm45NUsxLXc5U1RYVG9QRlZ5eEtMLVVwOTBsZXQ0?oc=5)
+
+---
 
 ### [How social media affects mental health and whether scrolling can lead to depression - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
 
@@ -398,30 +430,6 @@ Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMiywFBV
 2026-12-04
 
 Source: [Mad In America](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd29FVmwzdVlJako5cmFwWHo5TUt5bDBidWtwLUpmR3otNzRyYnNuR1BRVmRCVncxOWhudjlkMUtjcHhTUXpvU2tkbWhCUlB6dHk4N3JIWDNFZUFSRjNtTm5KYjZJQWpzNmxOVENHSk9UQzl6c05teFNCRWt5Smw2V19YX2lpeEJVMEd5REtUNzJ6LUdJX0x3RU51bDBreTRVanNLc0ptOXhYLXY1UmhrMkY0cF9Kb0ZnLWhlRWlFZVU1R1F0RzcwVWs2Umg2RmZqb1FnT2htdjBlX3l1UzRoLXNQZ0k3YkpnU3Frc3FB?oc=5)
-
----
-
-### [Greenock mental health unit to be fully staffed by January, officials promise - Greenock Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcjN4bVFabUNrSVZURGtYdmlxcmMtSVBEeXBEck1aSjNYcUxMb0dnMEQ3WnNDVzdQSnFoOUlpYlRRTzhaV0xKZW9LbmNEaklXQWRlOUJqOVBFaVhIVG5ZOGV1ZkNVam8xLUFuS2oxbVExTDVWNm5IN0xsLVZ6aUFLVG5rRHoxNFhhOUxwSDR6V0drUzlCMlBwUDBNM1l4UVZfTGNV?oc=5)
-
-2026-12-03
-
-Source: [Greenock Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcjN4bVFabUNrSVZURGtYdmlxcmMtSVBEeXBEck1aSjNYcUxMb0dnMEQ3WnNDVzdQSnFoOUlpYlRRTzhaV0xKZW9LbmNEaklXQWRlOUJqOVBFaVhIVG5ZOGV1ZkNVam8xLUFuS2oxbVExTDVWNm5IN0xsLVZ6aUFLVG5rRHoxNFhhOUxwSDR6V0drUzlCMlBwUDBNM1l4UVZfTGNV?oc=5)
-
----
-
-### [Mental health warnings for baldness, prostate medications - Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
-2026-12-02
-
-Source: [Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
----
-
-### [Stroke Survivor Terence Ang Calls for Aphasia Mental Health Recognition](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQUlqeXd0NnFodzBsd3Zqc2pwUWp5WjlKSFNBbHktRDl6dDJJajF6UWdDVnlmdldMbkJTVjFoT05ISkJmdXZsdU8xZjJNcU1HUi12VVhlNFlmRXBfb216UkUwNHVvb1JVOV9TcEUtTXNEcFV4WHhXWFpTS1pESE0xVy13ZF8zZEZzTFlRYTJxa2oyUGlsYlcxbUs1NnM4Zl9jd1BuNzh3aFVfbzZKbUpXZlJzX25aYWNKUWhtMWZ5anNkbW9KX3dIWk9R?oc=5)
-
-2026-12-01
-
-Source: [Delawareonline.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQUlqeXd0NnFodzBsd3Zqc2pwUWp5WjlKSFNBbHktRDl6dDJJajF6UWdDVnlmdldMbkJTVjFoT05ISkJmdXZsdU8xZjJNcU1HUi12VVhlNFlmRXBfb216UkUwNHVvb1JVOV9TcEUtTXNEcFV4WHhXWFpTS1pESE0xVy13ZF8zZEZzTFlRYTJxa2oyUGlsYlcxbUs1NnM4Zl9jd1BuNzh3aFVfbzZKbUpXZlJzX25aYWNKUWhtMWZ5anNkbW9KX3dIWk9R?oc=5)
 
 ---
 

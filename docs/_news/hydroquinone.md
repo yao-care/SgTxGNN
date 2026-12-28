@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroquinone. 4 predicted indications."
 permalink: /news/hydroquinone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Hydroquinone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Hydroquinone?">
-<strong>Hydroquinone</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
+<strong>Hydroquinone</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Hydroquinone with the latest
 <p><a href="{{ '/drugs/hydroquinone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Valerie's dress no longer fits. She discovers age spots spreading across her back. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGJiT1ZySHRVbW52THAtZmNUd1h6bGhvbmZGbWt6Q0ZVc3lKLVV4bEJ3UUtSSXl1TDJzSzJqRENZZVFWaFJmNHU5eGFZNllwVEVzVFl1UUZuSEJVMzhqWWdEWGJmMXQzaGJpaWJEeXhsMnI3SmdZSE9RdEZoY3dWZVI3NW5fQjBoR1IwNDhmNlZHdmxzdHZSQ1phX0tsWXJjMGl3Qm1vVHluS2xOblVZUnlJcVN6OW5ITXJJdnhaWVBxZVVtQVg2VW5UYVAteXhhTW51Ml9tUXZYcjFDQUsw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGJiT1ZySHRVbW52THAtZmNUd1h6bGhvbmZGbWt6Q0ZVc3lKLVV4bEJ3UUtSSXl1TDJzSzJqRENZZVFWaFJmNHU5eGFZNllwVEVzVFl1UUZuSEJVMzhqWWdEWGJmMXQzaGJpaWJEeXhsMnI3SmdZSE9RdEZoY3dWZVI3NW5fQjBoR1IwNDhmNlZHdmxzdHZSQ1phX0tsWXJjMGl3Qm1vVHluS2xOblVZUnlJcVN6OW5ITXJJdnhaWVBxZVVtQVg2VW5UYVAteXhhTW51Ml9tUXZYcjFDQUsw?oc=5)
+
+---
 
 ### [Women over 50 rave about this anti-aging neck serum: 'Age spots, crepey skin, and lines are gone!'](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xsbFVEY0V0ZzFES21jTjdMWkZ6RndrU1Z5Qzllem00R3QxRXNlY3NJT2FuZlk4Vjd0RXVCMW5USFdTX1Z4SHpLOE52UnJXcDVBVlU5SUx3VXgtQlh2U1VjZW1IWmVFOVladEp0eUZPUHVONE9qWUwzMFcybXNDdzNod2hPTW96Ym10MVFvZTFEcC13OGJ1T05TV29HcmZJeU51c1YtX29yemZ6dVNXVFg2UFVsOUFNWkM3YVJnMmpoZXdzZ2dBZEdsdzlmYzlnYlE?oc=5)
 

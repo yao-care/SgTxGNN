@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Ocrelizumab News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Review Maps Food-Linked Compounds Across Ten Neurological Disorders](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTS1PZzBDLVRNbm5YMFVITEJGbms4Zm5GVDR3QnJnajdQTG11YktjLTRoZmVVMW1fdGpXLVVNUDNsWEpOa3NTM0NZWjhNbkxucHlDSS1nVlNFNDRudUFaQy03QUNVaFBCS3pFeXJBSDJ6aGdrbG1MUjBRUWxVV3A0Vjdhck10akNqSE85dDI5TDdnRlR1ZW04?oc=5)
+
+2026-12-26 <span class="news-indication-tag">neurological</span>
+
+<span class="news-basis">Link: “neurological” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTS1PZzBDLVRNbm5YMFVITEJGbms4Zm5GVDR3QnJnajdQTG11YktjLTRoZmVVMW1fdGpXLVVNUDNsWEpOa3NTM0NZWjhNbkxucHlDSS1nVlNFNDRudUFaQy03QUNVaFBCS3pFeXJBSDJ6aGdrbG1MUjBRUWxVV3A0Vjdhck10akNqSE85dDI5TDdnRlR1ZW04?oc=5)
+
+---
 
 ### [Viral Infections Linked to Higher Autoimmune Disease Risk - Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZqOXR2VUpueFhrYXJoaDU0V2M0eFlGT1p6TFlGVFdlZF91TTVPME1SMkk2YklYaURpamNTVE5ySlpRd0NwU0puYl9ManRVTEtCMWpPSWdua3lPdjBrd1ZmSVEzM3ZXcW5xajZLVmZaanRXY2VIcDZGTnBodFZkOGxVWkZFeEV1?oc=5)
 
@@ -526,16 +536,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcU
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Journal of Neuroscience](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jLUVfeHdBQ1k2YXkwZXFSMHRnQUN6aGxINUNqQWl1U1RTZnJJYzZWcmN5bFlaeWw2YUhvdXBHZXc4THJ0NmktQWJqWm5EVUhBTkt3Q2VKSnI5RmZE?oc=5)
-
----
-
-### [Christina Applegate Shares Daily Pain After MS Misdiagnosis: Can Multiple Sclerosis Be Misdiagnosed?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVJSWU5EWVhBemhOeTQ0T01QbFdfVjlVeHpmYUVzNEtMSnlEeFZMNjc4RWpGMGFQZWhWTEJEbFpNdk93dlNaYkZ6Ti1MV3h5bWpmRE5oUXc1ZkRPQlJzVWhMX055Um43Tm1jNV83NTBrTkVwdWppVmg0M1A5UmltTWtDcE1Bb3dHUGVKY3h6UXdlYVpVSFV2QW90SDVtbWg4QkhmdF9OWkFrdGVGNnFpSlpMVjREdw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVJSWU5EWVhBemhOeTQ0T01QbFdfVjlVeHpmYUVzNEtMSnlEeFZMNjc4RWpGMGFQZWhWTEJEbFpNdk93dlNaYkZ6Ti1MV3h5bWpmRE5oUXc1ZkRPQlJzVWhMX055Um43Tm1jNV83NTBrTkVwdWppVmg0M1A5UmltTWtDcE1Bb3dHUGVKY3h6UXdlYVpVSFV2QW90SDVtbWg4QkhmdF9OWkFrdGVGNnFpSlpMVjREdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mesalazine. 6 predicted indications."
 permalink: /news/mesalazine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Mesalazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Mesalazine?">
-<strong>Mesalazine</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
+<strong>Mesalazine</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Mesalazine with the latest h
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
 
@@ -87,6 +87,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQV
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+---
+
+### [Valerie's dress no longer fits. She discovers age spots spreading across her back. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGJiT1ZySHRVbW52THAtZmNUd1h6bGhvbmZGbWt6Q0ZVc3lKLVV4bEJ3UUtSSXl1TDJzSzJqRENZZVFWaFJmNHU5eGFZNllwVEVzVFl1UUZuSEJVMzhqWWdEWGJmMXQzaGJpaWJEeXhsMnI3SmdZSE9RdEZoY3dWZVI3NW5fQjBoR1IwNDhmNlZHdmxzdHZSQ1phX0tsWXJjMGl3Qm1vVHluS2xOblVZUnlJcVN6OW5ITXJJdnhaWVBxZVVtQVg2VW5UYVAteXhhTW51Ml9tUXZYcjFDQUsw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGJiT1ZySHRVbW52THAtZmNUd1h6bGhvbmZGbWt6Q0ZVc3lKLVV4bEJ3UUtSSXl1TDJzSzJqRENZZVFWaFJmNHU5eGFZNllwVEVzVFl1UUZuSEJVMzhqWWdEWGJmMXQzaGJpaWJEeXhsMnI3SmdZSE9RdEZoY3dWZVI3NW5fQjBoR1IwNDhmNlZHdmxzdHZSQ1phX0tsWXJjMGl3Qm1vVHluS2xOblVZUnlJcVN6OW5ITXJJdnhaWVBxZVVtQVg2VW5UYVAteXhhTW51Ml9tUXZYcjFDQUsw?oc=5)
 
 ---
 
