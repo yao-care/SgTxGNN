@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulbactam. 1 predicted indications."
 permalink: /news/sulbactam/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-28
 ---
 
 # Sulbactam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Sulbactam?">
-<strong>Sulbactam</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Sulbactam</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Sulbactam with the latest he
 <p><a href="{{ '/drugs/sulbactam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Continuous Local Antibiotic Perfusion for Mycobacterium abscessus Complex Patellar Osteomyelitis and Septic Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">septic arthritis</span>
+
+<span class="news-basis">Link: “septic arthritis” → predicted indication “bacterial arthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
+
+---
 
 ### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
 

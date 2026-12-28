@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imiquimod. 10 predicted indications."
 permalink: /news/imiquimod/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-28
 ---
 
 # Imiquimod News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Imiquimod?">
-<strong>Imiquimod</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Imiquimod</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Imiquimod with the latest he
 <p><a href="{{ '/drugs/imiquimod/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Cystic Schwannoma of the Lesser Omentum Mimicking Mucinous Cystic Neoplasm With a Negative Beak Sign and a Positive Sliding Sign - Wiley Online Library](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tM0Fpa0s4VmVBbXhiOU5TZUpwanBjbnd3WWoyREVWemdHWjNxTUVmZXBCcWdBXzUtZFRHSGpQUkhEZmxTM01LblQ3a2J2MkRkRzhoZEowX2F6MHFlVkRiSzRWYXJUa0x6NWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neoplasm</span> <span class="news-indication-tag">cystic neoplasm</span> <span class="news-indication-tag">schwannoma</span>
+
+<span class="news-basis">Link: “cystic neoplasm” → predicted indication “cystic neoplasm” (L5)</span>
+
+Source: [Wiley Online Library](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tM0Fpa0s4VmVBbXhiOU5TZUpwanBjbnd3WWoyREVWemdHWjNxTUVmZXBCcWdBXzUtZFRHSGpQUkhEZmxTM01LblQ3a2J2MkRkRzhoZEowX2F6MHFlVkRiSzRWYXJUa0x6NWc?oc=5)
+
+---
 
 ### [Peripheral calcifying odontogenic cyst: rare gingival finding in an older adult and brief review of the literature](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RMVRDN25JMlpESVlxU3ZtX2tYbjJibUYybTBFOGhqLW5JY3BBaENsc2pLVU9CLV96SE9vc0dNdzhhYmNHUFhuVzVwemZHbWRZckE2ZXRhaWdrRG12Wmc?oc=5)
 

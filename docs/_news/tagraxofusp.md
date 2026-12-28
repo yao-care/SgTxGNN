@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tagraxofusp. 10 predicted indications."
 permalink: /news/tagraxofusp/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-28
 ---
 
 # Tagraxofusp News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Tagraxofusp?">
-<strong>Tagraxofusp</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Tagraxofusp</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tagraxofusp with the latest 
 <p><a href="{{ '/drugs/tagraxofusp/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Cystic Schwannoma of the Lesser Omentum Mimicking Mucinous Cystic Neoplasm With a Negative Beak Sign and a Positive Sliding Sign - Wiley Online Library](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tM0Fpa0s4VmVBbXhiOU5TZUpwanBjbnd3WWoyREVWemdHWjNxTUVmZXBCcWdBXzUtZFRHSGpQUkhEZmxTM01LblQ3a2J2MkRkRzhoZEowX2F6MHFlVkRiSzRWYXJUa0x6NWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neoplasm</span> <span class="news-indication-tag">cystic neoplasm</span> <span class="news-indication-tag">schwannoma</span>
+
+<span class="news-basis">Link: “cystic neoplasm” → predicted indication “cystic neoplasm” (L5)</span>
+
+Source: [Wiley Online Library](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tM0Fpa0s4VmVBbXhiOU5TZUpwanBjbnd3WWoyREVWemdHWjNxTUVmZXBCcWdBXzUtZFRHSGpQUkhEZmxTM01LblQ3a2J2MkRkRzhoZEowX2F6MHFlVkRiSzRWYXJUa0x6NWc?oc=5)
+
+---
 
 ### [A Pancreatic Neuroendocrine Tumor Mimicked a Cystic Neoplasm](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
 

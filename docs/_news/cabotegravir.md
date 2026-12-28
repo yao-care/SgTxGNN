@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabotegravir. 5 predicted indications."
 permalink: /news/cabotegravir/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Cabotegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Cabotegravir?">
-<strong>Cabotegravir</strong> currently has <strong>48 news articles</strong>, with 5 predicted indications.
+<strong>Cabotegravir</strong> currently has <strong>49 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Cabotegravir with the latest
 <p><a href="{{ '/drugs/cabotegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [How to Lower Your Infection Risk With Rheumatoid Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
+
+---
+
+### [Virtual Reality Improves Illness Perception in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+---
 
 ### [Older Hospitalized People With HIV Had More Multimorbidity in Chongqing](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcXh6MkpHNVN5bThXXzBpSXlNT0JickY1M256dlp3ZTVjZzNaa3RkNy1mTmM3OEpLeG9ZbG0zaC1fSVhzcmdYWjdiT0xkbC1fZVR0ZkFGeUNxN0NxTGtvOWNsWktIWWlWMUc5SUJuSmFQbURGQVdwY1dfZmVSZHZVOF9KamJZQWdnZzYyTm4xVGZIQkZpUlE2anlTVU4?oc=5)
 
@@ -506,16 +526,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZ
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
-
----
-
-### [Free or low-cost HIV/STI testing offered in Sacramento. Here’s where to go - Sacramento Bee](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pNEdUS2ZISk56UFo5RGhLeW1MdUtEV2wxOVFWWEliSGVONUstZHMzTlZybXd0Nnh2UnZUM2tuQU02aG9hOHVEZDNnbUd2aHZDY0d3TGt6Q1JrUUFJT1l2U00ya3ZoNVk2U3d5b3BoVldxY2VNYWU2eTZDVXE1NEHSAX9BVV95cUxOcU56cmJFWmFjaXBVV25id1NsNkV5YzdvVlhtU3RZbEVWS0prRkFiSmliRjhlS3dNWmZNODd4TEZiQl8yU2xULTJoeUJpWnZ4SUMyeDd5MnNyN21IeGZWb21kZm5SNWx5Q1JPdlpjMFdfRl9zVk9STEJIOG45Q0dR?oc=5)
-
-2026-11-28 <span class="news-indication-tag">hiv</span>
-
-<span class="news-basis">Link: “hiv” → original (approved) indication</span>
-
-Source: [Sacramento Bee](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pNEdUS2ZISk56UFo5RGhLeW1MdUtEV2wxOVFWWEliSGVONUstZHMzTlZybXd0Nnh2UnZUM2tuQU02aG9hOHVEZDNnbUd2aHZDY0d3TGt6Q1JrUUFJT1l2U00ya3ZoNVk2U3d5b3BoVldxY2VNYWU2eTZDVXE1NEHSAX9BVV95cUxOcU56cmJFWmFjaXBVV25id1NsNkV5YzdvVlhtU3RZbEVWS0prRkFiSmliRjhlS3dNWmZNODd4TEZiQl8yU2xULTJoeUJpWnZ4SUMyeDd5MnNyN21IeGZWb21kZm5SNWx5Q1JPdlpjMFdfRl9zVk9STEJIOG45Q0dR?oc=5)
 
 ---
 

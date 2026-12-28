@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 
 ## Related News (50)
 
+### [PHCC urges public to take precautions against winter respiratory illnesses | Gulf Times - Gulf Times](https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1Z6bkpoQkQwUDdXeU5vVTV3VDlDOEVlcTRrOWJsTGdEeS1qa3djeUZjbm04VjRLTVYwcEFEbGxoejhsTjlqUFk5dzZfRlJ1SU1jaHRHdzYwWUV4OEUwczNQc0NObUVaSFdMMGNGSG9SUVl2c002cHNncXdsaDNrNG5mY2hacFRtaUk0cTV2QzQ2UmR2N183dkNXQVVKNU9mUnVwSmZDUW03cWl4eEtCVFlTRGJmMXkyN3NlOHJzd9IBxAFBVV95cUxQZGpUMDAwSllfbVZWbHlnN2xZeHhtWTB3ZHZ5ZzVxb2puM1loTFBiYXFBdlo2dkhib2RORWtTbUgybV9fUF9QRGREUjhrZHN6LVZyZDR1MGQ0aGhxRE9rVHo1a2psSEF5dk5QTFdXYTBMclZKYlA5amJDcE5FLXhUS0FCTWJXZTN5VXFQRVd5RDJma3VMRU0ybUJPZW9kYno1NkFHR0c2S0tDU2ZHT1lxdzlUTVpxUkpHMHZrNXoxTndLUUpr?oc=5)
+
+2026-12-27 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Gulf Times](https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1Z6bkpoQkQwUDdXeU5vVTV3VDlDOEVlcTRrOWJsTGdEeS1qa3djeUZjbm04VjRLTVYwcEFEbGxoejhsTjlqUFk5dzZfRlJ1SU1jaHRHdzYwWUV4OEUwczNQc0NObUVaSFdMMGNGSG9SUVl2c002cHNncXdsaDNrNG5mY2hacFRtaUk0cTV2QzQ2UmR2N183dkNXQVVKNU9mUnVwSmZDUW03cWl4eEtCVFlTRGJmMXkyN3NlOHJzd9IBxAFBVV95cUxQZGpUMDAwSllfbVZWbHlnN2xZeHhtWTB3ZHZ5ZzVxb2puM1loTFBiYXFBdlo2dkhib2RORWtTbUgybV9fUF9QRGREUjhrZHN6LVZyZDR1MGQ0aGhxRE9rVHo1a2psSEF5dk5QTFdXYTBMclZKYlA5amJDcE5FLXhUS0FCTWJXZTN5VXFQRVd5RDJma3VMRU0ybUJPZW9kYno1NkFHR0c2S0tDU2ZHT1lxdzlUTVpxUkpHMHZrNXoxTndLUUpr?oc=5)
+
+---
+
 ### [How Climate Change Is Contributing to Kashmir’s Growing Respiratory Health Burden - Ground Report](https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2VCMC1UaEVLMy1NdDVDZDhiNzdxaWZnbVNIMFFDYjhGQVMyLV9COTNmLXdWaFhIYy1xRklvT0labnloOXBrVHZPalVNMlFhMElta2s0b1FOaHc1VmFBdFJmS3UzWjVNeGQxRzN2NDZ0NGxOWXpYa3FuRC02YzVWb2Q5VXJsb0hjQjVZMlBxa3BxWjJDYnpISmVsVWIzZFJp?oc=5)
 
 2026-12-27 <span class="news-indication-tag">respiratory</span>
@@ -42,6 +52,16 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Ground Report](https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2VCMC1UaEVLMy1NdDVDZDhiNzdxaWZnbVNIMFFDYjhGQVMyLV9COTNmLXdWaFhIYy1xRklvT0labnloOXBrVHZPalVNMlFhMElta2s0b1FOaHc1VmFBdFJmS3UzWjVNeGQxRzN2NDZ0NGxOWXpYa3FuRC02YzVWb2Q5VXJsb0hjQjVZMlBxa3BxWjJDYnpISmVsVWIzZFJp?oc=5)
+
+---
+
+### [Russia temporarily shuts 564 schools in 47 regions as weekly cases of flu, COVID-19 and other respiratory infections cross 1.1 million mark - Education Times](https://news.google.com/rss/articles/CBMipwJBVV95cUxPaVBOYjV5cDZibENuYmdWdVRkcjRKN0Y5c3JrZF9KaXV3dDFKVl9OLUp1NnR0N19KWDc3Szg4UlhHS2xIOW5FRElDVzhua2VJSFR4RlBNU2xLMDRMVW1QSkwxMHJTMDU4d3BxZk9ILWtvUFRiSEc5YmtXZ3hVanZjSENzd3hweHR2WVhMQWdKOWROemJVSUozemVNVU10R002blZzYkhhM19GZkhHU09OQXk0VFhSN1lWUTVaZHc1eDNqOHlpRkRMdm1uOVdPOGdaRVpEdDFhZFplTkhwZHFCTFhDQXpaR3VrN0lyeElEMzVDdTJVYlJJMWRNck5xZUJ2YUJYZUc4dXRhblBianVJanpGMG9MeVlId3RfU2dzejVBcE1HTUsw0gGsAkFVX3lxTE80VW5uNS1GT3I4a01UQnQ2cTRKZl9McEpLUTN1WF9ERDdsUjBfb0R1UFNDY3o1RF9DcmtlVUdYNzFJanVrRzZhSjZZbmpvbkF1V1BXRmJFMkdvZDZXOGdwXzdmNWQ3eTBkbmJLWmFmTGxoR0pxZG50Y3FMVnpyYVQ5Yms0YzlaR3RvYW9jbG1VeHJpR0M4MENPdXY0VFZTQVZNcW9mQ3R6WExfTnU3TThhZ3RURDZMZ2JHUFdzYTBlU1FWcnRES3RzUzh1LVo5cUN0ZlZBX2U1VTRHb1VVWVl6bWtJZEtaMC14Y3BEa1VuSXZyNm93bmNnSDA3ZkJ2U083aWthdzVlSnN2VERoNUtzVHJNNE80bHlqWHZha0F5VEYwZXpaZW1Gd0czaw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Education Times](https://news.google.com/rss/articles/CBMipwJBVV95cUxPaVBOYjV5cDZibENuYmdWdVRkcjRKN0Y5c3JrZF9KaXV3dDFKVl9OLUp1NnR0N19KWDc3Szg4UlhHS2xIOW5FRElDVzhua2VJSFR4RlBNU2xLMDRMVW1QSkwxMHJTMDU4d3BxZk9ILWtvUFRiSEc5YmtXZ3hVanZjSENzd3hweHR2WVhMQWdKOWROemJVSUozemVNVU10R002blZzYkhhM19GZkhHU09OQXk0VFhSN1lWUTVaZHc1eDNqOHlpRkRMdm1uOVdPOGdaRVpEdDFhZFplTkhwZHFCTFhDQXpaR3VrN0lyeElEMzVDdTJVYlJJMWRNck5xZUJ2YUJYZUc4dXRhblBianVJanpGMG9MeVlId3RfU2dzejVBcE1HTUsw0gGsAkFVX3lxTE80VW5uNS1GT3I4a01UQnQ2cTRKZl9McEpLUTN1WF9ERDdsUjBfb0R1UFNDY3o1RF9DcmtlVUdYNzFJanVrRzZhSjZZbmpvbkF1V1BXRmJFMkdvZDZXOGdwXzdmNWQ3eTBkbmJLWmFmTGxoR0pxZG50Y3FMVnpyYVQ5Yms0YzlaR3RvYW9jbG1VeHJpR0M4MENPdXY0VFZTQVZNcW9mQ3R6WExfTnU3TThhZ3RURDZMZ2JHUFdzYTBlU1FWcnRES3RzUzh1LVo5cUN0ZlZBX2U1VTRHb1VVWVl6bWtJZEtaMC14Y3BEa1VuSXZyNm93bmNnSDA3ZkJ2U083aWthdzVlSnN2VERoNUtzVHJNNE80bHlqWHZha0F5VEYwZXpaZW1Gd0czaw?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeW
 <span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2dscVpVOHdKa052am1qZVlrYTk4R1NRR1FrRWZIUDRqLXB1ODRRWmRZeWlfV1MxbklYbHcyZ2RyNnp3UmhuaHNXMFlLcXFpTTlkcTFNaURXcWloUVJ5eTZmZHpsdjVVVTVrSmUta3pzb3dNaVE2M0NDUXVrZTRZcE50SFFTTU5KNkNaLXoydw?oc=5)
-
----
-
-### [MHRA recalls asthma and COPD tablets over seizure 'increased risk' - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
-
-2026-12-17 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">seizure</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
-
----
-
-### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
 
 ---
 

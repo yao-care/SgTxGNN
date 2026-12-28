@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Cabazitaxel News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 </div>
 
 ## Related News (50)
+
+### [How to Lower Your Infection Risk With Rheumatoid Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
+
+---
+
+### [Virtual Reality Improves Illness Perception in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+---
 
 ### [Breast Cancer Case Links Extreme Leukocytosis to Tumor Burden](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmF3XzRSV1YyM0ozZEtNUEVSNDhpaXE4ZHczRkdCdEVpeDFyTmREUXJ5SjJYcVBpTG5IWUhDQkNoUUpIQ1FTWi1HVzJLU1p4NW5SWHY4ZkhLNnhpcU5RMTlwaHdDYkpDanBKSEd6WFV6dmc1MjZBWXlzOHVNejRzVWNuN0F5ck9SQTE3dVV2QQ?oc=5)
 
@@ -521,26 +541,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcGJmZHRGc
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [UCLA Health](https://news.google.com/rss/articles/CBMinAFBVV95cUxOd2ZwcmhLa21WMlFLc2xRLWhhNDFmWGhqb24yaVZlYVRjSGFRUGNlTXRLdVVPZ2JtTDI3dUFHWG5ZQmRPSVRHekZPVHFHTnNVMUpqQ1F1MHUtYnQ5LWdtbElkTnJvX01yWlBXMW0wcXBHcndhTXpVYmFkcXo4SVhyY3ZQTUdSU015X3A0TGM4MTd1QjFpbnpjRFp4bE8?oc=5)
-
----
-
-### [Dr Kalinsky on Expert Consensus and Evolving Questions in Breast Cancer Management](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3ExaU94OFJTZjgwODNicFM0dHVoYlpLZzhuLWRmdkI5SGtaWUlnQTJwT3NYbWtVeldFZExYcERyT0VrZFB3NTVnMUFGUC14NUlabUhQTWZ0TjhkNFIyb0U5eUhmcVZkOV9wRHdkbWpEUXF1RVlJR1NaMUJwbGp2M2ZCd3JVSU5abFNnY1FoVXlZc1ZTbXp3TWJiQUxpeWxFS2RZMjV0STBQdjRKSEpDQw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3ExaU94OFJTZjgwODNicFM0dHVoYlpLZzhuLWRmdkI5SGtaWUlnQTJwT3NYbWtVeldFZExYcERyT0VrZFB3NTVnMUFGUC14NUlabUhQTWZ0TjhkNFIyb0U5eUhmcVZkOV9wRHdkbWpEUXF1RVlJR1NaMUJwbGp2M2ZCd3JVSU5abFNnY1FoVXlZc1ZTbXp3TWJiQUxpeWxFS2RZMjV0STBQdjRKSEpDQw?oc=5)
-
----
-
-### [University of South Alabama investigators awarded grants to advance breast cancer research](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VR2s2NXpEYlF5bVpISTh1dzkwcGV3Wjc3LXhRbWRJSm5lT0xHZnVoVGhkbmI5d3ZNNjRmNFlMRnpHVzdEd3dBSFoteC05U1IyQUIweGxYZ1U4NGxB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VR2s2NXpEYlF5bVpISTh1dzkwcGV3Wjc3LXhRbWRJSm5lT0xHZnVoVGhkbmI5d3ZNNjRmNFlMRnpHVzdEd3dBSFoteC05U1IyQUIweGxYZ1U4NGxB?oc=5)
 
 ---
 

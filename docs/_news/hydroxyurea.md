@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Hydroxyurea News
@@ -450,6 +450,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSTZJMkMtWmpNO
 
 ---
 
+### [FDA Grants Priority Review to mRNA-Based Melanoma Therapy - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNalA4OVZTYnFwR095dlNtbHpqRWdGRjBfY2VRLUxFVU9yVFdYMnFvQXh6cWx5V0hvRXd1UDY2aHBzQkNOZ2JwNXkzZVFJVlY5WWE1a19EdEF3S3l4VEtqREJvM1JJaXdYR0Z6V2RPUjBQNDVKX0piTkRiRlI4Mk42SFZ4SnpCY1plbkFUTXdnRG5BNkcyOEZseVJlSQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNalA4OVZTYnFwR095dlNtbHpqRWdGRjBfY2VRLUxFVU9yVFdYMnFvQXh6cWx5V0hvRXd1UDY2aHBzQkNOZ2JwNXkzZVFJVlY5WWE1a19EdEF3S3l4VEtqREJvM1JJaXdYR0Z6V2RPUjBQNDVKX0piTkRiRlI4Mk42SFZ4SnpCY1plbkFUTXdnRG5BNkcyOEZseVJlSQ?oc=5)
+
+---
+
 ### [Merck and Moderna Get FDA Priority Review for Melanoma Combo](https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGRyMTNXdGROVkplX3VKby02aDJkSV8xSTNuRFhMajZoNS1SUGc1NG1xcDgwQ1VDUHVTNEdjdEpmc3ozNms1NGMyQ24zdWVFTW1YbWJtUEswLWxTQ1VnQU5GQ2tuaWhFamtGNmlESEtlMVhOcUNjT2lNdGk2OUVJTUJkSWtJd3FVSk51UzQtR2ZBcDFUMTNxVWNwcmJDbF9lelJVdEVuaHJiLTdLUWt0eXRHN2lCTklobHc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">melanoma</span>
@@ -527,16 +537,6 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVnNqb
 <span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwJBVV95cUxORFpjbGRzbzVveGJOQlhGZ1VBVVdQX3lTQkZnZ1V4YzZMNFA5TmF5REp6aW16UGpUNDlTcG8yUEJnY1FnTkJPZlpJd3NtYzV6Ym9CbEdkZGp3VVZfc19qRXBOXzljRjBiQXF4NWxkeHpYb0VwSFNUc1pMTWFURG5EenVVSWRkVXNUSFFvTUhYRF9kVnd5dF9QZ0hfcWJaeHBCeHJzb2dVR0JNMGV5SnplbkhvdmRqbTQ5WXdnUmRpcU8tZlBvMzR0emtHcGo3a05pLVlTa19YM1I5ZDdzU3dNaURUUXg2aXphWmZaMGkwVXdibzVFT210S0pOYVhEUnJRVjQ0NnlfT25lN1l5RWVyZ0o1Z1Z1Y3dkQVhGRHZxQjVVSU5KV2ZiWE5palpDZHpXWGVTWGhMVQ?oc=5)
-
----
-
-### [T-DXd, ADCs and Trial Access in Breast Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0hpSkdnd3pxRDJtSnZ4TkgtdDVXSTZXVHJ6em93dzhGdEpqMHRkTDFNVV9GRHU4eFZDWnh3YmlqM2xMQmM5OHFFUzdjcFJpanlUcGlEYVIwSzJMUjZVaEtBcVRBYi03dWdQZm13UFJENUhRRzluVnEta29PQ2U1VExKUWkzOGc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0hpSkdnd3pxRDJtSnZ4TkgtdDVXSTZXVHJ6em93dzhGdEpqMHRkTDFNVV9GRHU4eFZDWnh3YmlqM2xMQmM5OHFFUzdjcFJpanlUcGlEYVIwSzJMUjZVaEtBcVRBYi03dWdQZm13UFJENUhRRzluVnEta29PQ2U1VExKUWkzOGc?oc=5)
 
 ---
 

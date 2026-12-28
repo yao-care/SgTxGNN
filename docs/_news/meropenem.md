@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Continuous Local Antibiotic Perfusion for Mycobacterium abscessus Complex Patellar Osteomyelitis and Septic Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">septic arthritis</span>
+
+<span class="news-basis">Link: “septic arthritis” → predicted indication “bacterial arthritis” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
+
+---
 
 ### [mRNA Influenza Vaccines, Lyme Disease, and the 2027 Vaccine Outlook - Patient Care Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxPeS1uUTAzcVhpVU9kVUphbkRfMEVmMmhLYzNoazNjazQxaWkxSkZVMDROS0NGZ0VubE1GdkNBUkItaldHcnhEWk85cUlBdDNJNWk2OURsWGNlMHFCYXU5akM4UUQzSllUSC1BUnRrNlFJYk9JdVZLZWdEZ1p6ZldBQnJMcERXWlZMeUUxUE5GeWVEc0gzWC1zYlF2VXZQTHR1aW5EdG4zcw?oc=5)
 

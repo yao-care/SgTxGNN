@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceritinib. 9 predicted indications."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-28
 ---
 
 # Ceritinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Ceritinib?">
-<strong>Ceritinib</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Ceritinib</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [FDA Rejects Ivonescimab Application for EGFR-Mutant Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
+
+---
 
 ### [Meta-analysis Links PCI to Fewer Brain Metastases in Extensive-Stage SCLC](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1FHbjgwRFRVYUlIYUZUUjYtQkFjZ0JHTEdYWjFqbmNLek9sa1d6Y0RMbWMzZ0Q1ZTRTVzRadE1lR3hqaHRqQ3NJNzU3QWt0ekFZZDVmRmpDeWY0alBOY1pkTnlzeThJQWpxZVUxZEdfXzViaUVJX3BDLUptRWtSZHZhc29fai1lUjJzb1Ayd0JNTUFOVDM3b2FROHp3YWM?oc=5)
 

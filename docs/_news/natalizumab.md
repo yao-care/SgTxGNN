@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Natalizumab News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [People With This Skin Condition May Have Undiagnosed Heart Damage](https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0g2SWF2Rmx3VTltekdyV3l5ekFWN09QMzVIakFnMkRGSG1NTDh3aWRaX01sVVVnckg1N1hmbkpmamI3eDRWcHRIalZLYmF0RzRNVndPcUtDNV8yY2U4a016TnZIRVRPbmJEYV9FeGpsbkFSZGNZaHZ5Z2dnX1d3ejhHVEZ6ZUE5MTIyeDJpZ1JLZk9MaW5zQW9Jd09nckFJUUVJZXVOVjNXV2lPY2RhZDdyaUxMTDM5cmdhNzIyb3ptUlhu?oc=5)
+
+2026-12-26 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L4)</span>
+
+Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0g2SWF2Rmx3VTltekdyV3l5ekFWN09QMzVIakFnMkRGSG1NTDh3aWRaX01sVVVnckg1N1hmbkpmamI3eDRWcHRIalZLYmF0RzRNVndPcUtDNV8yY2U4a016TnZIRVRPbmJEYV9FeGpsbkFSZGNZaHZ5Z2dnX1d3ejhHVEZ6ZUE5MTIyeDJpZ1JLZk9MaW5zQW9Jd09nckFJUUVJZXVOVjNXV2lPY2RhZDdyaUxMTDM5cmdhNzIyb3ptUlhu?oc=5)
+
+---
 
 ### [Why Topicals Aren't Enough for Moderate-to-Severe Plaque Psoriasis, with Omar Noor, MD - Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkRIclg3eUtsZ3hfQjluWHNKcU5vOWVyYlpNX3gxcENhbzBuNmZBcXNGVzJvLUFSMmdPVWI5ZE1TU3RaSUttSzgtVVZ4S2t0Z0ZvSDVFU2d1c3ZwY2xfWTUtZjAyYld4Nk1HZmFTOWZuWWtJTlQxNXEtUTVjbE83amlrTHJRdkppNGh1OVRVT1Z2Tkt3QWg4LVdiaGFvTldXX21Zc2FaQQ?oc=5)
 
@@ -526,16 +536,6 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXhrb2pma
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [Pluang](https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3lmbmdaekVHc28ydTdOcGFMV1drdWlKQVR4Q0ZxYkxxTjJzR2E3ZWJNeW9OS09nNnd2dTdJemc2OUR4Zi1FalBockNnek9aMVJpTi1GSF9MMWppYXJBYjZrSHlHSVhndmFZRl8wOWFDUXIxdWg4Y0tQOER5NjlXd0R6Nk1QM2x4V2NWajBBb1c?oc=5)
-
----
-
-### [Plaque Psoriasis Treatment Market Set to Reach US$32.02 billion](https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3QyV3UxUFJ3T1djUkptUGQtUVNkbU5kQWUzY0dUdFdqYmdhWmtkaS1jNEpvWnd3emlVWDlheGNUeXlzamlOaEhJRURRdUVFWDk2MU9QcWpjUkdyTDdoRHVJd2ZtZXVpaTVhOFQzRU9qdjZ4bWIweFBNaFI5Q21hQjRRZXVGdjQxOXJhV1UtalVrOXNfRXZqalRoUHRkeVo1?oc=5)
-
-2026-12-14 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3QyV3UxUFJ3T1djUkptUGQtUVNkbU5kQWUzY0dUdFdqYmdhWmtkaS1jNEpvWnd3emlVWDlheGNUeXlzamlOaEhJRURRdUVFWDk2MU9QcWpjUkdyTDdoRHVJd2ZtZXVpaTVhOFQzRU9qdjZ4bWIweFBNaFI5Q21hQjRRZXVGdjQxOXJhV1UtalVrOXNfRXZqalRoUHRkeVo1?oc=5)
 
 ---
 

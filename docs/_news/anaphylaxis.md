@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "anaphylactic reaction (anaphylaxis) News"
+title: "severe allergic reaction (anaphylaxis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaphylactic reaction (anaphylaxis). 22 articles, 6 related drugs."
+description: "Health news about severe allergic reaction (anaphylaxis). 25 articles, 6 related drugs."
 permalink: /news/anaphylaxis/
 last_modified_at: 2026-12-28
 ---
 
-# anaphylactic reaction (anaphylaxis) News
+# severe allergic reaction (anaphylaxis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about anaphylactic reaction (anaphylaxis)?">
-<strong>anaphylactic reaction (anaphylaxis)</strong> currently has <strong>22 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about severe allergic reaction (anaphylaxis)?">
+<strong>severe allergic reaction (anaphylaxis)</strong> currently has <strong>25 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “anaphylactic reaction” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “severe allergic reaction” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “anaphylactic reaction�
 </ul>
 </div>
 
-## Related News (22)
+## Related News (25)
+
+### [Person experiencing severe allergic reaction in Vista, Vista CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
+
+---
 
 ### [Patient having anaphylactic reaction and seizures in Quakertown, Quakertown PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOY09zaGRTSTFQS1pONnVOZFpjd1dfLXN0OGdkeWJiSnlfVHdKTzJfemc1UDEzZV9ZWnl4U25ad3dfRWxqZDdNNW16NDhzMXpaR3FFUGF6YkV0NVNJdnpWY2xYVUNaVHZZZE5MdTV5eXRuc0FBcENrMXF5NF9rVWtNaW5FQXZ3UFJFS2swbUJxc2hYNEMxTGtGUzRlWVhIVUZSdGxkYm5MQVFPSTRaODd6N055b2tFUVdzdlN6TjZyM3ZhX3dIRXpxR2JNbnVYTHc?oc=5)
 
@@ -96,6 +104,22 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 2026-12-24
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9MVzZwRWliM2drZmtFY214ckVLT1ZMU3E2S3YyV1pZdkItOWlUNndHUUZLVUNpdkVvYUxJQzRQc3FUbmN5d3hONUNNbzdqSUdxVFJaN3hkT2FzNHgyTjJ0ZFowYVQ1N09NUWExU1Vn0gFyQVVfeXFMTy1nc0pLQmZkN0M2WmR4YUliYndLNnVMYnFGSjdRT2dPV3pZdjlZMDExbF9IVmY4MXBRVmUxOThYaklNOHYxaFNWVm5IUEJlY2dtdjJOTGJrQTRNbzc1cER6RldtWE5OWTNuVmJidDJFZ3l3?oc=5)
+
+---
+
+### [Person suffering severe allergic reaction in Middleton, Middleton ID - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSEtnaEpwVFRkaFY1ekVoMkF2b25ZdmM5Q1lTSENPVlMyQVBzQUIzQ2FjcUxLTUpDSlFjWFRfd0VndGFwcWxqUUh0LV9NUC1TOWZ6aHRqNFpUcVVmOWF2Y05PU05sOHJUOFNweW1RVUd4Q0E4R09TMnVueUVKakpuRlp1Sm5mQ2VIR0VNVXdvN1NJNWhRNFlnMmpnTzNmSXF6enItcDI1TFlpWGFMY2JDcHpiT05LZWFpVGJSTXFlNDYxVUE?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSEtnaEpwVFRkaFY1ekVoMkF2b25ZdmM5Q1lTSENPVlMyQVBzQUIzQ2FjcUxLTUpDSlFjWFRfd0VndGFwcWxqUUh0LV9NUC1TOWZ6aHRqNFpUcVVmOWF2Y05PU05sOHJUOFNweW1RVUd4Q0E4R09TMnVueUVKakpuRlp1Sm5mQ2VIR0VNVXdvN1NJNWhRNFlnMmpnTzNmSXF6enItcDI1TFlpWGFMY2JDcHpiT05LZWFpVGJSTXFlNDYxVUE?oc=5)
+
+---
+
+### [Man has severe allergic reaction with eye pain in Clearfield, Clearfield UT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYm40LUZSM1ZfZ0EzMVRZcmVNbmpDR1I4WFNyc1Myd1M1dlcyT0lxNXNrVmF5WUwzbjhoV1IwcHVCVVlPZjRUbWd1RTJycDFGMFRkSWVQd01xOTN1NmM1RnNCcTZKM1JENnZqdnU5dGVGckRGQlo5N0JkdzE2S2loc3U2Y2hIa0E4SzRTVTh2ZExoRjFYamEwQXdOQWpMWTFGdG5HUDF1QXFYbkVvSVVrUmxlYmF3UlBVTHdaaWtHQlo5bjZrT05FeDI3elc?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYm40LUZSM1ZfZ0EzMVRZcmVNbmpDR1I4WFNyc1Myd1M1dlcyT0lxNXNrVmF5WUwzbjhoV1IwcHVCVVlPZjRUbWd1RTJycDFGMFRkSWVQd01xOTN1NmM1RnNCcTZKM1JENnZqdnU5dGVGckRGQlo5N0JkdzE2S2loc3U2Y2hIa0E4SzRTVTh2ZExoRjFYamEwQXdOQWpMWTFGdG5HUDF1QXFYbkVvSVVrUmxlYmF3UlBVTHdaaWtHQlo5bjZrT05FeDI3elc?oc=5)
 
 ---
 

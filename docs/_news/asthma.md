@@ -3,7 +3,7 @@ layout: default
 title: "airway (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about airway (asthma). 26 articles, 2 related drugs."
+description: "Health news about airway (asthma). 27 articles, 2 related drugs."
 permalink: /news/asthma/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about airway (asthma)?">
-<strong>airway (asthma)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
+<strong>airway (asthma)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “airway” and lists th
 </ul>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Animal Review Finds Luteolin Effects Vary Across Asthma Measures](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkR6Q1BGTFA2SjhPTzFPYTRNWUxFNURyYkc4UGRob0FIVjNZc1V4UXFFNlplN0JYZi1Pc1VZRnZGOHZCdXZzOVFWY2VxQ0p4Mm91MU1kcHlCWkpTbk1Hc0t4Rk5hcGN6UXVMNlVlcmRjQUU2eGVMYWVnOTRYSXVFSm1PV3d5VGR4U3NaQTJBWjZ3b28?oc=5)
 
@@ -45,6 +45,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOV
 2026-12-24
 
 Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5)
+
+---
+
+### [Man with asthma has difficulty breathing at Baldwin Towers, Baldwin PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxObk9JeG9PeFZLeXdCaEpkSmdwdEtuanRiYzhSZ04yVzRZQ1VfRHYtMm96M20zTFJyWHRWempwYXVyUVNZZ1BiMi05R2FlZzF4bnJJY1pGZ2dsSTNsQV9NQXZaU2lZenJ0a0dPc3NvbDdSRTIxRF9reS1TYTBfX01OX3NhQXlFdTBCNGw4eXNDRDJsUzROUm1QYk9EOEZQWVFQckFVRi1GQjNhaFkwTEdrNGpZTUREb1lpazhiZnBzV0FVZGNX?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxObk9JeG9PeFZLeXdCaEpkSmdwdEtuanRiYzhSZ04yVzRZQ1VfRHYtMm96M20zTFJyWHRWempwYXVyUVNZZ1BiMi05R2FlZzF4bnJJY1pGZ2dsSTNsQV9NQXZaU2lZenJ0a0dPc3NvbDdSRTIxRF9reS1TYTBfX01OX3NhQXlFdTBCNGw4eXNDRDJsUzROUm1QYk9EOEZQWVFQckFVRi1GQjNhaFkwTEdrNGpZTUREb1lpazhiZnBzV0FVZGNX?oc=5)
 
 ---
 

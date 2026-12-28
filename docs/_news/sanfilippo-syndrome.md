@@ -3,9 +3,9 @@ layout: default
 title: "sanfilippo syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sanfilippo syndrome. 5 articles, 1 related drugs."
+description: "Health news about sanfilippo syndrome. 6 articles, 1 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # sanfilippo syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about sanfilippo syndrome?">
-<strong>sanfilippo syndrome</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>sanfilippo syndrome</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “sanfilippo syndrome”
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [8-Year-Old American Girl Diagnosed With Childhood Dementia: What Is Sanfilippo Syndrome? - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmlnRHhPVzFkQXJoVk40Tzg5LVJkcGNFVmtSMk5vbGZqMDNZZE9IUDBiMjBzdmdWWUpDQU9UNWdmUXFGYTZqN3hKSWptWElrYU5fVHF3OHVmZDRWdnZsQVlGMHA0MDVtbktWNWJCZlNRVkNUeGpRbkZDeTFsU19lXzB2V2s1RFRUNkgzTmVnYV9JMHZDVGVOeG5LdHFFNGh2RENlMHBiTGQxeFdaZnBwZFJ5blF2RU04ekMxcWd3UUhoYVc0YzNnMGlPSDhycG8yTjljdThUVElaZ0J2?oc=5)
+
+2026-12-28
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmlnRHhPVzFkQXJoVk40Tzg5LVJkcGNFVmtSMk5vbGZqMDNZZE9IUDBiMjBzdmdWWUpDQU9UNWdmUXFGYTZqN3hKSWptWElrYU5fVHF3OHVmZDRWdnZsQVlGMHA0MDVtbktWNWJCZlNRVkNUeGpRbkZDeTFsU19lXzB2V2s1RFRUNkgzTmVnYV9JMHZDVGVOeG5LdHFFNGh2RENlMHBiTGQxeFdaZnBwZFJ5blF2RU04ekMxcWd3UUhoYVc0YzNnMGlPSDhycG8yTjljdThUVElaZ0J2?oc=5)
+
+---
 
 ### [David Walline on funding research for a Sanfilippo Syndrome cure for daughter Elle. - The Detroit News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTFAzT0R3YzZVUVBuMk8zYVFPZjNib0lVTENVWTlZX0dmX01xbzBZUG12bzM5U0dvMTkwU01VM053SHllb2lHWFdhTklTNVEtMG5tMlZzdDNSNXdHSk16WHFMSERYQjkwc2RXQ3pLdVlzYzZRck5hVWpCY1dKNHZIQWdrVVNXNzUzQUxubW85VHFMRjVKZ3JMMDA1WUVXOUZqNFBKRmZJZ3NsYm9DcFdmeGNPbndZVUR5X1ZnUm9EQ01fZjJXdmQzYmVDQlN6clJZSVhyNnZqbFBqYkp5T01rek5EaW1DMzdKZVRPYQ?oc=5)
 

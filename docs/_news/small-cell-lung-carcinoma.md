@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "SCLC (small cell lung carcinoma) News"
+title: "small cell lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about SCLC (small cell lung carcinoma). 32 articles, 8 related drugs."
+description: "Health news about small cell lung cancer (small cell lung carcinoma). 33 articles, 8 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-28
 ---
 
-# SCLC (small cell lung carcinoma) News
+# small cell lung cancer (small cell lung carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about SCLC (small cell lung carcinoma)?">
-<strong>SCLC (small cell lung carcinoma)</strong> currently has <strong>32 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
+<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>33 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “SCLC” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “small cell lung cancer” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “SCLC” and lists the 
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [FDA Rejects Ivonescimab Application for EGFR-Mutant Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
+
+2026-12-26
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
+
+---
 
 ### [Meta-analysis Links PCI to Fewer Brain Metastases in Extensive-Stage SCLC](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1FHbjgwRFRVYUlIYUZUUjYtQkFjZ0JHTEdYWjFqbmNLek9sa1d6Y0RMbWMzZ0Q1ZTRTVzRadE1lR3hqaHRqQ3NJNzU3QWt0ekFZZDVmRmpDeWY0alBOY1pkTnlzeThJQWpxZVUxZEdfXzViaUVJX3BDLUptRWtSZHZhc29fai1lUjJzb1Ayd0JNTUFOVDM3b2FROHp3YWM?oc=5)
 

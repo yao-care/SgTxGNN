@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Procaine?">
-<strong>Procaine</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
+<strong>Procaine</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (46)
+
+### [Person experiencing severe allergic reaction in Vista, Vista CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
+
+---
 
 ### [Patient having anaphylactic reaction and seizures in Quakertown, Quakertown PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOY09zaGRTSTFQS1pONnVOZFpjd1dfLXN0OGdkeWJiSnlfVHdKTzJfemc1UDEzZV9ZWnl4U25ad3dfRWxqZDdNNW16NDhzMXpaR3FFUGF6YkV0NVNJdnpWY2xYVUNaVHZZZE5MdTV5eXRuc0FBcENrMXF5NF9rVWtNaW5FQXZ3UFJFS2swbUJxc2hYNEMxTGtGUzRlWVhIVUZSdGxkYm5MQVFPSTRaODd6N055b2tFUVdzdlN6TjZyM3ZhX3dIRXpxR2JNbnVYTHc?oc=5)
 
@@ -161,6 +171,26 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
 
 Source: [citybuzz -](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3RZRlVacmVjVE1nUFdHWlpuSEhPZEdhMnNDVFp3dE5sNXpaeFF6WWJQN0hzRHNvU2lZMzk5YXg2VWRfR1hfdDJiaUZnbzByVFQtVDBBX2hzakVMZXlZb1JEVnVLMC03UW5EVDVqSGo3bzNVbDA5QjNUZm9mRzVUdkVMU2ZiVzJ4SG5NRjV0N0NjcTh3QnZVNTJoeDFWY3dybnpITUJidVppeFJJVjNvQUpFX2p3dk9kMkE?oc=5)
+
+---
+
+### [Person suffering severe allergic reaction in Middleton, Middleton ID - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSEtnaEpwVFRkaFY1ekVoMkF2b25ZdmM5Q1lTSENPVlMyQVBzQUIzQ2FjcUxLTUpDSlFjWFRfd0VndGFwcWxqUUh0LV9NUC1TOWZ6aHRqNFpUcVVmOWF2Y05PU05sOHJUOFNweW1RVUd4Q0E4R09TMnVueUVKakpuRlp1Sm5mQ2VIR0VNVXdvN1NJNWhRNFlnMmpnTzNmSXF6enItcDI1TFlpWGFMY2JDcHpiT05LZWFpVGJSTXFlNDYxVUE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSEtnaEpwVFRkaFY1ekVoMkF2b25ZdmM5Q1lTSENPVlMyQVBzQUIzQ2FjcUxLTUpDSlFjWFRfd0VndGFwcWxqUUh0LV9NUC1TOWZ6aHRqNFpUcVVmOWF2Y05PU05sOHJUOFNweW1RVUd4Q0E4R09TMnVueUVKakpuRlp1Sm5mQ2VIR0VNVXdvN1NJNWhRNFlnMmpnTzNmSXF6enItcDI1TFlpWGFMY2JDcHpiT05LZWFpVGJSTXFlNDYxVUE?oc=5)
+
+---
+
+### [Man has severe allergic reaction with eye pain in Clearfield, Clearfield UT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYm40LUZSM1ZfZ0EzMVRZcmVNbmpDR1I4WFNyc1Myd1M1dlcyT0lxNXNrVmF5WUwzbjhoV1IwcHVCVVlPZjRUbWd1RTJycDFGMFRkSWVQd01xOTN1NmM1RnNCcTZKM1JENnZqdnU5dGVGckRGQlo5N0JkdzE2S2loc3U2Y2hIa0E4SzRTVTh2ZExoRjFYamEwQXdOQWpMWTFGdG5HUDF1QXFYbkVvSVVrUmxlYmF3UlBVTHdaaWtHQlo5bjZrT05FeDI3elc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYm40LUZSM1ZfZ0EzMVRZcmVNbmpDR1I4WFNyc1Myd1M1dlcyT0lxNXNrVmF5WUwzbjhoV1IwcHVCVVlPZjRUbWd1RTJycDFGMFRkSWVQd01xOTN1NmM1RnNCcTZKM1JENnZqdnU5dGVGckRGQlo5N0JkdzE2S2loc3U2Y2hIa0E4SzRTVTh2ZExoRjFYamEwQXdOQWpMWTFGdG5HUDF1QXFYbkVvSVVrUmxlYmF3UlBVTHdaaWtHQlo5bjZrT05FeDI3elc?oc=5)
 
 ---
 

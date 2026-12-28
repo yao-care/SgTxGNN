@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paliperidone. 9 predicted indications."
 permalink: /news/paliperidone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Paliperidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Paliperidone?">
-<strong>Paliperidone</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Paliperidone</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ This page combines the AI-predicted indications for Paliperidone with the latest
 <p><a href="{{ '/drugs/paliperidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (28)
+
+### [57-year-old male with schizophrenia transported to hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ0pxd0xJa0hNUTRHbUE3cFNZS0dWQmQ1TVI3eDVZLW90OGt4bXpTalJRbk0tN2NSWmN2TUFZT2lCQVljNHNpcmtHRWFIUU5oMHB1SUVIV1ZFRlV2cURzVEtkR2NJeXFndGxiMjBTcm1TWWROUTZkNkFBOFRkMllKWTdLel9DdjhiQXJXUHhuemxFR094enFzUWE1S1E5R1JVaVFNQkhTVmJScWRDNEtvdFRBMEctRHB1RzRGTlV3WlQyRGtaN3JEN0VkcXFJQkJl?oc=5)
+
+2026-12-28 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ0pxd0xJa0hNUTRHbUE3cFNZS0dWQmQ1TVI3eDVZLW90OGt4bXpTalJRbk0tN2NSWmN2TUFZT2lCQVljNHNpcmtHRWFIUU5oMHB1SUVIV1ZFRlV2cURzVEtkR2NJeXFndGxiMjBTcm1TWWROUTZkNkFBOFRkMllKWTdLel9DdjhiQXJXUHhuemxFR094enFzUWE1S1E5R1JVaVFNQkhTVmJScWRDNEtvdFRBMEctRHB1RzRGTlV3WlQyRGtaN3JEN0VkcXFJQkJl?oc=5)
+
+---
+
+### [Top 5 schizophrenia articles of 2026 - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGpIdmhlUWhYSVdYV2JFcHREc1ljMWtBeENvT1FKNEpxSjA5M1BIck9TWWFzeFdhdGxITDIwQ1h4U2pBQUQ4eXY5bXlOeFU2eGFnVV80ZlFaU1pRSERJckJDSkRsb215QldTbEtoV0lrUHZyRWRkTHktNWFpM0RnV1J2RFRzRUItR1NucQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGpIdmhlUWhYSVdYV2JFcHREc1ljMWtBeENvT1FKNEpxSjA5M1BIck9TWWFzeFdhdGxITDIwQ1h4U2pBQUQ4eXY5bXlOeFU2eGFnVV80ZlFaU1pRSERJckJDSkRsb215QldTbEtoV0lrUHZyRWRkTHktNWFpM0RnV1J2RFRzRUItR1NucQ?oc=5)
+
+---
+
+### [MPLT Schizophrenia Drug Hits Phase 2 Primary Endpoint](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVlJfY0xON2NhdHExbk5QWmh4NWFoUDQ3ckFCYlFtTnFOU20wd2lQV3cxT2lkR01nLWNiNjRVamFhVzhfWklha1VueDRzdUlfTkZMVDF6YUZFXzVXVC1oX2hQbVp5a29EM0dCZkxCNURIbnVNMVZPRWtNNV9sSDBlcTJpUUY1b3R0YjF2Q050NU9CWUhscS1j?oc=5)
+
+2026-12-28 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVlJfY0xON2NhdHExbk5QWmh4NWFoUDQ3ckFCYlFtTnFOU20wd2lQV3cxT2lkR01nLWNiNjRVamFhVzhfWklha1VueDRzdUlfTkZMVDF6YUZFXzVXVC1oX2hQbVp5a29EM0dCZkxCNURIbnVNMVZPRWtNNV9sSDBlcTJpUUY1b3R0YjF2Q050NU9CWUhscS1j?oc=5)
+
+---
+
+### [Scientists link weakened sense of smell to early brain changes in schizophrenia](https://news.google.com/rss/articles/CBMic0FVX3lxTFBKeTJ4bHdGaEJSN3F6c0ZYeUdRV2pEMWYwVWhxZXI2QVgzNWtFWm1LVWtxRlVQbjJNTGwxd2REUFlhVUJORXd1dEZKNEFNaEVWTW96a2NJRXZ0cERXMzd4UUMwNkdCdnVfTnBONU52WkFvNzQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [infohub.kz](https://news.google.com/rss/articles/CBMic0FVX3lxTFBKeTJ4bHdGaEJSN3F6c0ZYeUdRV2pEMWYwVWhxZXI2QVgzNWtFWm1LVWtxRlVQbjJNTGwxd2REUFlhVUJORXd1dEZKNEFNaEVWTW96a2NJRXZ0cERXMzd4UUMwNkdCdnVfTnBONU52WkFvNzQ?oc=5)
+
+---
+
+### [Mount Sinai develops brain-penetrating GRIA3 mRNA therapy for schizophrenia](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWFNLaS1zd1JSWEFEMkdZYVNhcmlXREJpT3BDY2h1eGppVjF2TmdFQWFlS2NsckJ6YVgydHFYOFUtamdUNFdiYTQySlZFQUl0bWtyZGtrbEQ3dUpvWHFJaG9ETWRPeHRXazRzc3NjRnUxVnFRUkp2Ymw0TFZ0UmFETE9PdV9KWVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWFNLaS1zd1JSWEFEMkdZYVNhcmlXREJpT3BDY2h1eGppVjF2TmdFQWFlS2NsckJ6YVgydHFYOFUtamdUNFdiYTQySlZFQUl0bWtyZGtrbEQ3dUpvWHFJaG9ETWRPeHRXazRzc3NjRnUxVnFRUkp2Ymw0TFZ0UmFETE9PdV9KWVE?oc=5)
+
+---
+
+### [Monica Says Shannon Brown Has Schizophrenia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNzI2TTVoRnZ3SnFpa0pTQldRNVR3ZnJNdldpUmw5UTRXVFROcU9QQU9rVW1RaDR1YURIa3ZwdUViOXRlTGVNeXljTE5yMi1hdVRFcjR2c2lYZWNLRWRrTHBhY1Njc2xqNWoxTXVfYUd3WHhDR3pUNkJZYWMweGpiTDA2c3FYdnJydTRXamY5M0x5a0ZFUmt0WWFjaUdoai1vSDZfc0hUaXdqWHB4RUE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNzI2TTVoRnZ3SnFpa0pTQldRNVR3ZnJNdldpUmw5UTRXVFROcU9QQU9rVW1RaDR1YURIa3ZwdUViOXRlTGVNeXljTE5yMi1hdVRFcjR2c2lYZWNLRWRrTHBhY1Njc2xqNWoxTXVfYUd3WHhDR3pUNkJZYWMweGpiTDA2c3FYdnJydTRXamY5M0x5a0ZFUmt0WWFjaUdoai1vSDZfc0hUaXdqWHB4RUE?oc=5)
+
+---
+
+### [Study links impaired sense of smell to potential early markers of schizophrenia](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kaDhCVVZ4eGpITWtkeThsRm4yV1hsUlViZFlCRWo0VXU3TTU5eWx4YnNkSHhpSHJid25mQzVjMGQ1S0d1N3VDSmcyVGFSTWNkY0pN?oc=5)
+
+2026-12-27 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kaDhCVVZ4eGpITWtkeThsRm4yV1hsUlViZFlCRWo0VXU3TTU5eWx4YnNkSHhpSHJid25mQzVjMGQ1S0d1N3VDSmcyVGFSTWNkY0pN?oc=5)
+
+---
 
 ### [Former Lakers Champion Shannon Brown’s Schizophrenia Diagnosis Revealed As Family Searches For Him - Fadeaway World](https://news.google.com/rss/articles/CBMixgFBVV95cUxNRG9FSjZJOWhlOUFweFVJTXVCSHRCUzZtUW9WS0NuYjItUUdZbU1LcElKSXR4OGFlbDdBTmV6bGlPanpJYUFPcEt2OGl1cEdGcDJrcUZLRFdYYmx4WWVVRDIxNmNaWWhBb0JiRFhSYXhmMDNjSU9NZkdBY2VQcjU2NDctOGNVVDFfQ0g5SWJUd25wLXFodjdfMkFEZWtRNXBwSVM5NzJmdXlYS3dyQ3R4UDVFUTJGZlJaX3YySFA5VmdTSFVrdlE?oc=5)
 

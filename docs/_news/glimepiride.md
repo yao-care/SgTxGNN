@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Glimepiride News
@@ -130,6 +130,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUNGcm
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjNDdsMVczdW9TUnlDYTRzWnJPUUdVN0h3Q1RmSnQ3aUd1MW00ZjNFU2ZuVkZvNzFzVE5yRmhUVUlxT1JLVm05UE15OEhsbEgtYkxDcHp5WVhrc3BmZ04zTWc5bGk2a1M2TUZtSzZ1LVVET0lKaS14S01wYXFjbzNmSXFPRXYtd3dnZDl4cktPZTRkaVE?oc=5)
+
+---
+
+### [Could skin changes be early signs of insulin resistance? | Tap to know more | Inshorts](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmpNYjlMdF83NlB5cjB6Q3ZEZ0E5eUU1c0laZTRTLURyX3NYSUFUQ2E0Z3RTY1BQeGFnNVQyZmxkZ1FxcW9MQThFZ1dUbGkwaFZkVVNXYlhMQzl2VFg3a29NaHlZMXpyTjdHcUdkdVNFZjFSUDdVblJISmlpVmpocFhPWFFrUG1wOTBSdi1QNUlHM3BCMm45TU83dE45Q1la0gGmAUFVX3lxTE1xWmljNG5FWm0tbGZwME1FVmlWRG9Gajl0U2JkZTlNRHNuSEVlN0MteWY2SWVjNF9EZWUxSDZQMDV5aVRzUWMyRGlrTS0tSnpMM0NFODNiaXBBUUM4ODlfSkEzcm9zc0dITGtxZlNRTmFPX3ZiNXZENVMwXzNYMjZVUlNzT0RDcHN5Y01UZU9PNG9GQVk1VVMyTGFzeTJmaTMxMGNvMlE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">insulin resistance</span>
+
+<span class="news-basis">Link: “insulin resistance” → original (approved) indication</span>
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmpNYjlMdF83NlB5cjB6Q3ZEZ0E5eUU1c0laZTRTLURyX3NYSUFUQ2E0Z3RTY1BQeGFnNVQyZmxkZ1FxcW9MQThFZ1dUbGkwaFZkVVNXYlhMQzl2VFg3a29NaHlZMXpyTjdHcUdkdVNFZjFSUDdVblJISmlpVmpocFhPWFFrUG1wOTBSdi1QNUlHM3BCMm45TU83dE45Q1la0gGmAUFVX3lxTE1xWmljNG5FWm0tbGZwME1FVmlWRG9Gajl0U2JkZTlNRHNuSEVlN0MteWY2SWVjNF9EZWUxSDZQMDV5aVRzUWMyRGlrTS0tSnpMM0NFODNiaXBBUUM4ODlfSkEzcm9zc0dITGtxZlNRTmFPX3ZiNXZENVMwXzNYMjZVUlNzT0RDcHN5Y01UZU9PNG9GQVk1VVMyTGFzeTJmaTMxMGNvMlE?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95c
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [NYOOOZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
-
----
-
-### [Vivoryon Therapeutics Raises EUR 7.0 Million Private Placement to Fund Varoglutamstat Phase 2b Study in Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeE1ZM3hhbzlIUVU0akJRcE1PakxQSGZpa3F5SnJvN1duZkJrckkwdHNpRHVEcEM0SHpkbXdsM1lFbkJwTWdCeEVSV21RNW5LblhJaDVHblNfbXZlNzNra0kxTFdPWGxGMnhqOThnNXpQYWVoTFg1dWdWcTdyTHBISUp4QnBIWU1ieEFZV2Y1b295QmtNQ1BDc25uQjF0ZTBJMTVxcmtpUnljaWRKS2xOOWNkT28xSGpabk9LeE9BaWRoc25RQ19FRTVSMGNZMUx5cFNXckVPMllQNVBDcmVlZ3g4OEh0cGg3SVV2NF91NTRpLWhjbnM1ajk4dw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [kalkine.co.uk](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeE1ZM3hhbzlIUVU0akJRcE1PakxQSGZpa3F5SnJvN1duZkJrckkwdHNpRHVEcEM0SHpkbXdsM1lFbkJwTWdCeEVSV21RNW5LblhJaDVHblNfbXZlNzNra0kxTFdPWGxGMnhqOThnNXpQYWVoTFg1dWdWcTdyTHBISUp4QnBIWU1ieEFZV2Y1b295QmtNQ1BDc25uQjF0ZTBJMTVxcmtpUnljaWRKS2xOOWNkT28xSGpabk9LeE9BaWRoc25RQ19FRTVSMGNZMUx5cFNXckVPMllQNVBDcmVlZ3g4OEh0cGg3SVV2NF91NTRpLWhjbnM1ajk4dw?oc=5)
 
 ---
 

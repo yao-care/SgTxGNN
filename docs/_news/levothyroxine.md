@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levothyroxine. 4 predicted indications."
 permalink: /news/levothyroxine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Levothyroxine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Levothyroxine?">
-<strong>Levothyroxine</strong> currently has <strong>18 news articles</strong>, with 4 predicted indications.
+<strong>Levothyroxine</strong> currently has <strong>17 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Levothyroxine with the lates
 <p><a href="{{ '/drugs/levothyroxine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [MediSave Limits Rise From 1 January 2027: Up to S$1,000 a Year for Chronic Care, Thyroid Conditions Added](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTndldmY4Wmo3RGEyQU5hdW0ydkJhMUtSQXJld0ZCeE9NWHA3WF8yQ2hFb09nT01xV0I2Z3FYUExobVIwT0hFTndhNEFOTVFURDFfSXlQQkt0NUt5dlRCbTdsSGUtN1BNZkZmb1kxOFd1U21FVUs3N25qWm5TTWhSNjB5Z3lZN2tpTWE4?oc=5)
 
@@ -205,16 +205,6 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRkh2
 <span class="news-basis">Link: “bilateral renal agenesis” → predicted indication “bilateral renal agenesis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMilAJBVV95cUxNeFVITjE0ejNoMi1NamxSVzlNejNyNEYxSDRJREJuWExZdFlqLVNTXzlMaFZHRC1KSHR5azR5TVFmYmhyajNYREVRdldvdnhTYTBzZndlQXRMU1NMR3pzTF9Hb2psYUNnYWY4WDZPMno4T1F4eW9oQlhaakhwR19Wa0dfRlAwWTFybWtEVGNJWDFqZzRMZmdyeUk5OHdkbWp4MmVEcWJuNlZEZ3VwTEJvMVZxbGFmMGt2OG1UMldZVlNRWTlQUy1wM2lMOGZvMFdoT2UydDNqLUhMbGVaMFZLaVhxQnR6RGk2ZHJHbEx4OVM3VldqYng2VVMxU3BHR2FTOTljd2xkOHZYMGVuSWxfMy1LdlE?oc=5)
-
----
-
-### [Giant Pelvic Solitary Fibrous Tumor With Doege-Potter Syndrome as a Surgical Challenge: A Case Report and Review of the Literature](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZTl0R0VtckJrNERHYTc4V3JQMzBhcDdja2dwdC1lWFVELWlRZFFUbW8xVTJvR0ROeGtoaFRBUlZaR0NfLV8xMjRxcWd1bTlIN1pHN2NZTFVHN0R3RTVfMldidFJiLU12VFFqVXFETDRpcHRmdjVEc0pxMzB4VGx5ZDZma1RyOFlTM1NRVGN0Z2FHRTJUT2IwcWJQZFBxUU5xckJhRnJOZGRfcFkydTIxMDAySUJfWjVJTFNzcVQ0U0dxbnUzLU11Z2Y2SXZZQUNJcEVwSzNKdUE4dnlyQTB4X1RHbHNpcnBmdGo0bFBLNkdQeXI3MmU5bkRuWUo?oc=5)
-
-2026-11-28 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">Potter syndrome</span>
-
-<span class="news-basis">Link: “Potter syndrome” → predicted indication “Potter sequence” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZTl0R0VtckJrNERHYTc4V3JQMzBhcDdja2dwdC1lWFVELWlRZFFUbW8xVTJvR0ROeGtoaFRBUlZaR0NfLV8xMjRxcWd1bTlIN1pHN2NZTFVHN0R3RTVfMldidFJiLU12VFFqVXFETDRpcHRmdjVEc0pxMzB4VGx5ZDZma1RyOFlTM1NRVGN0Z2FHRTJUT2IwcWJQZFBxUU5xckJhRnJOZGRfcFkydTIxMDAySUJfWjVJTFNzcVQ0U0dxbnUzLU11Z2Y2SXZZQUNJcEVwSzNKdUE4dnlyQTB4X1RHbHNpcnBmdGo0bFBLNkdQeXI3MmU5bkRuWUo?oc=5)
 
 ---
 

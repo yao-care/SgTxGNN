@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (32)
+
+### [Endoscopic skull base surgery for invasive fungal sinusitis: A clinical case report](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
+
+---
+
+### [40-year-old woman treated for sinus infection in apartment, Pittsburgh PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVUs1eDI0Yjh1aUM1d21JbDUzWkxtODFicnlNTTBMOGxLeTNFMG9XMlBRbldobUo3dUhzczdTNUhqckxaQUZxMkJtT2F6ajdtQXJQazZvZzhHbkktd3QtREFKZEQ1dHVkLWtlREJSUjJLVk5tdi1CcGJpNkFBOExRa2tadVMtWWQtNllyeWc3dDdSNTFZX3hyT0lmU0VmTTV4d3I2Y3ZoYTB6NDU4cUk0QUlDWlJ3cGo1VURCOWZJR0NFMHFJT2NscmNn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">sinus infection</span>
+
+<span class="news-basis">Link: “sinus infection” → predicted indication “sinusitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVUs1eDI0Yjh1aUM1d21JbDUzWkxtODFicnlNTTBMOGxLeTNFMG9XMlBRbldobUo3dUhzczdTNUhqckxaQUZxMkJtT2F6ajdtQXJQazZvZzhHbkktd3QtREFKZEQ1dHVkLWtlREJSUjJLVk5tdi1CcGJpNkFBOExRa2tadVMtWWQtNllyeWc3dDdSNTFZX3hyT0lmU0VmTTV4d3I2Y3ZoYTB6NDU4cUk0QUlDWlJ3cGo1VURCOWZJR0NFMHFJT2NscmNn?oc=5)
+
+---
 
 ### [Global Warming Raises Infection Risks, With Cryptosporidiosis, Legionellosis and Salmonellosis Most Affected](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5)
 
@@ -50,6 +70,16 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5)
+
+---
+
+### [Long-Standing Chronic Cough in a Patient With Odontogenic Maxillary Sinusitis: A Case Report](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3UxR1o0S1o4cHFtcjNoVGlfTi01dVdMV01pTUk5MzZHMUNPWEg0bk03TjB0QVF4UURYNC1nYTRzOTliVHpGdzNmb0lacldtdllnelRpOVJJd19SLXRiM2Z2bTdBb0NKa0V2ZXI2MUFrR0VBVndRNjdZMFNCYlUyRE92SVVmeXFVazdGcXRxRnhZX2dNdTd3TmdITG1UcG9Iak1xd2x5N215SUF3cWFPcENTNnc5MEdVOHBXVnNLZFI5blQ4Z3N6YnJn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3UxR1o0S1o4cHFtcjNoVGlfTi01dVdMV01pTUk5MzZHMUNPWEg0bk03TjB0QVF4UURYNC1nYTRzOTliVHpGdzNmb0lacldtdllnelRpOVJJd19SLXRiM2Z2bTdBb0NKa0V2ZXI2MUFrR0VBVndRNjdZMFNCYlUyRE92SVVmeXFVazdGcXRxRnhZX2dNdTd3TmdITG1UcG9Iak1xd2x5N215SUF3cWFPcENTNnc5MEdVOHBXVnNLZFI5blQ4Z3N6YnJn?oc=5)
 
 ---
 

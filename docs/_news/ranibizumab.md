@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ranibizumab. 9 predicted indications."
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Ranibizumab News
@@ -140,6 +140,16 @@ Source: [New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjND
 <span class="news-basis">Link: “retina” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZnV2aURrX251eTNzT0RKQVNWU2NJOXpBTGJBa25zclBwazVRWmwyZUgzSEJVSHhjRGtGMGFCcHBkdUJXLVY1R1h6Nk4zS0RJQVpfTVk3S0Q0R1dQQ3luNmxIVUk0OXVTYndCWW5sT0U3UWJoWkFENzFwSWhaY3Z0bzY2V0dmb0xKRTVpUmhuUnlESFBOaktVMDZiMA?oc=5)
+
+---
+
+### [Could skin changes be early signs of insulin resistance? | Tap to know more | Inshorts](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmpNYjlMdF83NlB5cjB6Q3ZEZ0E5eUU1c0laZTRTLURyX3NYSUFUQ2E0Z3RTY1BQeGFnNVQyZmxkZ1FxcW9MQThFZ1dUbGkwaFZkVVNXYlhMQzl2VFg3a29NaHlZMXpyTjdHcUdkdVNFZjFSUDdVblJISmlpVmpocFhPWFFrUG1wOTBSdi1QNUlHM3BCMm45TU83dE45Q1la0gGmAUFVX3lxTE1xWmljNG5FWm0tbGZwME1FVmlWRG9Gajl0U2JkZTlNRHNuSEVlN0MteWY2SWVjNF9EZWUxSDZQMDV5aVRzUWMyRGlrTS0tSnpMM0NFODNiaXBBUUM4ODlfSkEzcm9zc0dITGtxZlNRTmFPX3ZiNXZENVMwXzNYMjZVUlNzT0RDcHN5Y01UZU9PNG9GQVk1VVMyTGFzeTJmaTMxMGNvMlE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">insulin resistance</span>
+
+<span class="news-basis">Link: “insulin resistance” → original (approved) indication</span>
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmpNYjlMdF83NlB5cjB6Q3ZEZ0E5eUU1c0laZTRTLURyX3NYSUFUQ2E0Z3RTY1BQeGFnNVQyZmxkZ1FxcW9MQThFZ1dUbGkwaFZkVVNXYlhMQzl2VFg3a29NaHlZMXpyTjdHcUdkdVNFZjFSUDdVblJISmlpVmpocFhPWFFrUG1wOTBSdi1QNUlHM3BCMm45TU83dE45Q1la0gGmAUFVX3lxTE1xWmljNG5FWm0tbGZwME1FVmlWRG9Gajl0U2JkZTlNRHNuSEVlN0MteWY2SWVjNF9EZWUxSDZQMDV5aVRzUWMyRGlrTS0tSnpMM0NFODNiaXBBUUM4ODlfSkEzcm9zc0dITGtxZlNRTmFPX3ZiNXZENVMwXzNYMjZVUlNzT0RDcHN5Y01UZU9PNG9GQVk1VVMyTGFzeTJmaTMxMGNvMlE?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Review of Optometry](https://news.google.com/rss/articles/CBMib0FVX3lxT
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmJsRmVWdDFUZ1U5QUo1WEVYaXdwN2xoYS13QzBoUmpYQ1NLaXhJTHh4cFJ3LUFWS0d0dU1CZU0xS2t4SnRaaklKS2ZOdHE1UC1KVm9vbzZJa0Q4akdVTTQzOVp0LVVJTTJWTEVKSjdQWjh2WEdHY0luNTFBT3h3eS0xX1RRMElMemtCQmtYMDA0UEs5UG92ZUpGNmFjX0hvRElZQUZTeGFkWXJJMnMtUjRNNVE?oc=5)
-
----
-
-### [Study looks at prevalence of diabetic retinopathy assessment - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmw5YXgtNW95aWQwUXVXVVMyeFRvZmQ5NXBGYjNfWVhhalNPRDdfdGVqczRvMW9ETXpQVzdCZ1ozdzB3REVDR0lDeWdLRUxBdm9vSGk4SlN3bnRrajhWQW9GU3pmeFFBekZiR3VtNTFRTnljZktDYkptRllqSEpBeg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">retinopathy</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication; “retinopathy” → original (approved) indication; “diabetic retinopathy” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmw5YXgtNW95aWQwUXVXVVMyeFRvZmQ5NXBGYjNfWVhhalNPRDdfdGVqczRvMW9ETXpQVzdCZ1ozdzB3REVDR0lDeWdLRUxBdm9vSGk4SlN3bnRrajhWQW9GU3pmeFFBekZiR3VtNTFRTnljZktDYkptRllqSEpBeg?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa09CbFdHS2RIcHNxX2JJeEtXNXJCR3RaQmJpNVZxZTVMN29GRjloM21WdlFyUGx0R0o4bUlYMmZKMFRXd283aDE2c3BjZkFySVZ5R1RKRVB3TG1zeUtrOEdHc0RrcTB6NGZRWW96ZUtkSTNNdmc0VjFneEdTanZVWDlmM2pjMWZzTE1wc0NZWEU4eG13dWR1SkNaYzFBVThxTUpvX2hqQ1ZtMGtfdE5r?oc=5)
 
 ---
 

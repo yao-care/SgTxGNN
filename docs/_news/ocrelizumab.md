@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 
 ## Related News (50)
 
+### [5 honest answers on autoimmune disease and pregnancy - Rolling Out](https://news.google.com/rss/articles/CBMifkFVX3lxTFB6Q2g2bmNrMGR4QmUzaE5idkF0REQyNy1VLWlLVG5rcnZ1TzRockhFWnFhQ2liTFVFdXUyall3NEhsMEIzUE1WdjhCZl9Kam1xbnRnM19WOGo0NlpqcGxGanFWSGxva21yQm9JZzZneEtsdjlqamZUS2pkYVc1QQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Rolling Out](https://news.google.com/rss/articles/CBMifkFVX3lxTFB6Q2g2bmNrMGR4QmUzaE5idkF0REQyNy1VLWlLVG5rcnZ1TzRockhFWnFhQ2liTFVFdXUyall3NEhsMEIzUE1WdjhCZl9Kam1xbnRnM19WOGo0NlpqcGxGanFWSGxva21yQm9JZzZneEtsdjlqamZUS2pkYVc1QQ?oc=5)
+
+---
+
 ### [Review Maps Food-Linked Compounds Across Ten Neurological Disorders](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTS1PZzBDLVRNbm5YMFVITEJGbms4Zm5GVDR3QnJnajdQTG11YktjLTRoZmVVMW1fdGpXLVVNUDNsWEpOa3NTM0NZWjhNbkxucHlDSS1nVlNFNDRudUFaQy03QUNVaFBCS3pFeXJBSDJ6aGdrbG1MUjBRUWxVV3A0Vjdhck10akNqSE85dDI5TDdnRlR1ZW04?oc=5)
 
 2026-12-26 <span class="news-indication-tag">neurological</span>
@@ -526,16 +536,6 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “neurological” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcUllbzViVjQwdnhKZ1hqaURmRFp5b3lOS1l2aVdEU3lZX1Y5eWF3Y0dhWmFlZUFsbUFldnJoRFhBY3k0YUM4cnl5eEJDN2FkVTFYcDRYbFBreDJseGk2REdrbUNLcWd4MDVQRjRuT0p0ZDhFOC0xMzd3ZjJJMHZaWF96YUNFWVl5ZzJ0elpzZE9qbjhXeUNjeWxBdFhCQjRFb2xDajVVNDVQbEpEbEN5UQ?oc=5)
-
----
-
-### [Mechanisms of Primary Axonal Damage in a Viral Model of Multiple Sclerosis - Journal of Neuroscience](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jLUVfeHdBQ1k2YXkwZXFSMHRnQUN6aGxINUNqQWl1U1RTZnJJYzZWcmN5bFlaeWw2YUhvdXBHZXc4THJ0NmktQWJqWm5EVUhBTkt3Q2VKSnI5RmZE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Journal of Neuroscience](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jLUVfeHdBQ1k2YXkwZXFSMHRnQUN6aGxINUNqQWl1U1RTZnJJYzZWcmN5bFlaeWw2YUhvdXBHZXc4THJ0NmktQWJqWm5EVUhBTkt3Q2VKSnI5RmZE?oc=5)
 
 ---
 

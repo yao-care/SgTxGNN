@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <li>nasal cavity disease</li>
 <li class="indication-matched">pharyngitis<span class="indication-tag">📰 sore throat</span></li>
 <li>acute laryngopharyngitis</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylaxis</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 severe allergic reaction</span></li>
 <li class="indication-matched">common cold<span class="indication-tag">📰 common cold</span></li>
 <li>atopic conjunctivitis</li>
 <li>anorectal stricture</li>
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 </div>
 
 ## Related News (50)
+
+### [Person experiencing severe allergic reaction in Vista, Vista CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L2)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
+
+---
 
 ### [Patient having anaphylactic reaction and seizures in Quakertown, Quakertown PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOY09zaGRTSTFQS1pONnVOZFpjd1dfLXN0OGdkeWJiSnlfVHdKTzJfemc1UDEzZV9ZWnl4U25ad3dfRWxqZDdNNW16NDhzMXpaR3FFUGF6YkV0NVNJdnpWY2xYVUNaVHZZZE5MdTV5eXRuc0FBcENrMXF5NF9rVWtNaW5FQXZ3UFJFS2swbUJxc2hYNEMxTGtGUzRlWVhIVUZSdGxkYm5MQVFPSTRaODd6N055b2tFUVdzdlN6TjZyM3ZhX3dIRXpxR2JNbnVYTHc?oc=5)
 
@@ -122,6 +132,16 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 
 ---
 
+### [10 Foods To Eat for a Sore Throat and What To Avoid](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
+
+---
+
 ### [Animal Review Finds Luteolin Effects Vary Across Asthma Measures](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkR6Q1BGTFA2SjhPTzFPYTRNWUxFNURyYkc4UGRob0FIVjNZc1V4UXFFNlplN0JYZi1Pc1VZRnZGOHZCdXZzOVFWY2VxQ0p4Mm91MU1kcHlCWkpTbk1Hc0t4Rk5hcGN6UXVMNlVlcmRjQUU2eGVMYWVnOTRYSXVFSm1PV3d5VGR4U3NaQTJBWjZ3b28?oc=5)
 
 2026-12-24 <span class="news-indication-tag">asthma</span>
@@ -149,6 +169,36 @@ Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L2)</span>
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9MVzZwRWliM2drZmtFY214ckVLT1ZMU3E2S3YyV1pZdkItOWlUNndHUUZLVUNpdkVvYUxJQzRQc3FUbmN5d3hONUNNbzdqSUdxVFJaN3hkT2FzNHgyTjJ0ZFowYVQ1N09NUWExU1Vn0gFyQVVfeXFMTy1nc0pLQmZkN0M2WmR4YUliYndLNnVMYnFGSjdRT2dPV3pZdjlZMDExbF9IVmY4MXBRVmUxOThYaklNOHYxaFNWVm5IUEJlY2dtdjJOTGJrQTRNbzc1cER6RldtWE5OWTNuVmJidDJFZ3l3?oc=5)
+
+---
+
+### [Person suffering severe allergic reaction in Middleton, Middleton ID - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSEtnaEpwVFRkaFY1ekVoMkF2b25ZdmM5Q1lTSENPVlMyQVBzQUIzQ2FjcUxLTUpDSlFjWFRfd0VndGFwcWxqUUh0LV9NUC1TOWZ6aHRqNFpUcVVmOWF2Y05PU05sOHJUOFNweW1RVUd4Q0E4R09TMnVueUVKakpuRlp1Sm5mQ2VIR0VNVXdvN1NJNWhRNFlnMmpnTzNmSXF6enItcDI1TFlpWGFMY2JDcHpiT05LZWFpVGJSTXFlNDYxVUE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L2)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSEtnaEpwVFRkaFY1ekVoMkF2b25ZdmM5Q1lTSENPVlMyQVBzQUIzQ2FjcUxLTUpDSlFjWFRfd0VndGFwcWxqUUh0LV9NUC1TOWZ6aHRqNFpUcVVmOWF2Y05PU05sOHJUOFNweW1RVUd4Q0E4R09TMnVueUVKakpuRlp1Sm5mQ2VIR0VNVXdvN1NJNWhRNFlnMmpnTzNmSXF6enItcDI1TFlpWGFMY2JDcHpiT05LZWFpVGJSTXFlNDYxVUE?oc=5)
+
+---
+
+### [Man has severe allergic reaction with eye pain in Clearfield, Clearfield UT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYm40LUZSM1ZfZ0EzMVRZcmVNbmpDR1I4WFNyc1Myd1M1dlcyT0lxNXNrVmF5WUwzbjhoV1IwcHVCVVlPZjRUbWd1RTJycDFGMFRkSWVQd01xOTN1NmM1RnNCcTZKM1JENnZqdnU5dGVGckRGQlo5N0JkdzE2S2loc3U2Y2hIa0E4SzRTVTh2ZExoRjFYamEwQXdOQWpMWTFGdG5HUDF1QXFYbkVvSVVrUmxlYmF3UlBVTHdaaWtHQlo5bjZrT05FeDI3elc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L2)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYm40LUZSM1ZfZ0EzMVRZcmVNbmpDR1I4WFNyc1Myd1M1dlcyT0lxNXNrVmF5WUwzbjhoV1IwcHVCVVlPZjRUbWd1RTJycDFGMFRkSWVQd01xOTN1NmM1RnNCcTZKM1JENnZqdnU5dGVGckRGQlo5N0JkdzE2S2loc3U2Y2hIa0E4SzRTVTh2ZExoRjFYamEwQXdOQWpMWTFGdG5HUDF1QXFYbkVvSVVrUmxlYmF3UlBVTHdaaWtHQlo5bjZrT05FeDI3elc?oc=5)
+
+---
+
+### [Man with asthma has difficulty breathing at Baldwin Towers, Baldwin PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxObk9JeG9PeFZLeXdCaEpkSmdwdEtuanRiYzhSZ04yVzRZQ1VfRHYtMm96M20zTFJyWHRWempwYXVyUVNZZ1BiMi05R2FlZzF4bnJJY1pGZ2dsSTNsQV9NQXZaU2lZenJ0a0dPc3NvbDdSRTIxRF9reS1TYTBfX01OX3NhQXlFdTBCNGw4eXNDRDJsUzROUm1QYk9EOEZQWVFQckFVRi1GQjNhaFkwTEdrNGpZTUREb1lpazhiZnBzV0FVZGNX?oc=5)
+
+2026-12-22 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxObk9JeG9PeFZLeXdCaEpkSmdwdEtuanRiYzhSZ04yVzRZQ1VfRHYtMm96M20zTFJyWHRWempwYXVyUVNZZ1BiMi05R2FlZzF4bnJJY1pGZ2dsSTNsQV9NQXZaU2lZenJ0a0dPc3NvbDdSRTIxRF9reS1TYTBfX01OX3NhQXlFdTBCNGw4eXNDRDJsUzROUm1QYk9EOEZQWVFQckFVRi1GQjNhaFkwTEdrNGpZTUREb1lpazhiZnBzV0FVZGNX?oc=5)
 
 ---
 
@@ -507,56 +557,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYl
 <span class="news-basis">Link: “common cold” → predicted indication “common cold” (L3)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0ljWl9sUnlmYWc5LWdjTFhvUXM2cnpqekhETEZLOERsamtETFlUa3U1U0JOME1tbF91VzAwQS1kYUVZbXF3MHhCMjdEZ2FpRk5RRDduSk5jUG4zTjRHdFhCS1NVRExKTWxFVVYxeUVRaHNwd3FrV1VCdFRBaUFmZzM0LUM0Y1ZUNXdPLXhycFhJdTNwVUlzMllmMVRYMjFFMk1tUA?oc=5)
-
----
-
-### [Coil Embolization for Bilateral Internal Thoracic Artery Bleeding After Brief Chest Compressions During Cardiac Arrest Following Suspected Protamine-Associated Anaphylaxis: A Case Report](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cardiac</span> <span class="news-indication-tag">anaphylaxis</span>
-
-<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
-
----
-
-### [Is Christmas Tree Allergy a real thing? - American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcWZxdmhJTFBqRFNpLVM0OWs2d04ycE5PS21JOUhpOVljZURwT0VvOWZCNWpzYjA4TXVrTlZPRm9wMUZxQnc5QWk5OFlVVlBtSi00SUYxZlRtX2VUUnpvZDE4NnR1ZE9QZWlNa2R1WEx0N28?oc=5)
-
-2026-12-11 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcWZxdmhJTFBqRFNpLVM0OWs2d04ycE5PS21JOUhpOVljZURwT0VvOWZCNWpzYjA4TXVrTlZPRm9wMUZxQnc5QWk5OFlVVlBtSi00SUYxZlRtX2VUUnpvZDE4NnR1ZE9QZWlNa2R1WEx0N28?oc=5)
-
----
-
-### [How you can tell the difference between 'Perijove' Covid and common cold or flu as cases surge](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xuQm9kc3RMdmtPdmpiUzh0a0ZrY3AyMzB1dV9nN3NXUVZnT08tOV96emRNYVUtTGRWNE4xV1RBUGx1OUhrc1ZPTWh6UnhmZ2trZHY1S0Y0S0Q0N2RtVFlsaV9yX1U2RmtRVndXXzNENVZ6eDlTUFI5b1J5V21qSjRnMTQ3UlpJbEFPQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">common cold</span>
-
-<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L3)</span>
-
-Source: [Tyla](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xuQm9kc3RMdmtPdmpiUzh0a0ZrY3AyMzB1dV9nN3NXUVZnT08tOV96emRNYVUtTGRWNE4xV1RBUGx1OUhrc1ZPTWh6UnhmZ2trZHY1S0Y0S0Q0N2RtVFlsaV9yX1U2RmtRVndXXzNENVZ6eDlTUFI5b1J5V21qSjRnMTQ3UlpJbEFPQQ?oc=5)
-
----
-
-### [Keep Your Holidays and New Year Free From Allergies and Asthma - American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGp1ZmNfOW5xYi0xeHE1ZWdtTDNrSk1zckhSLVdRMlJjS0thNVhKdDFaRkgwcER4MVJVQ0dVWm10Ry1oY3ZEVnRzeENSQ082ZHhYQk9MTTl6aHQzNkdyTVRTV0FrN19jTnRDN3hQbzBGek1PbDRueVZvYWFyYzJnMHp0Q0UtcGxBd1FGMW1Dbw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGp1ZmNfOW5xYi0xeHE1ZWdtTDNrSk1zckhSLVdRMlJjS0thNVhKdDFaRkgwcER4MVJVQ0dVWm10Ry1oY3ZEVnRzeENSQ082ZHhYQk9MTTl6aHQzNkdyTVRTV0FrN19jTnRDN3hQbzBGek1PbDRueVZvYWFyYzJnMHp0Q0UtcGxBd1FGMW1Dbw?oc=5)
-
----
-
-### [Successful rapid desensitization in IgE-mediated anaphylaxis to liposomal amphotericin B](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRKcDhWdDQtOFhyZk0xQ2VyQW1nSlZpQWN5U0tvMTZSZzFEMWVZUUJFa2RCMVhySVhiV1dNVms3dW1oeWxhSlNzVTVZcU9henJTMnZFWVM1bE5Hb3hodVAxMFR4LTlaSnl3a0J4NEoybXRuVEg3eG1WNTVsZXVNV0ZCNUdtakpaZkROaVMyTXNldngzYUFlV1ZlVGNRUzBxZFNCRmE4OGdkVzNLbkNDeUttMFdYX25OWm1YajZmQ1A3SFI2S190bjljWQ?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Amphotericin B</span> <span class="news-indication-tag">anaphylaxis</span>
-
-<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L2)</span>
-
-Source: [Termedia](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRKcDhWdDQtOFhyZk0xQ2VyQW1nSlZpQWN5U0tvMTZSZzFEMWVZUUJFa2RCMVhySVhiV1dNVms3dW1oeWxhSlNzVTVZcU9henJTMnZFWVM1bE5Hb3hodVAxMFR4LTlaSnl3a0J4NEoybXRuVEg3eG1WNTVsZXVNV0ZCNUdtakpaZkROaVMyTXNldngzYUFlV1ZlVGNRUzBxZFNCRmE4OGdkVzNLbkNDeUttMFdYX25OWm1YajZmQ1A3SFI2S190bjljWQ?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sinusitis News"
+title: "sinus infection (sinusitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sinusitis. 7 articles, 3 related drugs."
+description: "Health news about sinus infection (sinusitis). 10 articles, 3 related drugs."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
-# sinusitis News
+# sinus infection (sinusitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sinusitis?">
-<strong>sinusitis</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about sinus infection (sinusitis)?">
+<strong>sinus infection (sinusitis)</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sinusitis” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “sinus infection” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “sinusitis” and lists
 </ul>
 </div>
 
-## Related News (7)
+## Related News (10)
+
+### [Endoscopic skull base surgery for invasive fungal sinusitis: A clinical case report](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
+
+2026-12-28
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
+
+---
+
+### [40-year-old woman treated for sinus infection in apartment, Pittsburgh PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVUs1eDI0Yjh1aUM1d21JbDUzWkxtODFicnlNTTBMOGxLeTNFMG9XMlBRbldobUo3dUhzczdTNUhqckxaQUZxMkJtT2F6ajdtQXJQazZvZzhHbkktd3QtREFKZEQ1dHVkLWtlREJSUjJLVk5tdi1CcGJpNkFBOExRa2tadVMtWWQtNllyeWc3dDdSNTFZX3hyT0lmU0VmTTV4d3I2Y3ZoYTB6NDU4cUk0QUlDWlJ3cGo1VURCOWZJR0NFMHFJT2NscmNn?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVUs1eDI0Yjh1aUM1d21JbDUzWkxtODFicnlNTTBMOGxLeTNFMG9XMlBRbldobUo3dUhzczdTNUhqckxaQUZxMkJtT2F6ajdtQXJQazZvZzhHbkktd3QtREFKZEQ1dHVkLWtlREJSUjJLVk5tdi1CcGJpNkFBOExRa2tadVMtWWQtNllyeWc3dDdSNTFZX3hyT0lmU0VmTTV4d3I2Y3ZoYTB6NDU4cUk0QUlDWlJ3cGo1VURCOWZJR0NFMHFJT2NscmNn?oc=5)
+
+---
+
+### [Long-Standing Chronic Cough in a Patient With Odontogenic Maxillary Sinusitis: A Case Report](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3UxR1o0S1o4cHFtcjNoVGlfTi01dVdMV01pTUk5MzZHMUNPWEg0bk03TjB0QVF4UURYNC1nYTRzOTliVHpGdzNmb0lacldtdllnelRpOVJJd19SLXRiM2Z2bTdBb0NKa0V2ZXI2MUFrR0VBVndRNjdZMFNCYlUyRE92SVVmeXFVazdGcXRxRnhZX2dNdTd3TmdITG1UcG9Iak1xd2x5N215SUF3cWFPcENTNnc5MEdVOHBXVnNLZFI5blQ4Z3N6YnJn?oc=5)
+
+2026-12-26
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3UxR1o0S1o4cHFtcjNoVGlfTi01dVdMV01pTUk5MzZHMUNPWEg0bk03TjB0QVF4UURYNC1nYTRzOTliVHpGdzNmb0lacldtdllnelRpOVJJd19SLXRiM2Z2bTdBb0NKa0V2ZXI2MUFrR0VBVndRNjdZMFNCYlUyRE92SVVmeXFVazdGcXRxRnhZX2dNdTd3TmdITG1UcG9Iak1xd2x5N215SUF3cWFPcENTNnc5MEdVOHBXVnNLZFI5blQ4Z3N6YnJn?oc=5)
+
+---
 
 ### [Doctors warn of the risk of antibiotic abuse when treating sinusitis](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
 

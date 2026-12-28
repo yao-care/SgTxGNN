@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 
 ## Related News (50)
 
+### [8-Year-Old American Girl Diagnosed With Childhood Dementia: What Is Sanfilippo Syndrome? - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmlnRHhPVzFkQXJoVk40Tzg5LVJkcGNFVmtSMk5vbGZqMDNZZE9IUDBiMjBzdmdWWUpDQU9UNWdmUXFGYTZqN3hKSWptWElrYU5fVHF3OHVmZDRWdnZsQVlGMHA0MDVtbktWNWJCZlNRVkNUeGpRbkZDeTFsU19lXzB2V2s1RFRUNkgzTmVnYV9JMHZDVGVOeG5LdHFFNGh2RENlMHBiTGQxeFdaZnBwZFJ5blF2RU04ekMxcWd3UUhoYVc0YzNnMGlPSDhycG8yTjljdThUVElaZ0J2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmlnRHhPVzFkQXJoVk40Tzg5LVJkcGNFVmtSMk5vbGZqMDNZZE9IUDBiMjBzdmdWWUpDQU9UNWdmUXFGYTZqN3hKSWptWElrYU5fVHF3OHVmZDRWdnZsQVlGMHA0MDVtbktWNWJCZlNRVkNUeGpRbkZDeTFsU19lXzB2V2s1RFRUNkgzTmVnYV9JMHZDVGVOeG5LdHFFNGh2RENlMHBiTGQxeFdaZnBwZFJ5blF2RU04ekMxcWd3UUhoYVc0YzNnMGlPSDhycG8yTjljdThUVElaZ0J2?oc=5)
+
+---
+
 ### [All Saints Home marks 40 years with shift to more personalised eldercare, expanded dementia care](https://www.straitstimes.com/singapore/health/40-year-old-all-saints-home-changing-focus-to-resident-centric-expanding-services-to-include)
 
 2026-12-28 <span class="news-indication-tag">dementia</span>
@@ -528,16 +538,6 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUx
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEJERlF2Ukx5dXVNWWdZcmJLZ25fWGUycmtDVFMzQnAwSVBXRE5EazJxQnNzRTJRdEdBYmdxMUo4ei1GZENsejRQQ1BNelF5WU1qOEdzYmtUN0hONlJfOElULVE0S2lOZlJSOTFNTEJsUkFYLUNCTE9UQjdFTWhjY0I4NlQ2UUVReXdVY1E3Y25Fc2NfeGx3QmRFX2EwbDVMQlFFd0dtajJXcmpEamtLY2dZZVVlUmFmTWwzMkZjLXo5a0hUV1BiMkU5Wk5oN1l4T1dUU0tXUjEyTUdpdTk0ME9pOEt5YzR3NlU3X1BYa3RnalhuUTQ5aXBWUm1GNW5nR09tUHVhZEI0Y2tZX0FuT1dqb1JKMkkyRmVfaEJwTWp4Ukd0eGI1UzJBLUoyRGFWRzhfdFRfLW91YmQ5dlFURnd0VnFRb2JvNDhBTTBB?oc=5) · [AOL.com](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4SGpXdzBnZWpoS3dFTVRpRU56cmtmMmdVZzRYaTlLWmFySTV6RDFWMGkyb1huSTAzWk1QQ0pvc0tma29iZTlwUWtQVXgzY3BNUFZIYkhJX24wdm1YWHRfYk5IWHdNb19fRnUtaWZaR2dlYkM3SkE?oc=5)
-
----
-
-### [Lewy Body and Frontotemporal Dementia in Focus at Alzheimer's Symposium - HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
 
 ---
 

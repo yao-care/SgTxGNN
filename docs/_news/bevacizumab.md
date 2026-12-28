@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bevacizumab. 10 predicted indications."
 permalink: /news/bevacizumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Bevacizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Bevacizumab?">
-<strong>Bevacizumab</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Bevacizumab</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bevacizumab with the latest 
 <p><a href="{{ '/drugs/bevacizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Safety Reports Show Higher Abscess Reporting Odds for Bevacizumab and Tocilizumab](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjlSRzhmYVZzWnB4MEdVUW1OUTRNRTRGUnpNVXFnRmtJeDUzY2o3N0h5b1d3UXd4Zk1uU3ZjUWUzTTBLVGR4U0lLaUZaVlNQNTFMckNQVGRqRW10TjNLZlB4VWZNRnc4V2lGV2wyZTY4WTJycVVPaTRwVVhSNE5zdnNJbHFXQzhSSDJkRWVSMEY3aTJOLUtMUkNxMGt0SDI0TXF6Q2VXOFVqdw?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Bevacizumab with the latest 
 <span class="news-basis">Link: “bevacizumab” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjlSRzhmYVZzWnB4MEdVUW1OUTRNRTRGUnpNVXFnRmtJeDUzY2o3N0h5b1d3UXd4Zk1uU3ZjUWUzTTBLVGR4U0lLaUZaVlNQNTFMckNQVGRqRW10TjNLZlB4VWZNRnc4V2lGV2wyZTY4WTJycVVPaTRwVVhSNE5zdnNJbHFXQzhSSDJkRWVSMEY3aTJOLUtMUkNxMGt0SDI0TXF6Q2VXOFVqdw?oc=5)
+
+---
+
+### [Cystic Schwannoma of the Lesser Omentum Mimicking Mucinous Cystic Neoplasm With a Negative Beak Sign and a Positive Sliding Sign - Wiley Online Library](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tM0Fpa0s4VmVBbXhiOU5TZUpwanBjbnd3WWoyREVWemdHWjNxTUVmZXBCcWdBXzUtZFRHSGpQUkhEZmxTM01LblQ3a2J2MkRkRzhoZEowX2F6MHFlVkRiSzRWYXJUa0x6NWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neoplasm</span> <span class="news-indication-tag">cystic neoplasm</span> <span class="news-indication-tag">schwannoma</span>
+
+<span class="news-basis">Link: “cystic neoplasm” → predicted indication “cystic neoplasm” (L5)</span>
+
+Source: [Wiley Online Library](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tM0Fpa0s4VmVBbXhiOU5TZUpwanBjbnd3WWoyREVWemdHWjNxTUVmZXBCcWdBXzUtZFRHSGpQUkhEZmxTM01LblQ3a2J2MkRkRzhoZEowX2F6MHFlVkRiSzRWYXJUa0x6NWc?oc=5)
 
 ---
 

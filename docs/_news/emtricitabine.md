@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Emtricitabine. 3 predicted indications."
 permalink: /news/emtricitabine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Emtricitabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Emtricitabine?">
-<strong>Emtricitabine</strong> currently has <strong>37 news articles</strong>, with 3 predicted indications.
+<strong>Emtricitabine</strong> currently has <strong>36 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Emtricitabine with the lates
 <p><a href="{{ '/drugs/emtricitabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [Older Hospitalized People With HIV Had More Multimorbidity in Chongqing](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcXh6MkpHNVN5bThXXzBpSXlNT0JickY1M256dlp3ZTVjZzNaa3RkNy1mTmM3OEpLeG9ZbG0zaC1fSVhzcmdYWjdiT0xkbC1fZVR0ZkFGeUNxN0NxTGtvOWNsWktIWWlWMUc5SUJuSmFQbURGQVdwY1dfZmVSZHZVOF9KamJZQWdnZzYyTm4xVGZIQkZpUlE2anlTVU4?oc=5)
 
@@ -394,16 +394,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZ
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
-
----
-
-### [Free or low-cost HIV/STI testing offered in Sacramento. Here’s where to go - Sacramento Bee](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pNEdUS2ZISk56UFo5RGhLeW1MdUtEV2wxOVFWWEliSGVONUstZHMzTlZybXd0Nnh2UnZUM2tuQU02aG9hOHVEZDNnbUd2aHZDY0d3TGt6Q1JrUUFJT1l2U00ya3ZoNVk2U3d5b3BoVldxY2VNYWU2eTZDVXE1NEHSAX9BVV95cUxOcU56cmJFWmFjaXBVV25id1NsNkV5YzdvVlhtU3RZbEVWS0prRkFiSmliRjhlS3dNWmZNODd4TEZiQl8yU2xULTJoeUJpWnZ4SUMyeDd5MnNyN21IeGZWb21kZm5SNWx5Q1JPdlpjMFdfRl9zVk9STEJIOG45Q0dR?oc=5)
-
-2026-11-28 <span class="news-indication-tag">hiv</span>
-
-<span class="news-basis">Link: “hiv” → original (approved) indication</span>
-
-Source: [Sacramento Bee](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pNEdUS2ZISk56UFo5RGhLeW1MdUtEV2wxOVFWWEliSGVONUstZHMzTlZybXd0Nnh2UnZUM2tuQU02aG9hOHVEZDNnbUd2aHZDY0d3TGt6Q1JrUUFJT1l2U00ya3ZoNVk2U3d5b3BoVldxY2VNYWU2eTZDVXE1NEHSAX9BVV95cUxOcU56cmJFWmFjaXBVV25id1NsNkV5YzdvVlhtU3RZbEVWS0prRkFiSmliRjhlS3dNWmZNODd4TEZiQl8yU2xULTJoeUJpWnZ4SUMyeDd5MnNyN21IeGZWb21kZm5SNWx5Q1JPdlpjMFdfRl9zVk9STEJIOG45Q0dR?oc=5)
 
 ---
 

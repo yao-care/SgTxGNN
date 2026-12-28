@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irbesartan. 3 predicted indications."
 permalink: /news/irbesartan/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Irbesartan News
@@ -307,6 +307,16 @@ Source: [New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjND
 
 ---
 
+### [Could skin changes be early signs of insulin resistance? | Tap to know more | Inshorts](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmpNYjlMdF83NlB5cjB6Q3ZEZ0E5eUU1c0laZTRTLURyX3NYSUFUQ2E0Z3RTY1BQeGFnNVQyZmxkZ1FxcW9MQThFZ1dUbGkwaFZkVVNXYlhMQzl2VFg3a29NaHlZMXpyTjdHcUdkdVNFZjFSUDdVblJISmlpVmpocFhPWFFrUG1wOTBSdi1QNUlHM3BCMm45TU83dE45Q1la0gGmAUFVX3lxTE1xWmljNG5FWm0tbGZwME1FVmlWRG9Gajl0U2JkZTlNRHNuSEVlN0MteWY2SWVjNF9EZWUxSDZQMDV5aVRzUWMyRGlrTS0tSnpMM0NFODNiaXBBUUM4ODlfSkEzcm9zc0dITGtxZlNRTmFPX3ZiNXZENVMwXzNYMjZVUlNzT0RDcHN5Y01UZU9PNG9GQVk1VVMyTGFzeTJmaTMxMGNvMlE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">insulin resistance</span>
+
+<span class="news-basis">Link: “insulin resistance” → original (approved) indication</span>
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmpNYjlMdF83NlB5cjB6Q3ZEZ0E5eUU1c0laZTRTLURyX3NYSUFUQ2E0Z3RTY1BQeGFnNVQyZmxkZ1FxcW9MQThFZ1dUbGkwaFZkVVNXYlhMQzl2VFg3a29NaHlZMXpyTjdHcUdkdVNFZjFSUDdVblJISmlpVmpocFhPWFFrUG1wOTBSdi1QNUlHM3BCMm45TU83dE45Q1la0gGmAUFVX3lxTE1xWmljNG5FWm0tbGZwME1FVmlWRG9Gajl0U2JkZTlNRHNuSEVlN0MteWY2SWVjNF9EZWUxSDZQMDV5aVRzUWMyRGlrTS0tSnpMM0NFODNiaXBBUUM4ODlfSkEzcm9zc0dITGtxZlNRTmFPX3ZiNXZENVMwXzNYMjZVUlNzT0RDcHN5Y01UZU9PNG9GQVk1VVMyTGFzeTJmaTMxMGNvMlE?oc=5)
+
+---
+
 ### [Man with chest pain and high blood sugar en route to hospital, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM1RYNHBBcTJxMnZhdHFGbTZzd0lxM1FwM19XRUF6YW9pWVltS3JLalVPMWJmYVRiS3pKMy1VbHVzMG1WdHpGRWlPdGoxWk84LTZ3dTNzZEI1aXI0QklrT2lSSkdvaG1PSU85SXhmRVdPOFhrRkptb2lSTWEyV0NpVExRTFhJQjBXUVhfM01LYTlHLWliV1N3LTdoTHc0blVCR0FwTWlBNktPQUtXSG9KVEdZaUlXS2tsV0N6ZUx5RDc0Yks2MGlCOHhYOUIxRFVQeDk5Vw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">blood sugar</span>
@@ -524,16 +534,6 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMio
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ0R5TC1vb25oU1pQZDJyX1p0dVVwcWJuUTJ2SWcyS3VEdTdseUUzbjgxMDBmVmMwa3Q4TUgxbTBmaUpwRy1meEZQcEI2Uzk0QjZhUldpSmJXU05oYkdaeEJYLTN5dGFZbjUxRmNGM2xyVWwxRkJNU2tHVWVseWlEZUhWUW11dw?oc=5)
-
----
-
-### [SGLT2 Inhibitors or GLP-1 Drugs: Which Is Safer for Diabetic Retinopathy in CKD? - Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">retinopathy</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5)
 
 ---
 

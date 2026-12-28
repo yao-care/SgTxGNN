@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Revefenacin with the latest 
 
 ## Related News (50)
 
+### [PHCC urges public to take precautions against winter respiratory illnesses | Gulf Times - Gulf Times](https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1Z6bkpoQkQwUDdXeU5vVTV3VDlDOEVlcTRrOWJsTGdEeS1qa3djeUZjbm04VjRLTVYwcEFEbGxoejhsTjlqUFk5dzZfRlJ1SU1jaHRHdzYwWUV4OEUwczNQc0NObUVaSFdMMGNGSG9SUVl2c002cHNncXdsaDNrNG5mY2hacFRtaUk0cTV2QzQ2UmR2N183dkNXQVVKNU9mUnVwSmZDUW03cWl4eEtCVFlTRGJmMXkyN3NlOHJzd9IBxAFBVV95cUxQZGpUMDAwSllfbVZWbHlnN2xZeHhtWTB3ZHZ5ZzVxb2puM1loTFBiYXFBdlo2dkhib2RORWtTbUgybV9fUF9QRGREUjhrZHN6LVZyZDR1MGQ0aGhxRE9rVHo1a2psSEF5dk5QTFdXYTBMclZKYlA5amJDcE5FLXhUS0FCTWJXZTN5VXFQRVd5RDJma3VMRU0ybUJPZW9kYno1NkFHR0c2S0tDU2ZHT1lxdzlUTVpxUkpHMHZrNXoxTndLUUpr?oc=5)
+
+2026-12-27 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Gulf Times](https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1Z6bkpoQkQwUDdXeU5vVTV3VDlDOEVlcTRrOWJsTGdEeS1qa3djeUZjbm04VjRLTVYwcEFEbGxoejhsTjlqUFk5dzZfRlJ1SU1jaHRHdzYwWUV4OEUwczNQc0NObUVaSFdMMGNGSG9SUVl2c002cHNncXdsaDNrNG5mY2hacFRtaUk0cTV2QzQ2UmR2N183dkNXQVVKNU9mUnVwSmZDUW03cWl4eEtCVFlTRGJmMXkyN3NlOHJzd9IBxAFBVV95cUxQZGpUMDAwSllfbVZWbHlnN2xZeHhtWTB3ZHZ5ZzVxb2puM1loTFBiYXFBdlo2dkhib2RORWtTbUgybV9fUF9QRGREUjhrZHN6LVZyZDR1MGQ0aGhxRE9rVHo1a2psSEF5dk5QTFdXYTBMclZKYlA5amJDcE5FLXhUS0FCTWJXZTN5VXFQRVd5RDJma3VMRU0ybUJPZW9kYno1NkFHR0c2S0tDU2ZHT1lxdzlUTVpxUkpHMHZrNXoxTndLUUpr?oc=5)
+
+---
+
 ### [How Climate Change Is Contributing to Kashmir’s Growing Respiratory Health Burden - Ground Report](https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2VCMC1UaEVLMy1NdDVDZDhiNzdxaWZnbVNIMFFDYjhGQVMyLV9COTNmLXdWaFhIYy1xRklvT0labnloOXBrVHZPalVNMlFhMElta2s0b1FOaHc1VmFBdFJmS3UzWjVNeGQxRzN2NDZ0NGxOWXpYa3FuRC02YzVWb2Q5VXJsb0hjQjVZMlBxa3BxWjJDYnpISmVsVWIzZFJp?oc=5)
 
 2026-12-27 <span class="news-indication-tag">respiratory</span>
@@ -42,6 +52,16 @@ This page combines the AI-predicted indications for Revefenacin with the latest 
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Ground Report](https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2VCMC1UaEVLMy1NdDVDZDhiNzdxaWZnbVNIMFFDYjhGQVMyLV9COTNmLXdWaFhIYy1xRklvT0labnloOXBrVHZPalVNMlFhMElta2s0b1FOaHc1VmFBdFJmS3UzWjVNeGQxRzN2NDZ0NGxOWXpYa3FuRC02YzVWb2Q5VXJsb0hjQjVZMlBxa3BxWjJDYnpISmVsVWIzZFJp?oc=5)
+
+---
+
+### [Russia temporarily shuts 564 schools in 47 regions as weekly cases of flu, COVID-19 and other respiratory infections cross 1.1 million mark - Education Times](https://news.google.com/rss/articles/CBMipwJBVV95cUxPaVBOYjV5cDZibENuYmdWdVRkcjRKN0Y5c3JrZF9KaXV3dDFKVl9OLUp1NnR0N19KWDc3Szg4UlhHS2xIOW5FRElDVzhua2VJSFR4RlBNU2xLMDRMVW1QSkwxMHJTMDU4d3BxZk9ILWtvUFRiSEc5YmtXZ3hVanZjSENzd3hweHR2WVhMQWdKOWROemJVSUozemVNVU10R002blZzYkhhM19GZkhHU09OQXk0VFhSN1lWUTVaZHc1eDNqOHlpRkRMdm1uOVdPOGdaRVpEdDFhZFplTkhwZHFCTFhDQXpaR3VrN0lyeElEMzVDdTJVYlJJMWRNck5xZUJ2YUJYZUc4dXRhblBianVJanpGMG9MeVlId3RfU2dzejVBcE1HTUsw0gGsAkFVX3lxTE80VW5uNS1GT3I4a01UQnQ2cTRKZl9McEpLUTN1WF9ERDdsUjBfb0R1UFNDY3o1RF9DcmtlVUdYNzFJanVrRzZhSjZZbmpvbkF1V1BXRmJFMkdvZDZXOGdwXzdmNWQ3eTBkbmJLWmFmTGxoR0pxZG50Y3FMVnpyYVQ5Yms0YzlaR3RvYW9jbG1VeHJpR0M4MENPdXY0VFZTQVZNcW9mQ3R6WExfTnU3TThhZ3RURDZMZ2JHUFdzYTBlU1FWcnRES3RzUzh1LVo5cUN0ZlZBX2U1VTRHb1VVWVl6bWtJZEtaMC14Y3BEa1VuSXZyNm93bmNnSDA3ZkJ2U083aWthdzVlSnN2VERoNUtzVHJNNE80bHlqWHZha0F5VEYwZXpaZW1Gd0czaw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Education Times](https://news.google.com/rss/articles/CBMipwJBVV95cUxPaVBOYjV5cDZibENuYmdWdVRkcjRKN0Y5c3JrZF9KaXV3dDFKVl9OLUp1NnR0N19KWDc3Szg4UlhHS2xIOW5FRElDVzhua2VJSFR4RlBNU2xLMDRMVW1QSkwxMHJTMDU4d3BxZk9ILWtvUFRiSEc5YmtXZ3hVanZjSENzd3hweHR2WVhMQWdKOWROemJVSUozemVNVU10R002blZzYkhhM19GZkhHU09OQXk0VFhSN1lWUTVaZHc1eDNqOHlpRkRMdm1uOVdPOGdaRVpEdDFhZFplTkhwZHFCTFhDQXpaR3VrN0lyeElEMzVDdTJVYlJJMWRNck5xZUJ2YUJYZUc4dXRhblBianVJanpGMG9MeVlId3RfU2dzejVBcE1HTUsw0gGsAkFVX3lxTE80VW5uNS1GT3I4a01UQnQ2cTRKZl9McEpLUTN1WF9ERDdsUjBfb0R1UFNDY3o1RF9DcmtlVUdYNzFJanVrRzZhSjZZbmpvbkF1V1BXRmJFMkdvZDZXOGdwXzdmNWQ3eTBkbmJLWmFmTGxoR0pxZG50Y3FMVnpyYVQ5Yms0YzlaR3RvYW9jbG1VeHJpR0M4MENPdXY0VFZTQVZNcW9mQ3R6WExfTnU3TThhZ3RURDZMZ2JHUFdzYTBlU1FWcnRES3RzUzh1LVo5cUN0ZlZBX2U1VTRHb1VVWVl6bWtJZEtaMC14Y3BEa1VuSXZyNm93bmNnSDA3ZkJ2U083aWthdzVlSnN2VERoNUtzVHJNNE80bHlqWHZha0F5VEYwZXpaZW1Gd0czaw?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPa
 <span class="news-basis">Link: “lung disease” → original (approved) indication</span>
 
 Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
----
-
-### [Respiratory diseases are leading immediate cause of death in people with progressive neurodegenerative disorders - Medical Xpress](https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3NIRVdrdDVMM25WWU1CcHZLcDZsOTkwMjFKRGJpRXlzaHhSYllOeWYwQnFrdWlDWjlRYktVQWtaYWE3VnhOXzU3ZVlxUHQwYTZmZHlGaGRZNnNwOWx4UDA1QkVIZjFwU0w2WXM0em5mYTE5bGo4cXk3SF9BaDJUX0p1TUtlZ0FPTlEtdzVnanB4M1d2ODl2Ml9UOA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">neurodegenerative</span> <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3NIRVdrdDVMM25WWU1CcHZLcDZsOTkwMjFKRGJpRXlzaHhSYllOeWYwQnFrdWlDWjlRYktVQWtaYWE3VnhOXzU3ZVlxUHQwYTZmZHlGaGRZNnNwOWx4UDA1QkVIZjFwU0w2WXM0em5mYTE5bGo4cXk3SF9BaDJUX0p1TUtlZ0FPTlEtdzVnanB4M1d2ODl2Ml9UOA?oc=5)
-
----
-
-### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lung disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “lung disease” → original (approved) indication</span>
-
-Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
 
 ---
 

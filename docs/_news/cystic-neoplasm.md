@@ -3,9 +3,9 @@ layout: default
 title: "cystic neoplasm News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cystic neoplasm. 1 articles, 5 related drugs."
+description: "Health news about cystic neoplasm. 2 articles, 5 related drugs."
 permalink: /news/cystic-neoplasm/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-28
 ---
 
 # cystic neoplasm News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about cystic neoplasm?">
-<strong>cystic neoplasm</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+<strong>cystic neoplasm</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “cystic neoplasm” and
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Cystic Schwannoma of the Lesser Omentum Mimicking Mucinous Cystic Neoplasm With a Negative Beak Sign and a Positive Sliding Sign - Wiley Online Library](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tM0Fpa0s4VmVBbXhiOU5TZUpwanBjbnd3WWoyREVWemdHWjNxTUVmZXBCcWdBXzUtZFRHSGpQUkhEZmxTM01LblQ3a2J2MkRkRzhoZEowX2F6MHFlVkRiSzRWYXJUa0x6NWc?oc=5)
+
+2026-12-22
+
+Source: [Wiley Online Library](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tM0Fpa0s4VmVBbXhiOU5TZUpwanBjbnd3WWoyREVWemdHWjNxTUVmZXBCcWdBXzUtZFRHSGpQUkhEZmxTM01LblQ3a2J2MkRkRzhoZEowX2F6MHFlVkRiSzRWYXJUa0x6NWc?oc=5)
+
+---
 
 ### [A Pancreatic Neuroendocrine Tumor Mimicked a Cystic Neoplasm](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
 

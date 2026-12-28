@@ -170,7 +170,7 @@ Source: [Angioedema News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPL
 
 <span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
 
-Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQlhsUHNaSlZzTTlRTjN4OFo4bWh3T0JyVjJYVjdQNksxVjhvdzRENjY5WDhtUi02MnEwTmlHVTRlZE14c0Q2QzdDUWZJcmY1Z0RJdThfMHZic1QtQXVBY2tveGhtRzFZbjlWanNZX3VMNlpHY2htYXQ1V2lhR0EzYUlRR2lBUmloRTYybVNEd1Y0TzdKZWxLdmN6enJqQS1CQ1hfeGVxT2RvbDZWT2JOeGFXNE0tdXdwNEFRbXlOdlJnRzhBQjJBdg?oc=5) · [Bhaskar English](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkVpVExoZ1JIRVphdE82WmZ3SkMxV0hPTG9fbjZtTkpBLW9FclpVQW5jNkJ4aUVmWjVTSUMzalhhZE56Zm5OZ1Vjb2F2cWpadW9FVWg1aGh3TDFoV29wN09qZ2ZYQTF5c1k5VEd2TjZwQ2FnaExuZElsamRqNGN2S0RFcWtXX3BmS29mMVRqQlAzbjV1TndDeV93ZHRvUUZBOU1JR3BVbTdydmE0RnVnV0Z6QndVdC05Wnc?oc=5)
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQlhsUHNaSlZzTTlRTjN4OFo4bWh3T0JyVjJYVjdQNksxVjhvdzRENjY5WDhtUi02MnEwTmlHVTRlZE14c0Q2QzdDUWZJcmY1Z0RJdThfMHZic1QtQXVBY2tveGhtRzFZbjlWanNZX3VMNlpHY2htYXQ1V2lhR0EzYUlRR2lBUmloRTYybVNEd1Y0TzdKZWxLdmN6enJqQS1CQ1hfeGVxT2RvbDZWT2JOeGFXNE0tdXdwNEFRbXlOdlJnRzhBQjJBdg?oc=5)
 
 ---
 

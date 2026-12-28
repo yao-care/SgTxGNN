@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Niraparib. 10 predicted indications."
 permalink: /news/niraparib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Niraparib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Niraparib?">
-<strong>Niraparib</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Niraparib</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Niraparib with the latest he
 <p><a href="{{ '/drugs/niraparib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Niraparib (Zejula): A PARP Inhibitor for Ovarian Cancer – Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kaWlSYXdrR3VZc0NYMDNVcFY1bzZkaGNuOThJcnVRUWxBRVl5UWhIcUxrZVdBNHlZbExKRkpGajVNcXJOb210S3FETDdhdFRVdjZSU1I3Tk9jSWpl?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Niraparib with the latest he
 <span class="news-basis">Link: “niraparib” → the news mentions this drug</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kaWlSYXdrR3VZc0NYMDNVcFY1bzZkaGNuOThJcnVRUWxBRVl5UWhIcUxrZVdBNHlZbExKRkpGajVNcXJOb210S3FETDdhdFRVdjZSU1I3Tk9jSWpl?oc=5) · [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNVWFSX0M1SnpxWWJrTEVoNjVFS1E5VGk0ejRwcVUxY3Y2OWFUa1dhUnpKdUFacnJPcFBmV3Z4VWJzdU4tNXhZZVgteWt5Tm1ma2RtQXVENkdYSFByalE?oc=5)
+
+---
+
+### [Cystic Schwannoma of the Lesser Omentum Mimicking Mucinous Cystic Neoplasm With a Negative Beak Sign and a Positive Sliding Sign - Wiley Online Library](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tM0Fpa0s4VmVBbXhiOU5TZUpwanBjbnd3WWoyREVWemdHWjNxTUVmZXBCcWdBXzUtZFRHSGpQUkhEZmxTM01LblQ3a2J2MkRkRzhoZEowX2F6MHFlVkRiSzRWYXJUa0x6NWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neoplasm</span> <span class="news-indication-tag">cystic neoplasm</span> <span class="news-indication-tag">schwannoma</span>
+
+<span class="news-basis">Link: “cystic neoplasm” → predicted indication “cystic neoplasm” (L5)</span>
+
+Source: [Wiley Online Library](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tM0Fpa0s4VmVBbXhiOU5TZUpwanBjbnd3WWoyREVWemdHWjNxTUVmZXBCcWdBXzUtZFRHSGpQUkhEZmxTM01LblQ3a2J2MkRkRzhoZEowX2F6MHFlVkRiSzRWYXJUa0x6NWc?oc=5)
 
 ---
 

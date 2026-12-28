@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dermatological (psoriasis) News"
+title: "skin condition (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatological (psoriasis). 50 articles, 2 related drugs."
+description: "Health news about skin condition (psoriasis). 50 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
-# dermatological (psoriasis) News
+# skin condition (psoriasis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dermatological (psoriasis)?">
-<strong>dermatological (psoriasis)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about skin condition (psoriasis)?">
+<strong>skin condition (psoriasis)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dermatological” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “skin condition” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -39,6 +39,14 @@ This page brings together the latest health news about “dermatological” and 
 </div>
 
 ## Related News (50)
+
+### [People With This Skin Condition May Have Undiagnosed Heart Damage](https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0g2SWF2Rmx3VTltekdyV3l5ekFWN09QMzVIakFnMkRGSG1NTDh3aWRaX01sVVVnckg1N1hmbkpmamI3eDRWcHRIalZLYmF0RzRNVndPcUtDNV8yY2U4a016TnZIRVRPbmJEYV9FeGpsbkFSZGNZaHZ5Z2dnX1d3ejhHVEZ6ZUE5MTIyeDJpZ1JLZk9MaW5zQW9Jd09nckFJUUVJZXVOVjNXV2lPY2RhZDdyaUxMTDM5cmdhNzIyb3ptUlhu?oc=5)
+
+2026-12-26
+
+Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0g2SWF2Rmx3VTltekdyV3l5ekFWN09QMzVIakFnMkRGSG1NTDh3aWRaX01sVVVnckg1N1hmbkpmamI3eDRWcHRIalZLYmF0RzRNVndPcUtDNV8yY2U4a016TnZIRVRPbmJEYV9FeGpsbkFSZGNZaHZ5Z2dnX1d3ejhHVEZ6ZUE5MTIyeDJpZ1JLZk9MaW5zQW9Jd09nckFJUUVJZXVOVjNXV2lPY2RhZDdyaUxMTDM5cmdhNzIyb3ptUlhu?oc=5)
+
+---
 
 ### [Why Topicals Aren't Enough for Moderate-to-Severe Plaque Psoriasis, with Omar Noor, MD - Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkRIclg3eUtsZ3hfQjluWHNKcU5vOWVyYlpNX3gxcENhbzBuNmZBcXNGVzJvLUFSMmdPVWI5ZE1TU3RaSUttSzgtVVZ4S2t0Z0ZvSDVFU2d1c3ZwY2xfWTUtZjAyYld4Nk1HZmFTOWZuWWtJTlQxNXEtUTVjbE83amlrTHJRdkppNGh1OVRVT1Z2Tkt3QWg4LVdiaGFvTldXX21Zc2FaQQ?oc=5)
 
@@ -429,14 +437,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3QyV3
 2026-12-12
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW5KOWc4enhfY0J0aEhRNThqaVlYVk5Ec1lLNkM1amdIOVhGV29uZWJMVkNnNlBiTzJ6eTc5cU1Ub1FSVEExbk0yV3pabXlkMmlMSG9xWXNZZHNHeElCUUtpSW9jRDJsU0M4Zy1wSXBRNG1PUndmZTVIY1M3YTQ5bjZZamdGczluMWJnWEVIcG9yNS1H?oc=5)
-
----
-
-### [Zydus sets sights on J&J's psoriasis stronghold with Tremfya biosimilar](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMmU5U1NvMzEzNjI4MnI5TFVkNUJyUURmRUUyUERpODE3WHdlNW9vVV9WV2tqN1d1dmtWcU9hU3pMNFg1WEZzTmQtdDQxTXR1aF9nS0JNbG1tcE1vbndYQkZGYzZBejF6c3FFdHdtd0gyeUUwTjBfVlR2QmVyN0VuYVNMX2E4em8zdGFnbVd3ZkswQ1ZDZWs0Rm1NMURVOFV5bkVUSGROTkpkWVIwSWdVQl9XT3UwQ3Y0WXRrT1lOVUx1WklHNFJkWWs2cElqMHJTVmlPT1RldTJHTzND0gHiAUFVX3lxTE03dEZkSTN4YnUzTUZSWXFjTk5tb2w5WHRHcDQyaEx1Q0lraFZhZDgyRHVqcVp6dUoycFZER0g0REVicF9ReGxsUjVqdVN5V1VaMVZSNGFUZ01kcUZxdzFxSW5mS1RrSjdta2ZoSldtNklBWWtXSnhrYUY4NHhQNmtiSnBLWUZpUkxQUlBpa05GWjF2VE1vZ2tjUXB5TWlQS3BhaV9BbFhNbGNxYlNFTldhVzFUZ1RvMVpmdU10ZG1OUk5GenVVNUpQSjhVR0JzOHBMZXJVdGpPNkhaSzFkbGVObkE?oc=5)
-
-2026-12-12
-
-Source: [ETPharma](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMmU5U1NvMzEzNjI4MnI5TFVkNUJyUURmRUUyUERpODE3WHdlNW9vVV9WV2tqN1d1dmtWcU9hU3pMNFg1WEZzTmQtdDQxTXR1aF9nS0JNbG1tcE1vbndYQkZGYzZBejF6c3FFdHdtd0gyeUUwTjBfVlR2QmVyN0VuYVNMX2E4em8zdGFnbVd3ZkswQ1ZDZWs0Rm1NMURVOFV5bkVUSGROTkpkWVIwSWdVQl9XT3UwQ3Y0WXRrT1lOVUx1WklHNFJkWWs2cElqMHJTVmlPT1RldTJHTzND0gHiAUFVX3lxTE03dEZkSTN4YnUzTUZSWXFjTk5tb2w5WHRHcDQyaEx1Q0lraFZhZDgyRHVqcVp6dUoycFZER0g0REVicF9ReGxsUjVqdVN5V1VaMVZSNGFUZ01kcUZxdzFxSW5mS1RrSjdta2ZoSldtNklBWWtXSnhrYUY4NHhQNmtiSnBLWUZpUkxQUlBpa05GWjF2VE1vZ2tjUXB5TWlQS3BhaV9BbFhNbGNxYlNFTldhVzFUZ1RvMVpmdU10ZG1OUk5GenVVNUpQSjhVR0JzOHBMZXJVdGpPNkhaSzFkbGVObkE?oc=5)
 
 ---
 
