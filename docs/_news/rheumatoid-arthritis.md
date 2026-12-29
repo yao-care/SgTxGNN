@@ -3,9 +3,9 @@ layout: default
 title: "rheumatoid arthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rheumatoid arthritis. 8 articles, 32 related drugs."
+description: "Health news about rheumatoid arthritis. 12 articles, 32 related drugs."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # rheumatoid arthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about rheumatoid arthritis?">
-<strong>rheumatoid arthritis</strong> currently has <strong>8 news articles</strong> and 32 related drugs.
+<strong>rheumatoid arthritis</strong> currently has <strong>12 news articles</strong> and 32 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -62,7 +62,39 @@ This page brings together the latest health news about â€œrheumatoid arthritisâ€
 </ul>
 </div>
 
-## Related News (8)
+## Related News (12)
+
+### [Adverse Childhood Experiences Linked to Self-Reported Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
+
+2026-12-29
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
+
+---
+
+### [SQU study identifies genetic variants linked to rheumatoid arthritis among Omanis - Times of Oman](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFNOMEpOY1IwT1Q2RmtaSTJDc21jQWx0QWFyYzdWMFBGMXF1bVkxMktBSmcwelBISkh4UWlEMG5HM3JpNl95ekdRTTJTLXFsYVR1Yy1QcW5jMjByZlNEaDRDZzFWeS1SRzY4eGhGMWFEbVZYNWJBUTlXclFZUlhNQ1p3cl8taDVWM1d6VVBXMjlnYlZNU1I1bE5oTDN2aE5GTzFyN1NUc0NLR1llaXBnSENCVHBRbjREbzNFaw?oc=5)
+
+2026-12-29
+
+Source: [Times of Oman](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFNOMEpOY1IwT1Q2RmtaSTJDc21jQWx0QWFyYzdWMFBGMXF1bVkxMktBSmcwelBISkh4UWlEMG5HM3JpNl95ekdRTTJTLXFsYVR1Yy1QcW5jMjByZlNEaDRDZzFWeS1SRzY4eGhGMWFEbVZYNWJBUTlXclFZUlhNQ1p3cl8taDVWM1d6VVBXMjlnYlZNU1I1bE5oTDN2aE5GTzFyN1NUc0NLR1llaXBnSENCVHBRbjREbzNFaw?oc=5)
+
+---
+
+### [Sultan Qaboos University study links gene variants to rheumatoid arthritis in Oman - Times of Oman](https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEIxVExhSVF3dWc4VnhVNFhXem5kYjFTMlMzSTM4ZU9JdUhmQ0xETFA1Tm9EaXRBSzdhVndiRG01a0JhdzQ1cF9iX19lZ2ktRDVPNDY3enJIRWkxN2NfbmVUN1Vnd1o2ci1zbnI1bmtVY2hzWllGTHhVQzlJS0xLZ3JJbjNKMUl6c29pVElqTWZGcm1lNVVtSGt3cUc3RjRYZHR4WjVrdDhwbDJ3TDZtVVlfRmhxSVJYR2N2dnZn?oc=5)
+
+2026-12-29
+
+Source: [Times of Oman](https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEIxVExhSVF3dWc4VnhVNFhXem5kYjFTMlMzSTM4ZU9JdUhmQ0xETFA1Tm9EaXRBSzdhVndiRG01a0JhdzQ1cF9iX19lZ2ktRDVPNDY3enJIRWkxN2NfbmVUN1Vnd1o2ci1zbnI1bmtVY2hzWllGTHhVQzlJS0xLZ3JJbjNKMUl6c29pVElqTWZGcm1lNVVtSGt3cUc3RjRYZHR4WjVrdDhwbDJ3TDZtVVlfRmhxSVJYR2N2dnZn?oc=5)
+
+---
+
+### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+2026-12-29
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+---
 
 ### [How to Lower Your Infection Risk With Rheumatoid Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
 

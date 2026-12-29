@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Bimatoprost News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 </div>
 
 ## Related News (50)
+
+### [The free K-beauty way to stop hair loss - Vogue Australia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmFPcHVzQ3BfNGIyZ09GTlhqWDlXNjBjNENJYWdkRmRQUGw5dzY1UF9uV09sWExEVmtZVVFrcEctbHMtVmF2Rl9TSFVNeXFqNXJLSWdEb2t3QkF2Z3piUU8xRi1mOHBkZ0Vrak1ZSjVQQldOSGROb0ZjYVE3bGRIbHRBX2tQN1RxOTBsUnRmWGg2ZjdWajN1NDg4enRfRlJCaHZNd3hDWnc3WWI0VEt6a2NjcHcwNVpnRDNn0gHAAUFVX3lxTE5IT05TZjNENlNSV0tMVXU0VHh4RUV3TjNmaFo5OHRMdnZjUVI1SXhCWjBRRFdGSmdDWjBwdVljX0FjNWhRdFdMdkVIN3dTM1FDY1NJbS1lYlhhenFVUFNTbTdLOEVrZEYydURVZUtJRzhrTXFmTE1kREoyNFlUY3owalI5T0k5RGRZdWFjdF9oQ2M0eGtkbUZxVS1YU29WTVo0NXc4QTI0THVoVkJvdnFwT2dKTTVzLVIxMXVnVDItaw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vogue Australia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmFPcHVzQ3BfNGIyZ09GTlhqWDlXNjBjNENJYWdkRmRQUGw5dzY1UF9uV09sWExEVmtZVVFrcEctbHMtVmF2Rl9TSFVNeXFqNXJLSWdEb2t3QkF2Z3piUU8xRi1mOHBkZ0Vrak1ZSjVQQldOSGROb0ZjYVE3bGRIbHRBX2tQN1RxOTBsUnRmWGg2ZjdWajN1NDg4enRfRlJCaHZNd3hDWnc3WWI0VEt6a2NjcHcwNVpnRDNn0gHAAUFVX3lxTE5IT05TZjNENlNSV0tMVXU0VHh4RUV3TjNmaFo5OHRMdnZjUVI1SXhCWjBRRFdGSmdDWjBwdVljX0FjNWhRdFdMdkVIN3dTM1FDY1NJbS1lYlhhenFVUFNTbTdLOEVrZEYydURVZUtJRzhrTXFmTE1kREoyNFlUY3owalI5T0k5RGRZdWFjdF9oQ2M0eGtkbUZxVS1YU29WTVo0NXc4QTI0THVoVkJvdnFwT2dKTTVzLVIxMXVnVDItaw?oc=5)
+
+---
 
 ### [Lizzo Got A Hair Transplant After Struggling With Traction Alopecia, And The Before-And-After Pics Need To Be Seen](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWlsVWxob1JnaDRzSGlfMlh0d21oOGsxNENlQ25RQ0UzczQ3Nnd3eHozQjcwWVFNVUQwMzhDX0tDYzNUM19WRkQwdzI3MDJWRjNldTM4RW01VWxSd0t2MWw0UFRUMXBhUEpQel9tcnZGUWM5aUFIaWJQQk94M0Z1cDhJSzJRSE02Ym5LNEhjemw5clllR1FjWFc4Tk1NYVU?oc=5)
 
@@ -531,16 +541,6 @@ Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxO
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
-
----
-
-### [SLT Significantly Lowers Diurnal IOP and Peak Spikes in Glaucoma, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVUNJZU14M24xaXplQUZZbXZDbzdMYVh5VndwR1NNYzR0bkEwM2pGek5SQkg2eV9jTDNLSkNDMVd1TWJFOHFaUE9JRU1GOTQ1dHRXa2MwQlhnMU5pNDZvMVV2T3hZOG5xUzdIbDVsMHFZVHdqSHEtMWdfNzJjV3NNdS1GRjZPNVZTOVNabzhiZmxRLWtHLTlIZExRdEFkV2N3V1FJNmRLMlBFMnpJUXE0c2s2RWNJQWE3UEtmOTlMWDNvSHNkQVN1ZUxuT1JQZ9IB0wFBVV95cUxNa0QxVjdXQldkY1VXN3JvbFVoU3BQUVEzMW9ybWZxLTBVWWQ5YTE0ckF5a2YtRER2dHVEY3YxeW85STZuNm5XWjFBQnAxRUVEZ2VzeFBpNDVFR0ROWGQwRlF0QkNLQkxXUHk2YmpzaV9CRzdEV2J3WWpuM2lMcUVTakVsclBGbGJQbEsxVVdoSWFwSVFFTXpsSzVZakNOWHRYa2hhOVZzZlQ1OTQ1UnpnZEd1TlJsQlAwSllJUXp2RlNqalhYM2E3YWxva21aUEM4cFNJ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVUNJZU14M24xaXplQUZZbXZDbzdMYVh5VndwR1NNYzR0bkEwM2pGek5SQkg2eV9jTDNLSkNDMVd1TWJFOHFaUE9JRU1GOTQ1dHRXa2MwQlhnMU5pNDZvMVV2T3hZOG5xUzdIbDVsMHFZVHdqSHEtMWdfNzJjV3NNdS1GRjZPNVZTOVNabzhiZmxRLWtHLTlIZExRdEFkV2N3V1FJNmRLMlBFMnpJUXE0c2s2RWNJQWE3UEtmOTlMWDNvSHNkQVN1ZUxuT1JQZ9IB0wFBVV95cUxNa0QxVjdXQldkY1VXN3JvbFVoU3BQUVEzMW9ybWZxLTBVWWQ5YTE0ckF5a2YtRER2dHVEY3YxeW85STZuNm5XWjFBQnAxRUVEZ2VzeFBpNDVFR0ROWGQwRlF0QkNLQkxXUHk2YmpzaV9CRzdEV2J3WWpuM2lMcUVTakVsclBGbGJQbEsxVVdoSWFwSVFFTXpsSzVZakNOWHRYa2hhOVZzZlQ1OTQ1UnpnZEd1TlJsQlAwSllJUXp2RlNqalhYM2E3YWxva21aUEM4cFNJ?oc=5)
 
 ---
 

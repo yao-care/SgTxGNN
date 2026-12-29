@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 11 articles, 1 related drugs."
+description: "Health news about respiratory failure. 14 articles, 1 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>respiratory failure</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (11)
+## Related News (14)
+
+### [Man suffering respiratory failure at hospital, Grand Rapids MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlU4Z1NKSWwzcEZjWnBHdkZMTWdhWm1XdXN2VnR1Ni1tdzhwOFpEWUFBQmN4dlhGWUpZcWRuc2lFekliUWp5TWZsaHdKOHh0N2p4Y0x6NzZBRThobkJOR0ZUQjJ2dTZGNFEtOXVHdkdObjhnakxSS3J3MngwY283WU9UYXBwZUxFUjBFRTdyRTFQQ3FDQW5xZmVMakx4OHZzQnV1djd4NVFYN2NTX3VlUlU5aUtfV0NkbFZHUDNMaw?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlU4Z1NKSWwzcEZjWnBHdkZMTWdhWm1XdXN2VnR1Ni1tdzhwOFpEWUFBQmN4dlhGWUpZcWRuc2lFekliUWp5TWZsaHdKOHh0N2p4Y0x6NzZBRThobkJOR0ZUQjJ2dTZGNFEtOXVHdkdObjhnakxSS3J3MngwY283WU9UYXBwZUxFUjBFRTdyRTFQQ3FDQW5xZmVMakx4OHZzQnV1djd4NVFYN2NTX3VlUlU5aUtfV0NkbFZHUDNMaw?oc=5)
+
+---
+
+### [Frankie Valli’s Cause of Death Revealed as ‘Pneumonia Due to Respiratory Failure’ - Big 102.1](https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWRFSENkVks1UExPN1UzUVlObDBleFNKUng1UXM2OHVSeVBJUkZjSG0wVmw2ZlhNb3lsNC1kSExDQkdfSmMzVTd3c3VsekhRU185ajVSOWhuS0toRmZHbHRXZjNQY0ozeEliMTFVUGloMHZlVW5nRmNWSGNTU1NfSm50Zms5OHBZaWtqUlRTTlZUbUVuTzNaQUl1eEdLX09CejR6Z05ySEFNOU83R2JMSFRDVDM?oc=5)
+
+2026-12-28
+
+Source: [Big 102.1](https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWRFSENkVks1UExPN1UzUVlObDBleFNKUng1UXM2OHVSeVBJUkZjSG0wVmw2ZlhNb3lsNC1kSExDQkdfSmMzVTd3c3VsekhRU185ajVSOWhuS0toRmZHbHRXZjNQY0ozeEliMTFVUGloMHZlVW5nRmNWSGNTU1NfSm50Zms5OHBZaWtqUlRTTlZUbUVuTzNaQUl1eEdLX09CejR6Z05ySEFNOU83R2JMSFRDVDM?oc=5)
+
+---
+
+### [71-year-old male with respiratory failure transported in Wilkesboro, Wilkesboro NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeTdZUzR2SnBWOXNXOWl4ZDZicnhTdE53R0lFckVFVE1Pa21ST3JBMGQ5eFluMDNhLThvWmtUNVNQb1NzeUZ5cHhlRE53NktZUWhHRVhSVFE3UWszNkwyODJRbVRtLWhsSTVock5GdC1xVm5sekh0RGRvd1h1b3JVdzRBMVVxZWdqcExiX1NTNG10ODBDcHlDaGVTWlJHakVfZHh2dUsyTlp4QUVvUFZmRUE2b3c1LVVrbWktaWV3QlM2OHMzdHJyaHBaWXBFZE9nRGhRampkekxvS0J6?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeTdZUzR2SnBWOXNXOWl4ZDZicnhTdE53R0lFckVFVE1Pa21ST3JBMGQ5eFluMDNhLThvWmtUNVNQb1NzeUZ5cHhlRE53NktZUWhHRVhSVFE3UWszNkwyODJRbVRtLWhsSTVock5GdC1xVm5sekh0RGRvd1h1b3JVdzRBMVVxZWdqcExiX1NTNG10ODBDcHlDaGVTWlJHakVfZHh2dUsyTlp4QUVvUFZmRUE2b3c1LVVrbWktaWV3QlM2OHMzdHJyaHBaWXBFZE9nRGhRampkekxvS0J6?oc=5)
+
+---
 
 ### [Warning of increased risk of stroke, heart attack, and respiratory failure during days of intense cold.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
 

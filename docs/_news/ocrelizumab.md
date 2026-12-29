@@ -49,6 +49,26 @@ Source: [Rolling Out](https://news.google.com/rss/articles/CBMifkFVX3lxTFB6Q2g2b
 
 ---
 
+### [Efficacy and Safety Profiles of Disease-Modifying Therapies in Pediatric-Onset Multiple Sclerosis: A Narrative Review](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMm9nNmRBNWlWa0VMOUtBNXlrdjhWYk1ncnhmSTRTdWpQbVpfbjlSVWR4c1BCZG5zTWdOY0NtN3ZkN1Z2REt4VVJlRXFQSFVwN2hCM1JOcURKblhLWHhwWXBJUGhSdElEb2pEeG11Yy03WDAzWXlSblFrZ2VyS0czUWZyRWJ3Q0toUWVhM3paZDI5OGw3WnVMYjZkaDlHamVRMUZvMFQyTnZqWUViSXFYYmVkZUNoU0xPemRJNW54VzBDNDQtdU9MM3BicUp6d0tYbTQwd2J6LTBzZng2c3o0NWZ5Y2RGOTAtc040?oc=5)
+
+2026-12-28 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMm9nNmRBNWlWa0VMOUtBNXlrdjhWYk1ncnhmSTRTdWpQbVpfbjlSVWR4c1BCZG5zTWdOY0NtN3ZkN1Z2REt4VVJlRXFQSFVwN2hCM1JOcURKblhLWHhwWXBJUGhSdElEb2pEeG11Yy03WDAzWXlSblFrZ2VyS0czUWZyRWJ3Q0toUWVhM3paZDI5OGw3WnVMYjZkaDlHamVRMUZvMFQyTnZqWUViSXFYYmVkZUNoU0xPemRJNW54VzBDNDQtdU9MM3BicUp6d0tYbTQwd2J6LTBzZng2c3o0NWZ5Y2RGOTAtc040?oc=5)
+
+---
+
+### [Full text: Cell lineage-specific changes and cortical neuron vulnerability revealed by single-nucleus RNA sequencing in multiple sclerosis, Arshad Mehmood - Folia Neuropathologica 1/2026](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSWZXdEUtUkZ1eDhad3BpRm5yY3hwWkw0azIzNWhJaFBGZmJRMURORXJ2RXpHOHY2bWlNZzBfWDNuay1fVzktTTFGWHlYMHBoVjIxLUNxV3Y4Z1BZQ3NhMElZTWhMOGIzNExqOVhwNjVfLTBTNzVhWjlFdW56Smd0OV8tR0pRYXMzMnFOWWVUZ3RvRFhMTHVON09rM0ZYX2VMb0MyNUJuUHRueHJvcHdhWFRhRnFod0t0bzIwNF95NFUtTFYtZENxSktrMVItT0oyRUFzcXdUMFFDa3Q1eUpka2Y5eFQ4NkpEd1NRemU3V1RCal8xWkpQSkNvaVZvZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSWZXdEUtUkZ1eDhad3BpRm5yY3hwWkw0azIzNWhJaFBGZmJRMURORXJ2RXpHOHY2bWlNZzBfWDNuay1fVzktTTFGWHlYMHBoVjIxLUNxV3Y4Z1BZQ3NhMElZTWhMOGIzNExqOVhwNjVfLTBTNzVhWjlFdW56Smd0OV8tR0pRYXMzMnFOWWVUZ3RvRFhMTHVON09rM0ZYX2VMb0MyNUJuUHRueHJvcHdhWFRhRnFod0t0bzIwNF95NFUtTFYtZENxSktrMVItT0oyRUFzcXdUMFFDa3Q1eUpka2Y5eFQ4NkpEd1NRemU3V1RCal8xWkpQSkNvaVZvZw?oc=5)
+
+---
+
 ### [Review Maps Food-Linked Compounds Across Ten Neurological Disorders](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTS1PZzBDLVRNbm5YMFVITEJGbms4Zm5GVDR3QnJnajdQTG11YktjLTRoZmVVMW1fdGpXLVVNUDNsWEpOa3NTM0NZWjhNbkxucHlDSS1nVlNFNDRudUFaQy03QUNVaFBCS3pFeXJBSDJ6aGdrbG1MUjBRUWxVV3A0Vjdhck10akNqSE85dDI5TDdnRlR1ZW04?oc=5)
 
 2026-12-26 <span class="news-indication-tag">neurological</span>
@@ -516,26 +536,6 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “neurological” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
-
----
-
-### [Better brain scans are changing how doctors spot multiple sclerosis – and sometimes overturning old diagnoses - The Conversation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRktLUTNmUTR3UUdRUlVtWjMxek9FeXRmdUdQdzVvRjBxQk1SU1ZMVWdORTlQYS0yVEhmOUEyOXNwM3NfSHRqS1VZVDdBSGFYQ1NvYjBFRjBCSkRlYWZvSGpBQU1rTGRveW5hNXQ1WHlTWE1QZFI3c295VTlvTDFjaVVxWk94cTZ4SklzdW1nSjZVdWt3MEktUDY2NEtrV09uN1d5RDM1X1NPVS1fYnl4MUYxNVFhMzZIMUVwNlRaYmVuaUgzelBVYmdjRWdfb1VURUVJdTdxaEZUUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRktLUTNmUTR3UUdRUlVtWjMxek9FeXRmdUdQdzVvRjBxQk1SU1ZMVWdORTlQYS0yVEhmOUEyOXNwM3NfSHRqS1VZVDdBSGFYQ1NvYjBFRjBCSkRlYWZvSGpBQU1rTGRveW5hNXQ1WHlTWE1QZFI3c295VTlvTDFjaVVxWk94cTZ4SklzdW1nSjZVdWt3MEktUDY2NEtrV09uN1d5RDM1X1NPVS1fYnl4MUYxNVFhMzZIMUVwNlRaYmVuaUgzelBVYmdjRWdfb1VURUVJdTdxaEZUUQ?oc=5)
-
----
-
-### [Analysis suggests regular exercise may lower risk of relapse in MS - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeG9ndl8wUy1oMUNVTmE5SC1GaFdHM2xYUUpJdlVkTDZlSUM5cFIyeGd2N05QaHozMUg2czV4UTR0dGh2SWR5dGc1WC1xWW01bDg2dHlWd3k2Z0hNWDYwTXZVZmJOYjFJQlp0eWQyUnpzZnV2OHJnbnExQUotczd4cmpvbldpeGdvYUt5RnFyQmNUQVZJWGdqeG5QdzRTZFlhajNrZkt1eDNha1AwQm5icWp3QUhEOGN3a0NNVXhCTTR1S2lmRWx0Y0pfdjQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeG9ndl8wUy1oMUNVTmE5SC1GaFdHM2xYUUpJdlVkTDZlSUM5cFIyeGd2N05QaHozMUg2czV4UTR0dGh2SWR5dGc1WC1xWW01bDg2dHlWd3k2Z0hNWDYwTXZVZmJOYjFJQlp0eWQyUnpzZnV2OHJnbnExQUotczd4cmpvbldpeGdvYUt5RnFyQmNUQVZJWGdqeG5QdzRTZFlhajNrZkt1eDNha1AwQm5icWp3QUhEOGN3a0NNVXhCTTR1S2lmRWx0Y0pfdjQ?oc=5)
 
 ---
 

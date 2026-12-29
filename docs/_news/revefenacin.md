@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Revefenacin. 1 predicted indications."
 permalink: /news/revefenacin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Revefenacin News
@@ -34,6 +34,56 @@ This page combines the AI-predicted indications for Revefenacin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Patient in respiratory arrest at West 149th Street apartment, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYVdDZ0RFWXZoNjJ2dDhjRnlxYXV4NkZmbDNhMktZdU0tM3JTc2pLd2ExQk5URjBha0o3QmYybEIyMktGeWdFZmlnZHAyYUk5djVPbG5EZ0pONmJWWVNGWDFoSVJkVkFtaHpZNWdsU3pFQmRUNWQxeWVfSDdyNXRFeGZZTWlUbUdMLWQybnVyZGJNUTdsUVNqclJYWEdVV0tCeGxWcHdEWDFTcUdqWm9YTmtMR3Z0VmpucVdfeEJ4UVhaUjRYYkxDLVNINXpkWnNR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYVdDZ0RFWXZoNjJ2dDhjRnlxYXV4NkZmbDNhMktZdU0tM3JTc2pLd2ExQk5URjBha0o3QmYybEIyMktGeWdFZmlnZHAyYUk5djVPbG5EZ0pONmJWWVNGWDFoSVJkVkFtaHpZNWdsU3pFQmRUNWQxeWVfSDdyNXRFeGZZTWlUbUdMLWQybnVyZGJNUTdsUVNqclJYWEdVV0tCeGxWcHdEWDFTcUdqWm9YTmtMR3Z0VmpucVdfeEJ4UVhaUjRYYkxDLVNINXpkWnNR?oc=5)
+
+---
+
+### [Health Ministry warns of seasonal rise in respiratory infections in Azerbaijan](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWYtZXU2WUJ0OFpQOXZBTVQ4MktHVEZ2SGZfVXkyNUlvVzV6NHdBU3JzU0RFeDNPWUhpZVVTQmJTdlo3Si1zTUcwdDFsbEUzNDN2ajZLUFNIMW8tdkZrQzIzNk41UjlRcmFwa2xrRDJya2hzVGxsX0t6RnB0dU9YMzBoSVRHRDJWSmN3dGhsTElfdFJGTUw0TG5rXy12NmdWdUlpTlBiTUVOXzVXa1pCWFJaa21TU0V2VDZXYVhR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [1News.az](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWYtZXU2WUJ0OFpQOXZBTVQ4MktHVEZ2SGZfVXkyNUlvVzV6NHdBU3JzU0RFeDNPWUhpZVVTQmJTdlo3Si1zTUcwdDFsbEUzNDN2ajZLUFNIMW8tdkZrQzIzNk41UjlRcmFwa2xrRDJya2hzVGxsX0t6RnB0dU9YMzBoSVRHRDJWSmN3dGhsTElfdFJGTUw0TG5rXy12NmdWdUlpTlBiTUVOXzVXa1pCWFJaa21TU0V2VDZXYVhR?oc=5)
+
+---
+
+### [Man suffering respiratory failure at hospital, Grand Rapids MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlU4Z1NKSWwzcEZjWnBHdkZMTWdhWm1XdXN2VnR1Ni1tdzhwOFpEWUFBQmN4dlhGWUpZcWRuc2lFekliUWp5TWZsaHdKOHh0N2p4Y0x6NzZBRThobkJOR0ZUQjJ2dTZGNFEtOXVHdkdObjhnakxSS3J3MngwY283WU9UYXBwZUxFUjBFRTdyRTFQQ3FDQW5xZmVMakx4OHZzQnV1djd4NVFYN2NTX3VlUlU5aUtfV0NkbFZHUDNMaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlU4Z1NKSWwzcEZjWnBHdkZMTWdhWm1XdXN2VnR1Ni1tdzhwOFpEWUFBQmN4dlhGWUpZcWRuc2lFekliUWp5TWZsaHdKOHh0N2p4Y0x6NzZBRThobkJOR0ZUQjJ2dTZGNFEtOXVHdkdObjhnakxSS3J3MngwY283WU9UYXBwZUxFUjBFRTdyRTFQQ3FDQW5xZmVMakx4OHZzQnV1djd4NVFYN2NTX3VlUlU5aUtfV0NkbFZHUDNMaw?oc=5)
+
+---
+
+### [Frankie Valli’s Cause of Death Revealed as ‘Pneumonia Due to Respiratory Failure’ - Big 102.1](https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWRFSENkVks1UExPN1UzUVlObDBleFNKUng1UXM2OHVSeVBJUkZjSG0wVmw2ZlhNb3lsNC1kSExDQkdfSmMzVTd3c3VsekhRU185ajVSOWhuS0toRmZHbHRXZjNQY0ozeEliMTFVUGloMHZlVW5nRmNWSGNTU1NfSm50Zms5OHBZaWtqUlRTTlZUbUVuTzNaQUl1eEdLX09CejR6Z05ySEFNOU83R2JMSFRDVDM?oc=5)
+
+2026-12-28 <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Big 102.1](https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWRFSENkVks1UExPN1UzUVlObDBleFNKUng1UXM2OHVSeVBJUkZjSG0wVmw2ZlhNb3lsNC1kSExDQkdfSmMzVTd3c3VsekhRU185ajVSOWhuS0toRmZHbHRXZjNQY0ozeEliMTFVUGloMHZlVW5nRmNWSGNTU1NfSm50Zms5OHBZaWtqUlRTTlZUbUVuTzNaQUl1eEdLX09CejR6Z05ySEFNOU83R2JMSFRDVDM?oc=5)
+
+---
+
+### [71-year-old male with respiratory failure transported in Wilkesboro, Wilkesboro NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeTdZUzR2SnBWOXNXOWl4ZDZicnhTdE53R0lFckVFVE1Pa21ST3JBMGQ5eFluMDNhLThvWmtUNVNQb1NzeUZ5cHhlRE53NktZUWhHRVhSVFE3UWszNkwyODJRbVRtLWhsSTVock5GdC1xVm5sekh0RGRvd1h1b3JVdzRBMVVxZWdqcExiX1NTNG10ODBDcHlDaGVTWlJHakVfZHh2dUsyTlp4QUVvUFZmRUE2b3c1LVVrbWktaWV3QlM2OHMzdHJyaHBaWXBFZE9nRGhRampkekxvS0J6?oc=5)
+
+2026-12-28 <span class="news-indication-tag">respiratory</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeTdZUzR2SnBWOXNXOWl4ZDZicnhTdE53R0lFckVFVE1Pa21ST3JBMGQ5eFluMDNhLThvWmtUNVNQb1NzeUZ5cHhlRE53NktZUWhHRVhSVFE3UWszNkwyODJRbVRtLWhsSTVock5GdC1xVm5sekh0RGRvd1h1b3JVdzRBMVVxZWdqcExiX1NTNG10ODBDcHlDaGVTWlJHakVfZHh2dUsyTlp4QUVvUFZmRUE2b3c1LVVrbWktaWV3QlM2OHMzdHJyaHBaWXBFZE9nRGhRampkekxvS0J6?oc=5)
+
+---
 
 ### [PHCC urges public to take precautions against winter respiratory illnesses | Gulf Times - Gulf Times](https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1Z6bkpoQkQwUDdXeU5vVTV3VDlDOEVlcTRrOWJsTGdEeS1qa3djeUZjbm04VjRLTVYwcEFEbGxoejhsTjlqUFk5dzZfRlJ1SU1jaHRHdzYwWUV4OEUwczNQc0NObUVaSFdMMGNGSG9SUVl2c002cHNncXdsaDNrNG5mY2hacFRtaUk0cTV2QzQ2UmR2N183dkNXQVVKNU9mUnVwSmZDUW03cWl4eEtCVFlTRGJmMXkyN3NlOHJzd9IBxAFBVV95cUxQZGpUMDAwSllfbVZWbHlnN2xZeHhtWTB3ZHZ5ZzVxb2puM1loTFBiYXFBdlo2dkhib2RORWtTbUgybV9fUF9QRGREUjhrZHN6LVZyZDR1MGQ0aGhxRE9rVHo1a2psSEF5dk5QTFdXYTBMclZKYlA5amJDcE5FLXhUS0FCTWJXZTN5VXFQRVd5RDJma3VMRU0ybUJPZW9kYno1NkFHR0c2S0tDU2ZHT1lxdzlUTVpxUkpHMHZrNXoxTndLUUpr?oc=5)
 
@@ -482,56 +532,6 @@ Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTF
 <span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlMySGs2OHZaeUhKUTh0MXV1R09aM0JvbDQ1YzBReEtfR1RUSzRyM09WLUJzZTN3NGE4RG8yNHhiVlkzT19VaWpaNW94VGEtTTdaNU9uREdWOXJKU3BURDQ3OERGa1Y0OXdCNVlqREdSYnJXM29WUDBZUkVOQ2E5QThRa2Z5bjVtTV91MURSaWx1MlYtUHM5a050T1pzZ1ZUdVE?oc=5)
-
----
-
-### [New Simple Test May Predict COPD Risk Years Before Lung Disease Develops: Study - The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">lung disease</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
-
-Source: [The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
-
----
-
-### [Woman with flu and breathing difficulty at Woodland Drive, Rome GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUU0bWdPQ0NwMEoya3pkNnk0cGZhWDdsZFpNOGE4elktbExQdlhoMXNKMGsxYjV6Ynh0SnlKMi1kLUpueHdIU0lkVmFYUHBpRUJLdGhsaGVuM3Q0elMtbnFPR1ZDb2xLSENzQVJjVERQczlzWTBzQTl5OWpQZUpZbFRQUHp1NGVZT2ZVZDRTWmxmc0xwM21jRUtTT0RnRWpNeWctcFJpUXNIWExBNGZhcVpVN0oyXzJSOUduQUZYX2o?oc=5)
-
-2026-12-17 <span class="news-indication-tag">breathing difficulty</span>
-
-<span class="news-basis">Link: “breathing difficulty” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUU0bWdPQ0NwMEoya3pkNnk0cGZhWDdsZFpNOGE4elktbExQdlhoMXNKMGsxYjV6Ynh0SnlKMi1kLUpueHdIU0lkVmFYUHBpRUJLdGhsaGVuM3Q0elMtbnFPR1ZDb2xLSENzQVJjVERQczlzWTBzQTl5OWpQZUpZbFRQUHp1NGVZT2ZVZDRTWmxmc0xwM21jRUtTT0RnRWpNeWctcFJpUXNIWExBNGZhcVpVN0oyXzJSOUduQUZYX2o?oc=5)
-
----
-
-### [Respiratory Syncytial Virus (RSV) - Medical Park](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT2p1MHpvSnk3Z1lDczZENEY1UVM1WC1rb0J1SXZiSDBFQXZGNEdha0ZZUEkxbGdqMUNxTlRwNTctbGxJamxUTDlodlBmaXFpc3IzbHoxbG1aYWNIYjVtbTZKWW5wRG1uYkVpMGlQcUN1U1d1R2hJbEZQWWp2ejJROXhySTM?oc=5)
-
-2026-12-16 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Medical Park](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT2p1MHpvSnk3Z1lDczZENEY1UVM1WC1rb0J1SXZiSDBFQXZGNEdha0ZZUEkxbGdqMUNxTlRwNTctbGxJamxUTDlodlBmaXFpc3IzbHoxbG1aYWNIYjVtbTZKWW5wRG1uYkVpMGlQcUN1U1d1R2hJbEZQWWp2ejJROXhySTM?oc=5)
-
----
-
-### [The Year COPD Biologics Stopped Being Simple](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5)
-
----
-
-### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lung disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “lung disease” → original (approved) indication</span>
-
-Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
 
 ---
 

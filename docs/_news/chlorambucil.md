@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorambucil. 5 predicted indications."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Chlorambucil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorambucil?">
-<strong>Chlorambucil</strong> currently has <strong>33 news articles</strong>, with 5 predicted indications.
+<strong>Chlorambucil</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Chlorambucil with the latest
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (31)
 
 ### [FDA Rejects Ivonescimab Application for EGFR-Mutant Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
 
@@ -346,26 +346,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0tDT0Nkc
 <span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ1N6YkZ0YXJENlNFQnJxUU12RzFFZnBYNElBQ3lYekVlMEZhVFZjM0NiLUo3MEJKX1pyQnVYU283TE9QVUFXMDRmanZnV2RuUWZqRjZfMjVycHkxRE1HOUY0Y1lBSlNHYnZBZE8xY1BTa0UzZ1pXNFFNY1JZNnJEYTYxNW9UMXZrN3VWLVNSMmVMSFgwWWRiMEVDVHc?oc=5)
-
----
-
-### [Aakash Desai: First-in-Human Study of Clesitamig in SCLC](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pV2RlcjRqclZnbjZrd0xDRzNNVERhSlVqN2wzcXd6SVBjVlZibzZxNU5DX19rUk5nWEJJOEItVm44d2Z6U0FBUmlYYVRhM1VIMktRQ3B0bzdjN1RvU3ZFaFpfb25ZaVExNktKT3JB?oc=5)
-
-2026-11-29 <span class="news-indication-tag">SCLC</span>
-
-<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pV2RlcjRqclZnbjZrd0xDRzNNVERhSlVqN2wzcXd6SVBjVlZibzZxNU5DX19rUk5nWEJJOEItVm44d2Z6U0FBUmlYYVRhM1VIMktRQ3B0bzdjN1RvU3ZFaFpfb25ZaVExNktKT3JB?oc=5)
-
----
-
-### [Lurbinectedin Plus Atezolizumab Preserves Quality of Life in ES-SCLC - Targeted Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUVIbk0yNXlJVXZNalBhSlVwME9KMzJvc3lONDlmbXJFcWhadnNlLXpuVThqWUZzSzRyWW92bEh1MTJubnk2SEtCT01WN1UzMjFCTkxiODFLZnVoRGd2dktYWTBZYkpLanJnMVBUMjBzWWRVVWVCb2x4Y1FvUFBzN3dHWHJyYWZscnppT1pCLUIxZlNRRHc?oc=5)
-
-2026-11-29 <span class="news-drug-tag">Atezolizumab</span> <span class="news-drug-tag">Lurbinectedin</span> <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">SCLC</span>
-
-<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUVIbk0yNXlJVXZNalBhSlVwME9KMzJvc3lONDlmbXJFcWhadnNlLXpuVThqWUZzSzRyWW92bEh1MTJubnk2SEtCT01WN1UzMjFCTkxiODFLZnVoRGd2dktYWTBZYkpLanJnMVBUMjBzWWRVVWVCb2x4Y1FvUFBzN3dHWHJyYWZscnppT1pCLUIxZlNRRHc?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "retinopathy (retinal disease) News"
+title: "retina (retinal disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about retinopathy (retinal disease). 23 articles, 1 related drugs."
+description: "Health news about retina (retinal disease). 24 articles, 1 related drugs."
 permalink: /news/retinal-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
-# retinopathy (retinal disease) News
+# retina (retinal disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about retinopathy (retinal disease)?">
-<strong>retinopathy (retinal disease)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about retina (retinal disease)?">
+<strong>retina (retinal disease)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “retinopathy” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “retina” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “retinopathy” and lis
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Modern Retina 2026 year in review: 15 developments that defined retina | Eye Care Network - Modern Retina - Ophthalmology Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2MtdzZoMjctQUk1MXlqWmpXcmhBOU11ejh4WG5nT3lmdjdmN0cyRFlkMjAxcTZ0ZDdnampDajVuTmxrR2RqaVc5UFI4S05kVVJYSXExbVhaSnpUZmZYenV2UnFtSF9tV0x6cWI5UUR4T0FLOE14RHdoMDFxR1BZT3V5YWU1cjFyeXBfRWhlamZWUlZuYmdtSzBKZ3Z5dDVGWFFTLWQwd3ZuUFhBV1E?oc=5)
+
+2026-12-28
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2MtdzZoMjctQUk1MXlqWmpXcmhBOU11ejh4WG5nT3lmdjdmN0cyRFlkMjAxcTZ0ZDdnampDajVuTmxrR2RqaVc5UFI4S05kVVJYSXExbVhaSnpUZmZYenV2UnFtSF9tV0x6cWI5UUR4T0FLOE14RHdoMDFxR1BZT3V5YWU1cjFyeXBfRWhlamZWUlZuYmdtSzBKZ3Z5dDVGWFFTLWQwd3ZuUFhBV1E?oc=5)
+
+---
 
 ### [Recent Advances in the Management of Diabetic Retinopathy: A Comprehensive Review](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUZ5bzktMnZSTlNDNUo4VjNQcF9rWXN0RWpIcHo0RnM1MGRwMENLZU5MZHpocV9JMW1sQWNfU2k3LXN0LW84NzJPX1dlNFpBTE96MHJpOFM3TEJjTlAxY0VxWlFUYTNWanR6ZVBJTkx2MmljWEZSZjNnUGRtaXJFbTlpZkJLLUNQOVBycHhYeDdNWWlOSkJHTmxBSkcwYkg1X3Q3dUJHMzRUZmN6RDZ0MGJnSnpVak83ZWZJ?oc=5)
 

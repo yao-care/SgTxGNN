@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Doctor explains symptom that could be common eye condition - Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTlCRHpYbjlFbVNjX0stVExVVFFna2taeXp6N1lfOG9NRkJTb3RVWkZZNEctSDdOZEJtY3ZfOFVyR2V2YVQtdVp6emp3ajYzb2ZYNDdmTWxIOUk1cHNWRXNfeFFKRGtENmZ2ck5JcEQzdnU0WUhBSVVHbm9Jd1V5OEdPY3k5LTNEUDJYeGw1d1UyT1Yx?oc=5)
+
+2026-12-26 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L1)</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTlCRHpYbjlFbVNjX0stVExVVFFna2taeXp6N1lfOG9NRkJTb3RVWkZZNEctSDdOZEJtY3ZfOFVyR2V2YVQtdVp6emp3ajYzb2ZYNDdmTWxIOUk1cHNWRXNfeFFKRGtENmZ2ck5JcEQzdnU0WUhBSVVHbm9Jd1V5OEdPY3k5LTNEUDJYeGw1d1UyT1Yx?oc=5)
+
+---
 
 ### [Doctor explains symptom that could be common eye condition - Teesside Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxOazh5YnhIUlFhb3lxRmU1Y1FJNVBLYWVfdDdNU0FLWHlKZWtuWHVIQmNvNTRDZmYybzdTT0VaV3hZZ19rakQxcTBwdGdEQzZkMHVabGswbktNUElQTHp0ck93bHdUakRCSTV2WDc4bEU0WDFiRnpfWmpDRU93emxwTnF3ak5sc3ZLSkZpOTU1MDQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "small cell lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about small cell lung cancer (small cell lung carcinoma). 33 articles, 8 related drugs."
+description: "Health news about small cell lung cancer (small cell lung carcinoma). 31 articles, 8 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # small cell lung cancer (small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
-<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>33 news articles</strong> and 8 related drugs.
+<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>31 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ This page brings together the latest health news about “small cell lung cancer
 </ul>
 </div>
 
-## Related News (33)
+## Related News (31)
 
 ### [FDA Rejects Ivonescimab Application for EGFR-Mutant Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
 
@@ -291,22 +291,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0tDT0Nkc
 2026-11-30
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ1N6YkZ0YXJENlNFQnJxUU12RzFFZnBYNElBQ3lYekVlMEZhVFZjM0NiLUo3MEJKX1pyQnVYU283TE9QVUFXMDRmanZnV2RuUWZqRjZfMjVycHkxRE1HOUY0Y1lBSlNHYnZBZE8xY1BTa0UzZ1pXNFFNY1JZNnJEYTYxNW9UMXZrN3VWLVNSMmVMSFgwWWRiMEVDVHc?oc=5)
-
----
-
-### [Aakash Desai: First-in-Human Study of Clesitamig in SCLC](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pV2RlcjRqclZnbjZrd0xDRzNNVERhSlVqN2wzcXd6SVBjVlZibzZxNU5DX19rUk5nWEJJOEItVm44d2Z6U0FBUmlYYVRhM1VIMktRQ3B0bzdjN1RvU3ZFaFpfb25ZaVExNktKT3JB?oc=5)
-
-2026-11-29
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pV2RlcjRqclZnbjZrd0xDRzNNVERhSlVqN2wzcXd6SVBjVlZibzZxNU5DX19rUk5nWEJJOEItVm44d2Z6U0FBUmlYYVRhM1VIMktRQ3B0bzdjN1RvU3ZFaFpfb25ZaVExNktKT3JB?oc=5)
-
----
-
-### [Lurbinectedin Plus Atezolizumab Preserves Quality of Life in ES-SCLC - Targeted Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUVIbk0yNXlJVXZNalBhSlVwME9KMzJvc3lONDlmbXJFcWhadnNlLXpuVThqWUZzSzRyWW92bEh1MTJubnk2SEtCT01WN1UzMjFCTkxiODFLZnVoRGd2dktYWTBZYkpLanJnMVBUMjBzWWRVVWVCb2x4Y1FvUFBzN3dHWHJyYWZscnppT1pCLUIxZlNRRHc?oc=5)
-
-2026-11-29
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUVIbk0yNXlJVXZNalBhSlVwME9KMzJvc3lONDlmbXJFcWhadnNlLXpuVThqWUZzSzRyWW92bEh1MTJubnk2SEtCT01WN1UzMjFCTkxiODFLZnVoRGd2dktYWTBZYkpLanJnMVBUMjBzWWRVVWVCb2x4Y1FvUFBzN3dHWHJyYWZscnppT1pCLUIxZlNRRHc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Bosentan News
@@ -41,6 +41,46 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Adverse Childhood Experiences Linked to Self-Reported Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
+
+---
+
+### [SQU study identifies genetic variants linked to rheumatoid arthritis among Omanis - Times of Oman](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFNOMEpOY1IwT1Q2RmtaSTJDc21jQWx0QWFyYzdWMFBGMXF1bVkxMktBSmcwelBISkh4UWlEMG5HM3JpNl95ekdRTTJTLXFsYVR1Yy1QcW5jMjByZlNEaDRDZzFWeS1SRzY4eGhGMWFEbVZYNWJBUTlXclFZUlhNQ1p3cl8taDVWM1d6VVBXMjlnYlZNU1I1bE5oTDN2aE5GTzFyN1NUc0NLR1llaXBnSENCVHBRbjREbzNFaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Times of Oman](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFNOMEpOY1IwT1Q2RmtaSTJDc21jQWx0QWFyYzdWMFBGMXF1bVkxMktBSmcwelBISkh4UWlEMG5HM3JpNl95ekdRTTJTLXFsYVR1Yy1QcW5jMjByZlNEaDRDZzFWeS1SRzY4eGhGMWFEbVZYNWJBUTlXclFZUlhNQ1p3cl8taDVWM1d6VVBXMjlnYlZNU1I1bE5oTDN2aE5GTzFyN1NUc0NLR1llaXBnSENCVHBRbjREbzNFaw?oc=5)
+
+---
+
+### [Sultan Qaboos University study links gene variants to rheumatoid arthritis in Oman - Times of Oman](https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEIxVExhSVF3dWc4VnhVNFhXem5kYjFTMlMzSTM4ZU9JdUhmQ0xETFA1Tm9EaXRBSzdhVndiRG01a0JhdzQ1cF9iX19lZ2ktRDVPNDY3enJIRWkxN2NfbmVUN1Vnd1o2ci1zbnI1bmtVY2hzWllGTHhVQzlJS0xLZ3JJbjNKMUl6c29pVElqTWZGcm1lNVVtSGt3cUc3RjRYZHR4WjVrdDhwbDJ3TDZtVVlfRmhxSVJYR2N2dnZn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Times of Oman](https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEIxVExhSVF3dWc4VnhVNFhXem5kYjFTMlMzSTM4ZU9JdUhmQ0xETFA1Tm9EaXRBSzdhVndiRG01a0JhdzQ1cF9iX19lZ2ktRDVPNDY3enJIRWkxN2NfbmVUN1Vnd1o2ci1zbnI1bmtVY2hzWllGTHhVQzlJS0xLZ3JJbjNKMUl6c29pVElqTWZGcm1lNVVtSGt3cUc3RjRYZHR4WjVrdDhwbDJ3TDZtVVlfRmhxSVJYR2N2dnZn?oc=5)
+
+---
+
+### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+---
 
 ### [How to Lower Your Infection Risk With Rheumatoid Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
 
@@ -499,46 +539,6 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWX
 <span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2dscVpVOHdKa052am1qZVlrYTk4R1NRR1FrRWZIUDRqLXB1ODRRWmRZeWlfV1MxbklYbHcyZ2RyNnp3UmhuaHNXMFlLcXFpTTlkcTFNaURXcWloUVJ5eTZmZHpsdjVVVTVrSmUta3pzb3dNaVE2M0NDUXVrZTRZcE50SFFTTU5KNkNaLXoydw?oc=5)
-
----
-
-### [Eight Aledade Partners Named 2026 Million Hearts® Hypertension Control Champions](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbUstbEZ4TmdmeTRrcnNvLTdvX1FSa05SZVN5eEkxckVIVjRwNmFVMDI2Zi1MQk8ybndXcjl3WmVpRE9JRDYteE1kLUF2RllHUFNtc1NQc3doVF8xdDRjb3RjdVNzTHZzNUFycUtlczZUMVZ6NTNTNWI2dHpIOUZCeEd3WllKRmNFMzRpdkFGSVBhMTFtLXR5UTBZWVNCa1pucWlJ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [01net](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbUstbEZ4TmdmeTRrcnNvLTdvX1FSa05SZVN5eEkxckVIVjRwNmFVMDI2Zi1MQk8ybndXcjl3WmVpRE9JRDYteE1kLUF2RllHUFNtc1NQc3doVF8xdDRjb3RjdVNzTHZzNUFycUtlczZUMVZ6NTNTNWI2dHpIOUZCeEd3WllKRmNFMzRpdkFGSVBhMTFtLXR5UTBZWVNCa1pucWlJ?oc=5) · [The Joplin Globe](https://news.google.com/rss/articles/CBMijwJBVV95cUxOMTBZWGVFX0x5ZHQybVM1aHRRb29hdlpjODl5OGRIak5yQ0thcldRc1VLeWhHX0RwXzQ0U0JfdWRJQ3IxUEpyNktfYlJqODRmeXhyMDBza1dfakZkNzU0eG9rTTd0MUVYUlJzdzRPcnlaaVVzTE5pT0xUVG1SM1ZyOWI4V3I4NENyZjJ5ZjRiZmgzaTJXbmRmVFZmMmdoTGJDclJPTVJ6T0dwOHNsUE5RWmhTQy1YdE92NmhqNDVtU21JdWZOUVk5d0V4RXpQMndOM1ZjbjFxUnhqMU9OdUJxLTF2UTJLOEdWdTBNZXNfY0pyUVR4cFRUd3NoXzk3MF9jZ2l3dDRtd1lMUG8xUVhN?oc=5)
-
----
-
-### [Granules recalls hypertension drugs for high levels of the carcinogen nitrosamine - Fierce Pharma](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEFJM1QybWFXOHJMUndSQngxU0xXcmNydDhYcHpUd0JySGNwdjlsWVY0UTFlTDF5c3FNcVMxMVNja05sSnhVTUhYRldDUU14R2RPTUZGQUVWNnFmTTBfdzJBb2JJWUI5UFN3UURFVUVTakdDTEh1V2xTVnh6MVFxSlRhN1JjTWdiRW5iblZHeEVTempkZXQ3cEl1TUQtV3BSek5Qc0sxSnlBa1ZEaF9VYmpUTQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEFJM1QybWFXOHJMUndSQngxU0xXcmNydDhYcHpUd0JySGNwdjlsWVY0UTFlTDF5c3FNcVMxMVNja05sSnhVTUhYRldDUU14R2RPTUZGQUVWNnFmTTBfdzJBb2JJWUI5UFN3UURFVUVTakdDTEh1V2xTVnh6MVFxSlRhN1JjTWdiRW5iblZHeEVTempkZXQ3cEl1TUQtV3BSek5Qc0sxSnlBa1ZEaF9VYmpUTQ?oc=5)
-
----
-
-### [Prognostic Significance of Early Blood Pressure Variability Patterns Following Mechanical Thrombectomy for Acute Ischemic Stroke: A Systematic Review and Meta-Analysis With Time-Window and Hypertension-Related Analyses](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
-
----
-
-### [High blood pressure can happen at any age: Expert shares prevention tips - The Labor Tribune](https://news.google.com/rss/articles/CBMingFBVV95cUxOaFZqTmFpTjlabUp0a25EMlo0TjZSN0EwMzBuNWFQcHpxWWd1T3NMTWtodnpFY2djeHFHS25MQXZpY0JqUm1MMTBWVVRxQXRyTDRJczdoNUhhM0h1SFh3QjloZ3oweUVEX25XbmMxYTlzMk95WmdCRDJ2WE1jMTNlUWNLS29YODhNNUxyNUs4MVhQR3ROYlFtZFZsMHFzUQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [The Labor Tribune](https://news.google.com/rss/articles/CBMingFBVV95cUxOaFZqTmFpTjlabUp0a25EMlo0TjZSN0EwMzBuNWFQcHpxWWd1T3NMTWtodnpFY2djeHFHS25MQXZpY0JqUm1MMTBWVVRxQXRyTDRJczdoNUhhM0h1SFh3QjloZ3oweUVEX25XbmMxYTlzMk95WmdCRDJ2WE1jMTNlUWNLS29YODhNNUxyNUs4MVhQR3ROYlFtZFZsMHFzUQ?oc=5)
 
 ---
 

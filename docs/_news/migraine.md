@@ -3,9 +3,9 @@ layout: default
 title: "headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about headache (migraine). 50 articles, 1 related drugs."
+description: "Health news about headache (migraine). 49 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about headache (migraine)?">
-<strong>headache (migraine)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<strong>headache (migraine)</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “headache” and lists 
 </ul>
 </div>
 
-## Related News (50)
+## Related News (49)
 
 ### [Depo jab victim suffered 8-hour migraine before brain tumour bulged out forehead - Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
 
@@ -421,14 +421,6 @@ Source: [The London Economic](https://news.google.com/rss/articles/CBMizAFBVV95c
 2026-11-30
 
 Source: [DynamicChiropractic.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU10LThyVHF0T2JmdDBnVkJSX1k2TkYyS0NHbFg2YTVxZXBxbFJmYm8wYkpxMGVaa21EM3NSQW5kV3pmVHNXcFFxNDlENUM5ZENWeVU3T1JzZ3FZVk02YzB6Y015LVNHQkJoN2tBbzhzQ0ZMNjlpd19XdDZNNnpGT1FmeTE5c2lLM0tXX1FvYWR4aW1tSUNqalZYay1rc3hQNWlYZHkzSWpLdnExLXNvWGRVZw?oc=5)
-
----
-
-### [Advanced Nasopharyngeal Carcinoma With Skull Base Invasion Presented as Persistent Headache](https://news.google.com/rss/articles/CBMitwFBVV95cUxNOWVnYlQ2akJVLXZ4RlB0cFBQSFBlMkR1MU9tMVg5MTRhY0VkRVl6SGJfY0RqWktyV1AxOXpSRWtKVVRkTmlkdmE2RUxaMzBsZGo5TDczNmFvdkt0cU5Gd29fT3FuRG9WcXlTdldMUHVja1VSQUNXRldWLVNnZHBhbUpjVnRCb2c5SER5WHA0anFNMEhrVWZEWUlhY3pQalNkLW56eVNpR0Z0SmFnbFR3YkNjbFF2Vk0?oc=5)
-
-2026-11-29
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNOWVnYlQ2akJVLXZ4RlB0cFBQSFBlMkR1MU9tMVg5MTRhY0VkRVl6SGJfY0RqWktyV1AxOXpSRWtKVVRkTmlkdmE2RUxaMzBsZGo5TDczNmFvdkt0cU5Gd29fT3FuRG9WcXlTdldMUHVja1VSQUNXRldWLVNnZHBhbUpjVnRCb2c5SER5WHA0anFNMEhrVWZEWUlhY3pQalNkLW56eVNpR0Z0SmFnbFR3YkNjbFF2Vk0?oc=5)
 
 ---
 

@@ -44,6 +44,46 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 
 ## Related News (50)
 
+### [Adverse Childhood Experiences Linked to Self-Reported Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
+
+---
+
+### [SQU study identifies genetic variants linked to rheumatoid arthritis among Omanis - Times of Oman](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFNOMEpOY1IwT1Q2RmtaSTJDc21jQWx0QWFyYzdWMFBGMXF1bVkxMktBSmcwelBISkh4UWlEMG5HM3JpNl95ekdRTTJTLXFsYVR1Yy1QcW5jMjByZlNEaDRDZzFWeS1SRzY4eGhGMWFEbVZYNWJBUTlXclFZUlhNQ1p3cl8taDVWM1d6VVBXMjlnYlZNU1I1bE5oTDN2aE5GTzFyN1NUc0NLR1llaXBnSENCVHBRbjREbzNFaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Times of Oman](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFNOMEpOY1IwT1Q2RmtaSTJDc21jQWx0QWFyYzdWMFBGMXF1bVkxMktBSmcwelBISkh4UWlEMG5HM3JpNl95ekdRTTJTLXFsYVR1Yy1QcW5jMjByZlNEaDRDZzFWeS1SRzY4eGhGMWFEbVZYNWJBUTlXclFZUlhNQ1p3cl8taDVWM1d6VVBXMjlnYlZNU1I1bE5oTDN2aE5GTzFyN1NUc0NLR1llaXBnSENCVHBRbjREbzNFaw?oc=5)
+
+---
+
+### [Sultan Qaboos University study links gene variants to rheumatoid arthritis in Oman - Times of Oman](https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEIxVExhSVF3dWc4VnhVNFhXem5kYjFTMlMzSTM4ZU9JdUhmQ0xETFA1Tm9EaXRBSzdhVndiRG01a0JhdzQ1cF9iX19lZ2ktRDVPNDY3enJIRWkxN2NfbmVUN1Vnd1o2ci1zbnI1bmtVY2hzWllGTHhVQzlJS0xLZ3JJbjNKMUl6c29pVElqTWZGcm1lNVVtSGt3cUc3RjRYZHR4WjVrdDhwbDJ3TDZtVVlfRmhxSVJYR2N2dnZn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Times of Oman](https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEIxVExhSVF3dWc4VnhVNFhXem5kYjFTMlMzSTM4ZU9JdUhmQ0xETFA1Tm9EaXRBSzdhVndiRG01a0JhdzQ1cF9iX19lZ2ktRDVPNDY3enJIRWkxN2NfbmVUN1Vnd1o2ci1zbnI1bmtVY2hzWllGTHhVQzlJS0xLZ3JJbjNKMUl6c29pVElqTWZGcm1lNVVtSGt3cUc3RjRYZHR4WjVrdDhwbDJ3TDZtVVlfRmhxSVJYR2N2dnZn?oc=5)
+
+---
+
+### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+---
+
 ### [Tumor Gene Test Let Two-Thirds of Higher-Risk Breast Cancer Patients Skip Chemo With Less Early Distress - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxONTRSYlg3YjBsQ1hOOUV4dWxCaThoWkI1RzdxMndlcVpOSlJ2cENOYmJrU003clo2Y2JEM3VxUEx3Vk9PUjFwNF8wWlJTUHpXcS0yNldUaktKaDlyTmJXaWZBRThScVVBdW9mZHRaUDJaTkZyT3J3T2R1eUU5X2pZdmdoYWl6LXgyZmh2V1NyenRCdw?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -501,46 +541,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbXlGRWY
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5)
-
----
-
-### [Male Breast Cancer: Leone on Endocrine Therapy and the ETHAN Trial - Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
-
----
-
-### [Saudi Breast Cancer Series Finds IDC Dominant, With Data Gaps](https://news.google.com/rss/articles/CBMijgFBVV95cUxOajE0U19xMXNEMUNfaXU3X0x5TkQxdFY5dzFSVnBLdVpUdnRCSHZJSmU1bjRiNzNhcDFvODN2cFNXaVZXWG02SXhqRUNJaEpuaHhROHBxVmdMeGw2MFB3SVNMUHMyWm5aNW9WaW13RVJrUjRqS2ZoUmN3QVZVd2p5YWJIUTZlRzlpenpPS25R?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOajE0U19xMXNEMUNfaXU3X0x5TkQxdFY5dzFSVnBLdVpUdnRCSHZJSmU1bjRiNzNhcDFvODN2cFNXaVZXWG02SXhqRUNJaEpuaHhROHBxVmdMeGw2MFB3SVNMUHMyWm5aNW9WaW13RVJrUjRqS2ZoUmN3QVZVd2p5YWJIUTZlRzlpenpPS25R?oc=5)
-
----
-
-### [Decoding the mechanism of anti-hormonal resistance: A new treatment direction for advanced breast cancer.](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
-
----
-
-### [England Widens Access to Life-Extending Breast Cancer Drug After Campaign](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmZHdlpqSm1SVUNvNTFWbXF4a2s5WVJGTzU4c3E3SlJTNkNEbXlpOTM0aTRlTnNNazBGZkN3Mjl4Zm1EVlVrTXhfUGUzeW5MdEtEa2NSVFFBY2htZlllQzlrblV2M1p6UTFwaFFtbEUzcWlhNW9Ra2JQSlJSd1Y2cWItZG1odTkwRTg5T0VlZWJBUFFyM3BVNlhkQ3VHbDFpODZhZ0RSMUlJRlJJQUc3YnA3X2FxMFpLejhUdU9GbThOdDYxWGhCLV9B?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bloomberg](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmZHdlpqSm1SVUNvNTFWbXF4a2s5WVJGTzU4c3E3SlJTNkNEbXlpOTM0aTRlTnNNazBGZkN3Mjl4Zm1EVlVrTXhfUGUzeW5MdEtEa2NSVFFBY2htZlllQzlrblV2M1p6UTFwaFFtbEUzcWlhNW9Ra2JQSlJSd1Y2cWItZG1odTkwRTg5T0VlZWJBUFFyM3BVNlhkQ3VHbDFpODZhZ0RSMUlJRlJJQUc3YnA3X2FxMFpLejhUdU9GbThOdDYxWGhCLV9B?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludrocortisone. 8 predicted indications."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Fludrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>29 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [Anesthetic Management Using Remimazolam Without Flumazenil Combined With Abdominal Wall Blocks for the Resection of an Ovarian Teratoma in a Patient With Active Anti-N-Methyl-D-Aspartate (NMDA) Receptor Encephalitis: A Case Report](https://news.google.com/rss/articles/CBMi_wJBVV95cUxNUWhtaVFlbGR2MjVFRWowRERRRU01R3ZQNDVmdC1ycnU4OUlDaElOZGpwMG85WGIyUmFpVWlfaVhVakRoTzZ1RHN1by1hQnhiSEVfaXRoNUp4dG9rcV9VRGlwZ0xLMVBTdWpPTmoxY2hMSmRDM2Z5dnlQclJBblBsYl9Yb1FNYkpWZmJHVnFUaFlvRkdGMW41Y3AtRTFQMWJPZ2ZUNk90bVROVFBhRFdWTjVxaV9Hdnk1b2lSbTRiWnpWVk1lRW0yVmFleE9VYlRINl9ESzJQYm84NS1EN0JYeDFjanZmTmlkeU1FTUxCdHJTdnlEQUFOZjdLV0FmQTJRckNzNE9qZnU5Rzl2dHZlNXRBcXdlemtGVTlMcTVibkJTMTNGSk1nbE90MHdzTDJkQXBUU0tUYWJUa1llUVNDd25IMzh6dmpnQm50VVdSQnhnYmpGMFFvMEZHUkpzenE3clYzckl5ajBIdWNONnV4VFNuUWU2T1poMHJ4SmRvQQ?oc=5)
 
@@ -59,6 +59,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi_wJBVV95cUxNUWhtaVFlbG
 <span class="news-basis">Link: “ovarian teratoma” → predicted indication “dermoid cyst of ovary” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimANBVV95cUxQaEM5WWdFUFpESXh2cUk1dHpVLWY3T2lKYWVVZGdPUU8wZTlOb1g3ZGFOV2RnLW9ydGloVDMtSjVSNjd4M1Z1XzhEX0JPWVZZM3VGOHc5VmRZTTQ5dTNLMXhWNEVRanVadGxESnJmVXNmS1MzTDcxSXd4X1BKZVNkZDJscmNranRMdEtsVnFybHB6UWFVSTVtaE1YcTV4LUhIYk5tdDE1SGFpNjdsLXphTWVMYlJsUTdRdmxDM296ZEx6dzV6M0V6dDgxREV5NDdWTnMxR1hMeXVtLTl4ZFJEVklBVVVEcmQyeF80MXR4MnJpSHl6M2o4c1lGckFoUkJSMFBMdXBrQzNlTGdRbEJaakV6bTdLaUhGQzVjWDlsNkQtTDB3dVA2RWdxeDktR1hyYlNMQ3F6My1oLU1kczdqMHJ3bEFQNHlQWGxqZXVoczc4dEJZT3d2TXc4QXlOM0dtd0ZIMkhjQ2NXclJQWnFEMHBCWVlXSnQyVm1WcGZSSUZnUUxmZ2hJNzZfWXVXbnozNjRTUTV5UVE?oc=5)
+
+---
+
+### [Doctor explains symptom that could be common eye condition - Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTlCRHpYbjlFbVNjX0stVExVVFFna2taeXp6N1lfOG9NRkJTb3RVWkZZNEctSDdOZEJtY3ZfOFVyR2V2YVQtdVp6emp3ajYzb2ZYNDdmTWxIOUk1cHNWRXNfeFFKRGtENmZ2ck5JcEQzdnU0WUhBSVVHbm9Jd1V5OEdPY3k5LTNEUDJYeGw1d1UyT1Yx?oc=5)
+
+2026-12-26 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L5)</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTlCRHpYbjlFbVNjX0stVExVVFFna2taeXp6N1lfOG9NRkJTb3RVWkZZNEctSDdOZEJtY3ZfOFVyR2V2YVQtdVp6emp3ajYzb2ZYNDdmTWxIOUk1cHNWRXNfeFFKRGtENmZ2ck5JcEQzdnU0WUhBSVVHbm9Jd1V5OEdPY3k5LTNEUDJYeGw1d1UyT1Yx?oc=5)
 
 ---
 

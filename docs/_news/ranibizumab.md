@@ -53,6 +53,16 @@ Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95c
 
 ---
 
+### [Modern Retina 2026 year in review: 15 developments that defined retina | Eye Care Network - Modern Retina - Ophthalmology Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2MtdzZoMjctQUk1MXlqWmpXcmhBOU11ejh4WG5nT3lmdjdmN0cyRFlkMjAxcTZ0ZDdnampDajVuTmxrR2RqaVc5UFI4S05kVVJYSXExbVhaSnpUZmZYenV2UnFtSF9tV0x6cWI5UUR4T0FLOE14RHdoMDFxR1BZT3V5YWU1cjFyeXBfRWhlamZWUlZuYmdtSzBKZ3Z5dDVGWFFTLWQwd3ZuUFhBV1E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">retina</span>
+
+<span class="news-basis">Link: “retina” → original (approved) indication</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2MtdzZoMjctQUk1MXlqWmpXcmhBOU11ejh4WG5nT3lmdjdmN0cyRFlkMjAxcTZ0ZDdnampDajVuTmxrR2RqaVc5UFI4S05kVVJYSXExbVhaSnpUZmZYenV2UnFtSF9tV0x6cWI5UUR4T0FLOE14RHdoMDFxR1BZT3V5YWU1cjFyeXBfRWhlamZWUlZuYmdtSzBKZ3Z5dDVGWFFTLWQwd3ZuUFhBV1E?oc=5)
+
+---
+
 ### [Review Maps Exercise Evidence on Ferroptosis in Diabetic Heart Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
 
 2026-12-28 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">heart disease</span>
@@ -530,16 +540,6 @@ Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cU
 <span class="news-basis">Link: “retina” → original (approved) indication</span>
 
 Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVh0MlVVM3h0RE5wRkxJNGxWNGhWR2xyUHZqZFQ5ZjdBUFAzb01ZZ1FuZzdSbzRqVzhLVkt3aUdIY3c3djBtUERfOGtoRVJOdGRleG5FYjRIdmdxZnFVbDRJY2ZIOG9GNE9mMXAzejhxVjZ0dXpwNk8wQnl3SGF1aUEzQXdIbXRyZlU2ZTRjbmZZdF9lSzJkbHZwUWR5Uk01cnBGMXNEUU5MQQ?oc=5)
-
----
-
-### [COLEC12 linked to shared vascular and neural diabetes risks](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDk4S2RYWm1yaHZSaGVOTUkzdmZPemhaU05abGdaNjQyNktmSkY2NVVzV2dHTlcxbWpPY0U1Tm84aGdiNHlDZ3NqbldqQnNJTXgyV0c0aUV3cUc4dW5iaVZvc1E5YTVVdGVNVHk1UGJrSDRKcEloNEcxajk1NUxkbFByTUlDdlVqaWUxcA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDk4S2RYWm1yaHZSaGVOTUkzdmZPemhaU05abGdaNjQyNktmSkY2NVVzV2dHTlcxbWpPY0U1Tm84aGdiNHlDZ3NqbldqQnNJTXgyV0c0aUV3cUc4dW5iaVZvc1E5YTVVdGVNVHk1UGJrSDRKcEloNEcxajk1NUxkbFByTUlDdlVqaWUxcA?oc=5)
 
 ---
 

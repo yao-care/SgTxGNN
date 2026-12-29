@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chloroquine. 4 predicted indications."
 permalink: /news/chloroquine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Chloroquine News
@@ -37,6 +37,46 @@ This page combines the AI-predicted indications for Chloroquine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Adverse Childhood Experiences Linked to Self-Reported Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication; “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
+
+---
+
+### [SQU study identifies genetic variants linked to rheumatoid arthritis among Omanis - Times of Oman](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFNOMEpOY1IwT1Q2RmtaSTJDc21jQWx0QWFyYzdWMFBGMXF1bVkxMktBSmcwelBISkh4UWlEMG5HM3JpNl95ekdRTTJTLXFsYVR1Yy1QcW5jMjByZlNEaDRDZzFWeS1SRzY4eGhGMWFEbVZYNWJBUTlXclFZUlhNQ1p3cl8taDVWM1d6VVBXMjlnYlZNU1I1bE5oTDN2aE5GTzFyN1NUc0NLR1llaXBnSENCVHBRbjREbzNFaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication; “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Times of Oman](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFNOMEpOY1IwT1Q2RmtaSTJDc21jQWx0QWFyYzdWMFBGMXF1bVkxMktBSmcwelBISkh4UWlEMG5HM3JpNl95ekdRTTJTLXFsYVR1Yy1QcW5jMjByZlNEaDRDZzFWeS1SRzY4eGhGMWFEbVZYNWJBUTlXclFZUlhNQ1p3cl8taDVWM1d6VVBXMjlnYlZNU1I1bE5oTDN2aE5GTzFyN1NUc0NLR1llaXBnSENCVHBRbjREbzNFaw?oc=5)
+
+---
+
+### [Sultan Qaboos University study links gene variants to rheumatoid arthritis in Oman - Times of Oman](https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEIxVExhSVF3dWc4VnhVNFhXem5kYjFTMlMzSTM4ZU9JdUhmQ0xETFA1Tm9EaXRBSzdhVndiRG01a0JhdzQ1cF9iX19lZ2ktRDVPNDY3enJIRWkxN2NfbmVUN1Vnd1o2ci1zbnI1bmtVY2hzWllGTHhVQzlJS0xLZ3JJbjNKMUl6c29pVElqTWZGcm1lNVVtSGt3cUc3RjRYZHR4WjVrdDhwbDJ3TDZtVVlfRmhxSVJYR2N2dnZn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication; “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Times of Oman](https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEIxVExhSVF3dWc4VnhVNFhXem5kYjFTMlMzSTM4ZU9JdUhmQ0xETFA1Tm9EaXRBSzdhVndiRG01a0JhdzQ1cF9iX19lZ2ktRDVPNDY3enJIRWkxN2NfbmVUN1Vnd1o2ci1zbnI1bmtVY2hzWllGTHhVQzlJS0xLZ3JJbjNKMUl6c29pVElqTWZGcm1lNVVtSGt3cUc3RjRYZHR4WjVrdDhwbDJ3TDZtVVlfRmhxSVJYR2N2dnZn?oc=5)
+
+---
+
+### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication; “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+---
 
 ### [How to Lower Your Infection Risk With Rheumatoid Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
 
@@ -495,46 +535,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVW1uZD
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [WOODTV.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3B4d3ZyMWM3UFcxNngyUm5TNXRIbEJhZlpBdmI0a2FKQUlUSmRQRVlIMUtOZ0lqMWc4VTFmcTF4eVNrRDg3SW5Ec3pINzRVYVRzaGhnN0pKX25QSGFfank1MkUtcndjNzhQSC1meWNfUWtGb0drX1pjUW1OOVJUSGNsU1FYd1V6WTIwZGhTMTl1NUU3?oc=5)
-
----
-
-### [Strengthening family medicine through the ARNELI Model: preventing knee osteoarthritis among older adults in primary health care](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUy1HWjdLV0dEVXk4QzFOZW14LW83OHFUU2hLQ0NWWTNUSjZrSjlBbDBCS1gzRWxKODVqa0NLTkctZjZleEN6OFdLTERVR2dlV19LSnRvZEhzOFRXRVpuOWpfcVRUZXA4aDdLUUQ0VHRvUDRUc25TemYzSV9xMno1R09LNGZFU3k2U3A2Q1h3VTR5YlctVE1GZGNMaFdSaURBS1RFaF9jNXI0c056ZFlURFJlTVc0Qzhwd19odzYwT1lud29DQ2dueDF5RzRFMDd3MjVCWFp2UU5LNXJpcWhnclJyUVBMOW1tY2laZnI5b2NHeGg2cmduNUdxMl9qQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUy1HWjdLV0dEVXk4QzFOZW14LW83OHFUU2hLQ0NWWTNUSjZrSjlBbDBCS1gzRWxKODVqa0NLTkctZjZleEN6OFdLTERVR2dlV19LSnRvZEhzOFRXRVpuOWpfcVRUZXA4aDdLUUQ0VHRvUDRUc25TemYzSV9xMno1R09LNGZFU3k2U3A2Q1h3VTR5YlctVE1GZGNMaFdSaURBS1RFaF9jNXI0c056ZFlURFJlTVc0Qzhwd19odzYwT1lud29DQ2dueDF5RzRFMDd3MjVCWFp2UU5LNXJpcWhnclJyUVBMOW1tY2laZnI5b2NHeGg2cmduNUdxMl9qQQ?oc=5)
-
----
-
-### [Farmers living with arthritis urged to share their stories](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlZpdVhCMUNQYjhMMDk1SWxwTVRJSEhYZ1FNME12WU9XSnZQUlB5WGg2b1JJNWJXMElnZW1WUkVHdHhoc3d2c21XRm96Q3FpWGdrNXZySFhDcW9hUWdwU2dXTVM5a1prTTUyZ3ZlQmt3TksyRi10UEQyQ0ZJQkUxQll5cHo0VFZUTzZZMEVPbUo3LTJYZTgtU2RMWXdrejc3MWc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [FarmingUK](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlZpdVhCMUNQYjhMMDk1SWxwTVRJSEhYZ1FNME12WU9XSnZQUlB5WGg2b1JJNWJXMElnZW1WUkVHdHhoc3d2c21XRm96Q3FpWGdrNXZySFhDcW9hUWdwU2dXTVM5a1prTTUyZ3ZlQmt3TksyRi10UEQyQ0ZJQkUxQll5cHo0VFZUTzZZMEVPbUo3LTJYZTgtU2RMWXdrejc3MWc?oc=5)
-
----
-
-### [If children experience prolonged bone and joint pain, parents should be wary of signs of acute leukemia.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEx2dkRwU0FGbnhNVk1wZEtfQ3lxRm42ekxKaEl6czdyVjU4aTkxNExGUGstbGFYUlNsc0RRRFdvTzVFZUpKZmJaUnp0cm83c0c1REcwOWh2OGdaMjRWSGlzME5kS0ZNUnlmR1RtdkdEM2ZrS3lCNlVzRk9GUlZLYW1Pd1M5NWJPTmFTUXRuUWRsRWc5MnpudHJxYU1vSmk2U09vQzJpWQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEx2dkRwU0FGbnhNVk1wZEtfQ3lxRm42ekxKaEl6czdyVjU4aTkxNExGUGstbGFYUlNsc0RRRFdvTzVFZUpKZmJaUnp0cm83c0c1REcwOWh2OGdaMjRWSGlzME5kS0ZNUnlmR1RtdkdEM2ZrS3lCNlVzRk9GUlZLYW1Pd1M5NWJPTmFTUXRuUWRsRWc5MnpudHJxYU1vSmk2U09vQzJpWQ?oc=5)
-
----
-
-### [Psoriatic Arthritis Can Affect Your Joints, Nails, and Feet—Here’s How](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV3ZKbmlqSF9XV3dpM3NMUDYyaUZSUmVyaFFHTEFSOVlYWUx6NHlvM1VCMDdnYVlEdzloOVBQR21tcHVoMjNYV2F0ZUM1NU1wRWE3MTh1bndvMS15Ym1mb0YtZkw1MHZTZGJGN1RNYzBrclNfcTRYUDNJOU1CUzlMNllzamd3VnJX?oc=5)
-
-2026-12-15 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriatic</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV3ZKbmlqSF9XV3dpM3NMUDYyaUZSUmVyaFFHTEFSOVlYWUx6NHlvM1VCMDdnYVlEdzloOVBQR21tcHVoMjNYV2F0ZUM1NU1wRWE3MTh1bndvMS15Ym1mb0YtZkw1MHZTZGJGN1RNYzBrclNfcTRYUDNJOU1CUzlMNllzamd3VnJX?oc=5)
 
 ---
 

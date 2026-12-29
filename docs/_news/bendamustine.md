@@ -237,6 +237,16 @@ Source: [Nacionale](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFk5WHl
 
 ---
 
+### [Cops for Kids with Cancer Stands Behind 18-Month-Old Skylar Winship and Her Family - John Guilfoil Public Relations](https://news.google.com/rss/articles/CBMitwFBVV95cUxNc0lxOVI0THpsYkZWZTR5Z191aU82elM4c1ZZYUpfWFBOWDhnVGdmWWlYemJ3MzVnSDc5Vy1feHI3XzhZX1ZjeE5naTVDWGc1dENJUDVaUzJSYzYwcUt5SzlIemlzcU1Zd19pRDJkQ29adUlsbzNWRjd4RmI0MmpiaFR1TDNNNmVxTjhfMUJQMkQ1VzZ4SjNhNVZUY3dyNURwWC1Xc3BFTjNJUmlRd2hSaTRwSXBQcDA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [John Guilfoil Public Relations](https://news.google.com/rss/articles/CBMitwFBVV95cUxNc0lxOVI0THpsYkZWZTR5Z191aU82elM4c1ZZYUpfWFBOWDhnVGdmWWlYemJ3MzVnSDc5Vy1feHI3XzhZX1ZjeE5naTVDWGc1dENJUDVaUzJSYzYwcUt5SzlIemlzcU1Zd19pRDJkQ29adUlsbzNWRjd4RmI0MmpiaFR1TDNNNmVxTjhfMUJQMkQ1VzZ4SjNhNVZUY3dyNURwWC1Xc3BFTjNJUmlRd2hSaTRwSXBQcDA?oc=5)
+
+---
+
 ### [FDA Breast Cancer Approvals of 2026: What Oncology Nurses Should Know - Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaUFWZUFHX05JcVo2V01jckhMaWw0VkJtbEpDWVdjS1hlaDhVeDB5UHoxcl9xcmJhYXhoejE4RU5VVXlIUW1FdF9tWWVUVUxJemstZFhmS1o3X193RkU4TGhheC1YcVpfVXNIQ3pScFdEWkw5MXZEQWkwX1d0c29FSjkyMF9lTTBMdm1VTWdZcHFPSXZFa0pBMzdpcVJBRThhZXl4LWpMWQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -534,16 +544,6 @@ Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1p0
 <span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdDZHRHQwOE16WklBZFAwWjl5RlhHTzJmVXRkdkFoSGlsNnhpSFFoQXQ0aVk0Mnc0MUhwN0NrUTlvREk2azR0aEotUkEwcTNJaGZJMzE4cVNva1M4ZTh5em1ZeE5ENGhtTndiT3piZUUzU2lHb2tXeFo0SWZib1ktOFpsUlF1LS010gGcAUFVX3lxTFA3WEVwM3RaWVlUTDVsOTNWemItZHlkb0NMbzJIRTlRdjVvcGtOcFprS3VRVkM1QW1tYThwTmF4anVDLWlUNWR4RXBCb1VOV2xBaFd6ZzBUdVlVbmJ3MkZuV2hmWHpJQnBHTkFoeFhaOTREOGc1UEdVcl9NWlVXV3NYV2c2M1JXOFBhVU5tY3JzVk9rXzBjSWxPWDQyeg?oc=5)
-
----
-
-### [Autopsy Traced Rare Bladder Invasion to Disseminated Gallbladder Cancer](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlIzSzdLQlI3TW9kTnM2U0Z2dHhUSzRhYk5RRHMzY29wTFBIZ2JWQ2FhTHJoWXZlVkZGMEFIY1RBWDNlMEFlSkNyajcyZmFDNHlkMWFIX0V0Z0o5bVZRMktLbGphNkZiSzZJZW1UaURjSG9rRlJfc0RlVUtKbFVESldEWlJadVdZMGRuMWUzRi1WUjRzQzRHLUE2Qi0?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlIzSzdLQlI3TW9kTnM2U0Z2dHhUSzRhYk5RRHMzY29wTFBIZ2JWQ2FhTHJoWXZlVkZGMEFIY1RBWDNlMEFlSkNyajcyZmFDNHlkMWFIX0V0Z0o5bVZRMktLbGphNkZiSzZJZW1UaURjSG9rRlJfc0RlVUtKbFVESldEWlJadVdZMGRuMWUzRi1WUjRzQzRHLUE2Qi0?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "eye condition (eye disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye condition (eye disease). 25 articles, 2 related drugs."
+description: "Health news about eye condition (eye disease). 26 articles, 2 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # eye condition (eye disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about eye condition (eye disease)?">
-<strong>eye condition (eye disease)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
+<strong>eye condition (eye disease)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “eye condition” and l
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Doctor explains symptom that could be common eye condition - Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTlCRHpYbjlFbVNjX0stVExVVFFna2taeXp6N1lfOG9NRkJTb3RVWkZZNEctSDdOZEJtY3ZfOFVyR2V2YVQtdVp6emp3ajYzb2ZYNDdmTWxIOUk1cHNWRXNfeFFKRGtENmZ2ck5JcEQzdnU0WUhBSVVHbm9Jd1V5OEdPY3k5LTNEUDJYeGw1d1UyT1Yx?oc=5)
+
+2026-12-26
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTlCRHpYbjlFbVNjX0stVExVVFFna2taeXp6N1lfOG9NRkJTb3RVWkZZNEctSDdOZEJtY3ZfOFVyR2V2YVQtdVp6emp3ajYzb2ZYNDdmTWxIOUk1cHNWRXNfeFFKRGtENmZ2ck5JcEQzdnU0WUhBSVVHbm9Jd1V5OEdPY3k5LTNEUDJYeGw1d1UyT1Yx?oc=5)
+
+---
 
 ### [Doctor explains symptom that could be common eye condition - Teesside Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxOazh5YnhIUlFhb3lxRmU1Y1FJNVBLYWVfdDdNU0FLWHlKZWtuWHVIQmNvNTRDZmYybzdTT0VaV3hZZ19rakQxcTBwdGdEQzZkMHVabGswbktNUElQTHp0ck93bHdUakRCSTV2WDc4bEU0WDFiRnpfWmpDRU93emxwTnF3ak5sc3ZLSkZpOTU1MDQ?oc=5)
 

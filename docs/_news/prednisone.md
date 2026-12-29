@@ -53,6 +53,26 @@ Source: [Rolling Out](https://news.google.com/rss/articles/CBMifkFVX3lxTFB6Q2g2b
 
 ---
 
+### [Efficacy and Safety Profiles of Disease-Modifying Therapies in Pediatric-Onset Multiple Sclerosis: A Narrative Review](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMm9nNmRBNWlWa0VMOUtBNXlrdjhWYk1ncnhmSTRTdWpQbVpfbjlSVWR4c1BCZG5zTWdOY0NtN3ZkN1Z2REt4VVJlRXFQSFVwN2hCM1JOcURKblhLWHhwWXBJUGhSdElEb2pEeG11Yy03WDAzWXlSblFrZ2VyS0czUWZyRWJ3Q0toUWVhM3paZDI5OGw3WnVMYjZkaDlHamVRMUZvMFQyTnZqWUViSXFYYmVkZUNoU0xPemRJNW54VzBDNDQtdU9MM3BicUp6d0tYbTQwd2J6LTBzZng2c3o0NWZ5Y2RGOTAtc040?oc=5)
+
+2026-12-28 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMm9nNmRBNWlWa0VMOUtBNXlrdjhWYk1ncnhmSTRTdWpQbVpfbjlSVWR4c1BCZG5zTWdOY0NtN3ZkN1Z2REt4VVJlRXFQSFVwN2hCM1JOcURKblhLWHhwWXBJUGhSdElEb2pEeG11Yy03WDAzWXlSblFrZ2VyS0czUWZyRWJ3Q0toUWVhM3paZDI5OGw3WnVMYjZkaDlHamVRMUZvMFQyTnZqWUViSXFYYmVkZUNoU0xPemRJNW54VzBDNDQtdU9MM3BicUp6d0tYbTQwd2J6LTBzZng2c3o0NWZ5Y2RGOTAtc040?oc=5)
+
+---
+
+### [Full text: Cell lineage-specific changes and cortical neuron vulnerability revealed by single-nucleus RNA sequencing in multiple sclerosis, Arshad Mehmood - Folia Neuropathologica 1/2026](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSWZXdEUtUkZ1eDhad3BpRm5yY3hwWkw0azIzNWhJaFBGZmJRMURORXJ2RXpHOHY2bWlNZzBfWDNuay1fVzktTTFGWHlYMHBoVjIxLUNxV3Y4Z1BZQ3NhMElZTWhMOGIzNExqOVhwNjVfLTBTNzVhWjlFdW56Smd0OV8tR0pRYXMzMnFOWWVUZ3RvRFhMTHVON09rM0ZYX2VMb0MyNUJuUHRueHJvcHdhWFRhRnFod0t0bzIwNF95NFUtTFYtZENxSktrMVItT0oyRUFzcXdUMFFDa3Q1eUpka2Y5eFQ4NkpEd1NRemU3V1RCal8xWkpQSkNvaVZvZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSWZXdEUtUkZ1eDhad3BpRm5yY3hwWkw0azIzNWhJaFBGZmJRMURORXJ2RXpHOHY2bWlNZzBfWDNuay1fVzktTTFGWHlYMHBoVjIxLUNxV3Y4Z1BZQ3NhMElZTWhMOGIzNExqOVhwNjVfLTBTNzVhWjlFdW56Smd0OV8tR0pRYXMzMnFOWWVUZ3RvRFhMTHVON09rM0ZYX2VMb0MyNUJuUHRueHJvcHdhWFRhRnFod0t0bzIwNF95NFUtTFYtZENxSktrMVItT0oyRUFzcXdUMFFDa3Q1eUpka2Y5eFQ4NkpEd1NRemU3V1RCal8xWkpQSkNvaVZvZw?oc=5)
+
+---
+
 ### [Review Maps Food-Linked Compounds Across Ten Neurological Disorders](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTS1PZzBDLVRNbm5YMFVITEJGbms4Zm5GVDR3QnJnajdQTG11YktjLTRoZmVVMW1fdGpXLVVNUDNsWEpOa3NTM0NZWjhNbkxucHlDSS1nVlNFNDRudUFaQy03QUNVaFBCS3pFeXJBSDJ6aGdrbG1MUjBRUWxVV3A0Vjdhck10akNqSE85dDI5TDdnRlR1ZW04?oc=5)
 
 2026-12-26 <span class="news-indication-tag">neurological</span>
@@ -520,26 +540,6 @@ Source: [International Business Times](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [NeurologyLive](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXF0WXNDQndSakdTM1luR1NBYWpaajNWQ1pSVkVoTEVaQ3IxN0FWSTlEZi1BTFVHVWRyNUVTdjNRLTV1R0ZfV3hCRERJVmFpb3hXeFh4ZTRucmhRVlNHSDhWVTUzaXlWR0FHUmJjamZNY0RYbW1KTEhPdlNrWTR2WVpGVWM3OHB5QjB6bVNsNFg1bm1PLXVaelNHeGpwTXky?oc=5)
-
----
-
-### [Seven-Patient Series Maps GAD65 Antibody Findings in Neurological Autoimmunity](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYlFaa0phRzVHOTF6M2FHZGNIdnY3WURTMlhGRVFEd0Jlc3YzUVREQ21lMUxfUHdxRmlUejBfZl9IMFpXZnljaTRJZjFOVFdCNFg1d0sxSXFmSkEyZVNkUF91b2RTMWd2YjFtY0I4NzUxLXpKWi1IT0pPTVhmUnc1Vm5VRWlnVGRtYllhUDctcExENnVDZ1VWSldSNWJkeVlweUUwN1BB?oc=5)
-
-2026-12-18 <span class="news-indication-tag">neurological</span>
-
-<span class="news-basis">Link: “neurological” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYlFaa0phRzVHOTF6M2FHZGNIdnY3WURTMlhGRVFEd0Jlc3YzUVREQ21lMUxfUHdxRmlUejBfZl9IMFpXZnljaTRJZjFOVFdCNFg1d0sxSXFmSkEyZVNkUF91b2RTMWd2YjFtY0I4NzUxLXpKWi1IT0pPTVhmUnc1Vm5VRWlnVGRtYllhUDctcExENnVDZ1VWSldSNWJkeVlweUUwN1BB?oc=5)
-
----
-
-### [St. Luke’s launches autoimmune neurology program to diagnose, treat complex neurological disorders - WRNJ Radio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVdqYXhtNkwxNFI0VGtuWG5YN0tlckE5ZVExNDVNZms2RjJtWXdOQXk5ektQQjk2azVQVkFSbUFUUzB3dzJKYnRYdFBFd1diNWJYOWNRZGFvT0wxNzM2U0tscWpDcFhwOFVqRFZBRVUtOFYwY0EzSDhjdFdfOVVsM3IydC04bVByY3FQVHA3SExBa1cxYUJsd1B2VkNvVTc1T0NyRHVYQ1NWWFpMenAwNVRkVWc0S3pmTWc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">autoimmune</span>
-
-<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
-
-Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVdqYXhtNkwxNFI0VGtuWG5YN0tlckE5ZVExNDVNZms2RjJtWXdOQXk5ektQQjk2azVQVkFSbUFUUzB3dzJKYnRYdFBFd1diNWJYOWNRZGFvT0wxNzM2U0tscWpDcFhwOFVqRFZBRVUtOFYwY0EzSDhjdFdfOVVsM3IydC04bVByY3FQVHA3SExBa1cxYUJsd1B2VkNvVTc1T0NyRHVYQ1NWWFpMenAwNVRkVWc0S3pmTWc?oc=5)
 
 ---
 

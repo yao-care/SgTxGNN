@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atezolizumab. 6 predicted indications."
 permalink: /news/atezolizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-29
 ---
 
 # Atezolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Atezolizumab?">
-<strong>Atezolizumab</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
+<strong>Atezolizumab</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Atezolizumab with the latest
 <p><a href="{{ '/drugs/atezolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Thoracic Radiotherapy Added to Atezolizumab Raised Toxicity in SCLC - Targeted Onc](https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1JuZVBxUWwyM3J4c05mRWI0QnNKaW1tZ1NJQ3NDODBTYzZkYzl4V25IOEZNUFI2aVhuM1hZTDF6SVJROUQxdVJiYkR4RnctNkc5UTIxeldpb2hUdjFhUFdxQWQtREpra09YYjZJQ0RCVy1Qd1JkS3BCZDlGQ21OU1BNTnJQSUJmemRxby1GNkJxY3RxZVotUzc1MXd0T185RXc?oc=5)
 
@@ -67,16 +67,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkNIcXdKdE
 <span class="news-basis">Link: “atezolizumab” → the news mentions this drug</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
-
----
-
-### [Lurbinectedin Plus Atezolizumab Preserves Quality of Life in ES-SCLC - Targeted Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUVIbk0yNXlJVXZNalBhSlVwME9KMzJvc3lONDlmbXJFcWhadnNlLXpuVThqWUZzSzRyWW92bEh1MTJubnk2SEtCT01WN1UzMjFCTkxiODFLZnVoRGd2dktYWTBZYkpLanJnMVBUMjBzWWRVVWVCb2x4Y1FvUFBzN3dHWHJyYWZscnppT1pCLUIxZlNRRHc?oc=5)
-
-2026-11-29 <span class="news-drug-tag">Atezolizumab</span> <span class="news-drug-tag">Lurbinectedin</span> <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">SCLC</span>
-
-<span class="news-basis">Link: “atezolizumab” → the news mentions this drug</span>
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUVIbk0yNXlJVXZNalBhSlVwME9KMzJvc3lONDlmbXJFcWhadnNlLXpuVThqWUZzSzRyWW92bEh1MTJubnk2SEtCT01WN1UzMjFCTkxiODFLZnVoRGd2dktYWTBZYkpLanJnMVBUMjBzWWRVVWVCb2x4Y1FvUFBzN3dHWHJyYWZscnppT1pCLUIxZlNRRHc?oc=5)
 
 ---
 
