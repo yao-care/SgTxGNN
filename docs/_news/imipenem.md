@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Imipenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Imipenem?">
-<strong>Imipenem</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
+<strong>Imipenem</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [A 14-year-old boy developed orbital abscess and proptosis as a complication of acute sinusitis.](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWtpcnRmckZVSF9sUEhmT0dndlBsQll3ZG9aOGI3aEE5MkpLV3E2ai02Q3R0VU1pbTE2YnB6WGY3eDdiUk8yWkpmX3YtalFlcWZJNU9BTEMybS1kUTJnTVRyMkhVU1FGN0twUjhtOTdrOGRBVE8xdllKQjdqbUs4YzZBZmJZSUZnS01qWFp6bVJpRzM5?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWtpcnRmckZVSF9sUEhmT0dndlBsQll3ZG9aOGI3aEE5MkpLV3E2ai02Q3R0VU1pbTE2YnB6WGY3eDdiUk8yWkpmX3YtalFlcWZJNU9BTEMybS1kUTJnTVRyMkhVU1FGN0twUjhtOTdrOGRBVE8xdllKQjdqbUs4YzZBZmJZSUZnS01qWFp6bVJpRzM5?oc=5)
+
+---
 
 ### [Endoscopic skull base surgery for invasive fungal sinusitis: A clinical case report](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">ischaemic stroke</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+---
 
 ### [70-year-old male with chest pain and bowel obstruction, Bay Pines FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQU0Q2LWtOMzdLQmVKR3U2S2ZzZUM4UWs1ajZwVkZCWE5hYlk4eGdXcDZWTUwxbXVRRkpxWHduS1NvdE93VnBoM0JTNFhkOHN6bkFlQU5tVTRsSmMxY3ZXNjFZcFFpQUdqWkhIeUhVVFA5MjhPZWt1T1hzeEdLLUUyWlJDU0RvTDYtaDd3bFh6SEpHd3JZTDVjWlBZa3BCT1VBVUU4dnlGUkhKRDNQZjVPanZCM0NjRWU2anJMN0lWRW9EOF90ZXk0?oc=5)
 

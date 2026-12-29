@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "heart failure (heart disease) News"
+title: "cardiac (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
+description: "Health news about cardiac (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
-# heart failure (heart disease) News
+# cardiac (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
-<strong>heart failure (heart disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about cardiac (heart disease)?">
+<strong>cardiac (heart disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “heart failure” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cardiac” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,94 @@ This page brings together the latest health news about “heart failure” and l
 </div>
 
 ## Related News (50)
+
+### [Britons urged to look out for heart attack and cardiac arrest symptoms amid seasonal surge - The Guardian](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnlWb212ZS1DNjVZZW9BMkl4ZUVzRzhVdDl0LXJsZFVmbDRKSWhOU2FxRWxpNWYyWEF4ME90dXByemFBYXZzcUFKS1RncTg5M2N5MlpjSkRXSVRLM2ozTTJGZ3JPU00tZm5ScVA4LXhIQUdMbC1lY0ZCNEZFd21pRXNRaTBST1BDaGlUU3FZdERQNUJjQjdZMGUzSW43NjludVg5alZB?oc=5)
+
+2026-12-29
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnlWb212ZS1DNjVZZW9BMkl4ZUVzRzhVdDl0LXJsZFVmbDRKSWhOU2FxRWxpNWYyWEF4ME90dXByemFBYXZzcUFKS1RncTg5M2N5MlpjSkRXSVRLM2ozTTJGZ3JPU00tZm5ScVA4LXhIQUdMbC1lY0ZCNEZFd21pRXNRaTBST1BDaGlUU3FZdERQNUJjQjdZMGUzSW43NjludVg5alZB?oc=5)
+
+---
+
+### [Responding to Loneliness in Cardiovascular Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnprSXZKSEVReGxrZS1rTzJ4SkdfVzl1Rk96Y0NCME1KM1VCR1R5YmNUc1BrcWtLVUZDS18yOXhDUXpyMFBDUnBkTzRfLXdKSXZ1eXozd2gzRFpVRC1pSS1WaXdCQkdrVGVMTUVhYjNyM0NRX195bjdHVnotdG8xNDBEck5lSTVkTno1LUdmcFN1XzFYRW1UTjR3?oc=5)
+
+2026-12-29
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnprSXZKSEVReGxrZS1rTzJ4SkdfVzl1Rk96Y0NCME1KM1VCR1R5YmNUc1BrcWtLVUZDS18yOXhDUXpyMFBDUnBkTzRfLXdKSXZ1eXozd2gzRFpVRC1pSS1WaXdCQkdrVGVMTUVhYjNyM0NRX195bjdHVnotdG8xNDBEck5lSTVkTno1LUdmcFN1XzFYRW1UTjR3?oc=5)
+
+---
+
+### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+2026-12-29
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+---
+
+### [Kolkata hosps grapple with ‘winter heart syndrome’, report spurt in cardiac cases - The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS09YWXpwRFQtRDgwTEZHbEhkclh2VVEtZkZBVWtMYW9DYlRLcXVMVDFRbi1TUDVKVHg4cFpnRnVfOGFkTG9TM3hXbURXTUlBSDd6bUlBX2R0dW4tejJMU2NjODZwVDM4UGhnWXFvZkZVVHYwMExyd215anU4Z3BkVzdsY0ZpSjBpY0t0T2lNNEhmM3p0Zk1GODZXakV2S1pVd3ZON0cteTRLUXRFNnAydm04ak80QXdVcFBTNTM0SC02THM2OW1UNTE2OWNudmt1OHdfMW53ZmhSM1JZanF4YXhuOHFDSG120gHuAUFVX3lxTE8wWklRZTREd1lsRU1GeV91eEFqVzF1R1FXdUlrNXd0RlVfQnpyQkxtNHc0b1o0U2NfN3FtM0lVRDVHMTRnMW9DWmhLR0d0QjRweGdseDRDUF81UVg2el9welh0dlZiRXljWXZkdkVld015S01rcDZmWFduZW9hVTd1V25xZFVFdThTTDRjWUZFbmRfaTNJS1UxaGxnZENTT1dKaFBRYlFUWG9HMXVIM0VZSjMxU1JMb0F0QV8wVFVIcUdsNGhkNE0tcTVMNVNXTXNpOGhrX1o3Z0dnWUIwQ2FwYzlGMnV6QjFGeHE2dXc?oc=5)
+
+2026-12-29
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS09YWXpwRFQtRDgwTEZHbEhkclh2VVEtZkZBVWtMYW9DYlRLcXVMVDFRbi1TUDVKVHg4cFpnRnVfOGFkTG9TM3hXbURXTUlBSDd6bUlBX2R0dW4tejJMU2NjODZwVDM4UGhnWXFvZkZVVHYwMExyd215anU4Z3BkVzdsY0ZpSjBpY0t0T2lNNEhmM3p0Zk1GODZXakV2S1pVd3ZON0cteTRLUXRFNnAydm04ak80QXdVcFBTNTM0SC02THM2OW1UNTE2OWNudmt1OHdfMW53ZmhSM1JZanF4YXhuOHFDSG120gHuAUFVX3lxTE8wWklRZTREd1lsRU1GeV91eEFqVzF1R1FXdUlrNXd0RlVfQnpyQkxtNHc0b1o0U2NfN3FtM0lVRDVHMTRnMW9DWmhLR0d0QjRweGdseDRDUF81UVg2el9welh0dlZiRXljWXZkdkVld015S01rcDZmWFduZW9hVTd1V25xZFVFdThTTDRjWUZFbmRfaTNJS1UxaGxnZENTT1dKaFBRYlFUWG9HMXVIM0VZSjMxU1JMb0F0QV8wVFVIcUdsNGhkNE0tcTVMNVNXTXNpOGhrX1o3Z0dnWUIwQ2FwYzlGMnV6QjFGeHE2dXc?oc=5)
+
+---
+
+### [Kim Su-yong Was Even Pronounced Dead After 20 Minutes of Cardiac Arrest... 'I'm 60 This Year, Living Life on Bonus Time' ('Malja Show')](https://news.google.com/rss/articles/CBMigwFBVV95cUxOeklnbUNWbXkwQ2o2dW5GSGpoazFIYzFhMXZFUktHMmZiR2RXQ1U0N1dHVERNc2VOeGtGR3VVWHZTc1J5VzdVeW5aNmNuaEpGVzZkbEZLeV95OFN4bndBY3hXNjIzbXFDeThyaHdqZF9wWUg3QjJveFYwNDVKak1CVGtnaw?oc=5)
+
+2026-12-28
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxOeklnbUNWbXkwQ2o2dW5GSGpoazFIYzFhMXZFUktHMmZiR2RXQ1U0N1dHVERNc2VOeGtGR3VVWHZTc1J5VzdVeW5aNmNuaEpGVzZkbEZLeV95OFN4bndBY3hXNjIzbXFDeThyaHdqZF9wWUg3QjJveFYwNDVKak1CVGtnaw?oc=5)
+
+---
+
+### [Family searching for Good Samaritans who saved father Jim Wing's life after cardiac arrest on I-355 on Tuesday, Dec. 22 - ABC7 Chicago](https://news.google.com/rss/articles/CBMizgFBVV95cUxOU3M3eE9JZWMwNHQ2dHotYTQ3V0NDaEoySG1hTlc0UlgtTnBFQUZtQTVrZjJpRmgyUTlXa244UEFXYWc3b19pdUFYenRITFNoQWVGSzhkd3Rhd1pCUlZkTzJLal93RTlMTTQyUEhHTkhLT2VqUkh1T0NtU05BS0NwWExrUnBudEQ3Wmw5d3VsTjl2UFJ6cVZ4eTB6eHRwMDJVbE1zaWhlY3lFSmZCaFoyTUV6Uk1JbHdOeTlvZi1lLW42a3ZBYnNTX3FzSm1vQdIB0wFBVV95cUxQa3ZscG1IQ1JqSHF4NzVVcVdPUG5fWjdaUHN6al83QWdOVmE1Uk1faVZadzBKTTh3M05aXzZvazVodVNXYXh1UUxINVAxeUR5MEl4VjhVS1FwM2NOZ2tKZ18zUGVvaDcwNmcyd2FXazdZOEVFcWxlSG5tNlRSNTZEWllwblYyMFlTNDdKeU5vUmlBREYxZ2d5LWw3aS1nZWJkcUgxOUpOeEVRTDlMdjh0UUh3a3Y3dkpGZ21UajFwX2VJbG1qUHRQd2FBZ3BzZ0VjelVr?oc=5)
+
+2026-12-28
+
+Source: [ABC7 Chicago](https://news.google.com/rss/articles/CBMizgFBVV95cUxOU3M3eE9JZWMwNHQ2dHotYTQ3V0NDaEoySG1hTlc0UlgtTnBFQUZtQTVrZjJpRmgyUTlXa244UEFXYWc3b19pdUFYenRITFNoQWVGSzhkd3Rhd1pCUlZkTzJLal93RTlMTTQyUEhHTkhLT2VqUkh1T0NtU05BS0NwWExrUnBudEQ3Wmw5d3VsTjl2UFJ6cVZ4eTB6eHRwMDJVbE1zaWhlY3lFSmZCaFoyTUV6Uk1JbHdOeTlvZi1lLW42a3ZBYnNTX3FzSm1vQdIB0wFBVV95cUxQa3ZscG1IQ1JqSHF4NzVVcVdPUG5fWjdaUHN6al83QWdOVmE1Uk1faVZadzBKTTh3M05aXzZvazVodVNXYXh1UUxINVAxeUR5MEl4VjhVS1FwM2NOZ2tKZ18zUGVvaDcwNmcyd2FXazdZOEVFcWxlSG5tNlRSNTZEWllwblYyMFlTNDdKeU5vUmlBREYxZ2d5LWw3aS1nZWJkcUgxOUpOeEVRTDlMdjh0UUh3a3Y3dkpGZ21UajFwX2VJbG1qUHRQd2FBZ3BzZ0VjelVr?oc=5)
+
+---
+
+### [Phoebe Sumter Foundation Helps Expand Cardiac and Pulmonary Rehabilitation Services - Phoebe Putney Health System](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZGt2NUk1MEVnWUNPNXBfalNlOTR0bk9IbjI1Y0pBZ3lONERtajZIaE9vVDFzMl85OElJdFVaVDFDdTdhNEo1YU16LVYxQmpqbHpZNWlZUWxVeDlTbzRKdUc5TlZuV1VXbUgyVlJNWVhVenFha09tbUFuYm42OUNXUy1IRVZrY0JKRlNUdEJndW1sd1NEVUhUSWZORXdjNXFWTzhocGJlZnFsZlR1by1SYlVGWHp5UHR1bUhsOHBIUQ?oc=5)
+
+2026-12-28
+
+Source: [Phoebe Putney Health System](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZGt2NUk1MEVnWUNPNXBfalNlOTR0bk9IbjI1Y0pBZ3lONERtajZIaE9vVDFzMl85OElJdFVaVDFDdTdhNEo1YU16LVYxQmpqbHpZNWlZUWxVeDlTbzRKdUc5TlZuV1VXbUgyVlJNWVhVenFha09tbUFuYm42OUNXUy1IRVZrY0JKRlNUdEJndW1sd1NEVUhUSWZORXdjNXFWTzhocGJlZnFsZlR1by1SYlVGWHp5UHR1bUhsOHBIUQ?oc=5)
+
+---
+
+### [Heart disease begins in childhood: US updated prevention guidelines - ForumDaily New York](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWV3RVZSUUNjTEZoYlM2NmhiNkNCX2tISHhXMFZXM0VRRFB3blVPWE52V3VZMDdxWG1MY09KeEFTZWJMQ1VDazV0bUJRdVJGc2tEbWt4RUQ2U0NlWTBoUW9LSHVMSWNEN0NtaTJOcGtVTFctOXViUWluYS1KQnRlcDFTMHdkMTRTRlpQQnVLQnNUa1hUYkJXWnY4TU5TZ205TWo1cUxoUDY?oc=5)
+
+2026-12-28
+
+Source: [ForumDaily New York](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWV3RVZSUUNjTEZoYlM2NmhiNkNCX2tISHhXMFZXM0VRRFB3blVPWE52V3VZMDdxWG1MY09KeEFTZWJMQ1VDazV0bUJRdVJGc2tEbWt4RUQ2U0NlWTBoUW9LSHVMSWNEN0NtaTJOcGtVTFctOXViUWluYS1KQnRlcDFTMHdkMTRTRlpQQnVLQnNUa1hUYkJXWnY4TU5TZ205TWo1cUxoUDY?oc=5)
+
+---
+
+### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+---
+
+### [Top Cardiac Heart Health Alert Days](https://news.google.com/rss/articles/CBMihgFBVV95cUxPYWxRaVQwOXF3cFEwUzN2a3h4MnlhNWVFSWMyajRnb3d2MDFQT09rclV5TXpuUk1uVUxhb3FyWE9jMXVxR19iSUJhVTdjN19ZWlNyY05YRWRDXzdXQjBqeURxQl9lQmRZNVNYcDBUS2pmLWFVOHBzSVRmbzI3aGFvYUF3VmJNQQ?oc=5)
+
+2026-12-28
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMihgFBVV95cUxPYWxRaVQwOXF3cFEwUzN2a3h4MnlhNWVFSWMyajRnb3d2MDFQT09rclV5TXpuUk1uVUxhb3FyWE9jMXVxR19iSUJhVTdjN19ZWlNyY05YRWRDXzdXQjBqeURxQl9lQmRZNVNYcDBUS2pmLWFVOHBzSVRmbzI3aGFvYUF3VmJNQQ?oc=5)
+
+---
+
+### [Review Maps Exercise Evidence on Ferroptosis in Diabetic Heart Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+---
 
 ### [83-year-old male with heart failure and low potassium needs transfer, Jeffersonville IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxObGkxN2VUVEQ3WldaaVFvQkhvdnRrRTF4UkZFWkpZbW14MzY3TkE5aVBybzk0cDNkenFFR3ZaSm5qLTQxT2h3UkUwajczbmFqN2NjMHZzZkxHXzRKbkwzZVA3UGE2NWFvLVJCUllkcndWSXdKelMxRVRpQndvZnI3blpnUjFrbDVERGZTeTA3RDJnWHlGTERMZWR6WC1fOG5hUW0wQ3ExVHpLZGJ5TkwxMXJNVHpCR3lyYk5XRlA4d3I0SmpWNGRHOGFyX0J5S1lzaVpqQlc3ejR3ME0y?oc=5)
 
@@ -341,94 +429,6 @@ Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1
 2026-12-14
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSWJJWGcwT21rWG9uVG12V2ZrSnBWMGEzMHhYNlJ3UlhWQWZPU3pyVTd3cHFlTVl5c3FfaDBfaHdRZk4tcE10Q01PTWc0SURvSmdQblk3NjJv?oc=5)
-
----
-
-### [Rethinking Myocardial Infarction Diagnosis and Classification - Cleveland Clinic](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzBSaVY2UGhIa013UFRKNzVYNTM5d2hsanVLdHAwYnFpemZxTTJUZ2RBOWZ0SzhpekYwSXhFY2x2eEJwYVFWNTlrUWhjNGFKeHNrWjBIRElQX0FfVWJGR1ItZUtqNDhxSUdwVWNIMEY1Y2g1WVVCa1lZSHRjMFN1blRYRDN1MGVFWGVuTXdHRjU1blpLdTBKY1ZaMlZCcW1v?oc=5)
-
-2026-12-14
-
-Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzBSaVY2UGhIa013UFRKNzVYNTM5d2hsanVLdHAwYnFpemZxTTJUZ2RBOWZ0SzhpekYwSXhFY2x2eEJwYVFWNTlrUWhjNGFKeHNrWjBIRElQX0FfVWJGR1ItZUtqNDhxSUdwVWNIMEY1Y2g1WVVCa1lZSHRjMFN1blRYRDN1MGVFWGVuTXdHRjU1blpLdTBKY1ZaMlZCcW1v?oc=5)
-
----
-
-### [A Working Notebook on Magnesium, From Eclamptic Seizures, Cardiac Arrhythmias to Chelated Capsules Used at Home - Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
-
-2026-12-13
-
-Source: [Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
-
----
-
-### [Erectile Dysfunction and Early Menopause May Signal Cardiovascular Disease Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
-
-2026-12-13
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
-
----
-
-### [Vitamin D Levels Track Cognitive Scores in Heart Failure Study](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
-
-2026-12-12
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
-
----
-
-### [Intravascular Imaging-Guided Versus Angiography-Guided Percutaneous Coronary Intervention in Left Main Coronary Artery Disease: A Narrative Review](https://news.google.com/rss/articles/CBMikgJBVV95cUxPemlyRmJOcWw1clVEZmVWQUJvTFJlbk0tNEE5U1NGbGJZZnVERHdRVFQ3R3V4TFFybVI5YkI3aGsxeTctZFBrRXFWWHJjSW1vSVkxckhGRDlyWjd6LUxzOFU5dkxXNVRzWmZHUFUxSE1nSXczLXBXUWJEaVRnU3JZZHpCTzBubzgtbmpsX2FaN29La0ZzRVpzWGFoTGJ5YUZHY05qYVpnNjJzbnhBNzEzMFAybXplaHBHbi14SDVCME5xeERIUGtucXFYWkNJemViSDVvTlY5eERSUWc4dVRlSzhBZmFtMjdkNlpudkJKdDMzVF9pSjlJTS1xZVJvYjBIRzdyVHJCaUYxNTltUVpObE9B?oc=5)
-
-2026-12-12
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxPemlyRmJOcWw1clVEZmVWQUJvTFJlbk0tNEE5U1NGbGJZZnVERHdRVFQ3R3V4TFFybVI5YkI3aGsxeTctZFBrRXFWWHJjSW1vSVkxckhGRDlyWjd6LUxzOFU5dkxXNVRzWmZHUFUxSE1nSXczLXBXUWJEaVRnU3JZZHpCTzBubzgtbmpsX2FaN29La0ZzRVpzWGFoTGJ5YUZHY05qYVpnNjJzbnhBNzEzMFAybXplaHBHbi14SDVCME5xeERIUGtucXFYWkNJemViSDVvTlY5eERSUWc4dVRlSzhBZmFtMjdkNlpudkJKdDMzVF9pSjlJTS1xZVJvYjBIRzdyVHJCaUYxNTltUVpObE9B?oc=5)
-
----
-
-### [Regular, moderate tea consumption lowers risk of stroke and heart disease: Study - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
-
-2026-12-12
-
-Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
-
----
-
-### [US updates guidelines for preventing heart disease — ScienceAlert](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1U0ajRqUjRzMUFMWHJTU29RZi0tTzQyOExXbkdaeU9KVFNSU0JKcFlXSE95M2pnZWRYaUxLVmJUelNraTVNMlRqZThYZ3lwYU53SUc2ak5RcHlFdDRDbVc3ZFJPWUcwZTIwMG1PNWJJZUl6VUVMVmx2QkJMQnpBbU8wazB2bjJrLWNyWEhxNWhHNU5hYVFRbUNodGFYeEpzelJGeTZhNA?oc=5)
-
-2026-12-12
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1U0ajRqUjRzMUFMWHJTU29RZi0tTzQyOExXbkdaeU9KVFNSU0JKcFlXSE95M2pnZWRYaUxLVmJUelNraTVNMlRqZThYZ3lwYU53SUc2ak5RcHlFdDRDbVc3ZFJPWUcwZTIwMG1PNWJJZUl6VUVMVmx2QkJMQnpBbU8wazB2bjJrLWNyWEhxNWhHNU5hYVFRbUNodGFYeEpzelJGeTZhNA?oc=5)
-
----
-
-### [Ultraprocessed food consumption associated with risk of heart failure, study finds](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwYkJRVjdXX0p4Y3lYbUlLZVJrdmVqUmNZZmpRc2x4UXlfX091aUhtU1hUd0gwWUVocGpoOFNadHZ2cXVMdTBRT25lZ1J4YUNYNmZTaVJ5WEdvMy1W?oc=5)
-
-2026-12-12
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwYkJRVjdXX0p4Y3lYbUlLZVJrdmVqUmNZZmpRc2x4UXlfX091aUhtU1hUd0gwWUVocGpoOFNadHZ2cXVMdTBRT25lZ1J4YUNYNmZTaVJ5WEdvMy1W?oc=5)
-
----
-
-### [Japan-funded beds and cardiac equipment now in use at OKEU Hospital - St. Lucia Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHZvaURxWGJxdklxdHVRT1VIOWNJVEVFeDhzeXEwRVBKTFE1RkJRRC1YT05jR2RRZlB6a3Z2ZjJMc0hYU2JNQXZ2bjg0TnNBZV9ic0QwcmlBeHlhM3QybkNHNGMyMDZ1Ukc2WkxsXzcxZktLUmYyU2MxeUdVdEV3bkx4TlE3RUQxc2hRRkNVM3E0bVBnLU1GVjVVSUxXRnZhMy11cVUzV1JJUXRi?oc=5)
-
-2026-12-12
-
-Source: [St. Lucia Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHZvaURxWGJxdklxdHVRT1VIOWNJVEVFeDhzeXEwRVBKTFE1RkJRRC1YT05jR2RRZlB6a3Z2ZjJMc0hYU2JNQXZ2bjg0TnNBZV9ic0QwcmlBeHlhM3QybkNHNGMyMDZ1Ukc2WkxsXzcxZktLUmYyU2MxeUdVdEV3bkx4TlE3RUQxc2hRRkNVM3E0bVBnLU1GVjVVSUxXRnZhMy11cVUzV1JJUXRi?oc=5)
-
----
-
-### [Coil Embolization for Bilateral Internal Thoracic Artery Bleeding After Brief Chest Compressions During Cardiac Arrest Following Suspected Protamine-Associated Anaphylaxis: A Case Report](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
-
-2026-12-11
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
-
----
-
-### [Ten Genetic Clusters Span Type 2 Diabetes and Coronary Artery Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkJRNVBiU0IxRXNxYWswU01XME9VWmxmbXNYZVI0SE53aHU4bnpDcWl5WDhYalE4dG40THVsX3Z4ZlFrcGFiaXo0Wi1Nd2dQbldERTlNVm5HeDZ2Mm51TTBFZGNOOHpCc3V3UHN5UkVDSXlGRTUxVmdJYVg4NkdJaHc4RXdRc1E1eG5WRkY2WnNMdXdjLXRRODd3?oc=5)
-
-2026-12-11
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkJRNVBiU0IxRXNxYWswU01XME9VWmxmbXNYZVI0SE53aHU4bnpDcWl5WDhYalE4dG40THVsX3Z4ZlFrcGFiaXo0Wi1Nd2dQbldERTlNVm5HeDZ2Mm51TTBFZGNOOHpCc3V3UHN5UkVDSXlGRTUxVmdJYVg4NkdJaHc4RXdRc1E1eG5WRkY2WnNMdXdjLXRRODd3?oc=5)
 
 ---
 

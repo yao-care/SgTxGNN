@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about breast cancer (female breast carcinoma). 50 articles, 9 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -38,6 +38,38 @@ This page brings together the latest health news about “breast cancer” and l
 </div>
 
 ## Related News (50)
+
+### [Tumor Gene Test Let Two-Thirds of Higher-Risk Breast Cancer Patients Skip Chemo With Less Early Distress - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxONTRSYlg3YjBsQ1hOOUV4dWxCaThoWkI1RzdxMndlcVpOSlJ2cENOYmJrU003clo2Y2JEM3VxUEx3Vk9PUjFwNF8wWlJTUHpXcS0yNldUaktKaDlyTmJXaWZBRThScVVBdW9mZHRaUDJaTkZyT3J3T2R1eUU5X2pZdmdoYWl6LXgyZmh2V1NyenRCdw?oc=5)
+
+2026-12-29
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxONTRSYlg3YjBsQ1hOOUV4dWxCaThoWkI1RzdxMndlcVpOSlJ2cENOYmJrU003clo2Y2JEM3VxUEx3Vk9PUjFwNF8wWlJTUHpXcS0yNldUaktKaDlyTmJXaWZBRThScVVBdW9mZHRaUDJaTkZyT3J3T2R1eUU5X2pZdmdoYWl6LXgyZmh2V1NyenRCdw?oc=5)
+
+---
+
+### [EDDING GENOR (06998.HK) Gets Approval for GB268 Perioperative Breast Cancer Clinical Trial](https://news.google.com/rss/articles/CBMicEFVX3lxTE5idWxHSG8tUG52ZTlyMi1PYnBLSzVaLTN0V21uSC1ZazZzeHdKUGJsbXY3YU4zempfSmdIUTZnT00zb1ZKZEJ0REQ4bVg2b2p2Wnoza0VXVGM1elJRcUVrREN4UmFfQW1tZ09wUm81OVI?oc=5)
+
+2026-12-29
+
+Source: [AASTOCKS.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE5idWxHSG8tUG52ZTlyMi1PYnBLSzVaLTN0V21uSC1ZazZzeHdKUGJsbXY3YU4zempfSmdIUTZnT00zb1ZKZEJ0REQ4bVg2b2p2Wnoza0VXVGM1elJRcUVrREN4UmFfQW1tZ09wUm81OVI?oc=5)
+
+---
+
+### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+2026-12-29
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+---
+
+### [FDA Breast Cancer Approvals of 2026: What Oncology Nurses Should Know - Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaUFWZUFHX05JcVo2V01jckhMaWw0VkJtbEpDWVdjS1hlaDhVeDB5UHoxcl9xcmJhYXhoejE4RU5VVXlIUW1FdF9tWWVUVUxJemstZFhmS1o3X193RkU4TGhheC1YcVpfVXNIQ3pScFdEWkw5MXZEQWkwX1d0c29FSjkyMF9lTTBMdm1VTWdZcHFPSXZFa0pBMzdpcVJBRThhZXl4LWpMWQ?oc=5)
+
+2026-12-28
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaUFWZUFHX05JcVo2V01jckhMaWw0VkJtbEpDWVdjS1hlaDhVeDB5UHoxcl9xcmJhYXhoejE4RU5VVXlIUW1FdF9tWWVUVUxJemstZFhmS1o3X193RkU4TGhheC1YcVpfVXNIQ3pScFdEWkw5MXZEQWkwX1d0c29FSjkyMF9lTTBMdm1VTWdZcHFPSXZFa0pBMzdpcVJBRThhZXl4LWpMWQ?oc=5)
+
+---
 
 ### [Breast Cancer Case Links Extreme Leukocytosis to Tumor Burden](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmF3XzRSV1YyM0ozZEtNUEVSNDhpaXE4ZHczRkdCdEVpeDFyTmREUXJ5SjJYcVBpTG5IWUhDQkNoUUpIQ1FTWi1HVzJLU1p4NW5SWHY4ZkhLNnhpcU5RMTlwaHdDYkpDanBKSEd6WFV6dmc1MjZBWXlzOHVNejRzVWNuN0F5ck9SQTE3dVV2QQ?oc=5)
 
@@ -404,38 +436,6 @@ Source: [Deadline News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1V
 2026-12-15
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTFBkdEw1VEt5NGQzUFhCY0o4VWVMNHpPUk1NblNsTnNScjZQUmV0VFNlVi1iT1Q0YzVaVUpacXVNVmUySXRoa1gyRkNfbWpvLUJqOTJ6REIyaEl5V2NhUVZ5STZOeU5yTFdnbnB5Z2p2RVhEQQ?oc=5)
-
----
-
-### [OPTIMA: How Skipping Chemo With Prosigna Cut Distress in Breast Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVdhZHROSzNObXlQSDFkdXVGcENMT2J4bkd6ZDBfQUdrRjdiTUlISkxDOHdZQm9GR2EybzhVNWsxS2hXSXotTHE0eW55ajUybVBXWm93UjFxbzVHRDFsQ3RfbVVSQ3RkQVlVNDYzTVFjeXhHRTBITlBFTHk3aWVhMUpfdWRlLVdqVlBKbXNiRFc2SlJWTzBFRHFnNzE4Zm5KUWJvcGJsdHE?oc=5)
-
-2026-12-15
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVdhZHROSzNObXlQSDFkdXVGcENMT2J4bkd6ZDBfQUdrRjdiTUlISkxDOHdZQm9GR2EybzhVNWsxS2hXSXotTHE0eW55ajUybVBXWm93UjFxbzVHRDFsQ3RfbVVSQ3RkQVlVNDYzTVFjeXhHRTBITlBFTHk3aWVhMUpfdWRlLVdqVlBKbXNiRFc2SlJWTzBFRHFnNzE4Zm5KUWJvcGJsdHE?oc=5)
-
----
-
-### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
-
-2026-12-15
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
-
----
-
-### [Breast Cancer Trial Finds 18 Weeks of T-DXd Matches Chemotherapy Response Rate](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdktXVU93cUdYcFJ1UlllVzM5UEpZSDYtdlB0anFrdWE1SkFtWHloMDA0bWY4UWJiM2dUWm9OYUJkVU5XMVU1dXRudW1hNUdIWUZidFFXQk8xVlpJeHdqNldKaTRSNTFVenZCNGoyX2M5LTRxa3cyQjFVcHl4enJZYmJVcw?oc=5)
-
-2026-12-13
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdktXVU93cUdYcFJ1UlllVzM5UEpZSDYtdlB0anFrdWE1SkFtWHloMDA0bWY4UWJiM2dUWm9OYUJkVU5XMVU1dXRudW1hNUdIWUZidFFXQk8xVlpJeHdqNldKaTRSNTFVenZCNGoyX2M5LTRxa3cyQjFVcHl4enJZYmJVcw?oc=5)
-
----
-
-### [Mothaffar Rimawi: Reflecting on the STOP HER2 Trial Results in Metastatic HER2-Positive Breast Cancer](https://news.google.com/rss/articles/CBMidkFVX3lxTE5qN1k3eVJZcE1ZMWUwQVh3ZC1FSlhOck1FRE1kSUVMT1d3eGNGd2lrM3ZVbGVaWDFIcE1yU21fOTRHWGNOV3hiOG52Q3BucnU1S1BZS1IzQS1xQlVFMHVEYXp2U0lxa2JWMHgtZjA5RW5xdlBmTFE?oc=5)
-
-2026-12-13
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5qN1k3eVJZcE1ZMWUwQVh3ZC1FSlhOck1FRE1kSUVMT1d3eGNGd2lrM3ZVbGVaWDFIcE1yU21fOTRHWGNOV3hiOG52Q3BucnU1S1BZS1IzQS1xQlVFMHVEYXp2U0lxa2JWMHgtZjA5RW5xdlBmTFE?oc=5)
 
 ---
 

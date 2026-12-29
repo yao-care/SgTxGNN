@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about mental health (depression). 50 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # mental health (depression) News
@@ -35,7 +35,7 @@ This page brings together the latest health news about “mental health” and l
 
 ### [As society ages and mental health concerns take hold, managing healthcare costs is key](https://www.straitstimes.com/singapore/health/as-society-ages-and-mental-health-concerns-take-hold-managing-healthcare-cost-is-key)
 
-2026-12-28
+2026-12-29
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/as-society-ages-and-mental-health-concerns-take-hold-managing-healthcare-cost-is-key)
 

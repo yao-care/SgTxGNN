@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Olanzapine News
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 
 ### [As society ages and mental health concerns take hold, managing healthcare costs is key](https://www.straitstimes.com/singapore/health/as-society-ages-and-mental-health-concerns-take-hold-managing-healthcare-cost-is-key)
 
-2026-12-28 <span class="news-indication-tag">mental health</span>
+2026-12-29 <span class="news-indication-tag">mental health</span>
 
 <span class="news-basis">Link: “mental health” → original (approved) indication</span>
 

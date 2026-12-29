@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ranibizumab. 9 predicted indications."
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Ranibizumab News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Ranibizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Do SGLT2 Inhibitors Lower the Risk of Ventricular Arrhythmias? - Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXpQNEptSW44eEk0Ml9MRTZFZ2dsaHhDVVMxdVVCcHA1LWdoSkJZcUhBQzFhbW5aYk1PWThiWnoyVXFTMzBXU2UtVzBmdi1UcHVDVHhiOU8tWmg1bGc3SkhZYWNCNUIwS0RDYU9oZkN5Nmc3NWREVUMyY3lMRWYtSQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXpQNEptSW44eEk0Ml9MRTZFZ2dsaHhDVVMxdVVCcHA1LWdoSkJZcUhBQzFhbW5aYk1PWThiWnoyVXFTMzBXU2UtVzBmdi1UcHVDVHhiOU8tWmg1bGc3SkhZYWNCNUIwS0RDYU9oZkN5Nmc3NWREVUMyY3lMRWYtSQ?oc=5)
+
+---
+
+### [Review Maps Exercise Evidence on Ferroptosis in Diabetic Heart Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+---
 
 ### [Diabetic Ketoacidosis With Severe Hypertriglyceridemia, Acute Pancreatitis, and Catheter-Associated Thrombosis in a Three-Year-Old Girl](https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkFBYjRJQnhCY0NnOXV4bDNEbm5YRjBOUWRwOWZUU0NkbG1UNGY4MER0b245Z1BjMUF6QkF1bW55Q19rV3lmajloVVpRcE1kd29WVTJ6QXQ1TVpqX1hGUzNwQjVEem1YVjQ3RDhVUEtuUlFwSDM1NzhieUtSeXZnSnJac2VhWVdYZHZHWHEwNzY1dl9FVDFlN0NEYWZaWDR0bkdRNHllNW9uU1NHUDRNZkRoRzliLTRlX3R1RjFNeWs0bzh0LXlUdmJQNGlSNmFFZFVKN0w3YjNUYkV6OG9tbVdidUZRUVIxQm9UVUNWU3NnclRyOUdNS1ZDVU1SMkV0NEE?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqgFBVV95c
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDk4S2RYWm1yaHZSaGVOTUkzdmZPemhaU05abGdaNjQyNktmSkY2NVVzV2dHTlcxbWpPY0U1Tm84aGdiNHlDZ3NqbldqQnNJTXgyV0c0aUV3cUc4dW5iaVZvc1E5YTVVdGVNVHk1UGJrSDRKcEloNEcxajk1NUxkbFByTUlDdlVqaWUxcA?oc=5)
-
----
-
-### [Refueling the Retina - Review of Optometry](https://news.google.com/rss/articles/CBMib0FVX3lxTE5OZUU4LU15QWlGVkJVVnJ1YzJMNmxOMUxIeU9WTlJ4TmZudHpqSEltQld1cC1ERm5pXy1QY2JZRnN5SDE4di1CbUozdkFxMUtXNFo3UEtPWll6dmhKcHByeTNGX1Frc19mTGRncl9Rcw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">retina</span>
-
-<span class="news-basis">Link: “retina” → original (approved) indication</span>
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMib0FVX3lxTE5OZUU4LU15QWlGVkJVVnJ1YzJMNmxOMUxIeU9WTlJ4TmZudHpqSEltQld1cC1ERm5pXy1QY2JZRnN5SDE4di1CbUozdkFxMUtXNFo3UEtPWll6dmhKcHByeTNGX1Frc19mTGRncl9Rcw?oc=5)
-
----
-
-### [Orforglipron Picks Up Approval for Type 2 Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmJsRmVWdDFUZ1U5QUo1WEVYaXdwN2xoYS13QzBoUmpYQ1NLaXhJTHh4cFJ3LUFWS0d0dU1CZU0xS2t4SnRaaklKS2ZOdHE1UC1KVm9vbzZJa0Q4akdVTTQzOVp0LVVJTTJWTEVKSjdQWjh2WEdHY0luNTFBT3h3eS0xX1RRMElMemtCQmtYMDA0UEs5UG92ZUpGNmFjX0hvRElZQUZTeGFkWXJJMnMtUjRNNVE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmJsRmVWdDFUZ1U5QUo1WEVYaXdwN2xoYS13QzBoUmpYQ1NLaXhJTHh4cFJ3LUFWS0d0dU1CZU0xS2t4SnRaaklKS2ZOdHE1UC1KVm9vbzZJa0Q4akdVTTQzOVp0LVVJTTJWTEVKSjdQWjh2WEdHY0luNTFBT3h3eS0xX1RRMElMemtCQmtYMDA0UEs5UG92ZUpGNmFjX0hvRElZQUZTeGFkWXJJMnMtUjRNNVE?oc=5)
 
 ---
 

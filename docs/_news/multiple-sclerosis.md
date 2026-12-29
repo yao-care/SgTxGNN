@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about autoimmune (multiple sclerosis). 50 articles, 4 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # autoimmune (multiple sclerosis) News
@@ -54,6 +54,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT
 2026-12-26
 
 Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZqOXR2VUpueFhrYXJoaDU0V2M0eFlGT1p6TFlGVFdlZF91TTVPME1SMkk2YklYaURpamNTVE5ySlpRd0NwU0puYl9ManRVTEtCMWpPSWdua3lPdjBrd1ZmSVEzM3ZXcW5xajZLVmZaanRXY2VIcDZGTnBodFZkOGxVWkZFeEV1?oc=5)
+
+---
+
+### [Racing against time in neurological emergencies](https://news.google.com/rss/articles/CBMifEFVX3lxTE1xRlcza2lUU3BJSWl0RnRzR3VvNTY0a2xMTGs4dXl3WnlpTXFIY2tsYmFuNFZkWWpnUVR4QlExZHJidU03NndDMDFGSXZ5OExNTjhPRVR2RWhLVkhTSjd6NC1VWGVqUGM4ZXBpUVFqQkdGZldDUWZ3MjYtcHY?oc=5)
+
+2026-12-26
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE1xRlcza2lUU3BJSWl0RnRzR3VvNTY0a2xMTGs4dXl3WnlpTXFIY2tsYmFuNFZkWWpnUVR4QlExZHJidU03NndDMDFGSXZ5OExNTjhPRVR2RWhLVkhTSjd6NC1VWGVqUGM4ZXBpUVFqQkdGZldDUWZ3MjYtcHY?oc=5)
 
 ---
 
@@ -422,14 +430,6 @@ Source: [The Conversation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxP
 2026-12-16
 
 Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeG9ndl8wUy1oMUNVTmE5SC1GaFdHM2xYUUpJdlVkTDZlSUM5cFIyeGd2N05QaHozMUg2czV4UTR0dGh2SWR5dGc1WC1xWW01bDg2dHlWd3k2Z0hNWDYwTXZVZmJOYjFJQlp0eWQyUnpzZnV2OHJnbnExQUotczd4cmpvbldpeGdvYUt5RnFyQmNUQVZJWGdqeG5QdzRTZFlhajNrZkt1eDNha1AwQm5icWp3QUhEOGN3a0NNVXhCTTR1S2lmRWx0Y0pfdjQ?oc=5)
-
----
-
-### [The Mysterious Jerks: Unmasking the Neurological Masquerade of Hypomagnesemia](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcUllbzViVjQwdnhKZ1hqaURmRFp5b3lOS1l2aVdEU3lZX1Y5eWF3Y0dhWmFlZUFsbUFldnJoRFhBY3k0YUM4cnl5eEJDN2FkVTFYcDRYbFBreDJseGk2REdrbUNLcWd4MDVQRjRuT0p0ZDhFOC0xMzd3ZjJJMHZaWF96YUNFWVl5ZzJ0elpzZE9qbjhXeUNjeWxBdFhCQjRFb2xDajVVNDVQbEpEbEN5UQ?oc=5)
-
-2026-12-16
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFV3UWtfcUllbzViVjQwdnhKZ1hqaURmRFp5b3lOS1l2aVdEU3lZX1Y5eWF3Y0dhWmFlZUFsbUFldnJoRFhBY3k0YUM4cnl5eEJDN2FkVTFYcDRYbFBreDJseGk2REdrbUNLcWd4MDVQRjRuT0p0ZDhFOC0xMzd3ZjJJMHZaWF96YUNFWVl5ZzJ0elpzZE9qbjhXeUNjeWxBdFhCQjRFb2xDajVVNDVQbEpEbEN5UQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 35 articles, 2 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 36 articles, 2 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,18 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [Vandolph Quizon's daughter Quira has let go of her hair as she currently battles lymphoma, a type of blood cancer.
+
+Read more:
+https://www.gmanetwork.com/news/lifestyle/healthandwellness/1013938/vandolph-quizon-shaves-head-of-daughter-quira-amid-her-cancer-battle/story/](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlpfLTJtbjhjQm1NVkNPRkFBTGN6VVlId1lzcHdHbF91OVI5SFZfMDZ1M19odHMzUEU4OWFoOGY1WjZnUkVvQXNxSjRaelA2Z0F4dDZOeVVwZXgzY2owZFBTSVF2NC1zb3phdnpCLVZUOFJqRWFNZEl4QmxqYmg0WFlzb1VUYW1oc3NPUTBrSUhhNS1nVlU4LUZFWWtLbnFWal9XMWhnNHI2YWZyRF8tS0MtdVpxc0VBS2wxNzAyTFVsNDBodkxkZ3RvcTd6ekJNMzRN?oc=5)
+
+2026-12-29
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlpfLTJtbjhjQm1NVkNPRkFBTGN6VVlId1lzcHdHbF91OVI5SFZfMDZ1M19odHMzUEU4OWFoOGY1WjZnUkVvQXNxSjRaelA2Z0F4dDZOeVVwZXgzY2owZFBTSVF2NC1zb3phdnpCLVZUOFJqRWFNZEl4QmxqYmg0WFlzb1VUYW1oc3NPUTBrSUhhNS1nVlU4LUZFWWtLbnFWal9XMWhnNHI2YWZyRF8tS0MtdVpxc0VBS2wxNzAyTFVsNDBodkxkZ3RvcTd6ekJNMzRN?oc=5)
+
+---
 
 ### [Hirai, the former KT Rolster and current South Korea head coach, reveals blood cancer battle in documentary - Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
 

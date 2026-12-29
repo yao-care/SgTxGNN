@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Trazodone News
@@ -45,7 +45,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 
 ### [As society ages and mental health concerns take hold, managing healthcare costs is key](https://www.straitstimes.com/singapore/health/as-society-ages-and-mental-health-concerns-take-hold-managing-healthcare-cost-is-key)
 
-2026-12-28 <span class="news-indication-tag">mental health</span>
+2026-12-29 <span class="news-indication-tag">mental health</span>
 
 <span class="news-basis">Link: “mental health” → original (approved) indication</span>
 
