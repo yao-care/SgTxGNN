@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Revefenacin. 1 predicted indications."
 permalink: /news/revefenacin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Revefenacin News
@@ -92,6 +92,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Gulf Times](https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1Z6bkpoQkQwUDdXeU5vVTV3VDlDOEVlcTRrOWJsTGdEeS1qa3djeUZjbm04VjRLTVYwcEFEbGxoejhsTjlqUFk5dzZfRlJ1SU1jaHRHdzYwWUV4OEUwczNQc0NObUVaSFdMMGNGSG9SUVl2c002cHNncXdsaDNrNG5mY2hacFRtaUk0cTV2QzQ2UmR2N183dkNXQVVKNU9mUnVwSmZDUW03cWl4eEtCVFlTRGJmMXkyN3NlOHJzd9IBxAFBVV95cUxQZGpUMDAwSllfbVZWbHlnN2xZeHhtWTB3ZHZ5ZzVxb2puM1loTFBiYXFBdlo2dkhib2RORWtTbUgybV9fUF9QRGREUjhrZHN6LVZyZDR1MGQ0aGhxRE9rVHo1a2psSEF5dk5QTFdXYTBMclZKYlA5amJDcE5FLXhUS0FCTWJXZTN5VXFQRVd5RDJma3VMRU0ybUJPZW9kYno1NkFHR0c2S0tDU2ZHT1lxdzlUTVpxUkpHMHZrNXoxTndLUUpr?oc=5)
+
+---
+
+### [Female patient unresponsive and in respiratory arrest at nursing center, Rochester NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHhOUEQwZmVnaWFTeWxlNlVTVDlVeTZIclg1R2s5YkNENGZJdGFLTlZkdENYR1VXbWYtVUxUdDhuUWpoMXROMkx5ZUFVZ2pSY1N2X3FYeGh1TjRxRGFaTGZNQWFmY0hRLVdiWmRSOHFsNXNhekZ3aVFDb21NdXUyNlhUcXpIOUhrQXRDYkNZWnNCSkRZSUNEQWd3SGFWN25nc3I2bzJsNGJRSXJYd3lvS2tJUmNlVFpwbnNtZGNoQUMxNlZqbkdrbERhT3hwQjYwaGhENDV3NFU3b1VMNHNJ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHhOUEQwZmVnaWFTeWxlNlVTVDlVeTZIclg1R2s5YkNENGZJdGFLTlZkdENYR1VXbWYtVUxUdDhuUWpoMXROMkx5ZUFVZ2pSY1N2X3FYeGh1TjRxRGFaTGZNQWFmY0hRLVdiWmRSOHFsNXNhekZ3aVFDb21NdXUyNlhUcXpIOUhrQXRDYkNZWnNCSkRZSUNEQWd3SGFWN25nc3I2bzJsNGJRSXJYd3lvS2tJUmNlVFpwbnNtZGNoQUMxNlZqbkdrbERhT3hwQjYwaGhENDV3NFU3b1VMNHNJ?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
-
----
-
-### [Among U.S. Adults 35+, COPD–VTE Co-Recorded Death Rates Rose Overall, 1999–2024](https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlMySGs2OHZaeUhKUTh0MXV1R09aM0JvbDQ1YzBReEtfR1RUSzRyM09WLUJzZTN3NGE4RG8yNHhiVlkzT19VaWpaNW94VGEtTTdaNU9uREdWOXJKU3BURDQ3OERGa1Y0OXdCNVlqREdSYnJXM29WUDBZUkVOQ2E5QThRa2Z5bjVtTV91MURSaWx1MlYtUHM5a050T1pzZ1ZUdVE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlMySGs2OHZaeUhKUTh0MXV1R09aM0JvbDQ1YzBReEtfR1RUSzRyM09WLUJzZTN3NGE4RG8yNHhiVlkzT19VaWpaNW94VGEtTTdaNU9uREdWOXJKU3BURDQ3OERGa1Y0OXdCNVlqREdSYnJXM29WUDBZUkVOQ2E5QThRa2Z5bjVtTV91MURSaWx1MlYtUHM5a050T1pzZ1ZUdVE?oc=5)
 
 ---
 

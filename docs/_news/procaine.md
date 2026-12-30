@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procaine. 10 predicted indications."
 permalink: /news/procaine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Procaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Procaine?">
-<strong>Procaine</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
+<strong>Procaine</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (49)
+
+### [NJ Blue Envelope Bill Aids Drivers With Autism, Tourette's](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5)
+
+---
+
+### [NJ bill aims to help drivers with autism, Tourettes during traffic stops - New Jersey Monitor](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Tourettes</span>
+
+<span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [New Jersey Monitor](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5)
+
+---
+
+### [Alzheimer's Blood Test Accuracy; Autism Paper Retracted; Tourette's Tic Improvement - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSjN3QUx4dFV2Xzl3QllyMkkxTVRrNFFiaW1URFBKNDZMVDNZcFlic2lheUF1bFphTTJiMVFjTVJMam13cHViZWhKMHVDbnFUem1ieUcyM1o2YUF4aG9IcnBtVXQ2QWJsYXpvY2g3UQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSjN3QUx4dFV2Xzl3QllyMkkxTVRrNFFiaW1URFBKNDZMVDNZcFlic2lheUF1bFphTTJiMVFjTVJMam13cHViZWhKMHVDbnFUem1ieUcyM1o2YUF4aG9IcnBtVXQ2QWJsYXpvY2g3UQ?oc=5)
+
+---
 
 ### [Person experiencing severe allergic reaction in Vista, Vista CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
 

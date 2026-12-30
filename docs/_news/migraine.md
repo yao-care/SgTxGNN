@@ -3,9 +3,9 @@ layout: default
 title: "headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about headache (migraine). 49 articles, 1 related drugs."
+description: "Health news about headache (migraine). 48 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about headache (migraine)?">
-<strong>headache (migraine)</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
+<strong>headache (migraine)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “headache” and lists 
 </ul>
 </div>
 
-## Related News (49)
+## Related News (48)
 
 ### [Depo jab victim suffered 8-hour migraine before brain tumour bulged out forehead - Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
 
@@ -413,14 +413,6 @@ Source: [News24](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdTBfNjR1MW
 2026-12-01
 
 Source: [The London Economic](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUVTTWNCRERPTWRuSjZXb2FwZ01xOVJJalhwb01YUVpmZzM3bzBJZm5pZnBPeXd0TVg1M3BlSjYza0VZUjlIN2ZJYm1YeTBJMmRDNEt2aUE4LXRNMVZpbU1xTzZaLVpTY3g0cHpVVEw1N19Pel81RFA3RjBxTlNfMlJpUF9xc1FUams4WmFxYkNxVFJEcG1wTXUwYzhoTEpzVzVnb0Yyd0Nka25KWmVsLTRuOVVvbGRFSWZ1MnhudmZQT2NFQUM3dkNkcXg?oc=5)
-
----
-
-### [The Key to Treating Cervicogenic Headache? Get Your Diagnosis Right](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU10LThyVHF0T2JmdDBnVkJSX1k2TkYyS0NHbFg2YTVxZXBxbFJmYm8wYkpxMGVaa21EM3NSQW5kV3pmVHNXcFFxNDlENUM5ZENWeVU3T1JzZ3FZVk02YzB6Y015LVNHQkJoN2tBbzhzQ0ZMNjlpd19XdDZNNnpGT1FmeTE5c2lLM0tXX1FvYWR4aW1tSUNqalZYay1rc3hQNWlYZHkzSWpLdnExLXNvWGRVZw?oc=5)
-
-2026-11-30
-
-Source: [DynamicChiropractic.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU10LThyVHF0T2JmdDBnVkJSX1k2TkYyS0NHbFg2YTVxZXBxbFJmYm8wYkpxMGVaa21EM3NSQW5kV3pmVHNXcFFxNDlENUM5ZENWeVU3T1JzZ3FZVk02YzB6Y015LVNHQkJoN2tBbzhzQ0ZMNjlpd19XdDZNNnpGT1FmeTE5c2lLM0tXX1FvYWR4aW1tSUNqalZYay1rc3hQNWlYZHkzSWpLdnExLXNvWGRVZw?oc=5)
 
 ---
 

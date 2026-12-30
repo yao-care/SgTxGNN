@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midodrine. 10 predicted indications."
 permalink: /news/midodrine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Midodrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Midodrine?">
-<strong>Midodrine</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Midodrine</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Midodrine with the latest he
 <p><a href="{{ '/drugs/midodrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5) · [The Independent](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElPR1FqWGhBaUZSRHBmb0FxNUVhZXAyWWRSd0VVeTBlWXltX1NISUFiTmY4TWIxS3JLdTJIbHJsaEgxckJ0eFNSXzFiU0JFdnpac2huOUtYYm9kME84d0o2SVBEeVltLWg2aUVDLXNQN3VwOXRjZHl5ckZ1SmhpOEs1TENKT2JiUGRFN1R1U1B5U2RlbmpiMWFlNEYzM1JiSjdhWTZJS3JERlk?oc=5)
+
+---
 
 ### [70-year-old patient with low blood pressure in nyc apartment, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSVh2SEpsLWNmenJ4QmNCQ1hFOVlxRDNOMHR6ZFI5d3ZrRVJfWVpLSU4zNTAteHdGdnBhTGNhUzUtTS1TbUU1RnRMRVZuT1FaZk5CRWZkOXI3QnZVeVFUQTFsVmpsbHljOXotbmRINmZWaDZvd08xZEZhMHpvTTFpYTZsTVhPaVpLMW10R0JKc29Pdm00UWhsMjVZMnBNX3JSODREYndjYWdhRXVJREd0cl9xdjhsamlzWnpueDBwVVU2dE51SE54bkxhUk50a0E?oc=5)
 

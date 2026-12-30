@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irbesartan. 3 predicted indications."
 permalink: /news/irbesartan/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Irbesartan News
@@ -154,6 +154,16 @@ Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUx
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
+
+### [FDA clears new hypertension drug and widens Cablivi use as Saphnelo succeeds in lupus trial - Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxO
 <span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
 
 Source: [Daily Nation](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaXl4MFlhWnRRdHBzY0VEcHdSSm5mSXZPNU5rSHhmeXJ0WklLcTUzUENfYjlzXzZuV0l3ZFc1TUpPbmxXVUdlR0ZKLUptcFhTaUV4NDljTUx6cGJzSHpYX3FXWjNDY1hURkdGRDBzOHAwQnA3d3lkbEh4a2FjSk5Wc0JVSVRGSTJjNnpsajJkTy1SZmVmYzhCRTY4X19RSUN5bGloalQ1QzkxeDNiZVdJREsxMUNHeUpyYXB3UUdUSUl5TjQ5Z1E?oc=5)
-
----
-
-### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
 
 ---
 

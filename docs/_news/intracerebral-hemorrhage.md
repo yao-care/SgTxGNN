@@ -3,9 +3,9 @@ layout: default
 title: "brain bleed (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 31 articles, 4 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 30 articles, 4 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # brain bleed (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>31 news articles</strong> and 4 related drugs.
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>30 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [Straining on the Toilet Raises Brain Bleed Risk 37.6 Times for an Hour - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
 
@@ -285,14 +285,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxQe
 2026-12-03
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3dRQjk4c3prVUJFMThBYlpadW9GZkVoY2g3TTY5RGN5NVQzRER1NXFYdU5YVFFxdEJ3cmNKUHVWMU54RDBzZDFpQUptaTYxejJadHgxc2Q2MmVtRTdEUUJCT29RenlsU3U5R01pMU5EY01CbWdJYXBBQzJTNVZNdldJbzkxZmJ3UDItZ0VyWlZISHNjVUJMdzRsWHdrTnAzd0FqczRHT0Q3NGVOaGwzMElFT0QtajZITjNZdEZ2RHlZNXlZSnF0YVo0cG4tRTlDM3pxeXRiZXJITA?oc=5)
-
----
-
-### [Daily Compression Stocking Duration Linked to Reduced Clot Risk After Brain Bleed](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5)
-
-2026-11-30
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5)
 
 ---
 

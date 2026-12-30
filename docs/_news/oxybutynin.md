@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxybutynin. 3 predicted indications."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Oxybutynin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Oxybutynin?">
-<strong>Oxybutynin</strong> currently has <strong>8 news articles</strong>, with 3 predicted indications.
+<strong>Oxybutynin</strong> currently has <strong>9 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Oxybutynin with the latest h
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Female inmate with ruptured stomach ulcer at jail, Adamsville AL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmFjcFNyUWxNa21lVVYwZFE4NlBBbU5rVF9uLThFakhubFRhbmxjdUpzN3Q0eGlCNDA4VTBQOG9qTDEyY3JaZVdQTjBDSFFFUXZjSWlLWE9XWTVsWWVfbFR6dlIybUl2ZWZzRnFadW1sOUV4d1FzUzNiRnJTVzRYUHVqTGhoRmQxRzFzTTlpMGsxM2U3YURvUWw5ZFRKaXQyMGFuaFk5VUlBVVFodWxSMy01Z0ltMzBmSVZYLTdZMUM2QkU?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stomach ulcer</span>
+
+<span class="news-basis">Link: “stomach ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmFjcFNyUWxNa21lVVYwZFE4NlBBbU5rVF9uLThFakhubFRhbmxjdUpzN3Q0eGlCNDA4VTBQOG9qTDEyY3JaZVdQTjBDSFFFUXZjSWlLWE9XWTVsWWVfbFR6dlIybUl2ZWZzRnFadW1sOUV4d1FzUzNiRnJTVzRYUHVqTGhoRmQxRzFzTTlpMGsxM2U3YURvUWw5ZFRKaXQyMGFuaFk5VUlBVVFodWxSMy01Z0ltMzBmSVZYLTdZMUM2QkU?oc=5)
+
+---
 
 ### [Restless Legs Syndrome: People feel exhausted but their legs still want to "run" even when they need to rest.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
 

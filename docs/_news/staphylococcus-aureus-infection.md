@@ -3,7 +3,7 @@ layout: default
 title: "MRSA (staphylococcus aureus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about MRSA (staphylococcus aureus infection). 12 articles, 1 related drugs."
+description: "Health news about MRSA (staphylococcus aureus infection). 10 articles, 1 related drugs."
 permalink: /news/staphylococcus-aureus-infection/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about MRSA (staphylococcus aureus infection)?">
-<strong>MRSA (staphylococcus aureus infection)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>MRSA (staphylococcus aureus infection)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “MRSA” and lists the 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (10)
 
 ### [MRSA outbreak at Welsh hospital's intensive care unit - Wales Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXdtNks5bW1zWmNMRy1JTV84WmljYzlGc0xDaFJURUhtVXM5Rm4wYXR6WXF3V09vX2FkNVA2MVhFUUN6S1lLOWRxOUJVc1BpVFFoZXpWRjRhRjktcmpkVzUzSnVwdlNwdW5BaDhmWTRDclJBcWxFZ0RKdTlYLW92ZlgybTQ0UGZYd1hnaWo4LWt5a2cx0gGaAUFVX3lxTE12ZUFTRElac2prNmtzaG1oX19vTXJEWF9Iek9KX1lfVnQtVkhfY2lZT0poai1JUUZJUWRXdjFlZVhJTk1wUkhJbllOR215cHI4SlYzaDN5QU4zUUc0OWJhQU5oemN3UjdIZ3c4SEl3WG1rN0dzbmZFQ1BSMmhPVDlUMUw0MjdMZkZ3RUZXTXlKNU00SzJ3VGktWGc?oc=5)
 
@@ -109,22 +109,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-04
 
 Source: [Foro3D](https://news.google.com/rss/articles/CBMisgFBVV95cUxNYk5xanl6a1MxaW0zM2p1aHJsTEZqTnZQckdzb1owbndxMVNkejFlcHZMMDFGTHRLLVpjU0RwUkVlRG1QTERsRWRZNHoyd1Faa1ByTjhDbWpfYkwwcGx5OEdmZTBWNmlqR1FBTlVHNTZ4SWhVRE1keTVpaGFNY2dka3BOTXN0ZkVNWW0zYjFTLWxTdHRiS1FUQkRHbTE4WEx0bWRDUDlWVVV1dmlPMkMzbUln?oc=5)
-
----
-
-### [Ray Nicholson on ‘The Mosquito Bowl,’ How an MRSA Infection Led Him to Acting and Why He’s Embracing Jack Nicholson’s Legacy: ‘I Want to Be Able to Make Him Proud’](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc0FWaVJCODdxWVREQUtpSTBnWHhKMTZ6RXMtNTloTzA2WjlJbzhWck1Qem0xeG5uNTloTEk3Y0FjWTVRVGdxamlaOGo3ZWhoUTBzZTVhV1E4RE1CemFuQnNRLXhvVlB3Q2tzSXJrdjNYY0sySjg3aTBMUUdLc3BudVVSNWFsMHlSVG1ydjJBblhLRTFnRWY0cGJmUDc?oc=5)
-
-2026-11-30
-
-Source: [Variety](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc0FWaVJCODdxWVREQUtpSTBnWHhKMTZ6RXMtNTloTzA2WjlJbzhWck1Qem0xeG5uNTloTEk3Y0FjWTVRVGdxamlaOGo3ZWhoUTBzZTVhV1E4RE1CemFuQnNRLXhvVlB3Q2tzSXJrdjNYY0sySjg3aTBMUUdLc3BudVVSNWFsMHlSVG1ydjJBblhLRTFnRWY0cGJmUDc?oc=5)
-
----
-
-### [Investigation Reveals Rare MRSA Strain Transmission in Swiss Outpatient Wound Care](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzU0NzlQOWRISEFfSEhyeDZ1QTMtMWp0UjF6cF9LZ3M3NVJvQkZNXzZ1Vlh6UVpJaGpJMkVsTFZtbGpZV0JCRE1YTlp2eXVhRUM1MUpWeTdnZVYtTU1LZnZBeHBfeUdSNTNLLUxsTVR6clRrSFpWWWlKTTFBOS1rSmhyRndSbG9md25KOVZDRG55MmtoRHhLV1o2X2dJQjlNQmpnSFRfY0hGbnM?oc=5)
-
-2026-11-30
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzU0NzlQOWRISEFfSEhyeDZ1QTMtMWp0UjF6cF9LZ3M3NVJvQkZNXzZ1Vlh6UVpJaGpJMkVsTFZtbGpZV0JCRE1YTlp2eXVhRUM1MUpWeTdnZVYtTU1LZnZBeHBfeUdSNTNLLUxsTVR6clRrSFpWWWlKTTFBOS1rSmhyRndSbG9md25KOVZDRG55MmtoRHhLV1o2X2dJQjlNQmpnSFRfY0hGbnM?oc=5)
 
 ---
 

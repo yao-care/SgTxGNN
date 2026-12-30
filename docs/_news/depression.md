@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about mental health (depression). 50 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # mental health (depression) News
@@ -32,6 +32,22 @@ This page brings together the latest health news about “mental health” and l
 </div>
 
 ## Related News (50)
+
+### [Lee Ha-neul Advises Subscriber Approaching 34 to Take Depression Medication](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY09IR2c1OHhxczhva0hjNDZyRnduVHhBVXEzOTNXdkl2WmtaMFV1c0FZTlY3dVRKT2Y5UU44NE41T21jYTNZTFUzd1dIcHFQc3l6V3Q0Y1BxZ3ZMOUdjNmg0RjlxTTJ4TVlGb01ZMnotWldnblN4WlIwZTA0QmI3R3o3TmJrUGVQRE1IVEJ3?oc=5)
+
+2026-12-30
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY09IR2c1OHhxczhva0hjNDZyRnduVHhBVXEzOTNXdkl2WmtaMFV1c0FZTlY3dVRKT2Y5UU44NE41T21jYTNZTFUzd1dIcHFQc3l6V3Q0Y1BxZ3ZMOUdjNmg0RjlxTTJ4TVlGb01ZMnotWldnblN4WlIwZTA0QmI3R3o3TmJrUGVQRE1IVEJ3?oc=5)
+
+---
+
+### [Lee Ha-neul urges subscriber with depression to seek treatment and find small joys](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVczbEVEQ1VKOGpFRHJWaDhFazh0TkJ1aURHeVI1SllrR0hQbkN4TEFHRVE2UHdOZmg1VHBLS1B5ZWVseFhpV3VpRmRTV1hWSVk3VlNmMEZEYk9TLTdBZlAtUTlDRFVWYXZvdF9OeTJzal9TX1R3WUpWajJOMDVpUDZRRWROU1Az0gGcAUFVX3lxTE42NnFCZm5BTXdRR0ZWNS1xU2ttMVNzTjR2d0JDSkdFRVhkc3hMRUpxa0IyQmg4c0N5V3FPeVpHNTZfN2ZqUlhGTTAxS0V0VHNoV1c0WG5GUjZQdS1HTncyNXlnVkgycjhQRDRLVU02UndmQnQ4bjhnbHpQLV9OVVM1OGhqLTd4WG1qOVN6MkU0Ympydl9JNmUySnlBdA?oc=5)
+
+2026-12-30
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVczbEVEQ1VKOGpFRHJWaDhFazh0TkJ1aURHeVI1SllrR0hQbkN4TEFHRVE2UHdOZmg1VHBLS1B5ZWVseFhpV3VpRmRTV1hWSVk3VlNmMEZEYk9TLTdBZlAtUTlDRFVWYXZvdF9OeTJzal9TX1R3WUpWajJOMDVpUDZRRWROU1Az0gGcAUFVX3lxTE42NnFCZm5BTXdRR0ZWNS1xU2ttMVNzTjR2d0JDSkdFRVhkc3hMRUpxa0IyQmg4c0N5V3FPeVpHNTZfN2ZqUlhGTTAxS0V0VHNoV1c0WG5GUjZQdS1HTncyNXlnVkgycjhQRDRLVU02UndmQnQ4bjhnbHpQLV9OVVM1OGhqLTd4WG1qOVN6MkU0Ympydl9JNmUySnlBdA?oc=5)
+
+---
 
 ### [As society ages and mental health concerns take hold, managing healthcare costs is key](https://www.straitstimes.com/singapore/health/as-society-ages-and-mental-health-concerns-take-hold-managing-healthcare-cost-is-key)
 
@@ -414,22 +430,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUx
 2026-12-10
 
 Source: [CTV News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVBqMDNCVWdpTXFaN2RuTENCNmVwbkFwUHlTWjJaajhqU3IzUU1rdTJBSWdxdEtPYnd0ZWsyNk04Y3g2Xzlac1JLSWJGcUhEbkl4RFZVbERsRGllNzBHU2trLXNtekhrTGdjMjJsVWdLUEZURi1TYklCVENCUnF0LUZMZzcwQlBSTlA4cGgzYmdqdUF3d05Oc3MxY0dST2NETzV6UmNmdEhaQ092Q1Blc3ctWGFaWlVuS2VaVzlsUWc?oc=5)
-
----
-
-### [Overland Recovery Outlines Mental Health Treatment for Adults During the Holiday Season - EIN Presswire](https://news.google.com/rss/articles/CBMizwFBVV95cUxPTnFJdEZWaXdISksyaDhDS2trcFU4cDNJNzItUm5LNy1HMFdnSWpqSGNVeW4xOE03eXhUb29sWG42QjNRLUxkNjE4ZlgtN2NSbjFVbjVCdHdQREppWXJBUkFmNGRZdnoxcGhqZ2JYczVNdWlneTdOcGVUXzl6aXd0Z2NLUXN0bkw1MFRDRW9UdTk0bFYxNm1ITEVBUkdxZEhoeGlwUVRIbF9TVXF0eWJLWHdrZjd4WnRvSjdYODhUVjFpS05nTklUc1BaOUpGZHc?oc=5)
-
-2026-12-09
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMizwFBVV95cUxPTnFJdEZWaXdISksyaDhDS2trcFU4cDNJNzItUm5LNy1HMFdnSWpqSGNVeW4xOE03eXhUb29sWG42QjNRLUxkNjE4ZlgtN2NSbjFVbjVCdHdQREppWXJBUkFmNGRZdnoxcGhqZ2JYczVNdWlneTdOcGVUXzl6aXd0Z2NLUXN0bkw1MFRDRW9UdTk0bFYxNm1ITEVBUkdxZEhoeGlwUVRIbF9TVXF0eWJLWHdrZjd4WnRvSjdYODhUVjFpS05nTklUc1BaOUpGZHc?oc=5)
-
----
-
-### [Schools urged to identify early signs of depression among students - The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSmJPZmdOQXNPdzB5VHVya2NzelFFeEtLbkNRcW96eHF0ZjFYTHBYR2JZQXlZaV8xQ3laYXRlSG9QZ2ZBNFp1S0tJUGR4YWlSeFgwQU9RVWFvNVJ0ZmRxTDBOelh6V1A3NW9LUGpKd0UxaVdXdGlXa3k5ajh2VW4xQ3B3ejlKWVVFbVdjUjRGMlRfbEdJeHUzVzBxV25iczM1Q2NjaHdHdUU3UE84M1Bnd29NRDN4SjlneWdoajl5SXXSAcABQVVfeXFMTUpiT2ZnTkFzT3cweVR1cmtjc3pRRXhLS25DUXFvenhxdGYxWExwWEdiWUF5WWlfMUN5WmF0ZUhvUGdmQTRadUtLSVBkeGFpUnhYMEFPUVVhbzVSdGZkcUwwTnpYeldQNzVvS1BqSndFMWlXV3RpV2t5OWo4dlVuMUNwd3o5SllVRW1XY1I0RjJUX2xHSXh1M1cwcVduYnMzNUNjY2h3R3VFN1BPODNQZ3dvTUQzeEo5Z3lnaGo5eUl1?oc=5)
-
-2026-12-05
-
-Source: [The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSmJPZmdOQXNPdzB5VHVya2NzelFFeEtLbkNRcW96eHF0ZjFYTHBYR2JZQXlZaV8xQ3laYXRlSG9QZ2ZBNFp1S0tJUGR4YWlSeFgwQU9RVWFvNVJ0ZmRxTDBOelh6V1A3NW9LUGpKd0UxaVdXdGlXa3k5ajh2VW4xQ3B3ejlKWVVFbVdjUjRGMlRfbEdJeHUzVzBxV25iczM1Q2NjaHdHdUU3UE84M1Bnd29NRDN4SjlneWdoajl5SXXSAcABQVVfeXFMTUpiT2ZnTkFzT3cweVR1cmtjc3pRRXhLS25DUXFvenhxdGYxWExwWEdiWUF5WWlfMUN5WmF0ZUhvUGdmQTRadUtLSVBkeGFpUnhYMEFPUVVhbzVSdGZkcUwwTnpYeldQNzVvS1BqSndFMWlXV3RpV2t5OWo4dlVuMUNwd3o5SllVRW1XY1I0RjJUX2xHSXh1M1cwcVduYnMzNUNjY2h3R3VFN1BPODNQZ3dvTUQzeEo5Z3lnaGo5eUl1?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbocisteine. 1 predicted indications."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Carbocisteine News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (1)</strong>:<ul>
-<li class="indication-matched">gout<span class="indication-tag">📰 uric acid</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 hyperuricemia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">View full drug report →</a></p>
@@ -92,6 +92,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Gulf Times](https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1Z6bkpoQkQwUDdXeU5vVTV3VDlDOEVlcTRrOWJsTGdEeS1qa3djeUZjbm04VjRLTVYwcEFEbGxoejhsTjlqUFk5dzZfRlJ1SU1jaHRHdzYwWUV4OEUwczNQc0NObUVaSFdMMGNGSG9SUVl2c002cHNncXdsaDNrNG5mY2hacFRtaUk0cTV2QzQ2UmR2N183dkNXQVVKNU9mUnVwSmZDUW03cWl4eEtCVFlTRGJmMXkyN3NlOHJzd9IBxAFBVV95cUxQZGpUMDAwSllfbVZWbHlnN2xZeHhtWTB3ZHZ5ZzVxb2puM1loTFBiYXFBdlo2dkhib2RORWtTbUgybV9fUF9QRGREUjhrZHN6LVZyZDR1MGQ0aGhxRE9rVHo1a2psSEF5dk5QTFdXYTBMclZKYlA5amJDcE5FLXhUS0FCTWJXZTN5VXFQRVd5RDJma3VMRU0ybUJPZW9kYno1NkFHR0c2S0tDU2ZHT1lxdzlUTVpxUkpHMHZrNXoxTndLUUpr?oc=5)
+
+---
+
+### [Female patient unresponsive and in respiratory arrest at nursing center, Rochester NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHhOUEQwZmVnaWFTeWxlNlVTVDlVeTZIclg1R2s5YkNENGZJdGFLTlZkdENYR1VXbWYtVUxUdDhuUWpoMXROMkx5ZUFVZ2pSY1N2X3FYeGh1TjRxRGFaTGZNQWFmY0hRLVdiWmRSOHFsNXNhekZ3aVFDb21NdXUyNlhUcXpIOUhrQXRDYkNZWnNCSkRZSUNEQWd3SGFWN25nc3I2bzJsNGJRSXJYd3lvS2tJUmNlVFpwbnNtZGNoQUMxNlZqbkdrbERhT3hwQjYwaGhENDV3NFU3b1VMNHNJ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHhOUEQwZmVnaWFTeWxlNlVTVDlVeTZIclg1R2s5YkNENGZJdGFLTlZkdENYR1VXbWYtVUxUdDhuUWpoMXROMkx5ZUFVZ2pSY1N2X3FYeGh1TjRxRGFaTGZNQWFmY0hRLVdiWmRSOHFsNXNhekZ3aVFDb21NdXUyNlhUcXpIOUhrQXRDYkNZWnNCSkRZSUNEQWd3SGFWN25nc3I2bzJsNGJRSXJYd3lvS2tJUmNlVFpwbnNtZGNoQUMxNlZqbkdrbERhT3hwQjYwaGhENDV3NFU3b1VMNHNJ?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX
 <span class="news-basis">Link: “copd” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWx3aERGQXdTUThzd3FNTHJ1cXJ4c29UeGpoZTMtWThsWXI1aDd4NVVON0V0Mnc0RExpOHhOWU82czRvQkpkNU1UVUJTVzJ2WC1wUDMyemdIQzFzblRnSTlfUnFGc19rR081QUptajN3Nmdsb0paM1pmQnA5TlRGQ2xjUkxyREVOaUNMMHpvYjBKNHJkTzdVREw2U0ZKdVFP?oc=5)
-
----
-
-### [Study Links Body Composition and Fatty Liver Through Uric Acid, Insulin](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
 
 ---
 

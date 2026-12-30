@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mepivacaine. 2 predicted indications."
 permalink: /news/mepivacaine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-30
 ---
 
 # Mepivacaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Mepivacaine?">
-<strong>Mepivacaine</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Mepivacaine</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Mepivacaine with the latest 
 <p><a href="{{ '/drugs/mepivacaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Female inmate with ruptured stomach ulcer at jail, Adamsville AL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmFjcFNyUWxNa21lVVYwZFE4NlBBbU5rVF9uLThFakhubFRhbmxjdUpzN3Q0eGlCNDA4VTBQOG9qTDEyY3JaZVdQTjBDSFFFUXZjSWlLWE9XWTVsWWVfbFR6dlIybUl2ZWZzRnFadW1sOUV4d1FzUzNiRnJTVzRYUHVqTGhoRmQxRzFzTTlpMGsxM2U3YURvUWw5ZFRKaXQyMGFuaFk5VUlBVVFodWxSMy01Z0ltMzBmSVZYLTdZMUM2QkU?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stomach ulcer</span>
+
+<span class="news-basis">Link: “stomach ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmFjcFNyUWxNa21lVVYwZFE4NlBBbU5rVF9uLThFakhubFRhbmxjdUpzN3Q0eGlCNDA4VTBQOG9qTDEyY3JaZVdQTjBDSFFFUXZjSWlLWE9XWTVsWWVfbFR6dlIybUl2ZWZzRnFadW1sOUV4d1FzUzNiRnJTVzRYUHVqTGhoRmQxRzFzTTlpMGsxM2U3YURvUWw5ZFRKaXQyMGFuaFk5VUlBVVFodWxSMy01Z0ltMzBmSVZYLTdZMUM2QkU?oc=5)
+
+---
 
 ### [Duodenal Ulcer Treatment Market Set to Reach US$ 7.2 Billion by 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
 

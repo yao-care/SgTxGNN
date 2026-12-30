@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Avibactam?">
-<strong>Avibactam</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
+<strong>Avibactam</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Avibactam with the latest he
 <p><a href="{{ '/drugs/avibactam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Health: Bilharzia outbreak reported in Jinja](https://news.google.com/rss/articles/CBMingFBVV95cUxPRWRTNkY2SXhVeW4tOVdmaUpNeHdvQXA1UnJUT19nX295TkRPZEZLU1hWU1dxbDNXWjJKUE1qZ3JxWlFkc2xjdW05MjZ4SXdudEVENFoxLXhSekctNWFtWXc4c0QtTDhIVEFUVWFoa0JsRzZKUUN5MHlnWTZTeTQ5b0x4QTNtaHRrRjIyRC0zMi16aHJLRV8wWHdFb2ZEdw?oc=5)
 
@@ -65,16 +65,6 @@ Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd
 <span class="news-basis">Link: “kidney infection” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDRndTBCNk1oX01SYnBJc2VKTWFJV1BORnhYSFJ6TWNEUVBJY1VpU1hVaHlHVmlESXpuZ2loRF9aRHZ5OTktSDRVRVRiem1GZGdZcTNVMGE0akVVeVMyN3BEbTFFdW03U2VfbUtBQVFPejBNOE1ZZThucG5ja2wwR055d3hqTGFDdk1weERFeXpteE9lcGRIM3dYTFVwdmpCYUE0ZnV4c0w?oc=5)
-
----
-
-### [Ycee Reveals Brother BeatsByKarma Battled High Blood Pressure, Kidney Infection Before Death - Arise News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOHZUZ1VBOWtfekhFRFZkc1VwbXJOSjlqeWE1NlNTVFM1OEJsbUF5N3o3SlZTd0hyZ3dPd2JuNTlMMzBsZ01wOEZUVXdwR0stZF9yWXQ5VjU4NlZIZEw1cFJOd1k4TXY0a3JuNTJvWFF2OXJsZVJHYl8xam5VdzRLVGdsR2ctZnFiR1Fhc3BoT2xpQlNQVEt0dmtESGJMeEtQY084NkdKR0J0VFYwMk1pX2h0cw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">kidney infection</span>
-
-<span class="news-basis">Link: “kidney infection” → original (approved) indication</span>
-
-Source: [Arise News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOHZUZ1VBOWtfekhFRFZkc1VwbXJOSjlqeWE1NlNTVFM1OEJsbUF5N3o3SlZTd0hyZ3dPd2JuNTlMMzBsZ01wOEZUVXdwR0stZF9yWXQ5VjU4NlZIZEw1cFJOd1k4TXY0a3JuNTJvWFF2OXJsZVJHYl8xam5VdzRLVGdsR2ctZnFiR1Fhc3BoT2xpQlNQVEt0dmtESGJMeEtQY084NkdKR0J0VFYwMk1pX2h0cw?oc=5)
 
 ---
 

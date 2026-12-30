@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levothyroxine. 4 predicted indications."
 permalink: /news/levothyroxine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Levothyroxine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Levothyroxine?">
-<strong>Levothyroxine</strong> currently has <strong>17 news articles</strong>, with 4 predicted indications.
+<strong>Levothyroxine</strong> currently has <strong>15 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Levothyroxine with the lates
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li>renal hypodysplasia/aplasia</li>
-<li class="indication-matched">bilateral renal agenesis<span class="indication-tag">📰 bilateral renal agenesis</span></li>
+<li>bilateral renal agenesis</li>
 <li>Potter sequence</li>
 <li>Carney complex</li>
 </ul></li>
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Levothyroxine with the lates
 <p><a href="{{ '/drugs/levothyroxine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (15)
 
 ### [MediSave Limits Rise From 1 January 2027: Up to S$1,000 a Year for Chronic Care, Thyroid Conditions Added](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTndldmY4Wmo3RGEyQU5hdW0ydkJhMUtSQXJld0ZCeE9NWHA3WF8yQ2hFb09nT01xV0I2Z3FYUExobVIwT0hFTndhNEFOTVFURDFfSXlQQkt0NUt5dlRCbTdsSGUtN1BNZkZmb1kxOFd1U21FVUs3N25qWm5TTWhSNjB5Z3lZN2tpTWE4?oc=5)
 
@@ -185,26 +185,6 @@ Source: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles
 <span class="news-basis">Link: “thyroid” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUlpkLXlETGVpRFFMa3ZRRkxNRXZ1OEYxdEYxNW9wdEFsbl9aQWpmMFBUYkM1X0UzN1lwUVgyTF9GN0tJeGNLY1lZS2dKbDJ6YU5yZzh4RzV3enVmQnVvLV9VcHJWejA5cG0zVkRSWFV0V2NYSUtaRTlFZW95MTdkZG5hV2gzZGJZMjZYQ2s1dDR0OG9wZWFoLVl6bHU?oc=5)
-
----
-
-### [Heavy Or Light Periods? Your Thyroid Could Be Behind Changes In Menstrual Flow, Gynaecologist Explains](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRkh2VWZfMmNaU29HTEl5WkMya2dIM3N3UV84cXdHVFNYdVBPVk9wXzJpaFdCcFhkdm9WTnVSMEJCd1hUVVVVQXdpLVluT0VqRWlfSVN4NXA0VFB3dFJ2NUp1Wk9yUUlRNGw0Vl93REZfYzZoRmNWVkswUnc5VlJ0YXRKUlRQZjdtcFdKVngtMVROb3pic2l5XzZuOHBxaUd1ZFNLeVBtdVVsdw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">thyroid</span>
-
-<span class="news-basis">Link: “thyroid” → original (approved) indication</span>
-
-Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRkh2VWZfMmNaU29HTEl5WkMya2dIM3N3UV84cXdHVFNYdVBPVk9wXzJpaFdCcFhkdm9WTnVSMEJCd1hUVVVVQXdpLVluT0VqRWlfSVN4NXA0VFB3dFJ2NUp1Wk9yUUlRNGw0Vl93REZfYzZoRmNWVkswUnc5VlJ0YXRKUlRQZjdtcFdKVngtMVROb3pic2l5XzZuOHBxaUd1ZFNLeVBtdVVsdw?oc=5)
-
----
-
-### [Antenatal Diagnosis of Sirenomelia Type VI Associated With Bilateral Renal Agenesis: A Case Report With Radiographic Confirmation](https://news.google.com/rss/articles/CBMilAJBVV95cUxNeFVITjE0ejNoMi1NamxSVzlNejNyNEYxSDRJREJuWExZdFlqLVNTXzlMaFZHRC1KSHR5azR5TVFmYmhyajNYREVRdldvdnhTYTBzZndlQXRMU1NMR3pzTF9Hb2psYUNnYWY4WDZPMno4T1F4eW9oQlhaakhwR19Wa0dfRlAwWTFybWtEVGNJWDFqZzRMZmdyeUk5OHdkbWp4MmVEcWJuNlZEZ3VwTEJvMVZxbGFmMGt2OG1UMldZVlNRWTlQUy1wM2lMOGZvMFdoT2UydDNqLUhMbGVaMFZLaVhxQnR6RGk2ZHJHbEx4OVM3VldqYng2VVMxU3BHR2FTOTljd2xkOHZYMGVuSWxfMy1LdlE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">bilateral renal agenesis</span>
-
-<span class="news-basis">Link: “bilateral renal agenesis” → predicted indication “bilateral renal agenesis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMilAJBVV95cUxNeFVITjE0ejNoMi1NamxSVzlNejNyNEYxSDRJREJuWExZdFlqLVNTXzlMaFZHRC1KSHR5azR5TVFmYmhyajNYREVRdldvdnhTYTBzZndlQXRMU1NMR3pzTF9Hb2psYUNnYWY4WDZPMno4T1F4eW9oQlhaakhwR19Wa0dfRlAwWTFybWtEVGNJWDFqZzRMZmdyeUk5OHdkbWp4MmVEcWJuNlZEZ3VwTEJvMVZxbGFmMGt2OG1UMldZVlNRWTlQUy1wM2lMOGZvMFdoT2UydDNqLUhMbGVaMFZLaVhxQnR6RGk2ZHJHbEx4OVM3VldqYng2VVMxU3BHR2FTOTljd2xkOHZYMGVuSWxfMy1LdlE?oc=5)
 
 ---
 

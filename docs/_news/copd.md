@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about respiratory (copd). 50 articles, 2 related drugs."
 permalink: /news/copd/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # respiratory (copd) News
@@ -78,6 +78,14 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-27
 
 Source: [Gulf Times](https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1Z6bkpoQkQwUDdXeU5vVTV3VDlDOEVlcTRrOWJsTGdEeS1qa3djeUZjbm04VjRLTVYwcEFEbGxoejhsTjlqUFk5dzZfRlJ1SU1jaHRHdzYwWUV4OEUwczNQc0NObUVaSFdMMGNGSG9SUVl2c002cHNncXdsaDNrNG5mY2hacFRtaUk0cTV2QzQ2UmR2N183dkNXQVVKNU9mUnVwSmZDUW03cWl4eEtCVFlTRGJmMXkyN3NlOHJzd9IBxAFBVV95cUxQZGpUMDAwSllfbVZWbHlnN2xZeHhtWTB3ZHZ5ZzVxb2puM1loTFBiYXFBdlo2dkhib2RORWtTbUgybV9fUF9QRGREUjhrZHN6LVZyZDR1MGQ0aGhxRE9rVHo1a2psSEF5dk5QTFdXYTBMclZKYlA5amJDcE5FLXhUS0FCTWJXZTN5VXFQRVd5RDJma3VMRU0ybUJPZW9kYno1NkFHR0c2S0tDU2ZHT1lxdzlUTVpxUkpHMHZrNXoxTndLUUpr?oc=5)
+
+---
+
+### [Female patient unresponsive and in respiratory arrest at nursing center, Rochester NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHhOUEQwZmVnaWFTeWxlNlVTVDlVeTZIclg1R2s5YkNENGZJdGFLTlZkdENYR1VXbWYtVUxUdDhuUWpoMXROMkx5ZUFVZ2pSY1N2X3FYeGh1TjRxRGFaTGZNQWFmY0hRLVdiWmRSOHFsNXNhekZ3aVFDb21NdXUyNlhUcXpIOUhrQXRDYkNZWnNCSkRZSUNEQWd3SGFWN25nc3I2bzJsNGJRSXJYd3lvS2tJUmNlVFpwbnNtZGNoQUMxNlZqbkdrbERhT3hwQjYwaGhENDV3NFU3b1VMNHNJ?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHhOUEQwZmVnaWFTeWxlNlVTVDlVeTZIclg1R2s5YkNENGZJdGFLTlZkdENYR1VXbWYtVUxUdDhuUWpoMXROMkx5ZUFVZ2pSY1N2X3FYeGh1TjRxRGFaTGZNQWFmY0hRLVdiWmRSOHFsNXNhekZ3aVFDb21NdXUyNlhUcXpIOUhrQXRDYkNZWnNCSkRZSUNEQWd3SGFWN25nc3I2bzJsNGJRSXJYd3lvS2tJUmNlVFpwbnNtZGNoQUMxNlZqbkdrbERhT3hwQjYwaGhENDV3NFU3b1VMNHNJ?oc=5)
 
 ---
 
@@ -422,14 +430,6 @@ Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTF
 2026-12-17
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlMySGs2OHZaeUhKUTh0MXV1R09aM0JvbDQ1YzBReEtfR1RUSzRyM09WLUJzZTN3NGE4RG8yNHhiVlkzT19VaWpaNW94VGEtTTdaNU9uREdWOXJKU3BURDQ3OERGa1Y0OXdCNVlqREdSYnJXM29WUDBZUkVOQ2E5QThRa2Z5bjVtTV91MURSaWx1MlYtUHM5a050T1pzZ1ZUdVE?oc=5)
-
----
-
-### [New Simple Test May Predict COPD Risk Years Before Lung Disease Develops: Study - The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
-
-2026-12-17
-
-Source: [The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
 
 ---
 

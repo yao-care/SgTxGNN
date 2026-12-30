@@ -3,9 +3,9 @@ layout: default
 title: "thrombocytopenia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about thrombocytopenia. 6 articles, 1 related drugs."
+description: "Health news about thrombocytopenia. 9 articles, 1 related drugs."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # thrombocytopenia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about thrombocytopenia?">
-<strong>thrombocytopenia</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>thrombocytopenia</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “thrombocytopenia” an
 </ul>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+2026-12-29
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+---
+
+### [Incident Immune Thrombocytopenia: Decitabine Add-On Helps?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0tCY3Fha3JnMzZHU0oyMmpCRDkzaTJsV0xHd20tdFE5UVgyd3AtYm1YaGh0dnVJaHBWX3h0QlpSdmV4amNaay03Y2J2Vk12NnRTdV84a1RRWDNfWTM2eGtkQl92ck1YVkRENU5nZjQxZHByT1lxNng3ZDN6TS1ldkJseE1CSExvMlB1endmbGY1Z1k3TEhfMklYTjZuT25YeVRCMjZCWQ?oc=5)
+
+2026-12-29
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0tCY3Fha3JnMzZHU0oyMmpCRDkzaTJsV0xHd20tdFE5UVgyd3AtYm1YaGh0dnVJaHBWX3h0QlpSdmV4amNaay03Y2J2Vk12NnRTdV84a1RRWDNfWTM2eGtkQl92ck1YVkRENU5nZjQxZHByT1lxNng3ZDN6TS1ldkJseE1CSExvMlB1endmbGY1Z1k3TEhfMklYTjZuT25YeVRCMjZCWQ?oc=5)
+
+---
+
+### [Metabolomics Model Flags Linezolid Thrombocytopenia Risk in 103 Patients](https://news.google.com/rss/articles/CBMingFBVV95cUxQeHppeDBpakR2LXlOeHBvMF9mQ19peHR1eFpjSzctYkJMUFlVQkpUdnJsUHBCTTgxbHZGQnVkUUhNUkhmM296LTN5QWtZMDNlRUt2TmFQMGhkX3NtZWhTVVBFRFdpTDJNV0l3WlJoeXU0MldhVG52N2daa3ZTb3dMNVBkd0RuY3FndXZWTExhdU5DR2x4UjVMOEI1Y1Bvdw?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQeHppeDBpakR2LXlOeHBvMF9mQ19peHR1eFpjSzctYkJMUFlVQkpUdnJsUHBCTTgxbHZGQnVkUUhNUkhmM296LTN5QWtZMDNlRUt2TmFQMGhkX3NtZWhTVVBFRFdpTDJNV0l3WlJoeXU0MldhVG52N2daa3ZTb3dMNVBkd0RuY3FndXZWTExhdU5DR2x4UjVMOEI1Y1Bvdw?oc=5)
+
+---
 
 ### [Novartis closes out 2026 with another late-stage failure in immune thrombocytopenia](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnlUSExKd3JMc0NwT1lNOWhUcG5ldWM3cWh5SmVScUhCUk10UXU4TkJMcGwxeHNoUnJxVkNyV24zQUx0YVNnQlMzSUxCc3FRMGc3SXlMSWc4UFBwalQwNHNCN2xsQmY3NkpvanNCMjFjNWJsMndESkcxSGJ5WUNPc0VQdExvbjBNUXNrdEpKWWpZdjJtbTB2RjktOTlGSnhhZ2pVc2UwbFB2Z1FaLUV3NzZKaXBnQlRHNmtmZFdrS1JUSHc?oc=5)
 

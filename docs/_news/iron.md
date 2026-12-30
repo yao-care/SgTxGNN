@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>12 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [‘Remarkable’ bird sighting in Pembine area draws attention far and wide - The Iron Mountain Daily News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVHVQSDBoOFJ5NDFyNGk3bk5zLTdCRGtnYmU2Q1JLT2ZnMWNOZjc0dzZFLWtGeS04YTByaldYQXYwV0k0OER0WE1ZUW9aZ0M1X0tfWjg4YVh2NTByMkI0WTJoZ3p2SmxJVC14WXdiX1V6WkE1dGFkMDUyR3IzeW1mYzhLaGZuUElUYjk4ZlJGR1VRZTFXdC1tRk9nUWZ1WGhfTjROR1hpZEtEV1l4OUh4d1lFRnhkYVVtYnBDbHktQzljbFJEMU9HX0F4d3o?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [The Iron Mountain Daily News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVHVQSDBoOFJ5NDFyNGk3bk5zLTdCRGtnYmU2Q1JLT2ZnMWNOZjc0dzZFLWtGeS04YTByaldYQXYwV0k0OER0WE1ZUW9aZ0M1X0tfWjg4YVh2NTByMkI0WTJoZ3p2SmxJVC14WXdiX1V6WkE1dGFkMDUyR3IzeW1mYzhLaGZuUElUYjk4ZlJGR1VRZTFXdC1tRk9nUWZ1WGhfTjROR1hpZEtEV1l4OUh4d1lFRnhkYVVtYnBDbHktQzljbFJEMU9HX0F4d3o?oc=5)
+
+---
 
 ### [‘Ferritin Face’ Might Be a Sign of Iron Deficiency - Verywell Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBfenBRbnZMN1JJamhKV1BJNUFHLUNaa3N4dXFMd1dEMHpmVVI2ZG9PeUJ4NzdLeEwyMDNTLXZPQklJemhjWWxGb0ROZ0ZpaGtkOW56dGQxbWVzeTExWXpJYkF5Xy0tQ3JPcjYtTmFrNTA1TGs0eHV6Nw?oc=5)
 

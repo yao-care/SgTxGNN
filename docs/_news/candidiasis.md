@@ -3,9 +3,9 @@ layout: default
 title: "thrush (candidiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about thrush (candidiasis). 8 articles, 4 related drugs."
+description: "Health news about thrush (candidiasis). 13 articles, 4 related drugs."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # thrush (candidiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about thrush (candidiasis)?">
-<strong>thrush (candidiasis)</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
+<strong>thrush (candidiasis)</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ This page brings together the latest health news about “thrush” and lists th
 </ul>
 </div>
 
-## Related News (8)
+## Related News (13)
+
+### [Varied Thrush Spotted at Jacobus Park in Wauwatosa, Wisconsin](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0JaX2J5eTdvLUt2QlZrX05VNFlGWVdYY0dxMmxGWmd0SllNb004S3A0dmlNbVZwQWR2MUpmZVJacGZhbFphXzBzWk5mdFBrenVnWVV1ZERITWNZVDlxLWRuNjNlYzRoelozRGtoNzNBU0h1bmdRdmVNSGk4clR1OXlRX2xqVjU2eXZhZXZWZ2FGbGdQME9NU3BpNFRsTlpGM1lEbEtzSUc?oc=5)
+
+2026-12-30
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0JaX2J5eTdvLUt2QlZrX05VNFlGWVdYY0dxMmxGWmd0SllNb004S3A0dmlNbVZwQWR2MUpmZVJacGZhbFphXzBzWk5mdFBrenVnWVV1ZERITWNZVDlxLWRuNjNlYzRoelozRGtoNzNBU0h1bmdRdmVNSGk4clR1OXlRX2xqVjU2eXZhZXZWZ2FGbGdQME9NU3BpNFRsTlpGM1lEbEtzSUc?oc=5)
+
+---
+
+### [Birdwatchers flock to Tosa's Jacobus Park for rare (to us) sighting of varied thrush - Tosa Forward News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUndNdVdkRERrc3c3bC0zQnJrRTVaLTNPT3hWbDdtR1M5cGNSMkN2RllrUF8zS3dvd2kxdGRUTGVoblRwNXd4V1QtTms0NGp5d05XaW84NTdIb1A0SFp2VXhZQVp2TFlQTVBCUXNLMm9hVVowT212V3BaNV9kM3pyT3Q0Y0ZfZ0VxYW5xcVg4WEJka1JCcVJmS05nQnAxdXJEWkhVeTdoVkRNR0U?oc=5)
+
+2026-12-29
+
+Source: [Tosa Forward News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUndNdVdkRERrc3c3bC0zQnJrRTVaLTNPT3hWbDdtR1M5cGNSMkN2RllrUF8zS3dvd2kxdGRUTGVoblRwNXd4V1QtTms0NGp5d05XaW84NTdIb1A0SFp2VXhZQVp2TFlQTVBCUXNLMm9hVVowT212V3BaNV9kM3pyT3Q0Y0ZfZ0VxYW5xcVg4WEJka1JCcVJmS05nQnAxdXJEWkhVeTdoVkRNR0U?oc=5)
+
+---
+
+### [Thrush Aircraft Announces Leadership Transition for January 2027 - AerialFire Magazine](https://news.google.com/rss/articles/CBMipAFBVV95cUxPX09UV1JEMjNGYkFBSHBiQUJhRWtkd0dTZ0Q1XzItQk9wNDNWWG1YZFVOcFVMa3ZoQnBISl92SjlQU2JqOVRfenlESlRvLUlSMnE2c1ItN1k1WU9zR25nei15TjJwLXJyUmhZcldESEloZUxrZVgwWGpILUlFWEpRMUFkeFNUV0p2OG5Wc28tSUhqRDZmUVV5eHI5YVZLLVVxcHJiYQ?oc=5)
+
+2026-12-29
+
+Source: [AerialFire Magazine](https://news.google.com/rss/articles/CBMipAFBVV95cUxPX09UV1JEMjNGYkFBSHBiQUJhRWtkd0dTZ0Q1XzItQk9wNDNWWG1YZFVOcFVMa3ZoQnBISl92SjlQU2JqOVRfenlESlRvLUlSMnE2c1ItN1k1WU9zR25nei15TjJwLXJyUmhZcldESEloZUxrZVgwWGpILUlFWEpRMUFkeFNUV0p2OG5Wc28tSUhqRDZmUVV5eHI5YVZLLVVxcHJiYQ?oc=5)
+
+---
+
+### [Michelle Thrush](https://news.google.com/rss/articles/CBMib0FVX3lxTFBEZS1lYUtCa2pTWlVHQjdCUTc3RFNDVVRoR25aUUxvbnNDSmNWQVNJbVZLUUlMcUNXNTlUdEgtdlNvcEI4MGIxeEVvc3dSOUswa0F4NjRBb2dqVjJFMXFGWXZjbmszQmpaX0l4RkIyMA?oc=5)
+
+2026-12-28
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMib0FVX3lxTFBEZS1lYUtCa2pTWlVHQjdCUTc3RFNDVVRoR25aUUxvbnNDSmNWQVNJbVZLUUlMcUNXNTlUdEgtdlNvcEI4MGIxeEVvc3dSOUswa0F4NjRBb2dqVjJFMXFGWXZjbmszQmpaX0l4RkIyMA?oc=5)
+
+---
+
+### [Person found unconscious near Thrush Avenue, Fairfield OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQi1fSm5KNlRFckF6T1lQR3cwbng5ekdMclVtTDdmaHJyRXNDWk1PdEtfcXp6emlQc1FUR1NjZmdtS3BCZVZ3NDh4NUZPa2EyMDB3VjZHaExBUnA2XzlJeGJfaGJodmlzb2RPZXZqbktmUmJqOHZlOHRLbG1EMHRyaW1rUTEzX3NTeFI1UUlBdmdMNlNuTmRBRmtJV00yeWc2Vklwbm1VZHdJaUdaYVdpdGhkTmZjcHpzcHc?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQi1fSm5KNlRFckF6T1lQR3cwbng5ekdMclVtTDdmaHJyRXNDWk1PdEtfcXp6emlQc1FUR1NjZmdtS3BCZVZ3NDh4NUZPa2EyMDB3VjZHaExBUnA2XzlJeGJfaGJodmlzb2RPZXZqbktmUmJqOHZlOHRLbG1EMHRyaW1rUTEzX3NTeFI1UUlBdmdMNlNuTmRBRmtJV00yeWc2Vklwbm1VZHdJaUdaYVdpdGhkTmZjcHpzcHc?oc=5)
+
+---
 
 ### [Can Thrush Cause Erectile Dysfunction - View bZS9sgQDT](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Olanzapine News
@@ -35,6 +35,46 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Newron (NWRN.SW) Gains EUR 5.5 Mln Funding To Advance Evenamide In Phase 3 Schizophrenia Study](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW54cVl3dTc1SG5rWkxlWjd0TWRPSUJqOFAxS2JydjhnS29UN0NrN1JlWkloeHc3bUJlTnp6QTJienBpN1JYSzBOaTN1OUpsV2dSbHNJRXpqTnNIWTBhdWx2NElBWC1xc2x3SVNlUEs5RnZna1FYUEZ6MW03MWJOQm85WW9Edm5LTjNmcGNlVS1xMDhtd0M2QVVYcElwWWdTU3I1RmdwRWNiZi1wa043ZjFUNUFjLTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW54cVl3dTc1SG5rWkxlWjd0TWRPSUJqOFAxS2JydjhnS29UN0NrN1JlWkloeHc3bUJlTnp6QTJienBpN1JYSzBOaTN1OUpsV2dSbHNJRXpqTnNIWTBhdWx2NElBWC1xc2x3SVNlUEs5RnZna1FYUEZ6MW03MWJOQm85WW9Edm5LTjNmcGNlVS1xMDhtd0M2QVVYcElwWWdTU3I1RmdwRWNiZi1wa043ZjFUNUFjLTA?oc=5)
+
+---
+
+### [Lee Ha-neul Advises Subscriber Approaching 34 to Take Depression Medication](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY09IR2c1OHhxczhva0hjNDZyRnduVHhBVXEzOTNXdkl2WmtaMFV1c0FZTlY3dVRKT2Y5UU44NE41T21jYTNZTFUzd1dIcHFQc3l6V3Q0Y1BxZ3ZMOUdjNmg0RjlxTTJ4TVlGb01ZMnotWldnblN4WlIwZTA0QmI3R3o3TmJrUGVQRE1IVEJ3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY09IR2c1OHhxczhva0hjNDZyRnduVHhBVXEzOTNXdkl2WmtaMFV1c0FZTlY3dVRKT2Y5UU44NE41T21jYTNZTFUzd1dIcHFQc3l6V3Q0Y1BxZ3ZMOUdjNmg0RjlxTTJ4TVlGb01ZMnotWldnblN4WlIwZTA0QmI3R3o3TmJrUGVQRE1IVEJ3?oc=5)
+
+---
+
+### [Lee Ha-neul urges subscriber with depression to seek treatment and find small joys](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVczbEVEQ1VKOGpFRHJWaDhFazh0TkJ1aURHeVI1SllrR0hQbkN4TEFHRVE2UHdOZmg1VHBLS1B5ZWVseFhpV3VpRmRTV1hWSVk3VlNmMEZEYk9TLTdBZlAtUTlDRFVWYXZvdF9OeTJzal9TX1R3WUpWajJOMDVpUDZRRWROU1Az0gGcAUFVX3lxTE42NnFCZm5BTXdRR0ZWNS1xU2ttMVNzTjR2d0JDSkdFRVhkc3hMRUpxa0IyQmg4c0N5V3FPeVpHNTZfN2ZqUlhGTTAxS0V0VHNoV1c0WG5GUjZQdS1HTncyNXlnVkgycjhQRDRLVU02UndmQnQ4bjhnbHpQLV9OVVM1OGhqLTd4WG1qOVN6MkU0Ympydl9JNmUySnlBdA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVczbEVEQ1VKOGpFRHJWaDhFazh0TkJ1aURHeVI1SllrR0hQbkN4TEFHRVE2UHdOZmg1VHBLS1B5ZWVseFhpV3VpRmRTV1hWSVk3VlNmMEZEYk9TLTdBZlAtUTlDRFVWYXZvdF9OeTJzal9TX1R3WUpWajJOMDVpUDZRRWROU1Az0gGcAUFVX3lxTE42NnFCZm5BTXdRR0ZWNS1xU2ttMVNzTjR2d0JDSkdFRVhkc3hMRUpxa0IyQmg4c0N5V3FPeVpHNTZfN2ZqUlhGTTAxS0V0VHNoV1c0WG5GUjZQdS1HTncyNXlnVkgycjhQRDRLVU02UndmQnQ4bjhnbHpQLV9OVVM1OGhqLTd4WG1qOVN6MkU0Ympydl9JNmUySnlBdA?oc=5)
+
+---
+
+### [Newron Secures EUR 5.5 Million in Third Funding Tranche for Schizophrenia Drug - citybuzz -](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3QwNGlOQmRXWFhTdV9laHBJZ05ORXBwaHBlRC1pWlozdDJDUkFGbXNRWWY5QW9KN0hYMDdIM29Kd25ZTUdKNUIyeHRtWUNzd1RlQVZ4ZnRKZFlhTzZacVk0bVR3WnpVU0hVQm9ueVM0RDFDblp5a2VZZk5PN0NFbmZCLXhLZVhLZTZXR0U1Xy1GZVozbXNiekw2V3h4eU9CeTBXZFNOUGdyTjJrcEpmQkU0VQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [citybuzz -](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3QwNGlOQmRXWFhTdV9laHBJZ05ORXBwaHBlRC1pWlozdDJDUkFGbXNRWWY5QW9KN0hYMDdIM29Kd25ZTUdKNUIyeHRtWUNzd1RlQVZ4ZnRKZFlhTzZacVk0bVR3WnpVU0hVQm9ueVM0RDFDblp5a2VZZk5PN0NFbmZCLXhLZVhLZTZXR0U1Xy1GZVozbXNiekw2V3h4eU9CeTBXZFNOUGdyTjJrcEpmQkU0VQ?oc=5)
+
+---
 
 ### [As society ages and mental health concerns take hold, managing healthcare costs is key](https://www.straitstimes.com/singapore/health/as-society-ages-and-mental-health-concerns-take-hold-managing-healthcare-cost-is-key)
 
@@ -493,46 +533,6 @@ Source: [BollywoodShaadis](https://news.google.com/rss/articles/CBMiogFBVV95cUxN
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [BollywoodShaadis](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZE54UUQwR0xsS0Zlc0lWMHR2S3dLck1MdkdMZ2taUWRPM294TVFVUEpmXzdNeWlCaFBfcUxIZ0pVcklybmczSW0zOHR4azJWak5KSjR1RERTS29ESzFiQk51ZkI2NzFMNHd1ZThPMlI5dXVqN29ldFpKMjExTlVYM2d0OV_SAYoBQVVfeXFMUHBIcGtjWXRKa0lKdlkzcWl6RjZmZ3UxdUJ2RjV5dWlrSWhKU1QzT1BlSm1EMEtZRllOSG82bHZUU2xVaUxhZDVZSVZUNUpwZXpzbm5LSkNvNUhIaExaMXgyOWxGQUNMLUJsenBiUTNQMDJhM3VVeUV4Wlc4UmcxajhmSU9FZmtuMmln?oc=5)
-
----
-
-### [Eating less sugar early in life may protect your mental health for decades - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNVEyMWVUejlnRlVqaWIwcUZzRi1KTE91VlhBcGRxQ0w4cWF2bFZZN3RaZjVhems1ZEs4R1FWdXA4STdvdjRqdXd3VDVBbDFzUjd1Skl0YmcyWHFSREQ3N2YtSkt6TmEteVVodFhHQQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNVEyMWVUejlnRlVqaWIwcUZzRi1KTE91VlhBcGRxQ0w4cWF2bFZZN3RaZjVhems1ZEs4R1FWdXA4STdvdjRqdXd3VDVBbDFzUjd1Skl0YmcyWHFSREQ3N2YtSkt6TmEteVVodFhHQQ?oc=5)
-
----
-
-### [Bipolar Depression Clinical Trial Pipeline Analysis: 8+ Key](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication; “bipolar” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
-
----
-
-### [How Does the Thalamus Shape Cognition in Schizophrenia? - Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTBGeTBpckVmS0lfV01SYmFOdGhtNkFpbGs3NHBLSFlBZnFzMlJsWHFOMjFBOTNpY0FfQ1pQdVByVW5NVzQ4VXVzOTA0eXp2d2hYM044YXZkZXdlcUgxQlZHN1hlQXVySmZCRE5xWEstWEl0ZnpZdHMzUTZGSnVaY3pzUjR5SERTQ1hXdExMcHRNb3YwZkZv?oc=5)
-
-2026-12-22 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTBGeTBpckVmS0lfV01SYmFOdGhtNkFpbGs3NHBLSFlBZnFzMlJsWHFOMjFBOTNpY0FfQ1pQdVByVW5NVzQ4VXVzOTA0eXp2d2hYM044YXZkZXdlcUgxQlZHN1hlQXVySmZCRE5xWEstWEl0ZnpZdHMzUTZGSnVaY3pzUjR5SERTQ1hXdExMcHRNb3YwZkZv?oc=5)
-
----
-
-### [Childhood Appraisals and Social Support Associate With Anxiety in Untreated Depression](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWpEQ2ZzWkdaenpGSjYySmFJbjIxU0QwQnhvTjFzWG1pTzNVSDU2WE55TURyYVN2SXRyMGcyNG1Tb0I4eGs2b3VoYnZ2OGNBdmt6ZjZmcEtsUzhVQlBHUVZJWVNBWFYxRU5OOEs0WEJCTFF3WmJxZDZKTXpPN1J1eWVWTFd0dElJSGR1bGlPUy1NQVhsWndCWVBMMV9rR2F5ejdPQndHdktGam9iT0tLMw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWpEQ2ZzWkdaenpGSjYySmFJbjIxU0QwQnhvTjFzWG1pTzNVSDU2WE55TURyYVN2SXRyMGcyNG1Tb0I4eGs2b3VoYnZ2OGNBdmt6ZjZmcEtsUzhVQlBHUVZJWVNBWFYxRU5OOEs0WEJCTFF3WmJxZDZKTXpPN1J1eWVWTFd0dElJSGR1bGlPUy1NQVhsWndCWVBMMV9rR2F5ejdPQndHdktGam9iT0tLMw?oc=5)
 
 ---
 

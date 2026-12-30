@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>27 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>33 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,67 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (33)
+
+### [Florida Man Accused Of Killing Mother With Stage 4 Cancer On Christmas Morning - Tampa Free Press](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVFOWlJVeDY1QVQwdkJuQ0FEM0VRSEVBaklkdXA0eXIyTmFRUDBFMG5FYm5TTk5RdEtJU1RmM2JsWjAzcUptcjhYWE5NRmFRXzE4M0tVaXhVYi05bEpfa2dHdnl6YUhoQWtsdERUdzJucGlRMk5RN09ycW5OLXQ3aTFHYTNKVmJCcnhQTE03ZUF0TFkyLU9WVFZTY0EtVnJVSWlFelZR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [Tampa Free Press](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVFOWlJVeDY1QVQwdkJuQ0FEM0VRSEVBaklkdXA0eXIyTmFRUDBFMG5FYm5TTk5RdEtJU1RmM2JsWjAzcUptcjhYWE5NRmFRXzE4M0tVaXhVYi05bEpfa2dHdnl6YUhoQWtsdERUdzJucGlRMk5RN09ycW5OLXQ3aTFHYTNKVmJCcnhQTE03ZUF0TFkyLU9WVFZTY0EtVnJVSWlFelZR?oc=5)
+
+---
+
+### [Man, 67, accused of shooting his mother with stage 4 cancer on Christmas allegedly told partner, ‘Mom is dead,’ then said he shot her - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMipgJBVV95cUxObXprYTNGWGNnclE3ZFNPNktvUjhtb1g0eUd6QTZ0NjFTb0dHaHNHQTFiOTduNmhSOFF6ZndFVXZGemhlYkp5bEdfSHVEcnpxaFhzVXg2NHRWMWFSaGx6VHUzSjl2bnFqRE9icnFNRkdJVHdUX3JqNGc4UVB4bEFvYlBUOTh2dU5GTjNqMmxVbFBOWlA5MklnOFdyaTdHVi1MMGhjYTNCNVk0LVdScFExMkh1SEJJSU9jcmRlSllCSzI1N1RraWFfdWkzeXFHYi1WTmRZdE1RWWZ2NUdxZWxXdVFGcUYzX3NEazRIYXo4NlpzYWdaUC1VOFdScG1FcUFKOHMwRlVybFk2b29YZG5Lemh4aFVvSGlhRWRENl9EV2NYbVJydlE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMipgJBVV95cUxObXprYTNGWGNnclE3ZFNPNktvUjhtb1g0eUd6QTZ0NjFTb0dHaHNHQTFiOTduNmhSOFF6ZndFVXZGemhlYkp5bEdfSHVEcnpxaFhzVXg2NHRWMWFSaGx6VHUzSjl2bnFqRE9icnFNRkdJVHdUX3JqNGc4UVB4bEFvYlBUOTh2dU5GTjNqMmxVbFBOWlA5MklnOFdyaTdHVi1MMGhjYTNCNVk0LVdScFExMkh1SEJJSU9jcmRlSllCSzI1N1RraWFfdWkzeXFHYi1WTmRZdE1RWWZ2NUdxZWxXdVFGcUYzX3NEazRIYXo4NlpzYWdaUC1VOFdScG1FcUFKOHMwRlVybFk2b29YZG5Lemh4aFVvSGlhRWRENl9EV2NYbVJydlE?oc=5)
+
+---
+
+### [‘Together we fight’: Lincoln Lutheran basketball rallies around coach with Stage 4 cancer](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2NTNUZCN0sySHJ1UEhjZWE2aDYwdndRcmJzbW9hTFNxZFJyWEM1dnlHYXVBWTF3WG9teFhXa0xkVlotUmtnbzB1Njl5eFFhM09HaG1VV3NlXzk1RS1Ka1phQ1ptaUUzNm5VMnlYSUxvM1JoS3JHcWRUb3ljMVZxN1hjOUlmakdZM0NHTTNsZUtnMnpVREVscmk1d2RZajY5VG5JMTdsWkdMT2VZ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [JournalStar.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2NTNUZCN0sySHJ1UEhjZWE2aDYwdndRcmJzbW9hTFNxZFJyWEM1dnlHYXVBWTF3WG9teFhXa0xkVlotUmtnbzB1Njl5eFFhM09HaG1VV3NlXzk1RS1Ka1phQ1ptaUUzNm5VMnlYSUxvM1JoS3JHcWRUb3ljMVZxN1hjOUlmakdZM0NHTTNsZUtnMnpVREVscmk1d2RZajY5VG5JMTdsWkdMT2VZ?oc=5)
+
+---
+
+### [Mom diagnosed stage 4 cancer fatally shot by son on Christmas Day: deputies](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNV3BFWUhSeUcwNVJnZzVGbWxFakt3RElVUVR5aElLaUNuWmNuMW9ubkVHMkF5RGZlZ2FyMmlycE9hNWRWUWdKZ1lYYzMtb1dtdEdYdWNvbFZXWk5rTkhLM3JsdDl1WWpkbVJhU1UyUmdFeUhBQnVFbnYzN3NJajJ1TnJnMTdIYS0zMWlJblBXcDNPT3dIeldldWdPN0Rkc2hpcU12bkJYNndoZ1RkeENxZ1UwYWRMOFI2ZlhFUG9mVU9xNUtCdUVqSU5TbGg0UERRVm9QbXpmRXR3VzAtdkZqeUlFRUgwZHF2cFVWYlZQM2JkQTZ5Ny1yeUtOLXYyalBGdmZKTVFLSmxrNEgwbWFUUzE3aE5CT00zS21wcFhGTVpBNlFwaFlUM3Fvd3JsOWdydjNVOERJVV82aW5hd3Awbi1NMVpBcld4bkJqek9tMFZ6RVhyR1IwbEozcTN6UQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [WKRC](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNV3BFWUhSeUcwNVJnZzVGbWxFakt3RElVUVR5aElLaUNuWmNuMW9ubkVHMkF5RGZlZ2FyMmlycE9hNWRWUWdKZ1lYYzMtb1dtdEdYdWNvbFZXWk5rTkhLM3JsdDl1WWpkbVJhU1UyUmdFeUhBQnVFbnYzN3NJajJ1TnJnMTdIYS0zMWlJblBXcDNPT3dIeldldWdPN0Rkc2hpcU12bkJYNndoZ1RkeENxZ1UwYWRMOFI2ZlhFUG9mVU9xNUtCdUVqSU5TbGg0UERRVm9QbXpmRXR3VzAtdkZqeUlFRUgwZHF2cFVWYlZQM2JkQTZ5Ny1yeUtOLXYyalBGdmZKTVFLSmxrNEgwbWFUUzE3aE5CT00zS21wcFhGTVpBNlFwaFlUM3Fvd3JsOWdydjNVOERJVV82aW5hd3Awbi1NMVpBcld4bkJqek9tMFZ6RVhyR1IwbEozcTN6UQ?oc=5)
+
+---
+
+### [Paso Robles author battling stage 4 cancer delivered free books for Christmas - Paso Robles Daily News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjlkS1BCbDNXa2R2X25vTy1iVEhXTHp2S0JINlM1ZTd0d09STnNBUWZLZWZlal95SEdLalRyMlcyY0RUd3pXa1VWdjVNSHRmbHFSZk1PRDNnODhBSFlIemRnYW5tdnVjaFd5WEt1T09oZFRPQzNkMEpsX0xJdkw4aVZlYzRWV0djM0Z0Z2tZNGNZYXUwR3Nncnl1bWVnc0ZFRWFZZFBEdFhBaEZlbzdyRXZ1Y1Y4TGZE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [Paso Robles Daily News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjlkS1BCbDNXa2R2X25vTy1iVEhXTHp2S0JINlM1ZTd0d09STnNBUWZLZWZlal95SEdLalRyMlcyY0RUd3pXa1VWdjVNSHRmbHFSZk1PRDNnODhBSFlIemRnYW5tdnVjaFd5WEt1T09oZFRPQzNkMEpsX0xJdkw4aVZlYzRWV0djM0Z0Z2tZNGNZYXUwR3Nncnl1bWVnc0ZFRWFZZFBEdFhBaEZlbzdyRXZ1Y1Y4TGZE?oc=5)
+
+---
+
+### [Florida Man Accused of Shooting and Killing His Mom with Stage 4 Cancer on Christmas Day](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFBKUDhDMU01SGYzYXFmMWd1RXZGUXMxYVpOdzA2UXE2M2RMTnBscVNEaExzTnNyeXdXMlhLQjVJbUVYa0lSclNXX0RXNmVEN1lUbFp6NGpBSHB2ZlA3Ym5qZExOTngzQTgyOGtZTG1xRE5uZzBhZG15SXpxMGdheFlRY3BwZW9NUFpJNEhoekZYazRZWHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFBKUDhDMU01SGYzYXFmMWd1RXZGUXMxYVpOdzA2UXE2M2RMTnBscVNEaExzTnNyeXdXMlhLQjVJbUVYa0lSclNXX0RXNmVEN1lUbFp6NGpBSHB2ZlA3Ym5qZExOTngzQTgyOGtZTG1xRE5uZzBhZG15SXpxMGdheFlRY3BwZW9NUFpJNEhoekZYazRZWHc?oc=5)
+
+---
 
 ### [California Confirms Ladera Ranch Ewing Sarcoma Cancer Cluster](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTJuY2VLa3Vwd2ZvaUN6UWsxdUU3SF9vZDdaYi1SMC1iTHllM2dtcXVSc09wT2NiS2VpSnJ6aDJrR3lLd3JwT1dxMFE0dWhoNTNhNXVZRjVxOW5yYXR3ZTR2aG1vUEx2SkxiWEU5VmFUZTRMTTAtQVREcWlLZkE4Y2lncHVmZGNrRkJETjdlRjlwb2h0eEdtMjBJMGU2RUNa?oc=5)
 

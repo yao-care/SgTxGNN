@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "duodenal ulcer (peptic ulcer disease) News"
+title: "stomach ulcer (peptic ulcer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about duodenal ulcer (peptic ulcer disease). 1 articles, 6 related drugs."
+description: "Health news about stomach ulcer (peptic ulcer disease). 2 articles, 6 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
-# duodenal ulcer (peptic ulcer disease) News
+# stomach ulcer (peptic ulcer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about duodenal ulcer (peptic ulcer disease)?">
-<strong>duodenal ulcer (peptic ulcer disease)</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about stomach ulcer (peptic ulcer disease)?">
+<strong>stomach ulcer (peptic ulcer disease)</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “duodenal ulcer” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “stomach ulcer” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “duodenal ulcer” and 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Female inmate with ruptured stomach ulcer at jail, Adamsville AL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmFjcFNyUWxNa21lVVYwZFE4NlBBbU5rVF9uLThFakhubFRhbmxjdUpzN3Q0eGlCNDA4VTBQOG9qTDEyY3JaZVdQTjBDSFFFUXZjSWlLWE9XWTVsWWVfbFR6dlIybUl2ZWZzRnFadW1sOUV4d1FzUzNiRnJTVzRYUHVqTGhoRmQxRzFzTTlpMGsxM2U3YURvUWw5ZFRKaXQyMGFuaFk5VUlBVVFodWxSMy01Z0ltMzBmSVZYLTdZMUM2QkU?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmFjcFNyUWxNa21lVVYwZFE4NlBBbU5rVF9uLThFakhubFRhbmxjdUpzN3Q0eGlCNDA4VTBQOG9qTDEyY3JaZVdQTjBDSFFFUXZjSWlLWE9XWTVsWWVfbFR6dlIybUl2ZWZzRnFadW1sOUV4d1FzUzNiRnJTVzRYUHVqTGhoRmQxRzFzTTlpMGsxM2U3YURvUWw5ZFRKaXQyMGFuaFk5VUlBVVFodWxSMy01Z0ltMzBmSVZYLTdZMUM2QkU?oc=5)
+
+---
 
 ### [Duodenal Ulcer Treatment Market Set to Reach US$ 7.2 Billion by 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
 

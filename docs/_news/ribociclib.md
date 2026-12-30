@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li>myeloid leukemia</li>
-<li>thrombocytopenia</li>
+<li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 thrombocytopenia</span></li>
 <li>marcothrombocytopenia with mitral valve insufficiency</li>
 <li>hereditary thrombocytopenia with normal platelets</li>
 </ul></li>
@@ -45,6 +45,116 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
+
+---
+
+### [Florida Man Accused Of Killing Mother With Stage 4 Cancer On Christmas Morning - Tampa Free Press](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVFOWlJVeDY1QVQwdkJuQ0FEM0VRSEVBaklkdXA0eXIyTmFRUDBFMG5FYm5TTk5RdEtJU1RmM2JsWjAzcUptcjhYWE5NRmFRXzE4M0tVaXhVYi05bEpfa2dHdnl6YUhoQWtsdERUdzJucGlRMk5RN09ycW5OLXQ3aTFHYTNKVmJCcnhQTE03ZUF0TFkyLU9WVFZTY0EtVnJVSWlFelZR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Tampa Free Press](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVFOWlJVeDY1QVQwdkJuQ0FEM0VRSEVBaklkdXA0eXIyTmFRUDBFMG5FYm5TTk5RdEtJU1RmM2JsWjAzcUptcjhYWE5NRmFRXzE4M0tVaXhVYi05bEpfa2dHdnl6YUhoQWtsdERUdzJucGlRMk5RN09ycW5OLXQ3aTFHYTNKVmJCcnhQTE03ZUF0TFkyLU9WVFZTY0EtVnJVSWlFelZR?oc=5)
+
+---
+
+### [Bacteria Acquired in Childhood Could Lead to Stomach Cancer, but an Experimental Vaccine May Prevent It - Discover Magazine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0lpQS05SW94aFk2SmV2VkEzdjZCWVlWQzN6bWc5X3E1Zk9tT1k5MnlrTU9XZXM4b2VubzhYSUVEZC1mSzRyRzJLSlJ0V0k2WUdXT2NuYXhDMHR1NDFzSFdMQVFla2RPNFNHYWdlZzdfMFdfcGp0ajdnYVdiNW5mZWFQY3FoVllraktjekhLclk2QVJldm1ERlVrQlpOZjlJSG5yMlJlbzU1dnRCQ1NYYmprRzhxN1RJZEdneU5RTGp5RlNWeVkxZ1FsS1daSWFtN29qZmhNRlo?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Discover Magazine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0lpQS05SW94aFk2SmV2VkEzdjZCWVlWQzN6bWc5X3E1Zk9tT1k5MnlrTU9XZXM4b2VubzhYSUVEZC1mSzRyRzJLSlJ0V0k2WUdXT2NuYXhDMHR1NDFzSFdMQVFla2RPNFNHYWdlZzdfMFdfcGp0ajdnYVdiNW5mZWFQY3FoVllraktjekhLclk2QVJldm1ERlVrQlpOZjlJSG5yMlJlbzU1dnRCQ1NYYmprRzhxN1RJZEdneU5RTGp5RlNWeVkxZ1FsS1daSWFtN29qZmhNRlo?oc=5)
+
+---
+
+### [New Vaccine With Common Bacteria In Its Crosshairs Could Help In The Fight Against Stomach Cancer](https://news.google.com/rss/articles/CBMiygFBVV95cUxNc3h5d2tzVXZmeGlOak1OeXgzWVNZQ3RuRFZ4amttZzZ2UVlpeWg0OF9yVmJ1ZFZuZzBtNlJxVy12QjdHNzNBWEFyZkVoU1gyR0Rla2p5eGtKVW9OY24wUDdQMVh1Y1MybXk5bGQ2M1FOQmNZQ3NlX1F4NWV6UjZKOU5yWTQ4RkJ6WDB6SC00N0E4Uk1fVjZFbi12ZUkzUzFfSHYtbXAzSDJTeTVaRDBadWpOU0dkaUkzZEc2RjJEY2EyR2xjY1pGZXdn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [IFLScience](https://news.google.com/rss/articles/CBMiygFBVV95cUxNc3h5d2tzVXZmeGlOak1OeXgzWVNZQ3RuRFZ4amttZzZ2UVlpeWg0OF9yVmJ1ZFZuZzBtNlJxVy12QjdHNzNBWEFyZkVoU1gyR0Rla2p5eGtKVW9OY24wUDdQMVh1Y1MybXk5bGQ2M1FOQmNZQ3NlX1F4NWV6UjZKOU5yWTQ4RkJ6WDB6SC00N0E4Uk1fVjZFbi12ZUkzUzFfSHYtbXAzSDJTeTVaRDBadWpOU0dkaUkzZEc2RjJEY2EyR2xjY1pGZXdn?oc=5)
+
+---
+
+### [Man, 67, accused of shooting his mother with stage 4 cancer on Christmas allegedly told partner, ‘Mom is dead,’ then said he shot her - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMipgJBVV95cUxObXprYTNGWGNnclE3ZFNPNktvUjhtb1g0eUd6QTZ0NjFTb0dHaHNHQTFiOTduNmhSOFF6ZndFVXZGemhlYkp5bEdfSHVEcnpxaFhzVXg2NHRWMWFSaGx6VHUzSjl2bnFqRE9icnFNRkdJVHdUX3JqNGc4UVB4bEFvYlBUOTh2dU5GTjNqMmxVbFBOWlA5MklnOFdyaTdHVi1MMGhjYTNCNVk0LVdScFExMkh1SEJJSU9jcmRlSllCSzI1N1RraWFfdWkzeXFHYi1WTmRZdE1RWWZ2NUdxZWxXdVFGcUYzX3NEazRIYXo4NlpzYWdaUC1VOFdScG1FcUFKOHMwRlVybFk2b29YZG5Lemh4aFVvSGlhRWRENl9EV2NYbVJydlE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMipgJBVV95cUxObXprYTNGWGNnclE3ZFNPNktvUjhtb1g0eUd6QTZ0NjFTb0dHaHNHQTFiOTduNmhSOFF6ZndFVXZGemhlYkp5bEdfSHVEcnpxaFhzVXg2NHRWMWFSaGx6VHUzSjl2bnFqRE9icnFNRkdJVHdUX3JqNGc4UVB4bEFvYlBUOTh2dU5GTjNqMmxVbFBOWlA5MklnOFdyaTdHVi1MMGhjYTNCNVk0LVdScFExMkh1SEJJSU9jcmRlSllCSzI1N1RraWFfdWkzeXFHYi1WTmRZdE1RWWZ2NUdxZWxXdVFGcUYzX3NEazRIYXo4NlpzYWdaUC1VOFdScG1FcUFKOHMwRlVybFk2b29YZG5Lemh4aFVvSGlhRWRENl9EV2NYbVJydlE?oc=5)
+
+---
+
+### [Warriors With A Purpose expands cancer outreach in Johannesburg - The Citizen](https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1Rld01MRkFOVjhMaXEyQVdWSERuTXR3M283Zk9kQ2ZhQ3FnRllOYVhGWkprMkpTbW9MOURqRUxxcTEwQXRqRmdoSGVMUUxXanoxT29hUXk0Y2ZkUG90YmwtN3g1RHZ3aENXTmZyTWVHYV9HNGlTZkdGRHVZcTg3ZTVPcm1CX05UaGNMOElEOUYyNzlPazVTbXJlQ0dxV0JOMHo3ZVVta2FYcTFiODlvRg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [The Citizen](https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1Rld01MRkFOVjhMaXEyQVdWSERuTXR3M283Zk9kQ2ZhQ3FnRllOYVhGWkprMkpTbW9MOURqRUxxcTEwQXRqRmdoSGVMUUxXanoxT29hUXk0Y2ZkUG90YmwtN3g1RHZ3aENXTmZyTWVHYV9HNGlTZkdGRHVZcTg3ZTVPcm1CX05UaGNMOElEOUYyNzlPazVTbXJlQ0dxV0JOMHo3ZVVta2FYcTFiODlvRg?oc=5)
+
+---
+
+### [‘Together we fight’: Lincoln Lutheran basketball rallies around coach with Stage 4 cancer](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2NTNUZCN0sySHJ1UEhjZWE2aDYwdndRcmJzbW9hTFNxZFJyWEM1dnlHYXVBWTF3WG9teFhXa0xkVlotUmtnbzB1Njl5eFFhM09HaG1VV3NlXzk1RS1Ka1phQ1ptaUUzNm5VMnlYSUxvM1JoS3JHcWRUb3ljMVZxN1hjOUlmakdZM0NHTTNsZUtnMnpVREVscmk1d2RZajY5VG5JMTdsWkdMT2VZ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [JournalStar.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2NTNUZCN0sySHJ1UEhjZWE2aDYwdndRcmJzbW9hTFNxZFJyWEM1dnlHYXVBWTF3WG9teFhXa0xkVlotUmtnbzB1Njl5eFFhM09HaG1VV3NlXzk1RS1Ka1phQ1ptaUUzNm5VMnlYSUxvM1JoS3JHcWRUb3ljMVZxN1hjOUlmakdZM0NHTTNsZUtnMnpVREVscmk1d2RZajY5VG5JMTdsWkdMT2VZ?oc=5)
+
+---
+
+### [Mom diagnosed stage 4 cancer fatally shot by son on Christmas Day: deputies](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNV3BFWUhSeUcwNVJnZzVGbWxFakt3RElVUVR5aElLaUNuWmNuMW9ubkVHMkF5RGZlZ2FyMmlycE9hNWRWUWdKZ1lYYzMtb1dtdEdYdWNvbFZXWk5rTkhLM3JsdDl1WWpkbVJhU1UyUmdFeUhBQnVFbnYzN3NJajJ1TnJnMTdIYS0zMWlJblBXcDNPT3dIeldldWdPN0Rkc2hpcU12bkJYNndoZ1RkeENxZ1UwYWRMOFI2ZlhFUG9mVU9xNUtCdUVqSU5TbGg0UERRVm9QbXpmRXR3VzAtdkZqeUlFRUgwZHF2cFVWYlZQM2JkQTZ5Ny1yeUtOLXYyalBGdmZKTVFLSmxrNEgwbWFUUzE3aE5CT00zS21wcFhGTVpBNlFwaFlUM3Fvd3JsOWdydjNVOERJVV82aW5hd3Awbi1NMVpBcld4bkJqek9tMFZ6RVhyR1IwbEozcTN6UQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [WKRC](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNV3BFWUhSeUcwNVJnZzVGbWxFakt3RElVUVR5aElLaUNuWmNuMW9ubkVHMkF5RGZlZ2FyMmlycE9hNWRWUWdKZ1lYYzMtb1dtdEdYdWNvbFZXWk5rTkhLM3JsdDl1WWpkbVJhU1UyUmdFeUhBQnVFbnYzN3NJajJ1TnJnMTdIYS0zMWlJblBXcDNPT3dIeldldWdPN0Rkc2hpcU12bkJYNndoZ1RkeENxZ1UwYWRMOFI2ZlhFUG9mVU9xNUtCdUVqSU5TbGg0UERRVm9QbXpmRXR3VzAtdkZqeUlFRUgwZHF2cFVWYlZQM2JkQTZ5Ny1yeUtOLXYyalBGdmZKTVFLSmxrNEgwbWFUUzE3aE5CT00zS21wcFhGTVpBNlFwaFlUM3Fvd3JsOWdydjNVOERJVV82aW5hd3Awbi1NMVpBcld4bkJqek9tMFZ6RVhyR1IwbEozcTN6UQ?oc=5)
+
+---
+
+### [Paso Robles author battling stage 4 cancer delivered free books for Christmas - Paso Robles Daily News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjlkS1BCbDNXa2R2X25vTy1iVEhXTHp2S0JINlM1ZTd0d09STnNBUWZLZWZlal95SEdLalRyMlcyY0RUd3pXa1VWdjVNSHRmbHFSZk1PRDNnODhBSFlIemRnYW5tdnVjaFd5WEt1T09oZFRPQzNkMEpsX0xJdkw4aVZlYzRWV0djM0Z0Z2tZNGNZYXUwR3Nncnl1bWVnc0ZFRWFZZFBEdFhBaEZlbzdyRXZ1Y1Y4TGZE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Paso Robles Daily News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjlkS1BCbDNXa2R2X25vTy1iVEhXTHp2S0JINlM1ZTd0d09STnNBUWZLZWZlal95SEdLalRyMlcyY0RUd3pXa1VWdjVNSHRmbHFSZk1PRDNnODhBSFlIemRnYW5tdnVjaFd5WEt1T09oZFRPQzNkMEpsX0xJdkw4aVZlYzRWV0djM0Z0Z2tZNGNZYXUwR3Nncnl1bWVnc0ZFRWFZZFBEdFhBaEZlbzdyRXZ1Y1Y4TGZE?oc=5)
+
+---
+
+### [Florida Man Accused of Shooting and Killing His Mom with Stage 4 Cancer on Christmas Day](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFBKUDhDMU01SGYzYXFmMWd1RXZGUXMxYVpOdzA2UXE2M2RMTnBscVNEaExzTnNyeXdXMlhLQjVJbUVYa0lSclNXX0RXNmVEN1lUbFp6NGpBSHB2ZlA3Ym5qZExOTngzQTgyOGtZTG1xRE5uZzBhZG15SXpxMGdheFlRY3BwZW9NUFpJNEhoekZYazRZWHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFBKUDhDMU01SGYzYXFmMWd1RXZGUXMxYVpOdzA2UXE2M2RMTnBscVNEaExzTnNyeXdXMlhLQjVJbUVYa0lSclNXX0RXNmVEN1lUbFp6NGpBSHB2ZlA3Ym5qZExOTngzQTgyOGtZTG1xRE5uZzBhZG15SXpxMGdheFlRY3BwZW9NUFpJNEhoekZYazRZWHc?oc=5)
+
+---
+
+### [Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+---
+
+### [Incident Immune Thrombocytopenia: Decitabine Add-On Helps?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0tCY3Fha3JnMzZHU0oyMmpCRDkzaTJsV0xHd20tdFE5UVgyd3AtYm1YaGh0dnVJaHBWX3h0QlpSdmV4amNaay03Y2J2Vk12NnRTdV84a1RRWDNfWTM2eGtkQl92ck1YVkRENU5nZjQxZHByT1lxNng3ZDN6TS1ldkJseE1CSExvMlB1endmbGY1Z1k3TEhfMklYTjZuT25YeVRCMjZCWQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0tCY3Fha3JnMzZHU0oyMmpCRDkzaTJsV0xHd20tdFE5UVgyd3AtYm1YaGh0dnVJaHBWX3h0QlpSdmV4amNaay03Y2J2Vk12NnRTdV84a1RRWDNfWTM2eGtkQl92ck1YVkRENU5nZjQxZHByT1lxNng3ZDN6TS1ldkJseE1CSExvMlB1endmbGY1Z1k3TEhfMklYTjZuT25YeVRCMjZCWQ?oc=5)
 
 ---
 
@@ -351,6 +461,16 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSm
 
 ---
 
+### [Metabolomics Model Flags Linezolid Thrombocytopenia Risk in 103 Patients](https://news.google.com/rss/articles/CBMingFBVV95cUxQeHppeDBpakR2LXlOeHBvMF9mQ19peHR1eFpjSzctYkJMUFlVQkpUdnJsUHBCTTgxbHZGQnVkUUhNUkhmM296LTN5QWtZMDNlRUt2TmFQMGhkX3NtZWhTVVBFRFdpTDJNV0l3WlJoeXU0MldhVG52N2daa3ZTb3dMNVBkd0RuY3FndXZWTExhdU5DR2x4UjVMOEI1Y1Bvdw?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Linezolid</span> <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQeHppeDBpakR2LXlOeHBvMF9mQ19peHR1eFpjSzctYkJMUFlVQkpUdnJsUHBCTTgxbHZGQnVkUUhNUkhmM296LTN5QWtZMDNlRUt2TmFQMGhkX3NtZWhTVVBFRFdpTDJNV0l3WlJoeXU0MldhVG52N2daa3ZTb3dMNVBkd0RuY3FndXZWTExhdU5DR2x4UjVMOEI1Y1Bvdw?oc=5)
+
+---
+
 ### [Preoperative Model Predicts Kidney Injury After Lung Cancer Surgery](https://news.google.com/rss/articles/CBMilwFBVV95cUxOV1ByY2g1OTN6OUU4d2VpalpEeVU0NEhqUlZwZWlFbTNtbGtmRURwUGZFWWFlcDFmcXEyOC1oM3FaODQxNjl6a01Oci1Oa3VEajh0UWM1Z3ZBVWVldVlMWDZiRC1MZ1FUR1VlRjNLMzkzeTQyZm5yZTFMcTJDWjZ3bzVzalg1TENsNkc4bjUyZ09rWTAzcEZZ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
@@ -418,126 +538,6 @@ Source: [ClashReport](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMVNWT
 <span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMidkFVX3lxTE9IQTdXYmNWZDgxdFpLa1N0VG5HSC1ZeTVkbkl5TzZQbkVSWUE1YU9KdV9uRFRoNi04UDZwUHFtMmhRWkVlNmNhcWZKY09ielMweHQ2d2E5OWFubXpWQ250bXN1U1pycmRIT0pFYmVUZWhlN29pR1E?oc=5)
-
----
-
-### [Paolo Tarantino: Top 10 Breast Oncology Stories of 2026](https://news.google.com/rss/articles/CBMidEFVX3lxTE5INzUxV1pOcTRXVEYxSndUcUVmT0hJMEczOXdlNFJkTFB2UFFMa1JOMTJfaFp1VEdncUg4dTZDVTlidzFfdnJUdThzNXNaOExsNmYzZkRiaUkzMFVXdFFOUUV6R2VPYVZ2eUFIZHYwZVpLQnpN?oc=5)
-
-2026-12-27 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5INzUxV1pOcTRXVEYxSndUcUVmT0hJMEczOXdlNFJkTFB2UFFMa1JOMTJfaFp1VEdncUg4dTZDVTlidzFfdnJUdThzNXNaOExsNmYzZkRiaUkzMFVXdFFOUUV6R2VPYVZ2eUFIZHYwZVpLQnpN?oc=5)
-
----
-
-### [Global Lung Cancer Experts Issue 24 Consensus Statements on Unresolved Clinical Questions](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ta01QNHBwWUxSVFdqTjhsTWl5cG1iRDBIR2tQZE1mNTBpWTFaeXVPSnpNQ1h0bTBOTWIzT0xkZUhJSTNBakN0YmhlaHJac1ZTYTNhU0dKbVdibGp6dC1kdlhrLTc4Mk1jVXNkMw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ta01QNHBwWUxSVFdqTjhsTWl5cG1iRDBIR2tQZE1mNTBpWTFaeXVPSnpNQ1h0bTBOTWIzT0xkZUhJSTNBakN0YmhlaHJac1ZTYTNhU0dKbVdibGp6dC1kdlhrLTc4Mk1jVXNkMw?oc=5)
-
----
-
-### [Niraparib (Zejula): A PARP Inhibitor for Ovarian Cancer – Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kaWlSYXdrR3VZc0NYMDNVcFY1bzZkaGNuOThJcnVRUWxBRVl5UWhIcUxrZVdBNHlZbExKRkpGajVNcXJOb210S3FETDdhdFRVdjZSU1I3Tk9jSWpl?oc=5)
-
-2026-12-27 <span class="news-drug-tag">Niraparib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kaWlSYXdrR3VZc0NYMDNVcFY1bzZkaGNuOThJcnVRUWxBRVl5UWhIcUxrZVdBNHlZbExKRkpGajVNcXJOb210S3FETDdhdFRVdjZSU1I3Tk9jSWpl?oc=5) · [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNVWFSX0M1SnpxWWJrTEVoNjVFS1E5VGk0ejRwcVUxY3Y2OWFUa1dhUnpKdUFacnJPcFBmV3Z4VWJzdU4tNXhZZVgteWt5Tm1ma2RtQXVENkdYSFByalE?oc=5)
-
----
-
-### [Rising Cancer Volume Strains Community Oncology Nursing, ONS Leader Says - Oncology Nursing News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0ptUmdDWURFemE1d3h2Q1RrYXJ5V2JzV1lqV1gyRU1KWmZoSTNPbWhkOFZyNnA0cFk0b1dibDZSb3pnNnRqM3JFdjBUWmFTQ3N3LUhPbnIwM1hYQWlOZ2MtNGg3aDMwZW5KdWczNkQzUGc3QjJWd2d0X2pKLV82UEI1bkotdVNQLTB6Ni13VnZ1RVY0V0c1aXE0WWd6bGQzd2NqeWFoa2EzQ0E?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0ptUmdDWURFemE1d3h2Q1RrYXJ5V2JzV1lqV1gyRU1KWmZoSTNPbWhkOFZyNnA0cFk0b1dibDZSb3pnNnRqM3JFdjBUWmFTQ3N3LUhPbnIwM1hYQWlOZ2MtNGg3aDMwZW5KdWczNkQzUGc3QjJWd2d0X2pKLV82UEI1bkotdVNQLTB6Ni13VnZ1RVY0V0c1aXE0WWd6bGQzd2NqeWFoa2EzQ0E?oc=5)
-
----
-
-### [Ovarian cancer diagnosis: What every woman should know about treatment - The Week](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWo1Z09WWDlzNEoxd3hoeUdQRjFjNkx2MktJTVpvaGFsN1RmSWFpRTQ1aUphRVhMVzN1V01FVnlENE9HSEE5SVhwWGZPcU82elJTQ2g4a3VDYnpZRXF1WjlHd0ZmQWFhTVI4WlFyejdDTmZKS2QzVlNaZFhod0NSS1BXU05hanlFSV9maS1YaW1JVUItZUxMaTBjR3Y0VU1sTWtqYV9YRmRKSFdjc3NTRFNmUHJvdHdCZDcwLdIBwgFBVV95cUxNU21FczNWUTNKMk9BbE1pakhoZWFkd3otNlhkbXI1Z1NSVmFfdE1hR3JEWkpNSWhVTGNSanVRa2NYc1RRMXZhdEp6eHFTdWl5VC1uRUhqc3BfTDB1MFVxb20teDV3T3VCOTZvUHFqUTdGTEh5QmJBdkFJNE0tUlowalNWU0tEbDlRUU5TdEZzY3RwX1B2bnVaZndDcTA5X21tbFA3aG8xcEdPNUwxeU5seVJhVlN5aTRDZE9XUThsMFF5UQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [The Week](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWo1Z09WWDlzNEoxd3hoeUdQRjFjNkx2MktJTVpvaGFsN1RmSWFpRTQ1aUphRVhMVzN1V01FVnlENE9HSEE5SVhwWGZPcU82elJTQ2g4a3VDYnpZRXF1WjlHd0ZmQWFhTVI4WlFyejdDTmZKS2QzVlNaZFhod0NSS1BXU05hanlFSV9maS1YaW1JVUItZUxMaTBjR3Y0VU1sTWtqYV9YRmRKSFdjc3NTRFNmUHJvdHdCZDcwLdIBwgFBVV95cUxNU21FczNWUTNKMk9BbE1pakhoZWFkd3otNlhkbXI1Z1NSVmFfdE1hR3JEWkpNSWhVTGNSanVRa2NYc1RRMXZhdEp6eHFTdWl5VC1uRUhqc3BfTDB1MFVxb20teDV3T3VCOTZvUHFqUTdGTEh5QmJBdkFJNE0tUlowalNWU0tEbDlRUU5TdEZzY3RwX1B2bnVaZndDcTA5X21tbFA3aG8xcEdPNUwxeU5seVJhVlN5aTRDZE9XUThsMFF5UQ?oc=5)
-
----
-
-### [Fatostatin Sensitized Resistant Ovarian Cancer Cells to Paclitaxel in Lab Models](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeU5ZMEVjWFdBX2VIUEpJRXJoTC1pLWF5ZnhjQlVNRGtQT0hTd01qcWZiNWZmTlZzbWJGUWwwV3d5S2JrMm0tVkx4X1dDcVI3YjgzMHpFMlNtX1RxTnNka2QtLXJIUW1jcWtTd1pNV0huaURvd1RlS243TXBVdUg0cXhqSk9xR2lkdTBpUWJ0eE9pTVVIXzl4TTYxa2x1b05mVVEwd09sNXA?oc=5)
-
-2026-12-27 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeU5ZMEVjWFdBX2VIUEpJRXJoTC1pLWF5ZnhjQlVNRGtQT0hTd01qcWZiNWZmTlZzbWJGUWwwV3d5S2JrMm0tVkx4X1dDcVI3YjgzMHpFMlNtX1RxTnNka2QtLXJIUW1jcWtTd1pNV0huaURvd1RlS243TXBVdUg0cXhqSk9xR2lkdTBpUWJ0eE9pTVVIXzl4TTYxa2x1b05mVVEwd09sNXA?oc=5)
-
----
-
-### [MIT President’s Research Papers Alleged Fraud: Will AI Audit All Global Cancer Studies?](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jMk1XVVZpTWQzc0FfTTdzaWhzS2VsdzFtM19VNlYzNkhFTmpLWjBkVUwzaDJDZjBQdkY0Yk9GcjRUQVd6SC1SREY4MFgxUEsxTW9j?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jMk1XVVZpTWQzc0FfTTdzaWhzS2VsdzFtM19VNlYzNkhFTmpLWjBkVUwzaDJDZjBQdkY0Yk9GcjRUQVd6SC1SREY4MFgxUEsxTW9j?oc=5)
-
----
-
-### [Ovarian cancer patients "forced to pay £35,000 for treatment and travel to England" - Daily Record](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmp5LXBqLWtMMElBNFh1UjBsX29TZzE1WGlUdkg1bTZSVVU2MzE5czRweWNnQ1AzSi1RSURwbkxlcExoRXBCY0txNG9rSjY4dVhpWTRPRDF4U0NkdXc1UWM3VUVqeTFvR2dXVmhEVzNkYmxQQTkyVTAxb1VsWDVocVAxcG9WVnhjczBQVUI0VFJyajIwQVBz0gGcAUFVX3lxTE5zWk5BT2NlNXJiU25SSll0ZzdXNWhNc0wtVWhoZm9telBGYUlZRXg3TnZqbW1LQmNvaERSZ3F5cEVOclV4UjlyTjh6aTFrZEtHd0F2UUs5RGpDVDRlaXktVHZtZGJDX1NDWTNWWEFHYlFrejVkUnZiQUxYMG9Hb0MtTEEyV1dyRnpGMWw5d0pwUl9GX2lPdnFCc0l6eQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Daily Record](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmp5LXBqLWtMMElBNFh1UjBsX29TZzE1WGlUdkg1bTZSVVU2MzE5czRweWNnQ1AzSi1RSURwbkxlcExoRXBCY0txNG9rSjY4dVhpWTRPRDF4U0NkdXc1UWM3VUVqeTFvR2dXVmhEVzNkYmxQQTkyVTAxb1VsWDVocVAxcG9WVnhjczBQVUI0VFJyajIwQVBz0gGcAUFVX3lxTE5zWk5BT2NlNXJiU25SSll0ZzdXNWhNc0wtVWhoZm9telBGYUlZRXg3TnZqbW1LQmNvaERSZ3F5cEVOclV4UjlyTjh6aTFrZEtHd0F2UUs5RGpDVDRlaXktVHZtZGJDX1NDWTNWWEFHYlFrejVkUnZiQUxYMG9Hb0MtTEEyV1dyRnpGMWw5d0pwUl9GX2lPdnFCc0l6eQ?oc=5)
-
----
-
-### [Medical news update, December 27th: Dangerous cardiovascular complications in lung cancer patients.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnRxTWxfZkhfOVZtd2NlT0pJOG9OV011NjZvY1VrdVZNVlpoZUFqTUFUOVBQak03MC1nTkdIMjdFMkw5djlKS2FIN0h0NG9fRnhTeUxUN1YycFVLLUJYUVg2NGcyazZiWmlqQmFwZW0zQVpSY1lwbVV3eGVfZFcwVmYzbHh0V3Bid1VlWTNncnEwcXZiZE04YUd1QWlSc0xCeTlxalVySy0?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnRxTWxfZkhfOVZtd2NlT0pJOG9OV011NjZvY1VrdVZNVlpoZUFqTUFUOVBQak03MC1nTkdIMjdFMkw5djlKS2FIN0h0NG9fRnhTeUxUN1YycFVLLUJYUVg2NGcyazZiWmlqQmFwZW0zQVpSY1lwbVV3eGVfZFcwVmYzbHh0V3Bid1VlWTNncnEwcXZiZE04YUd1QWlSc0xCeTlxalVySy0?oc=5)
-
----
-
-### [A Year into a Twin Sibling's Battle with a Brain Tumor ... Jung Ji Sun's Heartfelt Acceptance Speech](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kbVZ6ZEVxaDRUWGdSRk9YaUJGRVlTYlBqdjdXSDRPZGhhb3VNS2R6LU00bngyNkI2MnhtLWp0VEVYWlA3NlRIT29ZNlJVcTR4THhTNzhBb0I?oc=5)
-
-2026-12-27 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kbVZ6ZEVxaDRUWGdSRk9YaUJGRVlTYlBqdjdXSDRPZGhhb3VNS2R6LU00bngyNkI2MnhtLWp0VEVYWlA3NlRIT29ZNlJVcTR4THhTNzhBb0I?oc=5)
-
----
-
-### [Chef Jung Ji-sun's Twin Sister Battles Brain Tumor for Second Year](https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1p0MHlKeGQ2RW1yYWFYRDV0VlJyQ2d3U3VHM3FWbWdnZVRXaE0zUFhfMDdFbjJjbnhVWV9nOU9LYS1KaUl1MnlnZE9qOUFkLU1XR3Y1WE01bUFEcUs5eS1nMXBRT21XSlgtOHdDNHlaQm9CUnAyNG1GMXhEek56X2pWT0UxX3RPRkdmR2Z3?oc=5)
-
-2026-12-27 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1p0MHlKeGQ2RW1yYWFYRDV0VlJyQ2d3U3VHM3FWbWdnZVRXaE0zUFhfMDdFbjJjbnhVWV9nOU9LYS1KaUl1MnlnZE9qOUFkLU1XR3Y1WE01bUFEcUs5eS1nMXBRT21XSlgtOHdDNHlaQm9CUnAyNG1GMXhEek56X2pWT0UxX3RPRkdmR2Z3?oc=5)
-
----
-
-### [Chef Jung Ji-sun shares twin sister’s ongoing brain tumor battle](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdDZHRHQwOE16WklBZFAwWjl5RlhHTzJmVXRkdkFoSGlsNnhpSFFoQXQ0aVk0Mnc0MUhwN0NrUTlvREk2azR0aEotUkEwcTNJaGZJMzE4cVNva1M4ZTh5em1ZeE5ENGhtTndiT3piZUUzU2lHb2tXeFo0SWZib1ktOFpsUlF1LS010gGcAUFVX3lxTFA3WEVwM3RaWVlUTDVsOTNWemItZHlkb0NMbzJIRTlRdjVvcGtOcFprS3VRVkM1QW1tYThwTmF4anVDLWlUNWR4RXBCb1VOV2xBaFd6ZzBUdVlVbmJ3MkZuV2hmWHpJQnBHTkFoeFhaOTREOGc1UEdVcl9NWlVXV3NYV2c2M1JXOFBhVU5tY3JzVk9rXzBjSWxPWDQyeg?oc=5)
-
-2026-12-26 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdDZHRHQwOE16WklBZFAwWjl5RlhHTzJmVXRkdkFoSGlsNnhpSFFoQXQ0aVk0Mnc0MUhwN0NrUTlvREk2azR0aEotUkEwcTNJaGZJMzE4cVNva1M4ZTh5em1ZeE5ENGhtTndiT3piZUUzU2lHb2tXeFo0SWZib1ktOFpsUlF1LS010gGcAUFVX3lxTFA3WEVwM3RaWVlUTDVsOTNWemItZHlkb0NMbzJIRTlRdjVvcGtOcFprS3VRVkM1QW1tYThwTmF4anVDLWlUNWR4RXBCb1VOV2xBaFd6ZzBUdVlVbmJ3MkZuV2hmWHpJQnBHTkFoeFhaOTREOGc1UEdVcl9NWlVXV3NYV2c2M1JXOFBhVU5tY3JzVk9rXzBjSWxPWDQyeg?oc=5)
 
 ---
 

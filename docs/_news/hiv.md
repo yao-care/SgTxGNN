@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "human immunodeficiency virus (hiv) News"
+title: "AIDS (hiv) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about human immunodeficiency virus (hiv). 36 articles, 12 related drugs."
+description: "Health news about AIDS (hiv). 37 articles, 12 related drugs."
 permalink: /news/hiv/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
-# human immunodeficiency virus (hiv) News
+# AIDS (hiv) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about human immunodeficiency virus (hiv)?">
-<strong>human immunodeficiency virus (hiv)</strong> currently has <strong>36 news articles</strong> and 12 related drugs.
+<p class="key-answer" data-question="What news is there about AIDS (hiv)?">
+<strong>AIDS (hiv)</strong> currently has <strong>37 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “human immunodeficiency virus” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “AIDS” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “human immunodeficiency
 </ul>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [NJ Blue Envelope Bill Aids Drivers With Autism, Tourette's](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5)
+
+2026-12-30
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5)
+
+---
 
 ### [Older Hospitalized People With HIV Had More Multimorbidity in Chongqing](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcXh6MkpHNVN5bThXXzBpSXlNT0JickY1M256dlp3ZTVjZzNaa3RkNy1mTmM3OEpLeG9ZbG0zaC1fSVhzcmdYWjdiT0xkbC1fZVR0ZkFGeUNxN0NxTGtvOWNsWktIWWlWMUc5SUJuSmFQbURGQVdwY1dfZmVSZHZVOF9KamJZQWdnZzYyTm4xVGZIQkZpUlE2anlTVU4?oc=5)
 
