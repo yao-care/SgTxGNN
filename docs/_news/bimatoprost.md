@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Bimatoprost News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li class="indication-matched">genetic alopecia<span class="indication-tag">📰 androgenetic alopecia</span></li>
 <li>pulmonary arteriovenous malformation (disease)</li>
 </ul></li>
@@ -43,6 +43,76 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 </div>
 
 ## Related News (50)
+
+### [When Sight Fades: The Silent Threats Of Glaucoma, Cataracts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEs3V0t1WnB3UHN5WWl3WnI5S243aTFXQjJKOV8zSDV6WDVGQlpQZ3NlV181NkNaRm5iWG1DTGR3Sy15cnhVclN1R1FMV3N4R0JsWGQxY19DMmNCWG1WT3lOSll5Tmp2OS1zUFZkWUxnZU5xZWNtcmk0OGNuU2o4SXFwaUZFbXc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEs3V0t1WnB3UHN5WWl3WnI5S243aTFXQjJKOV8zSDV6WDVGQlpQZ3NlV181NkNaRm5iWG1DTGR3Sy15cnhVclN1R1FMV3N4R0JsWGQxY19DMmNCWG1WT3lOSll5Tmp2OS1zUFZkWUxnZU5xZWNtcmk0OGNuU2o4SXFwaUZFbXc?oc=5)
+
+---
+
+### [Eye health educators release presentation guide on glaucoma risks, testing, and care - KTBS 3](https://news.google.com/rss/articles/CBMikwJBVV95cUxQS3Bpc1BzWjExLVU4S3NaWHVoRjhHUlJNSXZacmxtU3hseWVMaFZsWHZKT0NyeUpqYkU2eEdlWnZUQXBGRmgtUjZXLVh0RnhNbnktWVBVY0hDMF9PbmlaNmdLQjF2SnN5MVFVOHNoUjhPM0hsWmRFSlZPcjNvWGUtVDVHZTh1cU9mdmtLUVJiYlJiQUhXcHdxV2FsU09MeXZkcmFnNTZNUk5GSVBFbTRMa1gtanMwekZtb25Fek1Ia0wwWWdoRzI2RWNLNUhMWGRMUW1WM1VoLWpvdUFWMU5ZYUVuMzhkLUl5NGVLM3FJQXJfQU5pNkFEbEMwVldlY1B6V0VkU0JoN1ZMSllCaEV6Vl9VMA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [KTBS 3](https://news.google.com/rss/articles/CBMikwJBVV95cUxQS3Bpc1BzWjExLVU4S3NaWHVoRjhHUlJNSXZacmxtU3hseWVMaFZsWHZKT0NyeUpqYkU2eEdlWnZUQXBGRmgtUjZXLVh0RnhNbnktWVBVY0hDMF9PbmlaNmdLQjF2SnN5MVFVOHNoUjhPM0hsWmRFSlZPcjNvWGUtVDVHZTh1cU9mdmtLUVJiYlJiQUhXcHdxV2FsU09MeXZkcmFnNTZNUk5GSVBFbTRMa1gtanMwekZtb25Fek1Ia0wwWWdoRzI2RWNLNUhMWGRMUW1WM1VoLWpvdUFWMU5ZYUVuMzhkLUl5NGVLM3FJQXJfQU5pNkFEbEMwVldlY1B6V0VkU0JoN1ZMSllCaEV6Vl9VMA?oc=5)
+
+---
+
+### [National Eye Institute releases guide to help glaucoma patients navigate doctor visits - KTBS 3](https://news.google.com/rss/articles/CBMimAJBVV95cUxQbUNUZzFSaFhJVzVLT0RkdndxejV5RWZaa1Z6NE10TVVnY0tJNmNUOGMxMl92aW1RMzFjTW9lWEhhQl9ZSFhFUE1BU3hOamdQdWZQNE11d2NJbmNIZ1JzRlRtWG5aUWhVRTlSTDZEREpRV1RGaE1DUFlyYWltZ1VRaDdLbzh2OG1CN3JPNnR3cnRaVVh1c3MwYlFOeE1nQW1fNkhYZnE3UUpKQ3l5MjJrQ00tcmg3RHBlaHZhdjFEaks4dG1xSUJ0MzVybXVXN3Y4ZENuLVhiWm9CS1d0SE1UdGtLYUpTdVJKcE1MQ1A4Q0gzb2NwTi1wSGVkTnlPNjBhTy1ITnA4WmdSQmZEd1l3dXZnM0NuQkti?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [KTBS 3](https://news.google.com/rss/articles/CBMimAJBVV95cUxQbUNUZzFSaFhJVzVLT0RkdndxejV5RWZaa1Z6NE10TVVnY0tJNmNUOGMxMl92aW1RMzFjTW9lWEhhQl9ZSFhFUE1BU3hOamdQdWZQNE11d2NJbmNIZ1JzRlRtWG5aUWhVRTlSTDZEREpRV1RGaE1DUFlyYWltZ1VRaDdLbzh2OG1CN3JPNnR3cnRaVVh1c3MwYlFOeE1nQW1fNkhYZnE3UUpKQ3l5MjJrQ00tcmg3RHBlaHZhdjFEaks4dG1xSUJ0MzVybXVXN3Y4ZENuLVhiWm9CS1d0SE1UdGtLYUpTdVJKcE1MQ1A4Q0gzb2NwTi1wSGVkTnlPNjBhTy1ITnA4WmdSQmZEd1l3dXZnM0NuQkti?oc=5)
+
+---
+
+### [Ophthalmologists emphasize early detection for glaucoma to prevent vision loss - KTBS 3](https://news.google.com/rss/articles/CBMijgJBVV95cUxPeXlsdmo3NVBpRnhyT0ZQT2tEc1NEOUdRN1YyOGkwNkZpcDByV1J3YUt1UWZmSVlGWXFVVlR3a1c5MmhsU2h1NS1IWW9CV2dzTWNXR3BRc29ZaEl0ZThrU2xOb0p1V3BsTC1Ta0RhTUhqeTdGM0h2Y3lwWnhGWVc4c19IQ244RW1Qajk3TTRUdURaVHRKUGZ1M05iMnBySkNUNDJqMXBqN0hGM1VpUFRrc3Y0NFcwVURVdkR1MWY4SURZbFYweS1jd3NDckZlNXdUNDVReVpNWWVZam9oNXpKMkVQNjhOVk9xeGZWLUZZM3R0MzdyUnZnQzFvMG1WanlJNUlSazVaS3BNWnpDaUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [KTBS 3](https://news.google.com/rss/articles/CBMijgJBVV95cUxPeXlsdmo3NVBpRnhyT0ZQT2tEc1NEOUdRN1YyOGkwNkZpcDByV1J3YUt1UWZmSVlGWXFVVlR3a1c5MmhsU2h1NS1IWW9CV2dzTWNXR3BRc29ZaEl0ZThrU2xOb0p1V3BsTC1Ta0RhTUhqeTdGM0h2Y3lwWnhGWVc4c19IQ244RW1Qajk3TTRUdURaVHRKUGZ1M05iMnBySkNUNDJqMXBqN0hGM1VpUFRrc3Y0NFcwVURVdkR1MWY4SURZbFYweS1jd3NDckZlNXdUNDVReVpNWWVZam9oNXpKMkVQNjhOVk9xeGZWLUZZM3R0MzdyUnZnQzFvMG1WanlJNUlSazVaS3BNWnpDaUE?oc=5)
+
+---
+
+### [Greenfield's The Eye Center Expands Into Advanced Interventional Glaucoma Care in Its 28th Year](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMkxWcHdfWFk1bEJLUm9QLXg0eUFCZ2d4S3FOMGQ3eEx2enh6MUhkWmJYVTJacXMxN0RpVVpKcGJNNDRNa1V0VGNmVlJfRkNEUWZ5NTZnRlYyMUV5Ny1FZDA2d09waGJKam83ZFQ5MUMyNEE5VmZlVTRvdm11ZlF6YXA4NDc5SkNFdmlUQkpiV0UwZmJTR1lEOFZ0RThLOHc4LVJfVFQ5Y3Z2dEw2UmhZakJtR1RER251S0dGZEI4ZVZwMUt2cDhGc3ZBMVJkOWEzYTJwSno1N2ZKUzJoTjFnbQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [IndyStar](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMkxWcHdfWFk1bEJLUm9QLXg0eUFCZ2d4S3FOMGQ3eEx2enh6MUhkWmJYVTJacXMxN0RpVVpKcGJNNDRNa1V0VGNmVlJfRkNEUWZ5NTZnRlYyMUV5Ny1FZDA2d09waGJKam83ZFQ5MUMyNEE5VmZlVTRvdm11ZlF6YXA4NDc5SkNFdmlUQkpiV0UwZmJTR1lEOFZ0RThLOHc4LVJfVFQ5Y3Z2dEw2UmhZakJtR1RER251S0dGZEI4ZVZwMUt2cDhGc3ZBMVJkOWEzYTJwSno1N2ZKUzJoTjFnbQ?oc=5)
+
+---
+
+### [Glaucoma can still damage vision after eye pressure falls. Could semaglutide help?](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5)
+
+---
+
+### [Retrospective JOAG Series Reports Lower Median Eye Pressure After XEN45](https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2R2WmkwRERiWlMwLXVVSjlCSVRGZWJlTXU2NXhhWF9UVGt5VS13Tlp2TkNDajZCUDBNQnRJX1gyVGVQbXJJY3FtaDdIdEgtOE1uRTJRWjBQYnNSSmkybnRWclZwczZKS3BFM29UcnQ0endGUHZaQ1l3SUZFN2twblVWYVZzTERlYkxhNEkyRC1jT3hEZmZKUkEyMnQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">eye pressure</span>
+
+<span class="news-basis">Link: “eye pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2R2WmkwRERiWlMwLXVVSjlCSVRGZWJlTXU2NXhhWF9UVGt5VS13Tlp2TkNDajZCUDBNQnRJX1gyVGVQbXJJY3FtaDdIdEgtOE1uRTJRWjBQYnNSSmkybnRWclZwczZKS3BFM29UcnQ0endGUHZaQ1l3SUZFN2twblVWYVZzTERlYkxhNEkyRC1jT3hEZmZKUkEyMnQ?oc=5)
+
+---
 
 ### [The free K-beauty way to stop hair loss - Vogue Australia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmFPcHVzQ3BfNGIyZ09GTlhqWDlXNjBjNENJYWdkRmRQUGw5dzY1UF9uV09sWExEVmtZVVFrcEctbHMtVmF2Rl9TSFVNeXFqNXJLSWdEb2t3QkF2Z3piUU8xRi1mOHBkZ0Vrak1ZSjVQQldOSGROb0ZjYVE3bGRIbHRBX2tQN1RxOTBsUnRmWGg2ZjdWajN1NDg4enRfRlJCaHZNd3hDWnc3WWI0VEt6a2NjcHcwNVpnRDNn0gHAAUFVX3lxTE5IT05TZjNENlNSV0tMVXU0VHh4RUV3TjNmaFo5OHRMdnZjUVI1SXhCWjBRRFdGSmdDWjBwdVljX0FjNWhRdFdMdkVIN3dTM1FDY1NJbS1lYlhhenFVUFNTbTdLOEVrZEYydURVZUtJRzhrTXFmTE1kREoyNFlUY3owalI5T0k5RGRZdWFjdF9oQ2M0eGtkbUZxVS1YU29WTVo0NXc4QTI0THVoVkJvdnFwT2dKTTVzLVIxMXVnVDItaw?oc=5)
 
@@ -471,76 +541,6 @@ Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkN
 <span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
 
 Source: [Unboxholics](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWk4LTA1cjJsRjJFZnBMRElNOEs4X21sUjc2MjVEbVhzMWlrUWk2VmwyOElZRW1aNTREanhYN3RGdlJHVkhBdXlabUM4SnBXSnBUWVVRUU9FMmQ1ZDhHcjB4a1RXb2pSeW0zRzcwZ3RzeEFjNjZRUnlJclhqblRRZEp6cGtSbWNWODM3WlkwMk9PM1AtTmVMNHpXWEg0U1JpNlRVa3BqR21OYW5nWVdYZGZNV21KbFg3?oc=5)
-
----
-
-### [Beyond Initial Clinical Presentation: Neurological Recovery After a Bihemispheric, Transventricular Gunshot Wound With Refractory Intracranial Hypertension](https://news.google.com/rss/articles/CBMinAJBVV95cUxNNlFUbzk1YmxUblR5V3FIM1dxVDVqd3E4bDJ6Qk52aU9OMzdfVDNGREdWUDBROFZSMGRyMVZabk1NTktLMzBpUHRTYlEzNTJfVDhyTDRZX0JGNmx3cjhBRmtEMDhGSk5oOGpRNGhBbFN5a2s2VDgzVzRGZ1ljQlJYOEpUbkg2Y3RIMElualJrQ21oWFdaSVR3OHA2OWZzTW03Zkx1bGdaRWFtYWlFU0RfdFRwb2FjMjBzNEtDa2V1ejZfN3VaUmVXRFBid2ZYei1HUE5tZWwzX0FCMzVHamwyOXdxQVBNaGk2X0hoWXRucGFNVG9USm85X3NBUnpsQTl6QmxOLUJ6QmtOOVd1a0VTd3RSampzendOdzFkLQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">neurological</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMinAJBVV95cUxNNlFUbzk1YmxUblR5V3FIM1dxVDVqd3E4bDJ6Qk52aU9OMzdfVDNGREdWUDBROFZSMGRyMVZabk1NTktLMzBpUHRTYlEzNTJfVDhyTDRZX0JGNmx3cjhBRmtEMDhGSk5oOGpRNGhBbFN5a2s2VDgzVzRGZ1ljQlJYOEpUbkg2Y3RIMElualJrQ21oWFdaSVR3OHA2OWZzTW03Zkx1bGdaRWFtYWlFU0RfdFRwb2FjMjBzNEtDa2V1ejZfN3VaUmVXRFBid2ZYei1HUE5tZWwzX0FCMzVHamwyOXdxQVBNaGk2X0hoWXRucGFNVG9USm85X3NBUnpsQTl6QmxOLUJ6QmtOOVd1a0VTd3RSampzendOdzFkLQ?oc=5)
-
----
-
-### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
-
----
-
-### [K-Celeb Yook Joong-wan’s Inversion Table Exercise May Raise Eye Pressure and Risk Spinal Injury](https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0ptM2FhQWhuaEFzR1RETFBTWVVZYXk0ZUVqeDByWjJoRkxENTh6YU5YRjh0di14bjl3eXNhd21mb2JxMTljeFlUbk5wSEYwT1FDWjdtOFJqdC1WTHROY3lMWFd1NEVxd1I4aFBRa1ZoaHc0Q1JaZHRIblAyakhUUHE0UVhMcFZJT3c?oc=5)
-
-2026-12-19 <span class="news-indication-tag">eye pressure</span>
-
-<span class="news-basis">Link: “eye pressure” → original (approved) indication</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0ptM2FhQWhuaEFzR1RETFBTWVVZYXk0ZUVqeDByWjJoRkxENTh6YU5YRjh0di14bjl3eXNhd21mb2JxMTljeFlUbk5wSEYwT1FDWjdtOFJqdC1WTHROY3lMWFd1NEVxd1I4aFBRa1ZoaHc0Q1JaZHRIblAyakhUUHE0UVhMcFZJT3c?oc=5)
-
----
-
-### [How Anthony Carrigan turned alopecia into his greatest strength](https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWwxX1IwaWRkam9XZkJnTHdYSzI4YnlrUzZWNTloMkhoSmZ6dG1wQnJmNmpBakVWZUJ0eG9tLWp3QUY5ZF9jbjRfZ1htX2prenlWNnlaMjNhbXRZbXl1cVVJWDh2WnhNV3pBUk4zZDk3SWEyVlpkS1gydnlDUEFrNUNpUTlPc1pySUs1UmcyVDNWNVVFVW44a0dn?oc=5)
-
-2026-12-19 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWwxX1IwaWRkam9XZkJnTHdYSzI4YnlrUzZWNTloMkhoSmZ6dG1wQnJmNmpBakVWZUJ0eG9tLWp3QUY5ZF9jbjRfZ1htX2prenlWNnlaMjNhbXRZbXl1cVVJWDh2WnhNV3pBUk4zZDk3SWEyVlpkS1gydnlDUEFrNUNpUTlPc1pySUs1UmcyVDNWNVVFVW44a0dn?oc=5)
-
----
-
-### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
-
----
-
-### [Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
-
-2026-12-19 <span class="news-drug-tag">Riociguat</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
-
----
-
-### [Scalp cooling may help reduce hair loss during chemotherapy | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
-
-2026-12-19 <span class="news-indication-tag">chemotherapy</span> <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
 
 ---
 

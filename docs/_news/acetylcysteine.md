@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (23)
+
+### [Dry Eye Apps Show Measurement Agreement, but Home Change Detection Is Unproven](https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0lxaVRmdXdxNHVhOG9kZ2pjanI0SVJJeGJ5OTlkUnVjb2ZZcUNldEVSTFBUYlZaR3kxQjNuMEhQTHkwQTMxSnhyNGRwc1gtbE9BZjk0VE9JdTFROXhBZVFPbmNQUVg2cTV0czlCWlR0RE1HczlGUFlHVlB6VEVhUm9hanpaQm5kX19OZF9vNzMwd3l3UDdLWGljQ25NbXk0MmVpag?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0lxaVRmdXdxNHVhOG9kZ2pjanI0SVJJeGJ5OTlkUnVjb2ZZcUNldEVSTFBUYlZaR3kxQjNuMEhQTHkwQTMxSnhyNGRwc1gtbE9BZjk0VE9JdTFROXhBZVFPbmNQUVg2cTV0czlCWlR0RE1HczlGUFlHVlB6VEVhUm9hanpaQm5kX19OZF9vNzMwd3l3UDdLWGljQ25NbXk0MmVpag?oc=5)
+
+---
+
+### [2026 dry eye highlights: Top 10 most-watched expert videos - Ophthalmology Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVh5eF9TbUo1dXVMcXp0Ui13ZHZsdHhCVUJMZlJHSVppZTFhVVFSbXpOYlRROEJjMzVXQlBoUHJGSmpWWFhQOVF3ZmFKTmctaVFnS0dsN0hwVTEyeEctVzF3Skw1MmhObWR1cDREVFNzOHd6TFZscUhGT1pLQ3dSSEtUZF9KZWx6ZkdxZQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVh5eF9TbUo1dXVMcXp0Ui13ZHZsdHhCVUJMZlJHSVppZTFhVVFSbXpOYlRROEJjMzVXQlBoUHJGSmpWWFhQOVF3ZmFKTmctaVFnS0dsN0hwVTEyeEctVzF3Skw1MmhObWR1cDREVFNzOHd6TFZscUhGT1pLQ3dSSEtUZF9KZWx6ZkdxZQ?oc=5)
+
+---
+
+### [GL PharmTech's Dry Eye Disease Drug Makes First Export to Thailand… Contract Worth Up to $12.5 Million - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE15Z0tHT3ZZb2Y0SVgyaFROY09pWnVkdVoyeU5JNTZNRHRFLUJtdGw5ZjIwbDdSX0U2LUx1SU5tNjJjXy1QVjVPUEVfeHVLRUhzUkxuNDlTNnhQYnhFRUl0NEZoc3dnSVRBaUlEcEp2b2lPV053SGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE15Z0tHT3ZZb2Y0SVgyaFROY09pWnVkdVoyeU5JNTZNRHRFLUJtdGw5ZjIwbDdSX0U2LUx1SU5tNjJjXy1QVjVPUEVfeHVLRUhzUkxuNDlTNnhQYnhFRUl0NEZoc3dnSVRBaUlEcEp2b2lPV053SGc?oc=5)
+
+---
+
+### [North Yorkshire optician opens specialist clinic for dry eye sufferers - Darlington & Stockton Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmN1T0VpVHR3T3R2dTZNdzVEN21qbV9EYnlsR2FYYXNHVGFwMFU3N3N0UFJacWNnSFV1YWlzekNXRDhwODlzajFyTFN2aUhTakMwVFFOV09uNlhmNms2aVB5RXN4OUhYaU03RENHVDZ0bWFteWZTTmUza0tiNG93bHk4Zk9qdG1nZmFVbk1feWRibk02Y2d4dnN1a19IbDNCTHJsR0xCNVphcWdXS0E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Darlington & Stockton Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmN1T0VpVHR3T3R2dTZNdzVEN21qbV9EYnlsR2FYYXNHVGFwMFU3N3N0UFJacWNnSFV1YWlzekNXRDhwODlzajFyTFN2aUhTakMwVFFOV09uNlhmNms2aVB5RXN4OUhYaU03RENHVDZ0bWFteWZTTmUza0tiNG93bHk4Zk9qdG1nZmFVbk1feWRibk02Y2d4dnN1a19IbDNCTHJsR0xCNVphcWdXS0E?oc=5)
+
+---
 
 ### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 

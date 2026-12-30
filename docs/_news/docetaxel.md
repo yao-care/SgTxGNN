@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Docetaxel. 7 predicted indications."
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Docetaxel News
@@ -43,7 +43,7 @@ This page combines the AI-predicted indications for Docetaxel with the latest he
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-29 <span class="news-indication-tag">cancer</span>
+2026-12-30 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 

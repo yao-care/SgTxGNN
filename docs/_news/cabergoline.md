@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabergoline. 4 predicted indications."
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Cabergoline News
@@ -30,13 +30,83 @@ This page combines the AI-predicted indications for Cabergoline with the latest 
 <li>progeria-short stature-pigmented nevi syndrome</li>
 <li>pituitary cancer</li>
 <li>cerebral palsy, spastic quadriplegic</li>
-<li class="indication-matched">glaucoma<span class="indication-tag">📰 intraocular pressure</span></li>
+<li class="indication-matched">glaucoma<span class="indication-tag">📰 glaucoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [When Sight Fades: The Silent Threats Of Glaucoma, Cataracts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEs3V0t1WnB3UHN5WWl3WnI5S243aTFXQjJKOV8zSDV6WDVGQlpQZ3NlV181NkNaRm5iWG1DTGR3Sy15cnhVclN1R1FMV3N4R0JsWGQxY19DMmNCWG1WT3lOSll5Tmp2OS1zUFZkWUxnZU5xZWNtcmk0OGNuU2o4SXFwaUZFbXc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEs3V0t1WnB3UHN5WWl3WnI5S243aTFXQjJKOV8zSDV6WDVGQlpQZ3NlV181NkNaRm5iWG1DTGR3Sy15cnhVclN1R1FMV3N4R0JsWGQxY19DMmNCWG1WT3lOSll5Tmp2OS1zUFZkWUxnZU5xZWNtcmk0OGNuU2o4SXFwaUZFbXc?oc=5)
+
+---
+
+### [Eye health educators release presentation guide on glaucoma risks, testing, and care - KTBS 3](https://news.google.com/rss/articles/CBMikwJBVV95cUxQS3Bpc1BzWjExLVU4S3NaWHVoRjhHUlJNSXZacmxtU3hseWVMaFZsWHZKT0NyeUpqYkU2eEdlWnZUQXBGRmgtUjZXLVh0RnhNbnktWVBVY0hDMF9PbmlaNmdLQjF2SnN5MVFVOHNoUjhPM0hsWmRFSlZPcjNvWGUtVDVHZTh1cU9mdmtLUVJiYlJiQUhXcHdxV2FsU09MeXZkcmFnNTZNUk5GSVBFbTRMa1gtanMwekZtb25Fek1Ia0wwWWdoRzI2RWNLNUhMWGRMUW1WM1VoLWpvdUFWMU5ZYUVuMzhkLUl5NGVLM3FJQXJfQU5pNkFEbEMwVldlY1B6V0VkU0JoN1ZMSllCaEV6Vl9VMA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [KTBS 3](https://news.google.com/rss/articles/CBMikwJBVV95cUxQS3Bpc1BzWjExLVU4S3NaWHVoRjhHUlJNSXZacmxtU3hseWVMaFZsWHZKT0NyeUpqYkU2eEdlWnZUQXBGRmgtUjZXLVh0RnhNbnktWVBVY0hDMF9PbmlaNmdLQjF2SnN5MVFVOHNoUjhPM0hsWmRFSlZPcjNvWGUtVDVHZTh1cU9mdmtLUVJiYlJiQUhXcHdxV2FsU09MeXZkcmFnNTZNUk5GSVBFbTRMa1gtanMwekZtb25Fek1Ia0wwWWdoRzI2RWNLNUhMWGRMUW1WM1VoLWpvdUFWMU5ZYUVuMzhkLUl5NGVLM3FJQXJfQU5pNkFEbEMwVldlY1B6V0VkU0JoN1ZMSllCaEV6Vl9VMA?oc=5)
+
+---
+
+### [National Eye Institute releases guide to help glaucoma patients navigate doctor visits - KTBS 3](https://news.google.com/rss/articles/CBMimAJBVV95cUxQbUNUZzFSaFhJVzVLT0RkdndxejV5RWZaa1Z6NE10TVVnY0tJNmNUOGMxMl92aW1RMzFjTW9lWEhhQl9ZSFhFUE1BU3hOamdQdWZQNE11d2NJbmNIZ1JzRlRtWG5aUWhVRTlSTDZEREpRV1RGaE1DUFlyYWltZ1VRaDdLbzh2OG1CN3JPNnR3cnRaVVh1c3MwYlFOeE1nQW1fNkhYZnE3UUpKQ3l5MjJrQ00tcmg3RHBlaHZhdjFEaks4dG1xSUJ0MzVybXVXN3Y4ZENuLVhiWm9CS1d0SE1UdGtLYUpTdVJKcE1MQ1A4Q0gzb2NwTi1wSGVkTnlPNjBhTy1ITnA4WmdSQmZEd1l3dXZnM0NuQkti?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [KTBS 3](https://news.google.com/rss/articles/CBMimAJBVV95cUxQbUNUZzFSaFhJVzVLT0RkdndxejV5RWZaa1Z6NE10TVVnY0tJNmNUOGMxMl92aW1RMzFjTW9lWEhhQl9ZSFhFUE1BU3hOamdQdWZQNE11d2NJbmNIZ1JzRlRtWG5aUWhVRTlSTDZEREpRV1RGaE1DUFlyYWltZ1VRaDdLbzh2OG1CN3JPNnR3cnRaVVh1c3MwYlFOeE1nQW1fNkhYZnE3UUpKQ3l5MjJrQ00tcmg3RHBlaHZhdjFEaks4dG1xSUJ0MzVybXVXN3Y4ZENuLVhiWm9CS1d0SE1UdGtLYUpTdVJKcE1MQ1A4Q0gzb2NwTi1wSGVkTnlPNjBhTy1ITnA4WmdSQmZEd1l3dXZnM0NuQkti?oc=5)
+
+---
+
+### [Ophthalmologists emphasize early detection for glaucoma to prevent vision loss - KTBS 3](https://news.google.com/rss/articles/CBMijgJBVV95cUxPeXlsdmo3NVBpRnhyT0ZQT2tEc1NEOUdRN1YyOGkwNkZpcDByV1J3YUt1UWZmSVlGWXFVVlR3a1c5MmhsU2h1NS1IWW9CV2dzTWNXR3BRc29ZaEl0ZThrU2xOb0p1V3BsTC1Ta0RhTUhqeTdGM0h2Y3lwWnhGWVc4c19IQ244RW1Qajk3TTRUdURaVHRKUGZ1M05iMnBySkNUNDJqMXBqN0hGM1VpUFRrc3Y0NFcwVURVdkR1MWY4SURZbFYweS1jd3NDckZlNXdUNDVReVpNWWVZam9oNXpKMkVQNjhOVk9xeGZWLUZZM3R0MzdyUnZnQzFvMG1WanlJNUlSazVaS3BNWnpDaUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [KTBS 3](https://news.google.com/rss/articles/CBMijgJBVV95cUxPeXlsdmo3NVBpRnhyT0ZQT2tEc1NEOUdRN1YyOGkwNkZpcDByV1J3YUt1UWZmSVlGWXFVVlR3a1c5MmhsU2h1NS1IWW9CV2dzTWNXR3BRc29ZaEl0ZThrU2xOb0p1V3BsTC1Ta0RhTUhqeTdGM0h2Y3lwWnhGWVc4c19IQ244RW1Qajk3TTRUdURaVHRKUGZ1M05iMnBySkNUNDJqMXBqN0hGM1VpUFRrc3Y0NFcwVURVdkR1MWY4SURZbFYweS1jd3NDckZlNXdUNDVReVpNWWVZam9oNXpKMkVQNjhOVk9xeGZWLUZZM3R0MzdyUnZnQzFvMG1WanlJNUlSazVaS3BNWnpDaUE?oc=5)
+
+---
+
+### [Greenfield's The Eye Center Expands Into Advanced Interventional Glaucoma Care in Its 28th Year](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMkxWcHdfWFk1bEJLUm9QLXg0eUFCZ2d4S3FOMGQ3eEx2enh6MUhkWmJYVTJacXMxN0RpVVpKcGJNNDRNa1V0VGNmVlJfRkNEUWZ5NTZnRlYyMUV5Ny1FZDA2d09waGJKam83ZFQ5MUMyNEE5VmZlVTRvdm11ZlF6YXA4NDc5SkNFdmlUQkpiV0UwZmJTR1lEOFZ0RThLOHc4LVJfVFQ5Y3Z2dEw2UmhZakJtR1RER251S0dGZEI4ZVZwMUt2cDhGc3ZBMVJkOWEzYTJwSno1N2ZKUzJoTjFnbQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [IndyStar](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMkxWcHdfWFk1bEJLUm9QLXg0eUFCZ2d4S3FOMGQ3eEx2enh6MUhkWmJYVTJacXMxN0RpVVpKcGJNNDRNa1V0VGNmVlJfRkNEUWZ5NTZnRlYyMUV5Ny1FZDA2d09waGJKam83ZFQ5MUMyNEE5VmZlVTRvdm11ZlF6YXA4NDc5SkNFdmlUQkpiV0UwZmJTR1lEOFZ0RThLOHc4LVJfVFQ5Y3Z2dEw2UmhZakJtR1RER251S0dGZEI4ZVZwMUt2cDhGc3ZBMVJkOWEzYTJwSno1N2ZKUzJoTjFnbQ?oc=5)
+
+---
+
+### [Glaucoma can still damage vision after eye pressure falls. Could semaglutide help?](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5)
+
+---
+
+### [Retrospective JOAG Series Reports Lower Median Eye Pressure After XEN45](https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2R2WmkwRERiWlMwLXVVSjlCSVRGZWJlTXU2NXhhWF9UVGt5VS13Tlp2TkNDajZCUDBNQnRJX1gyVGVQbXJJY3FtaDdIdEgtOE1uRTJRWjBQYnNSSmkybnRWclZwczZKS3BFM29UcnQ0endGUHZaQ1l3SUZFN2twblVWYVZzTERlYkxhNEkyRC1jT3hEZmZKUkEyMnQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">eye pressure</span>
+
+<span class="news-basis">Link: “eye pressure” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2R2WmkwRERiWlMwLXVVSjlCSVRGZWJlTXU2NXhhWF9UVGt5VS13Tlp2TkNDajZCUDBNQnRJX1gyVGVQbXJJY3FtaDdIdEgtOE1uRTJRWjBQYnNSSmkybnRWclZwczZKS3BFM29UcnQ0endGUHZaQ1l3SUZFN2twblVWYVZzTERlYkxhNEkyRC1jT3hEZmZKUkEyMnQ?oc=5)
+
+---
 
 ### [Optical Coherence Tomography-Based Comparison of Retinal Thickness Profile in Patients With Primary Open-Angle Glaucoma Versus Alzheimer’s Disease](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDZ0RGNRTVVGVEFzdFNHcWhkWWcyWG5vdUYtdi14dTVwUE9nbUhTWnhMNThPWmZLSWNoS0p0c2RzekFDaDVnV2I4aVB0RFd2bjJCSDRWTVM1MXZoaVVwVm9pRzM5NUN6OU81azdsRW9jUllhQ0h5cklvMmpCLUtBMHNfUHhYWlgwbWF3NmlCdmZpYmg0U1RZdHFYVE5WV2ljNnhrVTVEUEpKSFV2S3AyOUJnYVU3YnFUR2U1MDhJc0VrckNOOU9ENEl5bjdPRU1fZlNaQU5lRXVCdWljaExqR1ExclVwdXVjVlFpUTJ6Z3NNNFIzd3hIZ0wzODlPdGN6UERFcmg4RjN6MEJxeXhoOXJB?oc=5)
 
@@ -465,76 +535,6 @@ Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBh
 <span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
 
 Source: [Via Ritzau](https://news.google.com/rss/articles/CBMijwJBVV95cUxNYjlsOEc0blFkS2ZYOEZIYU1PNTRNZXdpblMzYkVjcndvZjZ4ZGhsTXZlaW9vdlhMUDIySG5oNWJBTmVHYU02eEFmcWhQdXZONml3Mi1EWERFbWloeHp4cDVHc190VjlwS0pwQnZKX0plM3NjWXV0Ynl1bnAzMWhrU1ByUHNFMnlRZG9kMXFIVVBkb3VsNjFPdncxQ0d3XzhYcHQ3VktNZzhqWXowUHk0LU11SUJwTGxfeGxXenctNHhmVTlZNXBIM2lpb3hJa1ZSNWF0MXIwX3RIcS1tSlBtazRnazZIUHB0WWZ3OW9yeElwVm0xamRKN0F1RThwdjBFMFZIQnF1WXpYYl93ZGFn?oc=5)
-
----
-
-### [Genetic Score Improves Glaucoma Risk Prediction](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFiYXViZWZxX0FpeVhCSTZaODFUX0FMQ1lETDFfWkJYdUJ1UXpldU5fb3hER1VYc1c5aDhsVzI5VVl0V0NZQnBWRUFGbE5mcmx3YjVIVEVUOTQzNGloM0xRVlF4VmY3TWxyeVk1SWJ4RGM5WTU0MEhaSS1RbHQ1bUo2MTc2THBDYmhRMFBLdXh3OWM?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFiYXViZWZxX0FpeVhCSTZaODFUX0FMQ1lETDFfWkJYdUJ1UXpldU5fb3hER1VYc1c5aDhsVzI5VVl0V0NZQnBWRUFGbE5mcmx3YjVIVEVUOTQzNGloM0xRVlF4VmY3TWxyeVk1SWJ4RGM5WTU0MEhaSS1RbHQ1bUo2MTc2THBDYmhRMFBLdXh3OWM?oc=5)
-
----
-
-### [The Glaucoma Market Is Projected to Grow to $10.62 Billion by 2030](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmphdU5QQjIxZHBPYmdfYjBORjRFNmJwQWFNZDVHTGpVRkhWQjBUaVRaWWZXM2x3Smx1aU9lU05BeEE3M2c2aW56eUc0U3BUN044WHluTUhoX2Nyb3hsMG82OFkza3N0bTBtWGVTUEVBZ1hOSjR2RmRPVE4yeTFJdlNEbkxTSW0waUZ6ODU1bnFFbkJUYU1qVzdFaXU1MktpamdR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmphdU5QQjIxZHBPYmdfYjBORjRFNmJwQWFNZDVHTGpVRkhWQjBUaVRaWWZXM2x3Smx1aU9lU05BeEE3M2c2aW56eUc0U3BUN044WHluTUhoX2Nyb3hsMG82OFkza3N0bTBtWGVTUEVBZ1hOSjR2RmRPVE4yeTFJdlNEbkxTSW0waUZ6ODU1bnFFbkJUYU1qVzdFaXU1MktpamdR?oc=5)
-
----
-
-### [Latanoprostene bunod linked to higher macular vessel density in normal-tension glaucoma](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1BBX2hlVERLMks1VE5hVml1WmxTQmg5QVJkRmJZdkx2UWxBUk9pS3pjN0xJZnFIRHl3UW9IQTR6dlJyQUdsSkpnTnNlQkFMT0FDelBBZ0JCZmJQRm55MTFHd0xrRndtdmZwLWt3dlF1b2dfT3JESVM0QlNJTGVpN2c5OS02NzE4aDEzeUNEeU8ycjlxX0dKVzFXSG9mY1JVM2hvZFd4cGV3OFVFa1BYUURn?oc=5)
-
-2026-12-04 <span class="news-drug-tag">Latanoprostene Bunod</span> <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1BBX2hlVERLMks1VE5hVml1WmxTQmg5QVJkRmJZdkx2UWxBUk9pS3pjN0xJZnFIRHl3UW9IQTR6dlJyQUdsSkpnTnNlQkFMT0FDelBBZ0JCZmJQRm55MTFHd0xrRndtdmZwLWt3dlF1b2dfT3JESVM0QlNJTGVpN2c5OS02NzE4aDEzeUNEeU8ycjlxX0dKVzFXSG9mY1JVM2hvZFd4cGV3OFVFa1BYUURn?oc=5)
-
----
-
-### [Seonix Bio Tests Polygenic Risk Scoring for Glaucoma, Other Eye Diseases](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">eye diseases</span>
-
-<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
-
----
-
-### [Ten-Year Retrospective Study Finds Sustained Glaucoma Pressure Control After Hydrus Microstent](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHdTd2g4Rnd2M1ZUeDk2WFlUNmhrdThxNlhMQm53Y3o2bm41b3JqZGxJU2pYUjZ1Zzl4X0h1T29uS0ZzLWszTGZBLTNVMGlQWnZGSmtyNW5Fc09LeW5zNmlxd1dIamF3VDU2VHNRWE5NQmlIVmpJWlI2cFpETU9ON2FXV0QtdnJQWUJHNjlUcHo1X09pU1FJSXNsSnZ5eDZSQ3I4TlNMWXZxd3dFcnJyX24yMFJhSlVJZkVF?oc=5)
-
-2026-12-02 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHdTd2g4Rnd2M1ZUeDk2WFlUNmhrdThxNlhMQm53Y3o2bm41b3JqZGxJU2pYUjZ1Zzl4X0h1T29uS0ZzLWszTGZBLTNVMGlQWnZGSmtyNW5Fc09LeW5zNmlxd1dIamF3VDU2VHNRWE5NQmlIVmpJWlI2cFpETU9ON2FXV0QtdnJQWUJHNjlUcHo1X09pU1FJSXNsSnZ5eDZSQ3I4TlNMWXZxd3dFcnJyX24yMFJhSlVJZkVF?oc=5)
-
----
-
-### [Glaucoma, Steroid Use Increase Pediatric Ocular Hypertension Risk - Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
-
-Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
-
----
-
-### [Intraocular pressure spikes after intravitreal injections: a fifteen-year retrospective study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PVkZGem92Zk1rMW5BdUxXTjFRbU80REFmMFlmZThVNG9CZHBXd3hhVDJpeVRWNkhFVXY3TUJfcXZVbGdsdFplNWZ1cEdIaDk1N3oyem5qcHlMNzAtTUFj?oc=5)
-
-2026-11-30 <span class="news-indication-tag">intraocular pressure</span>
-
-<span class="news-basis">Link: “intraocular pressure” → predicted indication “glaucoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PVkZGem92Zk1rMW5BdUxXTjFRbU80REFmMFlmZThVNG9CZHBXd3hhVDJpeVRWNkhFVXY3TUJfcXZVbGdsdFplNWZ1cEdIaDk1N3oyem5qcHlMNzAtTUFj?oc=5)
 
 ---
 

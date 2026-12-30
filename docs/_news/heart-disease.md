@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about cardiac (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # cardiac (heart disease) News
@@ -141,6 +141,14 @@ Source: [International Business Times Australia](https://news.google.com/rss/art
 2026-12-24
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHJnMGhiLXZzSDh1UmpVV3NCelpJUW9jNmVZSHMzWkg2RjMzZFFTOU91ZGR3NVdCcWk4cl9SRnRKREFZMjNxN2xjTXVoRlN6UWw1VV9yU1ZFNU5LbndOTEF4WW8tT2d6UGF3ZVMyM2JlTldXWkYySjlOekR3aGE1YmtoUzQ4ZGNmbzVCenYxakQ?oc=5)
+
+---
+
+### [Your Story, Your Why: From Postpartum Heart Failure to Rim-to-Rim Adventures with Rhonda Dean - Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
+
+2026-12-24
+
+Source: [Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi
 2026-12-14
 
 Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
-
----
-
-### [Clinical significance of the congenital heart disease-associated miRNA-mRNAs biomarker panel among infants of diabetic mothers](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSWJJWGcwT21rWG9uVG12V2ZrSnBWMGEzMHhYNlJ3UlhWQWZPU3pyVTd3cHFlTVl5c3FfaDBfaHdRZk4tcE10Q01PTWc0SURvSmdQblk3NjJv?oc=5)
-
-2026-12-14
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSWJJWGcwT21rWG9uVG12V2ZrSnBWMGEzMHhYNlJ3UlhWQWZPU3pyVTd3cHFlTVl5c3FfaDBfaHdRZk4tcE10Q01PTWc0SURvSmdQblk3NjJv?oc=5)
 
 ---
 

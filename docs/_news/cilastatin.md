@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (32)
 
 ### [A 14-year-old boy developed orbital abscess and proptosis as a complication of acute sinusitis.](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWtpcnRmckZVSF9sUEhmT0dndlBsQll3ZG9aOGI3aEE5MkpLV3E2ai02Q3R0VU1pbTE2YnB6WGY3eDdiUk8yWkpmX3YtalFlcWZJNU9BTEMybS1kUTJnTVRyMkhVU1FGN0twUjhtOTdrOGRBVE8xdllKQjdqbUs4YzZBZmJZSUZnS01qWFp6bVJpRzM5?oc=5)
 
@@ -360,16 +360,6 @@ Source: [Variety](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc0FWaVJCO
 <span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzU0NzlQOWRISEFfSEhyeDZ1QTMtMWp0UjF6cF9LZ3M3NVJvQkZNXzZ1Vlh6UVpJaGpJMkVsTFZtbGpZV0JCRE1YTlp2eXVhRUM1MUpWeTdnZVYtTU1LZnZBeHBfeUdSNTNLLUxsTVR6clRrSFpWWWlKTTFBOS1rSmhyRndSbG9md25KOVZDRG55MmtoRHhLV1o2X2dJQjlNQmpnSFRfY0hGbnM?oc=5)
-
----
-
-### [Combined Nanoparticles and Nisin Suppress MRSA and Accelerate Diabetic Wound Healing](https://news.google.com/rss/articles/CBMirgFBVV95cUxON2RDQThRNVpnTVduRWJNX2xKZHRjZEZCTnF6RndZb09hRk9BbFY2ckRvOXJWNE14TDd6NUZCTVFnMEVrSkJhblJVaDhWSzJ3WVBYeDh4WHdTd0U3UUJ3VEIwSzZOc2ZRbk92NzZJVUN5c0lWZDhHcjhnNG9nazY0NHBnTFFsVG5ENFozQlNxbUFHOFAxeEh6akdiRGpabVVsUHJ6c0RkQzBtMFd5eEE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">MRSA</span>
-
-<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxON2RDQThRNVpnTVduRWJNX2xKZHRjZEZCTnF6RndZb09hRk9BbFY2ckRvOXJWNE14TDd6NUZCTVFnMEVrSkJhblJVaDhWSzJ3WVBYeDh4WHdTd0U3UUJ3VEIwSzZOc2ZRbk92NzZJVUN5c0lWZDhHcjhnNG9nazY0NHBnTFFsVG5ENFozQlNxbUFHOFAxeEh6akdiRGpabVVsUHJ6c0RkQzBtMFd5eEE?oc=5)
 
 ---
 

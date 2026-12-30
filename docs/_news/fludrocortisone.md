@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludrocortisone. 8 predicted indications."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Fludrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (33)
+
+### [Johnson & Johnson Acquires Ollin Biosciences to Accelerate Eye Disease Treatments - World Business Outlook](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0I4ZmxzU1BETFN4di1Yai1CM3UwWEtWU3dianJXSjI3V1BTRDRXNFZUYndxRFozazlsa2VjdVBVcGV2SXJ4M3RVVzNFSzcyelpZbU1wZGZGaGRVNmpUQWt6NzJBYS12cXpRWW1GYXlWUkJuNzA5MVlQYUl0dENhVEF2UVJHcTczUUxCejY5LU5mUk1lRkkxcUd2eVVkcU8wZFl2emFYc24xMHdXMjBnbDl6Zw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [World Business Outlook](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0I4ZmxzU1BETFN4di1Yai1CM3UwWEtWU3dianJXSjI3V1BTRDRXNFZUYndxRFozazlsa2VjdVBVcGV2SXJ4M3RVVzNFSzcyelpZbU1wZGZGaGRVNmpUQWt6NzJBYS12cXpRWW1GYXlWUkJuNzA5MVlQYUl0dENhVEF2UVJHcTczUUxCejY5LU5mUk1lRkkxcUd2eVVkcU8wZFl2emFYc24xMHdXMjBnbDl6Zw?oc=5)
+
+---
+
+### [GL PharmTech's Dry Eye Disease Drug Makes First Export to Thailand… Contract Worth Up to $12.5 Million - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE15Z0tHT3ZZb2Y0SVgyaFROY09pWnVkdVoyeU5JNTZNRHRFLUJtdGw5ZjIwbDdSX0U2LUx1SU5tNjJjXy1QVjVPUEVfeHVLRUhzUkxuNDlTNnhQYnhFRUl0NEZoc3dnSVRBaUlEcEp2b2lPV053SGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE15Z0tHT3ZZb2Y0SVgyaFROY09pWnVkdVoyeU5JNTZNRHRFLUJtdGw5ZjIwbDdSX0U2LUx1SU5tNjJjXy1QVjVPUEVfeHVLRUhzUkxuNDlTNnhQYnhFRUl0NEZoc3dnSVRBaUlEcEp2b2lPV053SGc?oc=5)
+
+---
+
+### [Johnson & Johnson completes $2.2 billion acquisition of Ollin Biosciences, expands eye disease drug pipeline - Business Upturn](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNN2tDLVAyY3RRREp1Ni1Td1FzbzN6bU1BYmFJMm5Ya1M4OENlNWVrUjlpSEExV1BQRXdwTUkxR1BXNGFydXlqYUJTdWhDal91RlR3LU9ZbHpQcnQ0NzMyOFRfeGZrSExPYmRXcWg5NVNLeTBfZlVPdU5kQUNSTE4zdkRMWU1Fck03SlBoWVN4dE43SWhtd0F4a01sRm9XMl9QNVFCaGJNQzc0NmxOXy0wa19KS3RtVFA5cUhKMTFHMmN5TlV5dEJGZlVYV3pzbVNzRWxrYkJ2dU5EVExuaXJOZ0tWbkgtbHJT?oc=5)
+
+2026-12-28 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [Business Upturn](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNN2tDLVAyY3RRREp1Ni1Td1FzbzN6bU1BYmFJMm5Ya1M4OENlNWVrUjlpSEExV1BQRXdwTUkxR1BXNGFydXlqYUJTdWhDal91RlR3LU9ZbHpQcnQ0NzMyOFRfeGZrSExPYmRXcWg5NVNLeTBfZlVPdU5kQUNSTE4zdkRMWU1Fck03SlBoWVN4dE43SWhtd0F4a01sRm9XMl9QNVFCaGJNQzc0NmxOXy0wa19KS3RtVFA5cUhKMTFHMmN5TlV5dEJGZlVYV3pzbVNzRWxrYkJ2dU5EVExuaXJOZ0tWbkgtbHJT?oc=5)
+
+---
 
 ### [Anesthetic Management Using Remimazolam Without Flumazenil Combined With Abdominal Wall Blocks for the Resection of an Ovarian Teratoma in a Patient With Active Anti-N-Methyl-D-Aspartate (NMDA) Receptor Encephalitis: A Case Report](https://news.google.com/rss/articles/CBMi_wJBVV95cUxNUWhtaVFlbGR2MjVFRWowRERRRU01R3ZQNDVmdC1ycnU4OUlDaElOZGpwMG85WGIyUmFpVWlfaVhVakRoTzZ1RHN1by1hQnhiSEVfaXRoNUp4dG9rcV9VRGlwZ0xLMVBTdWpPTmoxY2hMSmRDM2Z5dnlQclJBblBsYl9Yb1FNYkpWZmJHVnFUaFlvRkdGMW41Y3AtRTFQMWJPZ2ZUNk90bVROVFBhRFdWTjVxaV9Hdnk1b2lSbTRiWnpWVk1lRW0yVmFleE9VYlRINl9ESzJQYm84NS1EN0JYeDFjanZmTmlkeU1FTUxCdHJTdnlEQUFOZjdLV0FmQTJRckNzNE9qZnU5Rzl2dHZlNXRBcXdlemtGVTlMcTVibkJTMTNGSk1nbE90MHdzTDJkQXBUU0tUYWJUa1llUVNDd25IMzh6dmpnQm50VVdSQnhnYmpGMFFvMEZHUkpzenE3clYzckl5ajBIdWNONnV4VFNuUWU2T1poMHJ4SmRvQQ?oc=5)
 

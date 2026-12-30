@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Zanubrutinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Zanubrutinib?">
-<strong>Zanubrutinib</strong> currently has <strong>31 news articles</strong>, with 6 predicted indications.
+<strong>Zanubrutinib</strong> currently has <strong>34 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (34)
+
+### [California Confirms Ladera Ranch Ewing Sarcoma Cancer Cluster](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTJuY2VLa3Vwd2ZvaUN6UWsxdUU3SF9vZDdaYi1SMC1iTHllM2dtcXVSc09wT2NiS2VpSnJ6aDJrR3lLd3JwT1dxMFE0dWhoNTNhNXVZRjVxOW5yYXR3ZTR2aG1vUEx2SkxiWEU5VmFUZTRMTTAtQVREcWlLZkE4Y2lncHVmZGNrRkJETjdlRjlwb2h0eEdtMjBJMGU2RUNa?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTJuY2VLa3Vwd2ZvaUN6UWsxdUU3SF9vZDdaYi1SMC1iTHllM2dtcXVSc09wT2NiS2VpSnJ6aDJrR3lLd3JwT1dxMFE0dWhoNTNhNXVZRjVxOW5yYXR3ZTR2aG1vUEx2SkxiWEU5VmFUZTRMTTAtQVREcWlLZkE4Y2lncHVmZGNrRkJETjdlRjlwb2h0eEdtMjBJMGU2RUNa?oc=5)
+
+---
 
 ### [Study links chemotherapy plus radiation to longer survival in early mantle cell lymphoma—but cannot prove radiation caused the benefit - Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnVuUUVNN2pRbmtyRWx1clRTU3E1enF3dHFGemhfQWx0VEF0S3pGQjRWa2o5ekl3WXBiTnk4RFdjYUpQelN0NjhmV2NLMmlzcF9rVG1IQ2RSejRabWN3VXlfa21ZMktubXljSUhkRmJ0Nlg5ZUtBcWgyNWNmLUE5cDVxZFpWb1c1bVhqbVRlTFc4WlFDYm9pT3J3?oc=5)
 
@@ -47,6 +57,26 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <span class="news-basis">Link: “mantle cell lymphoma” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnVuUUVNN2pRbmtyRWx1clRTU3E1enF3dHFGemhfQWx0VEF0S3pGQjRWa2o5ekl3WXBiTnk4RFdjYUpQelN0NjhmV2NLMmlzcF9rVG1IQ2RSejRabWN3VXlfa21ZMktubXljSUhkRmJ0Nlg5ZUtBcWgyNWNmLUE5cDVxZFpWb1c1bVhqbVRlTFc4WlFDYm9pT3J3?oc=5)
+
+---
+
+### [Officials call for state investigation into Riverside County Ewing sarcoma cases - San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5) · [The Press-Enterprise](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYmI5WG9JYUdYdnc2VDhsZzh6Vmp2dlVyNXZkbW9XOXl5M1U2STYtd3dpdTlRNTZKS0Fxcm5OaHBhUWdsaElwcFFmYk1MU1NqdGNGT1VMZEFjLUxxS2hpSGNxbDNjRERMVVpqR0lXOVVCUlZlWTMxX2Qtc3YycHpKcW1jeDBPcm5yb3d2QUZiS1NnbFFBUUE0NklYY0NpNm80UlF4XzBwdFRLbXFoVXVsQ01DNUxmTUpNOFJKSjEzS3EwZw?oc=5)
+
+---
+
+### [California identifies an Ewing sarcoma cluster in Ladera Ranch - Azat TV](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQlYwbjNCSXRDTE9XX0dXZkhXXzloaERUbUhXcklxcTFBZmZIRXRGTVJ2YUJpWlRFaFRUX1Q2Q0RpQnliN0llbXVsM2VqUkJqbndXVmlmTUFfWmpxRkdqR0pSNkNnd3FXU0F5VGRhOW9mRWxlR244?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Azat TV](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQlYwbjNCSXRDTE9XX0dXZkhXXzloaERUbUhXcklxcTFBZmZIRXRGTVJ2YUJpWlRFaFRUX1Q2Q0RpQnliN0llbXVsM2VqUkJqbndXVmlmTUFfWmpxRkdqR0pSNkNnd3FXU0F5VGRhOW9mRWxlR244?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about carcinoma (cancer). 50 articles, 25 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # carcinoma (cancer) News
@@ -55,7 +55,7 @@ This page brings together the latest health news about “carcinoma” and lists
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-29
+2026-12-30
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
