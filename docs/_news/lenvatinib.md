@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenvatinib. 5 predicted indications."
 permalink: /news/lenvatinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Lenvatinib News
@@ -41,11 +41,21 @@ This page combines the AI-predicted indications for Lenvatinib with the latest h
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-30 <span class="news-indication-tag">cancer</span>
+2026-12-31 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
+
+---
+
+### [When breast cancer appears to progress: recognizing pseudoprogression during treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
 
 ---
 
@@ -136,6 +146,16 @@ Source: [Paso Robles Daily News](https://news.google.com/rss/articles/CBMiuAFBVV
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
 
 Source: [People.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFBKUDhDMU01SGYzYXFmMWd1RXZGUXMxYVpOdzA2UXE2M2RMTnBscVNEaExzTnNyeXdXMlhLQjVJbUVYa0lSclNXX0RXNmVEN1lUbFp6NGpBSHB2ZlA3Ym5qZExOTngzQTgyOGtZTG1xRE5uZzBhZG15SXpxMGdheFlRY3BwZW9NUFpJNEhoekZYazRZWHc?oc=5)
+
+---
+
+### [AI Takes Center Stage at SABCS - Breast Cancer.org](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YeFVzNU5RcWZXTUJGN3FqQ2VwX29nVmFCODhBb21RSzAyR254ZmJ5Q21Dak5XODdoLXZiMTd2RDF3Q3N4bWtyOEdiRlpaNVlDYnNzdkNBVDhlWDZlWFk5Z1dCMWttd1Q0eF9JUlF4NDJ0bWc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YeFVzNU5RcWZXTUJGN3FqQ2VwX29nVmFCODhBb21RSzAyR254ZmJ5Q21Dak5XODdoLXZiMTd2RDF3Q3N4bWtyOEdiRlpaNVlDYnNzdkNBVDhlWDZlWFk5Z1dCMWttd1Q0eF9JUlF4NDJ0bWc?oc=5)
 
 ---
 
@@ -372,6 +392,26 @@ Source: [Urology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzF
 
 ---
 
+### [Atrazine Cancer Risks Prompt California to Consider New Warning Requirements](https://news.google.com/rss/articles/CBMiowFBVV95cUxORlI4MHQ3VEQ5LXl2SENodjdnTHZHdzJlalp2LXFvU3JFMElsVDYwcDJrZGJJQ2VPNHhCNGZERG1BMGJvU3JkbmJxMTJNS3UtTDI5cjVHMVRiMWFvdW5vNmtjUzRqQzVGenctaGNSb3RPcEdMMENQTUg3alQzV2liMXNXT1A1QXdOOEtIcVFpenh5aFQ2dlFaZnRBWW56OWk5Zkdr?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxORlI4MHQ3VEQ5LXl2SENodjdnTHZHdzJlalp2LXFvU3JFMElsVDYwcDJrZGJJQ2VPNHhCNGZERG1BMGJvU3JkbmJxMTJNS3UtTDI5cjVHMVRiMWFvdW5vNmtjUzRqQzVGenctaGNSb3RPcEdMMENQTUg3alQzV2liMXNXT1A1QXdOOEtIcVFpenh5aFQ2dlFaZnRBWW56OWk5Zkdr?oc=5)
+
+---
+
+### [6 Key Breakthroughs in Breast Cancer Research in 2026 - Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PQTZod3d2UHI4RzFSWURiOGpoNm1oS3hkcG9DYWY4VmRoOHJSU1loVFpPb3BQQnBZb2VhVkNpWkh6M09uc01PNnBLUFdVOFJrblJ5b1BUR3REVVlKNDBnVGVfRkI2Sy15WFVF?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
+
+Source: [Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PQTZod3d2UHI4RzFSWURiOGpoNm1oS3hkcG9DYWY4VmRoOHJSU1loVFpPb3BQQnBZb2VhVkNpWkh6M09uc01PNnBLUFdVOFJrblJ5b1BUR3REVVlKNDBnVGVfRkI2Sy15WFVF?oc=5)
+
+---
+
 ### [China Approves Lunbotinib for RET-Positive Lung Cancer - Voice of Healthcare](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEdJYkdYZU5sdXkxRU8ySm5VSE5kcVliWVM4UUJNT0stdnFUNmt3Q2VPdmN5VUF4WWM0WEs0VkgtUXM1XzRZRDlGdW9Hb05YRndmYUZ3MWg4V1lkQkdJbUNXeHdTSE15UU5HamdkQ21iU1QxVWxyT3hUby1ZVVQ4QWtqa25rSW1NWkRURGxTZnlpc1ZMMGNGay1UbkM?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
@@ -499,46 +539,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DVHdZSHd
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
 
 Source: [ClashReport](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMVNWTXg1VVNXcWgtd3VpSWdPT1QzRWFldTMxb3g3VTk0Y2lYT2Y1anZZNGlLWUJ2T3ZjY19mTlR2R1l1SXRiY1JoSmZFMWtmSDBUSlJRR2RxOWNRUW9VSDdXUVFUeHgxLUZSRTBqeTVLVDdsb1FDNlI5anA1RW16REZoOG81ZUxyR0JZUmdVRFBhQU9DRi1ZQzNuZVE3TDNrTXNPQWpwaERCdG85Z1pDTmpFa1hOX1ZqblJ0b1ZsYmNnelVzWlVKbA?oc=5)
-
----
-
-### [FDA Oncology Roundup: December 2026 Approvals and Submissions - Targeted Oncology](https://news.google.com/rss/articles/CBMidkFVX3lxTE9IQTdXYmNWZDgxdFpLa1N0VG5HSC1ZeTVkbkl5TzZQbkVSWUE1YU9KdV9uRFRoNi04UDZwUHFtMmhRWkVlNmNhcWZKY09ielMweHQ2d2E5OWFubXpWQ250bXN1U1pycmRIT0pFYmVUZWhlN29pR1E?oc=5)
-
-2026-12-27 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “liposarcoma” (L3)</span>
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMidkFVX3lxTE9IQTdXYmNWZDgxdFpLa1N0VG5HSC1ZeTVkbkl5TzZQbkVSWUE1YU9KdV9uRFRoNi04UDZwUHFtMmhRWkVlNmNhcWZKY09ielMweHQ2d2E5OWFubXpWQ250bXN1U1pycmRIT0pFYmVUZWhlN29pR1E?oc=5)
-
----
-
-### [Paolo Tarantino: Top 10 Breast Oncology Stories of 2026](https://news.google.com/rss/articles/CBMidEFVX3lxTE5INzUxV1pOcTRXVEYxSndUcUVmT0hJMEczOXdlNFJkTFB2UFFMa1JOMTJfaFp1VEdncUg4dTZDVTlidzFfdnJUdThzNXNaOExsNmYzZkRiaUkzMFVXdFFOUUV6R2VPYVZ2eUFIZHYwZVpLQnpN?oc=5)
-
-2026-12-27 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “liposarcoma” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5INzUxV1pOcTRXVEYxSndUcUVmT0hJMEczOXdlNFJkTFB2UFFMa1JOMTJfaFp1VEdncUg4dTZDVTlidzFfdnJUdThzNXNaOExsNmYzZkRiaUkzMFVXdFFOUUV6R2VPYVZ2eUFIZHYwZVpLQnpN?oc=5)
-
----
-
-### [Global Lung Cancer Experts Issue 24 Consensus Statements on Unresolved Clinical Questions](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ta01QNHBwWUxSVFdqTjhsTWl5cG1iRDBIR2tQZE1mNTBpWTFaeXVPSnpNQ1h0bTBOTWIzT0xkZUhJSTNBakN0YmhlaHJac1ZTYTNhU0dKbVdibGp6dC1kdlhrLTc4Mk1jVXNkMw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ta01QNHBwWUxSVFdqTjhsTWl5cG1iRDBIR2tQZE1mNTBpWTFaeXVPSnpNQ1h0bTBOTWIzT0xkZUhJSTNBakN0YmhlaHJac1ZTYTNhU0dKbVdibGp6dC1kdlhrLTc4Mk1jVXNkMw?oc=5)
-
----
-
-### [Niraparib (Zejula): A PARP Inhibitor for Ovarian Cancer – Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kaWlSYXdrR3VZc0NYMDNVcFY1bzZkaGNuOThJcnVRUWxBRVl5UWhIcUxrZVdBNHlZbExKRkpGajVNcXJOb210S3FETDdhdFRVdjZSU1I3Tk9jSWpl?oc=5)
-
-2026-12-27 <span class="news-drug-tag">Niraparib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kaWlSYXdrR3VZc0NYMDNVcFY1bzZkaGNuOThJcnVRUWxBRVl5UWhIcUxrZVdBNHlZbExKRkpGajVNcXJOb210S3FETDdhdFRVdjZSU1I3Tk9jSWpl?oc=5) · [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNVWFSX0M1SnpxWWJrTEVoNjVFS1E5VGk0ejRwcVUxY3Y2OWFUa1dhUnpKdUFacnJPcFBmV3Z4VWJzdU4tNXhZZVgteWt5Tm1ma2RtQXVENkdYSFByalE?oc=5)
 
 ---
 

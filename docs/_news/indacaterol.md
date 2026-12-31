@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Autoimmune Myositis: Advances and Unmet Needs | Rare Diseases Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">autoimmune</span> <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+---
 
 ### [Person experiencing severe allergic reaction in Vista, Vista CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Camphor. 9 predicted indications."
 permalink: /news/camphor/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Camphor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Camphor?">
-<strong>Camphor</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
+<strong>Camphor</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Camphor with the latest heal
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (37)
 
 ### [NJ Blue Envelope Bill Aids Drivers With Autism, Tourette's](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JH
 <span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [New Jersey Monitor](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5)
+
+---
+
+### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
 
 ---
 
@@ -400,26 +410,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtU
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
----
-
-### [Calgarian with Tourette syndrome calls for change at city hall after public hearing cut off](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
-
----
-
-### [Farkas apologizes to Calgary resident with Tourette syndrome over Friday council mishap - CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
 
 ---
 

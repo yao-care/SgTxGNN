@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Articaine. 4 predicted indications."
 permalink: /news/articaine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Articaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Articaine?">
-<strong>Articaine</strong> currently has <strong>40 news articles</strong>, with 4 predicted indications.
+<strong>Articaine</strong> currently has <strong>41 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Articaine with the latest he
 <p><a href="{{ '/drugs/articaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
+
+### [Hyperuricemia is significantly associated with elevated carotid intima-media thickness in adolescents](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hyperuricemia</span>
+
+<span class="news-basis">Link: “hyperuricemia” → predicted indication “gout” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
+
+---
 
 ### [Experts guide eating oatmeal for people with high blood fat and uric acid](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmZCQXcwSG9jbFZEM3Rmckd6Si02SWN5ZzBPUWVqdjM4aV90LTJJQ0FZS0xWcy1Fdzd1cXZGeDlGbmpXYnVJb1c0RGdKNUpYYWN4ZkhpMjdpQTJxTXMwajZuV2k4RGs5UkREcUN0NGllNHI5dElYa01FWk9OdzB1bE5uYmliVGYtLTJOeG9wMURCODdYS194SmtuU2VlMm0wNUN6UVo1WlJmVk5seGJKaQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Ribociclib News
@@ -40,11 +40,21 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2026-12-30 <span class="news-indication-tag">cancer</span>
+2026-12-31 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
+
+---
+
+### [When breast cancer appears to progress: recognizing pseudoprogression during treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
 
 ---
 
@@ -145,6 +155,16 @@ Source: [People.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFBKUD
 <span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+---
+
+### [AI Takes Center Stage at SABCS - Breast Cancer.org](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YeFVzNU5RcWZXTUJGN3FqQ2VwX29nVmFCODhBb21RSzAyR254ZmJ5Q21Dak5XODdoLXZiMTd2RDF3Q3N4bWtyOEdiRlpaNVlDYnNzdkNBVDhlWDZlWFk5Z1dCMWttd1Q0eF9JUlF4NDJ0bWc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YeFVzNU5RcWZXTUJGN3FqQ2VwX29nVmFCODhBb21RSzAyR254ZmJ5Q21Dak5XODdoLXZiMTd2RDF3Q3N4bWtyOEdiRlpaNVlDYnNzdkNBVDhlWDZlWFk5Z1dCMWttd1Q0eF9JUlF4NDJ0bWc?oc=5)
 
 ---
 
@@ -391,6 +411,26 @@ Source: [Urology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzF
 
 ---
 
+### [Atrazine Cancer Risks Prompt California to Consider New Warning Requirements](https://news.google.com/rss/articles/CBMiowFBVV95cUxORlI4MHQ3VEQ5LXl2SENodjdnTHZHdzJlalp2LXFvU3JFMElsVDYwcDJrZGJJQ2VPNHhCNGZERG1BMGJvU3JkbmJxMTJNS3UtTDI5cjVHMVRiMWFvdW5vNmtjUzRqQzVGenctaGNSb3RPcEdMMENQTUg3alQzV2liMXNXT1A1QXdOOEtIcVFpenh5aFQ2dlFaZnRBWW56OWk5Zkdr?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxORlI4MHQ3VEQ5LXl2SENodjdnTHZHdzJlalp2LXFvU3JFMElsVDYwcDJrZGJJQ2VPNHhCNGZERG1BMGJvU3JkbmJxMTJNS3UtTDI5cjVHMVRiMWFvdW5vNmtjUzRqQzVGenctaGNSb3RPcEdMMENQTUg3alQzV2liMXNXT1A1QXdOOEtIcVFpenh5aFQ2dlFaZnRBWW56OWk5Zkdr?oc=5)
+
+---
+
+### [6 Key Breakthroughs in Breast Cancer Research in 2026 - Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PQTZod3d2UHI4RzFSWURiOGpoNm1oS3hkcG9DYWY4VmRoOHJSU1loVFpPb3BQQnBZb2VhVkNpWkh6M09uc01PNnBLUFdVOFJrblJ5b1BUR3REVVlKNDBnVGVfRkI2Sy15WFVF?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PQTZod3d2UHI4RzFSWURiOGpoNm1oS3hkcG9DYWY4VmRoOHJSU1loVFpPb3BQQnBZb2VhVkNpWkh6M09uc01PNnBLUFdVOFJrblJ5b1BUR3REVVlKNDBnVGVfRkI2Sy15WFVF?oc=5)
+
+---
+
 ### [China Approves Lunbotinib for RET-Positive Lung Cancer - Voice of Healthcare](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEdJYkdYZU5sdXkxRU8ySm5VSE5kcVliWVM4UUJNT0stdnFUNmt3Q2VPdmN5VUF4WWM0WEs0VkgtUXM1XzRZRDlGdW9Hb05YRndmYUZ3MWg4V1lkQkdJbUNXeHdTSE15UU5HamdkQ21iU1QxVWxyT3hUby1ZVVQ4QWtqa25rSW1NWkRURGxTZnlpc1ZMMGNGay1UbkM?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
@@ -498,46 +538,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5yaHo2T1Y
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [BioPharma APAC](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZElQeTc1b0YtWVpCTkRBZks0Ul91THktNzJwcFI0SFlTU3FHbk5UdFk4d1ltQTJCeWIycy16ZjVXa3Nhb2ZMSnRqdEhxSDdVRXNtZVk1QWREM1VCeXU5ZlBpQ252c0RFX010cVMzNmw5TXdkS3hPNkR0TjE4QTZpajR3U3p1LUZ1UHV5TzVVRWRjdE5ISG1SYVU5c3BoZWZvWE92ZXUtYUh6TDBzTDVIMWxBT1pmSElRMWQ1UDlYbHRMQ0lLTHA2eQ?oc=5)
-
----
-
-### [Five Under 5: Top Oncology Videos for the Week of 12/27](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOTAtakFIazB3eEJLZ1RFaWlmNXhNSmVhcHFHeUZfZnNfZjA5R0FrZ2gwUEtHNExRM2pjSmZ3QmgyM3VUcHp4bnBraUM4VWxXZFQyTE5QMktidlBiWXFPSUFFTkxURzdhQjlfSjd6VkNqeUhrTFB2Q18zcDdYQ0lhOVJDNWdyZzV1cW1Z?oc=5)
-
-2026-12-27 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOTAtakFIazB3eEJLZ1RFaWlmNXhNSmVhcHFHeUZfZnNfZjA5R0FrZ2gwUEtHNExRM2pjSmZ3QmgyM3VUcHp4bnBraUM4VWxXZFQyTE5QMktidlBiWXFPSUFFTkxURzdhQjlfSjd6VkNqeUhrTFB2Q18zcDdYQ0lhOVJDNWdyZzV1cW1Z?oc=5)
-
----
-
-### [Sunisha Arora: Top 10 Pediatric Hematology-Oncology and BMT Papers of 2026 Through an Indian Lens](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DVHdZSHdRZEtOMU13Vmc3VVhnTjR4RDc2RGVIWjVoa0FLNERfb09seWt3NlNfSzd1ZUhscmdPeGQtVXFBSENaOHRYUi0zaXRPM1lFcl85RS1SeE9TMGc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DVHdZSHdRZEtOMU13Vmc3VVhnTjR4RDc2RGVIWjVoa0FLNERfb09seWt3NlNfSzd1ZUhscmdPeGQtVXFBSENaOHRYUi0zaXRPM1lFcl85RS1SeE9TMGc?oc=5)
-
----
-
-### [MIT President Sally Kornbluth Cancer Paper Faces Data Allegations](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMVNWTXg1VVNXcWgtd3VpSWdPT1QzRWFldTMxb3g3VTk0Y2lYT2Y1anZZNGlLWUJ2T3ZjY19mTlR2R1l1SXRiY1JoSmZFMWtmSDBUSlJRR2RxOWNRUW9VSDdXUVFUeHgxLUZSRTBqeTVLVDdsb1FDNlI5anA1RW16REZoOG81ZUxyR0JZUmdVRFBhQU9DRi1ZQzNuZVE3TDNrTXNPQWpwaERCdG85Z1pDTmpFa1hOX1ZqblJ0b1ZsYmNnelVzWlVKbA?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [ClashReport](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMVNWTXg1VVNXcWgtd3VpSWdPT1QzRWFldTMxb3g3VTk0Y2lYT2Y1anZZNGlLWUJ2T3ZjY19mTlR2R1l1SXRiY1JoSmZFMWtmSDBUSlJRR2RxOWNRUW9VSDdXUVFUeHgxLUZSRTBqeTVLVDdsb1FDNlI5anA1RW16REZoOG81ZUxyR0JZUmdVRFBhQU9DRi1ZQzNuZVE3TDNrTXNPQWpwaERCdG85Z1pDTmpFa1hOX1ZqblJ0b1ZsYmNnelVzWlVKbA?oc=5)
-
----
-
-### [FDA Oncology Roundup: December 2026 Approvals and Submissions - Targeted Oncology](https://news.google.com/rss/articles/CBMidkFVX3lxTE9IQTdXYmNWZDgxdFpLa1N0VG5HSC1ZeTVkbkl5TzZQbkVSWUE1YU9KdV9uRFRoNi04UDZwUHFtMmhRWkVlNmNhcWZKY09ielMweHQ2d2E5OWFubXpWQ250bXN1U1pycmRIT0pFYmVUZWhlN29pR1E?oc=5)
-
-2026-12-27 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMidkFVX3lxTE9IQTdXYmNWZDgxdFpLa1N0VG5HSC1ZeTVkbkl5TzZQbkVSWUE1YU9KdV9uRFRoNi04UDZwUHFtMmhRWkVlNmNhcWZKY09ielMweHQ2d2E5OWFubXpWQ250bXN1U1pycmRIT0pFYmVUZWhlN29pR1E?oc=5)
 
 ---
 

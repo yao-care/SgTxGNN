@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Trastuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab?">
-<strong>Trastuzumab</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
+<strong>Trastuzumab</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Trastuzumab brengitecan enters phase 3 trial for HER2-expressing metastatic urothelial cancer - Urology Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjh0Yjh0WDJmQlpkWnpfT3VfQ2ZIMXJtb0NOUmtEeHVXal9valZxWUxrcUVDQVZyZkJ4eENSZ282cmkxS2VIdFRYM0lMQ1lhbVJtVlo4ZFptQmRNc1Azc3VkbWUtTE5ua2owT3FLNUdoSGNrR3lHQUZEWUhXcmdPY241OTlHanR0dE1ORFRwNFI2SGFtcGc0QzZGOEFzVmUycVRIck95WlJUUWo2WnlVMk5SeG82MXp4U1BHOUkwbHZPR1JSRlE?oc=5)
 
@@ -87,16 +87,6 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQen
 <span class="news-basis">Link: “Kaposi sarcoma” → predicted indication “human herpesvirus 8-related tumor” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPMFc3TmtqN0dIX29PSzVhTW1KOC1fMGJrM1N5TzByWXFUYkxqblJrVEo0TmFrYVJ1VWlYN1ZhTzhDZnBoenp5MHJCNHNGUWNJZE11SzdwcjFIOV9qWWtmdXNWLVJzOWh1X3AyVi1kVHA4UUhJQjVrRWxkNE10NXdBZVdFRWF0STFiZGQ2ZE01WGlzdU43ZDZFZlZkLWNZOEFod0hOcUJpTmpxWHRJN0E0djlBbTBOd0VSUEpxWFJyT3dlWXI0NW1fZ3IxeTZUbzZhN1pObm54b1NESkxiVnRXb05GakdCb0xXcEhCanpKS0d5T0gwbzI1NHliX0g2V1drV1FvYklySEZ0SVRhdF82VTA0NTU0Undw?oc=5)
-
----
-
-### [T Cells Infiltrating Kaposi Sarcoma Tumors Target Lytic Viral Antigens](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHg2cXZTNjZKYms0U20yeGVUSzBEblI5dTBiYnkxSzNsdlJVMDJNaElMTjFieXlGWWFWc081VWZnUFlzZWxpcWNWR0VQcFBzckFBLUlzX0xqR0FxN1ZXOVZhb2doNFZIWmk1NXZQTnJJOUxCTjVhODg5enRUX3ByVnM2UVRUdlE0TE9kMHZUaThBbTRfUWNuNlVuRQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Kaposi sarcoma</span>
-
-<span class="news-basis">Link: “Kaposi sarcoma” → predicted indication “human herpesvirus 8-related tumor” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHg2cXZTNjZKYms0U20yeGVUSzBEblI5dTBiYnkxSzNsdlJVMDJNaElMTjFieXlGWWFWc081VWZnUFlzZWxpcWNWR0VQcFBzckFBLUlzX0xqR0FxN1ZXOVZhb2doNFZIWmk1NXZQTnJJOUxCTjVhODg5enRUX3ByVnM2UVRUdlE0TE9kMHZUaThBbTRfUWNuNlVuRQ?oc=5)
 
 ---
 

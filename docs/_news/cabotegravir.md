@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabotegravir. 5 predicted indications."
 permalink: /news/cabotegravir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Cabotegravir News
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Cabotegravir with the latest
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [Hoodline](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5)
+
+---
+
+### [Nurse-Led Hypertension Care Improves BP Control in Nigerian Patients With HIV](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHlZX3QtMGtMTnhQb21QR0ZxbHdzRVhZN3NMTXlOTDlfWWNaYS1BcVFMVjBaWG56am4xRGZEZ1R5TFd5SjlyWExMWVVkV29ucEdDdllLeVhNLVgyNGpfUFB2b0llanhSdzBXZk5yMnJ6blBLN2FlRjdBT051UUpTblZMWGZmVzBQcTluZHVnYUtlNmNrel9TMTZEQnQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [TCTMD.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHlZX3QtMGtMTnhQb21QR0ZxbHdzRVhZN3NMTXlOTDlfWWNaYS1BcVFMVjBaWG56am4xRGZEZ1R5TFd5SjlyWExMWVVkV29ucEdDdllLeVhNLVgyNGpfUFB2b0llanhSdzBXZk5yMnJ6blBLN2FlRjdBT051UUpTblZMWGZmVzBQcTluZHVnYUtlNmNrel9TMTZEQnQ?oc=5)
 
 ---
 
@@ -126,6 +136,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPc
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+---
+
+### [Russia Faces HIV Crisis as Officials Fail to Report the Virus Is a Leading Cause of Death](https://news.google.com/rss/articles/CBMimAFBVV95cUxPMEpHdmJqbmlRaC13N2I1QTVDM3l2TjVTUUU4eFBka0xGYXctdFdMZXd4bE5sejJhdkVsbUVIdWFQUmJWWHV5VWJ0dnd4Y0lkb0prdDEzeTRUVzdFMi1Nb1Nod2NzSHZYMlpCbnM5X0M5Rk05cGtISDNQbnlfak1Td1pDNHduNWRHUmZReEJ2WVdaaDNmS2xKdA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hiv” → original (approved) indication</span>
+
+Source: [POZ](https://news.google.com/rss/articles/CBMimAFBVV95cUxPMEpHdmJqbmlRaC13N2I1QTVDM3l2TjVTUUU4eFBka0xGYXctdFdMZXd4bE5sejJhdkVsbUVIdWFQUmJWWHV5VWJ0dnd4Y0lkb0prdDEzeTRUVzdFMi1Nb1Nod2NzSHZYMlpCbnM5X0M5Rk05cGtISDNQbnlfak1Td1pDNHduNWRHUmZReEJ2WVdaaDNmS2xKdA?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [Newsweek](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWVlT1BH
 <span class="news-basis">Link: “hiv” → original (approved) indication</span>
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
-
----
-
-### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
-
----
-
-### [HIV and Cancer: The Hidden Burden Beyond AIDS](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hiv</span>
-
-<span class="news-basis">Link: “hiv” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
 
 ---
 

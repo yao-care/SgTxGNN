@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Micafungin. 1 predicted indications."
 permalink: /news/micafungin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Micafungin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Micafungin?">
-<strong>Micafungin</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
+<strong>Micafungin</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Micafungin with the latest h
 <p><a href="{{ '/drugs/micafungin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Varied Thrush Spotted at Jacobus Park in Wauwatosa, Wisconsin](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0JaX2J5eTdvLUt2QlZrX05VNFlGWVdYY0dxMmxGWmd0SllNb004S3A0dmlNbVZwQWR2MUpmZVJacGZhbFphXzBzWk5mdFBrenVnWVV1ZERITWNZVDlxLWRuNjNlYzRoelozRGtoNzNBU0h1bmdRdmVNSGk4clR1OXlRX2xqVjU2eXZhZXZWZ2FGbGdQME9NU3BpNFRsTlpGM1lEbEtzSUc?oc=5)
 
@@ -152,16 +152,6 @@ Source: [Artsy](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zc1VaTmh3TWk
 <span class="news-basis">Link: “thrush” → original (approved) indication</span>
 
 Source: [National Park Service (.gov)](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdkt0T0FpNkcyQUVTeThaQjBqSDVpT1BjZFJkSnJHbWdpVHAxQkNZa0JXMm8xakFnVUZ2dUZfLUd1emZzV0tJQjVCSTdyOGRVaV9SSmRsZFphdGpwTTR6TEJXZnVzOXQtREdLUDI2bnh1R3RNaldkS1h2OEgzLV90ald2QnBKYWY4bXBOY2hCYk51QllVZy1n?oc=5)
-
----
-
-### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Amphotericin B</span> <span class="news-indication-tag">candidiasis</span> <span class="news-indication-tag">invasive candidiasis</span>
-
-<span class="news-basis">Link: “candidiasis” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 
 ---
 

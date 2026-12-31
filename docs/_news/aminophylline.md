@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aminophylline. 9 predicted indications."
 permalink: /news/aminophylline/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Aminophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Aminophylline?">
-<strong>Aminophylline</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
+<strong>Aminophylline</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Aminophylline with the lates
 <p><a href="{{ '/drugs/aminophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+---
 
 ### [LeBron James’ Sciatica Highlights a Painful Condition Many Men Experience - Men's Journal](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUFpWWEF4UGw3RE0xc2txYnlVQ1VXc0hERnBROVIwZEE0dFh0RFlQU1V0QXMzWTYtTmJLNlFjczVRMkhWY1MyN0RzQy1rSzFNaV90TXU1eUM4cTVXc3hPLW5DQkZ2dHlKSE5XdFlLd1JVTm9NeXQxSVJ2Z3JQM1FjYjJJZGZDcmd4Wmg2d01DMjRHTVUyWmFpY2E5VXFobU9QVHNTUk9FWkFGLU0?oc=5)
 

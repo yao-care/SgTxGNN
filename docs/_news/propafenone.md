@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Propafenone News
@@ -147,6 +147,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY
 <span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMihgFBVV95cUxPYWxRaVQwOXF3cFEwUzN2a3h4MnlhNWVFSWMyajRnb3d2MDFQT09rclV5TXpuUk1uVUxhb3FyWE9jMXVxR19iSUJhVTdjN19ZWlNyY05YRWRDXzdXQjBqeURxQl9lQmRZNVNYcDBUS2pmLWFVOHBzSVRmbzI3aGFvYUF3VmJNQQ?oc=5)
+
+---
+
+### [Top 5 Most-Read Heart Failure Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMie0FVX3lxTE91azItN1BTYjJ2eHZUdFlRTFRlWWlqWkQ2VE9jRWhkTGdYc3B0VlFHVEdRa0x4Z3BYRmxTZkVwdlhLWjFPZUZRZHB5bWIteGhuUTEyT3YyTDFYb1l4VHhlYUJ5TDE1WWhQQ0VfLVI5TXB6QlQxWHZRMTVHMA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMie0FVX3lxTE91azItN1BTYjJ2eHZUdFlRTFRlWWlqWkQ2VE9jRWhkTGdYc3B0VlFHVEdRa0x4Z3BYRmxTZkVwdlhLWjFPZUZRZHB5bWIteGhuUTEyT3YyTDFYb1l4VHhlYUJ5TDE1WWhQQ0VfLVI5TXB6QlQxWHZRMTVHMA?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi1AFBVV95cU
 <span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
-
----
-
-### [63-year-old woman with congestive heart failure at Mellon Rd, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
 
 ---
 

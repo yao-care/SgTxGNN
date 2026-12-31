@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "uric acid (gout) News"
+title: "hyperuricemia (gout) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about uric acid (gout). 39 articles, 13 related drugs."
+description: "Health news about hyperuricemia (gout). 40 articles, 13 related drugs."
 permalink: /news/gout/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
-# uric acid (gout) News
+# hyperuricemia (gout) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about uric acid (gout)?">
-<strong>uric acid (gout)</strong> currently has <strong>39 news articles</strong> and 13 related drugs.
+<p class="key-answer" data-question="What news is there about hyperuricemia (gout)?">
+<strong>hyperuricemia (gout)</strong> currently has <strong>40 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “uric acid” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “hyperuricemia” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -47,7 +47,15 @@ This page brings together the latest health news about “uric acid” and lists
 </ul>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Hyperuricemia is significantly associated with elevated carotid intima-media thickness in adolescents](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
+
+2026-12-29
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
+
+---
 
 ### [Experts guide eating oatmeal for people with high blood fat and uric acid](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmZCQXcwSG9jbFZEM3Rmckd6Si02SWN5ZzBPUWVqdjM4aV90LTJJQ0FZS0xWcy1Fdzd1cXZGeDlGbmpXYnVJb1c0RGdKNUpYYWN4ZkhpMjdpQTJxTXMwajZuV2k4RGs5UkREcUN0NGllNHI5dElYa01FWk9OdzB1bE5uYmliVGYtLTJOeG9wMURCODdYS194SmtuU2VlMm0wNUN6UVo1WlJmVk5seGJKaQ?oc=5)
 

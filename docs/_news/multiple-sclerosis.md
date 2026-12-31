@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about autoimmune (multiple sclerosis). 50 articles, 4 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # autoimmune (multiple sclerosis) News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “autoimmune” and list
 </div>
 
 ## Related News (50)
+
+### [Autoimmune Myositis: Advances and Unmet Needs | Rare Diseases Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+2026-12-29
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+---
 
 ### [5 honest answers on autoimmune disease and pregnancy - Rolling Out](https://news.google.com/rss/articles/CBMifkFVX3lxTFB6Q2g2bmNrMGR4QmUzaE5idkF0REQyNy1VLWlLVG5rcnZ1TzRockhFWnFhQ2liTFVFdXUyall3NEhsMEIzUE1WdjhCZl9Kam1xbnRnM19WOGo0NlpqcGxGanFWSGxva21yQm9JZzZneEtsdjlqamZUS2pkYVc1QQ?oc=5)
 
@@ -422,14 +430,6 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSkR
 2026-12-16
 
 Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0V1czdqOEJMLTllUnJrejlxYWs0WUU3MjRHc1pSLTNQazhnQWNpS1NsQWJmWVFYNUdfdEFMeVZySTBCTGFXYjc1UW1uN3NZOThrWGpNSG5mWTlpcUN4ZmFaTVFKa2gxbXZzNWJ5bTdnTEdFNTFqQkRzZ052NnBINjRxWWc1RkxPdmRMYjgzRFV2dXY5VmxpUTgxWDNjUFB1SVI2cVpKSndjZVI3OXg3WkVVMm5JRzdX?oc=5)
-
----
-
-### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
-
-2026-12-16
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
 
 ---
 

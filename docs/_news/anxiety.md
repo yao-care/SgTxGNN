@@ -3,9 +3,9 @@ layout: default
 title: "panic (anxiety) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about panic (anxiety). 44 articles, 2 related drugs."
+description: "Health news about panic (anxiety). 43 articles, 2 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # panic (anxiety) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about panic (anxiety)?">
-<strong>panic (anxiety)</strong> currently has <strong>44 news articles</strong> and 2 related drugs.
+<strong>panic (anxiety)</strong> currently has <strong>43 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “panic” and lists the
 </ul>
 </div>
 
-## Related News (44)
+## Related News (43)
 
 ### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
 
@@ -392,14 +392,6 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMT
 2026-12-02
 
 Source: [SIDE-LINE](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IU0taRXdISi1TaUY4eC13aDE0anJiSWduS1h2aHV4bDJGRUtpZ3Uza3UxSTFKUXNueVpqMXQ4RTJPeElzOFZuV19CUDJrcndNUmNKbnhaaURTUFZBODNqMVRGMA?oc=5)
-
----
-
-### [Duchenne Muscular Dystrophy and Anxiety: 7 Ways to Cope - Everyday Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1Zhd0YzZ3RIVTZsUk5paUtkN2FoamhaSmxtWnVLX0g0MUZCcHJnaGhsb1J2ZjNvMHlsQXhDd2xLTjJWYjNIZXJGOW1COWcyajE4U1pZLV9qTjZtSGxRVllEbmhDNElmYXVDRUk4TlA3ZXgweEIwVW1hMnZ5NlM1T3YwZEM4Y3YzcjlfQUVRcnlDMkpTUlo1Tw?oc=5)
-
-2026-11-30
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1Zhd0YzZ3RIVTZsUk5paUtkN2FoamhaSmxtWnVLX0g0MUZCcHJnaGhsb1J2ZjNvMHlsQXhDd2xLTjJWYjNIZXJGOW1COWcyajE4U1pZLV9qTjZtSGxRVllEbmhDNElmYXVDRUk4TlA3ZXgweEIwVW1hMnZ5NlM1T3YwZEM4Y3YzcjlfQUVRcnlDMkpTUlo1Tw?oc=5)
 
 ---
 

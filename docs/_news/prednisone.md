@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prednisone. 9 predicted indications."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Prednisone News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 </div>
 
 ## Related News (50)
+
+### [Autoimmune Myositis: Advances and Unmet Needs | Rare Diseases Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">autoimmune</span> <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+---
 
 ### [5 honest answers on autoimmune disease and pregnancy - Rolling Out](https://news.google.com/rss/articles/CBMifkFVX3lxTFB6Q2g2bmNrMGR4QmUzaE5idkF0REQyNy1VLWlLVG5rcnZ1TzRockhFWnFhQ2liTFVFdXUyall3NEhsMEIzUE1WdjhCZl9Kam1xbnRnM19WOGo0NlpqcGxGanFWSGxva21yQm9JZzZneEtsdjlqamZUS2pkYVc1QQ?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiigJBVV95cUxNZ0t4bG1rSV
 <span class="news-basis">Link: “neurological” → original (approved) indication</span>
 
 Source: [International Business Times](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MYi1BeGxad0xaTVI1U2VIcUljTjlQb01uSTNkVHlpaEdrOTRITFZjdERsbE5Yb1RlbHlzT0ZOcWNGTlhxUE81aXFjU3JNb3M2N0dNVjlNTGk2b29mNXdfTGVKc1Y?oc=5)
-
----
-
-### [Boston Forum Focuses on Progression Independent of Relapse Activity in Multiple Sclerosis](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXF0WXNDQndSakdTM1luR1NBYWpaajNWQ1pSVkVoTEVaQ3IxN0FWSTlEZi1BTFVHVWRyNUVTdjNRLTV1R0ZfV3hCRERJVmFpb3hXeFh4ZTRucmhRVlNHSDhWVTUzaXlWR0FHUmJjamZNY0RYbW1KTEhPdlNrWTR2WVpGVWM3OHB5QjB6bVNsNFg1bm1PLXVaelNHeGpwTXky?oc=5)
-
-2026-12-18 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [NeurologyLive](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXF0WXNDQndSakdTM1luR1NBYWpaajNWQ1pSVkVoTEVaQ3IxN0FWSTlEZi1BTFVHVWRyNUVTdjNRLTV1R0ZfV3hCRERJVmFpb3hXeFh4ZTRucmhRVlNHSDhWVTUzaXlWR0FHUmJjamZNY0RYbW1KTEhPdlNrWTR2WVpGVWM3OHB5QjB6bVNsNFg1bm1PLXVaelNHeGpwTXky?oc=5)
 
 ---
 

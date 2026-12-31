@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Bosentan News
@@ -41,6 +41,86 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Hypertension Counseling Shows Little Measurable Effect on Gut Microbes](https://news.google.com/rss/articles/CBMimwFBVV95cUxObEtDeGlxVVF0Q01mcDhYUjZJVDNZRWYxMmVjUUlOTFVDVWxPVE92UGE4VEtyWTY0THdWYVVKdHNXRDhXUWpFZmtLNFpmdDhaQjZiQVA0S21EaV9pRTZta051dW9lTDY2eUUyMzFveGtSY1ZIUWpEY3JaZXhpOUFiSENNNWJsR3g0SERVQUpMZEhmUzhtRm5EYmw2OA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxObEtDeGlxVVF0Q01mcDhYUjZJVDNZRWYxMmVjUUlOTFVDVWxPVE92UGE4VEtyWTY0THdWYVVKdHNXRDhXUWpFZmtLNFpmdDhaQjZiQVA0S21EaV9pRTZta051dW9lTDY2eUUyMzFveGtSY1ZIUWpEY3JaZXhpOUFiSENNNWJsR3g0SERVQUpMZEhmUzhtRm5EYmw2OA?oc=5)
+
+---
+
+### [Local drug production could cut cost of hypertension medicines from N30,000 to below N2,000 — May & Baker CEO - Tribune Online](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVWh4RWJIdmw2NWV3LWhWSm93UTNvTkdiQ1FmYmk1bEk2Q0tSZEFNbXNhSi1md3lUUGJ0VDVJcmFlMGZyZmgwdlJFUXJ0Y1ZQLVFoTVA0Zlh0Nnk4NmhxUXpWV0dmYzZhbHRWVVo4bjZlV0JUMUFiamR0TWJCQkVDdlh2OW1CRzQwZDkxZjdaaHBzMGJKM0xLeTdZeFA1V1hfN25XZlVNWk9LTVd2aVM3dk9LRGlrdlF4TUZkamhkbjFNalI5Z0pXMHlCdzk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Tribune Online](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVWh4RWJIdmw2NWV3LWhWSm93UTNvTkdiQ1FmYmk1bEk2Q0tSZEFNbXNhSi1md3lUUGJ0VDVJcmFlMGZyZmgwdlJFUXJ0Y1ZQLVFoTVA0Zlh0Nnk4NmhxUXpWV0dmYzZhbHRWVVo4bjZlV0JUMUFiamR0TWJCQkVDdlh2OW1CRzQwZDkxZjdaaHBzMGJKM0xLeTdZeFA1V1hfN25XZlVNWk9LTVd2aVM3dk9LRGlrdlF4TUZkamhkbjFNalI5Z0pXMHlCdzk?oc=5)
+
+---
+
+### [Geographic Overlap in Maternal Hypertension and Preterm Birth in Mississippi, 2021–2025 - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lcGxSR2pOZ1NxREVuOURWT2NyT1BPZUE2UlZSQ2NyR3FlcVpvNndvd0FlTXZ4RjFaLTgwWEdlSmhjcTNTUmFoS0xlOWVYb19TQlNLQUJyU1NwOUU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lcGxSR2pOZ1NxREVuOURWT2NyT1BPZUE2UlZSQ2NyR3FlcVpvNndvd0FlTXZ4RjFaLTgwWEdlSmhjcTNTUmFoS0xlOWVYb19TQlNLQUJyU1NwOUU?oc=5)
+
+---
+
+### [The FDA lists 61 novel drug approvals in 2026, including treatments for weight management and hypertension - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLThvRF9VLW1sNkc3U1FhZXpqbGNWWVlBT2xOQnNZVVkwZk5XOWtMVktkTkVvUTEtSl9CVFJRNHRvOXFLLVpib0JrR211WUhjVENhUWF6SFhQdTlTb0xtTkM5V250dEUyTUJUbVpmcWVXS2E2RDVxS2d3LXB5M0xfb3JVbE1XRDJaX3lHQlBCbDNteW10OTdYZXBKUWxwTmJWTERkbXEySVpiQ1VMckFGeEkzaEdXUXNCNnJ6di1ST0hZcHR1VW5OYzROQUlXRm9DbVc2Zg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLThvRF9VLW1sNkc3U1FhZXpqbGNWWVlBT2xOQnNZVVkwZk5XOWtMVktkTkVvUTEtSl9CVFJRNHRvOXFLLVpib0JrR211WUhjVENhUWF6SFhQdTlTb0xtTkM5V250dEUyTUJUbVpmcWVXS2E2RDVxS2d3LXB5M0xfb3JVbE1XRDJaX3lHQlBCbDNteW10OTdYZXBKUWxwTmJWTERkbXEySVpiQ1VMckFGeEkzaEdXUXNCNnJ6di1ST0hZcHR1VW5OYzROQUlXRm9DbVc2Zg?oc=5)
+
+---
+
+### [Nurse-Led Hypertension Care Improves BP Control in Nigerian Patients With HIV](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHlZX3QtMGtMTnhQb21QR0ZxbHdzRVhZN3NMTXlOTDlfWWNaYS1BcVFMVjBaWG56am4xRGZEZ1R5TFd5SjlyWExMWVVkV29ucEdDdllLeVhNLVgyNGpfUFB2b0llanhSdzBXZk5yMnJ6blBLN2FlRjdBT051UUpTblZMWGZmVzBQcTluZHVnYUtlNmNrel9TMTZEQnQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">hiv</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [TCTMD.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHlZX3QtMGtMTnhQb21QR0ZxbHdzRVhZN3NMTXlOTDlfWWNaYS1BcVFMVjBaWG56am4xRGZEZ1R5TFd5SjlyWExMWVVkV29ucEdDdllLeVhNLVgyNGpfUFB2b0llanhSdzBXZk5yMnJ6blBLN2FlRjdBT051UUpTblZMWGZmVzBQcTluZHVnYUtlNmNrel9TMTZEQnQ?oc=5)
+
+---
+
+### [Alembic Pharma gets USFDA nod for injection to control blood pressure in severe hypertension - ET Manufacturing](https://news.google.com/rss/articles/CBMilwJBVV95cUxQME93V21ycFMyQnhNZjdyUFRFTmoyaEFNRklaZzU2a0R1Tkl5eDdaQmUyWXRObVJCWU5fNElHV0cwYl9LdmFyVk9fZ2tqc1JZLWplQnVyMEY4ZVlNdzU2QlBIQVk5NmhwbmVIZWM2clBtVl9lZ0RFdXM4aFZRR0VsTUVsWlhLaUpNaTFYMHFSMGtKSktkU2w1Mk1oemppUTNJcUN3QkpWVW1pWWttZHJ6Mm5kT1ZmVTExLXZTS1EybVFEMzQ4ai1saEswWUp5ZURrMmRGTmlNVnh6WEV1VDdjR2JnU0pjVjNlQXl0eWRNSzQzV1NKM19mbUwybnpud01JdnZ5MUNCSURfTVRBLVhwcW5sN2ZTblXSAYcCQVVfeXFMUGVSeUdnSXpZaTFiT2huSmZzR1FTS0d6Y0NzSWx1dVRORENoRGJEdXdWRWpxeU5RN3pjdFJUc05nVFN2X0l6cThMRkMtVHdjR2Q4U09sd2NyOGpDY0ozdjhFQVI3YmFJV21UNW0xajBsY2E5Z3JQRVFtNFF3ZW9mNi1pb3p3NTlLRzQzVnc1b1VyYjdhcjJOeFpLS0NyZWtqSml3WW5TeWI3ODV5Q3JUUUtwZENGMGJfSExkRWdUaUlib3pEZ0Nualc5NGFzV3pnTk14c05qQWRuZmpNUDBHNnhxeExnTmZ5em1mUUZtYWtMd0IxYnFnRXY2d0xJeFRBZ1ppQ1F0QTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMilwJBVV95cUxQME93V21ycFMyQnhNZjdyUFRFTmoyaEFNRklaZzU2a0R1Tkl5eDdaQmUyWXRObVJCWU5fNElHV0cwYl9LdmFyVk9fZ2tqc1JZLWplQnVyMEY4ZVlNdzU2QlBIQVk5NmhwbmVIZWM2clBtVl9lZ0RFdXM4aFZRR0VsTUVsWlhLaUpNaTFYMHFSMGtKSktkU2w1Mk1oemppUTNJcUN3QkpWVW1pWWttZHJ6Mm5kT1ZmVTExLXZTS1EybVFEMzQ4ai1saEswWUp5ZURrMmRGTmlNVnh6WEV1VDdjR2JnU0pjVjNlQXl0eWRNSzQzV1NKM19mbUwybnpud01JdnZ5MUNCSURfTVRBLVhwcW5sN2ZTblXSAYcCQVVfeXFMUGVSeUdnSXpZaTFiT2huSmZzR1FTS0d6Y0NzSWx1dVRORENoRGJEdXdWRWpxeU5RN3pjdFJUc05nVFN2X0l6cThMRkMtVHdjR2Q4U09sd2NyOGpDY0ozdjhFQVI3YmFJV21UNW0xajBsY2E5Z3JQRVFtNFF3ZW9mNi1pb3p3NTlLRzQzVnc1b1VyYjdhcjJOeFpLS0NyZWtqSml3WW5TeWI3ODV5Q3JUUUtwZENGMGJfSExkRWdUaUlib3pEZ0Nualc5NGFzV3pnTk14c05qQWRuZmpNUDBHNnhxeExnTmZ5em1mUUZtYWtMd0IxYnFnRXY2d0xJeFRBZ1ppQ1F0QTA?oc=5) · [BusinessLine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMXIzb2ViN19EX3B1bXU0Z21abTgyTnNxZFJ4c01Qb1o3UHdCMC1RU1pxOVQwb1hzbnNGQTA1U1d4VjFYQlBobHFNcS1QdERBbVdyYXY0Z05uNTdlTVluMnJlT3lWS29TOHFXMFAwai1yZHVZT1doUTM4dHFXRkVlRXNfSzRnZFFDM3E4Znl3OHVXVjNzNlVpamx1RGV5TFViS1pXa2dkZC02a0ZHN0RBYV9xWUdvNEE0M1Noa1FJNlByYmlwcFR1WXJKVzZySjdaN3lrcS0xTGlvb3JKS3lneTgwY3lwQUdYYWpqUXdEeErSAfcBQVVfeXFMTnFBdVFtczFfVUJGVkZ6YXVvMFdpbFotSngyVWhZV2hwOWdGNzB4a3VnQTBpVC1jTndSVWRYVi1kMHNnU1dUMHNBd3BGbGt3RnUycDFxQVB3UExJWFdzUTkzX0ZUMjJrc0YySHByc1RXaU91MHFIcy1KVnpyQS1oSjk0dmZkTHJvbDBkc3RFcC04VG0xanlsZjUwUm50YjZSWWZLV1QzckhqWHV2TFdBazVvcXZhODgyQTJZYmw0UkI2T0RIVGRWZm9jYVlldXVvRmxlLU9yaEwtTmZKeG5BRThtNFBtc0QwbGtVX1loekYzc1ZMZllVUQ?oc=5)
+
+---
+
+### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+---
+
+### [Hyperuricemia is significantly associated with elevated carotid intima-media thickness in adolescents](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hyperuricemia</span>
+
+<span class="news-basis">Link: “hyperuricemia” → predicted indication “gout” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
+
+---
 
 ### [Adverse Childhood Experiences Linked to Self-Reported Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
 
@@ -459,86 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQU
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
-
----
-
-### [Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
-
----
-
-### [PFAS Mixtures Linked to Hyperuricemia in a U.S. Adult Survey](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2liMG5wek5tUnZpLTkwdmNzbHNOU010dU5IVWE4elVxN3NCRkR0bTZxVFhvX2t6MUw2Y0xhWGVSMWlqYmd3UE01YWpOX2F5cnNUN1k1aURSLTA0MEpGeDFOdVVvQ1B6b0NyVEhjTnF2Q084N2NydDVRdDZZOXQwenE0WF9NZW9jRWY1Wg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hyperuricemia</span>
-
-<span class="news-basis">Link: “hyperuricemia” → predicted indication “gout” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2liMG5wek5tUnZpLTkwdmNzbHNOU010dU5IVWE4elVxN3NCRkR0bTZxVFhvX2t6MUw2Y0xhWGVSMWlqYmd3UE01YWpOX2F5cnNUN1k1aURSLTA0MEpGeDFOdVVvQ1B6b0NyVEhjTnF2Q084N2NydDVRdDZZOXQwenE0WF9NZW9jRWY1Wg?oc=5)
-
----
-
-### [Study Links Body Composition and Fatty Liver Through Uric Acid, Insulin](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
-
----
-
-### [Woman with hypertension and eye pressure near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">eye pressure</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
-
----
-
-### [Food Is Love, Food Is Culture, Food Is Medicine: AstraZeneca Catalyzes Collective Action on Hypertension in New Orleans - AstraZeneca US](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQ1ViZEZGR2Y1M3BhZC1IWmFxakhfcUs3Z0FWcEhhRHVUQ1ppcmFwRGljc2FQTkNmcG5RWlVFS0s3RmZNSHl5OXhTRE82NVZQSlJ3Z3J0U05sdDcwb3k4cVY2cXBZTUxvVUEwU3JEdW5ROUFkQlVJQ19WX000Qm9ZbHowUTBwZ2FneFdGQzJYWGZISzBTOHpoUElzRmh3YjgtTzlfdG1LamhVWDFwZF82SVRzQzd5VE1GWlUyLTJKNDhSUC1EX2RPYXZVenNrZTdZWnQ2WHVwZEVTWDEzS1JOSEYwVEg2c3VuSlUyeHJyY3JuUmZvOHZmZmxFR05TbEJGVU0xNmJyZ25UbV9NSm80NQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [AstraZeneca US](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQ1ViZEZGR2Y1M3BhZC1IWmFxakhfcUs3Z0FWcEhhRHVUQ1ppcmFwRGljc2FQTkNmcG5RWlVFS0s3RmZNSHl5OXhTRE82NVZQSlJ3Z3J0U05sdDcwb3k4cVY2cXBZTUxvVUEwU3JEdW5ROUFkQlVJQ19WX000Qm9ZbHowUTBwZ2FneFdGQzJYWGZISzBTOHpoUElzRmh3YjgtTzlfdG1LamhVWDFwZF82SVRzQzd5VE1GWlUyLTJKNDhSUC1EX2RPYXZVenNrZTdZWnQ2WHVwZEVTWDEzS1JOSEYwVEg2c3VuSlUyeHJyY3JuUmZvOHZmZmxFR05TbEJGVU0xNmJyZ25UbV9NSm80NQ?oc=5)
-
----
-
-### [Link Between Hypertensive Disorders of Pregnancy, Long-Term CV Risk Varies by Ethnicity](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQlZiaEs3LUZUY0g2bTF5NHZiVkItTGNYbmRTek5MU3FQWXo5U2lQNnBUWVJBaGQzOUJmU2RBbUk3a3ZTeDU3V2JhVTBhdnVHTHEwd1NESHZNSlJ6MVlybXR1Vi1jX2NjNHkxclJPOE93VklYTzFtX19sQkx6d2VwWS14bzI1V21iYVdlcmRxMnlxY0wzdk0wZzNqRFlnYkVVSkJNenZvQmRMbllveTQzWTdXVW8yX25xbFI5eDM4QUpQLW9Za1V2Y2M3RmZRRDhnbUV1VDFhUHJDZFIxSGlBbmZMYWNHQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertensive</span>
-
-<span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
-
-Source: [HealthDay](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQlZiaEs3LUZUY0g2bTF5NHZiVkItTGNYbmRTek5MU3FQWXo5U2lQNnBUWVJBaGQzOUJmU2RBbUk3a3ZTeDU3V2JhVTBhdnVHTHEwd1NESHZNSlJ6MVlybXR1Vi1jX2NjNHkxclJPOE93VklYTzFtX19sQkx6d2VwWS14bzI1V21iYVdlcmRxMnlxY0wzdk0wZzNqRFlnYkVVSkJNenZvQmRMbllveTQzWTdXVW8yX25xbFI5eDM4QUpQLW9Za1V2Y2M3RmZRRDhnbUV1VDFhUHJDZFIxSGlBbmZMYWNHQQ?oc=5)
-
----
-
-### [Can a Tailored Food Program Help Adults With Hypertension?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY01WM1FPN0VIOGpoaFBsMmtERVREY01YSExfemdObS10LTI1dHNiNlRTMGkxTVl6NWxybDgyRVVhQlJ1Wk0xZWNuWjJ4WUVoaDFpR3oybjEzTXFyQ285Vk5aUm9RTVlNQWxxQ3BrczFXRE5mOUpnYWpNb09jVDNqY2ZESGNhZ3hDd2hXVUhUWldSQzl5TmpWdlp6T0t6VC1FWFQya3dlVjFjcjQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY01WM1FPN0VIOGpoaFBsMmtERVREY01YSExfemdObS10LTI1dHNiNlRTMGkxTVl6NWxybDgyRVVhQlJ1Wk0xZWNuWjJ4WUVoaDFpR3oybjEzTXFyQ285Vk5aUm9RTVlNQWxxQ3BrczFXRE5mOUpnYWpNb09jVDNqY2ZESGNhZ3hDd2hXVUhUWldSQzl5TmpWdlp6T0t6VC1FWFQya3dlVjFjcjQ?oc=5)
-
----
-
-### [Food Contaminants Tied to Diabetes, Hypertension, and CVD Risk - Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXB5TnA3NHZaRUFFZDNaQUhNM2s4ZHFOU2lTdk5pNmxPMF9mc2FhQW92d0pXejFSMUt2Rmx5NFgtVnltWnRHUDBqOFlBZXdWUWtMZ1NRWUtmZENnYzdGZW02d3NvTEM4ZWZRTU52YnNKb0RjaE5MdkM1Y3lZRmpLZHlUcUlydzdFVDI2MU1rbFBWcXZvc2NzTlIzNA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXB5TnA3NHZaRUFFZDNaQUhNM2s4ZHFOU2lTdk5pNmxPMF9mc2FhQW92d0pXejFSMUt2Rmx5NFgtVnltWnRHUDBqOFlBZXdWUWtMZ1NRWUtmZENnYzdGZW02d3NvTEM4ZWZRTU52YnNKb0RjaE5MdkM1Y3lZRmpLZHlUcUlydzdFVDI2MU1rbFBWcXZvc2NzTlIzNA?oc=5)
 
 ---
 

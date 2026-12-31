@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifaximin. 6 predicted indications."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Rifaximin News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Rifaximin with the latest he
 
 ## Related News (50)
 
+### [Hepatitis B and C in India - GK Today](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PcGZqNURjYVkzcG02T0RGZE5vYVZ1blg5UXRkMS1FaFg5Z1R1Q3RqTERnV0lsXzZLTlFCMlgzdlVUaC1NSDNZaU5Va2NkQ2pXbE1rVE5ieldIVXFXMFZR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PcGZqNURjYVkzcG02T0RGZE5vYVZ1blg5UXRkMS1FaFg5Z1R1Q3RqTERnV0lsXzZLTlFCMlgzdlVUaC1NSDNZaU5Va2NkQ2pXbE1rVE5ieldIVXFXMFZR?oc=5)
+
+---
+
 ### [Varied Thrush Spotted at Jacobus Park in Wauwatosa, Wisconsin](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0JaX2J5eTdvLUt2QlZrX05VNFlGWVdYY0dxMmxGWmd0SllNb004S3A0dmlNbVZwQWR2MUpmZVJacGZhbFphXzBzWk5mdFBrenVnWVV1ZERITWNZVDlxLWRuNjNlYzRoelozRGtoNzNBU0h1bmdRdmVNSGk4clR1OXlRX2xqVjU2eXZhZXZWZ2FGbGdQME9NU3BpNFRsTlpGM1lEbEtzSUc?oc=5)
 
 2026-12-30 <span class="news-indication-tag">thrush</span>
@@ -50,6 +60,16 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0JaX2J5
 
 ---
 
+### [2026 Hepatitis Highlights: Top 10 Most-Read Stories on Contagion - Contagion Live](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeU4xODdYOHE4bS1IMExWZGxyTnNCeFpOSjBuZURGaHByZi1VQ1pqT3hqa0Y2X25HTXZqUFlzaGoxSjBMQ01rcHR3aW5PWFl6ZlhjZU5TVHd3aUR1bHFIRHd6YTRHdENoVnF4dUw2eW1uZ2hCM1UwZFZTYUVZRTlLRTBOUXk4TmtjUjRLd0Vn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Contagion Live](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeU4xODdYOHE4bS1IMExWZGxyTnNCeFpOSjBuZURGaHByZi1VQ1pqT3hqa0Y2X25HTXZqUFlzaGoxSjBMQ01rcHR3aW5PWFl6ZlhjZU5TVHd3aUR1bHFIRHd6YTRHdENoVnF4dUw2eW1uZ2hCM1UwZFZTYUVZRTlLRTBOUXk4TmtjUjRLd0Vn?oc=5)
+
+---
+
 ### [Birdwatchers flock to Tosa's Jacobus Park for rare (to us) sighting of varied thrush - Tosa Forward News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUndNdVdkRERrc3c3bC0zQnJrRTVaLTNPT3hWbDdtR1M5cGNSMkN2RllrUF8zS3dvd2kxdGRUTGVoblRwNXd4V1QtTms0NGp5d05XaW84NTdIb1A0SFp2VXhZQVp2TFlQTVBCUXNLMm9hVVowT212V3BaNV9kM3pyT3Q0Y0ZfZ0VxYW5xcVg4WEJka1JCcVJmS05nQnAxdXJEWkhVeTdoVkRNR0U?oc=5)
 
 2026-12-29 <span class="news-indication-tag">thrush</span>
@@ -57,6 +77,16 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0JaX2J5
 <span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
 
 Source: [Tosa Forward News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUndNdVdkRERrc3c3bC0zQnJrRTVaLTNPT3hWbDdtR1M5cGNSMkN2RllrUF8zS3dvd2kxdGRUTGVoblRwNXd4V1QtTms0NGp5d05XaW84NTdIb1A0SFp2VXhZQVp2TFlQTVBCUXNLMm9hVVowT212V3BaNV9kM3pyT3Q0Y0ZfZ0VxYW5xcVg4WEJka1JCcVJmS05nQnAxdXJEWkhVeTdoVkRNR0U?oc=5)
+
+---
+
+### [A 22-Year-Old Woman Drank About 10 Cans of an Energy Drink a Day for 2 Weeks and Was Admitted With Acute Hepatitis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMijAJBVV95cUxOdFFNSy1rd3ZwcGxYbmoxXzJyTnliZWFRSUFaNnd6b2NSU3pjbVdUUGg3V2JUV0tLWVMzVGtROFZxSGFETlNUU2pGdklQUTV5T3dWUDk5QzV1YlREbWFpZXhJVWladmc2d29yVlR5c2huc3ZfVEh6T2x5V216Z0hKcjZWT1NKTldlelZtelZwWU1hVG1CZ18wYVJMOVVCcmlMeXVxRktSeEZFQzdCY2hqbVJBN3pPZGZDMlFCMng5MFpad05NUTNLZllrNTJuRFR6TTRhODRITUVybE5ZWk5pZzVEb3M1SkhTXzdEQmxwbGh1ek1FYXpxcXRFS1VCUWdkYndMVjJVZnkwMDFn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMijAJBVV95cUxOdFFNSy1rd3ZwcGxYbmoxXzJyTnliZWFRSUFaNnd6b2NSU3pjbVdUUGg3V2JUV0tLWVMzVGtROFZxSGFETlNUU2pGdklQUTV5T3dWUDk5QzV1YlREbWFpZXhJVWladmc2d29yVlR5c2huc3ZfVEh6T2x5V216Z0hKcjZWT1NKTldlelZtelZwWU1hVG1CZ18wYVJMOVVCcmlMeXVxRktSeEZFQzdCY2hqbVJBN3pPZGZDMlFCMng5MFpad05NUTNLZllrNTJuRFR6TTRhODRITUVybE5ZWk5pZzVEb3M1SkhTXzdEQmxwbGh1ek1FYXpxcXRFS1VCUWdkYndMVjJVZnkwMDFn?oc=5)
 
 ---
 
@@ -110,6 +140,16 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMib0FVX3lxTFBEZS1lYUtCa2pT
 
 ---
 
+### [National Viral Hepatitis Control Programme, Prevention, Testing and 2030 Goals - GK Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE41Uk1KM3c4VmhGZkpheVNjWXV2WW95NWc5WlB0dVdkUDBQT1R1cERFLVlSeFB2Tnd4YVlINmwtNktfd1RDcFBfMDhDTE5FaWhNVkJGSWNtcTkwVEM4X0tXSUFfZjBEV1c3YjdNRS1GRUxzeEhX?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE41Uk1KM3c4VmhGZkpheVNjWXV2WW95NWc5WlB0dVdkUDBQT1R1cERFLVlSeFB2Tnd4YVlINmwtNktfd1RDcFBfMDhDTE5FaWhNVkJGSWNtcTkwVEM4X0tXSUFfZjBEV1c3YjdNRS1GRUxzeEhX?oc=5)
+
+---
+
 ### [CT and Clinical Model Predicts Microvascular Invasion in Hepatitis B-Related Liver Cancer](https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1VfdV9kOEVRZGtHNUQ3UHJSU0tJNjZJMG9rQVJFQUtybzlxN0VsV0gtY3I1MnZIdzc5bFVxc2pTY1JYY3hOekF3X1owY3BjSXFqTWNIWXI5Y3dfaWV5Y2VCZE9WclFrTjJWUDhwcHJQd3Zlc29FNHhlc2xEM0JTZDRzd3B3N0lLU2dGSDJDcXMtRUhOdDJTbTYxdWRiVzVuUnNoc3hKb3pCRExjblNGUUlaY0Q?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span>
@@ -147,6 +187,16 @@ Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVE5
 <span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQi1fSm5KNlRFckF6T1lQR3cwbng5ekdMclVtTDdmaHJyRXNDWk1PdEtfcXp6emlQc1FUR1NjZmdtS3BCZVZ3NDh4NUZPa2EyMDB3VjZHaExBUnA2XzlJeGJfaGJodmlzb2RPZXZqbktmUmJqOHZlOHRLbG1EMHRyaW1rUTEzX3NTeFI1UUlBdmdMNlNuTmRBRmtJV00yeWc2Vklwbm1VZHdJaUdaYVdpdGhkTmZjcHpzcHc?oc=5)
+
+---
+
+### [Active Hepatitis E outbreaks in South Sudan - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2JZYWswZFRRNGVnQTR4RHVGNXlaZkVXQko5SWVwTWRHNFZJUjg3Ni04YmNGNVZtMmlNdzRDX1F1WGFJamF6Y2wyWmd1RXZDbVNmRjY4a2NpZWRsWThEakcxWmladk9RMnV0aDJQU3E4WlVsbXpaeWNETjhQR0hlbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2JZYWswZFRRNGVnQTR4RHVGNXlaZkVXQko5SWVwTWRHNFZJUjg3Ni04YmNGNVZtMmlNdzRDX1F1WGFJamF6Y2wyWmd1RXZDbVNmRjY4a2NpZWRsWThEakcxWmladk9RMnV0aDJQU3E4WlVsbXpaeWNETjhQR0hlbw?oc=5)
 
 ---
 
@@ -487,56 +537,6 @@ Source: [Artsy](https://news.google.com/rss/articles/CBMie0FVX3lxTE92VnM4OHZiLUd
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Nasdaq](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkNlSXNiaFBURmZOOS1PSWstM054ZDlxR2dqNl85WHhwSi10RURCOWdIUW04YUdJc0JSNDdKSUpvekVOTDgzczdfZ1BiaU1xTDFFaHNBcDJFX0ZvaHQ4NDRQdzYyeFEyUmxmRzBpOHA5NWhtMzBFXzlqcFpUdGtKTTJST010WGNxWHk3Mzc3alp0TTk5TnFwNnhfNmxLZGxlNHdBRENWcw?oc=5)
-
----
-
-### [Abbott Launches Next-Generation Alinity Anti-HCV Assay to Enable Early Detection of Hepatitis C Antibodies - The Week](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVEh6RUtKMTcxSG5jbDU1c1REUDYzMi1zLWMxc2RUem0zTFRmckc0ZGNvWmhaczFmQTNLZU1SNm5DbU5vSEZ2TzNITnlSOEM2WS1FenZxTlhEeHJJWWlQSmllRVhoelA2WUZYTlk2VXhaeFlaNWQtdVp1OXlObkRWblBUQzRkdzVGLWpueTJ5VXdfY0hwNlk5TkFMdDBodGhXOGl4ZXpvZ3pZQ0p1ekJsSWFKNkhibTVyRzdKT3dFdEVoQkFHSjhNQVB2SEk2cU4tOVhUSDN3dW9rTUladV9qeGM3UEhaV2dDS09XcHNRQVRRNkRZZ3dhY3Ayc9IBgAJBVV95cUxQQnVnTHRTdzhJVmNnUm5abS1LQ1lZWVN6UlNUUDRJbGpkVzBmWURIdktydDRSWnpUUHRiQndoMnN4bFFIRV8yc3Ixc1hOWUpIQzBrTi15bGFTdWo0RG1sYzFwaTRmYXloS2FYeXhScXVsSnJGTFFDZFJTS2FoYVVKRGlydUt5WjE5X2tuVHRMNDZKUnJTY0FzMW5IU2t6cGU1ZlV5Z2VhTklXdGZDM1ZwbzBmS3RDUF9ZTkVIVU13OU40eFIwT1ItYWwxWHQ5NFN2ZERGMDBwTEI0a01HRjNoMFZYUnUzWm5ITGNwT2hTbGttOFFrSXZTLVotTXJER2ZS?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [The Week](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVEh6RUtKMTcxSG5jbDU1c1REUDYzMi1zLWMxc2RUem0zTFRmckc0ZGNvWmhaczFmQTNLZU1SNm5DbU5vSEZ2TzNITnlSOEM2WS1FenZxTlhEeHJJWWlQSmllRVhoelA2WUZYTlk2VXhaeFlaNWQtdVp1OXlObkRWblBUQzRkdzVGLWpueTJ5VXdfY0hwNlk5TkFMdDBodGhXOGl4ZXpvZ3pZQ0p1ekJsSWFKNkhibTVyRzdKT3dFdEVoQkFHSjhNQVB2SEk2cU4tOVhUSDN3dW9rTUladV9qeGM3UEhaV2dDS09XcHNRQVRRNkRZZ3dhY3Ayc9IBgAJBVV95cUxQQnVnTHRTdzhJVmNnUm5abS1LQ1lZWVN6UlNUUDRJbGpkVzBmWURIdktydDRSWnpUUHRiQndoMnN4bFFIRV8yc3Ixc1hOWUpIQzBrTi15bGFTdWo0RG1sYzFwaTRmYXloS2FYeXhScXVsSnJGTFFDZFJTS2FoYVVKRGlydUt5WjE5X2tuVHRMNDZKUnJTY0FzMW5IU2t6cGU1ZlV5Z2VhTklXdGZDM1ZwbzBmS3RDUF9ZTkVIVU13OU40eFIwT1ItYWwxWHQ5NFN2ZERGMDBwTEI0a01HRjNoMFZYUnUzWm5ITGNwT2hTbGttOFFrSXZTLVotTXJER2ZS?oc=5)
-
----
-
-### [The Loneliest Hermit Thrush in North America](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vVTZxZk1KWWszTnlzdldxQ1RJNTF6ck96bGZyLUdQQUpYMEVOSUsyOWVqcVhEQVpCY2s2NURkX3ZOM2l3RlRhZjlBZFA2VjY3am1YeFp5LXd1Q2dQUFVYLUo0WDcwMExJX3lJTHdWN0JBXzRVN0VV?oc=5)
-
-2026-12-17 <span class="news-indication-tag">thrush</span>
-
-<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
-
-Source: [bioGraphic](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vVTZxZk1KWWszTnlzdldxQ1RJNTF6ck96bGZyLUdQQUpYMEVOSUsyOWVqcVhEQVpCY2s2NURkX3ZOM2l3RlRhZjlBZFA2VjY3am1YeFp5LXd1Q2dQUFVYLUo0WDcwMExJX3lJTHdWN0JBXzRVN0VV?oc=5)
-
----
-
-### [GNI Group Announces China Approval of CONPRAY for Hepatitis B Liver Fibrosis](https://news.google.com/rss/articles/CBMihAJBVV95cUxOLVcySExYVDBfb1J5SVJUT0RRalBuWlFDM0tvU01kQlUxTDNUVVYtWURyVFhyMGY1TnpIdGs0WFREbEtZdnVKTWpGdGMtR1Z3cWtGSEFad0NrcFpwbUdlNms2cXJoZHVXaEszVlZMczFzeWJ5cnBNdXVLYUQ4aXM2bUo5UnVPb3pkRTBFazg2M0RjcHZZLVJSWWRwOUgta1Z1eHZYSzl3ZlRpV0ZvYzh4ZHllSXpwQi15bEhRenVyUVVJZUo5TmU2dEdKQTNoLXpoenN3ekVneVRFRmVhbFZ5b2ctbGpKVHd5YktCYlVyU20zSkY5X2g2NUlLN3NHNGgwM0Y5dg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMihAJBVV95cUxOLVcySExYVDBfb1J5SVJUT0RRalBuWlFDM0tvU01kQlUxTDNUVVYtWURyVFhyMGY1TnpIdGs0WFREbEtZdnVKTWpGdGMtR1Z3cWtGSEFad0NrcFpwbUdlNms2cXJoZHVXaEszVlZMczFzeWJ5cnBNdXVLYUQ4aXM2bUo5UnVPb3pkRTBFazg2M0RjcHZZLVJSWWRwOUgta1Z1eHZYSzl3ZlRpV0ZvYzh4ZHllSXpwQi15bEhRenVyUVVJZUo5TmU2dEdKQTNoLXpoenN3ekVneVRFRmVhbFZ5b2ctbGpKVHd5YktCYlVyU20zSkY5X2g2NUlLN3NHNGgwM0Y5dg?oc=5)
-
----
-
-### [Thrush (2026) by Marvin Perry Mann - For Sale](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zc1VaTmh3TWktVXotdTZOZ3Vuel9Wd3JxZXpzUlcxWGd2dUNPM2dvSUNpZnJweFdRdkNpMDRXNVhkencza3RMME01LThHRXJMN3dnMTB4OWk0NlVXX3FzRS1oMEI?oc=5)
-
-2026-12-17 <span class="news-indication-tag">thrush</span>
-
-<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
-
-Source: [Artsy](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zc1VaTmh3TWktVXotdTZOZ3Vuel9Wd3JxZXpzUlcxWGd2dUNPM2dvSUNpZnJweFdRdkNpMDRXNVhkencza3RMME01LThHRXJMN3dnMTB4OWk0NlVXX3FzRS1oMEI?oc=5)
-
----
-
-### [What 13 Years of Data Reveals About Wood Thrush Habitat - National Park Service (.gov)](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdkt0T0FpNkcyQUVTeThaQjBqSDVpT1BjZFJkSnJHbWdpVHAxQkNZa0JXMm8xakFnVUZ2dUZfLUd1emZzV0tJQjVCSTdyOGRVaV9SSmRsZFphdGpwTTR6TEJXZnVzOXQtREdLUDI2bnh1R3RNaldkS1h2OEgzLV90ald2QnBKYWY4bXBOY2hCYk51QllVZy1n?oc=5)
-
-2026-12-16 <span class="news-indication-tag">thrush</span>
-
-<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
-
-Source: [National Park Service (.gov)](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdkt0T0FpNkcyQUVTeThaQjBqSDVpT1BjZFJkSnJHbWdpVHAxQkNZa0JXMm8xakFnVUZ2dUZfLUd1emZzV0tJQjVCSTdyOGRVaV9SSmRsZFphdGpwTTR6TEJXZnVzOXQtREdLUDI2bnh1R3RNaldkS1h2OEgzLV90ald2QnBKYWY4bXBOY2hCYk51QllVZy1n?oc=5)
 
 ---
 

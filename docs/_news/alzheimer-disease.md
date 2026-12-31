@@ -3,9 +3,9 @@ layout: default
 title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 38 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 37 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # dementia (alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>38 news articles</strong> and 1 related drugs.
+<strong>dementia (alzheimer disease)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (38)
+## Related News (37)
 
 ### [8-Year-Old American Girl Diagnosed With Childhood Dementia: What Is Sanfilippo Syndrome? - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmlnRHhPVzFkQXJoVk40Tzg5LVJkcGNFVmtSMk5vbGZqMDNZZE9IUDBiMjBzdmdWWUpDQU9UNWdmUXFGYTZqN3hKSWptWElrYU5fVHF3OHVmZDRWdnZsQVlGMHA0MDVtbktWNWJCZlNRVkNUeGpRbkZDeTFsU19lXzB2V2s1RFRUNkgzTmVnYV9JMHZDVGVOeG5LdHFFNGh2RENlMHBiTGQxeFdaZnBwZFJ5blF2RU04ekMxcWd3UUhoYVc0YzNnMGlPSDhycG8yTjljdThUVElaZ0J2?oc=5)
 
@@ -325,14 +325,6 @@ Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMit
 2026-12-02
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
-
----
-
-### [Gut Microbiome May Link Chronic Iron Overload to Cognitive Decline in Thalassemia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGhzMWUteDYyLUdwaFZWRjA2QTZPQjBoTFE5dFd5SElFdDc0QkZuYlJrUlhwQXFYN0xtaC1oZ1dfd2RnNmR0elYybzVjSHllQVlYUTVTMVdDVWFKaFFIRVlYQzlxV3cwWUlyRXI2RVhWQ1ZSTEx3eF9xczhoT2NsbjhTWHJrYVhxTWdRU241YUExNHNnVUdGeThkSHJGQ1gxakY2ajlCclBFZw?oc=5)
-
-2026-11-30
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGhzMWUteDYyLUdwaFZWRjA2QTZPQjBoTFE5dFd5SElFdDc0QkZuYlJrUlhwQXFYN0xtaC1oZ1dfd2RnNmR0elYybzVjSHllQVlYUTVTMVdDVWFKaFFIRVlYQzlxV3cwWUlyRXI2RVhWQ1ZSTEx3eF9xczhoT2NsbjhTWHJrYVhxTWdRU241YUExNHNnVUdGeThkSHJGQ1gxakY2ajlCclBFZw?oc=5)
 
 ---
 

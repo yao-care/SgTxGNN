@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about cardiac (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # cardiac (heart disease) News
@@ -117,6 +117,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY
 2026-12-28
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMihgFBVV95cUxPYWxRaVQwOXF3cFEwUzN2a3h4MnlhNWVFSWMyajRnb3d2MDFQT09rclV5TXpuUk1uVUxhb3FyWE9jMXVxR19iSUJhVTdjN19ZWlNyY05YRWRDXzdXQjBqeURxQl9lQmRZNVNYcDBUS2pmLWFVOHBzSVRmbzI3aGFvYUF3VmJNQQ?oc=5)
+
+---
+
+### [Top 5 Most-Read Heart Failure Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMie0FVX3lxTE91azItN1BTYjJ2eHZUdFlRTFRlWWlqWkQ2VE9jRWhkTGdYc3B0VlFHVEdRa0x4Z3BYRmxTZkVwdlhLWjFPZUZRZHB5bWIteGhuUTEyT3YyTDFYb1l4VHhlYUJ5TDE1WWhQQ0VfLVI5TXB6QlQxWHZRMTVHMA?oc=5)
+
+2026-12-28
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMie0FVX3lxTE91azItN1BTYjJ2eHZUdFlRTFRlWWlqWkQ2VE9jRWhkTGdYc3B0VlFHVEdRa0x4Z3BYRmxTZkVwdlhLWjFPZUZRZHB5bWIteGhuUTEyT3YyTDFYb1l4VHhlYUJ5TDE1WWhQQ0VfLVI5TXB6QlQxWHZRMTVHMA?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95
 2026-12-15
 
 Source: [Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQjNJUVV6MUFLNHlSR3g4XzBfaFRVZXNfbHpCSXBEZEFMeXh6ekdFUmNldHN6clBCSGRQNllzTG14Qm9YcXFCUTIxWS1jOG4tY0l2VDI2cUtMNnUtTDBwMGZmSnhSN3dfYnRXc2NjNFF1RE16NUZoRjJUMHRmZmpET2U1UnJGUXpWR1Y3ODB5czJjSE9Xcm91QUEyX3dUcS1CejJSUGNrUEx5RnhTT1VIaEJSRi11QXRaU0FsT2pPTzlkUWNYUjhXYXNiMkw2VTN1Rmc4bFlQMmtwdWpfZVhwSVRwM1k2RzJDYTlqSS1FSkFVZHVadGd1al9RLWdKNXc?oc=5)
-
----
-
-### [Adaptive Cardiac Resynchronization Therapy Fares No Better Than Conventional CRT - NEJM Clinician](https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmZORTNBMXBRVi1odWFRVzdJcFVWejFnbFkyWVpiWXp2YjRxWWd0WjhPRE5oSE81ZnFlNS1DOXp0cnhMQWkzYVBwLWhWa04zWU1HaFlXU3plcS1hT3ZpSlV3LW8xY1BCeGpRZl9INlR3dFpSTHVEMXY3eHVZZ004T1Fn?oc=5)
-
-2026-12-14
-
-Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmZORTNBMXBRVi1odWFRVzdJcFVWejFnbFkyWVpiWXp2YjRxWWd0WjhPRE5oSE81ZnFlNS1DOXp0cnhMQWkzYVBwLWhWa04zWU1HaFlXU3plcS1hT3ZpSlV3LW8xY1BCeGpRZl9INlR3dFpSTHVEMXY3eHVZZ004T1Fn?oc=5)
 
 ---
 

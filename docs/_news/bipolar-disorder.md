@@ -3,9 +3,9 @@ layout: default
 title: "manic depression (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about manic depression (bipolar disorder). 21 articles, 3 related drugs."
+description: "Health news about manic depression (bipolar disorder). 20 articles, 3 related drugs."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # manic depression (bipolar disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about manic depression (bipolar disorder)?">
-<strong>manic depression (bipolar disorder)</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
+<strong>manic depression (bipolar disorder)</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “manic depression” an
 </ul>
 </div>
 
-## Related News (21)
+## Related News (20)
 
 ### [Person with bipolar disorder in mental crisis near Detroit, Detroit MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQN3dTcGlXZ2k0SFdLTGRZTDVraTM3dE9EZldpeGhvdmNhRVpqT19zMm1NY2d6RmtvVFNRSGdjQUpCVkRyWVA3ZklJSzQwUzB5WFR3TTF2d2h4NElhczMyV1FUX25uY3pwWkJrd3ZBNThfN0lKcXlyUnZyU2ZyVjg5UmJMX2xaOFVkSWlEcG9kZHRNOExQQlVrcDVMSEVIU1lmV2Y1TFNvUmpFZ2F3cUU5SV9KdC1zNzVuN0Jta0pjWmY4ODd5Tnc?oc=5)
 
@@ -197,14 +197,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUx
 2026-12-10
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
-
----
-
-### [Bipolar Disorder Market to Reach US$ 6.39 Billion by 2033 at 2.7% CAGR | Persistence Market Research](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcy1CZmFKaWd3ZV9oblBwWVkxLURyRVBSUTJnVEdzTnRWWm1zTDdDVG1vNnlobTBaNWRwcWNKWnNYTV9wRGd3VlRsazcweUtNS3VUNE45MjRKeDZHS1laZzNFZmo1cmtHN25yR291c01xZzQ4MlJ4ekgzQUE0dkJ5ZVFVcDl5WEhxR3dxRVRDc2ExRnVjU0lxVldQS1BzczBD?oc=5)
-
-2026-12-01
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcy1CZmFKaWd3ZV9oblBwWVkxLURyRVBSUTJnVEdzTnRWWm1zTDdDVG1vNnlobTBaNWRwcWNKWnNYTV9wRGd3VlRsazcweUtNS3VUNE45MjRKeDZHS1laZzNFZmo1cmtHN25yR291c01xZzQ4MlJ4ekgzQUE0dkJ5ZVFVcDl5WEhxR3dxRVRDc2ExRnVjU0lxVldQS1BzczBD?oc=5)
 
 ---
 

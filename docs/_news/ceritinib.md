@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceritinib. 9 predicted indications."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Ceritinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Ceritinib?">
-<strong>Ceritinib</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Ceritinib</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (29)
 
 ### [FDA Rejects Ivonescimab Application for EGFR-Mutant Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
 
@@ -330,16 +330,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZ0kzNWJ
 <span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0xmUGl4YXVGWUoxOGx5ZUI4VGo3LXB0VTBnZ1VqdjZEU1lTZ0NsWmNja3RHcXRHMDFnQW5RelFPNTA4NWYwU0JkTi1VM3EzMHVHbE9Xd2ZkbVRldVJkRXBoVEc5bVpzSHlKRWprYmxZUHlJRGJLN0c4ZUdXM2hTLW1LMGo2a3ZrSmtIRlFyQmhEZF9PUUE?oc=5)
-
----
-
-### [MAVERICK and the Declining Role of Prophylactic Cranial Irradiation in SCLC](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0tDT0NkckFSbFdjM0hQQzR5Z1RsTTU4WG9NZWt6XzdmZjBXYTJEM1ZkWHRBWGZWUGI4QW16Z1JlcUJhZk56czlfczhFb1BqdlROUFJUVl9zaXlLQWF0d2JMSlZ3VXFMU0loRDE1RWRoZUd1RnRvLTZ2eVVRQUJIUjNGQXdudUlCdFNVOUhxWFVMeGRjN2tpSWxweFNjZk9JYnIwTGRfUQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">SCLC</span>
-
-<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0tDT0NkckFSbFdjM0hQQzR5Z1RsTTU4WG9NZWt6XzdmZjBXYTJEM1ZkWHRBWGZWUGI4QW16Z1JlcUJhZk56czlfczhFb1BqdlROUFJUVl9zaXlLQWF0d2JMSlZ3VXFMU0loRDE1RWRoZUd1RnRvLTZ2eVVRQUJIUjNGQXdudUlCdFNVOUhxWFVMeGRjN2tpSWxweFNjZk9JYnIwTGRfUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midazolam. 1 predicted indications."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Midazolam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>44 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>43 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (43)
 
 ### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
 
@@ -480,16 +480,6 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMT
 <span class="news-basis">Link: “panic” → original (approved) indication</span>
 
 Source: [SIDE-LINE](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IU0taRXdISi1TaUY4eC13aDE0anJiSWduS1h2aHV4bDJGRUtpZ3Uza3UxSTFKUXNueVpqMXQ4RTJPeElzOFZuV19CUDJrcndNUmNKbnhaaURTUFZBODNqMVRGMA?oc=5)
-
----
-
-### [Duchenne Muscular Dystrophy and Anxiety: 7 Ways to Cope - Everyday Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1Zhd0YzZ3RIVTZsUk5paUtkN2FoamhaSmxtWnVLX0g0MUZCcHJnaGhsb1J2ZjNvMHlsQXhDd2xLTjJWYjNIZXJGOW1COWcyajE4U1pZLV9qTjZtSGxRVllEbmhDNElmYXVDRUk4TlA3ZXgweEIwVW1hMnZ5NlM1T3YwZEM4Y3YzcjlfQUVRcnlDMkpTUlo1Tw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1Zhd0YzZ3RIVTZsUk5paUtkN2FoamhaSmxtWnVLX0g0MUZCcHJnaGhsb1J2ZjNvMHlsQXhDd2xLTjJWYjNIZXJGOW1COWcyajE4U1pZLV9qTjZtSGxRVllEbmhDNElmYXVDRUk4TlA3ZXgweEIwVW1hMnZ5NlM1T3YwZEM4Y3YzcjlfQUVRcnlDMkpTUlo1Tw?oc=5)
 
 ---
 

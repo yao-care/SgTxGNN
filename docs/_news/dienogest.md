@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dienogest. 10 predicted indications."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Dienogest News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <li class="indication-matched">isolated growth hormone deficiency<span class="indication-tag">📰 growth hormone deficiency</span></li>
 <li>symptomatic form of fragile X syndrome in female carrier</li>
 <li>blepharophimosis-epicanthus inversus-ptosis</li>
-<li class="indication-matched">hypogonadotropic hypogonadism with or without anosmia<span class="indication-tag">📰 Kallmann syndrome</span></li>
+<li>hypogonadotropic hypogonadism with or without anosmia</li>
 <li>partial trisomy/tetrasomy of the short arm of chromosome 5</li>
 <li>blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome</li>
 <li>partial trisomy/tetrasomy of the short arm of chromosome 18</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Jung Kyung Ho Battles Early Menopause in "Synaptic Romance" Teaser - MyDramaList News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWmttc3djbDZFdzNMZmN2YktFdWtSTzVuNklnXzhRRGl5ZDNnWnF1QVNWTkI2a2lBQXYyOFVCRy1VVTZKcm5aZmlkZmplT2RicmxYUWRRZDFCeS1nZVVVb1ZwOVY3QnJueTNXMWR1MG9FVWJ2aXhVMmthZkN0Y3FkOXIwc0hZUDdZVFVwd1dLdnZNbWlNOW9IOA?oc=5)
 
@@ -141,16 +141,6 @@ Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95
 <span class="news-basis">Link: “growth hormone deficiency” → predicted indication “isolated growth hormone deficiency” (L5)</span>
 
 Source: [Medical Independent](https://news.google.com/rss/articles/CBMirAFBVV95cUxNb2VIdzM3MGx1QWhoMVgtbnpYTDI5aVE4YXpIYmp2YWliQkUwOVlyR2xlaHN6ZVJBSGtfcGtPR3c3TVc2QWZLYURHOGxiaXNJTXg3S1NlaW9VTEpJUy0zblpkOHhBbHp3WGJscDNRdXp5SWhLWWlTeEtlR0FkZU1vX0x4bS10cVBqUXZqWmJ6THItbXFWTnhzWkFCSHRoNEhtT3V1a3Fla01hcGhR?oc=5)
-
----
-
-### [Delayed Kallmann Syndrome Diagnosis in Woman Followed Lifelong Anosmia and Amenorrhea](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMl9uMFdJeHFTRGhmX3V4OTVFU084QnhOTVZZWDhOQzVLcXM3UXJ3alJMaFdYTko1R25mM0ZKOTNPTWhiaXh6UktrVzR2TjRZRTlSY0p2MGJqZjZHdnppRmpnaUo5ZjJBdHk0UTBZZGJtR1dPbkptSkJiTWM2b3NlZlNZOVlTVnlCeDZnbXZ3ekFOUFh1VXhGM1lFUkpNMWwzRnNkS1JKWXE4NzFCcXJB?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Kallmann syndrome</span>
-
-<span class="news-basis">Link: “Kallmann syndrome” → predicted indication “hypogonadotropic hypogonadism with or without anosmia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMl9uMFdJeHFTRGhmX3V4OTVFU084QnhOTVZZWDhOQzVLcXM3UXJ3alJMaFdYTko1R25mM0ZKOTNPTWhiaXh6UktrVzR2TjRZRTlSY0p2MGJqZjZHdnppRmpnaUo5ZjJBdHk0UTBZZGJtR1dPbkptSkJiTWM2b3NlZlNZOVlTVnlCeDZnbXZ3ekFOUFh1VXhGM1lFUkpNMWwzRnNkS1JKWXE4NzFCcXJB?oc=5)
 
 ---
 

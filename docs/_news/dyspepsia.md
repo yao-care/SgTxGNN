@@ -3,9 +3,9 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 14 articles, 4 related drugs."
+description: "Health news about indigestion (dyspepsia). 15 articles, 4 related drugs."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # indigestion (dyspepsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>14 news articles</strong> and 4 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>15 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “indigestion” and lis
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [New Year's Eve: beware, a heart attack can be mistaken for simple indigestion](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnVBWnRhN19BN3AxTUJyOTQwdnJCSXFTbTJOTVVVUWxoMzZRQXM5djFlVGdnX0ZTdnVsa2o1LWNtMXU1TVRrY0JWNk5kX1QxcGNrOG10cHRwck1tcTBUbndndlJHenkxNVNuQkxyNUpQZ245TE5sd3RRVnNFUUZmRk8wMEtmU19yQWo4elFHT2RYZ0Fsc25JX1VR?oc=5)
+
+2026-12-30
+
+Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnVBWnRhN19BN3AxTUJyOTQwdnJCSXFTbTJOTVVVUWxoMzZRQXM5djFlVGdnX0ZTdnVsa2o1LWNtMXU1TVRrY0JWNk5kX1QxcGNrOG10cHRwck1tcTBUbndndlJHenkxNVNuQkxyNUpQZ245TE5sd3RRVnNFUUZmRk8wMEtmU19yQWo4elFHT2RYZ0Fsc25JX1VR?oc=5)
+
+---
 
 ### [Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5)
 
