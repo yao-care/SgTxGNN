@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <li>ALK-positive large B-cell lymphoma</li>
 <li>adenosarcoma</li>
 <li>retroperitoneal neoplasm</li>
-<li>small cell lung carcinoma</li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 small cell lung cancer</span></li>
 <li>primary pulmonary lymphoma</li>
 <li>pulmonary blastoma</li>
 </ul></li>
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
 
 Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
+
+---
+
+### [Platinum-sensitive relapsed SCLC: Tarlatamab matches platinum rechallenge, beats topotecan - Vera Health](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ0szbUZXeDF2RUpQQWc2dTl4TUlGNnYxM1Z4aVozNUxDd0M2MGliUEpKR0xOMGJMTWRMUWZ2QzRxclpRSE5vQVVZdHFNQm0yTng2Rk1YdjVuN2NXT3VSbmplajFzWDhobTUwQzZlSTdRZGY4NVoyUDNYWWNYTVZMaHpFcnZYdnJiZU1iME9VMllMdHhKYXRjZ3VIU21zYTltQVo5YWs1U1NjZWc4Y1Y0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Vera Health](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ0szbUZXeDF2RUpQQWc2dTl4TUlGNnYxM1Z4aVozNUxDd0M2MGliUEpKR0xOMGJMTWRMUWZ2QzRxclpRSE5vQVVZdHFNQm0yTng2Rk1YdjVuN2NXT3VSbmplajFzWDhobTUwQzZlSTdRZGY4NVoyUDNYWWNYTVZMaHpFcnZYdnJiZU1iME9VMllMdHhKYXRjZ3VIU21zYTltQVo5YWs1U1NjZWc4Y1Y0?oc=5)
+
+---
+
+### [Yoo Se-yoon Has an Adenomatous Polyp Detected and Removed... “It Could Have Turned Into Cancer”](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1TEJTdnBwYlVfc0oyQVJKaWFPbG9RcnBhSFFpMGVVM3dkc3lSbWFxM19PYnhFaUplMjE0cWh1LXRFTEZKdTFRM3pBY1R2SktrY0dQMVJ3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">adenomatous polyp</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1TEJTdnBwYlVfc0oyQVJKaWFPbG9RcnBhSFFpMGVVM3dkc3lSbWFxM19PYnhFaUplMjE0cWh1LXRFTEZKdTFRM3pBY1R2SktrY0dQMVJ3?oc=5)
 
 ---
 
@@ -104,6 +124,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Weighing New Maintenance Options in Small Cell Lung Cancer - Targeted Oncology](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFZPdUNIZHJYQno4OWEyTEYyMHg4QlJqdnlhNHpmMFJfMkdzX01NdzdMZEN5WTRHZWJBVDJNRDdIeDFYUkwtR25LMHZHaEhtdThSMjdYaEZ4bFdFS19Mc0U5MmoweWhfd08xR3hRRTBwQ1VueE9kT25YWUQ5U0hxOGo5ZVVhUmM?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3); “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFZPdUNIZHJYQno4OWEyTEYyMHg4QlJqdnlhNHpmMFJfMkdzX01NdzdMZEN5WTRHZWJBVDJNRDdIeDFYUkwtR25LMHZHaEhtdThSMjdYaEZ4bFdFS19Mc0U5MmoweWhfd08xR3hRRTBwQ1VueE9kT25YWUQ5U0hxOGo5ZVVhUmM?oc=5)
+
+---
+
 ### [Warriors With A Purpose expands cancer outreach in Johannesburg - The Citizen](https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1Rld01MRkFOVjhMaXEyQVdWSERuTXR3M283Zk9kQ2ZhQ3FnRllOYVhGWkprMkpTbW9MOURqRUxxcTEwQXRqRmdoSGVMUUxXanoxT29hUXk0Y2ZkUG90YmwtN3g1RHZ3aENXTmZyTWVHYV9HNGlTZkdGRHVZcTg3ZTVPcm1CX05UaGNMOElEOUYyNzlPazVTbXJlQ0dxV0JOMHo3ZVVta2FYcTFiODlvRg?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span>
@@ -134,6 +164,16 @@ Source: [WKRC](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNV3BFWUhSeUcw
 
 ---
 
+### [Peptide Radiotracers Show DLL3 Targeting in Preclinical Lung Cancer Models](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaXQxMGNWMGJhOFV2RzdTZW5YT2puVU5TdWdnOHctalVMU05JUlBzSEdHejBsZFQzTXgyR3NScmQ0TTZOam1tTFlWS0dGTDNFZ1hkQklGOHpPQ0lHVXBlb0EyM2R0VTBhY1pUc0NSd194VERFVjFOZldJcHc5MlRJQi12LTRYVW84UnVqcUdVUzNRdjZvMENJMElkZmhYNHZE?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Peptide</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaXQxMGNWMGJhOFV2RzdTZW5YT2puVU5TdWdnOHctalVMU05JUlBzSEdHejBsZFQzTXgyR3NScmQ0TTZOam1tTFlWS0dGTDNFZ1hkQklGOHpPQ0lHVXBlb0EyM2R0VTBhY1pUc0NSd194VERFVjFOZldJcHc5MlRJQi12LTRYVW84UnVqcUdVUzNRdjZvMENJMElkZmhYNHZE?oc=5)
+
+---
+
 ### [Paso Robles author battling stage 4 cancer delivered free books for Christmas - Paso Robles Daily News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjlkS1BCbDNXa2R2X25vTy1iVEhXTHp2S0JINlM1ZTd0d09STnNBUWZLZWZlal95SEdLalRyMlcyY0RUd3pXa1VWdjVNSHRmbHFSZk1PRDNnODhBSFlIemRnYW5tdnVjaFd5WEt1T09oZFRPQzNkMEpsX0xJdkw4aVZlYzRWV0djM0Z0Z2tZNGNZYXUwR3Nncnl1bWVnc0ZFRWFZZFBEdFhBaEZlbzdyRXZ1Y1Y4TGZE?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
@@ -161,6 +201,26 @@ Source: [People.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFBKUD
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
 
 Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YeFVzNU5RcWZXTUJGN3FqQ2VwX29nVmFCODhBb21RSzAyR254ZmJ5Q21Dak5XODdoLXZiMTd2RDF3Q3N4bWtyOEdiRlpaNVlDYnNzdkNBVDhlWDZlWFk5Z1dCMWttd1Q0eF9JUlF4NDJ0bWc?oc=5)
+
+---
+
+### [Ongoing Trials and the Future of Small Cell Lung Cancer Care](https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXE3MEw2cFkwdXNfSWdydVF4UlBhZExRS1N2SlB0RzdMd2ZEeWpRNWVBMF93anM5U0w4UFV5VnM3bjRlaW90cklGMkdHN2dmM3FTajFSQ3NmbEtJOE4zaWlUX0huV3hlV1RoLUMyejRMb2Z0NjJYcjBrS3JYcW5Udi1vNmFVRVFuXy1BdmhRM2JSMXM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3); “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXE3MEw2cFkwdXNfSWdydVF4UlBhZExRS1N2SlB0RzdMd2ZEeWpRNWVBMF93anM5U0w4UFV5VnM3bjRlaW90cklGMkdHN2dmM3FTajFSQ3NmbEtJOE4zaWlUX0huV3hlV1RoLUMyejRMb2Z0NjJYcjBrS3JYcW5Udi1vNmFVRVFuXy1BdmhRM2JSMXM?oc=5)
+
+---
+
+### [Emerging Biomarkers for T-Cell Engagers and Antibody-Drug Conjugates in SCLC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDgtUGdfRTM3U21VcHhmbGVJVEhjQ1NiYlRZcHVnZEl1UWdCdVRmYWFqZWd4dXhUVWs2ZnVpTUxUZzBrV3AwQ1hYdUdyeXJkbUhGUU5TRmlkcGdjbGdiMUFRd21pZndtbVB3SlIweVI0Z1NmWmpiSEh3dFdyLXJ3NlhUM3J1X1oydVdPRGxGZVlGZDUyNmc0ZU1PM0ttMGVVYldtUnNuWmQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDgtUGdfRTM3U21VcHhmbGVJVEhjQ1NiYlRZcHVnZEl1UWdCdVRmYWFqZWd4dXhUVWs2ZnVpTUxUZzBrV3AwQ1hYdUdyeXJkbUhGUU5TRmlkcGdjbGdiMUFRd21pZndtbVB3SlIweVI0Z1NmWmpiSEh3dFdyLXJ3NlhUM3J1X1oydVdPRGxGZVlGZDUyNmc0ZU1PM0ttMGVVYldtUnNuWmQ?oc=5)
 
 ---
 
@@ -211,6 +271,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0RX
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxONTRSYlg3YjBsQ1hOOUV4dWxCaThoWkI1RzdxMndlcVpOSlJ2cENOYmJrU003clo2Y2JEM3VxUEx3Vk9PUjFwNF8wWlJTUHpXcS0yNldUaktKaDlyTmJXaWZBRThScVVBdW9mZHRaUDJaTkZyT3J3T2R1eUU5X2pZdmdoYWl6LXgyZmh2V1NyenRCdw?oc=5)
+
+---
+
+### [IASLC Shares Bingnan Zhang’s Findings on DLL3 and Tarlatamab Response in Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vbGlSOUZ5UE9LU0hGQ0VIclcyNjlZNDJWUDU2eFVoWWhjeEhVaGEya3pmRUp2VWZ4MWdFNXlmeWJuMVdZaDJJdjNzLTlnZ3Y0SHdoN0JjQWdRMVFXSmc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3); “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vbGlSOUZ5UE9LU0hGQ0VIclcyNjlZNDJWUDU2eFVoWWhjeEhVaGEya3pmRUp2VWZ4MWdFNXlmeWJuMVdZaDJJdjNzLTlnZ3Y0SHdoN0JjQWdRMVFXSmc?oc=5)
 
 ---
 
@@ -474,76 +544,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQa
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc29UcWdmbUxjSFhjMXhhejhEbjJ2R2J2UTZFcGhMSTRkVjFzTHVrenRQRmRQSWxuMjRScVc0MDZvaFh6VlV3X0p0ajJMOHYtdHh6MVZJMjNJNU5oWVJWV3pvemlFMTlraHAwU3RMNFVZZWVmVTI5bGVmcTZJbnVaWTJDc3RVOGJZTTdxdEZrOUNnVVR1a3p6aUNKMUQ?oc=5)
-
----
-
-### [The five innovations to watch out for in 2027: from the cancer vaccine to gene therapy - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmRfR05WQlJGVjd0cGR0aEE1ejdUOFVhMk9mWEw4WGRyaGFPd0xnazlJdkE0b0NWeHhiYzhqR0pCQktSYkt6UU41QlVaWi00Zl9LbHdEdlR0STFRTWNRdzFoSUh1TDVVWm4xczNDTk5EaXhDTVRTTF9iODdpbkhrMWFHUm5udkRCanM2d3pLc3Q4RmtCN2hsZFN2YkdJWno4akQ4NGlSY3RON2s?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmRfR05WQlJGVjd0cGR0aEE1ejdUOFVhMk9mWEw4WGRyaGFPd0xnazlJdkE0b0NWeHhiYzhqR0pCQktSYkt6UU41QlVaWi00Zl9LbHdEdlR0STFRTWNRdzFoSUh1TDVVWm4xczNDTk5EaXhDTVRTTF9iODdpbkhrMWFHUm5udkRCanM2d3pLc3Q4RmtCN2hsZFN2YkdJWno4akQ4NGlSY3RON2s?oc=5)
-
----
-
-### [Preoperative Model Predicts Kidney Injury After Lung Cancer Surgery](https://news.google.com/rss/articles/CBMilwFBVV95cUxOV1ByY2g1OTN6OUU4d2VpalpEeVU0NEhqUlZwZWlFbTNtbGtmRURwUGZFWWFlcDFmcXEyOC1oM3FaODQxNjl6a01Oci1Oa3VEajh0UWM1Z3ZBVWVldVlMWDZiRC1MZ1FUR1VlRjNLMzkzeTQyZm5yZTFMcTJDWjZ3bzVzalg1TENsNkc4bjUyZ09rWTAzcEZZ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOV1ByY2g1OTN6OUU4d2VpalpEeVU0NEhqUlZwZWlFbTNtbGtmRURwUGZFWWFlcDFmcXEyOC1oM3FaODQxNjl6a01Oci1Oa3VEajh0UWM1Z3ZBVWVldVlMWDZiRC1MZ1FUR1VlRjNLMzkzeTQyZm5yZTFMcTJDWjZ3bzVzalg1TENsNkc4bjUyZ09rWTAzcEZZ?oc=5)
-
----
-
-### [Artem Stepanyan: My Surgical Video on the Technical Challenges of Ovarian Cancer Cytoreductive Surgery Published on ESGO eAcademy](https://news.google.com/rss/articles/CBMidEFVX3lxTE5yaHo2T1Y0WnFYcE90SS1EUGhxMzVfbEYxMkpWbXdKWlFESFBMX19uWDFHaVdBbWdMZm54RFRKZXV4WmhJdFY0Tll4bzRCSVlKVUctdjJuVVc4R3NRMGlxMV9UZExvcWZCaFRIRjdmb3Y0eXlY?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5yaHo2T1Y0WnFYcE90SS1EUGhxMzVfbEYxMkpWbXdKWlFESFBMX19uWDFHaVdBbWdMZm54RFRKZXV4WmhJdFY0Tll4bzRCSVlKVUctdjJuVVc4R3NRMGlxMV9UZExvcWZCaFRIRjdmb3Y0eXlY?oc=5)
-
----
-
-### [Kelun-Biotech Secures China’s NMPA Approval for Lunbotinib in Advanced Lung Cancer - BioPharma APAC](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZElQeTc1b0YtWVpCTkRBZks0Ul91THktNzJwcFI0SFlTU3FHbk5UdFk4d1ltQTJCeWIycy16ZjVXa3Nhb2ZMSnRqdEhxSDdVRXNtZVk1QWREM1VCeXU5ZlBpQ252c0RFX010cVMzNmw5TXdkS3hPNkR0TjE4QTZpajR3U3p1LUZ1UHV5TzVVRWRjdE5ISG1SYVU5c3BoZWZvWE92ZXUtYUh6TDBzTDVIMWxBT1pmSElRMWQ1UDlYbHRMQ0lLTHA2eQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [BioPharma APAC](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZElQeTc1b0YtWVpCTkRBZks0Ul91THktNzJwcFI0SFlTU3FHbk5UdFk4d1ltQTJCeWIycy16ZjVXa3Nhb2ZMSnRqdEhxSDdVRXNtZVk1QWREM1VCeXU5ZlBpQ252c0RFX010cVMzNmw5TXdkS3hPNkR0TjE4QTZpajR3U3p1LUZ1UHV5TzVVRWRjdE5ISG1SYVU5c3BoZWZvWE92ZXUtYUh6TDBzTDVIMWxBT1pmSElRMWQ1UDlYbHRMQ0lLTHA2eQ?oc=5)
-
----
-
-### [Five Under 5: Top Oncology Videos for the Week of 12/27](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOTAtakFIazB3eEJLZ1RFaWlmNXhNSmVhcHFHeUZfZnNfZjA5R0FrZ2gwUEtHNExRM2pjSmZ3QmgyM3VUcHp4bnBraUM4VWxXZFQyTE5QMktidlBiWXFPSUFFTkxURzdhQjlfSjd6VkNqeUhrTFB2Q18zcDdYQ0lhOVJDNWdyZzV1cW1Z?oc=5)
-
-2026-12-27 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOTAtakFIazB3eEJLZ1RFaWlmNXhNSmVhcHFHeUZfZnNfZjA5R0FrZ2gwUEtHNExRM2pjSmZ3QmgyM3VUcHp4bnBraUM4VWxXZFQyTE5QMktidlBiWXFPSUFFTkxURzdhQjlfSjd6VkNqeUhrTFB2Q18zcDdYQ0lhOVJDNWdyZzV1cW1Z?oc=5)
-
----
-
-### [Sunisha Arora: Top 10 Pediatric Hematology-Oncology and BMT Papers of 2026 Through an Indian Lens](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DVHdZSHdRZEtOMU13Vmc3VVhnTjR4RDc2RGVIWjVoa0FLNERfb09seWt3NlNfSzd1ZUhscmdPeGQtVXFBSENaOHRYUi0zaXRPM1lFcl85RS1SeE9TMGc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DVHdZSHdRZEtOMU13Vmc3VVhnTjR4RDc2RGVIWjVoa0FLNERfb09seWt3NlNfSzd1ZUhscmdPeGQtVXFBSENaOHRYUi0zaXRPM1lFcl85RS1SeE9TMGc?oc=5)
-
----
-
-### [MIT President Sally Kornbluth Cancer Paper Faces Data Allegations](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMVNWTXg1VVNXcWgtd3VpSWdPT1QzRWFldTMxb3g3VTk0Y2lYT2Y1anZZNGlLWUJ2T3ZjY19mTlR2R1l1SXRiY1JoSmZFMWtmSDBUSlJRR2RxOWNRUW9VSDdXUVFUeHgxLUZSRTBqeTVLVDdsb1FDNlI5anA1RW16REZoOG81ZUxyR0JZUmdVRFBhQU9DRi1ZQzNuZVE3TDNrTXNPQWpwaERCdG85Z1pDTmpFa1hOX1ZqblJ0b1ZsYmNnelVzWlVKbA?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [ClashReport](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMVNWTXg1VVNXcWgtd3VpSWdPT1QzRWFldTMxb3g3VTk0Y2lYT2Y1anZZNGlLWUJ2T3ZjY19mTlR2R1l1SXRiY1JoSmZFMWtmSDBUSlJRR2RxOWNRUW9VSDdXUVFUeHgxLUZSRTBqeTVLVDdsb1FDNlI5anA1RW16REZoOG81ZUxyR0JZUmdVRFBhQU9DRi1ZQzNuZVE3TDNrTXNPQWpwaERCdG85Z1pDTmpFa1hOX1ZqblJ0b1ZsYmNnelVzWlVKbA?oc=5)
 
 ---
 

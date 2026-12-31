@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mesalazine. 6 predicted indications."
 permalink: /news/mesalazine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Mesalazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Mesalazine?">
-<strong>Mesalazine</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
+<strong>Mesalazine</strong> currently has <strong>16 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Mesalazine with the latest h
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [5 Skincare-Infused Foundations That Fade Fine Lines and Age Spots - Woman's World](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1RuZzFUN2RCZDFvaUtxTDFnSVQwZWlsQ3FSdENYRjdBSHZLZWM5alltcGlTN0Z0dzNEUlh6ZXNzR01fbmdIQnBDbVAzNjI5ZFZ0bmg5cGJpLWNnSDdwd2t4MTlxVklGUlhXdDFGLXhuSHlqWU1wQkFYWmt3V1NjUGFsbHQ3Rk0yNk5uWVliWFp0OFdtSV9xSUhpT0htQlFVaWp3ag?oc=5)
+
+2026-12-30 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [Woman's World](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1RuZzFUN2RCZDFvaUtxTDFnSVQwZWlsQ3FSdENYRjdBSHZLZWM5alltcGlTN0Z0dzNEUlh6ZXNzR01fbmdIQnBDbVAzNjI5ZFZ0bmg5cGJpLWNnSDdwd2t4MTlxVklGUlhXdDFGLXhuSHlqWU1wQkFYWmt3V1NjUGFsbHQ3Rk0yNk5uWVliWFp0OFdtSV9xSUhpT0htQlFVaWp3ag?oc=5)
+
+---
 
 ### [Adverse Childhood Experiences Linked to Self-Reported Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
 

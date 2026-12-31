@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Calcipotriol. 10 predicted indications."
 permalink: /news/calcipotriol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Calcipotriol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Calcipotriol?">
-<strong>Calcipotriol</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Calcipotriol</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Calcipotriol with the latest
 <p><a href="{{ '/drugs/calcipotriol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [5 Skincare-Infused Foundations That Fade Fine Lines and Age Spots - Woman's World](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1RuZzFUN2RCZDFvaUtxTDFnSVQwZWlsQ3FSdENYRjdBSHZLZWM5alltcGlTN0Z0dzNEUlh6ZXNzR01fbmdIQnBDbVAzNjI5ZFZ0bmg5cGJpLWNnSDdwd2t4MTlxVklGUlhXdDFGLXhuSHlqWU1wQkFYWmt3V1NjUGFsbHQ3Rk0yNk5uWVliWFp0OFdtSV9xSUhpT0htQlFVaWp3ag?oc=5)
+
+2026-12-30 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L3)</span>
+
+Source: [Woman's World](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1RuZzFUN2RCZDFvaUtxTDFnSVQwZWlsQ3FSdENYRjdBSHZLZWM5alltcGlTN0Z0dzNEUlh6ZXNzR01fbmdIQnBDbVAzNjI5ZFZ0bmg5cGJpLWNnSDdwd2t4MTlxVklGUlhXdDFGLXhuSHlqWU1wQkFYWmt3V1NjUGFsbHQ3Rk0yNk5uWVliWFp0OFdtSV9xSUhpT0htQlFVaWp3ag?oc=5)
+
+---
 
 ### [Valerie's dress no longer fits. She discovers age spots spreading across her back. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGJiT1ZySHRVbW52THAtZmNUd1h6bGhvbmZGbWt6Q0ZVc3lKLVV4bEJ3UUtSSXl1TDJzSzJqRENZZVFWaFJmNHU5eGFZNllwVEVzVFl1UUZuSEJVMzhqWWdEWGJmMXQzaGJpaWJEeXhsMnI3SmdZSE9RdEZoY3dWZVI3NW5fQjBoR1IwNDhmNlZHdmxzdHZSQ1phX0tsWXJjMGl3Qm1vVHluS2xOblVZUnlJcVN6OW5ITXJJdnhaWVBxZVVtQVg2VW5UYVAteXhhTW51Ml9tUXZYcjFDQUsw?oc=5)
 

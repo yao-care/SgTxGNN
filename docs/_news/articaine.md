@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Articaine?">
-<strong>Articaine</strong> currently has <strong>41 news articles</strong>, with 4 predicted indications.
+<strong>Articaine</strong> currently has <strong>39 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Articaine with the latest he
 <p><a href="{{ '/drugs/articaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (39)
 
 ### [Hyperuricemia is significantly associated with elevated carotid intima-media thickness in adolescents](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
 
@@ -425,26 +425,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3B0cl
 <span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
 
 Source: [The New Indian Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3NsWXNKaVdxVHF3SmViVXZ1a1JmWlVhRVNqT3BoNzVoQ281VFhlR0Q0VkRyT0gyczZIS0RXbVZtcWRDQ1dCNzhJVkxFQm50UTdFcXdDV1NyQTV1c01NUTJzamVHWXBMbUVVTC1KN2RWaDZ4eThidzVuTU1KTGE1cXMtUWFyWXNmajAzM0JqYUNtemszVnpBeWM4SXplMWFxTUdpOXdfRdIBtAFBVV95cUxQeFp5SmNZbVdCR1BtaW5kOF90YkxqUnR6bnFJVGp1RVZYTWhBN0lTeXhlT0ZNWDY3QnBEdWFDRS01VVZSQ2NCWnIzdGlteEYxSDlLbGxjVjVoaEpvRzVYczhqOVBiN2tjdjJNYnNfbmZXVi0zb19GZE0yZ1hXbTlWdTFVZHU0N2RlS3BhNm5MU1Rtb2gxVGhKQm0yRnhudXRqNV9hZ21HSEl1aGVfN2JQaHk4SzA?oc=5)
-
----
-
-### [Atom Therapeutics Receives FDA Fast Track Designation to Advance Late-Stage Clinical Development of Lingdolinurad for Gout and Hyperuricemia - Business Wire](https://news.google.com/rss/articles/CBMiowJBVV95cUxPN0xBNFp6TXNBVDFtYk1HRWh1dVVVRkFJYVlCZHpPbnhpYlRnQ2tBazRZMGYxWEw4SDlURGNIS0p2SUZScXBQVGd6Z0RFYUc4TFhWRXlZSktNeTVJbHRiREhCRHozODJ4T2kwcnR3QzFBTGItR1hYdm10MFhBQjcxWGdnc3BPZGpoRVY1SE92Q3c1a1VSZzI3ZFY5RWJxQWVrQ2F4TTFhR2loV0NyQXRINDlEeTNqMlNZSnFJUlh4bmFpOTRiZDJMNHN5bVVrNThRZkJOb0hlbFB0ZExNRmp5aEVXSU9VUnhMdGNDanI2TWxpSHhxcTZKSU5RZWthOGRyVjF2NnllWUduSFBMWW4zVkFsVXZnaTRsZm5LOG9ObTl5SFk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMiowJBVV95cUxPN0xBNFp6TXNBVDFtYk1HRWh1dVVVRkFJYVlCZHpPbnhpYlRnQ2tBazRZMGYxWEw4SDlURGNIS0p2SUZScXBQVGd6Z0RFYUc4TFhWRXlZSktNeTVJbHRiREhCRHozODJ4T2kwcnR3QzFBTGItR1hYdm10MFhBQjcxWGdnc3BPZGpoRVY1SE92Q3c1a1VSZzI3ZFY5RWJxQWVrQ2F4TTFhR2loV0NyQXRINDlEeTNqMlNZSnFJUlh4bmFpOTRiZDJMNHN5bVVrNThRZkJOb0hlbFB0ZExNRmp5aEVXSU9VUnhMdGNDanI2TWxpSHhxcTZKSU5RZWthOGRyVjF2NnllWUduSFBMWW4zVkFsVXZnaTRsZm5LOG9ObTl5SFk?oc=5)
-
----
-
-### [Low-purine fish, suitable for people with high uric acid and good for bones and joints](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWJtY0ZIZ21CWk5ieHNva3NSRFV3NFB4aUxZUEJoZjRKcEllRFduWnM5QnRxTUFqTmhQcU5mQmpxQjluM2x3VzRVR2NwODhxTUYyV2dCS1djYm5mYVNLN0pGckkwQ2E5cmdZXzNJX2RKcmZkU3M3dHFWaEtwQm14UGhNWU1WWVREXzlueWFUcmlDRWhRMHhpb1FYVDB1dVEtNERxNGpRUUlYQWo2TW5lRGJXSVdGTXNrOTRHclIxSUJWMFlHbllv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWJtY0ZIZ21CWk5ieHNva3NSRFV3NFB4aUxZUEJoZjRKcEllRFduWnM5QnRxTUFqTmhQcU5mQmpxQjluM2x3VzRVR2NwODhxTUYyV2dCS1djYm5mYVNLN0pGckkwQ2E5cmdZXzNJX2RKcmZkU3M3dHFWaEtwQm14UGhNWU1WWVREXzlueWFUcmlDRWhRMHhpb1FYVDB1dVEtNERxNGpRUUlYQWo2TW5lRGJXSVdGTXNrOTRHclIxSUJWMFlHbllv?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "thyroid (thyroid disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about thyroid (thyroid disease). 15 articles, 1 related drugs."
+description: "Health news about thyroid (thyroid disease). 16 articles, 1 related drugs."
 permalink: /news/thyroid-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # thyroid (thyroid disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about thyroid (thyroid disease)?">
-<strong>thyroid (thyroid disease)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>thyroid (thyroid disease)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “thyroid” and lists t
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [From poor circulation to thyroid problems: What could be behind constantly cold hands and feet | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSlNEOVg2d3NmX29ncjU2dUYwMHhVQ3l1azlhTFpNYnZ6RHFYT1JXcnNjNDB3aTExdHFhem5VRVFNcGJFQkhvMkJHaXdMQjlzSkhRQ2l3SzFsdlFOSWNfZW1pajVGQk1WQW04b3daX016Z1NRQzhaVE93VmNCcGZNWGdDN2hUWXJReFJiVE9wNHJudVNJWHpnZmI2c2tKTDBpaVBiOUt0T0F1VEFiakZ3LUs5N1FCU29PNUNaVWx0NzJZcHNoZnltcDNRUi1SZnNjd0NvRWVVY1hfYlNoUHlheS12WUhidkdXaHVnZ3JwQVdrd0VV0gH6AUFVX3lxTE00RldCSERfN2h5SUNVdVJjdWtzOVVvQTN6b1RqUVpjRHpkR0w5M2JDVFM3bFVaRm5qZzhoZXRfSzRLRkhkM2JaOE1Ybk1la3RFWldxcHRUOThfWTJGblFoWEZfT1NtX2hsRUd3RENEZERBbGtlWWRUcU8yZ1U5dGlLaDFzNEJiV2M5S2pzMklQNGlSRlAxb1FUZDhVNWR2NGpEUjRZMUl6ak5lS1NiNHY5NWgyVTYxdm13QjZIbVhBZ3NVYmk3aGJ3SlVRMzlJY1VXMGpuSFVaUy01MFV6Q0JNWVZvZmUzMEVVNE1kN0xLNXVnQmlManNqbkE?oc=5)
+
+2026-12-28
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSlNEOVg2d3NmX29ncjU2dUYwMHhVQ3l1azlhTFpNYnZ6RHFYT1JXcnNjNDB3aTExdHFhem5VRVFNcGJFQkhvMkJHaXdMQjlzSkhRQ2l3SzFsdlFOSWNfZW1pajVGQk1WQW04b3daX016Z1NRQzhaVE93VmNCcGZNWGdDN2hUWXJReFJiVE9wNHJudVNJWHpnZmI2c2tKTDBpaVBiOUt0T0F1VEFiakZ3LUs5N1FCU29PNUNaVWx0NzJZcHNoZnltcDNRUi1SZnNjd0NvRWVVY1hfYlNoUHlheS12WUhidkdXaHVnZ3JwQVdrd0VV0gH6AUFVX3lxTE00RldCSERfN2h5SUNVdVJjdWtzOVVvQTN6b1RqUVpjRHpkR0w5M2JDVFM3bFVaRm5qZzhoZXRfSzRLRkhkM2JaOE1Ybk1la3RFWldxcHRUOThfWTJGblFoWEZfT1NtX2hsRUd3RENEZERBbGtlWWRUcU8yZ1U5dGlLaDFzNEJiV2M5S2pzMklQNGlSRlAxb1FUZDhVNWR2NGpEUjRZMUl6ak5lS1NiNHY5NWgyVTYxdm13QjZIbVhBZ3NVYmk3aGJ3SlVRMzlJY1VXMGpuSFVaUy01MFV6Q0JNWVZvZmUzMEVVNE1kN0xLNXVnQmlManNqbkE?oc=5)
+
+---
 
 ### [MediSave Limits Rise From 1 January 2027: Up to S$1,000 a Year for Chronic Care, Thyroid Conditions Added](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTndldmY4Wmo3RGEyQU5hdW0ydkJhMUtSQXJld0ZCeE9NWHA3WF8yQ2hFb09nT01xV0I2Z3FYUExobVIwT0hFTndhNEFOTVFURDFfSXlQQkt0NUt5dlRCbTdsSGUtN1BNZkZmb1kxOFd1U21FVUs3N25qWm5TTWhSNjB5Z3lZN2tpTWE4?oc=5)
 

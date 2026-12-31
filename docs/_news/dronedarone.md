@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Dronedarone News
@@ -150,6 +150,16 @@ Source: [SwimSwam](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUzB0MW5L
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0w1R3lwOXN2NFpmNW1YYVBHRERZX2dhYllfVnNxX3B4bU9pQ1hqMWR5RUgtUXRzVktYel8xVkRuUXFSd1AwRmYyX2I0Q3V6M1Nfa3ZSNThUcC1WeGRwTXF3ZC1BVEVxZC0teVFQMWNhYXhuLU9aU2ZOeG9HQTBsMlA4X1FlbkE5NzlKX3JHN2tzNGpJZzBoV2V1enNYVzNBNDR6UA?oc=5)
+
+---
+
+### [Spinal Cord Stimulation Restores Hand and Arm Mobility After Stroke - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVVRFUUlwWHJPcHlHcWlwMWRiNnBOdHNOUVgyaWcycWloVEd2S3hYUDhvRXdWWjRxb0ZzVm1Vaml3WmVNWFVzVWR3Y25RX2l6MUVvamNlMzdqTUNFNmlaNzNDb3lpTlVfS1NHWHdjWF9QQjV2Y0ZzUElIM3I5dzRQdk1TVFQ1Vnp3M21wTzB5N01lenlhN25KX2VzWXduc3JYbG1BbGNmT1R6cldleUtwMjhuMGV1a2hkRDJwSTk1ZXA3ZFFzaVR0b3Mxdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVVRFUUlwWHJPcHlHcWlwMWRiNnBOdHNOUVgyaWcycWloVEd2S3hYUDhvRXdWWjRxb0ZzVm1Vaml3WmVNWFVzVWR3Y25RX2l6MUVvamNlMzdqTUNFNmlaNzNDb3lpTlVfS1NHWHdjWF9QQjV2Y0ZzUElIM3I5dzRQdk1TVFQ1Vnp3M21wTzB5N01lenlhN25KX2VzWXduc3JYbG1BbGNmT1R6cldleUtwMjhuMGV1a2hkRDJwSTk1ZXA3ZFFzaVR0b3Mxdw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONUR
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
-
----
-
-### [New Factor XIa Inhibitor Approved for Secondary Stroke Prevention - The Cardiology Advisor](https://news.google.com/rss/articles/CBMirAFBVV95cUxNbW1yMEdWR1NscHJ6QnFsRFpBdWRBbm45dVIxOE5oYmVRQXB5S1RWblg0cmREQWJDQTV6andQbi1zUkhWR2gtUS1lZFVUU0xkb1plemphQ05qVTJaUmR3ZTlsREFiX3hic1QxM1ZET0g1UGc3b1d2Q2p5WG5KakM3ZkRzZGZrT21CZ0Y0bXVXcUt5T0hKRTZQRDc4U0dVZjJMSFlGSXBkQmdUVmdT?oc=5)
-
-2026-12-18 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [The Cardiology Advisor](https://news.google.com/rss/articles/CBMirAFBVV95cUxNbW1yMEdWR1NscHJ6QnFsRFpBdWRBbm45dVIxOE5oYmVRQXB5S1RWblg0cmREQWJDQTV6andQbi1zUkhWR2gtUS1lZFVUU0xkb1plemphQ05qVTJaUmR3ZTlsREFiX3hic1QxM1ZET0g1UGc3b1d2Q2p5WG5KakM3ZkRzZGZrT21CZ0Y0bXVXcUt5T0hKRTZQRDc4U0dVZjJMSFlGSXBkQmdUVmdT?oc=5)
 
 ---
 

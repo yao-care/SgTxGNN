@@ -31,11 +31,11 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <li>arterial thoracic outlet syndrome</li>
 <li>venous thoracic outlet syndrome</li>
 <li>neurogenic thoracic outlet syndrome</li>
-<li>vascular disease</li>
+<li class="indication-matched">vascular disease<span class="indication-tag">📰 vascular disease</span></li>
 <li>angiodysplasia of stomach</li>
 <li>blue toe syndrome</li>
 <li>lymphangiectasis</li>
-<li>idiopathic spontaneous coronary artery dissection</li>
+<li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 SCAD</span></li>
 <li>hemangioendothelioma</li>
 </ul></li>
 </ul>
@@ -64,6 +64,16 @@ Source: [Tribune Online](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVW
 
 ---
 
+### [Jewelers Mutual Invests $10M in SCAD Bench Jeweler Training](https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1JzenExdm1qblppX3JiNkJxQlZFQVd2TGJ4UTFHZFcwMl9LMEoxVmhRYmhiSzhUbWpYWGdKdUt2NTRGNkd0bkZJWHFjLXJLeXN4LUs1d3o0dWFGME0tQjJwenBLTWpOZjVCd1VGY0p5ZHgwV2ZOTVlHQ1RYSDFxSUtQMW5DaExmWkJZRldqcTI0bDJjNm9GWjUyM1dPRC10cWZKaQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1JzenExdm1qblppX3JiNkJxQlZFQVd2TGJ4UTFHZFcwMl9LMEoxVmhRYmhiSzhUbWpYWGdKdUt2NTRGNkd0bkZJWHFjLXJLeXN4LUs1d3o0dWFGME0tQjJwenBLTWpOZjVCd1VGY0p5ZHgwV2ZOTVlHQ1RYSDFxSUtQMW5DaExmWkJZRldqcTI0bDJjNm9GWjUyM1dPRC10cWZKaQ?oc=5)
+
+---
+
 ### [Geographic Overlap in Maternal Hypertension and Preterm Birth in Mississippi, 2021–2025 - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lcGxSR2pOZ1NxREVuOURWT2NyT1BPZUE2UlZSQ2NyR3FlcVpvNndvd0FlTXZ4RjFaLTgwWEdlSmhjcTNTUmFoS0xlOWVYb19TQlNLQUJyU1NwOUU?oc=5)
 
 2026-12-30 <span class="news-indication-tag">hypertension</span>
@@ -71,6 +81,16 @@ Source: [Tribune Online](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVW
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lcGxSR2pOZ1NxREVuOURWT2NyT1BPZUE2UlZSQ2NyR3FlcVpvNndvd0FlTXZ4RjFaLTgwWEdlSmhjcTNTUmFoS0xlOWVYb19TQlNLQUJyU1NwOUU?oc=5)
+
+---
+
+### [SCAD Bees (Savannah College of Art and Design)](https://news.google.com/rss/articles/CBMimwFBVV95cUxNM3ZxWVY0QXRxRWJucG9FM21pcTVIelkxQWNXenFYcnBLWDhlWVY4RUg1T2FuX3ZyaHRtRWl6UUM0QWxIVkh3cHp6d21jdk9uOE5VQUtpZ1gtbjZxRkp0NUh6TkJodzRtbWxKMms3Z3BzbHNFaFdvUi1nMFR0NlU1V0tzRlJYcTVPQVAwVXJ5U2NzQ2ZPZ3V0N21iZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Transfermarkt](https://news.google.com/rss/articles/CBMimwFBVV95cUxNM3ZxWVY0QXRxRWJucG9FM21pcTVIelkxQWNXenFYcnBLWDhlWVY4RUg1T2FuX3ZyaHRtRWl6UUM0QWxIVkh3cHp6d21jdk9uOE5VQUtpZ1gtbjZxRkp0NUh6TkJodzRtbWxKMms3Z3BzbHNFaFdvUi1nMFR0NlU1V0tzRlJYcTVPQVAwVXJ5U2NzQ2ZPZ3V0N21iZw?oc=5)
 
 ---
 
@@ -121,6 +141,26 @@ Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEs3V0t1WnB3UHN5WWl3WnI5S243aTFXQjJKOV8zSDV6WDVGQlpQZ3NlV181NkNaRm5iWG1DTGR3Sy15cnhVclN1R1FMV3N4R0JsWGQxY19DMmNCWG1WT3lOSll5Tmp2OS1zUFZkWUxnZU5xZWNtcmk0OGNuU2o4SXFwaUZFbXc?oc=5)
+
+---
+
+### [SCAD, Atlanta History Center highlights Georgia’s past through fashion](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ1pnYTRKdTNfYWtUMEtEeWdCRUdMSkg4V1RuVjgtTmRHTFBtXzlGODBsMlRlMFVGdzN4RHd2WmpuTi1HSG1qcWttTjM1S3BkaWhhdklVVXdTSXBid1dObGY5UzBfcjlIWjBqOXQ2QTBCbFptMjNjaEFBQS04QWxzXzZHNWNOTEpNUzItQ21GLUpMNVctakp4MGZsWGh1ZUZjNHd4UDZVQkxCY21nT3ItT2lXRHkxX212cFUzdEZnMV91cjRSam5ya2c4ZWc3bGJXWThr0gHnAUFVX3lxTE11bnkyaTRuMWlwNlFBeVl1bmNDUFlON0hmVnplN1poQVNKTE9qVmpqSUlCSWNBR1hVVE9sTDhWSjl4SzAtTm9zcXV4TWVqbUItQ3NNUzdOZktvbzNNMHhobThxVEd3N3hleWdBSjdLSGlMdjVNeHlkTXFlTHI4V3FaWkxQekZ1LWFBZmlZSm1ZRHVpeGRjQzVPRFFUVG92VnlnR192U3lxLUE1YWJiS3BmZXNJTnRGR0Z0Y3ZiWG5sLVlPRk1JTnl5eWpvMjRVQmpQUmotRnUtbjk2Y3ZlQ3NsV0lPLTNlZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [WSB-TV](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ1pnYTRKdTNfYWtUMEtEeWdCRUdMSkg4V1RuVjgtTmRHTFBtXzlGODBsMlRlMFVGdzN4RHd2WmpuTi1HSG1qcWttTjM1S3BkaWhhdklVVXdTSXBid1dObGY5UzBfcjlIWjBqOXQ2QTBCbFptMjNjaEFBQS04QWxzXzZHNWNOTEpNUzItQ21GLUpMNVctakp4MGZsWGh1ZUZjNHd4UDZVQkxCY21nT3ItT2lXRHkxX212cFUzdEZnMV91cjRSam5ya2c4ZWc3bGJXWThr0gHnAUFVX3lxTE11bnkyaTRuMWlwNlFBeVl1bmNDUFlON0hmVnplN1poQVNKTE9qVmpqSUlCSWNBR1hVVE9sTDhWSjl4SzAtTm9zcXV4TWVqbUItQ3NNUzdOZktvbzNNMHhobThxVEd3N3hleWdBSjdLSGlMdjVNeHlkTXFlTHI4V3FaWkxQekZ1LWFBZmlZSm1ZRHVpeGRjQzVPRFFUVG92VnlnR192U3lxLUE1YWJiS3BmZXNJTnRGR0Z0Y3ZiWG5sLVlPRk1JTnl5eWpvMjRVQmpQUmotRnUtbjk2Y3ZlQ3NsV0lPLTNlZw?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxQV1RUbE5EdG1id1NEMkIwcHpKV2lXaVl1eHVqUXhxbnBsalRvYi1SUkhZUk83WGxhN2IweTlDSVNNUUNma1lwaGhWVHctZ3VtT2lGTzJSUmhCbVlxSFg1cGlWajFpY3BSaWNkcEJTRlZ3LTF6c0JzRnE1QTlqYTY0MFdCZXUxYlVxSGsxMGR3SE0?oc=5)
+
+---
+
+### [Even With Gloves, Hands and Feet Feel Like Ice... Thought It Was Simple Cold Hands and Feet, but Could It Be Vascular Disease?](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdi1MVzdGclluOEI1X0dySVFxTS1iR3NzZXh3MGNya2xNNjNvNXZPM1RMWTZWNUJKc1V5TkgycERqT0VCaVVLby0wVWtMU1k0TE1EeTJJX0pJZmxUeHVTTG95UWFkUDNFZWkxbjh1S3NJUlUxRkt6OWxqZlpqLUc0NQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdi1MVzdGclluOEI1X0dySVFxTS1iR3NzZXh3MGNya2xNNjNvNXZPM1RMWTZWNUJKc1V5TkgycERqT0VCaVVLby0wVWtMU1k0TE1EeTJJX0pJZmxUeHVTTG95UWFkUDNFZWkxbjh1S3NJUlUxRkt6OWxqZlpqLUc0NQ?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxO
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVUNJZU14M24xaXplQUZZbXZDbzdMYVh5VndwR1NNYzR0bkEwM2pGek5SQkg2eV9jTDNLSkNDMVd1TWJFOHFaUE9JRU1GOTQ1dHRXa2MwQlhnMU5pNDZvMVV2T3hZOG5xUzdIbDVsMHFZVHdqSHEtMWdfNzJjV3NNdS1GRjZPNVZTOVNabzhiZmxRLWtHLTlIZExRdEFkV2N3V1FJNmRLMlBFMnpJUXE0c2s2RWNJQWE3UEtmOTlMWDNvSHNkQVN1ZUxuT1JQZ9IB0wFBVV95cUxNa0QxVjdXQldkY1VXN3JvbFVoU3BQUVEzMW9ybWZxLTBVWWQ5YTE0ckF5a2YtRER2dHVEY3YxeW85STZuNm5XWjFBQnAxRUVEZ2VzeFBpNDVFR0ROWGQwRlF0QkNLQkxXUHk2YmpzaV9CRzdEV2J3WWpuM2lMcUVTakVsclBGbGJQbEsxVVdoSWFwSVFFTXpsSzVZakNOWHRYa2hhOVZzZlQ1OTQ1UnpnZEd1TlJsQlAwSllJUXp2RlNqalhYM2E3YWxva21aUEM4cFNJ?oc=5)
-
----
-
-### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
-
----
-
-### [Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
-
----
-
-### [Why did Sean Dilley have his eyes removed? Glaucoma pain, and new prosthetic eyes due next year](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
-
-2026-12-18 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Nacionale](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
-
----
-
-### [How a New Contactless Glaucoma Laser in the UK Treats Eyes in Under a Minute Without Eye Drops](https://news.google.com/rss/articles/CBMicEFVX3lxTE93Wm5GRml0cTlkTEVoLVd0MXNTZF9acFJQMVJuWmRLdW44Mm5EREE2ZFBQdnpmc2NSdWM4TS1oajBWcUNpd205eDZPdElfTGVCLW1rcG5MeHZFdjZUWGkzc1JkOEV3N050aGFESnUxTXg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Engineerine](https://news.google.com/rss/articles/CBMicEFVX3lxTE93Wm5GRml0cTlkTEVoLVd0MXNTZF9acFJQMVJuWmRLdW44Mm5EREE2ZFBQdnpmc2NSdWM4TS1oajBWcUNpd205eDZPdElfTGVCLW1rcG5MeHZFdjZUWGkzc1JkOEV3N050aGFESnUxTXg?oc=5)
 
 ---
 

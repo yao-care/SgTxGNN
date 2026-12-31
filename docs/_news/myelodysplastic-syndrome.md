@@ -3,7 +3,7 @@ layout: default
 title: "myelodysplastic syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myelodysplastic syndrome. 4 articles, 5 related drugs."
+description: "Health news about myelodysplastic syndrome. 3 articles, 5 related drugs."
 permalink: /news/myelodysplastic-syndrome/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about myelodysplastic syndrome?">
-<strong>myelodysplastic syndrome</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
+<strong>myelodysplastic syndrome</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “myelodysplastic syndro
 </ul>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
 
@@ -55,14 +55,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcndiN3
 2026-12-16
 
 Source: [HealthDay](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVZnTXRJUzFMUUFRT2dpNHFidUZyTDA1MmtNVjRWOU5vcGR1SzRDRUhUcDlFWmlFU1daVTJudTdxbHd1bENXVEt6UVVPOU5ZYXRNcHRDdjZqWWVWdWlIeHRJRmZvRUVWYk9YYllCVVFGZjZXNG9FQ1pOZGxJZ0ZQancxRjluOUYyVkZIQlJ0RVpueGJfLWM5bXIxcVdOdThFa29KTEJPekhuanp5VVZPb2hrX2pYTE1OVUtCRg?oc=5)
-
----
-
-### [FDA Grants Orphan Drug Designation to Lisaftoclax for Myelodysplastic Syndrome](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd0g5T0JxekNRLWpnaW5fZTNRTjFXM3ZVUHNBdHo2cUU2WERuNDdzRUxNUFVpMmJWWkdLSE4wX2V2WkVVdjRRdk1pZGNSem1aNTVKMUlFbks4MDl5TkdaWFZ4WmVxd1A4RnpDM0xtN2owZ1UwbFpTNC1EQjIzUVAxNXhiTFZmcTdSWU1Lbnlfam44RDlDemUwOWlLVWFnTHRXT3VvRWM?oc=5)
-
-2026-12-01
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd0g5T0JxekNRLWpnaW5fZTNRTjFXM3ZVUHNBdHo2cUU2WERuNDdzRUxNUFVpMmJWWkdLSE4wX2V2WkVVdjRRdk1pZGNSem1aNTVKMUlFbks4MDl5TkdaWFZ4WmVxd1A4RnpDM0xtN2owZ1UwbFpTNC1EQjIzUVAxNXhiTFZmcTdSWU1Lbnlfam44RDlDemUwOWlLVWFnTHRXT3VvRWM?oc=5)
 
 ---
 

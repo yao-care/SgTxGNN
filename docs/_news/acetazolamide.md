@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (39)
 
 ### [Cardiomyopathy Case Ends Before Doctors Can Confirm Its Cause](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMDkwYmpYRkJpZVQyVEhwQmhna2pWanE4RXI5ak5vd0VoT29aQjhIMGMtMTlqRHVBQnQ2RzFGWXdFZWJxSUk5ZEZNUU5KdkZUM1U1YWRwTVk2d0VfclhKR1VCSmtvb0hQd3E5RUNqcmFlSkxsQ1hJQnd5TEYyY1dZU2ZxVVF6SnZiYm5LZXltTQ?oc=5)
 
@@ -431,16 +431,6 @@ Source: [Pompe Disease News](https://news.google.com/rss/articles/CBMikAFBVV95cU
 <span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxNNlRpVlpqS3IySFhFanB2aXlOdFhiU2dHU3RTZ0xGZ2RHZk84R3FPeHlfLV9PNkhLZFcxRHI1OE1sYnc2VTFTMEJTQk9Cc3hmck8yYWltT3QtS2NMMlp0YXNacW92SE0xaXN0a2hRZVU2MmwxR1owV3o1SEZjaG9RVWZVcUhSdGFmMG55dzdLeGZ6MVRJZFRzbWxYVXpHbjZwdWlOME8zajBBNGdOZVRSUGRCQWk?oc=5)
-
----
-
-### [Intestinal Obstruction | Bowel Obstruction Causes and Pathophysiology #medicine #surgery #nurses](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbmkzMk53TWphTzdJQm9Fc3lGbmJuVW91OGFPbndBQW5GSFJiMFd5cjgtOFVQYkk5V2JzYXJBSnJmdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">intestinal obstruction</span>
-
-<span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
-
-Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbmkzMk53TWphTzdJQm9Fc3lGbmJuVW91OGFPbndBQW5GSFJiMFd5cjgtOFVQYkk5V2JzYXJBSnJmdw?oc=5)
 
 ---
 

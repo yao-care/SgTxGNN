@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ustekinumab. 10 predicted indications."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Ustekinumab News
@@ -111,6 +111,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdkNaUDc3NnhZOUtUaTluX1A0MXBEaHRJOEd1dHVBN1M4UU1LTms2emZiM1NfYUVDSFdzRGYzaGp2d0xCZDdwZG9FajBnSk9HcGFfQ3pSTDlhYlhiQ2FVYWR6VWk3MHRrTDJIdTJUTlFXSDk0UF9VYV9xQUVUOG9OOTJvc29TbWo2?oc=5)
+
+---
+
+### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
+
+2026-12-28 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">antisynthetase syndrome</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMiqgFBVV
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVE04Y2NPZWlraVY0MkYwS1diRVRaa2dUeHE2ME1MdFluOXIyOTk4cEVhM2tkcDZMbVI4SUVpdW84RmRZWkt1Z1N3SzhXczVZU2JKZHpyaWZ2Y0VqUGxPOTEyOXZxaV83UWFndGhPU00yZEFwZHVNSklOaVlTdWFIR2NkODlJRkV4SUx4SkdIVU42ekpzT0ZPQzVLRlk3M010eTUzcHQ3UQ?oc=5)
-
----
-
-### [Brodalumab effective for psoriasis patients with skin of color - Dermatology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHZzcjQzd3ZlMC1jTWM3MjFyeUtUZGtEWm84V0dZVWNLbklOelpwaFplM3YySUpjdVNvRG9Pb2lrSUdHMzU5TWlwMF9FSjFfdy1KUmJrWmlsZkZGRnVCMFRDcDRiWHVBaVBzTzRObFhpNUhxazh2cDFEdElZNVpBYmxtZWQyQjI0VHlmTWt1MmRsZw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHZzcjQzd3ZlMC1jTWM3MjFyeUtUZGtEWm84V0dZVWNLbklOelpwaFplM3YySUpjdVNvRG9Pb2lrSUdHMzU5TWlwMF9FSjFfdy1KUmJrWmlsZkZGRnVCMFRDcDRiWHVBaVBzTzRObFhpNUhxazh2cDFEdElZNVpBYmxtZWQyQjI0VHlmTWt1MmRsZw?oc=5)
 
 ---
 

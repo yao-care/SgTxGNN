@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [5 Skincare-Infused Foundations That Fade Fine Lines and Age Spots - Woman's World](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1RuZzFUN2RCZDFvaUtxTDFnSVQwZWlsQ3FSdENYRjdBSHZLZWM5alltcGlTN0Z0dzNEUlh6ZXNzR01fbmdIQnBDbVAzNjI5ZFZ0bmg5cGJpLWNnSDdwd2t4MTlxVklGUlhXdDFGLXhuSHlqWU1wQkFYWmt3V1NjUGFsbHQ3Rk0yNk5uWVliWFp0OFdtSV9xSUhpT0htQlFVaWp3ag?oc=5)
+
+2026-12-30 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [Woman's World](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1RuZzFUN2RCZDFvaUtxTDFnSVQwZWlsQ3FSdENYRjdBSHZLZWM5alltcGlTN0Z0dzNEUlh6ZXNzR01fbmdIQnBDbVAzNjI5ZFZ0bmg5cGJpLWNnSDdwd2t4MTlxVklGUlhXdDFGLXhuSHlqWU1wQkFYWmt3V1NjUGFsbHQ3Rk0yNk5uWVliWFp0OFdtSV9xSUhpT0htQlFVaWp3ag?oc=5)
+
+---
 
 ### [Johnson & Johnson Acquires Ollin Biosciences to Accelerate Eye Disease Treatments - World Business Outlook](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0I4ZmxzU1BETFN4di1Yai1CM3UwWEtWU3dianJXSjI3V1BTRDRXNFZUYndxRFozazlsa2VjdVBVcGV2SXJ4M3RVVzNFSzcyelpZbU1wZGZGaGRVNmpUQWt6NzJBYS12cXpRWW1GYXlWUkJuNzA5MVlQYUl0dENhVEF2UVJHcTczUUxCejY5LU5mUk1lRkkxcUd2eVVkcU8wZFl2emFYc24xMHdXMjBnbDl6Zw?oc=5)
 

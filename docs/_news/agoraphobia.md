@@ -3,9 +3,9 @@ layout: default
 title: "agoraphobia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about agoraphobia. 3 articles, 11 related drugs."
+description: "Health news about agoraphobia. 4 articles, 11 related drugs."
 permalink: /news/agoraphobia/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # agoraphobia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about agoraphobia?">
-<strong>agoraphobia</strong> currently has <strong>3 news articles</strong> and 11 related drugs.
+<strong>agoraphobia</strong> currently has <strong>4 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “agoraphobia” and lis
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+2026-12-28
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+---
 
 ### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
 

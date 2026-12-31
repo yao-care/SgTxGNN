@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Natalizumab News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
+
+2026-12-28 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">antisynthetase syndrome</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
+
+---
 
 ### [People With This Skin Condition May Have Undiagnosed Heart Damage](https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0g2SWF2Rmx3VTltekdyV3l5ekFWN09QMzVIakFnMkRGSG1NTDh3aWRaX01sVVVnckg1N1hmbkpmamI3eDRWcHRIalZLYmF0RzRNVndPcUtDNV8yY2U4a016TnZIRVRPbmJEYV9FeGpsbkFSZGNZaHZ5Z2dnX1d3ejhHVEZ6ZUE5MTIyeDJpZ1JLZk9MaW5zQW9Jd09nckFJUUVJZXVOVjNXV2lPY2RhZDdyaUxMTDM5cmdhNzIyb3ptUlhu?oc=5)
 
@@ -526,16 +536,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipgFBVV95cUx
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXhrb2pmaHJyOHkwaVBQbWUteTkyX2JVVC1aWVF1MzhGdEFwTWdVS25KVm1aNkd0S000NmV1WUU2RVJBakJSVmZIRGo0VHBjU2k5eHRIdlk2T0hSMUN2YTlrQnhvVEtaMVdfMnc2ZXlacWhmM0dPUEFmQTdvcUV3OFd5a2ZTM2lKRjROLTF2VDJJczNYaUpuX0hB?oc=5)
-
----
-
-### [ORKA-001 retained high psoriasis response rates at Week 52, and Oruka expects Phase 3 trials to begin in Q1 2027.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3lmbmdaekVHc28ydTdOcGFMV1drdWlKQVR4Q0ZxYkxxTjJzR2E3ZWJNeW9OS09nNnd2dTdJemc2OUR4Zi1FalBockNnek9aMVJpTi1GSF9MMWppYXJBYjZrSHlHSVhndmFZRl8wOWFDUXIxdWg4Y0tQOER5NjlXd0R6Nk1QM2x4V2NWajBBb1c?oc=5)
-
-2026-12-14 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [Pluang](https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3lmbmdaekVHc28ydTdOcGFMV1drdWlKQVR4Q0ZxYkxxTjJzR2E3ZWJNeW9OS09nNnd2dTdJemc2OUR4Zi1FalBockNnek9aMVJpTi1GSF9MMWppYXJBYjZrSHlHSVhndmFZRl8wOWFDUXIxdWg4Y0tQOER5NjlXd0R6Nk1QM2x4V2NWajBBb1c?oc=5)
 
 ---
 

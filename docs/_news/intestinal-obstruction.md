@@ -3,9 +3,9 @@ layout: default
 title: "bowel obstruction (intestinal obstruction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bowel obstruction (intestinal obstruction). 14 articles, 3 related drugs."
+description: "Health news about bowel obstruction (intestinal obstruction). 13 articles, 3 related drugs."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # bowel obstruction (intestinal obstruction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about bowel obstruction (intestinal obstruction)?">
-<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>14 news articles</strong> and 3 related drugs.
+<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “bowel obstruction” a
 </ul>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [70-year-old male with chest pain and bowel obstruction, Bay Pines FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQU0Q2LWtOMzdLQmVKR3U2S2ZzZUM4UWs1ajZwVkZCWE5hYlk4eGdXcDZWTUwxbXVRRkpxWHduS1NvdE93VnBoM0JTNFhkOHN6bkFlQU5tVTRsSmMxY3ZXNjFZcFFpQUdqWkhIeUhVVFA5MjhPZWt1T1hzeEdLLUUyWlJDU0RvTDYtaDd3bFh6SEpHd3JZTDVjWlBZa3BCT1VBVUU4dnlGUkhKRDNQZjVPanZCM0NjRWU2anJMN0lWRW9EOF90ZXk0?oc=5)
 
@@ -135,14 +135,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-06
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1QwNDFuUXU0WTk4UGtHcUpJWDlfQnN3b2I0TWVCd1pzN1RvT19nQ1JGVE13a3Q5Z0tvWXFHVm80UmdDZ0ZGaUNkSkwzOWR2VEVqMjlZNS1KdGlUMU9FMkVlWnYtR3B6UGR5MWZ3R0xnWHJNbmpiTHAyVXotdHN3bHNKZEpLcmllR2FhUVhYbC1vUTlaSFpMMEZZalFCajRmM3BfRzhtVXVUOU5RY0tzT3QxazR0TlNkcklxMmI5ZHZ1ZlhoN3lFczluTzB6OEY3WGfSAdcBQVVfeXFMT0UxRE5rWnJZZng1QnhVYzZzbXgwMXVLSHNyeFkwOTJZNWEtN2cyOHU1OHV5QVpHRGV2cXhXV1RtTTdES1lZTGVhb3BFeVp4dGRjczBrdFNwVzdBT2dBcld3S0dHcF9aVEtPZHJqMThKMUFvNE1Qd29xVlVoT09OdkVSNmRhNDJPajhHWmFrQ05NNWl4VFJwUG0wTTFFRXFoTVpOa0xVNHBfejlKZWhyQ3Q5WG1yVjVHR1lTdU9xWlNBYTZSYXkzcUlUbTV6LThFV3Npdm9rdTA?oc=5)
-
----
-
-### [Intestinal Obstruction | Bowel Obstruction Causes and Pathophysiology #medicine #surgery #nurses](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbmkzMk53TWphTzdJQm9Fc3lGbmJuVW91OGFPbndBQW5GSFJiMFd5cjgtOFVQYkk5V2JzYXJBSnJmdw?oc=5)
-
-2026-12-01
-
-Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbmkzMk53TWphTzdJQm9Fc3lGbmJuVW91OGFPbndBQW5GSFJiMFd5cjgtOFVQYkk5V2JzYXJBSnJmdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Trazodone News
@@ -83,6 +83,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQU
 
 ---
 
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+2026-12-28 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+---
+
 ### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
 
 2026-12-28 <span class="news-indication-tag">agoraphobia</span>
@@ -140,6 +150,16 @@ Source: [North Wales Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQ
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+---
+
+### [Mental health reminder： check on your friends #ThePawfectMoment #CaughtOnCamera - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOU5yVW9teDNpazRLNXFCZ0pOSUV2VFFpNTFNNjNZUUI5enczbTU2WlNEa3lyVDN1T2NqTFJIWjNFTVRiVHRPVGFzYWxwYVNWQkx5b1VsN2owRXRBVmw4UDVWaHA3ZmpBb25sNzV6OEpBTzZnY2tabUZxd0tmRDU1RWpDc2V6YjhCazBoSFgwVVFyTzRTdm1lZU4tQlZTbVE3blhPMXVIVDFJNFJqWVMtbXJqOTZXTGFLTXdMNUh3Sm1RMjBFQVpaUzN4a0RMM0xvNXczdDlSeDBYREE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOU5yVW9teDNpazRLNXFCZ0pOSUV2VFFpNTFNNjNZUUI5enczbTU2WlNEa3lyVDN1T2NqTFJIWjNFTVRiVHRPVGFzYWxwYVNWQkx5b1VsN2owRXRBVmw4UDVWaHA3ZmpBb25sNzV6OEpBTzZnY2tabUZxd0tmRDU1RWpDc2V6YjhCazBoSFgwVVFyTzRTdm1lZU4tQlZTbVE3blhPMXVIVDFJNFJqWVMtbXJqOTZXTGFLTXdMNUh3Sm1RMjBFQVpaUzN4a0RMM0xvNXczdDlSeDBYREE?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzdH
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [The Straits Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOGlyWUJiYnBUVGxWOGc0dDVsRzdyMk5hMVRTbHJYNmFNRFdsWTJZN1prMnUwYlVLVFZwQmdTM0N2ZThrRlpWM21ZZWRUbk5XNHY3VTVjWmtHX3VMZWFtdU1zczRhT3Vhay1uZW9BOXEzVW5JX1FkQWh3M25TZDNaX1VQUURtNnVB?oc=5) · [The Irish Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbklNX1lvYnY0TUt2SVVMR29TQ2k3NnRycVoxS3kwMXllVC1nSmV0QU5Xak56TkhoMzBKTmpEMUtQNTVzOUlvTjk0cFNFYU9VQXhhS3g0V082Y3ZGbzVTSFM2VXVjTHBOMTgtbzd0RFhJUEhVRUo5S24yWEpkeHh2Q3JXTEt5Tk4ybkhSQW1UVGFIMVNxRllB?oc=5)
-
----
-
-### [Bell disciplines technician for time theft after mental health leave - Canadian HR Reporter](https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXNzMmkxY0ZocFVmd1JuMER1cHRWMVdtSTZ6cWFiRzdBeGxmNE9GeFU0VGdiMTFlZGxLT2lOdHQ5c0J1SjNQWG5HbnZmdlFfYmU1aXNIRkdBclFNSjZaNS1HVGhtdF85T3ItUkd0R3VoaTI1UkFlb0x4TW5WTWtfUnkyd3ctMGsxUHhPSnBJSWFjTTh0dE1PQkJDNV9OZzlibnNpUXVYeXliR3BZQ0p5Q0s0YUdLZWoxVmw1NkxHYTVJWS1kbHc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [Canadian HR Reporter](https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXNzMmkxY0ZocFVmd1JuMER1cHRWMVdtSTZ6cWFiRzdBeGxmNE9GeFU0VGdiMTFlZGxLT2lOdHQ5c0J1SjNQWG5HbnZmdlFfYmU1aXNIRkdBclFNSjZaNS1HVGhtdF85T3ItUkd0R3VoaTI1UkFlb0x4TW5WTWtfUnkyd3ctMGsxUHhPSnBJSWFjTTh0dE1PQkJDNV9OZzlibnNpUXVYeXliR3BZQ0p5Q0s0YUdLZWoxVmw1NkxHYTVJWS1kbHc?oc=5)
-
----
-
-### [How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
-
-2026-12-15 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
 
 ---
 

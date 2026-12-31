@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Peptide. 3 predicted indications."
 permalink: /news/peptide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Peptide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Peptide?">
-<strong>Peptide</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
+<strong>Peptide</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Peptide with the latest heal
 <p><a href="{{ '/drugs/peptide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Peptide Radiotracers Show DLL3 Targeting in Preclinical Lung Cancer Models](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaXQxMGNWMGJhOFV2RzdTZW5YT2puVU5TdWdnOHctalVMU05JUlBzSEdHejBsZFQzTXgyR3NScmQ0TTZOam1tTFlWS0dGTDNFZ1hkQklGOHpPQ0lHVXBlb0EyM2R0VTBhY1pUc0NSd194VERFVjFOZldJcHc5MlRJQi12LTRYVW84UnVqcUdVUzNRdjZvMENJMElkZmhYNHZE?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Peptide</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “peptide” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaXQxMGNWMGJhOFV2RzdTZW5YT2puVU5TdWdnOHctalVMU05JUlBzSEdHejBsZFQzTXgyR3NScmQ0TTZOam1tTFlWS0dGTDNFZ1hkQklGOHpPQ0lHVXBlb0EyM2R0VTBhY1pUc0NSd194VERFVjFOZldJcHc5MlRJQi12LTRYVW84UnVqcUdVUzNRdjZvMENJMElkZmhYNHZE?oc=5)
+
+---
 
 ### [“If You Want Glass Skin, This Is the Secret,” Say Fans of Medicube’s PDRN Pink Peptide Serum—Now Under $20 - Real Simple](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2g1aHdwQTctMFB1RlpNQmFNSTF1ZGRlRnREWE55OGppeElkSTBVWGdSSW5aWWkzaUU0TDUwVldKTnFWY21vZTI2Q2pZODFSTU11SzQ0UWw5dDlSYkpjRDBjOGlnSVNmUml1TmZpcTlIUFlzWTVDby00bS0xVjZaU0puekZsNVRoV1gzWFNnYWJ2b013eUZlenJVSXcxV1MtajQ0NTA4MlQ?oc=5)
 

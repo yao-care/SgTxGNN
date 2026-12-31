@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desonide. 10 predicted indications."
 permalink: /news/desonide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Desonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Desonide?">
-<strong>Desonide</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Desonide</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <li>polyp of ureter</li>
 <li>polyp of vulva</li>
 <li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tags</span></li>
-<li>neoplastic polyp</li>
+<li class="indication-matched">neoplastic polyp<span class="indication-tag">📰 adenomatous polyp</span></li>
 <li>epulis</li>
 <li>uterine polyp</li>
 </ul></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <p><a href="{{ '/drugs/desonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Yoo Se-yoon Has an Adenomatous Polyp Detected and Removed... “It Could Have Turned Into Cancer”](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1TEJTdnBwYlVfc0oyQVJKaWFPbG9RcnBhSFFpMGVVM3dkc3lSbWFxM19PYnhFaUplMjE0cWh1LXRFTEZKdTFRM3pBY1R2SktrY0dQMVJ3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">adenomatous polyp</span>
+
+<span class="news-basis">Link: “adenomatous polyp” → predicted indication “neoplastic polyp” (L5)</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1TEJTdnBwYlVfc0oyQVJKaWFPbG9RcnBhSFFpMGVVM3dkc3lSbWFxM19PYnhFaUplMjE0cWh1LXRFTEZKdTFRM3pBY1R2SktrY0dQMVJ3?oc=5)
+
+---
 
 ### [Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5)
 

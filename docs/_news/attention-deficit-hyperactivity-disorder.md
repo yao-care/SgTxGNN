@@ -3,9 +3,9 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 34 articles, 14 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 36 articles, 14 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>34 news articles</strong> and 14 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>36 news articles</strong> and 14 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,13 +41,29 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (34)
+## Related News (36)
+
+### [Petition for ADHD education in schools reaches 30k signatures | The Independent - newspaper](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWR5dEdpZjFocVNLUWd0SkJqRmZVZWVyTVRpeHdPY01aNTB4a2MycUlvSUJ5U0dodGVhTEhqWmdDTHZ6TF9YNlRDbDlRMVVBZjZyRmJRZ0RaOW1taFBlTjVxS2ZobmwyMmdtek9mbDZROVVGekFEdjZkeVRiSHlWNXVlM0FrS0FNWGNaV2tTOUw1M1lYbW1Xb2lHazFweHlFaDlnVFFtSnJtc3FkZ3VueTZKUHd6dmJRancw?oc=5)
+
+2026-12-31
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWR5dEdpZjFocVNLUWd0SkJqRmZVZWVyTVRpeHdPY01aNTB4a2MycUlvSUJ5U0dodGVhTEhqWmdDTHZ6TF9YNlRDbDlRMVVBZjZyRmJRZ0RaOW1taFBlTjVxS2ZobmwyMmdtek9mbDZROVVGekFEdjZkeVRiSHlWNXVlM0FrS0FNWGNaV2tTOUw1M1lYbW1Xb2lHazFweHlFaDlnVFFtSnJtc3FkZ3VueTZKUHd6dmJRancw?oc=5)
+
+---
 
 ### [‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5)
 
 2026-12-30
 
 Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5) · [The Independent](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElPR1FqWGhBaUZSRHBmb0FxNUVhZXAyWWRSd0VVeTBlWXltX1NISUFiTmY4TWIxS3JLdTJIbHJsaEgxckJ0eFNSXzFiU0JFdnpac2huOUtYYm9kME84d0o2SVBEeVltLWg2aUVDLXNQN3VwOXRjZHl5ckZ1SmhpOEs1TENKT2JiUGRFN1R1U1B5U2RlbmpiMWFlNEYzM1JiSjdhWTZJS3JERlk?oc=5)
+
+---
+
+### [Undiagnosed ADHD May Be Tied to Car Crash Injuries in Adults - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnNxYm1UV3FRTHRXSmotd2JjemY1Ul9hbjJVWnIya25UTnlIbmN0TjByMVlBeXNsNVFRaWwtcFNMQXFQY0VOeUhveS1MZVRWWC00YTFwTFZTdVU0WDZZZUtCZGhRdG9PdXJIVWFjY1VlTE9xcmo5QlRXY0FtSjdNSmNoQjUweHNOREh6alg5M1lpSkxndmJyVVpPT0dJVzN0dVJwVnkzNktHMDJYMl9DVFlrLUFraDlxRGMtLW9FSFV2dw?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnNxYm1UV3FRTHRXSmotd2JjemY1Ul9hbjJVWnIya25UTnlIbmN0TjByMVlBeXNsNVFRaWwtcFNMQXFQY0VOeUhveS1MZVRWWC00YTFwTFZTdVU0WDZZZUtCZGhRdG9PdXJIVWFjY1VlTE9xcmo5QlRXY0FtSjdNSmNoQjUweHNOREh6alg5M1lpSkxndmJyVVpPT0dJVzN0dVJwVnkzNktHMDJYMl9DVFlrLUFraDlxRGMtLW9FSFV2dw?oc=5)
 
 ---
 

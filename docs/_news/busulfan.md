@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Busulfan with the latest hea
 
 ## Related News (8)
 
+### [5 Skincare-Infused Foundations That Fade Fine Lines and Age Spots - Woman's World](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1RuZzFUN2RCZDFvaUtxTDFnSVQwZWlsQ3FSdENYRjdBSHZLZWM5alltcGlTN0Z0dzNEUlh6ZXNzR01fbmdIQnBDbVAzNjI5ZFZ0bmg5cGJpLWNnSDdwd2t4MTlxVklGUlhXdDFGLXhuSHlqWU1wQkFYWmt3V1NjUGFsbHQ3Rk0yNk5uWVliWFp0OFdtSV9xSUhpT0htQlFVaWp3ag?oc=5)
+
+2026-12-30 <span class="news-indication-tag">age spots</span>
+
+<span class="news-basis">Link: “age spots” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [Woman's World](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1RuZzFUN2RCZDFvaUtxTDFnSVQwZWlsQ3FSdENYRjdBSHZLZWM5alltcGlTN0Z0dzNEUlh6ZXNzR01fbmdIQnBDbVAzNjI5ZFZ0bmg5cGJpLWNnSDdwd2t4MTlxVklGUlhXdDFGLXhuSHlqWU1wQkFYWmt3V1NjUGFsbHQ3Rk0yNk5uWVliWFp0OFdtSV9xSUhpT0htQlFVaWp3ag?oc=5)
+
+---
+
 ### [Valerie's dress no longer fits. She discovers age spots spreading across her back. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGJiT1ZySHRVbW52THAtZmNUd1h6bGhvbmZGbWt6Q0ZVc3lKLVV4bEJ3UUtSSXl1TDJzSzJqRENZZVFWaFJmNHU5eGFZNllwVEVzVFl1UUZuSEJVMzhqWWdEWGJmMXQzaGJpaWJEeXhsMnI3SmdZSE9RdEZoY3dWZVI3NW5fQjBoR1IwNDhmNlZHdmxzdHZSQ1phX0tsWXJjMGl3Qm1vVHluS2xOblVZUnlJcVN6OW5ITXJJdnhaWVBxZVVtQVg2VW5UYVAteXhhTW51Ml9tUXZYcjFDQUsw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">age spots</span>
@@ -111,16 +121,6 @@ Source: [HealthDay](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVZnTXR
 <span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L3)</span>
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
-
----
-
-### [FDA Grants Orphan Drug Designation to Lisaftoclax for Myelodysplastic Syndrome](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd0g5T0JxekNRLWpnaW5fZTNRTjFXM3ZVUHNBdHo2cUU2WERuNDdzRUxNUFVpMmJWWkdLSE4wX2V2WkVVdjRRdk1pZGNSem1aNTVKMUlFbks4MDl5TkdaWFZ4WmVxd1A4RnpDM0xtN2owZ1UwbFpTNC1EQjIzUVAxNXhiTFZmcTdSWU1Lbnlfam44RDlDemUwOWlLVWFnTHRXT3VvRWM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">myelodysplastic syndrome</span>
-
-<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L1)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd0g5T0JxekNRLWpnaW5fZTNRTjFXM3ZVUHNBdHo2cUU2WERuNDdzRUxNUFVpMmJWWkdLSE4wX2V2WkVVdjRRdk1pZGNSem1aNTVKMUlFbks4MDl5TkdaWFZ4WmVxd1A4RnpDM0xtN2owZ1UwbFpTNC1EQjIzUVAxNXhiTFZmcTdSWU1Lbnlfam44RDlDemUwOWlLVWFnTHRXT3VvRWM?oc=5)
 
 ---
 

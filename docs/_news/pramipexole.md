@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pramipexole. 10 predicted indications."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Pramipexole News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 
 ## Related News (50)
 
+### [Petition for ADHD education in schools reaches 30k signatures | The Independent - newspaper](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWR5dEdpZjFocVNLUWd0SkJqRmZVZWVyTVRpeHdPY01aNTB4a2MycUlvSUJ5U0dodGVhTEhqWmdDTHZ6TF9YNlRDbDlRMVVBZjZyRmJRZ0RaOW1taFBlTjVxS2ZobmwyMmdtek9mbDZROVVGekFEdjZkeVRiSHlWNXVlM0FrS0FNWGNaV2tTOUw1M1lYbW1Xb2lHazFweHlFaDlnVFFtSnJtc3FkZ3VueTZKUHd6dmJRancw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWR5dEdpZjFocVNLUWd0SkJqRmZVZWVyTVRpeHdPY01aNTB4a2MycUlvSUJ5U0dodGVhTEhqWmdDTHZ6TF9YNlRDbDlRMVVBZjZyRmJRZ0RaOW1taFBlTjVxS2ZobmwyMmdtek9mbDZROVVGekFEdjZkeVRiSHlWNXVlM0FrS0FNWGNaV2tTOUw1M1lYbW1Xb2lHazFweHlFaDlnVFFtSnJtc3FkZ3VueTZKUHd6dmJRancw?oc=5)
+
+---
+
 ### [‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ADHD</span>
@@ -81,6 +91,16 @@ Source: [citybuzz -](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3QwNG
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ0pxd0xJa0hNUTRHbUE3cFNZS0dWQmQ1TVI3eDVZLW90OGt4bXpTalJRbk0tN2NSWmN2TUFZT2lCQVljNHNpcmtHRWFIUU5oMHB1SUVIV1ZFRlV2cURzVEtkR2NJeXFndGxiMjBTcm1TWWROUTZkNkFBOFRkMllKWTdLel9DdjhiQXJXUHhuemxFR094enFzUWE1S1E5R1JVaVFNQkhTVmJScWRDNEtvdFRBMEctRHB1RzRGTlV3WlQyRGtaN3JEN0VkcXFJQkJl?oc=5)
+
+---
+
+### [Undiagnosed ADHD May Be Tied to Car Crash Injuries in Adults - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnNxYm1UV3FRTHRXSmotd2JjemY1Ul9hbjJVWnIya25UTnlIbmN0TjByMVlBeXNsNVFRaWwtcFNMQXFQY0VOeUhveS1MZVRWWC00YTFwTFZTdVU0WDZZZUtCZGhRdG9PdXJIVWFjY1VlTE9xcmo5QlRXY0FtSjdNSmNoQjUweHNOREh6alg5M1lpSkxndmJyVVpPT0dJVzN0dVJwVnkzNktHMDJYMl9DVFlrLUFraDlxRGMtLW9FSFV2dw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnNxYm1UV3FRTHRXSmotd2JjemY1Ul9hbjJVWnIya25UTnlIbmN0TjByMVlBeXNsNVFRaWwtcFNMQXFQY0VOeUhveS1MZVRWWC00YTFwTFZTdVU0WDZZZUtCZGhRdG9PdXJIVWFjY1VlTE9xcmo5QlRXY0FtSjdNSmNoQjUweHNOREh6alg5M1lpSkxndmJyVVpPT0dJVzN0dVJwVnkzNktHMDJYMl9DVFlrLUFraDlxRGMtLW9FSFV2dw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNY
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [Revolt TV](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UUnE3NDdxZkNSTWxRR1REYm9sd0pUZGpnZU9OVkRNSXBtdlR0MjFCZ2JtZXczdjlCZUVPNDdFanBBNFkzdy1CYzlxdno5LUpuSGdBU0dNbERCbjFZY0p2QQ?oc=5)
-
----
-
-### [School-Age ADHD Reward-Delay Difference Shrinks After Bias Adjustment](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW1aSy1vYzNvckJiNkd3aF93VmVJSF9yQVlPYXVadFh2clppVnk2UXlfR05Nc3hjWVV1c1JZcUZGRzJMcXdFZ1BIX2lyaGV3TjNpWjI2TkxSVDdMSUdtMEpSNTFVRk9tbEc5X0l2TFYxTmh1YWVSeFNGWkpYVjJOYkQzTmlIcFdReXZPeno2Wmpfa2R4N3lac05B?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW1aSy1vYzNvckJiNkd3aF93VmVJSF9yQVlPYXVadFh2clppVnk2UXlfR05Nc3hjWVV1c1JZcUZGRzJMcXdFZ1BIX2lyaGV3TjNpWjI2TkxSVDdMSUdtMEpSNTFVRk9tbEc5X0l2TFYxTmh1YWVSeFNGWkpYVjJOYkQzTmlIcFdReXZPeno2Wmpfa2R4N3lac05B?oc=5)
-
----
-
-### [Paris Hilton Turns ADHD Into a Source of Strength](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZnpfaTh5cmJmdHZwNHo5bkRId1h1S1JTR0lPSl9sMGtVQkFxMHZzZF95cGFiMHZqUUVBVHh6MjllRXU0Q250NTFLTVBtcWpvUlNVWFQ0NU5sNEtNR2JkZFlKYXV1MUFOX0JZOFhHcE11RkIyQ3o2SnBVdEI1cjhWYnBORGY5WW9wV2x6MXhZbUhmd19ySURZ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZnpfaTh5cmJmdHZwNHo5bkRId1h1S1JTR0lPSl9sMGtVQkFxMHZzZF95cGFiMHZqUUVBVHh6MjllRXU0Q250NTFLTVBtcWpvUlNVWFQ0NU5sNEtNR2JkZFlKYXV1MUFOX0JZOFhHcE11RkIyQ3o2SnBVdEI1cjhWYnBORGY5WW9wV2x6MXhZbUhmd19ySURZ?oc=5)
 
 ---
 

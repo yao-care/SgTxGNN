@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about skin condition (psoriasis). 50 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # skin condition (psoriasis) News
@@ -39,6 +39,14 @@ This page brings together the latest health news about “skin condition” and 
 </div>
 
 ## Related News (50)
+
+### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
+
+2026-12-28
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
+
+---
 
 ### [People With This Skin Condition May Have Undiagnosed Heart Damage](https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0g2SWF2Rmx3VTltekdyV3l5ekFWN09QMzVIakFnMkRGSG1NTDh3aWRaX01sVVVnckg1N1hmbkpmamI3eDRWcHRIalZLYmF0RzRNVndPcUtDNV8yY2U4a016TnZIRVRPbmJEYV9FeGpsbkFSZGNZaHZ5Z2dnX1d3ejhHVEZ6ZUE5MTIyeDJpZ1JLZk9MaW5zQW9Jd09nckFJUUVJZXVOVjNXV2lPY2RhZDdyaUxMTDM5cmdhNzIyb3ptUlhu?oc=5)
 
@@ -429,14 +437,6 @@ Source: [Pluang](https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3lmbmdaek
 2026-12-14
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3QyV3UxUFJ3T1djUkptUGQtUVNkbU5kQWUzY0dUdFdqYmdhWmtkaS1jNEpvWnd3emlVWDlheGNUeXlzamlOaEhJRURRdUVFWDk2MU9QcWpjUkdyTDdoRHVJd2ZtZXVpaTVhOFQzRU9qdjZ4bWIweFBNaFI5Q21hQjRRZXVGdjQxOXJhV1UtalVrOXNfRXZqalRoUHRkeVo1?oc=5)
-
----
-
-### [Envudeucitinib for Psoriasis: What ONWARD1 and ONWARD2 Showed - Dermatology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW5KOWc4enhfY0J0aEhRNThqaVlYVk5Ec1lLNkM1amdIOVhGV29uZWJMVkNnNlBiTzJ6eTc5cU1Ub1FSVEExbk0yV3pabXlkMmlMSG9xWXNZZHNHeElCUUtpSW9jRDJsU0M4Zy1wSXBRNG1PUndmZTVIY1M3YTQ5bjZZamdGczluMWJnWEVIcG9yNS1H?oc=5)
-
-2026-12-12
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW5KOWc4enhfY0J0aEhRNThqaVlYVk5Ec1lLNkM1amdIOVhGV29uZWJMVkNnNlBiTzJ6eTc5cU1Ub1FSVEExbk0yV3pabXlkMmlMSG9xWXNZZHNHeElCUUtpSW9jRDJsU0M4Zy1wSXBRNG1PUndmZTVIY1M3YTQ5bjZZamdGczluMWJnWEVIcG9yNS1H?oc=5)
 
 ---
 

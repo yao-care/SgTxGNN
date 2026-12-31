@@ -3,9 +3,9 @@ layout: default
 title: "seizure (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seizure (epilepsy). 7 articles, 1 related drugs."
+description: "Health news about seizure (epilepsy). 8 articles, 1 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # seizure (epilepsy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about seizure (epilepsy)?">
-<strong>seizure (epilepsy)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>seizure (epilepsy)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “seizure” and lists t
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Two children celebrate a seizure-free Christmas after life-changing operations at Alder Hey - The Guide Liverpool |](https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDF3bzVCYUxUcEs4ZVZOcllXUzk0Rm5tYTZzYmlrVU1UVVUwcVNWTzZ4SUtWaWlrb1pHVzkyRXpidzhDMy10U0ZvblE5UGQyVF9COE1JUUlXdGxuX1FaQ0pONlhRbDRvVTU3cnFxZE9xUXR0SF9HcmRGZlVEdTVOT09GVEZyWXVlcjN0dU1LeGswbGNwZi1nVzFMY091aF9ncEdMMnZmcmpwSk02MVV1TFZHWkc5WG1ZTDFfdkJIWQ?oc=5)
+
+2026-12-31
+
+Source: [The Guide Liverpool |](https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDF3bzVCYUxUcEs4ZVZOcllXUzk0Rm5tYTZzYmlrVU1UVVUwcVNWTzZ4SUtWaWlrb1pHVzkyRXpidzhDMy10U0ZvblE5UGQyVF9COE1JUUlXdGxuX1FaQ0pONlhRbDRvVTU3cnFxZE9xUXR0SF9HcmRGZlVEdTVOT09GVEZyWXVlcjN0dU1LeGswbGNwZi1nVzFMY091aF9ncEdMMnZmcmpwSk02MVV1TFZHWkc5WG1ZTDFfdkJIWQ?oc=5)
+
+---
 
 ### [Female having seizure at Medical Drive with brain bleed history, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNcjJpMHVRVi1mY2xQZEpnS2FUUVFQdGZwRDd5Qkh1eVRaVEZjemEwa1JNOXFBQ2tlcmZRalE3MDlwRkFyTHpTQ0xuSERmdEFJaTVTRzRQTUpPYTBZOENucTdQVjNxdDdoN29saE5nU25xcnc1QkdIcm4wWFQyR290VUtqR2JjOHQwZm53VTFFbkxxQ1phcVkwUWpHRUhIbW9qTVl6aF84SEl0QUMtMDBZT3g5YjdybkJQZ1ZnVHMxSUFLQVdBRlRMeXFaZTZZZw?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
 
@@ -121,16 +121,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd
 <span class="news-basis">Link: “gum disease” → predicted indication “chronic gingivitis” (L5)</span>
 
 Source: [DrBicuspid.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0lvSWIyOFgxWFFwb28tUE11QTZHX3Qxbjk3QjcxcGlmb3BoaVlDN3hCaktEWWFqd2xRRDhEbnROXy1hNHJyUmRXVElKX0c0c1hNcUlHaW42SnFyWmQ3T3ZVRzBTZ1l0b1dHV2l4dVlSbHN6UmFjd3Jfb0RIVWgyMnptVnR6dVd5a0txUXk2b1pEVjEtT21ON09FeTJUYzFoWlJ4RTBLZ0FwSVZPQlpLWjFn?oc=5)
-
----
-
-### [No yolk! Egg antibodies used to treat gum disease - Dentistry UK](https://news.google.com/rss/articles/CBMijAFBVV95cUxOLURncVpUTEF4NFlCS0tRNDdIU19HckJRUGM2Qk54SWdUSUpqbVdSSmpfTENKZDZ5VnlNckdtZHg5ZlYyNUR5YkxIQWJZLWtiUm9WTS1LSDBMOTBFN3FmVlpqQjRIc3JkNjFOWllXSkduODQ5UjBJaGpSdk53ckhsdDdkd1FMYmJyM2lkUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">gum disease</span>
-
-<span class="news-basis">Link: “gum disease” → predicted indication “chronic gingivitis” (L5)</span>
-
-Source: [Dentistry UK](https://news.google.com/rss/articles/CBMijAFBVV95cUxOLURncVpUTEF4NFlCS0tRNDdIU19HckJRUGM2Qk54SWdUSUpqbVdSSmpfTENKZDZ5VnlNckdtZHg5ZlYyNUR5YkxIQWJZLWtiUm9WTS1LSDBMOTBFN3FmVlpqQjRIc3JkNjFOWllXSkduODQ5UjBJaGpSdk53ckhsdDdkd1FMYmJyM2lkUQ?oc=5)
 
 ---
 

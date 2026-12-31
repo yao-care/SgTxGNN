@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about mental health (depression). 50 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # mental health (depression) News
@@ -102,6 +102,14 @@ Source: [North Wales Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQ
 2026-12-26
 
 Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+---
+
+### [Mental health reminder： check on your friends #ThePawfectMoment #CaughtOnCamera - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOU5yVW9teDNpazRLNXFCZ0pOSUV2VFFpNTFNNjNZUUI5enczbTU2WlNEa3lyVDN1T2NqTFJIWjNFTVRiVHRPVGFzYWxwYVNWQkx5b1VsN2owRXRBVmw4UDVWaHA3ZmpBb25sNzV6OEpBTzZnY2tabUZxd0tmRDU1RWpDc2V6YjhCazBoSFgwVVFyTzRTdm1lZU4tQlZTbVE3blhPMXVIVDFJNFJqWVMtbXJqOTZXTGFLTXdMNUh3Sm1RMjBFQVpaUzN4a0RMM0xvNXczdDlSeDBYREE?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOU5yVW9teDNpazRLNXFCZ0pOSUV2VFFpNTFNNjNZUUI5enczbTU2WlNEa3lyVDN1T2NqTFJIWjNFTVRiVHRPVGFzYWxwYVNWQkx5b1VsN2owRXRBVmw4UDVWaHA3ZmpBb25sNzV6OEpBTzZnY2tabUZxd0tmRDU1RWpDc2V6YjhCazBoSFgwVVFyTzRTdm1lZU4tQlZTbVE3blhPMXVIVDFJNFJqWVMtbXJqOTZXTGFLTXdMNUh3Sm1RMjBFQVpaUzN4a0RMM0xvNXczdDlSeDBYREE?oc=5)
 
 ---
 
@@ -422,14 +430,6 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUx
 2026-12-10
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
-
----
-
-### [Montreal hospital leads Quebec efforts to improve mental health care for moms - CTV News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVBqMDNCVWdpTXFaN2RuTENCNmVwbkFwUHlTWjJaajhqU3IzUU1rdTJBSWdxdEtPYnd0ZWsyNk04Y3g2Xzlac1JLSWJGcUhEbkl4RFZVbERsRGllNzBHU2trLXNtekhrTGdjMjJsVWdLUEZURi1TYklCVENCUnF0LUZMZzcwQlBSTlA4cGgzYmdqdUF3d05Oc3MxY0dST2NETzV6UmNmdEhaQ092Q1Blc3ctWGFaWlVuS2VaVzlsUWc?oc=5)
-
-2026-12-10
-
-Source: [CTV News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVBqMDNCVWdpTXFaN2RuTENCNmVwbkFwUHlTWjJaajhqU3IzUU1rdTJBSWdxdEtPYnd0ZWsyNk04Y3g2Xzlac1JLSWJGcUhEbkl4RFZVbERsRGllNzBHU2trLXNtekhrTGdjMjJsVWdLUEZURi1TYklCVENCUnF0LUZMZzcwQlBSTlA4cGgzYmdqdUF3d05Oc3MxY0dST2NETzV6UmNmdEhaQ092Q1Blc3ctWGFaWlVuS2VaVzlsUWc?oc=5)
 
 ---
 

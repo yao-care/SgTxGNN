@@ -3,9 +3,9 @@ layout: default
 title: "headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about headache (migraine). 48 articles, 1 related drugs."
+description: "Health news about headache (migraine). 47 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about headache (migraine)?">
-<strong>headache (migraine)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
+<strong>headache (migraine)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “headache” and lists 
 </ul>
 </div>
 
-## Related News (48)
+## Related News (47)
 
 ### [Depo jab victim suffered 8-hour migraine before brain tumour bulged out forehead - Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
 
@@ -405,14 +405,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxQV3N
 2026-12-03
 
 Source: [News24](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdTBfNjR1MWZMa1M3NXYtMmcyb3lRSFp5R0NNUDNiQUlzLXBLVDcwdnNsZ1lYVFdKMF85M2lCUllQZkdXNkFCTjJvdmVDTjhMVFdZeXlKRlNLbXVoS0hxOUdwOUtkMENheUlKZ0dSSEhHLXYzcDdtTl9KT1dTck4zNjBCMjdIVlBHd0xRX3ItRnZjdlpMSVA5WWVIeXFnNVUtSE9CX2Q2NG1UN0x3TTRLcFJ6TTNFQUFRRkc2ajBxNW9VSUhHSTkzampkYmMzS2JlTHlRR0RqVW80S0dhQS14clZ3MA?oc=5)
-
----
-
-### [The Neurologist Turning Headache Medicine into Video Lessons for Millions - The London Economic](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUVTTWNCRERPTWRuSjZXb2FwZ01xOVJJalhwb01YUVpmZzM3bzBJZm5pZnBPeXd0TVg1M3BlSjYza0VZUjlIN2ZJYm1YeTBJMmRDNEt2aUE4LXRNMVZpbU1xTzZaLVpTY3g0cHpVVEw1N19Pel81RFA3RjBxTlNfMlJpUF9xc1FUams4WmFxYkNxVFJEcG1wTXUwYzhoTEpzVzVnb0Yyd0Nka25KWmVsLTRuOVVvbGRFSWZ1MnhudmZQT2NFQUM3dkNkcXg?oc=5)
-
-2026-12-01
-
-Source: [The London Economic](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUVTTWNCRERPTWRuSjZXb2FwZ01xOVJJalhwb01YUVpmZzM3bzBJZm5pZnBPeXd0TVg1M3BlSjYza0VZUjlIN2ZJYm1YeTBJMmRDNEt2aUE4LXRNMVZpbU1xTzZaLVpTY3g0cHpVVEw1N19Pel81RFA3RjBxTlNfMlJpUF9xc1FUams4WmFxYkNxVFJEcG1wTXUwYzhoTEpzVzVnb0Yyd0Nka25KWmVsLTRuOVVvbGRFSWZ1MnhudmZQT2NFQUM3dkNkcXg?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Vitamin D?">
-<strong>Vitamin D</strong> currently has <strong>20 news articles</strong>, with 0 predicted indications.
+<strong>Vitamin D</strong> currently has <strong>19 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Vitamin D with the latest he
 
 </div>
 
-## Related News (20)
+## Related News (19)
 
 ### [Vitamin D toxicity-associated hypercalcemia in Duchenne muscular dystrophy: a case report and literature review](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdXlGRkJOd3h2QkhVdVV4NF83eEl6ZzBwVTJKNGtoY1RzTmRhanlvUmlRZWRpWFYzZC1oQUxUdzhYUHVBRXh6YkFzQ2IxLUVrZ3E1bEdsaFkxd2pHY2dKRExmMUlOWHZjODhLNUFaTXg1Q2wwTnRQZ0pscjNWaGRWTmFsQlBldkc0dU96N3dXQWpYN0hwaHRaN3ZlQ2E1QlFqb3JISHpTVjZJc0lxMXN6ZDBLN2RWWl9JX2NGaUFqeWlkMGJPLUUxWEVSSUNrTmpBeE1mWlRaTldCY0RsX1RMeVRSd1RPOXVu?oc=5)
 
@@ -219,16 +219,6 @@ Source: [LADbible](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY090VHAx
 <span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3kxMlQ0QlprTEdhVXRZazJRb0V3bExua1JnWWFWU2phbEwwc0NCWkxFNzVIeE1HSUVNVnhlWjBMNjNkMmNPMVR5TWUzZDY3bEY2a3dPUGV1d1V3ZnJyMkx6NG9VNS1mUlF5c1A3b3ZWbGFfSDJycWFEd3EzYzkwZWlKbVVwZ0x0MUltcGp2MGM3ZU94bm15b3preXphczRVZzR2el9wUW03YnhO?oc=5)
-
----
-
-### [Association of Antenatal Vitamin D Levels With Maternal, Obstetric, and Neonatal Outcomes: A Retrospective Observational Study](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVnp6NEQxNmdFd25NMWg1Nm9NbTU0c1NpZG1GZENYUU5WeEVsYkpwSy0zV29IT1RFU0Q3bGZxSDJ1bE40cGlGSmE1c21FMXh3MXNCZUpZTGNxbVNxbzlZVF9Zb3p3bXNGNTlQYkdla0VyejA5Y19iYzJIRWlvOVFfcUtxVTlwdnRVSXhNTnFtR3cwLUZWTHBwNkNDanJjV0lkY095MkRrX29wdHZzZG42cjNLUlRZbFg0UXVnVDdkYjkxT2xkTWxMVUhKU3d2ZzJRb2U4SHh2NkFPMU5jaXJvTXhBSW14bkpsdkZqaDZVMG9pMWFf?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Vitamin D</span>
-
-<span class="news-basis">Link: “vitamin d” → the news mentions this drug</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVnp6NEQxNmdFd25NMWg1Nm9NbTU0c1NpZG1GZENYUU5WeEVsYkpwSy0zV29IT1RFU0Q3bGZxSDJ1bE40cGlGSmE1c21FMXh3MXNCZUpZTGNxbVNxbzlZVF9Zb3p3bXNGNTlQYkdla0VyejA5Y19iYzJIRWlvOVFfcUtxVTlwdnRVSXhNTnFtR3cwLUZWTHBwNkNDanJjV0lkY095MkRrX29wdHZzZG42cjNLUlRZbFg0UXVnVDdkYjkxT2xkTWxMVUhKU3d2ZzJRb2U4SHh2NkFPMU5jaXJvTXhBSW14bkpsdkZqaDZVMG9pMWFf?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Revefenacin. 1 predicted indications."
 permalink: /news/revefenacin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Revefenacin News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Revefenacin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Acinar Cells Lose Respiratory Reserve While Basal Oxygen Use Persists](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGVieUtXQ1RzRVFkS3hYTFhZRVg2d1NIbEsyQjJCM09oaGNzWWxqYlZ6bmlYbkZSWTdoNnFSQzdOSWlUWWVRTmxielpiSWJjRXNFNzZGZFFyM2IxYWFXdllyQ29GQmFoc1RRNDh0anEwbFZTZm01dXNlMDVIWVBKSWZFMUdOckhYY1U4MjFmbV83QjhtX3FMbkpR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGVieUtXQ1RzRVFkS3hYTFhZRVg2d1NIbEsyQjJCM09oaGNzWWxqYlZ6bmlYbkZSWTdoNnFSQzdOSWlUWWVRTmxielpiSWJjRXNFNzZGZFFyM2IxYWFXdllyQ29GQmFoc1RRNDh0anEwbFZTZm01dXNlMDVIWVBKSWZFMUdOckhYY1U4MjFmbV83QjhtX3FMbkpR?oc=5)
+
+---
 
 ### [Patient in respiratory arrest at West 149th Street apartment, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYVdDZ0RFWXZoNjJ2dDhjRnlxYXV4NkZmbDNhMktZdU0tM3JTc2pLd2ExQk5URjBha0o3QmYybEIyMktGeWdFZmlnZHAyYUk5djVPbG5EZ0pONmJWWVNGWDFoSVJkVkFtaHpZNWdsU3pFQmRUNWQxeWVfSDdyNXRFeGZZTWlUbUdMLWQybnVyZGJNUTdsUVNqclJYWEdVV0tCeGxWcHdEWDFTcUdqWm9YTmtMR3Z0VmpucVdfeEJ4UVhaUjRYYkxDLVNINXpkWnNR?oc=5)
 
@@ -522,16 +532,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk
 <span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
-
----
-
-### [The Lancet Respiratory Medicine Publishes Positive Results](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
-
-2026-12-17 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
 
 ---
 

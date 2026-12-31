@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Alectinib?">
-<strong>Alectinib</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
+<strong>Alectinib</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Alectinib with the latest he
 <p><a href="{{ '/drugs/alectinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (32)
+
+### [Platinum-sensitive relapsed SCLC: Tarlatamab matches platinum rechallenge, beats topotecan - Vera Health](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ0szbUZXeDF2RUpQQWc2dTl4TUlGNnYxM1Z4aVozNUxDd0M2MGliUEpKR0xOMGJMTWRMUWZ2QzRxclpRSE5vQVVZdHFNQm0yTng2Rk1YdjVuN2NXT3VSbmplajFzWDhobTUwQzZlSTdRZGY4NVoyUDNYWWNYTVZMaHpFcnZYdnJiZU1iME9VMllMdHhKYXRjZ3VIU21zYTltQVo5YWs1U1NjZWc4Y1Y0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [Vera Health](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ0szbUZXeDF2RUpQQWc2dTl4TUlGNnYxM1Z4aVozNUxDd0M2MGliUEpKR0xOMGJMTWRMUWZ2QzRxclpRSE5vQVVZdHFNQm0yTng2Rk1YdjVuN2NXT3VSbmplajFzWDhobTUwQzZlSTdRZGY4NVoyUDNYWWNYTVZMaHpFcnZYdnJiZU1iME9VMllMdHhKYXRjZ3VIU21zYTltQVo5YWs1U1NjZWc4Y1Y0?oc=5)
+
+---
+
+### [Weighing New Maintenance Options in Small Cell Lung Cancer - Targeted Oncology](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFZPdUNIZHJYQno4OWEyTEYyMHg4QlJqdnlhNHpmMFJfMkdzX01NdzdMZEN5WTRHZWJBVDJNRDdIeDFYUkwtR25LMHZHaEhtdThSMjdYaEZ4bFdFS19Mc0U5MmoweWhfd08xR3hRRTBwQ1VueE9kT25YWUQ5U0hxOGo5ZVVhUmM?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFZPdUNIZHJYQno4OWEyTEYyMHg4QlJqdnlhNHpmMFJfMkdzX01NdzdMZEN5WTRHZWJBVDJNRDdIeDFYUkwtR25LMHZHaEhtdThSMjdYaEZ4bFdFS19Mc0U5MmoweWhfd08xR3hRRTBwQ1VueE9kT25YWUQ5U0hxOGo5ZVVhUmM?oc=5)
+
+---
+
+### [Ongoing Trials and the Future of Small Cell Lung Cancer Care](https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXE3MEw2cFkwdXNfSWdydVF4UlBhZExRS1N2SlB0RzdMd2ZEeWpRNWVBMF93anM5U0w4UFV5VnM3bjRlaW90cklGMkdHN2dmM3FTajFSQ3NmbEtJOE4zaWlUX0huV3hlV1RoLUMyejRMb2Z0NjJYcjBrS3JYcW5Udi1vNmFVRVFuXy1BdmhRM2JSMXM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXE3MEw2cFkwdXNfSWdydVF4UlBhZExRS1N2SlB0RzdMd2ZEeWpRNWVBMF93anM5U0w4UFV5VnM3bjRlaW90cklGMkdHN2dmM3FTajFSQ3NmbEtJOE4zaWlUX0huV3hlV1RoLUMyejRMb2Z0NjJYcjBrS3JYcW5Udi1vNmFVRVFuXy1BdmhRM2JSMXM?oc=5)
+
+---
+
+### [Emerging Biomarkers for T-Cell Engagers and Antibody-Drug Conjugates in SCLC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDgtUGdfRTM3U21VcHhmbGVJVEhjQ1NiYlRZcHVnZEl1UWdCdVRmYWFqZWd4dXhUVWs2ZnVpTUxUZzBrV3AwQ1hYdUdyeXJkbUhGUU5TRmlkcGdjbGdiMUFRd21pZndtbVB3SlIweVI0Z1NmWmpiSEh3dFdyLXJ3NlhUM3J1X1oydVdPRGxGZVlGZDUyNmc0ZU1PM0ttMGVVYldtUnNuWmQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDgtUGdfRTM3U21VcHhmbGVJVEhjQ1NiYlRZcHVnZEl1UWdCdVRmYWFqZWd4dXhUVWs2ZnVpTUxUZzBrV3AwQ1hYdUdyeXJkbUhGUU5TRmlkcGdjbGdiMUFRd21pZndtbVB3SlIweVI0Z1NmWmpiSEh3dFdyLXJ3NlhUM3J1X1oydVdPRGxGZVlGZDUyNmc0ZU1PM0ttMGVVYldtUnNuWmQ?oc=5)
+
+---
+
+### [IASLC Shares Bingnan Zhang’s Findings on DLL3 and Tarlatamab Response in Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vbGlSOUZ5UE9LU0hGQ0VIclcyNjlZNDJWUDU2eFVoWWhjeEhVaGEya3pmRUp2VWZ4MWdFNXlmeWJuMVdZaDJJdjNzLTlnZ3Y0SHdoN0JjQWdRMVFXSmc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vbGlSOUZ5UE9LU0hGQ0VIclcyNjlZNDJWUDU2eFVoWWhjeEhVaGEya3pmRUp2VWZ4MWdFNXlmeWJuMVdZaDJJdjNzLTlnZ3Y0SHdoN0JjQWdRMVFXSmc?oc=5)
+
+---
 
 ### [FDA Rejects Ivonescimab Application for EGFR-Mutant Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
 
@@ -310,26 +360,6 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSHB
 <span class="news-basis">Link: “SCLC” → original (approved) indication</span>
 
 Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMitgFBVV95cUxObXRjT3VaVUswNzVjWFJvd09pRHRLZ25sMFhGaktkRUFjQk01MElrQVZ3UHRIdHJMS1F1NEtuWEw4MTlkaWdSWXFWM3VfclVPdk9uOWlhdzBrczJfelVZNjFQcG9LTWl6blR6TnBuTDY2cE9VVWRqbzlIUWl3OFBoWTZTb1VwajJLam9yUkhRVENaSjJuWVVjNVhMUDhMNXF3blpYRGRLZXdSWS01UWd3eEVCSktRQQ?oc=5)
-
----
-
-### [Misty Shields Marks First Small Cell SMASHERS Day to Unite the SCLC Community](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZ0kzNWJoTmpWS1BWMjdqUE5FRWt2MDVXZmZ6MnpCZHJYdE1fMDNkVDNBbnFJWTFsYmZjLUdOWTBGRVJVd1FQVXVLRnQwbURqTVlVLUI3LUx0c1cteXc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">SCLC</span>
-
-<span class="news-basis">Link: “SCLC” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZ0kzNWJoTmpWS1BWMjdqUE5FRWt2MDVXZmZ6MnpCZHJYdE1fMDNkVDNBbnFJWTFsYmZjLUdOWTBGRVJVd1FQVXVLRnQwbURqTVlVLUI3LUx0c1cteXc?oc=5)
-
----
-
-### [Real-World Data on Potential Gaps in Lambert-Eaton Myasthenic Syndrome (LEMS) Recognition, Testing, and Treatment in Patients with Small Cell Lung Cancer (SCLC) to be Presented at the NACLC 2026 from Study Co-Sponsored by Catalyst Pharmaceuti - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0xmUGl4YXVGWUoxOGx5ZUI4VGo3LXB0VTBnZ1VqdjZEU1lTZ0NsWmNja3RHcXRHMDFnQW5RelFPNTA4NWYwU0JkTi1VM3EzMHVHbE9Xd2ZkbVRldVJkRXBoVEc5bVpzSHlKRWprYmxZUHlJRGJLN0c4ZUdXM2hTLW1LMGo2a3ZrSmtIRlFyQmhEZF9PUUE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
-
-<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0xmUGl4YXVGWUoxOGx5ZUI4VGo3LXB0VTBnZ1VqdjZEU1lTZ0NsWmNja3RHcXRHMDFnQW5RelFPNTA4NWYwU0JkTi1VM3EzMHVHbE9Xd2ZkbVRldVJkRXBoVEc5bVpzSHlKRWprYmxZUHlJRGJLN0c4ZUdXM2hTLW1LMGo2a3ZrSmtIRlFyQmhEZF9PUUE?oc=5)
 
 ---
 

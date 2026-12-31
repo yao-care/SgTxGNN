@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenobarbital. 3 predicted indications."
 permalink: /news/phenobarbital/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Phenobarbital News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Phenobarbital?">
-<strong>Phenobarbital</strong> currently has <strong>10 news articles</strong>, with 3 predicted indications.
+<strong>Phenobarbital</strong> currently has <strong>11 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Phenobarbital with the lates
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Two children celebrate a seizure-free Christmas after life-changing operations at Alder Hey - The Guide Liverpool |](https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDF3bzVCYUxUcEs4ZVZOcllXUzk0Rm5tYTZzYmlrVU1UVVUwcVNWTzZ4SUtWaWlrb1pHVzkyRXpidzhDMy10U0ZvblE5UGQyVF9COE1JUUlXdGxuX1FaQ0pONlhRbDRvVTU3cnFxZE9xUXR0SF9HcmRGZlVEdTVOT09GVEZyWXVlcjN0dU1LeGswbGNwZi1nVzFMY091aF9ncEdMMnZmcmpwSk02MVV1TFZHWkc5WG1ZTDFfdkJIWQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">seizure</span>
+
+<span class="news-basis">Link: “seizure” → original (approved) indication</span>
+
+Source: [The Guide Liverpool |](https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDF3bzVCYUxUcEs4ZVZOcllXUzk0Rm5tYTZzYmlrVU1UVVUwcVNWTzZ4SUtWaWlrb1pHVzkyRXpidzhDMy10U0ZvblE5UGQyVF9COE1JUUlXdGxuX1FaQ0pONlhRbDRvVTU3cnFxZE9xUXR0SF9HcmRGZlVEdTVOT09GVEZyWXVlcjN0dU1LeGswbGNwZi1nVzFMY091aF9ncEdMMnZmcmpwSk02MVV1TFZHWkc5WG1ZTDFfdkJIWQ?oc=5)
+
+---
 
 ### [Female having seizure at Medical Drive with brain bleed history, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNcjJpMHVRVi1mY2xQZEpnS2FUUVFQdGZwRDd5Qkh1eVRaVEZjemEwa1JNOXFBQ2tlcmZRalE3MDlwRkFyTHpTQ0xuSERmdEFJaTVTRzRQTUpPYTBZOENucTdQVjNxdDdoN29saE5nU25xcnc1QkdIcm4wWFQyR290VUtqR2JjOHQwZm53VTFFbkxxQ1phcVkwUWpHRUhIbW9qTVl6aF84SEl0QUMtMDBZT3g5YjdybkJQZ1ZnVHMxSUFLQVdBRlRMeXFaZTZZZw?oc=5)
 

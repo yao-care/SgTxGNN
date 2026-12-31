@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about respiratory (copd). 50 articles, 2 related drugs."
 permalink: /news/copd/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # respiratory (copd) News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “respiratory” and lis
 </div>
 
 ## Related News (50)
+
+### [Acinar Cells Lose Respiratory Reserve While Basal Oxygen Use Persists](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGVieUtXQ1RzRVFkS3hYTFhZRVg2d1NIbEsyQjJCM09oaGNzWWxqYlZ6bmlYbkZSWTdoNnFSQzdOSWlUWWVRTmxielpiSWJjRXNFNzZGZFFyM2IxYWFXdllyQ29GQmFoc1RRNDh0anEwbFZTZm01dXNlMDVIWVBKSWZFMUdOckhYY1U4MjFmbV83QjhtX3FMbkpR?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGVieUtXQ1RzRVFkS3hYTFhZRVg2d1NIbEsyQjJCM09oaGNzWWxqYlZ6bmlYbkZSWTdoNnFSQzdOSWlUWWVRTmxielpiSWJjRXNFNzZGZFFyM2IxYWFXdllyQ29GQmFoc1RRNDh0anEwbFZTZm01dXNlMDVIWVBKSWZFMUdOckhYY1U4MjFmbV83QjhtX3FMbkpR?oc=5)
+
+---
 
 ### [Patient in respiratory arrest at West 149th Street apartment, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYVdDZ0RFWXZoNjJ2dDhjRnlxYXV4NkZmbDNhMktZdU0tM3JTc2pLd2ExQk5URjBha0o3QmYybEIyMktGeWdFZmlnZHAyYUk5djVPbG5EZ0pONmJWWVNGWDFoSVJkVkFtaHpZNWdsU3pFQmRUNWQxeWVfSDdyNXRFeGZZTWlUbUdMLWQybnVyZGJNUTdsUVNqclJYWEdVV0tCeGxWcHdEWDFTcUdqWm9YTmtMR3Z0VmpucVdfeEJ4UVhaUjRYYkxDLVNINXpkWnNR?oc=5)
 
@@ -422,14 +430,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-17
 
 Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
-
----
-
-### [Among U.S. Adults 35+, COPD–VTE Co-Recorded Death Rates Rose Overall, 1999–2024](https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlMySGs2OHZaeUhKUTh0MXV1R09aM0JvbDQ1YzBReEtfR1RUSzRyM09WLUJzZTN3NGE4RG8yNHhiVlkzT19VaWpaNW94VGEtTTdaNU9uREdWOXJKU3BURDQ3OERGa1Y0OXdCNVlqREdSYnJXM29WUDBZUkVOQ2E5QThRa2Z5bjVtTV91MURSaWx1MlYtUHM5a050T1pzZ1ZUdVE?oc=5)
-
-2026-12-17
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlMySGs2OHZaeUhKUTh0MXV1R09aM0JvbDQ1YzBReEtfR1RUSzRyM09WLUJzZTN3NGE4RG8yNHhiVlkzT19VaWpaNW94VGEtTTdaNU9uREdWOXJKU3BURDQ3OERGa1Y0OXdCNVlqREdSYnJXM29WUDBZUkVOQ2E5QThRa2Z5bjVtTV91MURSaWx1MlYtUHM5a050T1pzZ1ZUdVE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lomefloxacin. 10 predicted indications."
 permalink: /news/lomefloxacin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Lomefloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Lomefloxacin?">
-<strong>Lomefloxacin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Lomefloxacin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <li>myocardial rupture</li>
 <li>cardiac anomalies-heterotaxy syndrome</li>
 <li>carcinoid heart disease</li>
-<li class="indication-matched">heart aneurysm<span class="indication-tag">📰 heart aneurysm</span></li>
+<li>heart aneurysm</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lomefloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Patient transferred for croup to Children’s Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0QybWNKZGRQWmxNWVpsNUFieWhITkxJR2I1MjhPTFEyS2RmbkFtb2lSdUtIR0M1S3FxeWM5VXBwdmxKeGh1Y2JxOWREaVlxb1pYSjYzM3JEV3lwNmRRYVhTejgxWVh0eG5zMmx6b0VJb2JweTNPRk5Od2ItREhRSFlnQTRFQXgwMDduLTBPOHV2U1ZSVzZneHVFbkVVbUJ5QUJ3RjFGLWlySWFMTUtVM0J0MVBQY3NXb2xEUWQ2VEZPNmU5bHNsQXBsSHI?oc=5)
 
@@ -141,16 +141,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc
 <span class="news-basis">Link: “heart valve disease” → predicted indication “heart valve disease” (L5)</span>
 
 Source: [Baptist Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQm0zbG1HMjgxd2lKQ1JiR3ZuZVloUDJwOTdtZmJ5d0dFN243THZxOXZYMjd2Y1ZsRk45amVxM1JwQkdEcmNOcTY5V2g1LVFkUGYyNlN0d3FJbF9ZbDBFeDJuOVlUSWt3R0JRcDhLX2RHVS1nMnJxeG5XSkdYYXViVFJBSEloelRYU3lfYzdfbVpxbWFNXzBqQ2pldUVjdTRRbEc0?oc=5)
-
----
-
-### [Actress Dies of ‘Heart Aneurysm Condition’: Kimmarie Johnson Was 59](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWFZCMFk0NWNBT2stUWZuanR6bDQ1Nkg4Ylhla0NfOVVyTUREajZVR2lLR2ZsejVUX082Nng3QmlIc1loMWt1RjdHOEd4a1l1MXRmTFllUDVZUTFWSHZ3SmtudUlORnVDRDQ1RmlieXZ3MDhJMGxYbVI0UExoVWNkSzkzYUtfNlc5bXhhX1lJUmVMSTNGWTZnbzluVTQ3TkpIUTdLb0dB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">heart aneurysm</span>
-
-<span class="news-basis">Link: “heart aneurysm” → predicted indication “heart aneurysm” (L5)</span>
-
-Source: [PopCulture.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWFZCMFk0NWNBT2stUWZuanR6bDQ1Nkg4Ylhla0NfOVVyTUREajZVR2lLR2ZsejVUX082Nng3QmlIc1loMWt1RjdHOEd4a1l1MXRmTFllUDVZUTFWSHZ3SmtudUlORnVDRDQ1RmlieXZ3MDhJMGxYbVI0UExoVWNkSzkzYUtfNlc5bXhhX1lJUmVMSTNGWTZnbzluVTQ3TkpIUTdLb0dB?oc=5)
 
 ---
 

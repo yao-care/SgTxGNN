@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>12 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>10 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (10)
 
 ### [‘Remarkable’ bird sighting in Pembine area draws attention far and wide - The Iron Mountain Daily News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVHVQSDBoOFJ5NDFyNGk3bk5zLTdCRGtnYmU2Q1JLT2ZnMWNOZjc0dzZFLWtGeS04YTByaldYQXYwV0k0OER0WE1ZUW9aZ0M1X0tfWjg4YVh2NTByMkI0WTJoZ3p2SmxJVC14WXdiX1V6WkE1dGFkMDUyR3IzeW1mYzhLaGZuUElUYjk4ZlJGR1VRZTFXdC1tRk9nUWZ1WGhfTjROR1hpZEtEV1l4OUh4d1lFRnhkYVVtYnBDbHktQzljbFJEMU9HX0F4d3o?oc=5)
 
@@ -136,26 +136,6 @@ Source: [Chemistry World](https://news.google.com/rss/articles/CBMigwFBVV95cUxPU
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaTZfY1puWDFPRjVzUEw3UHhzazBBNkJpdGh1YmlZMmlMVFpjZlktQzMtTzJKdkFwbmRWREYwbS1WalRPS1o4UjdWZzhaWTh1VG1rTGk3SmZDUHFVR1IyeTAtNE43WmV1QjdXS21GMnhzU1NzRDR5RHNPZ2ZnaWMwQ2RINUJLeWZ0QmFF?oc=5)
-
----
-
-### [Excess iron weakens brain neuron defences: Study](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzZyOFZibUVaMGlYeTJWczdDZEVwU3hldXBleDJpaDVEYlprSGdySEpxUmxvREFtNU1xWkRuZklRb3MwYWs0R0J1cmdXRkw4c3l3a0FCblQxNkloUWhMLTZhYzNESm14TmgybDI0UUppMVpnQXFFUTFpV056U25xMThFelhodjNYaVREZlduUXotZXlURTM5QWMySkZPTkM0ZGc?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [mahamedianews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzZyOFZibUVaMGlYeTJWczdDZEVwU3hldXBleDJpaDVEYlprSGdySEpxUmxvREFtNU1xWkRuZklRb3MwYWs0R0J1cmdXRkw4c3l3a0FCblQxNkloUWhMLTZhYzNESm14TmgybDI0UUppMVpnQXFFUTFpV056U25xMThFelhodjNYaVREZlduUXotZXlURTM5QWMySkZPTkM0ZGc?oc=5)
-
----
-
-### [Citrus flavonoid naringenin shields bones from iron overload damage — via the Tfeb/p62/Nrf2 antioxidant pathway](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwb2hoR0tJbjRCQ0FRUk9HalM3bGhSNXFKRzN6aFlNeXVWQ2hEV282ZVI3LXJwSFZRNXV2OGFTbVBIVlR4d0JyUjR1YnJib01QcG55aDJmdUJhQTl3?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwb2hoR0tJbjRCQ0FRUk9HalM3bGhSNXFKRzN6aFlNeXVWQ2hEV282ZVI3LXJwSFZRNXV2OGFTbVBIVlR4d0JyUjR1YnJib01QcG55aDJmdUJhQTl3?oc=5)
 
 ---
 

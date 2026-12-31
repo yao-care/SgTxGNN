@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Ropinirole News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 
 ## Related News (50)
 
+### [Petition for ADHD education in schools reaches 30k signatures | The Independent - newspaper](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWR5dEdpZjFocVNLUWd0SkJqRmZVZWVyTVRpeHdPY01aNTB4a2MycUlvSUJ5U0dodGVhTEhqWmdDTHZ6TF9YNlRDbDlRMVVBZjZyRmJRZ0RaOW1taFBlTjVxS2ZobmwyMmdtek9mbDZROVVGekFEdjZkeVRiSHlWNXVlM0FrS0FNWGNaV2tTOUw1M1lYbW1Xb2lHazFweHlFaDlnVFFtSnJtc3FkZ3VueTZKUHd6dmJRancw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWR5dEdpZjFocVNLUWd0SkJqRmZVZWVyTVRpeHdPY01aNTB4a2MycUlvSUJ5U0dodGVhTEhqWmdDTHZ6TF9YNlRDbDlRMVVBZjZyRmJRZ0RaOW1taFBlTjVxS2ZobmwyMmdtek9mbDZROVVGekFEdjZkeVRiSHlWNXVlM0FrS0FNWGNaV2tTOUw1M1lYbW1Xb2lHazFweHlFaDlnVFFtSnJtc3FkZ3VueTZKUHd6dmJRancw?oc=5)
+
+---
+
 ### [‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ADHD</span>
@@ -81,6 +91,16 @@ Source: [citybuzz -](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3QwNG
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ0pxd0xJa0hNUTRHbUE3cFNZS0dWQmQ1TVI3eDVZLW90OGt4bXpTalJRbk0tN2NSWmN2TUFZT2lCQVljNHNpcmtHRWFIUU5oMHB1SUVIV1ZFRlV2cURzVEtkR2NJeXFndGxiMjBTcm1TWWROUTZkNkFBOFRkMllKWTdLel9DdjhiQXJXUHhuemxFR094enFzUWE1S1E5R1JVaVFNQkhTVmJScWRDNEtvdFRBMEctRHB1RzRGTlV3WlQyRGtaN3JEN0VkcXFJQkJl?oc=5)
+
+---
+
+### [Undiagnosed ADHD May Be Tied to Car Crash Injuries in Adults - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnNxYm1UV3FRTHRXSmotd2JjemY1Ul9hbjJVWnIya25UTnlIbmN0TjByMVlBeXNsNVFRaWwtcFNMQXFQY0VOeUhveS1MZVRWWC00YTFwTFZTdVU0WDZZZUtCZGhRdG9PdXJIVWFjY1VlTE9xcmo5QlRXY0FtSjdNSmNoQjUweHNOREh6alg5M1lpSkxndmJyVVpPT0dJVzN0dVJwVnkzNktHMDJYMl9DVFlrLUFraDlxRGMtLW9FSFV2dw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnNxYm1UV3FRTHRXSmotd2JjemY1Ul9hbjJVWnIya25UTnlIbmN0TjByMVlBeXNsNVFRaWwtcFNMQXFQY0VOeUhveS1MZVRWWC00YTFwTFZTdVU0WDZZZUtCZGhRdG9PdXJIVWFjY1VlTE9xcmo5QlRXY0FtSjdNSmNoQjUweHNOREh6alg5M1lpSkxndmJyVVpPT0dJVzN0dVJwVnkzNktHMDJYMl9DVFlrLUFraDlxRGMtLW9FSFV2dw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQU
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQU0ydFJyTW5TUjlaRmdtTlVDOFFQTmJRdVEwcHVza3hoN0NjaUhsUlJVR3lnanlGdmRXQkgzRFFncTVrejVEQlZENVc1ZHBXRTVzdTFtZXluZ1pjdFBxc1hlLWctX2FFQjJ2QjBsczBkYU9mSTVhV25jaWZhNXZ6SXEwYTcyZ0lfckRCODlFdDIwMGdLSXJ5TGRaYkh5VGM5QWk0UUR3cWtnSDV1N2hOOVRYSWlKVllNR0hJMw?oc=5)
-
----
-
-### [Restless Legs Syndrome Treatment: 5 Things Neurologists Should Know](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
-
-2026-12-14 <span class="news-indication-tag">restless legs syndrome</span>
-
-<span class="news-basis">Link: “restless legs syndrome” → original (approved) indication</span>
-
-Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
-
----
-
-### [People with schizophrenia die of heart disease at twice the expected rate, yet often go undiagnosed - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQODEybHJCVVYtWDBiQVNQSDV1ZTB4akRPdEswUm1ka3h5Ql9aTEZBZFdWZTE4aGlrclNmckhZN2ZyYkNDQ0V0V3J4N0NVYlBoOG54MnZZbk56RGlHRXFrVjV3dzNPR2tPMnNFR0ppRkVEd3Jaa3ZaV3BHcmFsUG4yMU1DR2hjdDdQaG53RzYyXy1KSGdrTjNrLUNhYmhCRTNRY0tPMnlTTGd2LXkxX3RtVnhrUzFIRXFWS1B5UjBBTTJmRldoWXYyNWU5a2lYajcwTEdEd2tqUFRyTHJmUzY0?oc=5)
-
-2026-12-14 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQODEybHJCVVYtWDBiQVNQSDV1ZTB4akRPdEswUm1ka3h5Ql9aTEZBZFdWZTE4aGlrclNmckhZN2ZyYkNDQ0V0V3J4N0NVYlBoOG54MnZZbk56RGlHRXFrVjV3dzNPR2tPMnNFR0ppRkVEd3Jaa3ZaV3BHcmFsUG4yMU1DR2hjdDdQaG53RzYyXy1KSGdrTjNrLUNhYmhCRTNRY0tPMnlTTGd2LXkxX3RtVnhrUzFIRXFWS1B5UjBBTTJmRldoWXYyNWU5a2lYajcwTEdEd2tqUFRyTHJmUzY0?oc=5)
 
 ---
 

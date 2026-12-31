@@ -3,9 +3,9 @@ layout: default
 title: "TRAPS (autosomal dominant familial periodic fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about TRAPS (autosomal dominant familial periodic fever). 40 articles, 1 related drugs."
+description: "Health news about TRAPS (autosomal dominant familial periodic fever). 47 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # TRAPS (autosomal dominant familial periodic fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “TRAPS” and lists the
 </ul>
 </div>
 
-## Related News (40)
+## Related News (47)
+
+### [NY rush turns Goa-bound highways into death traps - The Goan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXpwOXVTVVBPU3JCcF9QcmRaX1AtQVBMWHZfejZuTFdVTUpGSEs2UUhvQlpZSGpEZk1FbExNUjd6NU94U3N2Q0tQZnFNZDRrZEs5bEpkRVVITUVDYmlES1VvdWNyd3YwTlFjLVNuaDRZc2RGTVdCMEJFczZkWVJjWGtqX1pXck1XZ0x6aXpKTThhckhLMF9RaA?oc=5)
+
+2026-12-31
+
+Source: [The Goan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXpwOXVTVVBPU3JCcF9QcmRaX1AtQVBMWHZfejZuTFdVTUpGSEs2UUhvQlpZSGpEZk1FbExNUjd6NU94U3N2Q0tQZnFNZDRrZEs5bEpkRVVITUVDYmlES1VvdWNyd3YwTlFjLVNuaDRZc2RGTVdCMEJFczZkWVJjWGtqX1pXck1XZ0x6aXpKTThhckhLMF9RaA?oc=5)
+
+---
+
+### [Hilary Duff’s Swimsuit Thirst Traps Steal The Spotlight From Her Candid Food Confession [PHOTOS] - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTTg4cTEyREJYUVFpd0ZnVlNENXRLX3Q4U3IwQm54eVRxOTU3RmlXV3J4MTZhaWozU1o2TW1rRjdvaEZRNzZMRFI5R2wzMThjNEJfQ3JZYUNLbzRNaW1uUUVVQmNMQldiUG1Dc044OEJoanpSd2NKbi1LcGhTbllGdmY4MUp0UmtLMEU5bE50UDZ1X3JRRVZ0UnFNSHhDQTBIc2FGNFJKUk5PUElJeXFLTU0tQTh5ZFhQMVpsUFNtbUNLOGVLOTN4TkdoRHNoSE8tdzFaWE52d1dkVHpkRWJNU2FkN0hVNURiRmhRYzFSM0ZFZkE?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTTg4cTEyREJYUVFpd0ZnVlNENXRLX3Q4U3IwQm54eVRxOTU3RmlXV3J4MTZhaWozU1o2TW1rRjdvaEZRNzZMRFI5R2wzMThjNEJfQ3JZYUNLbzRNaW1uUUVVQmNMQldiUG1Dc044OEJoanpSd2NKbi1LcGhTbllGdmY4MUp0UmtLMEU5bE50UDZ1X3JRRVZ0UnFNSHhDQTBIc2FGNFJKUk5PUElJeXFLTU0tQTh5ZFhQMVpsUFNtbUNLOGVLOTN4TkdoRHNoSE8tdzFaWE52d1dkVHpkRWJNU2FkN0hVNURiRmhRYzFSM0ZFZkE?oc=5)
+
+---
+
+### [Warning: These 4 ‘10%+ Yield’ Stocks Are Dividend Traps Waiting to Happen - The Globe and Mail](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQb3pTeTlzUTB5Nkxqa0lZUi1SOWZ3bjBIVmhzM3R1bWdSdFNKMDJENHpJdE0zU1ZGMFRIR2FqSzZFTFhjYUdJZkhvdWhCSWJ4ekpwcDNTZ0RDMnhGQy1HLWpVT2ExdFVkTEJqYU55Sk5heWxtNG9WZ3BEdFM5Q181Y21TeVQxQkxxREVnY1FkeTkyLVRFZXVtM0pheEFId09jNEh2Qk1wN1pUNnR3ejFEYUxRQXdLdHplYkVYc2ZELTZxVkp0cjBKQ09KNGlJbkp0VWZIWjVXYWJnM3M1TmZ0bzR2WWx2dVo3?oc=5)
+
+2026-12-31
+
+Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQb3pTeTlzUTB5Nkxqa0lZUi1SOWZ3bjBIVmhzM3R1bWdSdFNKMDJENHpJdE0zU1ZGMFRIR2FqSzZFTFhjYUdJZkhvdWhCSWJ4ekpwcDNTZ0RDMnhGQy1HLWpVT2ExdFVkTEJqYU55Sk5heWxtNG9WZ3BEdFM5Q181Y21TeVQxQkxxREVnY1FkeTkyLVRFZXVtM0pheEFId09jNEh2Qk1wN1pUNnR3ejFEYUxRQXdLdHplYkVYc2ZELTZxVkp0cjBKQ09KNGlJbkp0VWZIWjVXYWJnM3M1TmZ0bzR2WWx2dVo3?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMilAFBVV95cUxOd3RiWndtOHVWUTdGYy1QNk95SS1RQkFQUVdlcG5FT0EwUFhwRDVUbkp1WVpGclFXcElhWjdSYXZFMW5ha0RKZXFidUhvWEtIT0xIMkNUcjY0SUc1U1pDazdpSkk2MEtVM1ZlUFZIb1VDM1ZtUDl1QVJ4ZFA0UHQyaGZxU0drVkhqb3ZyREpiWUNDamNT?oc=5) · [24/7 Wall St.](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMk55ZW9hWlAxYWtKVXIzNkN1TmphQWkyT1VLYmJmMEZ2Qnd0NmR2QUZmMmo0Qlg4V0JSejk3QzliQ1ZJZFB4bHFpQjlvaXpQVmxOLTdQQVM4NkhlYlVqalp2X2NnYjJoM0x6NTVWWldndlhBeXhDR3BIaE5XMjZUNk5xdTVtdG13ZTRuZ3Y4S19LZU95TUZWRWRBRlBXdUpjRmNfYl9aMWVuRXZOTFNzTHJfYnVMbU9IaWJ0WG9EbW9FMjdKTjdtMlNYX3RfV19wbGVIM2VfbW5ReGRXNURjTg?oc=5)
+
+---
+
+### [Pendulum Review: A Promising Cult Thriller Falls Into Familiar Traps](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Hd2pyd3BwQWZZT09BUklFODlidkVDNUxnV1dxb1ZHTTRjQm9Eb1FwUnN0Ry0xMEtDTmFsc3lNenhtNFpGUGdTTG5BYnFvN2ZDTWVUT1FCRFZXcmNBd3RGN0phbHpyaTQ?oc=5)
+
+2026-12-31
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Hd2pyd3BwQWZZT09BUklFODlidkVDNUxnV1dxb1ZHTTRjQm9Eb1FwUnN0Ry0xMEtDTmFsc3lNenhtNFpGUGdTTG5BYnFvN2ZDTWVUT1FCRFZXcmNBd3RGN0phbHpyaTQ?oc=5)
+
+---
+
+### [Avalanche traps 60 in Himalayan village in Kashmir - The Senior](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQUJ5am9fNkdJUVNhRndTNFZRNFotbFRwLUs1eUJJZFRZVUdJaElWdW1nQlNIOFEyX3p5RVpLMjRwUnpXeVlWRkIydFo1MmdSSlBydGZOT2x2ZENYV0k0LWlFQjNEbzRxY3B6azRjWkhoRERlWk1tTHdRVjFzMW1SWnlWM0ZuLXVjdlZjMGotUFYzT3Z0SnZkWHl3?oc=5)
+
+2026-12-31
+
+Source: [The Senior](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQUJ5am9fNkdJUVNhRndTNFZRNFotbFRwLUs1eUJJZFRZVUdJaElWdW1nQlNIOFEyX3p5RVpLMjRwUnpXeVlWRkIydFo1MmdSSlBydGZOT2x2ZENYV0k0LWlFQjNEbzRxY3B6azRjWkhoRERlWk1tTHdRVjFzMW1SWnlWM0ZuLXVjdlZjMGotUFYzT3Z0SnZkWHl3?oc=5) · [Lismore City News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcUxOamozNjdhRmN2TENmNE9nX1ZadXE3ZXJ5V2RmV1hNcFFVem1jeTBPS1pmQ2xmQlYwa2R3a3c0S2RmNjlVNkFFSFNIUGpGUGkxTzcwWkt4Tk1OSVJrN19QT1lFeUVrMTVaczBLM0oxdFdqUFNabHpYaGl3U2U2YXdkbVl6M1h6d3pZQnF4U2hRYXJlUVlFNXJqMFd3N0lLSUE?oc=5)
+
+---
+
+### [J&K ACB registers 72 corruption FIRs in 2026, conducts 45 bribery traps; 15 accused convicted - Kashmir Independent Media Service](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mOXE4cE8zY2ZYZ0Q2Mk9MSE8tc2s1ZXpZbW1zLWxocDV3VmdwckN5UHFaSldzOTJpbDFVQUFxdklNSUZmb1Z1YV9VV3VZcmZtTWRFLUh0dXpsb2s?oc=5)
+
+2026-12-31
+
+Source: [Kashmir Independent Media Service](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mOXE4cE8zY2ZYZ0Q2Mk9MSE8tc2s1ZXpZbW1zLWxocDV3VmdwckN5UHFaSldzOTJpbDFVQUFxdklNSUZmb1Z1YV9VV3VZcmZtTWRFLUh0dXpsb2s?oc=5)
+
+---
+
+### [Aussie pet owners risk $220 fines from this week as neighbours 'encouraged' to set traps - Yahoo News Australia](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTmxNNUJTX0VIa2FHV203aEpwNTd4T1ZkZ3lxX3U2YVZpQnliVWtTT0R3SWR3SExxcGhYZl9HcHBfNnlLTHljZ3pEVkFla0EyWjRSaTFYZTVTbU5HNkpTd3htVXJfOFFnMDIzUkZvbnk0STR3eU5TTzJGXzVFVHE0eUhyUGRFN2xhZURPYVA3SWVuTERvV2g1bHBQZVRubmRvQUhvR1dpSTR1ODVOalFTYkstNHlPY1l2UHpWNklGaXdoa0VI?oc=5)
+
+2026-12-31
+
+Source: [Yahoo News Australia](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTmxNNUJTX0VIa2FHV203aEpwNTd4T1ZkZ3lxX3U2YVZpQnliVWtTT0R3SWR3SExxcGhYZl9HcHBfNnlLTHljZ3pEVkFla0EyWjRSaTFYZTVTbU5HNkpTd3htVXJfOFFnMDIzUkZvbnk0STR3eU5TTzJGXzVFVHE0eUhyUGRFN2xhZURPYVA3SWVuTERvV2g1bHBQZVRubmRvQUhvR1dpSTR1ODVOalFTYkstNHlPY1l2UHpWNklGaXdoa0VI?oc=5)
+
+---
 
 ### [‘Death-traps for our children’: Kilifi residents cry out over dangers of sand harvesting - Daily Nation](https://news.google.com/rss/articles/CBMiygFBVV95cUxOazBJLU1iVkRLaVNEbGd0YkFRb3Uxc0J0VElQN3FCR3JxZDdQdU9rWUw0ck1EaUw5RFZsOUJEZV9Fc1dxOVIxVHJaQS1ESVVyYkF4UTFkVXdKUmhJWDhjRjJ0b2VxOGJ3eGZtZW1qbk1Ca20za0tnX3hIY0FsemZobWkyaUlpLXY3cXgyLW45Rm13d3lVdzFLS0t4N3BVMUhGSXN4MHRwbWNLbjNXVWJlQmJYSU9lTmhSdTBoTnRVbWUxei1GWXJaU0h3?oc=5)
 

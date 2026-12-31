@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Clozapine News
@@ -43,9 +43,19 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 
 ## Related News (50)
 
-### [NJ Blue Envelope Bill Aids Drivers With Autism, Tourette's](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5)
+### [Petition for ADHD education in schools reaches 30k signatures | The Independent - newspaper](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWR5dEdpZjFocVNLUWd0SkJqRmZVZWVyTVRpeHdPY01aNTB4a2MycUlvSUJ5U0dodGVhTEhqWmdDTHZ6TF9YNlRDbDlRMVVBZjZyRmJRZ0RaOW1taFBlTjVxS2ZobmwyMmdtek9mbDZROVVGekFEdjZkeVRiSHlWNXVlM0FrS0FNWGNaV2tTOUw1M1lYbW1Xb2lHazFweHlFaDlnVFFtSnJtc3FkZ3VueTZKUHd6dmJRancw?oc=5)
 
-2026-12-30 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">Tourette's</span>
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWR5dEdpZjFocVNLUWd0SkJqRmZVZWVyTVRpeHdPY01aNTB4a2MycUlvSUJ5U0dodGVhTEhqWmdDTHZ6TF9YNlRDbDlRMVVBZjZyRmJRZ0RaOW1taFBlTjVxS2ZobmwyMmdtek9mbDZROVVGekFEdjZkeVRiSHlWNXVlM0FrS0FNWGNaV2tTOUw1M1lYbW1Xb2lHazFweHlFaDlnVFFtSnJtc3FkZ3VueTZKUHd6dmJRancw?oc=5)
+
+---
+
+### [New Jersey Bill Would Let Drivers With Autism, Tourette's Flag Officers With Blue Envelope](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Tourette's</span>
 
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
@@ -80,6 +90,16 @@ Source: [New Jersey Monitor](https://news.google.com/rss/articles/CBMifkFVX3lxTF
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSjN3QUx4dFV2Xzl3QllyMkkxTVRrNFFiaW1URFBKNDZMVDNZcFlic2lheUF1bFphTTJiMVFjTVJMam13cHViZWhKMHVDbnFUem1ieUcyM1o2YUF4aG9IcnBtVXQ2QWJsYXpvY2g3UQ?oc=5)
+
+---
+
+### [Undiagnosed ADHD May Be Tied to Car Crash Injuries in Adults - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnNxYm1UV3FRTHRXSmotd2JjemY1Ul9hbjJVWnIya25UTnlIbmN0TjByMVlBeXNsNVFRaWwtcFNMQXFQY0VOeUhveS1MZVRWWC00YTFwTFZTdVU0WDZZZUtCZGhRdG9PdXJIVWFjY1VlTE9xcmo5QlRXY0FtSjdNSmNoQjUweHNOREh6alg5M1lpSkxndmJyVVpPT0dJVzN0dVJwVnkzNktHMDJYMl9DVFlrLUFraDlxRGMtLW9FSFV2dw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnNxYm1UV3FRTHRXSmotd2JjemY1Ul9hbjJVWnIya25UTnlIbmN0TjByMVlBeXNsNVFRaWwtcFNMQXFQY0VOeUhveS1MZVRWWC00YTFwTFZTdVU0WDZZZUtCZGhRdG9PdXJIVWFjY1VlTE9xcmo5QlRXY0FtSjdNSmNoQjUweHNOREh6alg5M1lpSkxndmJyVVpPT0dJVzN0dVJwVnkzNktHMDJYMl9DVFlrLUFraDlxRGMtLW9FSFV2dw?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [The West Australian](https://news.google.com/rss/articles/CBMixgFBVV95c
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1tYmNrSlhtZlVTVElubTB5elhNa2dadTVpTm9nZjhacTVFbzVmVkIySi0tVDJDazlEOEx5ckVSZHRFbl8tRWMwWUt1UEFHak5IU013Mnpla3FRQ2s5ekVheUhldDROSjhlZm5oNTdyTVZsMzk1Nzd1aTc0dk9kbXM?oc=5)
-
----
-
-### [Future doctors with ADHD granted extra exam time - The Telegraph](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ1NyLWlhakEwMjVpSnlDa0ZQVjBpVUp4Z1lLa1lMMWZERVFmQzhRVmFHd0VnM1NSZ0Z2NlpsVUpXWGx1emV6NlRjMFpwcEplclh0Qzc5MVdBSkFDRkVYek4xWEZTQjhLay1aeGllSXRsOEY4RnZJenNCY2VlV29iM3B4SVM2VnUtZlpsQXVEREExXzNmTmtF?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ1NyLWlhakEwMjVpSnlDa0ZQVjBpVUp4Z1lLa1lMMWZERVFmQzhRVmFHd0VnM1NSZ0Z2NlpsVUpXWGx1emV6NlRjMFpwcEplclh0Qzc5MVdBSkFDRkVYek4xWEZTQjhLay1aeGllSXRsOEY4RnZJenNCY2VlV29iM3B4SVM2VnUtZlpsQXVEREExXzNmTmtF?oc=5)
-
----
-
-### [Review Finds a Positive Association Between ADHD Symptoms and Boredom](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnVNMjNYUkNlYjZzTHF1OHNoaE1sQ1ZDazB3Um1DRjQ0dXBBbFdKODlXdEVkSHRpNDRWaGg0S2tSakt6VHIydEFZU3B2al9ERUFsdHZYZFJPUDU4enl3c284V250U0pvd1VyYldfaENlYkRPYkEybXpmakpXYmtuYXliSkJSaEo1U2VCOWNWbG1MbzNGTUFaRklB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnVNMjNYUkNlYjZzTHF1OHNoaE1sQ1ZDazB3Um1DRjQ0dXBBbFdKODlXdEVkSHRpNDRWaGg0S2tSakt6VHIydEFZU3B2al9ERUFsdHZYZFJPUDU4enl3c284V250U0pvd1VyYldfaENlYkRPYkEybXpmakpXYmtuYXliSkJSaEo1U2VCOWNWbG1MbzNGTUFaRklB?oc=5)
 
 ---
 
