@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Natalizumab News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>parapsoriasis</li>
-<li class="indication-matched">psoriasis<span class="indication-tag">📰 psoriasis</span></li>
+<li class="indication-matched">psoriasis<span class="indication-tag">📰 psoriatic</span></li>
 <li>severe nonproliferative diabetic retinopathy</li>
 <li>acute lichenoid pityriasis</li>
 </ul></li>
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bronchitis</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
 
 ### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
 
@@ -526,16 +536,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiowFBVV95cUx
 <span class="news-basis">Link: “psoriatic” → predicted indication “psoriasis” (L4)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGZTRTZrcGhuQXlzcEFOYk9mWXpoMy1ib0RadUxXUkVfSjFSVnA4VUk0Y09SYlo0MF9sMjhvbTd6SENqYnJYUkx5dUxfcVVoU2pFOFh1M0R4ejd0eEJLbVFqcXhIMkd4MjR6RmFFVzZnMFJKRGw5YzBNSWM0clIxTEd3cnBvdUVkX0NlOVBYVzRSQVdxM1VwOHlLSTRtbzZZdlZEUGx3?oc=5)
-
----
-
-### [ORKA-001 Supports Once-Yearly Psoriasis Dosing as 89% Retain PASI 100](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXhrb2pmaHJyOHkwaVBQbWUteTkyX2JVVC1aWVF1MzhGdEFwTWdVS25KVm1aNkd0S000NmV1WUU2RVJBakJSVmZIRGo0VHBjU2k5eHRIdlk2T0hSMUN2YTlrQnhvVEtaMVdfMnc2ZXlacWhmM0dPUEFmQTdvcUV3OFd5a2ZTM2lKRjROLTF2VDJJczNYaUpuX0hB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXhrb2pmaHJyOHkwaVBQbWUteTkyX2JVVC1aWVF1MzhGdEFwTWdVS25KVm1aNkd0S000NmV1WUU2RVJBakJSVmZIRGo0VHBjU2k5eHRIdlk2T0hSMUN2YTlrQnhvVEtaMVdfMnc2ZXlacWhmM0dPUEFmQTdvcUV3OFd5a2ZTM2lKRjROLTF2VDJJczNYaUpuX0hB?oc=5)
 
 ---
 

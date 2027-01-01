@@ -32,6 +32,22 @@ This page brings together the latest health news about “cerebral aneurysm” a
 
 ## Related News (15)
 
+### [Unconscious elderly woman with brain aneurysm at Fenwick St, Hartford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPenoydHR6WEdCcmsxR05VV1hQdDEzWXh0cGpCZ1k5UUNHZUNleUpJdC1xTWlLRmlnX1lsQTZKY2RCdzd4aXZGSzU1VkpmeXVhYzZxSkRvR2pLYjQ2SlBTM2ttNWVtb256cnprRWRLbGdCTUh6UmQtWkNYbEN3ZXFxU0FDUmJhU1VTQ3NMRTFZR0duREZnQVBkV0dydktycDhvSWdTZHdYTzg4dUI3dTJhenY4ODRyeGIzLWtYVWxDQmRNeEJkeGczd2V2NWZBVDQ?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPenoydHR6WEdCcmsxR05VV1hQdDEzWXh0cGpCZ1k5UUNHZUNleUpJdC1xTWlLRmlnX1lsQTZKY2RCdzd4aXZGSzU1VkpmeXVhYzZxSkRvR2pLYjQ2SlBTM2ttNWVtb256cnprRWRLbGdCTUh6UmQtWkNYbEN3ZXFxU0FDUmJhU1VTQ3NMRTFZR0duREZnQVBkV0dydktycDhvSWdTZHdYTzg4dUI3dTJhenY4ODRyeGIzLWtYVWxDQmRNeEJkeGczd2V2NWZBVDQ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOelYzUTFwRDljeXh3OGs4ZXI3bDVpQjRHdmlFSW5SbjZGVWowaFJRM2o0bDZNdFd5TDFaVGM2elc0dUNacDZQLWJJa3BMaFZQLW90QVhTZlNWdUVTN1V0dFhvNnpKVmoyUGZsSHU1WXV2MHltNDFpRm91eGlvR2x1cVRIVHhpeUJLUkI5TkFLd25nMWgyblJMdFZCdDEtb0pBaWdSS0ZuR0VjOTlqMGNxWV85UmxxOU00blUxWlVScDg?oc=5)
+
+---
+
+### [`Was praying, with fear of dying`: Penelope Cruz on Brain Aneurysm scare](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXhQMUVtQWltZTVsUUxVY2NXM0N4endHeDNmNlZ6RWlIQTNRVE12ODE0cFpaVGdlYWVOeU5xZGVyOWhDTzh2LWpNUzlzYmM2SHVhNEZ5NjBlU2xERlNBTE1kZlNzRF9vLUxuUWNMWWxldjVhWjlDLS1FNlY2bE9OTU11Y2lGdkZOSUNXVXZtWFRlVDZVNjN6X0lfM0YwRGI1bnVUWW80NVlEMnNrdFNNQ1NaT0hlUQ?oc=5)
+
+2026-12-31
+
+Source: [Mid-Day](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXhQMUVtQWltZTVsUUxVY2NXM0N4endHeDNmNlZ6RWlIQTNRVE12ODE0cFpaVGdlYWVOeU5xZGVyOWhDTzh2LWpNUzlzYmM2SHVhNEZ5NjBlU2xERlNBTE1kZlNzRF9vLUxuUWNMWWxldjVhWjlDLS1FNlY2bE9OTU11Y2lGdkZOSUNXVXZtWFRlVDZVNjN6X0lfM0YwRGI1bnVUWW80NVlEMnNrdFNNQ1NaT0hlUQ?oc=5)
+
+---
+
 ### [Wockhardt Hospitals, Nagpur Treats Complex Brain Aneurysm with Advanced WEB Device, a First in Central India - The Live Nagpur](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVDBtOWFUb1hpbzVpVWU5ZS1HM3hKdy13eXlvT3ZFNUhpZWNNVVNsMVRmTGlyWXAzSVpSRkd4NEZha0pJYlAwZGdLSkhVNGpTWElReTBxSG14RkZOMENGemxOU0dteWNGbmdyVWRqcS1WSjRfeV81cmtTT0syWE1XZGVSc1hLeGgtenpRRDhadFphdTd2bHZFaEdfWngxTDFNQWNCU1JrV1pHY0VuTExrcGlNbW9hcWFHTlZfMDU1dGNzdmJVVXRlVE1IeGppUmVoZ1lnaFdCbDNfbkhT?oc=5)
 
 2026-12-24
@@ -88,14 +104,6 @@ Source: [Daily Mail](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUh2LW
 
 ---
 
-### [`Was praying, with fear of dying`: Penelope Cruz on Brain Aneurysm scare](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXhQMUVtQWltZTVsUUxVY2NXM0N4endHeDNmNlZ6RWlIQTNRVE12ODE0cFpaVGdlYWVOeU5xZGVyOWhDTzh2LWpNUzlzYmM2SHVhNEZ5NjBlU2xERlNBTE1kZlNzRF9vLUxuUWNMWWxldjVhWjlDLS1FNlY2bE9OTU11Y2lGdkZOSUNXVXZtWFRlVDZVNjN6X0lfM0YwRGI1bnVUWW80NVlEMnNrdFNNQ1NaT0hlUQ?oc=5)
-
-2026-12-16
-
-Source: [Mid-Day](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXhQMUVtQWltZTVsUUxVY2NXM0N4endHeDNmNlZ6RWlIQTNRVE12ODE0cFpaVGdlYWVOeU5xZGVyOWhDTzh2LWpNUzlzYmM2SHVhNEZ5NjBlU2xERlNBTE1kZlNzRF9vLUxuUWNMWWxldjVhWjlDLS1FNlY2bE9OTU11Y2lGdkZOSUNXVXZtWFRlVDZVNjN6X0lfM0YwRGI1bnVUWW80NVlEMnNrdFNNQ1NaT0hlUQ?oc=5) · [Mid-Day](https://news.google.com/rss/articles/CBMi2AFBVV95cUxONERqSGx1NEUwdHFQbm5jUUFTTndabjc1bmRJSE1nVlp0QlRBRmwzN05IMjdvREFBazM2MkFLRnd6a2RWMjZpSUNSajJ3aV9ab0t3cS04Zk1DendndktsZmFRNmQ5TnREREZzMHRCZU40TG9EVHoxZUx2dmVDRGw2N1hlSGR4TVJlQ0RpM2hrcTVuT3RmOE10UlpfamdLQ1VjOURxMnQ0SGF5MjJfakpjdTlzeTh4MkthdmE1dTF5YzdENlBCN1laTTVRRnNSSU1XWWpPRVgteEU?oc=5)
-
----
-
 ### [‘A part of her is still living on’: Woman, 60, dies from brain aneurysm, saves 2 lives through organ donation - Stomp Singapore](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTjRvN1RnbUlwX2NwZWhJcXNIWHBjUFdGUU5kNkFzYWY2YlFmU1pYQ0hOZGtYenk2VFYycEUxeFZPQTZGX29LaGRrWTlBZTlrRDhDRS02NnNzeXJuZVFXUmlOcm0zQllzS2pBTEFwblVvMUg5a0lWV3FKMXV1aDNqcDVPcXNyU2pzTTYwd3hpN3RHb3lQVzE2bDZqUk5Eay1TbUxSNUdlQk1CcEtJbXhybk5ISEtYTHpmVVVjTnln?oc=5)
 
 2026-12-16
@@ -141,14 +149,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGpsVDh
 2026-12-04
 
 Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlh6bTJsbWg2SERFRGZ1ZTczYjVHRU5PV2djX2pWWkhJSHNuRUp3cF9vUVYwcTZXOTVzaFZobFY3Z3pTZmFkM2l1VU5rWWpIWVJDbTk3bTFrSlJDeWRlSDhxYlMzemhpeFlGcngtUUlGTVNPdk5yRXBKU1JEemhORUtaSmhsMVhO?oc=5)
-
----
-
-### [Case report details infectious cerebral aneurysm found two days after normal MRI](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
 
 ---
 

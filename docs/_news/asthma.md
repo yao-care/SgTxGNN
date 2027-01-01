@@ -32,6 +32,14 @@ This page brings together the latest health news about “airway” and lists th
 
 ## Related News (26)
 
+### [Equine asthma: from the first signs to treatment](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+2026-12-31
+
+Source: [Hooforia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+---
+
 ### [Review Links Airway Foreign Bodies to Biofilm, Inflammation and Scarring](https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1VnZkxPRWh6MzZVdnZSeFE2bWFNMnc5YmpWMzZvQVNSLWdnLW5GeUtCODh6THRNdjN4ZEkzN2pMMlFLZFRabTExenMwOVgwV2gtdGRaT09VVTE3Z0ZUTlZYRjdPdHZDSUNHRTdZV3JSdEpiREp6TDR5bFlySUtIMVp6aUNZZzRmLUhycGhXX3Q5bjF5MWNLSzZsREM?oc=5)
 
 2026-12-28
@@ -229,14 +237,6 @@ Source: [Termedia](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNbi11Zk1Y
 2026-12-07
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVlDelhKby1VU0kzeXE1RVlpRk52d3NDRGdBN09PNFFsaG1LRFZXQ3ZLTVV3RUtQWUtzRi04c2tPUmZ4bEgtZ1ZlTVFIdkM4UFppckRmb0VtR2g5ZmRIdnRSRUxSWmhjMnFEZFlUOW1RMjdETkZiWUUwRGpBS3g0Sm4wUzNRYkpwM3lLU2x1NTJ0V0IxeWRRZ3R3?oc=5)
-
----
-
-### [Simple habit that anyone using a brown inhaler must remember - Irish Mirror](https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2tvQXZTZVRDOHA1MWpSaVIzVmdwNzJPTUlQUmlibGl2by1EdmxmaXBSczNuM3FoVkxDTEp2cDRtTF9MaVcyUlh3RF9KWlJhMGl4bldsRkE3Z0xna3BVX3RBMVFfX3hpb09BbTI3NGRvOGQ2LVZZb050cVhyMWNKbHZZY3ZEUGo5ZVB1UGdXVlNNcmkzMjRycGRCb9IBoAFBVV95cUxOdG5KNVF2M2xMdGEtU1M5QmpQYkl1NkxzSEQyZVVHTzFoTkFlS2RGeW1pMTJONnBLSk84WWlyLUNVZjMwTEpEdEpjbVFCdlNYN1lRMWsxSVg4RjAxNmd2UGtJNVFMSnYzX0M0VW9uN01LOHc0TThRSm5aMTJSX3pQbjNtWkVTb04taU52cjkzWERkdDhVVlhva1ZEY0lVMmgt?oc=5)
-
-2026-12-02
-
-Source: [Irish Mirror](https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2tvQXZTZVRDOHA1MWpSaVIzVmdwNzJPTUlQUmlibGl2by1EdmxmaXBSczNuM3FoVkxDTEp2cDRtTF9MaVcyUlh3RF9KWlJhMGl4bldsRkE3Z0xna3BVX3RBMVFfX3hpb09BbTI3NGRvOGQ2LVZZb050cVhyMWNKbHZZY3ZEUGo5ZVB1UGdXVlNNcmkzMjRycGRCb9IBoAFBVV95cUxOdG5KNVF2M2xMdGEtU1M5QmpQYkl1NkxzSEQyZVVHTzFoTkFlS2RGeW1pMTJONnBLSk84WWlyLUNVZjMwTEpEdEpjbVFCdlNYN1lRMWsxSVg4RjAxNmd2UGtJNVFMSnYzX0M0VW9uN01LOHc0TThRSm5aMTJSX3pQbjNtWkVTb04taU52cjkzWERkdDhVVlhva1ZEY0lVMmgt?oc=5)
 
 ---
 

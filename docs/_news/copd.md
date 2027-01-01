@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "respiratory (copd) News"
+title: "emphysema (copd) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory (copd). 50 articles, 2 related drugs."
+description: "Health news about emphysema (copd). 50 articles, 2 related drugs."
 permalink: /news/copd/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# respiratory (copd) News
+# emphysema (copd) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about respiratory (copd)?">
-<strong>respiratory (copd)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about emphysema (copd)?">
+<strong>emphysema (copd)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “respiratory” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “emphysema” and lists the drugs in the SgTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,6 +32,22 @@ This page brings together the latest health news about “respiratory” and lis
 </div>
 
 ## Related News (50)
+
+### [Subcutaneous Emphysema Mimicking Acute Coronary Syndrome: A Self-Inflicted Pyriform Sinus Perforation](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTg1djBkZU9RR21YR3h1ek4wZnlpdGU3RDRZd3ROOWt0TWpuZ2JKc25uQ1VaamwyVjN6OXFaX1gxSGk5MGpuYjY1QUg4M2ZZR2VFeUdUZWxnemRRUFAzQmVHMEE4Wkl6RXFVTVkwaDVrSnZFSUZ2c191QWJjaDlPVWszeXAwNlRndUc0VHNtNVFSdzRab01nd3luSFNXeE1La1k2OWpnd3ZmRk9SS3ZsRzZlY0YwSGppeTN1SFBsejd3UExEbmpMUDZHd3l6M2g1eUdKZ1JB?oc=5)
+
+2027-01-01
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTg1djBkZU9RR21YR3h1ek4wZnlpdGU3RDRZd3ROOWt0TWpuZ2JKc25uQ1VaamwyVjN6OXFaX1gxSGk5MGpuYjY1QUg4M2ZZR2VFeUdUZWxnemRRUFAzQmVHMEE4Wkl6RXFVTVkwaDVrSnZFSUZ2c191QWJjaDlPVWszeXAwNlRndUc0VHNtNVFSdzRab01nd3luSFNXeE1La1k2OWpnd3ZmRk9SS3ZsRzZlY0YwSGppeTN1SFBsejd3UExEbmpMUDZHd3l6M2g1eUdKZ1JB?oc=5)
+
+---
+
+### [Respiratory Illness Surge Strains Caserta Hospitals - Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTZQSWxCRlQ1S2M2Tml2NWF3aUs4Y2VkcE1HcE82Qjdva0pPQ0FYYkY3bF9LQkx5cnRqdjVmN1p5VDBSNnQtNnRrZllKTk12MHhTTjNhQUg0SEphODRXenVkX2VfS1NORzZIOWVrN2hxOU9YdFNjRlcweXUwbHdFNlJNU2NOeWJETG9hT0JLbmRXTDFCQTlN0gGcAUFVX3lxTFBOenZRMXY5QWhLQXE5bVhYMXhuOG5QM0Q1bTZ0aTdudDdhS2kzTWJkVnZGYjlwVjhkZmY2ZnJYQWh3TDljV0RuS0FWUmk3djNUSHNWYTZwaVZfR2lMcVphdUFsbEZCQXV5c0RsMGhpdXJlTEloeTQ2ZXU4M2w4ZDY0bXhZaUtxZUZpMUdKaXEtS1BYRXdQYXpwVWVFMg?oc=5)
+
+2026-12-31
+
+Source: [Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTZQSWxCRlQ1S2M2Tml2NWF3aUs4Y2VkcE1HcE82Qjdva0pPQ0FYYkY3bF9LQkx5cnRqdjVmN1p5VDBSNnQtNnRrZllKTk12MHhTTjNhQUg0SEphODRXenVkX2VfS1NORzZIOWVrN2hxOU9YdFNjRlcweXUwbHdFNlJNU2NOeWJETG9hT0JLbmRXTDFCQTlN0gGcAUFVX3lxTFBOenZRMXY5QWhLQXE5bVhYMXhuOG5QM0Q1bTZ0aTdudDdhS2kzTWJkVnZGYjlwVjhkZmY2ZnJYQWh3TDljV0RuS0FWUmk3djNUSHNWYTZwaVZfR2lMcVphdUFsbEZCQXV5c0RsMGhpdXJlTEloeTQ2ZXU4M2w4ZDY0bXhZaUtxZUZpMUdKaXEtS1BYRXdQYXpwVWVFMg?oc=5)
+
+---
 
 ### [Acinar Cells Lose Respiratory Reserve While Basal Oxygen Use Persists](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGVieUtXQ1RzRVFkS3hYTFhZRVg2d1NIbEsyQjJCM09oaGNzWWxqYlZ6bmlYbkZSWTdoNnFSQzdOSWlUWWVRTmxielpiSWJjRXNFNzZGZFFyM2IxYWFXdllyQ29GQmFoc1RRNDh0anEwbFZTZm01dXNlMDVIWVBKSWZFMUdOckhYY1U4MjFmbV83QjhtX3FMbkpR?oc=5)
 
@@ -414,22 +430,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeW
 2026-12-17
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
-
----
-
-### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
-
-2026-12-17
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
-
----
-
-### [The Lancet Respiratory Medicine Publishes Positive Results](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
-
-2026-12-17
-
-Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMixAJBVV95cUxPOTFvVnhRYThTQ21oRTdsdTV3QU9zRVdnendUV09KbEx1bjRYS085R3owM3dka2x4Rzl1Tk1LdmFFR25fODV4b2dhZ3ZZZUd6aUFqUEZOeHR3YTR2dGhhZnRnOVN6RHlYWDQ3YTlIdEVSMVl1VzhTVkdUcFNZem5rclh2UFRRWEtRanp3WG51TTJCbnRtaWxVdlU1RDhZVmFNNkFhOWVFbHN1VnVrejBPYXo2eVM2WDg5RWhpaWx3aXdUR01LZDR3UlkwLWdZRTFma3NMUFhZb0dFbUhDVjJzZGFRaWdZQ2k2ZVdYMnlxUk9PbVZzbWZwZkl5aXo2bDMwclZQZlBLRlY1Wld6RnVwd2dqVjNEZzNWclpPYV9CM1FLNlBVcV9iQXpkZjg2Zi1JbjRRWjk0emNXNHlNSkc5QVIxMmo?oc=5)
 
 ---
 

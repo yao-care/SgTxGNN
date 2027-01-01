@@ -3,7 +3,7 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 38 articles, 2 related drugs."
+description: "Health news about ovarian cancer. 39 articles, 2 related drugs."
 permalink: /news/ovarian-cancer/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>38 news articles</strong> and 2 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>39 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [Gene expression pattern tied to ovarian cancer recurrence | Newswise](https://news.google.com/rss/articles/CBMilgFBVV95cUxPLVVaeTk2clhmRVJGbWFLYndNT3FRXzhESVhLemV5M0tRdlpUcVI0WUNBUGJwaWpjQnVRSlJMdTBBLWpZMFVDM0lSQndGcXdzVC14eTJBUzQxUjRBSlR6MmtOaUMxQWpyeWlnNEFZMHV6WTM3bjRPX0JKN3dGNU9MXzdRbkQzSnIwbzVnRGh6alRGN2JOYkHSAZYBQVVfeXFMTy1VWnk5NnJYZkVSRm1hS2J3TU9xUV84RElYS3pleTNLUXZaVHFSNFlDQVBicGlqY0J1UUpSTHUwQS1qWTBVQzNJUkJ3RnF3c1QteHkyQVM0MVI0QUpUejJrTmlDMUFqcnlpZzRBWTB1elkzN240T19CSjd3RjVPTF83UW5EM0pyMG81Z0RoempURjdiTmJB?oc=5)
+
+2027-01-01
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMilgFBVV95cUxPLVVaeTk2clhmRVJGbWFLYndNT3FRXzhESVhLemV5M0tRdlpUcVI0WUNBUGJwaWpjQnVRSlJMdTBBLWpZMFVDM0lSQndGcXdzVC14eTJBUzQxUjRBSlR6MmtOaUMxQWpyeWlnNEFZMHV6WTM3bjRPX0JKN3dGNU9MXzdRbkQzSnIwbzVnRGh6alRGN2JOYkHSAZYBQVVfeXFMTy1VWnk5NnJYZkVSRm1hS2J3TU9xUV84RElYS3pleTNLUXZaVHFSNFlDQVBicGlqY0J1UUpSTHUwQS1qWTBVQzNJUkJ3RnF3c1QteHkyQVM0MVI0QUpUejJrTmlDMUFqcnlpZzRBWTB1elkzN240T19CSjd3RjVPTF83UW5EM0pyMG81Z0RoempURjdiTmJB?oc=5)
+
+---
 
 ### [J&J to carry out $5.5 billion settlement of baby powder ovarian cancer claims](https://news.google.com/rss/articles/CBMikgFBVV95cUxQckd6dWw5TE1hM0dJNEN3T1dtc0ZkLVF0R182SGIwWGMwSnR1STRGeXMyNGh4OG1HdEcxVlVObEZraUZibkF0MTM1Z0Q5WWdKWEZqWjNxNFo1em9PMXdGN1hXXzY3T2h5aGZLQjNvRDY2OXFaYzVEbmNnRzhoVi1uaVRIRDMwQWpWMFp5dTVkX09mZw?oc=5)
 

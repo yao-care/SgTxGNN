@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Vinpocetine News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 </div>
 
 ## Related News (50)
+
+### [SGLT2 Inhibitors Linked to Lower Delirium Hazard in Dementia](https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0o3aWtvSE5xc1JTVExteTZtbGRUOFBSeEVSNHhtY0M1bjNpSmstenhOSURRMkNuS0RLQ0prUkczSUM1bEVsWnlaNFQ3LWI1UE1FdkJhU2xTQm0zZWEzck83UkFIakpSWHV0dFJfRTBNRXRQclhGd21DeHEta2k5enYtLVpXcVFVeVUwRXB3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0o3aWtvSE5xc1JTVExteTZtbGRUOFBSeEVSNHhtY0M1bjNpSmstenhOSURRMkNuS0RLQ0prUkczSUM1bEVsWnlaNFQ3LWI1UE1FdkJhU2xTQm0zZWEzck83UkFIakpSWHV0dFJfRTBNRXRQclhGd21DeHEta2k5enYtLVpXcVFVeVUwRXB3?oc=5)
+
+---
 
 ### [8-Year-Old American Girl Diagnosed With Childhood Dementia: What Is Sanfilippo Syndrome? - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmlnRHhPVzFkQXJoVk40Tzg5LVJkcGNFVmtSMk5vbGZqMDNZZE9IUDBiMjBzdmdWWUpDQU9UNWdmUXFGYTZqN3hKSWptWElrYU5fVHF3OHVmZDRWdnZsQVlGMHA0MDVtbktWNWJCZlNRVkNUeGpRbkZDeTFsU19lXzB2V2s1RFRUNkgzTmVnYV9JMHZDVGVOeG5LdHFFNGh2RENlMHBiTGQxeFdaZnBwZFJ5blF2RU04ekMxcWd3UUhoYVc0YzNnMGlPSDhycG8yTjljdThUVElaZ0J2?oc=5)
 
@@ -528,16 +538,6 @@ Source: [Bleap](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYUQ4YVlQX3B
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUczVWg0Rjc3am5DdnhDdFJ0U3VHMU5veXdDUnJZZXBPeDdhUHRKNmFUbkZzaHY3XzVCZDNkNVRZMC1Tc3FNRTdVZWZ3aVV0Z0FsbnJNUGl0REdXQnlGOWpHdTdncVNtZ280Tkw0aWxoSF8xVi1oU2c4a1lsWkxtM0pVb2dQM29YSVRUekFYSDNxdTlONHZ2c2FqM3BheXEwMzQ0Q2ktSEV3Zw?oc=5)
-
----
-
-### [A Michigan Mom Says Her 8-Year-Old Has ‘Childhood Dementia' and Could Lose the Ability to Walk, Talk and Recognize Her Parents. Her Dad Left His Job to Fight for a Cure - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEJERlF2Ukx5dXVNWWdZcmJLZ25fWGUycmtDVFMzQnAwSVBXRE5EazJxQnNzRTJRdEdBYmdxMUo4ei1GZENsejRQQ1BNelF5WU1qOEdzYmtUN0hONlJfOElULVE0S2lOZlJSOTFNTEJsUkFYLUNCTE9UQjdFTWhjY0I4NlQ2UUVReXdVY1E3Y25Fc2NfeGx3QmRFX2EwbDVMQlFFd0dtajJXcmpEamtLY2dZZVVlUmFmTWwzMkZjLXo5a0hUV1BiMkU5Wk5oN1l4T1dUU0tXUjEyTUdpdTk0ME9pOEt5YzR3NlU3X1BYa3RnalhuUTQ5aXBWUm1GNW5nR09tUHVhZEI0Y2tZX0FuT1dqb1JKMkkyRmVfaEJwTWp4Ukd0eGI1UzJBLUoyRGFWRzhfdFRfLW91YmQ5dlFURnd0VnFRb2JvNDhBTTBB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEJERlF2Ukx5dXVNWWdZcmJLZ25fWGUycmtDVFMzQnAwSVBXRE5EazJxQnNzRTJRdEdBYmdxMUo4ei1GZENsejRQQ1BNelF5WU1qOEdzYmtUN0hONlJfOElULVE0S2lOZlJSOTFNTEJsUkFYLUNCTE9UQjdFTWhjY0I4NlQ2UUVReXdVY1E3Y25Fc2NfeGx3QmRFX2EwbDVMQlFFd0dtajJXcmpEamtLY2dZZVVlUmFmTWwzMkZjLXo5a0hUV1BiMkU5Wk5oN1l4T1dUU0tXUjEyTUdpdTk0ME9pOEt5YzR3NlU3X1BYa3RnalhuUTQ5aXBWUm1GNW5nR09tUHVhZEI0Y2tZX0FuT1dqb1JKMkkyRmVfaEJwTWp4Ukd0eGI1UzJBLUoyRGFWRzhfdFRfLW91YmQ5dlFURnd0VnFRb2JvNDhBTTBB?oc=5) · [AOL.com](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4SGpXdzBnZWpoS3dFTVRpRU56cmtmMmdVZzRYaTlLWmFySTV6RDFWMGkyb1huSTAzWk1QQ0pvc0tma29iZTlwUWtQVXgzY3BNUFZIYkhJX24wdm1YWHRfYk5IWHdNb19fRnUtaWZaR2dlYkM3SkE?oc=5)
 
 ---
 

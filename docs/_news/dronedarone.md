@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Dronedarone News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <li>stroke disorder</li>
 <li>ABri amyloidosis</li>
 <li>cerebrovascular disorder</li>
-<li>brain stem infarction</li>
+<li class="indication-matched">brain stem infarction<span class="indication-tag">📰 brainstem stroke</span></li>
 <li>sick sinus syndrome 2, autosomal dominant</li>
 <li>duodenal obstruction</li>
 <li>cerebral artery occlusion</li>
@@ -150,6 +150,16 @@ Source: [SwimSwam](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUzB0MW5L
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0w1R3lwOXN2NFpmNW1YYVBHRERZX2dhYllfVnNxX3B4bU9pQ1hqMWR5RUgtUXRzVktYel8xVkRuUXFSd1AwRmYyX2I0Q3V6M1Nfa3ZSNThUcC1WeGRwTXF3ZC1BVEVxZC0teVFQMWNhYXhuLU9aU2ZOeG9HQTBsMlA4X1FlbkE5NzlKX3JHN2tzNGpJZzBoV2V1enNYVzNBNDR6UA?oc=5)
+
+---
+
+### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brainstem stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4); “brainstem stroke” → predicted indication “brain stem infarction” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNM
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
-
----
-
-### [Migraine, Smoking Both Associated With Premature Stroke - Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
 
 ---
 

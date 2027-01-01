@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desonide. 10 predicted indications."
 permalink: /news/desonide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Desonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Desonide?">
-<strong>Desonide</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Desonide</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <li>polyp of frontal sinus</li>
 <li>polyp of ureter</li>
 <li>polyp of vulva</li>
-<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tags</span></li>
+<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tag</span></li>
 <li class="indication-matched">neoplastic polyp<span class="indication-tag">📰 adenomatous polyp</span></li>
 <li>epulis</li>
 <li>uterine polyp</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <p><a href="{{ '/drugs/desonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Yoo Se-yoon Has an Adenomatous Polyp Detected and Removed... “It Could Have Turned Into Cancer”](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1TEJTdnBwYlVfc0oyQVJKaWFPbG9RcnBhSFFpMGVVM3dkc3lSbWFxM19PYnhFaUplMjE0cWh1LXRFTEZKdTFRM3pBY1R2SktrY0dQMVJ3?oc=5)
 
@@ -81,16 +81,6 @@ Source: [NTNU](https://news.google.com/rss/articles/CBMiogFBVV95cUxQak9wRnM3VGFI
 <span class="news-basis">Link: “skin tag” → predicted indication “fibroepithelial polyp” (L5)</span>
 
 Source: [NTNU](https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3NPaXFmam5udndZdGJ6T0p0UkJtNHozQ3E3OEoxTUJpQXQ2MmxoMHV2Q0Vva3puS1dvZWYzWWFmdFFaU2RTc05XU290aDk0ckdNN2ZsTTZ6c25DZ2pOaFFqbWJraHZOOGNIOFpXTUlLSGhTQWVyTklSaTUyOHNsd0lueDZHLUhGU0h5aVRvMzJrMnN4aHdmaFhNVkJpTUY4eVE?oc=5)
-
----
-
-### [People's Pharmacy: Can coconut oil help eliminate skin tags? - The Crescent](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">skin tags</span>
-
-<span class="news-basis">Link: “skin tags” → predicted indication “fibroepithelial polyp” (L5)</span>
-
-Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5)
 
 ---
 

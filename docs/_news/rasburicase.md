@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Rasburicase?">
-<strong>Rasburicase</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Rasburicase</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rasburicase with the latest 
 <p><a href="{{ '/drugs/rasburicase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [Hyperuricemia is significantly associated with elevated carotid intima-media thickness in adolescents](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
 
@@ -401,16 +401,6 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRXJkc3ho
 <span class="news-basis">Link: “gout” → original (approved) indication</span>
 
 Source: [Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
-
----
-
-### [Darbinurad-Allopurinol Shows Promise for Gout in Mid-Stage Study - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTFBrLTgyMHFzc0s5MGx0aE5NamZKaE5NSVlXNktwejJUY2JCdmFDbFR4bEl0ZElCc3c5QU5BVHB6RXkzMTVER1hWZ0hFWXlwZWxUek5qb2hKbXJqS0s3NjBGRDl4UVplN2xCbGxTOTZFbUNEVnQ1?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTFBrLTgyMHFzc0s5MGx0aE5NamZKaE5NSVlXNktwejJUY2JCdmFDbFR4bEl0ZElCc3c5QU5BVHB6RXkzMTVER1hWZ0hFWXlwZWxUek5qb2hKbXJqS0s3NjBGRDl4UVplN2xCbGxTOTZFbUNEVnQ1?oc=5)
 
 ---
 

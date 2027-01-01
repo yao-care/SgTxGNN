@@ -31,9 +31,9 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>malignant hypertensive renal disease</li>
 <li>Braddock syndrome</li>
-<li>brain stem infarction</li>
+<li class="indication-matched">brain stem infarction<span class="indication-tag">📰 brainstem stroke</span></li>
 <li>Prinzmetal angina</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 intracerebral hemorrhage</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain bleed</span></li>
 <li>ABri amyloidosis</li>
 <li>cerebral artery occlusion</li>
 </ul></li>
@@ -42,6 +42,46 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Dynamo's Lars Bünning: 'An emergency operation saved my life' after brain haemorrhage](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ec2xNRDlwUjlGQld4MWlxSlI0Q2Y3bDk3dEVKVEhlUUxkejhYTEJHVG0xNEd5SHBWMmF6Qk9WQXZOUVRIR01EazZsNlBLNzA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ec2xNRDlwUjlGQld4MWlxSlI0Q2Y3bDk3dEVKVEhlUUxkejhYTEJHVG0xNEd5SHBWMmF6Qk9WQXZOUVRIR01EazZsNlBLNzA?oc=5)
+
+---
+
+### [93-year-old woman with possible brain bleed at imaging center, Scranton PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOR1F4MXJuc3o2UU02UE1vZzlKT3VHSmhDQ293MEc5QzRuWGxDM1R5MTV5ZGVZaGh3aEpBSEJqRF8xZ05BNG55Sjg4Y0lzYk9RTGtmSFlnVkp4M1Zaci1ndHAxTlBsamo5elA3dEljREdmQkFQdXdOOXpjWXJ6cF9yN1RJb1gybXFNdTNuTkxpT2tERDBsR1pVclZxV3NtWTVNOHYxMEVVWWtmNzlZNGg0VloyaWpQdTYwRExqSXNGMWM4aVcwWVVJblloNA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOR1F4MXJuc3o2UU02UE1vZzlKT3VHSmhDQ293MEc5QzRuWGxDM1R5MTV5ZGVZaGh3aEpBSEJqRF8xZ05BNG55Sjg4Y0lzYk9RTGtmSFlnVkp4M1Zaci1ndHAxTlBsamo5elA3dEljREdmQkFQdXdOOXpjWXJ6cF9yN1RJb1gybXFNdTNuTkxpT2tERDBsR1pVclZxV3NtWTVNOHYxMEVVWWtmNzlZNGg0VloyaWpQdTYwRExqSXNGMWM4aVcwWVVJblloNA?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ3FpMVV0X2FIT0VjRXJ5aEhWdzJsODdlcUpZd0ktekRKbXJ6aUdVd3lnWE51NTIxbEZQajA0U2dnN1JMSWo4ckw5NlBtb0x1SU9UaktpWXpPR0ZUNGxLYjFGXzZUZzRlTGN0bEZWaWMwWlRQUGFNbk5fdnVLeTN3Y1l4TFlUNHZGR3NDUHA1ajNWTDVUOWRYTGE2WElWT3Ayalpndk1fQmZZTlZTNzNZOE9OZTVlQzM2NVBIc1Y5SDI2dw?oc=5)
+
+---
+
+### [Interfacility transfer of male with sepsis and brain bleed, Grand Rapids MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNVJ5Rk1PSWVYNDJhanRKeURVeTJITDlxVm5ab0tuMWU5RmhHekM4VVYyb1BNZV8zNmRfSkJpN3NvYWJsR1pROTBmR1otN0VVMk95amNvWGdmZEJlVzZnMUxxeXM4eTZPLXZfMXhiQWpoYWNtY0xxcG5UQmlocUdzaWlLTEZBLTdzTXU0ZGxIYlAxUmF1b3RxTF9PY3hHZ0Mxa1dzYW1yeGdxNGRGSEpPZ3k3YmFoYUVidTF6OHYzWWdWNjQ3cDJiLW91SlhaNlNUU0E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNVJ5Rk1PSWVYNDJhanRKeURVeTJITDlxVm5ab0tuMWU5RmhHekM4VVYyb1BNZV8zNmRfSkJpN3NvYWJsR1pROTBmR1otN0VVMk95amNvWGdmZEJlVzZnMUxxeXM4eTZPLXZfMXhiQWpoYWNtY0xxcG5UQmlocUdzaWlLTEZBLTdzTXU0ZGxIYlAxUmF1b3RxTF9PY3hHZ0Mxa1dzYW1yeGdxNGRGSEpPZ3k3YmFoYUVidTF6OHYzWWdWNjQ3cDJiLW91SlhaNlNUU0E?oc=5)
+
+---
+
+### [Dresden's Bünning targets football comeback after brain haemorrhage - Yahoo Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2FaMHpncWhSQWdFbk1rTXYtWmpxdlk2LXk4LVBuVlJ3cGdXQi1ZRUE1T0llZGVoS3AzODBGU0E2bkNYMGpOTEhtWXBnUl9LUFhKZEh5YUU2bmI4QzFDVndJbXpQNW5kN0NxcW55UXRFY3dfTExrd21hYlNFRUt6QmpoMlhIWDVzSG83cGlWeGdQUTg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2FaMHpncWhSQWdFbk1rTXYtWmpxdlk2LXk4LVBuVlJ3cGdXQi1ZRUE1T0llZGVoS3AzODBGU0E2bkNYMGpOTEhtWXBnUl9LUFhKZEh5YUU2bmI4QzFDVndJbXpQNW5kN0NxcW55UXRFY3dfTExrd21hYlNFRUt6QmpoMlhIWDVzSG83cGlWeGdQUTg?oc=5)
+
+---
 
 ### [Hypertension Counseling Shows Little Measurable Effect on Gut Microbes](https://news.google.com/rss/articles/CBMimwFBVV95cUxObEtDeGlxVVF0Q01mcDhYUjZJVDNZRWYxMmVjUUlOTFVDVWxPVE92UGE4VEtyWTY0THdWYVVKdHNXRDhXUWpFZmtLNFpmdDhaQjZiQVA0S21EaV9pRTZta051dW9lTDY2eUUyMzFveGtSY1ZIUWpEY3JaZXhpOUFiSENNNWJsR3g0SERVQUpMZEhmUzhtRm5EYmw2OA?oc=5)
 
@@ -123,6 +163,26 @@ Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1
 
 ---
 
+### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brainstem stroke</span>
+
+<span class="news-basis">Link: “brainstem stroke” → predicted indication “brain stem infarction” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+---
+
+### [Priest is fighting for his life after suffering a brain haemorrhage days after meeting the Pope - Daily Mail](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGJDM292SzBWNHNSeThUNWUteWhweHpZTFY1dHJCdmdmeW05OG4waF9wNG5obW91TldkcDJHN3d2UHgySzFxR0RwSDVUaUhUeGJjeXZEc3M3Y1g1dm5FbGJrM2tpOU1GX0Q4Ry1WblBodUdfbFFKb3FBWVU1XzVxMzdHZ0JqSGtiZFVFUEVwRWRWVUFYQ2F1Vi1FMWF1WXdZcjRQOThYZFBvdTZESW5ra0V0amx5NjF0clM0?oc=5)
+
+2026-12-27 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGJDM292SzBWNHNSeThUNWUteWhweHpZTFY1dHJCdmdmeW05OG4waF9wNG5obW91TldkcDJHN3d2UHgySzFxR0RwSDVUaUhUeGJjeXZEc3M3Y1g1dm5FbGJrM2tpOU1GX0Q4Ry1WblBodUdfbFFKb3FBWVU1XzVxMzdHZ0JqSGtiZFVFUEVwRWRWVUFYQ2F1Vi1FMWF1WXdZcjRQOThYZFBvdTZESW5ra0V0amx5NjF0clM0?oc=5)
+
+---
+
 ### [Straining on the Toilet Raises Brain Bleed Risk 37.6 Times for an Hour - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
 
 2026-12-27 <span class="news-indication-tag">brain bleed</span>
@@ -130,6 +190,16 @@ Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
+
+---
+
+### [Chandkheda Man Suffers Brain Haemorrhage in Cow Attack](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUVyVnpWaXhQOVV5T212SXlpQW82SllyVmdzX1p6VUZWQnNWYzIwQ2wyQkw0ZF8ydFZrZHlVRDlPeXBDLTI2UkJWRXl0VG5iWjhoTVJlMDhoaE9RTnV1ejQwMFAxRmwwWnlyQWp5NlZJQVdhY0R5SHBkMXNOeDJlUVVuVzNRT2tZT1IxY0VvUHhoMHN6?oc=5)
+
+2026-12-27 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [DeshGujarat](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUVyVnpWaXhQOVV5T212SXlpQW82SllyVmdzX1p6VUZWQnNWYzIwQ2wyQkw0ZF8ydFZrZHlVRDlPeXBDLTI2UkJWRXl0VG5iWjhoTVJlMDhoaE9RTnV1ejQwMFAxRmwwWnlyQWp5NlZJQVdhY0R5SHBkMXNOeDJlUVVuVzNRT2tZT1IxY0VvUHhoMHN6?oc=5)
 
 ---
 
@@ -470,76 +540,6 @@ Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95c
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [KSLA](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFFqajJRbDRCUDlBMzVFRDAwWjNic0J3aWtMR0NKNUJuMzI4OS1nelZVLUxuSVhOYThxNGtmOEZjMmlwSUtNdGNNbEVFN21sLVFsanpVM3F3RG9DUjFsbDZ5Ylgzd21xeWE2S2hWTjR1akhsMjhobDVNLU1NLS1zYy1TWGxNTUdfY0FfTXdiNE1RUW1sX1E3X2VEbER0NDg1X0RyamhLMVV4QldiVG9pQ1g4Ql9uRUltWlQyLTJDMA?oc=5) · [KSLA](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMlQ5RFEwUGQ0dkNaVkJOeTNiRGdJc0tzYkFNZmdXTFRXd2ppUnZ4ME9scVc0Y21WaWVvaWVhbzZvdzRNS3F5c1JJbHJ4MnVFaUlraUhpRUJrMzhZRjhVV2tOVE8tVUVTZmE4OURaUHd1cGstb2xKY2NoYXB0WE5CcHk1OE40aGJPc0VBa05OdGw0OUhhWE1UNFZ5a05kc0t4VHJLcXpGSy1SZ9IBvgFBVV95cUxQUl90ZnM5TXRFWFBSbDJEMkhMWmdmaWgxNUZZMlNMRnFxc0U4Qm9od1h0NjZQQmJjd0JnYkRtTXRqZHZvcjhWVHptdjVGczB6ZW9xb3hwY3FDWEpnWjlVT3FidWZ6b0xqdnN0ZTh6XzZTT3ZBY2NyWXZBdTJRR05KZzdCVGlFTUxtenVoRXdMNnFBSXduTDhqLTJvRW96MExrcUdyVW1qMHI5V2I0SFRCWDJoaTZScDNtQ1pVVDBB?oc=5)
-
----
-
-### [Updated AHA guideline offers recommendations for treating adults with intracerebral hemorrhage - McKnight's Long-Term Care News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQi1URXdTR2NVaU5wQjVTbmpmM1drQ0doTS1DUnRkRGozc29yYzhMb3QwWVgzWS14US1lZ2pGSWhxV0EzcmRaOHplSm9RMW5uNEh1Vkd5ZkFtNFdFbnNTLThHZGV3M3kyeVRfV2w4RnhwQWV1LTAwemhUYk9lVGF5SWdHaXd3OS1URlc3YnNEenFFWlRyNUY4ekkxSW5VNF9YNmEtLXBqOGFVWVlHLWMxbk13aGowUUpzbFdoTFFNZzVPVWF4?oc=5)
-
-2026-12-17 <span class="news-indication-tag">intracerebral hemorrhage</span>
-
-<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [McKnight's Long-Term Care News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQi1URXdTR2NVaU5wQjVTbmpmM1drQ0doTS1DUnRkRGozc29yYzhMb3QwWVgzWS14US1lZ2pGSWhxV0EzcmRaOHplSm9RMW5uNEh1Vkd5ZkFtNFdFbnNTLThHZGV3M3kyeVRfV2w4RnhwQWV1LTAwemhUYk9lVGF5SWdHaXd3OS1URlc3YnNEenFFWlRyNUY4ekkxSW5VNF9YNmEtLXBqOGFVWVlHLWMxbk13aGowUUpzbFdoTFFNZzVPVWF4?oc=5)
-
----
-
-### [Woman with hypertension and eye pressure near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">eye pressure</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
-
----
-
-### [US Guidelines Tighten Intracerebral Hemorrhage Standards](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBHenFtWWhPX0FhSEhwYURaeVpSRGJicXRRdXBKTVZ4OTY4N201REpDZmIyRm1hcFRScW9KSzNTbXh0ZHZWVklJMzRhN2djdXRQaUNPMUhYMEZCbmRQQXZXZ0prR2JfS2hTQ2x6Z2V4cWxmcUxNWktRYXQ0NjgwSGJOLXdOeWp0YWxj?oc=5)
-
-2026-12-17 <span class="news-indication-tag">intracerebral hemorrhage</span>
-
-<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [TCTMD.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBHenFtWWhPX0FhSEhwYURaeVpSRGJicXRRdXBKTVZ4OTY4N201REpDZmIyRm1hcFRScW9KSzNTbXh0ZHZWVklJMzRhN2djdXRQaUNPMUhYMEZCbmRQQXZXZ0prR2JfS2hTQ2x6Z2V4cWxmcUxNWktRYXQ0NjgwSGJOLXdOeWp0YWxj?oc=5)
-
----
-
-### [Food Is Love, Food Is Culture, Food Is Medicine: AstraZeneca Catalyzes Collective Action on Hypertension in New Orleans - AstraZeneca US](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQ1ViZEZGR2Y1M3BhZC1IWmFxakhfcUs3Z0FWcEhhRHVUQ1ppcmFwRGljc2FQTkNmcG5RWlVFS0s3RmZNSHl5OXhTRE82NVZQSlJ3Z3J0U05sdDcwb3k4cVY2cXBZTUxvVUEwU3JEdW5ROUFkQlVJQ19WX000Qm9ZbHowUTBwZ2FneFdGQzJYWGZISzBTOHpoUElzRmh3YjgtTzlfdG1LamhVWDFwZF82SVRzQzd5VE1GWlUyLTJKNDhSUC1EX2RPYXZVenNrZTdZWnQ2WHVwZEVTWDEzS1JOSEYwVEg2c3VuSlUyeHJyY3JuUmZvOHZmZmxFR05TbEJGVU0xNmJyZ25UbV9NSm80NQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [AstraZeneca US](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQ1ViZEZGR2Y1M3BhZC1IWmFxakhfcUs3Z0FWcEhhRHVUQ1ppcmFwRGljc2FQTkNmcG5RWlVFS0s3RmZNSHl5OXhTRE82NVZQSlJ3Z3J0U05sdDcwb3k4cVY2cXBZTUxvVUEwU3JEdW5ROUFkQlVJQ19WX000Qm9ZbHowUTBwZ2FneFdGQzJYWGZISzBTOHpoUElzRmh3YjgtTzlfdG1LamhVWDFwZF82SVRzQzd5VE1GWlUyLTJKNDhSUC1EX2RPYXZVenNrZTdZWnQ2WHVwZEVTWDEzS1JOSEYwVEg2c3VuSlUyeHJyY3JuUmZvOHZmZmxFR05TbEJGVU0xNmJyZ25UbV9NSm80NQ?oc=5)
-
----
-
-### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
-
-2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">intracerebral hemorrhage</span>
-
-<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
-
----
-
-### [Link Between Hypertensive Disorders of Pregnancy, Long-Term CV Risk Varies by Ethnicity](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQlZiaEs3LUZUY0g2bTF5NHZiVkItTGNYbmRTek5MU3FQWXo5U2lQNnBUWVJBaGQzOUJmU2RBbUk3a3ZTeDU3V2JhVTBhdnVHTHEwd1NESHZNSlJ6MVlybXR1Vi1jX2NjNHkxclJPOE93VklYTzFtX19sQkx6d2VwWS14bzI1V21iYVdlcmRxMnlxY0wzdk0wZzNqRFlnYkVVSkJNenZvQmRMbllveTQzWTdXVW8yX25xbFI5eDM4QUpQLW9Za1V2Y2M3RmZRRDhnbUV1VDFhUHJDZFIxSGlBbmZMYWNHQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertensive</span>
-
-<span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
-
-Source: [HealthDay](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQlZiaEs3LUZUY0g2bTF5NHZiVkItTGNYbmRTek5MU3FQWXo5U2lQNnBUWVJBaGQzOUJmU2RBbUk3a3ZTeDU3V2JhVTBhdnVHTHEwd1NESHZNSlJ6MVlybXR1Vi1jX2NjNHkxclJPOE93VklYTzFtX19sQkx6d2VwWS14bzI1V21iYVdlcmRxMnlxY0wzdk0wZzNqRFlnYkVVSkJNenZvQmRMbllveTQzWTdXVW8yX25xbFI5eDM4QUpQLW9Za1V2Y2M3RmZRRDhnbUV1VDFhUHJDZFIxSGlBbmZMYWNHQQ?oc=5)
-
----
-
-### [Can a Tailored Food Program Help Adults With Hypertension?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY01WM1FPN0VIOGpoaFBsMmtERVREY01YSExfemdObS10LTI1dHNiNlRTMGkxTVl6NWxybDgyRVVhQlJ1Wk0xZWNuWjJ4WUVoaDFpR3oybjEzTXFyQ285Vk5aUm9RTVlNQWxxQ3BrczFXRE5mOUpnYWpNb09jVDNqY2ZESGNhZ3hDd2hXVUhUWldSQzl5TmpWdlp6T0t6VC1FWFQya3dlVjFjcjQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY01WM1FPN0VIOGpoaFBsMmtERVREY01YSExfemdObS10LTI1dHNiNlRTMGkxTVl6NWxybDgyRVVhQlJ1Wk0xZWNuWjJ4WUVoaDFpR3oybjEzTXFyQ285Vk5aUm9RTVlNQWxxQ3BrczFXRE5mOUpnYWpNb09jVDNqY2ZESGNhZ3hDd2hXVUhUWldSQzl5TmpWdlp6T0t6VC1FWFQya3dlVjFjcjQ?oc=5)
 
 ---
 

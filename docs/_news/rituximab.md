@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Rituximab?">
-<strong>Rituximab</strong> currently has <strong>10 news articles</strong>, with 0 predicted indications.
+<strong>Rituximab</strong> currently has <strong>9 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Rituximab with the latest he
 <p><a href="{{ '/drugs/rituximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Zanubrutinib/Rituximab Supports a Chemo-Free Standard in Older Patients With MCL](https://news.google.com/rss/articles/CBMitgFBVV95cUxONzkxTk1hUVhKYkV3RG1oZzE3ZkVVMk1rWmVkYXpDamdnV3ZCS1VkRGdsVW50WXp2ZkFuNHl0SlN1Z2dWSjhZY0JNLXhJLTJOM0lvcDVZUnBYZlNzSmJzRjMzRVdQLUdId21ncnJWWFZiZlljUXhvbFdsRkJmQ3NHalYxUlphY1hRRkNzVmdNTGgyZmV0MWF2QmNCUjNqUWJZTVBmS2hGajdyck93TnhDUGpaeEc4Zw?oc=5)
 
@@ -119,16 +119,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHc4cDE0
 <span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
 
 Source: [Scientific Frontline](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBSEVTQWo2bzdDNk9nYUVpN1JqcmZPTk5Wa0VuWEdxZV9WV1JaQlA0VG9ZdjdFTm1YRW9hRmdzQmt4TEV0VWVraHlYMUczNUJpSFRNRHVKUXBEdkk?oc=5)
-
----
-
-### [Memory B cells linked to NMOSD relapse in low-dose rituximab study](https://news.google.com/rss/articles/CBMilgFBVV95cUxQREg1MUJmNWVxQ0haU3NpazhNZFdmQTRyNHZfWWFoX3RZYldqcmFfVkdvRFBPNkRTMDRwQVpwMW5yVDgzdnZsS09SSS1rdFRtWmhwZEhRYUdvRFI0emxxLW15Qkg5bGhlNVpHRFp0MnhaMXNiZnpSeHlfc1VhV2xWTGVzc2I3NXdfSi1pd1gwUXh4SDVweXc?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Rituximab</span>
-
-<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQREg1MUJmNWVxQ0haU3NpazhNZFdmQTRyNHZfWWFoX3RZYldqcmFfVkdvRFBPNkRTMDRwQVpwMW5yVDgzdnZsS09SSS1rdFRtWmhwZEhRYUdvRFI0emxxLW15Qkg5bGhlNVpHRFp0MnhaMXNiZnpSeHlfc1VhV2xWTGVzc2I3NXdfSi1pd1gwUXh4SDVweXc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2027-01-01
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Thymoma Shows Higher Pembrolizumab Response, but Greater Severe Toxicity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzl6Y084RVlUaGdGUzgyQUlGVHI2VklmTl8za1hyc3JBVTBZZGZnOVdVdzlidl9qclhIVzk4am1yNXZwVVVFQUxtOHFicFJhb0VLTkJXWTg1OUt5aklHdDl2aWpoTTU2aEpZQldNNTJ1VkVsa0RzMXJWX2ZYc2JiQUFUclYwYVh2c0NYUFNIMjV4MTUxMFdxOGVGekQ?oc=5)
 
@@ -80,16 +80,6 @@ Source: [Oncology News Central](https://news.google.com/rss/articles/CBMi1wFBVV9
 <span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
 
 Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVGFjcUpZQnBvNlVNM0UtRUpwM3hvcWVfblkwZlBZck5uc1hfZVYxeHlIZ1pBSkIyZGNkWlZWVy0wYTI0cU9RWmRBaHJkQmFLSkRVMHVlU2dJUUtRTlpIbU9VVlJkOWhNN3dWb0NCZk5oaHBtV091MDVIV2dzNnZ3WUxTcHRUSDNVZjBoSGJBdVR4UHRLYWNUMk1jczlJczRHTnJwUnlCYm9QcW56bnA3LVVGQnROZUp2QkFnQi1MYy1rdFJJSHFn?oc=5)
-
----
-
-### [Case report finds complete pleural mesothelioma response after pembrolizumab and lenvatinib](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Lenvatinib</span> <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">pleural mesothelioma</span>
-
-<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5)
 
 ---
 

@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Irbesartan with the latest h
 
 ## Related News (50)
 
+### [Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor-Associated Euglycemic Ketoacidosis in Patients Without Diabetes: A Narrative Review of Acute Heart Failure and Cardiac Surgery](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+---
+
+### [Review Finds Metrnl Protects Diabetic Hearts in Animal Studies](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcGlNbFNBQjJwS1FnNkw0WUpGeV9JbVRuUTNYc2VhYUdrTFNFRzVxSDdCRDRWdkxJbXNNZ3lLWDM4UXpscGo3Ry01REhGUDJkd1JKWUFSaV9oUWxlUkQtX3ZqZFNDQ0ZqYV9VTzlQcEVvV0dnd21CYnBCb0wtbVBUZ0ZUc25GR3ZLZ2wxZ1RjUVM?oc=5)
+
+2026-12-31 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcGlNbFNBQjJwS1FnNkw0WUpGeV9JbVRuUTNYc2VhYUdrTFNFRzVxSDdCRDRWdkxJbXNNZ3lLWDM4UXpscGo3Ry01REhGUDJkd1JKWUFSaV9oUWxlUkQtX3ZqZFNDQ0ZqYV9VTzlQcEVvV0dnd21CYnBCb0wtbVBUZ0ZUc25GR3ZLZ2wxZ1RjUVM?oc=5)
+
+---
+
 ### [Hypertension Counseling Shows Little Measurable Effect on Gut Microbes](https://news.google.com/rss/articles/CBMimwFBVV95cUxObEtDeGlxVVF0Q01mcDhYUjZJVDNZRWYxMmVjUUlOTFVDVWxPVE92UGE4VEtyWTY0THdWYVVKdHNXRDhXUWpFZmtLNFpmdDhaQjZiQVA0S21EaV9pRTZta051dW9lTDY2eUUyMzFveGtSY1ZIUWpEY3JaZXhpOUFiSENNNWJsR3g0SERVQUpMZEhmUzhtRm5EYmw2OA?oc=5)
 
 2026-12-31 <span class="news-indication-tag">hypertension</span>
@@ -114,6 +134,16 @@ Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMilwJBVV95cUxQ
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+---
+
+### [Elderly man with high blood sugar and pain transported, West Columbia SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWkxOalhLaFltYVV6TllXMUMxSGVxSEh6R3htQlhMaWFEcTBBZ3d1MlBuaFJnTHBfVlRHWC0xVkZZYkpSLUxobzdnVUhtTE1uVzZlM2pOYkZnQjNITlo2MWt6RDY1ZzFnNlhsYjB4WVI2cVBHNGZ6NXBmeGhhdFpOSTNraDBCektOWEtmQmh5YzQzYXJKckJaTVFtSXNUeEJpSWpTaVc1TWxndjBsS3kxVUFLZVpxYkxaVDNpWW5YOGhpNXlFQThiNXRYRnZUdW8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood sugar</span>
+
+<span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWkxOalhLaFltYVV6TllXMUMxSGVxSEh6R3htQlhMaWFEcTBBZ3d1MlBuaFJnTHBfVlRHWC0xVkZZYkpSLUxobzdnVUhtTE1uVzZlM2pOYkZnQjNITlo2MWt6RDY1ZzFnNlhsYjB4WVI2cVBHNGZ6NXBmeGhhdFpOSTNraDBCektOWEtmQmh5YzQzYXJKckJaTVFtSXNUeEJpSWpTaVc1TWxndjBsS3kxVUFLZVpxYkxaVDNpWW5YOGhpNXlFQThiNXRYRnZUdW8?oc=5)
 
 ---
 
@@ -504,36 +534,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGZC
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5)
-
----
-
-### [Diabetic Kidney Disease Pipeline Analysis 2026: Phase III](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
-
----
-
-### [Physicians stress regular eye check-ups to prevent diabetes-related blindness - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mNmVfRWh5WVlEZWVYNjF1aldHUzdDUUVmRlNyOFRmbE9BSjRhNWlmRU5WRW5EeDd1Si1yUEF6SGJ4cVlZbmVPTzBMRnFYQQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mNmVfRWh5WVlEZWVYNjF1aldHUzdDUUVmRlNyOFRmbE9BSjRhNWlmRU5WRW5EeDd1Si1yUEF6SGJ4cVlZbmVPTzBMRnFYQQ?oc=5)
-
----
-
-### [FibroBiologics Eyes February for Diabetic Foot Ulcer Data](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTZURFd3UXl0cWQ4MTZWTUVKazcxYTFaUXd5cFhEbllqek9UVlNVTzI2cWR5WVl0U2g1SU15ZTNJRE55RXdhVm5RcjV1RE43c1JpU0VhSkFGQzlqV05FU1QyUVNNQlRrVF9zaXFaNzJDMmp2elRoSk5JRWV2WEFqR0J0V0w0NWhrX2diXzZR?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [StockTitan](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTZURFd3UXl0cWQ4MTZWTUVKazcxYTFaUXd5cFhEbllqek9UVlNVTzI2cWR5WVl0U2g1SU15ZTNJRE55RXdhVm5RcjV1RE43c1JpU0VhSkFGQzlqV05FU1QyUVNNQlRrVF9zaXFaNzJDMmp2elRoSk5JRWV2WEFqR0J0V0w0NWhrX2diXzZR?oc=5)
 
 ---
 

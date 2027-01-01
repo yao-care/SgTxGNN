@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about dementia (alzheimer disease). 37 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # dementia (alzheimer disease) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “dementia” and lists 
 </div>
 
 ## Related News (37)
+
+### [SGLT2 Inhibitors Linked to Lower Delirium Hazard in Dementia](https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0o3aWtvSE5xc1JTVExteTZtbGRUOFBSeEVSNHhtY0M1bjNpSmstenhOSURRMkNuS0RLQ0prUkczSUM1bEVsWnlaNFQ3LWI1UE1FdkJhU2xTQm0zZWEzck83UkFIakpSWHV0dFJfRTBNRXRQclhGd21DeHEta2k5enYtLVpXcVFVeVUwRXB3?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0o3aWtvSE5xc1JTVExteTZtbGRUOFBSeEVSNHhtY0M1bjNpSmstenhOSURRMkNuS0RLQ0prUkczSUM1bEVsWnlaNFQ3LWI1UE1FdkJhU2xTQm0zZWEzck83UkFIakpSWHV0dFJfRTBNRXRQclhGd21DeHEta2k5enYtLVpXcVFVeVUwRXB3?oc=5)
+
+---
 
 ### [8-Year-Old American Girl Diagnosed With Childhood Dementia: What Is Sanfilippo Syndrome? - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmlnRHhPVzFkQXJoVk40Tzg5LVJkcGNFVmtSMk5vbGZqMDNZZE9IUDBiMjBzdmdWWUpDQU9UNWdmUXFGYTZqN3hKSWptWElrYU5fVHF3OHVmZDRWdnZsQVlGMHA0MDVtbktWNWJCZlNRVkNUeGpRbkZDeTFsU19lXzB2V2s1RFRUNkgzTmVnYV9JMHZDVGVOeG5LdHFFNGh2RENlMHBiTGQxeFdaZnBwZFJ5blF2RU04ekMxcWd3UUhoYVc0YzNnMGlPSDhycG8yTjljdThUVElaZ0J2?oc=5)
 
@@ -317,14 +325,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-04
 
 Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
-
----
-
-### [Stroke Survivors Still Face Elevated Dementia Risk](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
-
-2026-12-02
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
 
 ---
 

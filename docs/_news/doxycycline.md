@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
 
@@ -111,16 +111,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXhy
 <span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
-
----
-
-### [Simple diet change may cut gum disease risk](https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0lvSWIyOFgxWFFwb28tUE11QTZHX3Qxbjk3QjcxcGlmb3BoaVlDN3hCaktEWWFqd2xRRDhEbnROXy1hNHJyUmRXVElKX0c0c1hNcUlHaW42SnFyWmQ3T3ZVRzBTZ1l0b1dHV2l4dVlSbHN6UmFjd3Jfb0RIVWgyMnptVnR6dVd5a0txUXk2b1pEVjEtT21ON09FeTJUYzFoWlJ4RTBLZ0FwSVZPQlpLWjFn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">gum disease</span>
-
-<span class="news-basis">Link: “gum disease” → predicted indication “chronic gingivitis” (L5)</span>
-
-Source: [DrBicuspid.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0lvSWIyOFgxWFFwb28tUE11QTZHX3Qxbjk3QjcxcGlmb3BoaVlDN3hCaktEWWFqd2xRRDhEbnROXy1hNHJyUmRXVElKX0c0c1hNcUlHaW42SnFyWmQ3T3ZVRzBTZ1l0b1dHV2l4dVlSbHN6UmFjd3Jfb0RIVWgyMnptVnR6dVd5a0txUXk2b1pEVjEtT21ON09FeTJUYzFoWlJ4RTBLZ0FwSVZPQlpLWjFn?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "sinus infection (sinusitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sinus infection (sinusitis). 11 articles, 3 related drugs."
+description: "Health news about sinus infection (sinusitis). 13 articles, 3 related drugs."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # sinus infection (sinusitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about sinus infection (sinusitis)?">
-<strong>sinus infection (sinusitis)</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
+<strong>sinus infection (sinusitis)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “sinus infection” and
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Orbital abscess caused by sinusitis: 14-year-old boy undergoes emergency surgery.](https://news.google.com/rss/articles/CBMilgFBVV95cUxObURfWElLV2o2Vl8zaTRuYVZXN2M3RGplZmJINDVHRXY1NjR5NDhLVFpIWTN6MEZFbi1aNHE3SjdrZFdLcmhvcC1mM2ZiWTZLcTl0RzVPaG1OS0pzMUFaYlhUZHZubU1TcUgxQWxscEYzc2FmSjhmQ1EwMkN4TWxTeU1ObGxaNWtkLVRYRW42TWhLT3F1cnc?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObURfWElLV2o2Vl8zaTRuYVZXN2M3RGplZmJINDVHRXY1NjR5NDhLVFpIWTN6MEZFbi1aNHE3SjdrZFdLcmhvcC1mM2ZiWTZLcTl0RzVPaG1OS0pzMUFaYlhUZHZubU1TcUgxQWxscEYzc2FmSjhmQ1EwMkN4TWxTeU1ObGxaNWtkLVRYRW42TWhLT3F1cnc?oc=5)
+
+---
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
 
 ### [A 14-year-old boy developed orbital abscess and proptosis as a complication of acute sinusitis.](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWtpcnRmckZVSF9sUEhmT0dndlBsQll3ZG9aOGI3aEE5MkpLV3E2ai02Q3R0VU1pbTE2YnB6WGY3eDdiUk8yWkpmX3YtalFlcWZJNU9BTEMybS1kUTJnTVRyMkhVU1FGN0twUjhtOTdrOGRBVE8xdllKQjdqbUs4YzZBZmJZSUZnS01qWFp6bVJpRzM5?oc=5)
 

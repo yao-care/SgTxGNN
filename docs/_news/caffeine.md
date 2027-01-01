@@ -132,6 +132,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4AFBVV95cUx
 
 ---
 
+### [82-year-old man with headache, dizziness, and balance issues, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNlJ0cFA0WHpzdXQ4dEJBMzFHN05rTWZtdlgwdTEwcWo4R1dlczZua2k5TE81a3llS1V3dWJFNDFuem5sMFkzekxPd2JTT2o5ejBrSk5XVUVjRlhQUXJ1X2d5a1EwQmUtYmpOcEdoXzM2NGZLVEFTVGIwRVFHeVBaQkl1NWxGRkJqRzRXWXZONU14dUlXbUFxeF9pMkNxX3B1eGZocHpMdkVCLUVkRnZydFExeE4taTlOZFBpWV9LbUg0QU9nNnN6U25BZ3hxYmFTWFJLXw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">headache</span>
+
+<span class="news-basis">Link: “headache” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNlJ0cFA0WHpzdXQ4dEJBMzFHN05rTWZtdlgwdTEwcWo4R1dlczZua2k5TE81a3llS1V3dWJFNDFuem5sMFkzekxPd2JTT2o5ejBrSk5XVUVjRlhQUXJ1X2d5a1EwQmUtYmpOcEdoXzM2NGZLVEFTVGIwRVFHeVBaQkl1NWxGRkJqRzRXWXZONU14dUlXbUFxeF9pMkNxX3B1eGZocHpMdkVCLUVkRnZydFExeE4taTlOZFBpWV9LbUg0QU9nNnN6U25BZ3hxYmFTWFJLXw?oc=5)
+
+---
+
 ### [68-year-old man with headache at dialysis center, Syracuse NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa2x0MGtWamtsX2xCWFZlNEZoeTdHMml1eVY5YnBsVEh2Rmt4OEdUQzA3RkFIVDdabGtkb25hcEVqd0FqVmJTOXdUcEFVQ0VFd3BYaDQ0d0F3SEpMLWtTV3d3VVVQMXJ5b1FSdFdzbmhVeTBvd0tycG9IWEZsSDlqX3EtUkd5bllMTlJCd3JKVEgxRGw3c2EtRVZVcUQtQWVnQzItdmxMVTNlelVnTFZfMjA0N3BXY3RJR3hOckxR?oc=5)
 
 2026-12-30 <span class="news-indication-tag">headache</span>
@@ -529,16 +539,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMib0FVX3lxTE95Sk
 <span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
 
 Source: [CMAJ.ca](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5)
-
----
-
-### [Alicia Wolf Uses Cooking to Raise Migraine Awareness](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWg1QVRsbERoQ01HT1hwMlBnZTBlNzZ2NEp2NnE2S2MwanRId0ItdjZNUVZZa2VpbExaQkNoOWZFZWtnMWJvZlFZTUdTWEdDSlU5WWIwOUlPZWlLNzZfSTdsay1tR2RIQXhDUUZHY05QWU1kX1NJMXByQmJaQXJKelltNWRnNGtv?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [WebMD](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWg1QVRsbERoQ01HT1hwMlBnZTBlNzZ2NEp2NnE2S2MwanRId0ItdjZNUVZZa2VpbExaQkNoOWZFZWtnMWJvZlFZTUdTWEdDSlU5WWIwOUlPZWlLNzZfSTdsay1tR2RIQXhDUUZHY05QWU1kX1NJMXByQmJaQXJKelltNWRnNGtv?oc=5)
 
 ---
 

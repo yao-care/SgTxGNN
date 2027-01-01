@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Orbital abscess caused by sinusitis: 14-year-old boy undergoes emergency surgery.](https://news.google.com/rss/articles/CBMilgFBVV95cUxObURfWElLV2o2Vl8zaTRuYVZXN2M3RGplZmJINDVHRXY1NjR5NDhLVFpIWTN6MEZFbi1aNHE3SjdrZFdLcmhvcC1mM2ZiWTZLcTl0RzVPaG1OS0pzMUFaYlhUZHZubU1TcUgxQWxscEYzc2FmSjhmQ1EwMkN4TWxTeU1ObGxaNWtkLVRYRW42TWhLT3F1cnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObURfWElLV2o2Vl8zaTRuYVZXN2M3RGplZmJINDVHRXY1NjR5NDhLVFpIWTN6MEZFbi1aNHE3SjdrZFdLcmhvcC1mM2ZiWTZLcTl0RzVPaG1OS0pzMUFaYlhUZHZubU1TcUgxQWxscEYzc2FmSjhmQ1EwMkN4TWxTeU1ObGxaNWtkLVRYRW42TWhLT3F1cnc?oc=5)
+
+---
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bronchitis</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5); “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
 
 ### [A 14-year-old boy developed orbital abscess and proptosis as a complication of acute sinusitis.](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWtpcnRmckZVSF9sUEhmT0dndlBsQll3ZG9aOGI3aEE5MkpLV3E2ai02Q3R0VU1pbTE2YnB6WGY3eDdiUk8yWkpmX3YtalFlcWZJNU9BTEMybS1kUTJnTVRyMkhVU1FGN0twUjhtOTdrOGRBVE8xdllKQjdqbUs4YzZBZmJZSUZnS01qWFp6bVJpRzM5?oc=5)
 
@@ -330,16 +350,6 @@ Source: [Foro3D](https://news.google.com/rss/articles/CBMisgFBVV95cUxNYk5xanl6a1
 <span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
-
----
-
-### [Narrative Review Maps How Imipenem/Cilastatin May Counter Vancomycin Kidney Injury](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGtJdjYzWGxiVFFGcFZXRGY0emV3bmJid25LeWFOWE1IQWZyS1h0TXJ2eFZPSWdnemZ1ODhhVExtVk05Z2t1Y054Y0lhZC1BSWk0Q204czZEMWJoN2lUcVZCN1U3dDFaVTV2cE9HOFVmQlljc3pHZ0RQNkFZSWo3RC1JVkpJLWN6THc3Uy00TmJ1OFFlWWtOaEdiOU1jbU5LckVBcnhXSFBhQnM?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Cilastatin</span> <span class="news-drug-tag">Imipenem</span> <span class="news-drug-tag">Vancomycin</span>
-
-<span class="news-basis">Link: “cilastatin” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGtJdjYzWGxiVFFGcFZXRGY0emV3bmJid25LeWFOWE1IQWZyS1h0TXJ2eFZPSWdnemZ1ODhhVExtVk05Z2t1Y054Y0lhZC1BSWk0Q204czZEMWJoN2lUcVZCN1U3dDFaVTV2cE9HOFVmQlljc3pHZ0RQNkFZSWo3RC1JVkpJLWN6THc3Uy00TmJ1OFFlWWtOaEdiOU1jbU5LckVBcnhXSFBhQnM?oc=5)
 
 ---
 

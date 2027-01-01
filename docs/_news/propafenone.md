@@ -40,6 +40,136 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 
 ## Related News (50)
 
+### [NLRP3 Inflammasome Activation Linked to Vascular Inflammation and Cardiovascular Disease Risk](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUtUZmdtU1JNb2F4N0tPN0w0Z3YwZmU3NG5vLXhBN0wxdFRseTZVR0VwZ1R2ZWR0bnNVa1RlTXNEMkMwMUhjVGtybkw4LTJabE9nVVUtcXQzLTFYUTA4U1otcjl6elBJSlJ6MG5uemVlQUl3YkJmbjI0SGdVWFNCXzhwR1d6Q0Q5YkRpMEpYWHl0S05TZl9WanBfMGRtNnZ1Y0x2YzRIdnRxX2lOLWpkUENxT3JLWnZSX3BHN1hB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUtUZmdtU1JNb2F4N0tPN0w0Z3YwZmU3NG5vLXhBN0wxdFRseTZVR0VwZ1R2ZWR0bnNVa1RlTXNEMkMwMUhjVGtybkw4LTJabE9nVVUtcXQzLTFYUTA4U1otcjl6elBJSlJ6MG5uemVlQUl3YkJmbjI0SGdVWFNCXzhwR1d6Q0Q5YkRpMEpYWHl0S05TZl9WanBfMGRtNnZ1Y0x2YzRIdnRxX2lOLWpkUENxT3JLWnZSX3BHN1hB?oc=5)
+
+---
+
+### [Statins Could Reduce Heart Disease Risk in Younger People](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUklMNlJCeC1QcjA4OGxDZkpUQk8yaVBDRWVkb2wwSVUxdGZ2Y3ZOZmFYUFN2R3dPcFhuaHdMaUg2Q05sOVI1SnNCbW9IWWZBYnZ2ekZlRlhWTVp1bW5vUHNLSC1SZGl5cUx0N2lMbGdLVGFiWDNtQ1hlYlZIa3RQTllYT2VfVXFDRnR3NkpMQXFnS3kyWTdGUnFCN2N3Rlk3T1hCWGc3cVNGV2dua0cyX211NEw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUklMNlJCeC1QcjA4OGxDZkpUQk8yaVBDRWVkb2wwSVUxdGZ2Y3ZOZmFYUFN2R3dPcFhuaHdMaUg2Q05sOVI1SnNCbW9IWWZBYnZ2ekZlRlhWTVp1bW5vUHNLSC1SZGl5cUx0N2lMbGdLVGFiWDNtQ1hlYlZIa3RQTllYT2VfVXFDRnR3NkpMQXFnS3kyWTdGUnFCN2N3Rlk3T1hCWGc3cVNGV2dua0cyX211NEw?oc=5)
+
+---
+
+### [Cardiac surgeon shares 5 ways to protect your heart amid parties and late-night dinners during New Year celebrations | Health - Hindustan Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxNQVR1anBhMHRRT0xCU0NMQlpPYS1UWmRsNHRQYkJLX251d0dCaTNPUXphU2R0WHhyMVNnT250MWFzRzNSdDMtcWZSWnZFSFpuRHRDRlA0SWhsQVFaeFFxUUw0enVWaFFJR3lfZnBveW1fZ2J0NGNieWJWZ21nMmxncy0xQlM0dmJ1U0FUU09HWHV3cGhBSUJqd0lhLXhORGJPcmdkaDUtOVdMNnZzM0h2UURhREZzZnQtTXNVUUN6SlJMRHIxVng0OVR2d2M1UVpTRW9OT0ljUThTQ1VKMExkcjBFZ28tYldGcjFQVmdjQlVXSEJGZkpqMVhYRGhCUXVUbWdIZFg0S0FlX1V4alRFZDZpVdIBmAJBVV95cUxPNWNRbWI5b3NLVkZ5em5IaXNyUTg3ZGw0Z3FhdGt5dFhmdGN5XzE3WElpQWw4ZTZjSzJCczBhYXVaUlZBelRBSWpYUGFaajlDeXNqMmptR0pXNk5XWUlVbWxLVjRrdWp5aUJnenhHemsxcmZJWmhZc3luZ1pTY09RQkhuVWNBTEdEUVNVd3hLQXdLckVNeWNTRnd6R20wcFFhVGZNWmgyZS1LVEtFdDVGWWxDRWVjWkdwaWdQMG9TS29vcTV0d0FRN0NNalZNNWowaGxIWUtGWWE1TkFQQ2dsMGhKbl9hQTRwMTJQWVUwNGJUSzFZSHlCY0ZQVmdhV2dScHo2cEZMVTdqZFR5X1J3alFPMm9pMC1s?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxNQVR1anBhMHRRT0xCU0NMQlpPYS1UWmRsNHRQYkJLX251d0dCaTNPUXphU2R0WHhyMVNnT250MWFzRzNSdDMtcWZSWnZFSFpuRHRDRlA0SWhsQVFaeFFxUUw0enVWaFFJR3lfZnBveW1fZ2J0NGNieWJWZ21nMmxncy0xQlM0dmJ1U0FUU09HWHV3cGhBSUJqd0lhLXhORGJPcmdkaDUtOVdMNnZzM0h2UURhREZzZnQtTXNVUUN6SlJMRHIxVng0OVR2d2M1UVpTRW9OT0ljUThTQ1VKMExkcjBFZ28tYldGcjFQVmdjQlVXSEJGZkpqMVhYRGhCUXVUbWdIZFg0S0FlX1V4alRFZDZpVdIBmAJBVV95cUxPNWNRbWI5b3NLVkZ5em5IaXNyUTg3ZGw0Z3FhdGt5dFhmdGN5XzE3WElpQWw4ZTZjSzJCczBhYXVaUlZBelRBSWpYUGFaajlDeXNqMmptR0pXNk5XWUlVbWxLVjRrdWp5aUJnenhHemsxcmZJWmhZc3luZ1pTY09RQkhuVWNBTEdEUVNVd3hLQXdLckVNeWNTRnd6R20wcFFhVGZNWmgyZS1LVEtFdDVGWWxDRWVjWkdwaWdQMG9TS29vcTV0d0FRN0NNalZNNWowaGxIWUtGWWE1TkFQQ2dsMGhKbl9hQTRwMTJQWVUwNGJUSzFZSHlCY0ZQVmdhV2dScHo2cEZMVTdqZFR5X1J3alFPMm9pMC1s?oc=5)
+
+---
+
+### [Afonso Figueiredo returns home after cardiac emergency ahead of New Year](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXNjJ3ODdNbnZEQXh4akJDWmx3R0FHRzhlS1F1ZEYzYlFSZkFsaFoteGNBR2NVeWsyTks5Y2pJSzA2YkFHaHJXM3k0SHg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [jadwallive.com](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXNjJ3ODdNbnZEQXh4akJDWmx3R0FHRzhlS1F1ZEYzYlFSZkFsaFoteGNBR2NVeWsyTks5Y2pJSzA2YkFHaHJXM3k0SHg?oc=5)
+
+---
+
+### [Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor-Associated Euglycemic Ketoacidosis in Patients Without Diabetes: A Narrative Review of Acute Heart Failure and Cardiac Surgery](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+---
+
+### [Passenger in Cardiac Arrest Saved, Falling Senior Caught... 15 Subway Heroes Named](https://news.google.com/rss/articles/CBMiZEFVX3lxTE91Z0FWYk1YVXBmN2ZwM19yOXQ2YmF1TE1hZ2hKY2pfMGF4ek5jMFZ6YzdzbHdvRjV2MXhhaDFfYzhRaXp0Rk9qWmFCV2tEZk1LNE1tQzNBWDZxUU9QYW50b3hXOWY?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE91Z0FWYk1YVXBmN2ZwM19yOXQ2YmF1TE1hZ2hKY2pfMGF4ek5jMFZ6YzdzbHdvRjV2MXhhaDFfYzhRaXp0Rk9qWmFCV2tEZk1LNE1tQzNBWDZxUU9QYW50b3hXOWY?oc=5)
+
+---
+
+### [Cleveland Clinic Study Links Excess Niacin to Heart Disease Risk](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1SEhCMlpXTEhsVTdwTWd0NHNrWDdUS2c4MFdrODV0NE9DM01VSThCSVloQ211XzR4N09Eb1FmMXFiMnNvdXIxVlhaNERoMVdvSnpWdlpPMDZ3cVBEQ2c?oc=5)
+
+2027-01-01 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1SEhCMlpXTEhsVTdwTWd0NHNrWDdUS2c4MFdrODV0NE9DM01VSThCSVloQ211XzR4N09Eb1FmMXFiMnNvdXIxVlhaNERoMVdvSnpWdlpPMDZ3cVBEQ2c?oc=5)
+
+---
+
+### [Damar Hamlin reflects on life and perspective as 4-year anniversary of his cardiac arrest approaches - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMipwFBVV95cUxQa25KOWdYSU85bnBoLVhFYUQ0OFg3N0E3UU9OQ2RnMG4tUS1ISUVCajBUWjNLVi1ibnFqZHNHUFd0dWFkTVRUYW1jMkptbFJYNGZ1NjRWVFVWN1IzMzdtc01aajdEOTBRRTlLbXZnNFB1M21XVTdpWDdtQm9TUzRfMTl5LWFGeW5PSlMzQy1RamxSb1d3WGV1Skd0YkVZVXlwblctZTNuUdIBrAFBVV95cUxNQVhyc2g1Q0NlOVl1TWdPb29oWXMyUzc4dk9mLW9VSVNlTnVLZ3lzbWFQTWNyQTZXTnN6MFhPajBKdVkteGc3bkRCN3RLdkNiQ3p4WGY0cC1NSnV4clVCWURvcWE3TjdWdjlEcWVxZS1XNHBqZllsTUxXQlNlWVY1NkgyWmQydGRnVjZLTVlFNDh0b3hoYkI4ajlJX1Q2Z2NZa3BSeU0ybGwxMWx1?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMipwFBVV95cUxQa25KOWdYSU85bnBoLVhFYUQ0OFg3N0E3UU9OQ2RnMG4tUS1ISUVCajBUWjNLVi1ibnFqZHNHUFd0dWFkTVRUYW1jMkptbFJYNGZ1NjRWVFVWN1IzMzdtc01aajdEOTBRRTlLbXZnNFB1M21XVTdpWDdtQm9TUzRfMTl5LWFGeW5PSlMzQy1RamxSb1d3WGV1Skd0YkVZVXlwblctZTNuUdIBrAFBVV95cUxNQVhyc2g1Q0NlOVl1TWdPb29oWXMyUzc4dk9mLW9VSVNlTnVLZ3lzbWFQTWNyQTZXTnN6MFhPajBKdVkteGc3bkRCN3RLdkNiQ3p4WGY0cC1NSnV4clVCWURvcWE3TjdWdjlEcWVxZS1XNHBqZllsTUxXQlNlWVY1NkgyWmQydGRnVjZLTVlFNDh0b3hoYkI4ajlJX1Q2Z2NZa3BSeU0ybGwxMWx1?oc=5)
+
+---
+
+### ['Saved From Cardiac Arrest' Kim Su-yong’s Shocking Update; Im Hyung-joon: ‘We Saved You With Difficulty, but You Aren’t Taking Care of Yourself’](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSktSWVV4TjA5alhOeDVwZE1lTmJGSG9kZTFiUG9TUUZWcHZmTnFCeVpxalZKYWtpMmpXR21raW9falZ5TElxM3N0bEY1Y09uaGJ1cU5ZcGRSZlVUZVFDQk5FOFRzTWtOZXFUTnFCWVVaa3NHUFp2UHJXVkp0Q2F2UmdzTQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSktSWVV4TjA5alhOeDVwZE1lTmJGSG9kZTFiUG9TUUZWcHZmTnFCeVpxalZKYWtpMmpXR21raW9falZ5TElxM3N0bEY1Y09uaGJ1cU5ZcGRSZlVUZVFDQk5FOFRzTWtOZXFUTnFCWVVaa3NHUFp2UHJXVkp0Q2F2UmdzTQ?oc=5)
+
+---
+
+### [Heart valves dominated cardiac innovation in 2026 - Medical Design & Outsourcing](https://news.google.com/rss/articles/CBMinAFBVV95cUxQa202TFRRTUM4V3hZbFNwMHJ0MlQ4MFZPTUpSSEtmcmpOUXd1ZmtONU1BOC03T2JYSWtBV3lDNDJUN2E1eGRuQl9OcGU5LWpMM2FjZWkyQWVpR0d1enhEWG91RVNzb1ZSNzcyUVhCcUxXeloybVR0SnVfVFpMMEFkYVdWQmpNbzJxeEdUZmY4WnRlZmlzU2o5dEMtZ0E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Medical Design & Outsourcing](https://news.google.com/rss/articles/CBMinAFBVV95cUxQa202TFRRTUM4V3hZbFNwMHJ0MlQ4MFZPTUpSSEtmcmpOUXd1ZmtONU1BOC03T2JYSWtBV3lDNDJUN2E1eGRuQl9OcGU5LWpMM2FjZWkyQWVpR0d1enhEWG91RVNzb1ZSNzcyUVhCcUxXeloybVR0SnVfVFpMMEFkYVdWQmpNbzJxeEdUZmY4WnRlZmlzU2o5dEMtZ0E?oc=5)
+
+---
+
+### [Sudden cardiac arrest symptoms are missed by most people, doctors warn - FOX 35 Orlando](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRGdpRnZFdTZVSWw5MllMTDNYd3VCd1VJVlQwM2JYTW4zaFFSeDBRN0pCa3lQdF9WSEFad0pnRXBqOVBWUFpDWTR6bVZsWWI0SXJXc2UtVFZ1NHd5Q3l6bXR2RGZ4NXZDaHJad2tJaVVub3NraFNXRTkyZTBWTHVOdVdEeG1MTHRiTHNacVIyTHBCTVpaRTJaZS1fUFjSAaIBQVVfeXFMTWNNMnVwV2ZTVU9ybFltMnoyaTB1MjBtVkhCcktCNURSWGFGeGxLNnZ5a1oyTnRoTVkteTFFYVc1VHRwb2twZHZrTW1IT3ZNRTVDNkh5am9aS0lBZ0dMdTJEbDN0OGQwd2RKTl9UeTZLZVM3SjhFbUU0cU54WTFzWnMxYTZsUUoxMlFGc1FRM3pDNW5hVW5oaDVlcE40X0YtckFR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cardiac</span>
+
+<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [FOX 35 Orlando](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRGdpRnZFdTZVSWw5MllMTDNYd3VCd1VJVlQwM2JYTW4zaFFSeDBRN0pCa3lQdF9WSEFad0pnRXBqOVBWUFpDWTR6bVZsWWI0SXJXc2UtVFZ1NHd5Q3l6bXR2RGZ4NXZDaHJad2tJaVVub3NraFNXRTkyZTBWTHVOdVdEeG1MTHRiTHNacVIyTHBCTVpaRTJaZS1fUFjSAaIBQVVfeXFMTWNNMnVwV2ZTVU9ybFltMnoyaTB1MjBtVkhCcktCNURSWGFGeGxLNnZ5a1oyTnRoTVkteTFFYVc1VHRwb2twZHZrTW1IT3ZNRTVDNkh5am9aS0lBZ0dMdTJEbDN0OGQwd2RKTl9UeTZLZVM3SjhFbUU0cU54WTFzWnMxYTZsUUoxMlFGc1FRM3pDNW5hVW5oaDVlcE40X0YtckFR?oc=5) · [Fox News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNEpsR0twUkNkTlNDZlFvZ2QwU0N6a1Ata3AwVEtJMDZLRDNid21DRzZQb2ROMkRqMXliX1hpdEwtMUw1OGRyR090c1NoYXJOZXBZNWhGanJISHNXb0dQWGpTZVBLUjBuRDVIbzRKNnh6d29XUldZVmJ6Wlk2SUdVQ1BXT2twYzNmOUxhenQxcEtNZWxoQXh1c9IBngFBVV95cUxQY2xqRUhqb1dfVTBxa1lzWTZtQTlkSllzckRyN3NJVVBMN203TC12VlhieFBuTkhxQ3FNVHVoalUwT1JkcU5XZ0x1QkdobW5YUjZmQkk4NG9HVnhJaWg4UEVkNUdhSkpzUWd1WUpkNDREazhwaWtCX1VLR3VZMU4xclJvQWFEekNVQ0dyamJkRFIyeThucXJTVDZ0RzYxZw?oc=5)
+
+---
+
+### [Pregnant woman with heart failure delivers baby after months of high-risk care - Michigan Medicine](https://news.google.com/rss/articles/CBMitAFBVV95cUxNekx4V3VxcldBUERhc01vZEtYWjZVNEt5OS1HUFEwaUx5WUp2YmdxVFY5SVNpZkViRlJKcVNrTnNiOVBCRnp2M3pXQ0k1a3lnM2F5aHpMUGYyYkxfeG81YjRjb2dWa1J0c2dJb2xGU3pRRUx6dDBzY1FjQ3V1LXB5MTNUUU1MUkF6Vk03V01FamtteTIzWG03ZjRpU240NVVvM0NkbVBRS3BqY1YySFNtMWdIY18?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Michigan Medicine](https://news.google.com/rss/articles/CBMitAFBVV95cUxNekx4V3VxcldBUERhc01vZEtYWjZVNEt5OS1HUFEwaUx5WUp2YmdxVFY5SVNpZkViRlJKcVNrTnNiOVBCRnp2M3pXQ0k1a3lnM2F5aHpMUGYyYkxfeG81YjRjb2dWa1J0c2dJb2xGU3pRRUx6dDBzY1FjQ3V1LXB5MTNUUU1MUkF6Vk03V01FamtteTIzWG03ZjRpU240NVVvM0NkbVBRS3BqY1YySFNtMWdIY18?oc=5)
+
+---
+
+### [Pediatric Heart Failure Review Maps Evidence Gaps and Research Priorities](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUUxvbGV4OU5GZDZ0aE9yRGtEVzVfUVppYTh3RlZZcU1zUlk3Y2NUNjh6dnBBd19SMG85TlBKa3Z6SnprLWZTYmxqa04xb05tbHlLNkdLc1dNR2lCMmcySHVTbk5HMW9mSzVET0Yxb0hISmRSVmwxa2J4b0tyNl9ETktiVk41NmhnNnhyczljVDFwTy0ydGxtR2M1UWxzNTg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUUxvbGV4OU5GZDZ0aE9yRGtEVzVfUVppYTh3RlZZcU1zUlk3Y2NUNjh6dnBBd19SMG85TlBKa3Z6SnprLWZTYmxqa04xb05tbHlLNkdLc1dNR2lCMmcySHVTbk5HMW9mSzVET0Yxb0hISmRSVmwxa2J4b0tyNl9ETktiVk41NmhnNnhyczljVDFwTy0ydGxtR2M1UWxzNTg?oc=5)
+
+---
+
 ### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1dFT29SYTJWSGJ1VFF5TkxlR21SdnRLMlRoeDE2SGs1cnFlUDNfdm5Cci0wM1VwTXVIREE1TjFyc2ZtVmMxQnQtWEc3LWx5eTZWVHVUb1RmRWV2aWRMNWtEOUFxb2tXdU1hQ25SdmdoWlJPLUpzU1JmLWNWSWo2QlNENHlucHZEYzh1SE0zeXFLdFZibVdFeGRMaVhkYkJyc1VIYjNDdHE5QUJya25MZ3pDa2NvdXNudFhOb0h3RmIyS0lBcUIwTElrWQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">manic episode</span>
@@ -407,136 +537,6 @@ Source: [ABC11 News](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSy1GcD
 <span class="news-basis">Link: “cardiovascular disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
 
 Source: [MedCity News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOTVDMTV3M3RCTEkycHpnY1FHSWFCa2FuQ0Q2cFBRczkyM29TWDR3ZFJkQlV4UFdsRmRHUFllOUtXNlBXbTFrXzJvdGZzMHVBbml6aHd1M3B3VVJpNk1YdEgxbjdaS2pobkVnbWc0Q2lsTGlObmtBNGhDWUoyVW9sN2xCX3U1T1FyZVhNQ2NsMWlIQXFja0ZlMUJFbjM?oc=5)
-
----
-
-### [Refractory Right-Sided Heart Failure Associated With Persistent Bradycardia in Transthyretin Cardiac Amyloidosis: Rapid Decongestion After Permanent Pacing](https://news.google.com/rss/articles/CBMingJBVV95cUxQRlZyN29uZWszX2FydWN6MVg1MHNUcE0xd2p6ZEF1djFwZWFpU2Fpb2wzRlRpY2lOaUkxc05jaVJqMmNqREM3VUQ3Y253MDNGVjhPQVhUc1JSX3d6a1IzZHhGQkNobjhIRDBEOEthZVd0YUEyZzJFMmlIWHFVY2VxQWtGTi1Jb2ZpMEtEWG12NldmSW1LbDRXczhQY215VnV4a2luQlRfdVZBeWZJVHF1bV96d0cwS1hTM09PT0plbnpRYkNTa0JSeXhlVjlGR3Y1WkJzeUdyYnZmQjlmbTBVS0lZem9FN3RNV3NkbldzRHRxUUxGcmxUZm9fUUF6MUh5SENFY2ljZmpvd2NoTVRtZmpoUWtpVmN6cUE2R0FB?oc=5)
-
-2026-12-20 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxQRlZyN29uZWszX2FydWN6MVg1MHNUcE0xd2p6ZEF1djFwZWFpU2Fpb2wzRlRpY2lOaUkxc05jaVJqMmNqREM3VUQ3Y253MDNGVjhPQVhUc1JSX3d6a1IzZHhGQkNobjhIRDBEOEthZVd0YUEyZzJFMmlIWHFVY2VxQWtGTi1Jb2ZpMEtEWG12NldmSW1LbDRXczhQY215VnV4a2luQlRfdVZBeWZJVHF1bV96d0cwS1hTM09PT0plbnpRYkNTa0JSeXhlVjlGR3Y1WkJzeUdyYnZmQjlmbTBVS0lZem9FN3RNV3NkbldzRHRxUUxGcmxUZm9fUUF6MUh5SENFY2ljZmpvd2NoTVRtZmpoUWtpVmN6cUE2R0FB?oc=5)
-
----
-
-### [Breastfeeding may lower mothers’ long-term heart disease risk](https://news.google.com/rss/articles/CBMid0FVX3lxTE05cS1zRzJQV2VqU0J5UWlUa1QtaHp2bFczdS1JLXF6TWR2ZFljeWJ0dzZiaWtvWVAyd093M2VQTHJScWpsV0RyZXA5QXBiMGlUenNHUDZIbnlxWnByejdkTUh3Si1pQkNfUkhVOF8wWnF1aldlbVVv?oc=5)
-
-2026-12-20 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE05cS1zRzJQV2VqU0J5UWlUa1QtaHp2bFczdS1JLXF6TWR2ZFljeWJ0dzZiaWtvWVAyd093M2VQTHJScWpsV0RyZXA5QXBiMGlUenNHUDZIbnlxWnByejdkTUh3Si1pQkNfUkhVOF8wWnF1aldlbVVv?oc=5)
-
----
-
-### [Dr. Soliman Fakeeh Hospital – Jeddah achieves Cardiac Cath Lab PCI accreditation from the American College of Cardiology](https://news.google.com/rss/articles/CBMijAJBVV95cUxPQWZfaGlvbEhtLTN0UVVJNVV3ODhvTG5qOWpjcEgtMUttTV9CaktBWGNyRlBxUzNabXRULTRYSXUxOGZob1hkUFgyMVhad3o1alR3cUdpWThNcHV5UU1KQXY2MkNUcWhqRUNxVGh6TllVRGZIek9JOU5BbjQ2WVgxa0VjZmtjLWxuTVdtdEl4bnRKLURwdEVDejZiWlJwTlFfZXRVYjFKbGFmbndwc21jRGFWOGtScnVEU1VETHZkVXF0ZC1jWV91bVBuZGdzQS1obU9FT0c2VDBPTTBrWjZERkhYaUxJOVBVNHVKNkJXd1pxblpUVmN3V1d1cDVQaVAtd3N2UlViVWNxbHE0?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cardiac</span>
-
-<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Zawya](https://news.google.com/rss/articles/CBMijAJBVV95cUxPQWZfaGlvbEhtLTN0UVVJNVV3ODhvTG5qOWpjcEgtMUttTV9CaktBWGNyRlBxUzNabXRULTRYSXUxOGZob1hkUFgyMVhad3o1alR3cUdpWThNcHV5UU1KQXY2MkNUcWhqRUNxVGh6TllVRGZIek9JOU5BbjQ2WVgxa0VjZmtjLWxuTVdtdEl4bnRKLURwdEVDejZiWlJwTlFfZXRVYjFKbGFmbndwc21jRGFWOGtScnVEU1VETHZkVXF0ZC1jWV91bVBuZGdzQS1obU9FT0c2VDBPTTBrWjZERkhYaUxJOVBVNHVKNkJXd1pxblpUVmN3V1d1cDVQaVAtd3N2UlViVWNxbHE0?oc=5) · [Mena FN](https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHlyV2s5NG9pcU1wMDhpSF8wY1ZwZDk5U2E0Ry05WEI3d2d4TXlMUzVYR0pSVDVnQ0FYX1JnNmhISTJaV0U1SDE0TTNSVXdObDdnaEtvTUQwaENWNmg4eDl5RDdxUGhtQ0dYZEJfYXZ5bHVBdk1UbDN5ajQ2cklNVjRPbzR0cFRDTnFPV0lCcFRiaUpaUVA0MFdLeGxiZnJTakZkM3JHcGpXLWpCcExsdHYtZldUS3pCeC1ZQWVXSW9jV0lpYVBHd0k1Q1FLTEJXY3k3eHkxVU1kTUQ5T0V1VA?oc=5)
-
----
-
-### [Female driver with dog having manic episode on highway, Newington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5)
-
----
-
-### [Firefighter Playing Santa in Sleigh Ride Suffers Cardiac Arrest in England](https://news.google.com/rss/articles/CBMixwFBVV95cUxNLVdvdzVtZ3o4WGpnTWNPYUFPS2xxUVhrT3Z6MkljZURFb0RiWUgzTzFvckY1WlpFZ0lKWUdNblZySmdfWWdtZ1lWVTJUY0VOeG1ZTWFHa0VTa0xHUGRXZHVoR19QVnJ2UDA2SEF4Umd1VEl6ZTk4Ny1GMjNjLXFESWM4YVJpTVZzWFhJMWJ3T2RBWnhZT1VIY2lmN0VWaS1oR09aNzZlTDNEX0pCSmQ2ZktTZGVLSnJqMWJJUy1IMkhTYXN5ejdF?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cardiac</span>
-
-<span class="news-basis">Link: “cardiac” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Firehouse.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNLVdvdzVtZ3o4WGpnTWNPYUFPS2xxUVhrT3Z6MkljZURFb0RiWUgzTzFvckY1WlpFZ0lKWUdNblZySmdfWWdtZ1lWVTJUY0VOeG1ZTWFHa0VTa0xHUGRXZHVoR19QVnJ2UDA2SEF4Umd1VEl6ZTk4Ny1GMjNjLXFESWM4YVJpTVZzWFhJMWJ3T2RBWnhZT1VIY2lmN0VWaS1oR09aNzZlTDNEX0pCSmQ2ZktTZGVLSnJqMWJJUy1IMkhTYXN5ejdF?oc=5)
-
----
-
-### [Westfield Health Bulletin: AHA, ACC issue new heart disease prevention guidelines](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
-
-2026-12-19 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [MassLive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
-
----
-
-### [Japan extends cover to a stem cell treatment for severe heart failure - Nation Thailand](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xYUdGYVgyYUJCOUFOVEJuNU54STJBUjREZ3VRRHdOa2VsTHo3dkVicGNIb1RHZ0t4dENGSVJqUjgzV2tEa0dIZ0Z0ZEpiODI1dWt1U2tIcHQwN0VUWkE0?oc=5)
-
-2026-12-19 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Nation Thailand](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xYUdGYVgyYUJCOUFOVEJuNU54STJBUjREZ3VRRHdOa2VsTHo3dkVicGNIb1RHZ0t4dENGSVJqUjgzV2tEa0dIZ0Z0ZEpiODI1dWt1U2tIcHQwN0VUWkE0?oc=5)
-
----
-
-### [Person having a manic episode with suicidal thoughts, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
-
----
-
-### [Potential new treatment strategy for pregnancy-related heart failure - Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3lpVGw5bGpLNkdxUGRGQXloM1FMcWpNNW9nSzF3bmVjWUFwNnNseVZrQ3p0bUFEbFlLMmlZVUFZWXI2aElvUl9mYWpRZE1tQjVuYnpaMnN4cEFzM0ZyaE1tdnhwb256MnhzclhKMXFtUTFJSk0wWGRCYzQwZlV2WDc4X0FHcmhVX2RtZ0dkdU9yQQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3lpVGw5bGpLNkdxUGRGQXloM1FMcWpNNW9nSzF3bmVjWUFwNnNseVZrQ3p0bUFEbFlLMmlZVUFZWXI2aElvUl9mYWpRZE1tQjVuYnpaMnN4cEFzM0ZyaE1tdnhwb256MnhzclhKMXFtUTFJSk0wWGRCYzQwZlV2WDc4X0FHcmhVX2RtZ0dkdU9yQQ?oc=5)
-
----
-
-### [Updated Heart Disease Guidelines Identify Different Risks For Men And Women - Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQT3RYVkpNWm54a3dxSVdscTBJWXFSRHM4Z2hqdk1lNVRjYlNWMlZGRHhhcER6TnlBaHh4MzdzNWQzNG5aUW52SndhX0t1X1poM0QtdEo0OHl2NDJpcEdqRVQxOUY4WjJWcG0zQnh6QTJVaEo2YTFJNW9JQ0xwOE41Q21Ia1FHQUU?oc=5)
-
-2026-12-18 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQT3RYVkpNWm54a3dxSVdscTBJWXFSRHM4Z2hqdk1lNVRjYlNWMlZGRHhhcER6TnlBaHh4MzdzNWQzNG5aUW52SndhX0t1X1poM0QtdEo0OHl2NDJpcEdqRVQxOUY4WjJWcG0zQnh6QTJVaEo2YTFJNW9JQ0xwOE41Q21Ia1FHQUU?oc=5)
-
----
-
-### [CSL licenses UWA peptides to tackle deadly 'big heart disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUJ1OXZUY2d3MW1nSmZlTUsxUk13RnkwZjRVeWlqQkkycmJkVXZmTVl5S210ZVBwSXowNGMzOTU2RExnRUpIV1o0SldBYlBWZ0JOU3FYYWxDbXQyR3hodTRJYWZGZEp0ZzJWRGNmS1NLYzFfWlRnZUxxb19VN3Jqb3poODh3ejZpaTAzbjhJTDh3ZktFRE51SEhn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Dealroom](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUJ1OXZUY2d3MW1nSmZlTUsxUk13RnkwZjRVeWlqQkkycmJkVXZmTVl5S210ZVBwSXowNGMzOTU2RExnRUpIV1o0SldBYlBWZ0JOU3FYYWxDbXQyR3hodTRJYWZGZEp0ZzJWRGNmS1NLYzFfWlRnZUxxb19VN3Jqb3poODh3ejZpaTAzbjhJTDh3ZktFRE51SEhn?oc=5)
-
----
-
-### [Implantation of novel defibrillator wire helps heart failure patients - Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
-
----
-
-### [Erectile dysfunction, endometriosis linked to heart disease risk, new guidelines say](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEtORlJnem96YzdNUl9tb0FkbWRKVUdPa3l4bkpkYlJ2Qmh1RS01S0JXR3ZXOHpDTjNmRmsxOTFtUXNVOTh0Vks4M2dqVEdRRUVLTkV2MHU4dlhLdDZJNzRrcW82eHBzVnA3T1ZPWjMzT1dnNmVTNXRwSW5jdG1XSFpwNlpDakpwYUVwSmg2U1Q5UUxjak1HQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “arrhythmogenic right ventricular cardiomyopathy” (L4)</span>
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEtORlJnem96YzdNUl9tb0FkbWRKVUdPa3l4bkpkYlJ2Qmh1RS01S0JXR3ZXOHpDTjNmRmsxOTFtUXNVOTh0Vks4M2dqVEdRRUVLTkV2MHU4dlhLdDZJNzRrcW82eHBzVnA3T1ZPWjMzT1dnNmVTNXRwSW5jdG1XSFpwNlpDakpwYUVwSmg2U1Q5UUxjak1HQQ?oc=5)
 
 ---
 

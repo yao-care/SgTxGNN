@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cysteine. 7 predicted indications."
 permalink: /news/cysteine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Cysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Cysteine?">
-<strong>Cysteine</strong> currently has <strong>23 news articles</strong>, with 7 predicted indications.
+<strong>Cysteine</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cysteine with the latest hea
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Dry Eye Apps Show Measurement Agreement, but Home Change Detection Is Unproven](https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0lxaVRmdXdxNHVhOG9kZ2pjanI0SVJJeGJ5OTlkUnVjb2ZZcUNldEVSTFBUYlZaR3kxQjNuMEhQTHkwQTMxSnhyNGRwc1gtbE9BZjk0VE9JdTFROXhBZVFPbmNQUVg2cTV0czlCWlR0RE1HczlGUFlHVlB6VEVhUm9hanpaQm5kX19OZF9vNzMwd3l3UDdLWGljQ25NbXk0MmVpag?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Cysteine with the latest hea
 <span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0lxaVRmdXdxNHVhOG9kZ2pjanI0SVJJeGJ5OTlkUnVjb2ZZcUNldEVSTFBUYlZaR3kxQjNuMEhQTHkwQTMxSnhyNGRwc1gtbE9BZjk0VE9JdTFROXhBZVFPbmNQUVg2cTV0czlCWlR0RE1HczlGUFlHVlB6VEVhUm9hanpaQm5kX19OZF9vNzMwd3l3UDdLWGljQ25NbXk0MmVpag?oc=5)
+
+---
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bronchitis</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
 
 ---
 

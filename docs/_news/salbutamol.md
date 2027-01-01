@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Salbutamol News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 </div>
 
 ## Related News (50)
+
+### [Equine asthma: from the first signs to treatment](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Hooforia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+---
 
 ### [Review Links Airway Foreign Bodies to Biofilm, Inflammation and Scarring](https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1VnZkxPRWh6MzZVdnZSeFE2bWFNMnc5YmpWMzZvQVNSLWdnLW5GeUtCODh6THRNdjN4ZEkzN2pMMlFLZFRabTExenMwOVgwV2gtdGRaT09VVTE3Z0ZUTlZYRjdPdHZDSUNHRTdZV3JSdEpiREp6TDR5bFlySUtIMVp6aUNZZzRmLUhycGhXX3Q5bjF5MWNLSzZsREM?oc=5)
 
@@ -547,16 +557,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxNU
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/she-thought-she-was-healthy-until-asthma-left-her-gasping-ktph-clinic-tackles-adult-onset-asthma)
-
----
-
-### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
 
 ---
 

@@ -88,6 +88,14 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4AFBVV95cUx
 
 ---
 
+### [82-year-old man with headache, dizziness, and balance issues, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNlJ0cFA0WHpzdXQ4dEJBMzFHN05rTWZtdlgwdTEwcWo4R1dlczZua2k5TE81a3llS1V3dWJFNDFuem5sMFkzekxPd2JTT2o5ejBrSk5XVUVjRlhQUXJ1X2d5a1EwQmUtYmpOcEdoXzM2NGZLVEFTVGIwRVFHeVBaQkl1NWxGRkJqRzRXWXZONU14dUlXbUFxeF9pMkNxX3B1eGZocHpMdkVCLUVkRnZydFExeE4taTlOZFBpWV9LbUg0QU9nNnN6U25BZ3hxYmFTWFJLXw?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNlJ0cFA0WHpzdXQ4dEJBMzFHN05rTWZtdlgwdTEwcWo4R1dlczZua2k5TE81a3llS1V3dWJFNDFuem5sMFkzekxPd2JTT2o5ejBrSk5XVUVjRlhQUXJ1X2d5a1EwQmUtYmpOcEdoXzM2NGZLVEFTVGIwRVFHeVBaQkl1NWxGRkJqRzRXWXZONU14dUlXbUFxeF9pMkNxX3B1eGZocHpMdkVCLUVkRnZydFExeE4taTlOZFBpWV9LbUg0QU9nNnN6U25BZ3hxYmFTWFJLXw?oc=5)
+
+---
+
 ### [68-year-old man with headache at dialysis center, Syracuse NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa2x0MGtWamtsX2xCWFZlNEZoeTdHMml1eVY5YnBsVEh2Rmt4OEdUQzA3RkFIVDdabGtkb25hcEVqd0FqVmJTOXdUcEFVQ0VFd3BYaDQ0d0F3SEpMLWtTV3d3VVVQMXJ5b1FSdFdzbmhVeTBvd0tycG9IWEZsSDlqX3EtUkd5bllMTlJCd3JKVEgxRGw3c2EtRVZVcUQtQWVnQzItdmxMVTNlelVnTFZfMjA0N3BXY3RJR3hOckxR?oc=5)
 
 2026-12-30
@@ -421,14 +429,6 @@ Source: [pharmaphorum](https://news.google.com/rss/articles/CBMifEFVX3lxTE4zc2pa
 2026-12-04
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyZVJISmNYbjRmRllya0otU2JxQ3FRcmFIbXlqNy1pNnUtUFIxMF9FSm5iT3NnM2pScjcyaHRxSzhjOXN2YUxUWGY0RllyQnFScWh5bVg3cm1pTloy?oc=5)
-
----
-
-### [Ten minutes a day on a migraine app could mean one fewer bad day a month - Digital Trends](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWV6V093bFBjdTU4dklnaWdtUkpYQzdPWlRua3ZnOGVaMkxYNGFfRl9jZzFjUG0zNUlPYlpjd2FYQXJZbk95bjVJX2FlQnUwbVIwN0lzYlg2MG5Ydmloby1jcmNPLU05SW1xR2p4Tkk5bzNaaGZheDJTTXNwWk5pcDdteGM2S3ZudFppcnpuejNZazhjUkFTZTgwcDZET0ducG1kRkttNHBkRWlIb3ZPQg?oc=5)
-
-2026-12-04
-
-Source: [Digital Trends](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWV6V093bFBjdTU4dklnaWdtUkpYQzdPWlRua3ZnOGVaMkxYNGFfRl9jZzFjUG0zNUlPYlpjd2FYQXJZbk95bjVJX2FlQnUwbVIwN0lzYlg2MG5Ydmloby1jcmNPLU05SW1xR2p4Tkk5bzNaaGZheDJTTXNwWk5pcDdteGM2S3ZudFppcnpuejNZazhjUkFTZTgwcDZET0ducG1kRkttNHBkRWlIb3ZPQg?oc=5)
 
 ---
 

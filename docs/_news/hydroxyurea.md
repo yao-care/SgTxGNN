@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 
 ## Related News (50)
 
+### [Gene expression pattern tied to ovarian cancer recurrence | Newswise](https://news.google.com/rss/articles/CBMilgFBVV95cUxPLVVaeTk2clhmRVJGbWFLYndNT3FRXzhESVhLemV5M0tRdlpUcVI0WUNBUGJwaWpjQnVRSlJMdTBBLWpZMFVDM0lSQndGcXdzVC14eTJBUzQxUjRBSlR6MmtOaUMxQWpyeWlnNEFZMHV6WTM3bjRPX0JKN3dGNU9MXzdRbkQzSnIwbzVnRGh6alRGN2JOYkHSAZYBQVVfeXFMTy1VWnk5NnJYZkVSRm1hS2J3TU9xUV84RElYS3pleTNLUXZaVHFSNFlDQVBicGlqY0J1UUpSTHUwQS1qWTBVQzNJUkJ3RnF3c1QteHkyQVM0MVI0QUpUejJrTmlDMUFqcnlpZzRBWTB1elkzN240T19CSjd3RjVPTF83UW5EM0pyMG81Z0RoempURjdiTmJB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMilgFBVV95cUxPLVVaeTk2clhmRVJGbWFLYndNT3FRXzhESVhLemV5M0tRdlpUcVI0WUNBUGJwaWpjQnVRSlJMdTBBLWpZMFVDM0lSQndGcXdzVC14eTJBUzQxUjRBSlR6MmtOaUMxQWpyeWlnNEFZMHV6WTM3bjRPX0JKN3dGNU9MXzdRbkQzSnIwbzVnRGh6alRGN2JOYkHSAZYBQVVfeXFMTy1VWnk5NnJYZkVSRm1hS2J3TU9xUV84RElYS3pleTNLUXZaVHFSNFlDQVBicGlqY0J1UUpSTHUwQS1qWTBVQzNJUkJ3RnF3c1QteHkyQVM0MVI0QUpUejJrTmlDMUFqcnlpZzRBWTB1elkzN240T19CSjd3RjVPTF83UW5EM0pyMG81Z0RoempURjdiTmJB?oc=5)
+
+---
+
 ### [Former FBI Agent John Connolly Dies at 86 After Melanoma Battle](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWFFN2NEZ3ZxUzlEN1pDWkNqdHQ5dklKNkVsZUZtUnR2aUwxTWJUV0lCR09SZzZPUUoxR1Q4MThzS0VELWRxY3NpUnF6LW0wZ29adE5VTjBucEhpRHN1YUFVY3ZKZ2JwVkdtSnAwRHVxYXBjVXllWkIyZ1ctd09ibzBSRS1lb1NKZ2h5b2E0dw?oc=5)
 
 2026-12-31 <span class="news-indication-tag">melanoma</span>
@@ -527,16 +537,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM3FpM1FT
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWxpVDFCUFRWeW1ta1hmbFdMUVlUZ3hCLWVCWHh5c3h4QWtTTmE0TkM3WllfNGFteG50dW9ROFpEOEtCM3JLNTlrMV9sM0hFdzF2S3hVelQxWmJSbTA4VkVmM3BIdDA0TEVFVl9kLW9OaVV5NFdtOUJ0T1ItMzAxUERJOHZjcUsyQnBjdDh2TkhOTXZ6Wkp6MmVMLXNZTmdP?oc=5)
-
----
-
-### [personalized tumor DNA melanoma recurrence death risk - Startup Fortune](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdm9hMXYzMUlNQWRwNGZVSGxuN0NMQk9INVFaWWwzdUJrR3UyOUFZNUNmUXRlUTV0cHoySEhuNE1UM18wRm1YU2l6ZGtYWFRzRG5NZnJvVjZaVjE0VnFxN2VybkxqZ3IyQXE3WmVRNGpDaHpBMzdnQkpqdUs4RDJSUnFVNW9pRmh1dlBJcnlB?oc=5)
-
-2026-12-23 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Startup Fortune](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdm9hMXYzMUlNQWRwNGZVSGxuN0NMQk9INVFaWWwzdUJrR3UyOUFZNUNmUXRlUTV0cHoySEhuNE1UM18wRm1YU2l6ZGtYWFRzRG5NZnJvVjZaVjE0VnFxN2VybkxqZ3IyQXE3WmVRNGpDaHpBMzdnQkpqdUs4RDJSUnFVNW9pRmh1dlBJcnlB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Revefenacin. 1 predicted indications."
 permalink: /news/revefenacin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Revefenacin News
@@ -35,6 +35,26 @@ This page combines the AI-predicted indications for Revefenacin with the latest 
 
 ## Related News (50)
 
+### [Subcutaneous Emphysema Mimicking Acute Coronary Syndrome: A Self-Inflicted Pyriform Sinus Perforation](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTg1djBkZU9RR21YR3h1ek4wZnlpdGU3RDRZd3ROOWt0TWpuZ2JKc25uQ1VaamwyVjN6OXFaX1gxSGk5MGpuYjY1QUg4M2ZZR2VFeUdUZWxnemRRUFAzQmVHMEE4Wkl6RXFVTVkwaDVrSnZFSUZ2c191QWJjaDlPVWszeXAwNlRndUc0VHNtNVFSdzRab01nd3luSFNXeE1La1k2OWpnd3ZmRk9SS3ZsRzZlY0YwSGppeTN1SFBsejd3UExEbmpMUDZHd3l6M2g1eUdKZ1JB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">emphysema</span>
+
+<span class="news-basis">Link: “emphysema” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTg1djBkZU9RR21YR3h1ek4wZnlpdGU3RDRZd3ROOWt0TWpuZ2JKc25uQ1VaamwyVjN6OXFaX1gxSGk5MGpuYjY1QUg4M2ZZR2VFeUdUZWxnemRRUFAzQmVHMEE4Wkl6RXFVTVkwaDVrSnZFSUZ2c191QWJjaDlPVWszeXAwNlRndUc0VHNtNVFSdzRab01nd3luSFNXeE1La1k2OWpnd3ZmRk9SS3ZsRzZlY0YwSGppeTN1SFBsejd3UExEbmpMUDZHd3l6M2g1eUdKZ1JB?oc=5)
+
+---
+
+### [Respiratory Illness Surge Strains Caserta Hospitals - Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTZQSWxCRlQ1S2M2Tml2NWF3aUs4Y2VkcE1HcE82Qjdva0pPQ0FYYkY3bF9LQkx5cnRqdjVmN1p5VDBSNnQtNnRrZllKTk12MHhTTjNhQUg0SEphODRXenVkX2VfS1NORzZIOWVrN2hxOU9YdFNjRlcweXUwbHdFNlJNU2NOeWJETG9hT0JLbmRXTDFCQTlN0gGcAUFVX3lxTFBOenZRMXY5QWhLQXE5bVhYMXhuOG5QM0Q1bTZ0aTdudDdhS2kzTWJkVnZGYjlwVjhkZmY2ZnJYQWh3TDljV0RuS0FWUmk3djNUSHNWYTZwaVZfR2lMcVphdUFsbEZCQXV5c0RsMGhpdXJlTEloeTQ2ZXU4M2w4ZDY0bXhZaUtxZUZpMUdKaXEtS1BYRXdQYXpwVWVFMg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTZQSWxCRlQ1S2M2Tml2NWF3aUs4Y2VkcE1HcE82Qjdva0pPQ0FYYkY3bF9LQkx5cnRqdjVmN1p5VDBSNnQtNnRrZllKTk12MHhTTjNhQUg0SEphODRXenVkX2VfS1NORzZIOWVrN2hxOU9YdFNjRlcweXUwbHdFNlJNU2NOeWJETG9hT0JLbmRXTDFCQTlN0gGcAUFVX3lxTFBOenZRMXY5QWhLQXE5bVhYMXhuOG5QM0Q1bTZ0aTdudDdhS2kzTWJkVnZGYjlwVjhkZmY2ZnJYQWh3TDljV0RuS0FWUmk3djNUSHNWYTZwaVZfR2lMcVphdUFsbEZCQXV5c0RsMGhpdXJlTEloeTQ2ZXU4M2w4ZDY0bXhZaUtxZUZpMUdKaXEtS1BYRXdQYXpwVWVFMg?oc=5)
+
+---
+
 ### [Acinar Cells Lose Respiratory Reserve While Basal Oxygen Use Persists](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGVieUtXQ1RzRVFkS3hYTFhZRVg2d1NIbEsyQjJCM09oaGNzWWxqYlZ6bmlYbkZSWTdoNnFSQzdOSWlUWWVRTmxielpiSWJjRXNFNzZGZFFyM2IxYWFXdllyQ29GQmFoc1RRNDh0anEwbFZTZm01dXNlMDVIWVBKSWZFMUdOckhYY1U4MjFmbV83QjhtX3FMbkpR?oc=5)
 
 2026-12-30 <span class="news-indication-tag">respiratory</span>
@@ -42,6 +62,16 @@ This page combines the AI-predicted indications for Revefenacin with the latest 
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGVieUtXQ1RzRVFkS3hYTFhZRVg2d1NIbEsyQjJCM09oaGNzWWxqYlZ6bmlYbkZSWTdoNnFSQzdOSWlUWWVRTmxielpiSWJjRXNFNzZGZFFyM2IxYWFXdllyQ29GQmFoc1RRNDh0anEwbFZTZm01dXNlMDVIWVBKSWZFMUdOckhYY1U4MjFmbV83QjhtX3FMbkpR?oc=5)
+
+---
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bronchitis</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
 
 ---
 
@@ -502,36 +532,6 @@ Source: [더파마뉴스](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUhyYlNYZjVLcDZXWGdsNGVxOG1JeWREX1BXLUZDSW9PZkJ4bkNiNUtkOGxwZXp6RkE1ampVcGZtM2loSkU4Z2ZrS0xBVjA3UE5sbElJQWdZcWlYWUxaZnFqUENDaENRNE1Fei1ndzFOYWFzSlpSMjZtQkZTX1dVc002NVpCUTc4VG9jMmFab2d0WXNaVjNlaGVxeE1jMHpGenJJWGw3bUt3dw?oc=5)
-
----
-
-### [Anemia Frequency and Six-Month Outcomes in Chronic Obstructive Pulmonary Disease: A Prospective Cohort Study at a Bangladeshi Tertiary Hospital](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
-
-<span class="news-basis">Link: “chronic obstructive pulmonary disease” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5)
-
----
-
-### [MHRA recalls asthma and COPD tablets over seizure 'increased risk' - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
-
-2026-12-17 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">seizure</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
-
----
-
-### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">copd</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “copd” → original (approved) indication; “COPD” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
 
 ---
 

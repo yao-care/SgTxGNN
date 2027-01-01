@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Lomefloxacin?">
-<strong>Lomefloxacin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Lomefloxacin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <p><a href="{{ '/drugs/lomefloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bronchitis</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
+
+### [Patient with heart block and breathing issues near Baltimore, Baltimore MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRXlpSnVFaTNneGZxSUNMa2FiSU95eVhOT19PbUQ5UTVlRDh4V3VmRlNGaFdFa1pEb1VEbmpvWkRVdElZNVFJWDZpN25KX3V3dUo1OHJ3emtwTUZYUVNWT3hrTGllOXNXOHhTMG1QeTA3Y19yd3gwWnc1UWhybHZEWGo5SFEwbllPcEF2U0lPZGlCWldOUlJhRWZPcE9KNmVYNTJnbWxuMlo0ZkEyRHFVVXhiWjc0UmlLc0hjNnZfT0FxZUNnME80TFFVdVJOZFBB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">heart block</span>
+
+<span class="news-basis">Link: “heart block” → predicted indication “heart conduction disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRXlpSnVFaTNneGZxSUNMa2FiSU95eVhOT19PbUQ5UTVlRDh4V3VmRlNGaFdFa1pEb1VEbmpvWkRVdElZNVFJWDZpN25KX3V3dUo1OHJ3emtwTUZYUVNWT3hrTGllOXNXOHhTMG1QeTA3Y19yd3gwWnc1UWhybHZEWGo5SFEwbllPcEF2U0lPZGlCWldOUlJhRWZPcE9KNmVYNTJnbWxuMlo0ZkEyRHFVVXhiWjc0UmlLc0hjNnZfT0FxZUNnME80TFFVdVJOZFBB?oc=5)
+
+---
 
 ### [Patient transferred for croup to Children’s Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0QybWNKZGRQWmxNWVpsNUFieWhITkxJR2I1MjhPTFEyS2RmbkFtb2lSdUtIR0M1S3FxeWM5VXBwdmxKeGh1Y2JxOWREaVlxb1pYSjYzM3JEV3lwNmRRYVhTejgxWVh0eG5zMmx6b0VJb2JweTNPRk5Od2ItREhRSFlnQTRFQXgwMDduLTBPOHV2U1ZSVzZneHVFbkVVbUJ5QUJ3RjFGLWlySWFMTUtVM0J0MVBQY3NXb2xEUWQ2VEZPNmU5bHNsQXBsSHI?oc=5)
 

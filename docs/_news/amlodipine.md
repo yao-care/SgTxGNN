@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>brain stem infarction</li>
+<li class="indication-matched">brain stem infarction<span class="indication-tag">📰 brainstem stroke</span></li>
 <li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>malignant hypertensive renal disease</li>
@@ -41,7 +41,67 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (38)
+
+### [Dynamo's Lars Bünning: 'An emergency operation saved my life' after brain haemorrhage](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ec2xNRDlwUjlGQld4MWlxSlI0Q2Y3bDk3dEVKVEhlUUxkejhYTEJHVG0xNEd5SHBWMmF6Qk9WQXZOUVRIR01EazZsNlBLNzA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ec2xNRDlwUjlGQld4MWlxSlI0Q2Y3bDk3dEVKVEhlUUxkejhYTEJHVG0xNEd5SHBWMmF6Qk9WQXZOUVRIR01EazZsNlBLNzA?oc=5)
+
+---
+
+### [93-year-old woman with possible brain bleed at imaging center, Scranton PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOR1F4MXJuc3o2UU02UE1vZzlKT3VHSmhDQ293MEc5QzRuWGxDM1R5MTV5ZGVZaGh3aEpBSEJqRF8xZ05BNG55Sjg4Y0lzYk9RTGtmSFlnVkp4M1Zaci1ndHAxTlBsamo5elA3dEljREdmQkFQdXdOOXpjWXJ6cF9yN1RJb1gybXFNdTNuTkxpT2tERDBsR1pVclZxV3NtWTVNOHYxMEVVWWtmNzlZNGg0VloyaWpQdTYwRExqSXNGMWM4aVcwWVVJblloNA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOR1F4MXJuc3o2UU02UE1vZzlKT3VHSmhDQ293MEc5QzRuWGxDM1R5MTV5ZGVZaGh3aEpBSEJqRF8xZ05BNG55Sjg4Y0lzYk9RTGtmSFlnVkp4M1Zaci1ndHAxTlBsamo5elA3dEljREdmQkFQdXdOOXpjWXJ6cF9yN1RJb1gybXFNdTNuTkxpT2tERDBsR1pVclZxV3NtWTVNOHYxMEVVWWtmNzlZNGg0VloyaWpQdTYwRExqSXNGMWM4aVcwWVVJblloNA?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ3FpMVV0X2FIT0VjRXJ5aEhWdzJsODdlcUpZd0ktekRKbXJ6aUdVd3lnWE51NTIxbEZQajA0U2dnN1JMSWo4ckw5NlBtb0x1SU9UaktpWXpPR0ZUNGxLYjFGXzZUZzRlTGN0bEZWaWMwWlRQUGFNbk5fdnVLeTN3Y1l4TFlUNHZGR3NDUHA1ajNWTDVUOWRYTGE2WElWT3Ayalpndk1fQmZZTlZTNzNZOE9OZTVlQzM2NVBIc1Y5SDI2dw?oc=5)
+
+---
+
+### [Interfacility transfer of male with sepsis and brain bleed, Grand Rapids MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNVJ5Rk1PSWVYNDJhanRKeURVeTJITDlxVm5ab0tuMWU5RmhHekM4VVYyb1BNZV8zNmRfSkJpN3NvYWJsR1pROTBmR1otN0VVMk95amNvWGdmZEJlVzZnMUxxeXM4eTZPLXZfMXhiQWpoYWNtY0xxcG5UQmlocUdzaWlLTEZBLTdzTXU0ZGxIYlAxUmF1b3RxTF9PY3hHZ0Mxa1dzYW1yeGdxNGRGSEpPZ3k3YmFoYUVidTF6OHYzWWdWNjQ3cDJiLW91SlhaNlNUU0E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNVJ5Rk1PSWVYNDJhanRKeURVeTJITDlxVm5ab0tuMWU5RmhHekM4VVYyb1BNZV8zNmRfSkJpN3NvYWJsR1pROTBmR1otN0VVMk95amNvWGdmZEJlVzZnMUxxeXM4eTZPLXZfMXhiQWpoYWNtY0xxcG5UQmlocUdzaWlLTEZBLTdzTXU0ZGxIYlAxUmF1b3RxTF9PY3hHZ0Mxa1dzYW1yeGdxNGRGSEpPZ3k3YmFoYUVidTF6OHYzWWdWNjQ3cDJiLW91SlhaNlNUU0E?oc=5)
+
+---
+
+### [Dresden's Bünning targets football comeback after brain haemorrhage - Yahoo Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2FaMHpncWhSQWdFbk1rTXYtWmpxdlk2LXk4LVBuVlJ3cGdXQi1ZRUE1T0llZGVoS3AzODBGU0E2bkNYMGpOTEhtWXBnUl9LUFhKZEh5YUU2bmI4QzFDVndJbXpQNW5kN0NxcW55UXRFY3dfTExrd21hYlNFRUt6QmpoMlhIWDVzSG83cGlWeGdQUTg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2FaMHpncWhSQWdFbk1rTXYtWmpxdlk2LXk4LVBuVlJ3cGdXQi1ZRUE1T0llZGVoS3AzODBGU0E2bkNYMGpOTEhtWXBnUl9LUFhKZEh5YUU2bmI4QzFDVndJbXpQNW5kN0NxcW55UXRFY3dfTExrd21hYlNFRUt6QmpoMlhIWDVzSG83cGlWeGdQUTg?oc=5)
+
+---
+
+### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brainstem stroke</span>
+
+<span class="news-basis">Link: “brainstem stroke” → predicted indication “brain stem infarction” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+---
+
+### [Priest is fighting for his life after suffering a brain haemorrhage days after meeting the Pope - Daily Mail](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGJDM292SzBWNHNSeThUNWUteWhweHpZTFY1dHJCdmdmeW05OG4waF9wNG5obW91TldkcDJHN3d2UHgySzFxR0RwSDVUaUhUeGJjeXZEc3M3Y1g1dm5FbGJrM2tpOU1GX0Q4Ry1WblBodUdfbFFKb3FBWVU1XzVxMzdHZ0JqSGtiZFVFUEVwRWRWVUFYQ2F1Vi1FMWF1WXdZcjRQOThYZFBvdTZESW5ra0V0amx5NjF0clM0?oc=5)
+
+2026-12-27 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGJDM292SzBWNHNSeThUNWUteWhweHpZTFY1dHJCdmdmeW05OG4waF9wNG5obW91TldkcDJHN3d2UHgySzFxR0RwSDVUaUhUeGJjeXZEc3M3Y1g1dm5FbGJrM2tpOU1GX0Q4Ry1WblBodUdfbFFKb3FBWVU1XzVxMzdHZ0JqSGtiZFVFUEVwRWRWVUFYQ2F1Vi1FMWF1WXdZcjRQOThYZFBvdTZESW5ra0V0amx5NjF0clM0?oc=5)
+
+---
 
 ### [Straining on the Toilet Raises Brain Bleed Risk 37.6 Times for an Hour - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
 
@@ -50,6 +110,16 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
+
+---
+
+### [Chandkheda Man Suffers Brain Haemorrhage in Cow Attack](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUVyVnpWaXhQOVV5T212SXlpQW82SllyVmdzX1p6VUZWQnNWYzIwQ2wyQkw0ZF8ydFZrZHlVRDlPeXBDLTI2UkJWRXl0VG5iWjhoTVJlMDhoaE9RTnV1ejQwMFAxRmwwWnlyQWp5NlZJQVdhY0R5SHBkMXNOeDJlUVVuVzNRT2tZT1IxY0VvUHhoMHN6?oc=5)
+
+2026-12-27 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [DeshGujarat](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUVyVnpWaXhQOVV5T212SXlpQW82SllyVmdzX1p6VUZWQnNWYzIwQ2wyQkw0ZF8ydFZrZHlVRDlPeXBDLTI2UkJWRXl0VG5iWjhoTVJlMDhoaE9RTnV1ejQwMFAxRmwwWnlyQWp5NlZJQVdhY0R5SHBkMXNOeDJlUVVuVzNRT2tZT1IxY0VvUHhoMHN6?oc=5)
 
 ---
 

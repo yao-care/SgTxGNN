@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorambucil. 5 predicted indications."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Chlorambucil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorambucil?">
-<strong>Chlorambucil</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
+<strong>Chlorambucil</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,13 @@ This page combines the AI-predicted indications for Chlorambucil with the latest
 <li>primary pulmonary lymphoma</li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 <li>pulmonary blastoma</li>
-<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 SCLC</span></li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 small cell lung cancer</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (31)
 
 ### [Platinum-sensitive relapsed SCLC: Tarlatamab matches platinum rechallenge, beats topotecan - Vera Health](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ0szbUZXeDF2RUpQQWc2dTl4TUlGNnYxM1Z4aVozNUxDd0M2MGliUEpKR0xOMGJMTWRMUWZ2QzRxclpRSE5vQVVZdHFNQm0yTng2Rk1YdjVuN2NXT3VSbmplajFzWDhobTUwQzZlSTdRZGY4NVoyUDNYWWNYTVZMaHpFcnZYdnJiZU1iME9VMllMdHhKYXRjZ3VIU21zYTltQVo5YWs1U1NjZWc4Y1Y0?oc=5)
 
@@ -346,16 +346,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE9yU1hVV1p
 <span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSHBUZ1o0ZzFzT2pTZTZmdDdYVXJCdXRxRDlZeUtDbUViWExEUVNJMHRJektsLVZSRTgtS0J3enlIVmNkdGpTT3VHRUpLa2ZCN0NCTU01SC1kMF9DVUtCalZ6ckZNUmZ5dlBVRW5lc0VqWDRkNVJEb0ZWcVRIVFJTbTFoaGhja1ZXa2otUEE2aVEtby1yRjEybEEyUzNhV0VCaUl3VGZuRWdwZi1MY0RrQmpjWDhkSW8?oc=5)
-
----
-
-### [Austria Completes EU JCA-Based HTAs of Imdylltra and Zepzelca for ES-SCLC - NAVLIN DAILY](https://news.google.com/rss/articles/CBMitgFBVV95cUxObXRjT3VaVUswNzVjWFJvd09pRHRLZ25sMFhGaktkRUFjQk01MElrQVZ3UHRIdHJMS1F1NEtuWEw4MTlkaWdSWXFWM3VfclVPdk9uOWlhdzBrczJfelVZNjFQcG9LTWl6blR6TnBuTDY2cE9VVWRqbzlIUWl3OFBoWTZTb1VwajJLam9yUkhRVENaSjJuWVVjNVhMUDhMNXF3blpYRGRLZXdSWS01UWd3eEVCSktRQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">SCLC</span>
-
-<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMitgFBVV95cUxObXRjT3VaVUswNzVjWFJvd09pRHRLZ25sMFhGaktkRUFjQk01MElrQVZ3UHRIdHJMS1F1NEtuWEw4MTlkaWdSWXFWM3VfclVPdk9uOWlhdzBrczJfelVZNjFQcG9LTWl6blR6TnBuTDY2cE9VVWRqbzlIUWl3OFBoWTZTb1VwajJLam9yUkhRVENaSjJuWVVjNVhMUDhMNXF3blpYRGRLZXdSWS01UWd3eEVCSktRQQ?oc=5)
 
 ---
 

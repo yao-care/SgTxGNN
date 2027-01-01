@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Copper. 0 predicted indications."
 permalink: /news/copper/
-last_modified_at: 2026-12-20
+last_modified_at: 2027-01-01
 ---
 
 # Copper News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Copper?">
-<strong>Copper</strong> currently has <strong>5 news articles</strong>, with 0 predicted indications.
+<strong>Copper</strong> currently has <strong>6 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Copper with the latest healt
 <p><a href="{{ '/drugs/copper/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [LIPT1 Loss Slows Liver Cancer Cells but Blunts Copper-Induced Death](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSlBpby1QX0JLLS16WjBGa0hoU0pva3RjcDc3OG8tZmVrX2hNTGdyek9qWTNweUhhdzhoUDIxUjFPc0kydEZOajhXODBYMUdPRFZEbkIzeFFHQ056QURtdDA4V1ZfRS03c0pheHlUQ2FjNTBoZ2FzbU1hUVM3cC1NSFVMNjRXWGtuTmM2MnpqTXlxN29yTWNn?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Copper</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “copper” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSlBpby1QX0JLLS16WjBGa0hoU0pva3RjcDc3OG8tZmVrX2hNTGdyek9qWTNweUhhdzhoUDIxUjFPc0kydEZOajhXODBYMUdPRFZEbkIzeFFHQ056QURtdDA4V1ZfRS03c0pheHlUQ2FjNTBoZ2FzbU1hUVM3cC1NSFVMNjRXWGtuTmM2MnpqTXlxN29yTWNn?oc=5)
+
+---
 
 ### [Higher Early Pregnancy Copper Linked With Preeclampsia in Single-Center Study](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcWRkYjZuZFBXTjhKQTZ0YW9IWVFfLXktS3hTT0hiT3lNSkR2ZkZrUDU3MkZsUFZ5aW1CZ3RNdlJWbkZoRkRFMDg4aGhXZUJ6b082ZXRRRC02VFJRWnV2ekI2N2RwOGk5d3dYZEJwbXZVR0VOdXVTOE5kTllpNXpXa2FPUFREdnVCMHY0TjIyLWxkSkRBNVdhQ1Vwd1lTRVNCUTcxdw?oc=5)
 

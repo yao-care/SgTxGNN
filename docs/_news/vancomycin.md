@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
 
@@ -211,16 +211,6 @@ Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44Z
 <span class="news-basis">Link: “pneumococcal disease” → predicted indication “streptococcal pneumonia” (L5)</span>
 
 Source: [Infection Control Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEpzZjNtRUgzRUVHTFBMRVNjcXZHQlczcjhxMk9Qd29zc2NnSi1kN01HajFlaXA4bGNZMEt4Z3hqV1FoNC1RRkY2cC1ZQVJ1MGpwZWltY3VBSlVidWlCYWp3MjdLNUlGQTJqdVBPYUthMlpvNXYyVnNMZTJPU2RaaDBRU3FsQzR0TjNub1ZydDktdjFtREh5NkF6dU1jRlpzNXVuTVZKTDN3RElTOXc?oc=5)
-
----
-
-### [Narrative Review Maps How Imipenem/Cilastatin May Counter Vancomycin Kidney Injury](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGtJdjYzWGxiVFFGcFZXRGY0emV3bmJid25LeWFOWE1IQWZyS1h0TXJ2eFZPSWdnemZ1ODhhVExtVk05Z2t1Y054Y0lhZC1BSWk0Q204czZEMWJoN2lUcVZCN1U3dDFaVTV2cE9HOFVmQlljc3pHZ0RQNkFZSWo3RC1JVkpJLWN6THc3Uy00TmJ1OFFlWWtOaEdiOU1jbU5LckVBcnhXSFBhQnM?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Cilastatin</span> <span class="news-drug-tag">Imipenem</span> <span class="news-drug-tag">Vancomycin</span>
-
-<span class="news-basis">Link: “vancomycin” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGtJdjYzWGxiVFFGcFZXRGY0emV3bmJid25LeWFOWE1IQWZyS1h0TXJ2eFZPSWdnemZ1ODhhVExtVk05Z2t1Y054Y0lhZC1BSWk0Q204czZEMWJoN2lUcVZCN1U3dDFaVTV2cE9HOFVmQlljc3pHZ0RQNkFZSWo3RC1JVkpJLWN6THc3Uy00TmJ1OFFlWWtOaEdiOU1jbU5LckVBcnhXSFBhQnM?oc=5)
 
 ---
 

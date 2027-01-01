@@ -3,7 +3,7 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 47 articles, 1 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 42 articles, 1 related drugs."
 permalink: /news/pleural-mesothelioma/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>42 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (47)
+## Related News (42)
 
 ### [Mesothelioma Risk from Toys Reaches Canada](https://news.google.com/rss/articles/CBMijwFBVV95cUxORV9ieUhZbGw2aFZnZGFROXNJRF9EOUNvVXpMUkcyaG51RGpianR6c0pvSFhMeml4WW9kOUYyeFp5Xzd4TEtMcVQyOERZLXgtSEtJS2ZXQ2hPNGlma1JTb3VTOVo0TzFWRmFYT0NEVVk1SnlEdy1VcXN3a0pUWHp2dzU0TGRyRWczNTNJcXZNTQ?oc=5)
 
@@ -365,46 +365,6 @@ Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBR
 2026-12-03
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGlkbkNmaHZrc3JBTVgzY0wxMTA1S05WTTJEbzJIQUI1WWlLclpYalFtSVFMRE9RNk5lbldMVnpiUHRvVTdQTjJxb2k0d1FWRS1SUmNmZC0yZEVkMlFjS1JLdkJyMVFGOWxkSmRHRDR2Y3prYmdhQVZ2MFFVTUZxLVN6X0VYd0xBOU9tS0Fjemh4c1pyaHppQnBNQQ?oc=5)
-
----
-
-### [Appeals Court Dismisses Chrysotile Asbestos Ban Challenge - Mesothelioma Guide](https://news.google.com/rss/articles/CBMihAFBVV95cUxNT25aZzlINjRQYWJXaE84N2x0NUtUdjZ6aU14b1dsUTdlRUpiRlZLU1JSQmdnM1I5VWJucy1CVWJrb1lkYUx2NUJlamZxVzNySTd2VVlZS0cxNlVtY1FIVE5qY3p1VzIyQXE5SDliZ2FHbTRuOXVzOWpfV0Y2cTVXck5PYWY?oc=5)
-
-2026-12-02
-
-Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMihAFBVV95cUxNT25aZzlINjRQYWJXaE84N2x0NUtUdjZ6aU14b1dsUTdlRUpiRlZLU1JSQmdnM1I5VWJucy1CVWJrb1lkYUx2NUJlamZxVzNySTd2VVlZS0cxNlVtY1FIVE5qY3p1VzIyQXE5SDliZ2FHbTRuOXVzOWpfV0Y2cTVXck5PYWY?oc=5)
-
----
-
-### [Navy Veteran Jerry C. Remains a Voice for Fellow Veterans - Mesothelioma Center](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWkVXcFJucWZXQmtmeXBzSHR2d1ZERDVwN1RXYWJncVMyQUVpRVIzbDV5TjY3TldyRkl0LUFZMnlNeHNDWThyeEhqY2h2MlZRWXg5QnExZmpocVpOVkUwVnMxaWt5dUk2LTRsUU5sNm9IOGRGSm02ZGstYUhTSEJGZ2hWSHFYcm9lSVZKb2RINzN3YzV6M1NMV1J1RkhtYjA?oc=5)
-
-2026-12-02
-
-Source: [Mesothelioma Center](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWkVXcFJucWZXQmtmeXBzSHR2d1ZERDVwN1RXYWJncVMyQUVpRVIzbDV5TjY3TldyRkl0LUFZMnlNeHNDWThyeEhqY2h2MlZRWXg5QnExZmpocVpOVkUwVnMxaWt5dUk2LTRsUU5sNm9IOGRGSm02ZGstYUhTSEJGZ2hWSHFYcm9lSVZKb2RINzN3YzV6M1NMV1J1RkhtYjA?oc=5)
-
----
-
-### [Mesothelioma Settlements: What Medicare Takes Back](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmUwTmZMbUtKalZlZnhkWW1ZWlVTam1JZGduVHV1TXZ0NXdZb2dhVElDdlVpSDJiZkV2enN6czJsR2FZRncxT003RHRPMWRKTGFuUElnMXVGbjJmM1pkdzlYaWdXdWM1cWRYcmEyV2hUTy1RLUczUnl5ODFaYU9ieHpYVXNVaXFmQ1N2c0ZxYTRMVlRtb0NxZA?oc=5)
-
-2026-12-02
-
-Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmUwTmZMbUtKalZlZnhkWW1ZWlVTam1JZGduVHV1TXZ0NXdZb2dhVElDdlVpSDJiZkV2enN6czJsR2FZRncxT003RHRPMWRKTGFuUElnMXVGbjJmM1pkdzlYaWdXdWM1cWRYcmEyV2hUTy1RLUczUnl5ODFaYU9ieHpYVXNVaXFmQ1N2c0ZxYTRMVlRtb0NxZA?oc=5)
-
----
-
-### [Case report finds complete pleural mesothelioma response after pembrolizumab and lenvatinib](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5)
-
----
-
-### [Malignant Pleural Mesothelioma Market Outlook 2036: Growth](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVklraHJ3ZXlVcll0djVyZ0VoRkluVkRNUUkxNWUxV0QtQzFnY0ZsXzlqcTJ1T2VfTTRmdFNZSTJhelVWdFpOOFlwSnRkTjR2ZXhiUG5BaEE3aUlOaUlPRXd2LUtDbHNYNkJleGNzclBMZDFXU2J5OVVkUEpPZmhpSGZNWF9TVENZdGJSejVpZGxqeWpMT3R1Zg?oc=5)
-
-2026-12-02
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVklraHJ3ZXlVcll0djVyZ0VoRkluVkRNUUkxNWUxV0QtQzFnY0ZsXzlqcTJ1T2VfTTRmdFNZSTJhelVWdFpOOFlwSnRkTjR2ZXhiUG5BaEE3aUlOaUlPRXd2LUtDbHNYNkJleGNzclBMZDFXU2J5OVVkUEpPZmhpSGZNWF9TVENZdGJSejVpZGxqeWpMT3R1Zg?oc=5)
 
 ---
 

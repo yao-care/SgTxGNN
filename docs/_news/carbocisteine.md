@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbocisteine. 1 predicted indications."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Carbocisteine News
@@ -34,6 +34,26 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 </div>
 
 ## Related News (50)
+
+### [Subcutaneous Emphysema Mimicking Acute Coronary Syndrome: A Self-Inflicted Pyriform Sinus Perforation](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTg1djBkZU9RR21YR3h1ek4wZnlpdGU3RDRZd3ROOWt0TWpuZ2JKc25uQ1VaamwyVjN6OXFaX1gxSGk5MGpuYjY1QUg4M2ZZR2VFeUdUZWxnemRRUFAzQmVHMEE4Wkl6RXFVTVkwaDVrSnZFSUZ2c191QWJjaDlPVWszeXAwNlRndUc0VHNtNVFSdzRab01nd3luSFNXeE1La1k2OWpnd3ZmRk9SS3ZsRzZlY0YwSGppeTN1SFBsejd3UExEbmpMUDZHd3l6M2g1eUdKZ1JB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">emphysema</span>
+
+<span class="news-basis">Link: “emphysema” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTg1djBkZU9RR21YR3h1ek4wZnlpdGU3RDRZd3ROOWt0TWpuZ2JKc25uQ1VaamwyVjN6OXFaX1gxSGk5MGpuYjY1QUg4M2ZZR2VFeUdUZWxnemRRUFAzQmVHMEE4Wkl6RXFVTVkwaDVrSnZFSUZ2c191QWJjaDlPVWszeXAwNlRndUc0VHNtNVFSdzRab01nd3luSFNXeE1La1k2OWpnd3ZmRk9SS3ZsRzZlY0YwSGppeTN1SFBsejd3UExEbmpMUDZHd3l6M2g1eUdKZ1JB?oc=5)
+
+---
+
+### [Respiratory Illness Surge Strains Caserta Hospitals - Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTZQSWxCRlQ1S2M2Tml2NWF3aUs4Y2VkcE1HcE82Qjdva0pPQ0FYYkY3bF9LQkx5cnRqdjVmN1p5VDBSNnQtNnRrZllKTk12MHhTTjNhQUg0SEphODRXenVkX2VfS1NORzZIOWVrN2hxOU9YdFNjRlcweXUwbHdFNlJNU2NOeWJETG9hT0JLbmRXTDFCQTlN0gGcAUFVX3lxTFBOenZRMXY5QWhLQXE5bVhYMXhuOG5QM0Q1bTZ0aTdudDdhS2kzTWJkVnZGYjlwVjhkZmY2ZnJYQWh3TDljV0RuS0FWUmk3djNUSHNWYTZwaVZfR2lMcVphdUFsbEZCQXV5c0RsMGhpdXJlTEloeTQ2ZXU4M2w4ZDY0bXhZaUtxZUZpMUdKaXEtS1BYRXdQYXpwVWVFMg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">respiratory</span>
+
+<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
+
+Source: [Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTZQSWxCRlQ1S2M2Tml2NWF3aUs4Y2VkcE1HcE82Qjdva0pPQ0FYYkY3bF9LQkx5cnRqdjVmN1p5VDBSNnQtNnRrZllKTk12MHhTTjNhQUg0SEphODRXenVkX2VfS1NORzZIOWVrN2hxOU9YdFNjRlcweXUwbHdFNlJNU2NOeWJETG9hT0JLbmRXTDFCQTlN0gGcAUFVX3lxTFBOenZRMXY5QWhLQXE5bVhYMXhuOG5QM0Q1bTZ0aTdudDdhS2kzTWJkVnZGYjlwVjhkZmY2ZnJYQWh3TDljV0RuS0FWUmk3djNUSHNWYTZwaVZfR2lMcVphdUFsbEZCQXV5c0RsMGhpdXJlTEloeTQ2ZXU4M2w4ZDY0bXhZaUtxZUZpMUdKaXEtS1BYRXdQYXpwVWVFMg?oc=5)
+
+---
 
 ### [Acinar Cells Lose Respiratory Reserve While Basal Oxygen Use Persists](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGVieUtXQ1RzRVFkS3hYTFhZRVg2d1NIbEsyQjJCM09oaGNzWWxqYlZ6bmlYbkZSWTdoNnFSQzdOSWlUWWVRTmxielpiSWJjRXNFNzZGZFFyM2IxYWFXdllyQ29GQmFoc1RRNDh0anEwbFZTZm01dXNlMDVIWVBKSWZFMUdOckhYY1U4MjFmbV83QjhtX3FMbkpR?oc=5)
 
@@ -512,26 +532,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wUzJleUxJMU
 <span class="news-basis">Link: “respiratory” → original (approved) indication</span>
 
 Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JcDcwa0tjams1S1RBQzJDcThqT0REeks2UjhOVDBmQTZWYlotMXZ3Y2ppc1NoSzFocWJlTy0xNjhlRURYcEtEa1VGamMtcHBlUmc?oc=5)
-
----
-
-### [Respiratory virus is circulating in Southern California this holiday season. What to know](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZEEzclpEcExPY3pMQkxpbjRtWWdnamtqMDBMdEI2MzNVVE5HTVJIeXpsRjg3OTRaSDNtVXJlTUFBeXMxS3lJdENTaVk3YXQ0SFp4Q29aYkZEaHp0WTVzb0ZtMlZPdmlKNXlJWlBfTXloNEhR0gF6QVVfeXFMTV9yVnZKc3dJenlqUFVjZXVLeEN6Qi1rS2E5T1JzTHUzV2FfTXgyeENEbGgyVEFxUmt4UlBzeExuNlh5X2JZOThpREFrc1dsRmx0Y2tVTjRGbklrNHVHNmxfc0praUJSZlVfZG9lNGVFR2JObHJQbHJEZFE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [KTLA](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZEEzclpEcExPY3pMQkxpbjRtWWdnamtqMDBMdEI2MzNVVE5HTVJIeXpsRjg3OTRaSDNtVXJlTUFBeXMxS3lJdENTaVk3YXQ0SFp4Q29aYkZEaHp0WTVzb0ZtMlZPdmlKNXlJWlBfTXloNEhR0gF6QVVfeXFMTV9yVnZKc3dJenlqUFVjZXVLeEN6Qi1rS2E5T1JzTHUzV2FfTXgyeENEbGgyVEFxUmt4UlBzeExuNlh5X2JZOThpREFrc1dsRmx0Y2tVTjRGbklrNHVHNmxfc0praUJSZlVfZG9lNGVFR2JObHJQbHJEZFE?oc=5)
-
----
-
-### [Severe respiratory virus is circulating in California. ‘There are no vaccines’ - Sacramento Bee](https://news.google.com/rss/articles/CBMibEFVX3lxTFBZQkx1UEtxdEZERVM1dzhlQTBEa244TThZRXlPS1M5Vm5MOWJRZmxzVVJZN0I0R1dNNUFHZ3RuQW81OWJqcGc2MGFFUm1VbUl4NVhnOVRHNWZZaEJmVVZzQlZxT3E4enhzdzBuMQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">respiratory</span>
-
-<span class="news-basis">Link: “respiratory” → original (approved) indication</span>
-
-Source: [Sacramento Bee](https://news.google.com/rss/articles/CBMibEFVX3lxTFBZQkx1UEtxdEZERVM1dzhlQTBEa244TThZRXlPS1M5Vm5MOWJRZmxzVVJZN0I0R1dNNUFHZ3RuQW81OWJqcGc2MGFFUm1VbUl4NVhnOVRHNWZZaEJmVVZzQlZxT3E4enhzdzBuMQ?oc=5)
 
 ---
 

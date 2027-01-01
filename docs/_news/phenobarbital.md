@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenobarbital. 3 predicted indications."
 permalink: /news/phenobarbital/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Phenobarbital News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Phenobarbital?">
-<strong>Phenobarbital</strong> currently has <strong>11 news articles</strong>, with 3 predicted indications.
+<strong>Phenobarbital</strong> currently has <strong>12 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Phenobarbital with the lates
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Two children celebrate a seizure-free Christmas after life-changing operations at Alder Hey - The Guide Liverpool |](https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDF3bzVCYUxUcEs4ZVZOcllXUzk0Rm5tYTZzYmlrVU1UVVUwcVNWTzZ4SUtWaWlrb1pHVzkyRXpidzhDMy10U0ZvblE5UGQyVF9COE1JUUlXdGxuX1FaQ0pONlhRbDRvVTU3cnFxZE9xUXR0SF9HcmRGZlVEdTVOT09GVEZyWXVlcjN0dU1LeGswbGNwZi1nVzFMY091aF9ncEdMMnZmcmpwSk02MVV1TFZHWkc5WG1ZTDFfdkJIWQ?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Phenobarbital with the lates
 <span class="news-basis">Link: “seizure” → original (approved) indication</span>
 
 Source: [The Guide Liverpool |](https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDF3bzVCYUxUcEs4ZVZOcllXUzk0Rm5tYTZzYmlrVU1UVVUwcVNWTzZ4SUtWaWlrb1pHVzkyRXpidzhDMy10U0ZvblE5UGQyVF9COE1JUUlXdGxuX1FaQ0pONlhRbDRvVTU3cnFxZE9xUXR0SF9HcmRGZlVEdTVOT09GVEZyWXVlcjN0dU1LeGswbGNwZi1nVzFMY091aF9ncEdMMnZmcmpwSk02MVV1TFZHWkc5WG1ZTDFfdkJIWQ?oc=5)
+
+---
+
+### [Person had a seizure at home in Ypsilanti, Ypsilanti MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdWtlWWF2OElybkhBS2UzOTJNcE5lTWdjSkdhdElJbVJBcVlTVmJOQ09BZFFEYnRTaVZLRy1ZZWxVTUFHSmZ3YlhuVGtVcTVJT0w3YlFkc3U4VjBBUUNtc3FUcnQ0cGJPQ1NNXzVONXI0ODVxN2ljSTJLU3psajQxS1hPeVBVam4yQXQ2VlhkQl9uRTBCR2dTczVhTUVkRVpCZFdaeXFMb2FNMG5MS1pqMjZBb19vQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">seizure</span>
+
+<span class="news-basis">Link: “seizure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdWtlWWF2OElybkhBS2UzOTJNcE5lTWdjSkdhdElJbVJBcVlTVmJOQ09BZFFEYnRTaVZLRy1ZZWxVTUFHSmZ3YlhuVGtVcTVJT0w3YlFkc3U4VjBBUUNtc3FUcnQ0cGJPQ1NNXzVONXI0ODVxN2ljSTJLU3psajQxS1hPeVBVam4yQXQ2VlhkQl9uRTBCR2dTczVhTUVkRVpCZFdaeXFMb2FNMG5MS1pqMjZBb19vQQ?oc=5)
 
 ---
 

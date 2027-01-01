@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
+<strong>Benzylpenicillin</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Cha Seung-won Says Kim Do-hoon and Lee Kwang Soo Are Younger Brothers “Like a Tongue in His Mouth”—But Kwang Soo Even Gets a “Canker Sore”](https://news.google.com/rss/articles/CBMiVEFVX3lxTE45TEg4YlhUdnNTYUI4N1paVVlFRHlnN0ZTNG9YTjc5LWVkUVlKZ0tWTFdBTEVTWGF1ZDZ5UzVEYzhYb2htWms1NmZ5TWlQQWdHQ2FjQg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">canker sore</span>
+
+<span class="news-basis">Link: “canker sore” → predicted indication “canker sore” (L5)</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiVEFVX3lxTE45TEg4YlhUdnNTYUI4N1paVVlFRHlnN0ZTNG9YTjc5LWVkUVlKZ0tWTFdBTEVTWGF1ZDZ5UzVEYzhYb2htWms1NmZ5TWlQQWdHQ2FjQg?oc=5)
+
+---
 
 ### [Huge medical breakthrough as experts now think they can cure mouth ulcers quicker - Daily Express](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjVvUWZnRzdpU056aHdPR1dWbEpuRnhTOXJDOHVKX0xNNjFGODNvQUhNOC1pT0RuaFRnbE9IaWd5cmZKSE53RjFINlpYNDBrTVNRYzJnRTdJWFF1TXB6TTN2VG1EaVdxU1NiQ0ZfZUtzQkJQak1NZThCZUc1Z3RzSnV0MHBkVjE40gGOAUFVX3lxTE5ONkhfMTRrTUJybThqMWZzSWlHWWxUSkJ4c0dXb2xnX09JcVBqUUpzSEhfeFYwbnZ5dV9JMTY1eWRod19zZnYxV2tlQUd0QXNSYXR1cmViSDNmamJSVjJoWGFPYTBEcjhreE1OeG8tRmZmaVBsUWR4anQ4WXhaV0JYTnd4aEFLYV9UVGxsc3c?oc=5)
 

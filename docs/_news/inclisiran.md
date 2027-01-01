@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Inclisiran?">
-<strong>Inclisiran</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
+<strong>Inclisiran</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Inclisiran with the latest h
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Inclisiran Lowers LDL-C Across Prevention Groups, Meta-Analysis Finds](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaF9vbHFnem0xa2ZlS2tBZHJvVnFaVzVsVEVfcFJhYjNNLVpycjZCdXVwejk5U0V1cGxYOWZUR2FkLUZ5TkR0Q3hicnJ4VC1hamNvRHhTRUdkcU8zaFl2RDdFM1dfb0pqdXd1TlRtcUhSc1pma1d5R1A0eWV4YVNYbDRMZTRTZFotbmpfa3g4aXNGQkVBQlZTbA?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Inclisiran</span>
+
+<span class="news-basis">Link: “inclisiran” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaF9vbHFnem0xa2ZlS2tBZHJvVnFaVzVsVEVfcFJhYjNNLVpycjZCdXVwejk5U0V1cGxYOWZUR2FkLUZ5TkR0Q3hicnJ4VC1hamNvRHhTRUdkcU8zaFl2RDdFM1dfb0pqdXd1TlRtcUhSc1pma1d5R1A0eWV4YVNYbDRMZTRTZFotbmpfa3g4aXNGQkVBQlZTbA?oc=5)
+
+---
 
 ### [Major genetic study uncovers shocking link between migraines and PTSD - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
 
