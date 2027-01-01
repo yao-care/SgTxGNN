@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Camphor. 9 predicted indications."
 permalink: /news/camphor/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Camphor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Camphor?">
-<strong>Camphor</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
+<strong>Camphor</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Camphor with the latest heal
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Major genetic study uncovers shocking link between migraines and PTSD - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
+
+---
+
+### [Tea, Coffee Or Juice: Only One Of These Five Everyday Drinks Showed A Link To Migraines - Times Now](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa1BsNzZ5VWRVRS1wbGdlUVNQTk1BNnBncnNCN0xHQWFlZHl4dnpwbUo1RVd4N19Ebm1SUHdaaXhQOVo5dGZtYmcweUxzeWxvY3JiM2dEZkZpRVprRjMzWkltRjdKVVJwMDVpbmRNNXZCbDdtWTlqZkVKdG9nN3l4aThRVE5xMG5hVHFZMlhKLTNpOUJBRTBwSGlxUDlyMDZDYXpQYWFuRDBCenFpQmxzUVVOQ0ZPLW5ZanhvRTFlczNoVUpMWmJUcjdHN0pCSUdBVVNqSjJB0gHbAUFVX3lxTFBmeFZFZEJLdU1aUkpRVXd1LV9keHBvTjRlbDNMWW9acmRIdXlUaVcxMjVOZTB3a2hwRXU1X3ZkQjkxZWFOSTRJZXpmaXNFUzNvZnB0QmljMGMwZ3NqNXJHNWMwY3FKR2h2UUN2SGNqTnhQYjFMam1EOURucWtlOUdCc0FISXZ5V1dNNE14UkQxTEVWdkN2OE9oQWlnS3gwTEd2QU9HOE00T3pLWUJwdDMtMWJJZlhSa0wzYzQ5SEFtNUlCLVA4QURsVWZ3bW5SbTJUWmcwRThCNGpwNA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa1BsNzZ5VWRVRS1wbGdlUVNQTk1BNnBncnNCN0xHQWFlZHl4dnpwbUo1RVd4N19Ebm1SUHdaaXhQOVo5dGZtYmcweUxzeWxvY3JiM2dEZkZpRVprRjMzWkltRjdKVVJwMDVpbmRNNXZCbDdtWTlqZkVKdG9nN3l4aThRVE5xMG5hVHFZMlhKLTNpOUJBRTBwSGlxUDlyMDZDYXpQYWFuRDBCenFpQmxzUVVOQ0ZPLW5ZanhvRTFlczNoVUpMWmJUcjdHN0pCSUdBVVNqSjJB0gHbAUFVX3lxTFBmeFZFZEJLdU1aUkpRVXd1LV9keHBvTjRlbDNMWW9acmRIdXlUaVcxMjVOZTB3a2hwRXU1X3ZkQjkxZWFOSTRJZXpmaXNFUzNvZnB0QmljMGMwZ3NqNXJHNWMwY3FKR2h2UUN2SGNqTnhQYjFMam1EOURucWtlOUdCc0FISXZ5V1dNNE14UkQxTEVWdkN2OE9oQWlnS3gwTEd2QU9HOE00T3pLWUJwdDMtMWJJZlhSa0wzYzQ5SEFtNUlCLVA4QURsVWZ3bW5SbTJUWmcwRThCNGpwNA?oc=5)
+
+---
 
 ### [New Jersey Bill Would Let Drivers With Autism, Tourette's Flag Officers With Blue Envelope](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5)
 
@@ -400,16 +420,6 @@ Source: [Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8t
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtUzlqS1RpZ3JlQlBoZnhVVnlJZEEzWnN3eUVjMGZRZE1fNTk4VnZfWVRtcU9TVnd4S2d4dkR5eDQwTXhEbHYzSlRIUzZlUUNvSzI2ekQtWkw4MmRMR2ZvV2xCV3UwOUVNVHV5cGZIWnlpSWZ6eThEdTdxMGVTeXR3WG8yTUxYUDNZaXRWYVZnWmlFbnlGSVRWWjc3NzNnSXRSQW9vXzJIRldJYnhZN05ieFpEbjNrZmVIRnphaHpDQVFNRXluUtIBzgFBVV95cUxQbGZXSl9FS0dHLXF6YTVScF9RTWEySDFMRUt5Rnd5RG02MXp6ZTFYTGNDNW1oT1Z2S0dFc0NTc3pKb3Zibl91ZGZ2V2xIQmZiR3NBRDdIWjVRNEk1TnRKSENhUmNlVFVqbktnUjNRSE93ZDFOV0phT1FWWjRrdk0wb1JQNUY5REZDSW1XTHI2ekZORDVBR2dkNWIxLTJPN3diNzR6dlpjdlgwY195UHBDRDVhWFBDME05dllXVHU5ZjVYeFdGeFM0RlRvb1lUQQ?oc=5)
-
----
-
-### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
 
 ---
 

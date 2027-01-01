@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Cabazitaxel News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <li>hereditary persistence of fetal hemoglobin-sickle cell disease syndrome</li>
 <li>HIV infectious disease</li>
 <li>hyperthyroidism</li>
-<li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
+<li>neuroblastoma</li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 </ul></li>
 </ul>
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 
 ## Related News (50)
 
+### [Finding where breast cancer has spread: AI scans medical records to spot metastatic disease - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSUw3ZjcyZXRSQ19IVG5tNy03VVV5OXdnQ2RYNDNyeXNyemM3Y0s0R2dYdlN3RG4wdlk0SGdzYjM3NTJBcmV0R0U3aXJWSDZRWmo1V3FIM0NBaFVpOGdUVlV1UU5HNktIempUbzRRY0lPNDI0MkZkOGRSSmliSFU?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSUw3ZjcyZXRSQ19IVG5tNy03VVV5OXdnQ2RYNDNyeXNyemM3Y0s0R2dYdlN3RG4wdlk0SGdzYjM3NTJBcmV0R0U3aXJWSDZRWmo1V3FIM0NBaFVpOGdUVlV1UU5HNktIempUbzRRY0lPNDI0MkZkOGRSSmliSFU?oc=5)
+
+---
+
 ### [When breast cancer appears to progress: recognizing pseudoprogression during treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
+
+---
+
+### [Thriver, survivor, and pre-vivor: 3 sisters deal with a family history of breast cancer - 6abc Philadelphia](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGh2Z29VMGtmY1puQklNeXUyQzRwdVR0N3NEVS04VGdFSm5SRi1WdTI4UUZZdUoteTd3TW5lTy03UUY2UEljX24yTmlJeFljSFVIb0tGRzJGRVpvRkJmM1F6dnFYNTlUaEkyYVVLTEdsWGxxTXJKdFkxOVQ4XzVkazJOMWI3NFNFVnJDMnJJLXpzUHBHM0lvQ1ZWNmdxWTRYN0FuV9IBqgFBVV95cUxOQjlvbkQwMUYwNmdjd1ByOWVxdEF2cnF0X0lrOGR5cE1hQTdkcTE1RldpdUJiMjI5dldqZXJ4UFk0bzB4RzhqemNqSGpwQVJ5YmtfSUpfR3o0NmNyLUdjM3doQjFNNG5vQ2lWTDNuRWpxSndCN20wZFRjc1FPc05CRWtTbnhlZDRDYnBEanRhWEhTOEU0MUFraGsxeGJVUV9ZdGNjR0RqT3lTZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [6abc Philadelphia](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGh2Z29VMGtmY1puQklNeXUyQzRwdVR0N3NEVS04VGdFSm5SRi1WdTI4UUZZdUoteTd3TW5lTy03UUY2UEljX24yTmlJeFljSFVIb0tGRzJGRVpvRkJmM1F6dnFYNTlUaEkyYVVLTEdsWGxxTXJKdFkxOVQ4XzVkazJOMWI3NFNFVnJDMnJJLXpzUHBHM0lvQ1ZWNmdxWTRYN0FuV9IBqgFBVV95cUxOQjlvbkQwMUYwNmdjd1ByOWVxdEF2cnF0X0lrOGR5cE1hQTdkcTE1RldpdUJiMjI5dldqZXJ4UFk0bzB4RzhqemNqSGpwQVJ5YmtfSUpfR3o0NmNyLUdjM3doQjFNNG5vQ2lWTDNuRWpxSndCN20wZFRjc1FPc05CRWtTbnhlZDRDYnBEanRhWEhTOEU0MUFraGsxeGJVUV9ZdGNjR0RqT3lTZw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiigFBVV9
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTEphUmdTaE1zUldKSFZ5eHFJZHNVbnVhX19FdFliMXJUZk9JWFZta2dfdWpXb0JzMlIwemkwZWRoMnZYbDFPX1lRRnZ1d05zR3FQdk9oZk9taHc5MDRfei1tdzJ5TjFMLXhMNmZ3VXpSRnBqUG82MzF4MUxXRWRLeEVoUTJ2cUw3UkxnanRyTDJnRlBhTHFqUGZjLUlVaEJpczYyQ3BFbnkyUHVyLU1Fa1BGcGJvNXFOWkVLNVlYUWR4aW56bUFYejdFek5oQTJremRmQXRHNUlLbnIxV3ZSZUVZTnEtcDdiaDZNd2F6NA?oc=5)
-
----
-
-### [SABRINA Meta-Analysis Evaluates Stereotactic Ablative Radiotherapy in Oligometastatic Breast Cancer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
-
----
-
-### [Experimental mRNA Vaccine Shrank Neuroblastoma Tumors About 70% in Mice, but No Child Has Received It Yet - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
-
-2026-12-18 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
 
 ---
 

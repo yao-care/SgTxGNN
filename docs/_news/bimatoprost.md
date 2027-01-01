@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Bimatoprost News
@@ -91,6 +91,16 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi1AFBVV95cUx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [TCTMD.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHlZX3QtMGtMTnhQb21QR0ZxbHdzRVhZN3NMTXlOTDlfWWNaYS1BcVFMVjBaWG56am4xRGZEZ1R5TFd5SjlyWExMWVVkV29ucEdDdllLeVhNLVgyNGpfUFB2b0llanhSdzBXZk5yMnJ6blBLN2FlRjdBT051UUpTblZMWGZmVzBQcTluZHVnYUtlNmNrel9TMTZEQnQ?oc=5)
+
+---
+
+### [Alembic Pharma gets USFDA nod for injection to control blood pressure in severe hypertension - ET Manufacturing](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNXzI0YVIxS2V1aEstai1FMGRHX2QwbTAyc3I2UmRfS3U0U0FLM2FlZ2xuNEtVaEIwU0ZEU29VMTFPbkhyX2h3ckxZTDlUbXppLTQ5TF9ULW9WTFAtdmFQaWd3aWZ6VllXeFlnOTNxUXRxZUtPMElrcHRpUVcxdnE2Y1A2RGhILXMyRXZvWFZaMURaVlVRYWViSFMyNGw2R3I5NVIzSG5Nak4zMWV0dWNvTDZoWkhaRlplRE9GX3dWamQ1WDM3X2RYOHZISlpyY2haX3BCZjRndnNHX21MbUdPNkN2akZuV2UzYzZmYWVWTXRyZzV6S3YzZUVkTmIyNTdWODJFaFlRY1B5a2lVZXZVWEozVGRsRXNKX0Nia21qTHVVQTk3alJobkFoYXhQd1Z1Z2ZTOEhqOGNWZkHSAYcCQVVfeXFMUGVSeUdnSXpZaTFiT2huSmZzR1FTS0d6Y0NzSWx1dVRORENoRGJEdXdWRWpxeU5RN3pjdFJUc05nVFN2X0l6cThMRkMtVHdjR2Q4U09sd2NyOGpDY0ozdjhFQVI3YmFJV21UNW0xajBsY2E5Z3JQRVFtNFF3ZW9mNi1pb3p3NTlLRzQzVnc1b1VyYjdhcjJOeFpLS0NyZWtqSml3WW5TeWI3ODV5Q3JUUUtwZENGMGJfSExkRWdUaUlib3pEZ0Nualc5NGFzV3pnTk14c05qQWRuZmpNUDBHNnhxeExnTmZ5em1mUUZtYWtMd0IxYnFnRXY2d0xJeFRBZ1ppQ1F0QTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNXzI0YVIxS2V1aEstai1FMGRHX2QwbTAyc3I2UmRfS3U0U0FLM2FlZ2xuNEtVaEIwU0ZEU29VMTFPbkhyX2h3ckxZTDlUbXppLTQ5TF9ULW9WTFAtdmFQaWd3aWZ6VllXeFlnOTNxUXRxZUtPMElrcHRpUVcxdnE2Y1A2RGhILXMyRXZvWFZaMURaVlVRYWViSFMyNGw2R3I5NVIzSG5Nak4zMWV0dWNvTDZoWkhaRlplRE9GX3dWamQ1WDM3X2RYOHZISlpyY2haX3BCZjRndnNHX21MbUdPNkN2akZuV2UzYzZmYWVWTXRyZzV6S3YzZUVkTmIyNTdWODJFaFlRY1B5a2lVZXZVWEozVGRsRXNKX0Nia21qTHVVQTk3alJobkFoYXhQd1Z1Z2ZTOEhqOGNWZkHSAYcCQVVfeXFMUGVSeUdnSXpZaTFiT2huSmZzR1FTS0d6Y0NzSWx1dVRORENoRGJEdXdWRWpxeU5RN3pjdFJUc05nVFN2X0l6cThMRkMtVHdjR2Q4U09sd2NyOGpDY0ozdjhFQVI3YmFJV21UNW0xajBsY2E5Z3JQRVFtNFF3ZW9mNi1pb3p3NTlLRzQzVnc1b1VyYjdhcjJOeFpLS0NyZWtqSml3WW5TeWI3ODV5Q3JUUUtwZENGMGJfSExkRWdUaUlib3pEZ0Nualc5NGFzV3pnTk14c05qQWRuZmpNUDBHNnhxeExnTmZ5em1mUUZtYWtMd0IxYnFnRXY2d0xJeFRBZ1ppQ1F0QTA?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Drug Topics](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1wX
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [HCP Live](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWF0QzBOVjRGdFV4WHJqUVFpVU03SUhrUnZ5YllwanFOLXNzV3M1cGhOV1JQejJNUnY1cXZxdVIxeVBuTGhyaHNYd1VvMklVTnZHMVE4SmFpUnh5enlrSXktU1lGTk83UkRZRUFtbjhpR3hremNJemxVVFJBYktTUlVLcU85N2NqbUVyR3BLalhiQ2ZsSkRWZkZ6NDl3bEY0MWhYTExR?oc=5)
-
----
-
-### [Advance-HTN: Lorundrostat Lowers 24-Hour Blood Pressure in Hypertension - HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnpjdGFnRHBZLURITDIyYVc3RjE2NXNIWGg3SUFXVmd4VnRsdTdud0ZSdy1ZSlAxcVQ3ZkZtMFp2ZkJOYXZVdFp2M2hSUkZOb19MRXBGQUpLcy1ZQ1Q0aF9hQnB5UDdCQ1UwV2ZzUGNDS2x3TTZtT084VVlUSjBBNjlDbGg4YmlDZVJUN3pBUlNHVnVJWG0wbTBkZ3VKRnJC?oc=5)
-
-2026-12-22 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnpjdGFnRHBZLURITDIyYVc3RjE2NXNIWGg3SUFXVmd4VnRsdTdud0ZSdy1ZSlAxcVQ3ZkZtMFp2ZkJOYXZVdFp2M2hSUkZOb19MRXBGQUpLcy1ZQ1Q0aF9hQnB5UDdCQ1UwV2ZzUGNDS2x3TTZtT084VVlUSjBBNjlDbGg4YmlDZVJUN3pBUlNHVnVJWG0wbTBkZ3VKRnJC?oc=5)
 
 ---
 

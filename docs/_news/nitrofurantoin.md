@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nitrofurantoin News
@@ -111,6 +111,16 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPd
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+---
+
+### [Surviving 95.5% Methemoglobinemia: A Case Report of Severe Sodium Nitrite Poisoning](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
+
+2026-12-26 <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWX
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [GuruFocus](https://news.google.com/rss/articles/CBMivwFBVV95cUxORVBoc3FuSm1ONjN0RjI0T1pPX3YwUXdTUDBUaGoyUlRDSjFvUE5XUkM2Q0YxVjRzUzF0Y0VPNzZEc3g4QThubkE5SnJBWGx2TDNvLWlkalVTd0Y0MzR2ZGVFMlJfbXI5cE5SbTZxNlNBMVU0RzlfWlhvSXByYm9uMXRnSm1RYklsZ1lJSkZybVJQMHVIc2F0dW9RWlFSam9zQm5feHgxbmVuN09SNU5URkcwLV9YblpWMnlrUkNKMA?oc=5)
-
----
-
-### [Monte Rosa Therapeutics (GLUE) Jumps 17% as GEMINI-1 Gout Trial Enrolls First Patients](https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDliLTBpbWhoN3V1WTg0UnBNY0NMcEZzSFJOS3FMZ1haYnRxNTFDcWRDZzY5UklxY1ROSzZzTDdyTzNUWlVkR1pCdGJBSGhQRlpkckh3UU1GRDMwOE9ISkxQeVRMalY2NHIta2N5MDRTcDl2T000UkZweW5JNWVDQUl2eEpYU183eUtCbGc3dmJJSGhodF9FbXFLaVV6WU5rVjV3UFo3SExZUno2cVlXS0FSbmVmR2gtT09jNFln?oc=5)
-
-2026-12-10 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDliLTBpbWhoN3V1WTg0UnBNY0NMcEZzSFJOS3FMZ1haYnRxNTFDcWRDZzY5UklxY1ROSzZzTDdyTzNUWlVkR1pCdGJBSGhQRlpkckh3UU1GRDMwOE9ISkxQeVRMalY2NHIta2N5MDRTcDl2T000UkZweW5JNWVDQUl2eEpYU183eUtCbGc3dmJJSGhodF9FbXFLaVV6WU5rVjV3UFo3SExZUno2cVlXS0FSbmVmR2gtT09jNFln?oc=5)
 
 ---
 

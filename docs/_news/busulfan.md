@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Busulfan. 10 predicted indications."
 permalink: /news/busulfan/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Busulfan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Busulfan?">
-<strong>Busulfan</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Busulfan</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Busulfan with the latest hea
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [5 Skincare-Infused Foundations That Fade Fine Lines and Age Spots - Woman's World](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1RuZzFUN2RCZDFvaUtxTDFnSVQwZWlsQ3FSdENYRjdBSHZLZWM5alltcGlTN0Z0dzNEUlh6ZXNzR01fbmdIQnBDbVAzNjI5ZFZ0bmg5cGJpLWNnSDdwd2t4MTlxVklGUlhXdDFGLXhuSHlqWU1wQkFYWmt3V1NjUGFsbHQ3Rk0yNk5uWVliWFp0OFdtSV9xSUhpT0htQlFVaWp3ag?oc=5)
 
@@ -111,16 +111,6 @@ Source: [Real Simple](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFBiU
 <span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L1)</span>
 
 Source: [HealthDay](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVZnTXRJUzFMUUFRT2dpNHFidUZyTDA1MmtNVjRWOU5vcGR1SzRDRUhUcDlFWmlFU1daVTJudTdxbHd1bENXVEt6UVVPOU5ZYXRNcHRDdjZqWWVWdWlIeHRJRmZvRUVWYk9YYllCVVFGZjZXNG9FQ1pOZGxJZ0ZQancxRjluOUYyVkZIQlJ0RVpueGJfLWM5bXIxcVdOdThFa29KTEJPekhuanp5VVZPb2hrX2pYTE1OVUtCRg?oc=5)
-
----
-
-### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hiv</span> <span class="news-indication-tag">HIV infection</span>
-
-<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L3)</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 
 ---
 

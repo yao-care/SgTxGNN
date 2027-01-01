@@ -3,9 +3,9 @@ layout: default
 title: "b-cell lymphoma (b-cell neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about b-cell lymphoma (b-cell neoplasm). 10 articles, 2 related drugs."
+description: "Health news about b-cell lymphoma (b-cell neoplasm). 11 articles, 2 related drugs."
 permalink: /news/b-cell-neoplasm/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # b-cell lymphoma (b-cell neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about b-cell lymphoma (b-cell neoplasm)?">
-<strong>b-cell lymphoma (b-cell neoplasm)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>b-cell lymphoma (b-cell neoplasm)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “b-cell lymphoma” and
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [UTSW team identify mitochondrial protein FAM210A as drug target in B-cell lymphoma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0l4WjlnakItUV9ZTnhMNi10WTJ6aXRiNXNfdzQxWnpSZ3Zlb3hseldVVVVpWG9OaE5mdHRtajBtUVF2ck5WcG5JS0VLZ0FGSlRyb1oxbmNkbG9CazlkZjlFXzJ5UzljUDdLa05UUlNaSk9heGhUM282TjhvUHN0LXhEUklFX2g3Q0ZV?oc=5)
+
+2026-12-29
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0l4WjlnakItUV9ZTnhMNi10WTJ6aXRiNXNfdzQxWnpSZ3Zlb3hseldVVVVpWG9OaE5mdHRtajBtUVF2ck5WcG5JS0VLZ0FGSlRyb1oxbmNkbG9CazlkZjlFXzJ5UzljUDdLa05UUlNaSk9heGhUM282TjhvUHN0LXhEUklFX2g3Q0ZV?oc=5)
+
+---
 
 ### [Miguel Bronchud: End of Methotrexate for CNS Prophylaxis in Diffuse Large B-Cell Lymphoma?](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBcFBKSEN6aEgxa2dIUW1zS1Axc1NMeG1TbW1iQjlBT3dOMi1LdXpFNWdaeUVzMVcwckJEdVdkVlRLbTlEOXAyQjV4QkJpVWstT251WlVOdHh6ZGZaOWF6NUtR?oc=5)
 

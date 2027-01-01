@@ -3,9 +3,9 @@ layout: default
 title: "hyperuricemia (gout) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hyperuricemia (gout). 38 articles, 13 related drugs."
+description: "Health news about hyperuricemia (gout). 36 articles, 13 related drugs."
 permalink: /news/gout/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # hyperuricemia (gout) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about hyperuricemia (gout)?">
-<strong>hyperuricemia (gout)</strong> currently has <strong>38 news articles</strong> and 13 related drugs.
+<strong>hyperuricemia (gout)</strong> currently has <strong>36 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,7 @@ This page brings together the latest health news about “hyperuricemia” and l
 </ul>
 </div>
 
-## Related News (38)
+## Related News (36)
 
 ### [Hyperuricemia is significantly associated with elevated carotid intima-media thickness in adolescents](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
 
@@ -334,22 +334,6 @@ Source: [Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaT
 2026-12-02
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTFBrLTgyMHFzc0s5MGx0aE5NamZKaE5NSVlXNktwejJUY2JCdmFDbFR4bEl0ZElCc3c5QU5BVHB6RXkzMTVER1hWZ0hFWXlwZWxUek5qb2hKbXJqS0s3NjBGRDl4UVplN2xCbGxTOTZFbUNEVnQ1?oc=5)
-
----
-
-### [Eating only vegetables and broth from hot pot can still trigger an acute gout attack: Why?](https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3B0cldvZmJXN3NNNngzSTRBRHAydW02bllFQ2s1N2gtRUNyNmc3cTE3RF93Zl9laUtSdUdjaUg3N0RfSlpBaVVYN2E5cWtpTFdTZmxVQm0yaC1FNzhENHhXQ0RybHhlSEdTalpwcnkwMmZEVUYwQUtxcDBnRUg5Yw?oc=5)
-
-2026-12-02
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3B0cldvZmJXN3NNNngzSTRBRHAydW02bllFQ2s1N2gtRUNyNmc3cTE3RF93Zl9laUtSdUdjaUg3N0RfSlpBaVVYN2E5cWtpTFdTZmxVQm0yaC1FNzhENHhXQ0RybHhlSEdTalpwcnkwMmZEVUYwQUtxcDBnRUg5Yw?oc=5)
-
----
-
-### [The dal dilemma for high uric acid, explained - The New Indian Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3NsWXNKaVdxVHF3SmViVXZ1a1JmWlVhRVNqT3BoNzVoQ281VFhlR0Q0VkRyT0gyczZIS0RXbVZtcWRDQ1dCNzhJVkxFQm50UTdFcXdDV1NyQTV1c01NUTJzamVHWXBMbUVVTC1KN2RWaDZ4eThidzVuTU1KTGE1cXMtUWFyWXNmajAzM0JqYUNtemszVnpBeWM4SXplMWFxTUdpOXdfRdIBtAFBVV95cUxQeFp5SmNZbVdCR1BtaW5kOF90YkxqUnR6bnFJVGp1RVZYTWhBN0lTeXhlT0ZNWDY3QnBEdWFDRS01VVZSQ2NCWnIzdGlteEYxSDlLbGxjVjVoaEpvRzVYczhqOVBiN2tjdjJNYnNfbmZXVi0zb19GZE0yZ1hXbTlWdTFVZHU0N2RlS3BhNm5MU1Rtb2gxVGhKQm0yRnhudXRqNV9hZ21HSEl1aGVfN2JQaHk4SzA?oc=5)
-
-2026-12-02
-
-Source: [The New Indian Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3NsWXNKaVdxVHF3SmViVXZ1a1JmWlVhRVNqT3BoNzVoQ281VFhlR0Q0VkRyT0gyczZIS0RXbVZtcWRDQ1dCNzhJVkxFQm50UTdFcXdDV1NyQTV1c01NUTJzamVHWXBMbUVVTC1KN2RWaDZ4eThidzVuTU1KTGE1cXMtUWFyWXNmajAzM0JqYUNtemszVnpBeWM4SXplMWFxTUdpOXdfRdIBtAFBVV95cUxQeFp5SmNZbVdCR1BtaW5kOF90YkxqUnR6bnFJVGp1RVZYTWhBN0lTeXhlT0ZNWDY3QnBEdWFDRS01VVZSQ2NCWnIzdGlteEYxSDlLbGxjVjVoaEpvRzVYczhqOVBiN2tjdjJNYnNfbmZXVi0zb19GZE0yZ1hXbTlWdTFVZHU0N2RlS3BhNm5MU1Rtb2gxVGhKQm0yRnhudXRqNV9hZ21HSEl1aGVfN2JQaHk4SzA?oc=5)
 
 ---
 

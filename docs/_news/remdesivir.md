@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Remdesivir. 6 predicted indications."
 permalink: /news/remdesivir/
-last_modified_at: 2026-12-17
+last_modified_at: 2027-01-01
 ---
 
 # Remdesivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Remdesivir?">
-<strong>Remdesivir</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
+<strong>Remdesivir</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Remdesivir with the latest h
 <p><a href="{{ '/drugs/remdesivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (1)
 
 ### [Infant’s cholesterol normalized after transplant in single HoFH case](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
 
@@ -47,16 +47,6 @@ This page combines the AI-predicted indications for Remdesivir with the latest h
 <span class="news-basis">Link: “HoFH” → predicted indication “homozygous familial hypercholesterolemia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
-
----
-
-### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hiv</span> <span class="news-indication-tag">HIV infection</span>
-
-<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 
 ---
 

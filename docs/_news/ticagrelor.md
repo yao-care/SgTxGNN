@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ticagrelor. 9 predicted indications."
 permalink: /news/ticagrelor/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Ticagrelor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Ticagrelor?">
-<strong>Ticagrelor</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Ticagrelor</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ticagrelor with the latest h
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [May-Thurner Syndrome in a Patient with Large Uterine Fibroid: Case Report and Literature Review - Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbDZMWHk2QTloYkZfRjNwRW5hbkQ2RXhYT0dZd2VWRDFhNFg5OXRwSHdOVFpQNnlsSWl5QzF2Ql8wWG5EbEZMMFY3U1oxWlBrYmgtNUdPSjZZdjVIWmZHelExY1hXRV93VVhZdmpmWFB6TjUyVjlJNGRvUG5xeVVSRTg2azdJUXo4ZTAzTEtyU1dHZkJ1TERlMDlSdFl6ejVlSXliT3hwTGNqeEtnSWNLN01CMW5JV2VhQjhCbnNnc3B5RzhZSEdUMjdxUHM?oc=5)
+
+2026-12-28 <span class="news-indication-tag">may-thurner syndrome</span>
+
+<span class="news-basis">Link: “may-thurner syndrome” → predicted indication “May-Thurner syndrome” (L5)</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbDZMWHk2QTloYkZfRjNwRW5hbkQ2RXhYT0dZd2VWRDFhNFg5OXRwSHdOVFpQNnlsSWl5QzF2Ql8wWG5EbEZMMFY3U1oxWlBrYmgtNUdPSjZZdjVIWmZHelExY1hXRV93VVhZdmpmWFB6TjUyVjlJNGRvUG5xeVVSRTg2azdJUXo4ZTAzTEtyU1dHZkJ1TERlMDlSdFl6ejVlSXliT3hwTGNqeEtnSWNLN01CMW5JV2VhQjhCbnNnc3B5RzhZSEdUMjdxUHM?oc=5)
+
+---
 
 ### [Right Heart Thrombus in Transit Revealed by Echocardiography in Bilateral Pulmonary Embolism: Echocardiographic Resolution During Anticoagulation Alone](https://news.google.com/rss/articles/CBMimAJBVV95cUxPekdpVVYyb0NYMUQ2RGVyM0FMeEVfamV3dHhxX1E2QjJSY3NoUmJsNTlqZUpMS1lTUzZxdE5uWl8xRFJpQ0NFbDRSZWtBdnYtUjNRanpCekJ4bGtJY3NrV3U3Mmh1VlJEZThuSm0xM1VPaldfWnJBX3RHZnlWbGJWeHR1Q054WHNNeFpSaVpyT0R6ZWZycXJ5RklqaXJlNk1pZFpibS1JcVM3aDV0MVRadUsxQlJtTTNTNzZTVFFzenI2UlItSVdlWFhOcTlNZWV6a2F1dXpGY05UOGRLaGVvWENWRExtdEo1ejM2TWlKVW13aGQ3M3VLeDM1UzJVdHlxUXNXUjVGN3Jodl9aRDZuOUk4MTdISlFo?oc=5)
 

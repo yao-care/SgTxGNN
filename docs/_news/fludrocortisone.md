@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludrocortisone. 8 predicted indications."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Fludrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>31 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <li>spinal cord dermoid cyst</li>
 <li class="indication-matched">dermoid cyst of ovary<span class="indication-tag">📰 ovarian teratoma</span></li>
 <li>disease of orbital part of eye adnexa</li>
-<li class="indication-matched">eye disease<span class="indication-tag">📰 eye diseases</span></li>
+<li class="indication-matched">eye disease<span class="indication-tag">📰 eye conditions</span></li>
 <li>disease of orbital region</li>
 <li>exostosis</li>
 </ul></li>
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (31)
 
 ### [Johnson & Johnson Acquires Ollin Biosciences to Accelerate Eye Disease Treatments - World Business Outlook](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0I4ZmxzU1BETFN4di1Yai1CM3UwWEtWU3dianJXSjI3V1BTRDRXNFZUYndxRFozazlsa2VjdVBVcGV2SXJ4M3RVVzNFSzcyelpZbU1wZGZGaGRVNmpUQWt6NzJBYS12cXpRWW1GYXlWUkJuNzA5MVlQYUl0dENhVEF2UVJHcTczUUxCejY5LU5mUk1lRkkxcUd2eVVkcU8wZFl2emFYc24xMHdXMjBnbDl6Zw?oc=5)
 
@@ -349,26 +349,6 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ
 <span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
 
 Source: [North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
-
----
-
-### [Review synthesizes monoclonal antibody evidence and monitoring for immune-related eye diseases](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOejltblloR3hTMjRPcXAybGs1RHJVdTh6MDdnbXFHek9yWTh3emtuS3JGcjZIaWs1NUozRkdHMUJQNVBUcUdfaERVYkdyWFl6b3BrNzRheVpDbGN5LXFXSmZSenBIZ01CVXRmY3dBNi1tcUlnU2NubVhIUmJ2UDVXM3E2VjhiZFFXMlYxQW02c0x0Tk5qWWJBSkJHaEdXd1owTHY4WEYxOVBRR3dDYjZGYnpMZndiek95SWNz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">eye diseases</span>
-
-<span class="news-basis">Link: “eye diseases” → predicted indication “eye disease” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOejltblloR3hTMjRPcXAybGs1RHJVdTh6MDdnbXFHek9yWTh3emtuS3JGcjZIaWs1NUozRkdHMUJQNVBUcUdfaERVYkdyWFl6b3BrNzRheVpDbGN5LXFXSmZSenBIZ01CVXRmY3dBNi1tcUlnU2NubVhIUmJ2UDVXM3E2VjhiZFFXMlYxQW02c0x0Tk5qWWJBSkJHaEdXd1owTHY4WEYxOVBRR3dDYjZGYnpMZndiek95SWNz?oc=5)
-
----
-
-### [Case Report Profiles Rare Gastrointestinal-Type Adenocarcinoma in an Ovarian Teratoma](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMzJpTk1DNmdTcGxURXpYUDNjUFZSRHBvM0RBd3lMVE5GZkw2djE2Y05zSFJEeFM4ZUhsYXNoNU5uVkFmZ3hIaFR3THRTQjhNSU9kRnlfUDg0eGhYbmpuT29DVTZBa3VybURkZy13Y2VIMFRDR2pQanBybmkzTmZRa2lwaXNXZGhPZ1dUVEJ2OGZqQjQ1bjNOSlphQlRLNTItVjNlcHVSbFlKTURpNkdv?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ovarian teratoma</span>
-
-<span class="news-basis">Link: “ovarian teratoma” → predicted indication “dermoid cyst of ovary” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMzJpTk1DNmdTcGxURXpYUDNjUFZSRHBvM0RBd3lMVE5GZkw2djE2Y05zSFJEeFM4ZUhsYXNoNU5uVkFmZ3hIaFR3THRTQjhNSU9kRnlfUDg0eGhYbmpuT29DVTZBa3VybURkZy13Y2VIMFRDR2pQanBybmkzTmZRa2lwaXNXZGhPZ1dUVEJ2OGZqQjQ1bjNOSlphQlRLNTItVjNlcHVSbFlKTURpNkdv?oc=5)
 
 ---
 

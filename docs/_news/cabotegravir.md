@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabotegravir. 5 predicted indications."
 permalink: /news/cabotegravir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Cabotegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Cabotegravir?">
-<strong>Cabotegravir</strong> currently has <strong>50 news articles</strong>, with 5 predicted indications.
+<strong>Cabotegravir</strong> currently has <strong>48 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Cabotegravir with the latest
 <p><a href="{{ '/drugs/cabotegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (50)
+## Related News (48)
 
 ### [Nurse-Led Hypertension Care Improves BP Control in Nigerian Patients With HIV](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHlZX3QtMGtMTnhQb21QR0ZxbHdzRVhZN3NMTXlOTDlfWWNaYS1BcVFMVjBaWG56am4xRGZEZ1R5TFd5SjlyWExMWVVkV29ucEdDdllLeVhNLVgyNGpfUFB2b0llanhSdzBXZk5yMnJ6blBLN2FlRjdBT051UUpTblZMWGZmVzBQcTluZHVnYUtlNmNrel9TMTZEQnQ?oc=5)
 
@@ -516,26 +516,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUtuOW
 <span class="news-basis">Link: “hiv” → original (approved) indication</span>
 
 Source: [Newsweek](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWVlT1BHN2EySlZQdTc1ODNWTUlPbDROR25ZWGUza21zWTJvOTNfYm52NnFYNmVrYU1MZGJxQndLV3dCOW9CSDhuTjlicGRnelRFdVJpM25maEQ3QkFzTk10Z1U3dko2cEhEbTlweUxmek1VSkVRclJfbi1xTmc0QVRrWGVIRmFWcGpqVHFfZ3hsX1VEeTNNVFBzdWs?oc=5)
-
----
-
-### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hiv</span> <span class="news-indication-tag">HIV infection</span>
-
-<span class="news-basis">Link: “hiv” → original (approved) indication</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
-
----
-
-### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
 
 ---
 

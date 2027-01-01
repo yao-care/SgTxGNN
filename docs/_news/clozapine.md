@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Clozapine News
@@ -53,6 +53,16 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWR5dEdpZ
 
 ---
 
+### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1dFT29SYTJWSGJ1VFF5TkxlR21SdnRLMlRoeDE2SGs1cnFlUDNfdm5Cci0wM1VwTXVIREE1TjFyc2ZtVmMxQnQtWEc3LWx5eTZWVHVUb1RmRWV2aWRMNWtEOUFxb2tXdU1hQ25SdmdoWlJPLUpzU1JmLWNWSWo2QlNENHlucHZEYzh1SE0zeXFLdFZibVdFeGRMaVhkYkJyc1VIYjNDdHE5QUJya25MZ3pDa2NvdXNudFhOb0h3RmIyS0lBcUIwTElrWQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L2)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1dFT29SYTJWSGJ1VFF5TkxlR21SdnRLMlRoeDE2SGs1cnFlUDNfdm5Cci0wM1VwTXVIREE1TjFyc2ZtVmMxQnQtWEc3LWx5eTZWVHVUb1RmRWV2aWRMNWtEOUFxb2tXdU1hQ25SdmdoWlJPLUpzU1JmLWNWSWo2QlNENHlucHZEYzh1SE0zeXFLdFZibVdFeGRMaVhkYkJyc1VIYjNDdHE5QUJya25MZ3pDa2NvdXNudFhOb0h3RmIyS0lBcUIwTElrWQ?oc=5) · [International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
+
+---
+
 ### [New Jersey Bill Would Let Drivers With Autism, Tourette's Flag Officers With Blue Envelope](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5)
 
 2026-12-30 <span class="news-indication-tag">Tourette's</span>
@@ -80,6 +90,16 @@ Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q
 <span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [New Jersey Monitor](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5)
+
+---
+
+### [Woman having manic episode becomes aggressive at home, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlBnNklCT0M3YXF0LXZMQWVydVhXcVJ0bjZfS3NLLWxnQXVhTDhKRm1fT1FBQnQ4UlYxZHFBcDcyeFRnQi1UQk5CcmhteVhLUTBOc0ZBZlNmVGxueEk2MHNjSzQxRnZPNWFhLXpoOC1wUHVnT2JST1hWalhOdlBsalE4TzNLWFJyVnlhbmNELTJTNkR0ajJRMFNUeUFaWEx3UFhrVnBaSVdDaDhYaldHUHBROC1ocVhFeFh5SHl3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L2)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlBnNklCT0M3YXF0LXZMQWVydVhXcVJ0bjZfS3NLLWxnQXVhTDhKRm1fT1FBQnQ4UlYxZHFBcDcyeFRnQi1UQk5CcmhteVhLUTBOc0ZBZlNmVGxueEk2MHNjSzQxRnZPNWFhLXpoOC1wUHVnT2JST1hWalhOdlBsalE4TzNLWFJyVnlhbmNELTJTNkR0ajJRMFNUeUFaWEx3UFhrVnBaSVdDaDhYaldHUHBROC1ocVhFeFh5SHl3?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0t
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXM1MzBFTDB0MXBMNjRxRkdKajVuSWVmQVJTNWJ4QW16TTB4MnlLMzV2dzNkTFFvMWNBcF8wOUJVRldfZVQ0RHBDN0p0SFhDeWIzbUtsSDFZU1gxSnJIWkowak9rcjZmY1c4MnpZc05ROG1YX1Z0b0RiVlVVRmJseTZwNFVuWThKWnRyQTdOZFBiTDZ5dzNnWElBdmJuc2xsQjFr?oc=5)
-
----
-
-### [WA expands ADHD training in bid to cut wait times - The West Australian](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOU5fMEdWWlUtZE5CcjRsOGV0Z0lmemxiVzI3bGoxZUJOVWdJX2FZcml5OEhmNjJGazlWSXpKQ3RfZTNMV2hpdGFSMDZ2WWNCOFk2OFJaYjB6YzB5OUdRbFJlQURObUNuT3ZrNHdObHlmY0daV1dQQnhTZ3ozZVBuZE5CMW9zWU9iNUZ0aVhCU1ZwVW5JWGl3bWxOQXgwWTViRXN3Zk5nNU8zUFFEbmNsYlFuUUxuRWdnWTRBbUpmeWtPdzVwQmc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [The West Australian](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOU5fMEdWWlUtZE5CcjRsOGV0Z0lmemxiVzI3bGoxZUJOVWdJX2FZcml5OEhmNjJGazlWSXpKQ3RfZTNMV2hpdGFSMDZ2WWNCOFk2OFJaYjB6YzB5OUdRbFJlQURObUNuT3ZrNHdObHlmY0daV1dQQnhTZ3ozZVBuZE5CMW9zWU9iNUZ0aVhCU1ZwVW5JWGl3bWxOQXgwWTViRXN3Zk5nNU8zUFFEbmNsYlFuUUxuRWdnWTRBbUpmeWtPdzVwQmc?oc=5)
-
----
-
-### [More WA GPs Train to Deliver ADHD Care - Mirage News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1tYmNrSlhtZlVTVElubTB5elhNa2dadTVpTm9nZjhacTVFbzVmVkIySi0tVDJDazlEOEx5ckVSZHRFbl8tRWMwWUt1UEFHak5IU013Mnpla3FRQ2s5ekVheUhldDROSjhlZm5oNTdyTVZsMzk1Nzd1aTc0dk9kbXM?oc=5)
-
-2026-12-13 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1tYmNrSlhtZlVTVElubTB5elhNa2dadTVpTm9nZjhacTVFbzVmVkIySi0tVDJDazlEOEx5ckVSZHRFbl8tRWMwWUt1UEFHak5IU013Mnpla3FRQ2s5ekVheUhldDROSjhlZm5oNTdyTVZsMzk1Nzd1aTc0dk9kbXM?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 36 articles, 2 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 39 articles, 2 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>39 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (36)
+## Related News (39)
+
+### [South Korea to Cover Blood Cancer Drug Costing 25 Million Won a Month](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DWXZZcUhrS3owUzFzT1k3RHZlSC0yajJ6Z2E5YXlUTzkzckRPS3l2TUhJYkNTcG9vaUlLRE16ZzI0YlJLcUVUZFN0WQ?oc=5)
+
+2026-12-31
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DWXZZcUhrS3owUzFzT1k3RHZlSC0yajJ6Z2E5YXlUTzkzckRPS3l2TUhJYkNTcG9vaUlLRE16ZzI0YlJLcUVUZFN0WQ?oc=5)
+
+---
+
+### [BDR Pharma launches blood cancer drug Ibrutinib generic](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM2NSMHV1MV83MEhWWWhCU01CNVVoN1V0bk1vQlRNR3Z2cVdCMHhEdTlkVWZJamxETF9fT2gwVU1jZEVZdzBPQ0R0R1NCZ0hsTlNvYlZVMWxJVkxta1ZicHlCdmN2U3JQLUdPRkVUQmg4ZmVfR3ZlT0hsNG9WeGZ4M2tHQ2ZTMmtUT0I4cW9xbzNvdk5lYVUtOGo1RWQxWk42SHF4aHUxbzl3QzM1Skt2dGtKeHV1bnBwcHRmU0ctNVBHQTkyaUtJdVJNQmZHWjEtWnpCd2MwZXdWQdIB3wFBVV95cUxONk5HbjdEcUV6dFgzY2JRc01LN3NINlh3LXhPMTNSdjJMV0ZXQ1FXdl9tVjFMWGdyYVZfV3dqWXVGSVRtQkZqNkg4MHVUNUZDc0FKeVd5NkJHWmJJbXNFUEdTNmk4WnlleTdpZlNobmJ2QUhCWWJQcGpFWVZDLUpHd3Z0UE9kTk5xY1RQdDQ2T29FNzhCR2JmTGVsWEdXQnJ5ZlZ5VUNuNFpIdDRGTHZaekxRWlpYSi1LekxqMUdNa1UyOTJVXzRXVnh3dUVMdE9GaGR4VGJkM0RRZndoMWlJ?oc=5)
+
+2026-12-30
+
+Source: [ETPharma](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM2NSMHV1MV83MEhWWWhCU01CNVVoN1V0bk1vQlRNR3Z2cVdCMHhEdTlkVWZJamxETF9fT2gwVU1jZEVZdzBPQ0R0R1NCZ0hsTlNvYlZVMWxJVkxta1ZicHlCdmN2U3JQLUdPRkVUQmg4ZmVfR3ZlT0hsNG9WeGZ4M2tHQ2ZTMmtUT0I4cW9xbzNvdk5lYVUtOGo1RWQxWk42SHF4aHUxbzl3QzM1Skt2dGtKeHV1bnBwcHRmU0ctNVBHQTkyaUtJdVJNQmZHWjEtWnpCd2MwZXdWQdIB3wFBVV95cUxONk5HbjdEcUV6dFgzY2JRc01LN3NINlh3LXhPMTNSdjJMV0ZXQ1FXdl9tVjFMWGdyYVZfV3dqWXVGSVRtQkZqNkg4MHVUNUZDc0FKeVd5NkJHWmJJbXNFUEdTNmk4WnlleTdpZlNobmJ2QUhCWWJQcGpFWVZDLUpHd3Z0UE9kTk5xY1RQdDQ2T29FNzhCR2JmTGVsWEdXQnJ5ZlZ5VUNuNFpIdDRGTHZaekxRWlpYSi1LekxqMUdNa1UyOTJVXzRXVnh3dUVMdE9GaGR4VGJkM0RRZndoMWlJ?oc=5)
+
+---
+
+### [BDR Pharmaceuticals launches generic Ibrutinib for blood cancer indications - ET Manufacturing](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaXQ0S2otRjM3T2VCUVdoMU00N3lGdjFqMXR6TmF4RzVxcmpBVzc1SGJhMVZSUXpaU0VtTjdBLWN3V2FDQ1o5TjBvOUk3S1NOeGJiYm5Eb1BmaXpNckRYaXZxWEZpRGo2MVJiWDRfV0xxbG1rNkpJYmtOUmd0RVp0c3hXNklCb1R4ZllzRmN1UEFldDlDWUh4dEx2X0JqUm52SW5sMHpoN1M0dE44dDFuNmJHem95dHpPUElVeFB5LVdCdjhmLS1KLVl5ejBNZ1NDYVhIM0lpOTJWMDd3bk9ua29OWnEwb0dZRmJF0gHwAUFVX3lxTE9xZ1FGMFllVElGMS1yQzBjeEFoVE9Lb1JsS2Z5TnNNbUJQQXQ0aTRVckZUVHowbW5OUmpYX09FVHl6cl84VEYyajRwRnNzcHRPVkFodnplbGR5cEw2ZHdRYWVSZXlSRDdGRUNLOGFsS0xXQ1ZZZXU0WGp0bTVudjdNa2xILUg2VFd0UzFJdDBJUHF4VDlQWDJGTXZXYmtyck1lU3JRczN1Q3lyQ0E4N1hVRWZuaU5JckZWeEJ0UmlZTzkxd0p1Y2ZtUGhzZnQ2dUFvVEg2WTVJVjBEbFBBa1hFYzJaekoyaktSSVZWSnl2Sg?oc=5)
+
+2026-12-29
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaXQ0S2otRjM3T2VCUVdoMU00N3lGdjFqMXR6TmF4RzVxcmpBVzc1SGJhMVZSUXpaU0VtTjdBLWN3V2FDQ1o5TjBvOUk3S1NOeGJiYm5Eb1BmaXpNckRYaXZxWEZpRGo2MVJiWDRfV0xxbG1rNkpJYmtOUmd0RVp0c3hXNklCb1R4ZllzRmN1UEFldDlDWUh4dEx2X0JqUm52SW5sMHpoN1M0dE44dDFuNmJHem95dHpPUElVeFB5LVdCdjhmLS1KLVl5ejBNZ1NDYVhIM0lpOTJWMDd3bk9ua29OWnEwb0dZRmJF0gHwAUFVX3lxTE9xZ1FGMFllVElGMS1yQzBjeEFoVE9Lb1JsS2Z5TnNNbUJQQXQ0aTRVckZUVHowbW5OUmpYX09FVHl6cl84VEYyajRwRnNzcHRPVkFodnplbGR5cEw2ZHdRYWVSZXlSRDdGRUNLOGFsS0xXQ1ZZZXU0WGp0bTVudjdNa2xILUg2VFd0UzFJdDBJUHF4VDlQWDJGTXZXYmtyck1lU3JRczN1Q3lyQ0E4N1hVRWZuaU5JckZWeEJ0UmlZTzkxd0p1Y2ZtUGhzZnQ2dUFvVEg2WTVJVjBEbFBBa1hFYzJaekoyaktSSVZWSnl2Sg?oc=5)
+
+---
 
 ### [Vandolph Quizon's daughter Quira has let go of her hair as she currently battles lymphoma, a type of blood cancer.
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Olanzapine News
@@ -93,6 +93,16 @@ Source: [Straits Times](https://www.straitstimes.com/singapore/health/as-society
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ0pxd0xJa0hNUTRHbUE3cFNZS0dWQmQ1TVI3eDVZLW90OGt4bXpTalJRbk0tN2NSWmN2TUFZT2lCQVljNHNpcmtHRWFIUU5oMHB1SUVIV1ZFRlV2cURzVEtkR2NJeXFndGxiMjBTcm1TWWROUTZkNkFBOFRkMllKWTdLel9DdjhiQXJXUHhuemxFR094enFzUWE1S1E5R1JVaVFNQkhTVmJScWRDNEtvdFRBMEctRHB1RzRGTlV3WlQyRGtaN3JEN0VkcXFJQkJl?oc=5)
+
+---
+
+### [Female with mental health crisis restrained near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOFhjaWhFSmhhRFF5bV9qSG1mblFveWNLRlktOTBBMkxUTVhlRWVXeEpTeGh3WTU3Sy1uOHNWc3JrbElaTkRTelBtQXl2Yl9fZW1wbVJMZjlmaTI3ZHJILUp6dldpS0FnenlkeDhpeTJJMnV6RnBJX0h1X2U4a0M2QUpIOGMxcXN2dUNYdzdoREp1QjlhOHZvbUY1RVZTUUllNklDZ3RoZXQzb0lnVlZTbXVrVFl1aG1HTjJHVjNONWhyZUcyMTh0Tk1HMUdNMkoxSEdr?oc=5)
+
+2026-12-28 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOFhjaWhFSmhhRFF5bV9qSG1mblFveWNLRlktOTBBMkxUTVhlRWVXeEpTeGh3WTU3Sy1uOHNWc3JrbElaTkRTelBtQXl2Yl9fZW1wbVJMZjlmaTI3ZHJILUp6dldpS0FnenlkeDhpeTJJMnV6RnBJX0h1X2U4a0M2QUpIOGMxcXN2dUNYdzdoREp1QjlhOHZvbUY1RVZTUUllNklDZ3RoZXQzb0lnVlZTbXVrVFl1aG1HTjJHVjNONWhyZUcyMTh0Tk1HMUdNMkoxSEdr?oc=5)
 
 ---
 
@@ -523,16 +533,6 @@ Source: [The Times-Independent](https://news.google.com/rss/articles/CBMi4gFBVV9
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxQczdnSkFOcUw1eS1YRlNNQXRoN3Mwd0NKczg1aTk1SUU3S3FKVEJGV3NJam9sRV9vbmM5TWwtcnNHUk9oSzNTaUE4amt5OFR5WWtnQldZdjhZM2J4Q3o1d090QlJfWVE0cFZtaDFFczdTcGd3R0dYbXdpanZyejlpS2xn?oc=5)
-
----
-
-### [Mental health conditions contributed to more than 1 in 5 Mississippi pregnancy-related deaths - Tippah News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNd09xb0gxZ1ExdExmLUNHaGw5SFBZNnRjS1Y1YnBGbEtqdk9PbTlkY1Uzb01QYzVTRndSa3BsWUZ0M0lYY0MtRDRCVGJFNVZVNC1zSWhyRjZVZXg3SjdubXpBSWF0YjhFUURxQVdoNS1vbzViX1pNX3ZaQ3dZemUtOFVCLVJXZzdKOUhXV0hwajV2SXBUbzVjM2dCaFcxNGx6LWdJdFpaYVlaQnZ4U1NPaktld1lueS1zSUVYamlNUUtjOVdTel82SnR4TzBYVUU?oc=5)
-
-2026-12-23 <span class="news-indication-tag">mental health</span>
-
-<span class="news-basis">Link: “mental health” → original (approved) indication</span>
-
-Source: [Tippah News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNd09xb0gxZ1ExdExmLUNHaGw5SFBZNnRjS1Y1YnBGbEtqdk9PbTlkY1Uzb01QYzVTRndSa3BsWUZ0M0lYY0MtRDRCVGJFNVZVNC1zSWhyRjZVZXg3SjdubXpBSWF0YjhFUURxQVdoNS1vbzViX1pNX3ZaQ3dZemUtOFVCLVJXZzdKOUhXV0hwajV2SXBUbzVjM2dCaFcxNGx6LWdJdFpaYVlaQnZ4U1NPaktld1lueS1zSUVYamlNUUtjOVdTel82SnR4TzBYVUU?oc=5)
 
 ---
 

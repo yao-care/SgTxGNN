@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Hydroxyurea News
@@ -40,6 +40,66 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 
 ## Related News (50)
 
+### [Former FBI Agent John Connolly Dies at 86 After Melanoma Battle](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWFFN2NEZ3ZxUzlEN1pDWkNqdHQ5dklKNkVsZUZtUnR2aUwxTWJUV0lCR09SZzZPUUoxR1Q4MThzS0VELWRxY3NpUnF6LW0wZ29adE5VTjBucEhpRHN1YUFVY3ZKZ2JwVkdtSnAwRHVxYXBjVXllWkIyZ1ctd09ibzBSRS1lb1NKZ2h5b2E0dw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWFFN2NEZ3ZxUzlEN1pDWkNqdHQ5dklKNkVsZUZtUnR2aUwxTWJUV0lCR09SZzZPUUoxR1Q4MThzS0VELWRxY3NpUnF6LW0wZ29adE5VTjBucEhpRHN1YUFVY3ZKZ2JwVkdtSnAwRHVxYXBjVXllWkIyZ1ctd09ibzBSRS1lb1NKZ2h5b2E0dw?oc=5)
+
+---
+
+### [Moderna's melanoma shot cut recurrence 42% — and 2026's biggest stories were the ones nobody clicked - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PaWsxc0NNbzVQSHZYVC1GTVVjYnRUOEsta05EZFhlOHZqemNwakRIUnlOZzdrTTNrVHhpR3RETDIybWFYc2szN3NSMG5DSHhzRjZKcUt1SjRwS1U?oc=5)
+
+2026-12-31 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PaWsxc0NNbzVQSHZYVC1GTVVjYnRUOEsta05EZFhlOHZqemNwakRIUnlOZzdrTTNrVHhpR3RETDIybWFYc2szN3NSMG5DSHhzRjZKcUt1SjRwS1U?oc=5)
+
+---
+
+### [Merck (NYSE:MRK) Stock Slips Premarket as Futures Dip, With Melanoma Vaccine Under FDA Priority Review](https://news.google.com/rss/articles/CBMizwFBVV95cUxOeGRhQ1U1UC1iX0libFhta05ReGRrYXBoOHc4YXRGRTNLTVRxOTJHTXBJU01GOFdrOTR3dTUxUEp5LVlJMnR0VzdhazB3UmJURDVJRjRmVmprd3p6X1dPLWZJV0J4bUJKRm05NXFaeE1yenctbDN1QWNFZkdsc2NtYmFTSDR0Z1h6X2w1YXVLNm1oMUZ4WWJlbnNYU3Z1OW00OUduazdqM0w0cHRaRk1FSi0tVkFjajNxQzczOHl1SHcyODN1b19XZ1F4czhHWGM?oc=5)
+
+2026-12-31 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [kalkine.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxOeGRhQ1U1UC1iX0libFhta05ReGRrYXBoOHc4YXRGRTNLTVRxOTJHTXBJU01GOFdrOTR3dTUxUEp5LVlJMnR0VzdhazB3UmJURDVJRjRmVmprd3p6X1dPLWZJV0J4bUJKRm05NXFaeE1yenctbDN1QWNFZkdsc2NtYmFTSDR0Z1h6X2w1YXVLNm1oMUZ4WWJlbnNYU3Z1OW00OUduazdqM0w0cHRaRk1FSi0tVkFjajNxQzczOHl1SHcyODN1b19XZ1F4czhHWGM?oc=5)
+
+---
+
+### [Finding where breast cancer has spread: AI scans medical records to spot metastatic disease - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSUw3ZjcyZXRSQ19IVG5tNy03VVV5OXdnQ2RYNDNyeXNyemM3Y0s0R2dYdlN3RG4wdlk0SGdzYjM3NTJBcmV0R0U3aXJWSDZRWmo1V3FIM0NBaFVpOGdUVlV1UU5HNktIempUbzRRY0lPNDI0MkZkOGRSSmliSFU?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSUw3ZjcyZXRSQ19IVG5tNy03VVV5OXdnQ2RYNDNyeXNyemM3Y0s0R2dYdlN3RG4wdlk0SGdzYjM3NTJBcmV0R0U3aXJWSDZRWmo1V3FIM0NBaFVpOGdUVlV1UU5HNktIempUbzRRY0lPNDI0MkZkOGRSSmliSFU?oc=5)
+
+---
+
+### [Nerissa Balland, Stage III - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoV1d5Y2VaRkdyZEx1SGpEM0RteG5YZkN1RHVkek5uTVh2RVFUS0djWk85Y21iTzlhak1BRVh2WjZNNXU1R20zM2pwNzFUdGlyTUJNWDY4c21vczVZNXBEbl9pOFZLQnR4bkQwWjZoUzM3NVIyS0JjdlFHTmZkZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoV1d5Y2VaRkdyZEx1SGpEM0RteG5YZkN1RHVkek5uTVh2RVFUS0djWk85Y21iTzlhak1BRVh2WjZNNXU1R20zM2pwNzFUdGlyTUJNWDY4c21vczVZNXBEbl9pOFZLQnR4bkQwWjZoUzM3NVIyS0JjdlFHTmZkZw?oc=5)
+
+---
+
+### [Pfizer May Face Viagra Melanoma Lawsuits Next Year - Top Class Actions](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG1heTBWNzFnR3JCX29DZG1fV0M2MkhUMDJuaHJpQkdMdWViX3RNOE44MFZzUFFDYXg1X1pYQThWUjZiUHgxZlp5czhXNkpfT0ZkSzZaOVRQa1hCNEFfampiaDJ1QW5xQTllZFAwNlQ4cmo3YVRDbXBwQWRWMTJDSTVkaHpEUm44N2M2QmUtZEY3U2VBRlJlLVhZWXF6UFpOcHVxYWRVdmNsaVBfM2FHeVV3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG1heTBWNzFnR3JCX29DZG1fV0M2MkhUMDJuaHJpQkdMdWViX3RNOE44MFZzUFFDYXg1X1pYQThWUjZiUHgxZlp5czhXNkpfT0ZkSzZaOVRQa1hCNEFfampiaDJ1QW5xQTllZFAwNlQ4cmo3YVRDbXBwQWRWMTJDSTVkaHpEUm44N2M2QmUtZEY3U2VBRlJlLVhZWXF6UFpOcHVxYWRVdmNsaVBfM2FHeVV3?oc=5)
+
+---
+
 ### [When breast cancer appears to progress: recognizing pseudoprogression during treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -47,6 +107,36 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
+
+---
+
+### [J&J to carry out $5.5 billion settlement of baby powder ovarian cancer claims](https://news.google.com/rss/articles/CBMikgFBVV95cUxQckd6dWw5TE1hM0dJNEN3T1dtc0ZkLVF0R182SGIwWGMwSnR1STRGeXMyNGh4OG1HdEcxVlVObEZraUZibkF0MTM1Z0Q5WWdKWEZqWjNxNFo1em9PMXdGN1hXXzY3T2h5aGZLQjNvRDY2OXFaYzVEbmNnRzhoVi1uaVRIRDMwQWpWMFp5dTVkX09mZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMikgFBVV95cUxQckd6dWw5TE1hM0dJNEN3T1dtc0ZkLVF0R182SGIwWGMwSnR1STRGeXMyNGh4OG1HdEcxVlVObEZraUZibkF0MTM1Z0Q5WWdKWEZqWjNxNFo1em9PMXdGN1hXXzY3T2h5aGZLQjNvRDY2OXFaYzVEbmNnRzhoVi1uaVRIRDMwQWpWMFp5dTVkX09mZw?oc=5)
+
+---
+
+### [UM study finds antimalarial drug can suppress melanoma growth and spread - The Macau Post Daily](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxSWhVOUlmYWtxZjVIV2RyZXhkUnRQSVhVTE8wWnk2Zlc0dGhnMWMtNktkOVFjWVNQLXllbG1YMWdQU2k4RTRfcVFVdVFxR2lQOWd3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [The Macau Post Daily](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxSWhVOUlmYWtxZjVIV2RyZXhkUnRQSVhVTE8wWnk2Zlc0dGhnMWMtNktkOVFjWVNQLXllbG1YMWdQU2k4RTRfcVFVdVFxR2lQOWd3?oc=5)
+
+---
+
+### [Thriver, survivor, and pre-vivor: 3 sisters deal with a family history of breast cancer - 6abc Philadelphia](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGh2Z29VMGtmY1puQklNeXUyQzRwdVR0N3NEVS04VGdFSm5SRi1WdTI4UUZZdUoteTd3TW5lTy03UUY2UEljX24yTmlJeFljSFVIb0tGRzJGRVpvRkJmM1F6dnFYNTlUaEkyYVVLTEdsWGxxTXJKdFkxOVQ4XzVkazJOMWI3NFNFVnJDMnJJLXpzUHBHM0lvQ1ZWNmdxWTRYN0FuV9IBqgFBVV95cUxOQjlvbkQwMUYwNmdjd1ByOWVxdEF2cnF0X0lrOGR5cE1hQTdkcTE1RldpdUJiMjI5dldqZXJ4UFk0bzB4RzhqemNqSGpwQVJ5YmtfSUpfR3o0NmNyLUdjM3doQjFNNG5vQ2lWTDNuRWpxSndCN20wZFRjc1FPc05CRWtTbnhlZDRDYnBEanRhWEhTOEU0MUFraGsxeGJVUV9ZdGNjR0RqT3lTZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [6abc Philadelphia](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGh2Z29VMGtmY1puQklNeXUyQzRwdVR0N3NEVS04VGdFSm5SRi1WdTI4UUZZdUoteTd3TW5lTy03UUY2UEljX24yTmlJeFljSFVIb0tGRzJGRVpvRkJmM1F6dnFYNTlUaEkyYVVLTEdsWGxxTXJKdFkxOVQ4XzVkazJOMWI3NFNFVnJDMnJJLXpzUHBHM0lvQ1ZWNmdxWTRYN0FuV9IBqgFBVV95cUxOQjlvbkQwMUYwNmdjd1ByOWVxdEF2cnF0X0lrOGR5cE1hQTdkcTE1RldpdUJiMjI5dldqZXJ4UFk0bzB4RzhqemNqSGpwQVJ5YmtfSUpfR3o0NmNyLUdjM3doQjFNNG5vQ2lWTDNuRWpxSndCN20wZFRjc1FPc05CRWtTbnhlZDRDYnBEanRhWEhTOEU0MUFraGsxeGJVUV9ZdGNjR0RqT3lTZw?oc=5)
 
 ---
 
@@ -237,16 +327,6 @@ Source: [Aurora Israel](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdjZ
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzRZajQ2M3pMSjVsODBkT2F6MWhwcHB4RjBaYVVPRnlwb2dZM2JWb3A1U25vOWhyaGh3MEh5Y1FDX1lIcGRYMEV2YUhueFcxR3RxeDdGOTBkOGJ3SGNUZEFJZ1RHYXAyamFySVRwamVFbG1BdGVSOVBneTcyU0x2aXkwZ1h2cVZUcUhxYTVYTjBSYk1KdHc2VnlUbG9CcUxzM2c?oc=5)
-
----
-
-### [Pfizer May Face Viagra Melanoma Lawsuits Next Year - Top Class Actions](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG1heTBWNzFnR3JCX29DZG1fV0M2MkhUMDJuaHJpQkdMdWViX3RNOE44MFZzUFFDYXg1X1pYQThWUjZiUHgxZlp5czhXNkpfT0ZkSzZaOVRQa1hCNEFfampiaDJ1QW5xQTllZFAwNlQ4cmo3YVRDbXBwQWRWMTJDSTVkaHpEUm44N2M2QmUtZEY3U2VBRlJlLVhZWXF6UFpOcHVxYWRVdmNsaVBfM2FHeVV3?oc=5)
-
-2026-12-25 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Top Class Actions](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG1heTBWNzFnR3JCX29DZG1fV0M2MkhUMDJuaHJpQkdMdWViX3RNOE44MFZzUFFDYXg1X1pYQThWUjZiUHgxZlp5czhXNkpfT0ZkSzZaOVRQa1hCNEFfampiaDJ1QW5xQTllZFAwNlQ4cmo3YVRDbXBwQWRWMTJDSTVkaHpEUm44N2M2QmUtZEY3U2VBRlJlLVhZWXF6UFpOcHVxYWRVdmNsaVBfM2FHeVV3?oc=5)
 
 ---
 
@@ -457,86 +537,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWx
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Startup Fortune](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdm9hMXYzMUlNQWRwNGZVSGxuN0NMQk9INVFaWWwzdUJrR3UyOUFZNUNmUXRlUTV0cHoySEhuNE1UM18wRm1YU2l6ZGtYWFRzRG5NZnJvVjZaVjE0VnFxN2VybkxqZ3IyQXE3WmVRNGpDaHpBMzdnQkpqdUs4RDJSUnFVNW9pRmh1dlBJcnlB?oc=5)
-
----
-
-### [Breast Cancer Found Within Atypical Meningioma Guides Radiation Decision](https://news.google.com/rss/articles/CBMingFBVV95cUxQV2h4U2duWmFZM1ROTnF6eTVZbFNpNzdSNW5MOG44MFZrVTEtS29sNVIyMWJBMHc1dmhiX0dEY1NDUG9Pb19kR2tDS2dYMlZGSlRtSGVWUlRmZ0hQWlBJSWFQSmJIRkpvdkJ1T1pGTEl6Q2lVcFg2RS1kTnNocTlaVkU1dTN2OTVoVHpmd1JzTnREOGxBamtER0VENGZuQQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQV2h4U2duWmFZM1ROTnF6eTVZbFNpNzdSNW5MOG44MFZrVTEtS29sNVIyMWJBMHc1dmhiX0dEY1NDUG9Pb19kR2tDS2dYMlZGSlRtSGVWUlRmZ0hQWlBJSWFQSmJIRkpvdkJ1T1pGTEl6Q2lVcFg2RS1kTnNocTlaVkU1dTN2OTVoVHpmd1JzTnREOGxBamtER0VENGZuQQ?oc=5)
-
----
-
-### [Moderna leads the S&P 500 after its personalized cancer vaccine succeeds in a Phase 3 melanoma trial with Merck.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGNPVmlrZU82LWZmYVRmYVBwQWMtZzhocmYycjlXcGdTdmR2bGp0bXhBOG1neXR6T280T0VTbnB4ZW5hVldjeVl0azlNLW8zM1JubGkxYjJ5eE05WDVkNlduTVdwZmNfaEpyZnBoQTlYaFdPZnNfYzdfbVgtSDQtLXdOc0thNE1pSW1sR3JrcVY?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Pluang](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGNPVmlrZU82LWZmYVRmYVBwQWMtZzhocmYycjlXcGdTdmR2bGp0bXhBOG1neXR6T280T0VTbnB4ZW5hVldjeVl0azlNLW8zM1JubGkxYjJ5eE05WDVkNlduTVdwZmNfaEpyZnBoQTlYaFdPZnNfYzdfbVgtSDQtLXdOc0thNE1pSW1sR3JrcVY?oc=5)
-
----
-
-### [Merck, Moderna's Personalized mRNA Cancer Vaccine Gets USFDA Priority Review for Melanoma - Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRURxVXplTWpVdVZxU2MxalpJeS1pbDN5UlJodVZ5Wms5cldiYmRpdFcyWXd4OExIbFdjTUxaQlVPRmNJaWxodVRSb0N5RkFMN1FRalRMaFBsRkY1dmVnOHl1UDdGeVNVV3FFRDlPd1AzQ3Q2bVB1Vkh1MjY4aEF3VW41cjMzdlRQbV9CeTRiZHNEblE3U3ZWY1Mzc0VwQzV5VmdySFRmdGJTN2hsR1p3WEZ5cUEtVE1QSzFYN3gxZTRWRTlfS1plTjRKV1ktVVZ2Qi1PcHBYOUhZRlXSAeABQVVfeXFMUEtFSWtVenVpMS1Lckp4VjY1QnJ1UzFfM2tRcU5pVDhuWXpfQnpPU3ZlZDZoMjRMZkVoNV9QRWItY2JlOHZOejFBbFkyZWZid1F1dWlITzNuLWllUWVnUGEtVnBXRVFKNFM2THF4S3cyZHFHRHlsZWZzZURKOEJhV1pSeFRiNnZhX3VWYTRtWTdQWHRPV2xGU1hlcFVLVk4yQnVKR21nUUlac1dpaGxpU0d4SElacW8xZUVWdlJCR3JSeFJwbUVZMmYtaS1uajlWVHR3a1BhMVBja3VyUHdPYzQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRURxVXplTWpVdVZxU2MxalpJeS1pbDN5UlJodVZ5Wms5cldiYmRpdFcyWXd4OExIbFdjTUxaQlVPRmNJaWxodVRSb0N5RkFMN1FRalRMaFBsRkY1dmVnOHl1UDdGeVNVV3FFRDlPd1AzQ3Q2bVB1Vkh1MjY4aEF3VW41cjMzdlRQbV9CeTRiZHNEblE3U3ZWY1Mzc0VwQzV5VmdySFRmdGJTN2hsR1p3WEZ5cUEtVE1QSzFYN3gxZTRWRTlfS1plTjRKV1ktVVZ2Qi1PcHBYOUhZRlXSAeABQVVfeXFMUEtFSWtVenVpMS1Lckp4VjY1QnJ1UzFfM2tRcU5pVDhuWXpfQnpPU3ZlZDZoMjRMZkVoNV9QRWItY2JlOHZOejFBbFkyZWZid1F1dWlITzNuLWllUWVnUGEtVnBXRVFKNFM2THF4S3cyZHFHRHlsZWZzZURKOEJhV1pSeFRiNnZhX3VWYTRtWTdQWHRPV2xGU1hlcFVLVk4yQnVKR21nUUlac1dpaGxpU0d4SElacW8xZUVWdlJCR3JSeFJwbUVZMmYtaS1uajlWVHR3a1BhMVBja3VyUHdPYzQ?oc=5)
-
----
-
-### [Personalized mRNA Melanoma Treatment Gets June 28 FDA Decision Date, but Survival Benefit Is Still Unknown - Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWDNtcmJlSWFGOU9NdUhKY0gtNmJaZ0ppTGJrR2NRMG1acmVqVF9RamZObkJfc3Rmc0hzQ0pDMWZla21kaW5BMFBnNFpCMDBWY3c4UzFZMGtiTmhrazNxLTFLWkJqTTVLRmwwN2JZdDlDNnplVXoyRGxwZnNpc2N4TnFLbU4wbVhrVkhGRlVPb3liRDJf?oc=5)
-
-2026-12-23 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWDNtcmJlSWFGOU9NdUhKY0gtNmJaZ0ppTGJrR2NRMG1acmVqVF9RamZObkJfc3Rmc0hzQ0pDMWZla21kaW5BMFBnNFpCMDBWY3c4UzFZMGtiTmhrazNxLTFLWkJqTTVLRmwwN2JZdDlDNnplVXoyRGxwZnNpc2N4TnFLbU4wbVhrVkhGRlVPb3liRDJf?oc=5)
-
----
-
-### [Stage 4 breast cancer survivor turns personal battle into a mission to advocate for patients](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXkzS1NCQ0gyMDJnODJUVmF5eXNSeURhR05nRW9YaUZuOWdMWXdrSFZNanFwSHliaGVnVi0wOTdycU95VkRaRHZoLW9fQTNaWHUtZEEyaVhvOW04MkNNWUNFaEdLTGVaRDlhTEh5eXVaMnB6MDZjb0FfY2RoT2kwOGRVa3JuVS1DamtFQjZFT296TFNERXBick5WUVJ1YzF1Uzg4ZWdKTDRhVzJ4aXZhRnlhWWoyZnJjX0FIbGdhUi1ucHQ5ZDdOeG1EZ0sxMjhCa0IyVGFzWW0xQQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [IOL](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXkzS1NCQ0gyMDJnODJUVmF5eXNSeURhR05nRW9YaUZuOWdMWXdrSFZNanFwSHliaGVnVi0wOTdycU95VkRaRHZoLW9fQTNaWHUtZEEyaVhvOW04MkNNWUNFaEdLTGVaRDlhTEh5eXVaMnB6MDZjb0FfY2RoT2kwOGRVa3JuVS1DamtFQjZFT296TFNERXBick5WUVJ1YzF1Uzg4ZWdKTDRhVzJ4aXZhRnlhWWoyZnJjX0FIbGdhUi1ucHQ5ZDdOeG1EZ0sxMjhCa0IyVGFzWW0xQQ?oc=5)
-
----
-
-### [FDA Gives Priority Review to Intismeran Autogene Combo in Resected Melanoma](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSUlOdUJGd0NxRVVWWTV5SnlsX1N6WjBfcjRNV2FTeHpVMmhvQTQxOFNzZmVUd21EbHE1cV9tQ1Z6emlkWXIybEVVeDlzRVR6SnpsUmtaSDFabWx2XzBEUTAybXJfNjdGck1MS1Z0b2ptX3lCdTRyLWhNb0c5a2JTZUkxREZFZW5qNjV5TFNjT0tmVnowWHlJbHpXOXNfUklmaUpfVjdzZzI1MVNJOGdR?oc=5)
-
-2026-12-22 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSUlOdUJGd0NxRVVWWTV5SnlsX1N6WjBfcjRNV2FTeHpVMmhvQTQxOFNzZmVUd21EbHE1cV9tQ1Z6emlkWXIybEVVeDlzRVR6SnpsUmtaSDFabWx2XzBEUTAybXJfNjdGck1MS1Z0b2ptX3lCdTRyLWhNb0c5a2JTZUkxREZFZW5qNjV5TFNjT0tmVnowWHlJbHpXOXNfUklmaUpfVjdzZzI1MVNJOGdR?oc=5)
-
----
-
-### [T-DXd Across the HER2 Spectrum: Sequencing ADCs in Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHl6Z3BOQTB0YnhLb1BpTGpXXzVPd3didmdBdTJlc21VR2g1Z3NzVXdHTDVIVkVBTVFyWmZuT1BsTUtneEpJN3MxZkZ3ckUwZnlqQ1RQR3RuRnBHcXZScWhRbV8tR0ZfY3RUSmtjRHRFUlRrSHBBajNTeEpKc0o2M19WZFZQRllKWWl0RDE1a0owZDljWXBsclBQV2pncHJTLVdiUk82cWtpWld1OEE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHl6Z3BOQTB0YnhLb1BpTGpXXzVPd3didmdBdTJlc21VR2g1Z3NzVXdHTDVIVkVBTVFyWmZuT1BsTUtneEpJN3MxZkZ3ckUwZnlqQ1RQR3RuRnBHcXZScWhRbV8tR0ZfY3RUSmtjRHRFUlRrSHBBajNTeEpKc0o2M19WZFZQRllKWWl0RDE1a0owZDljWXBsclBQV2pncHJTLVdiUk82cWtpWld1OEE?oc=5)
-
----
-
-### [Scientists Find Drug That May Prevent Triple-Negative Breast Cancer From Spreading](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkZreVg1Y3hFZFFLS0NhSGRpOEpXejNXeW1Ycmh3MGJJTlA5S1N1TjZtZ2FLSVhlajR4Skw5T095MUhpNlFYUnZsTU1QaXFfQlVGaGtJUkREbXIyLXM2akV6V25WSF9FbTRXd2FfQWlTSjRvX2pGamRNNmFoZ1BOb3ZVbFFPZ0tLZmN5U1ZOMWJiZjdGcnpjeDNFNDlLODZSYUlaMUhqd2FLVUJvZUE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkZreVg1Y3hFZFFLS0NhSGRpOEpXejNXeW1Ycmh3MGJJTlA5S1N1TjZtZ2FLSVhlajR4Skw5T095MUhpNlFYUnZsTU1QaXFfQlVGaGtJUkREbXIyLXM2akV6V25WSF9FbTRXd2FfQWlTSjRvX2pGamRNNmFoZ1BOb3ZVbFFPZ0tLZmN5U1ZOMWJiZjdGcnpjeDNFNDlLODZSYUlaMUhqd2FLVUJvZUE?oc=5)
 
 ---
 

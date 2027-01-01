@@ -3,9 +3,9 @@ layout: default
 title: "melancholia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melancholia. 4 articles, 1 related drugs."
+description: "Health news about melancholia. 5 articles, 1 related drugs."
 permalink: /news/melancholia/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # melancholia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about melancholia?">
-<strong>melancholia</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>melancholia</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “melancholia” and lis
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Melancholia 2020 Re-release - Box Office Mojo](https://news.google.com/rss/articles/CBMia0FVX3lxTE02SHJGeXNxVm45MTFpME9qMzJmZ1dKeURPdzgtZE5yeGllazRaZ0RUYldOVEhmdnpxWS1PNk5tSnA0ZEYwNy1PQkZ5SC1FMkNrVGJrSFp0YmZweEZ0T3ZVTUZST3c0cGQ2RXZB?oc=5)
+
+2026-12-26
+
+Source: [Box Office Mojo](https://news.google.com/rss/articles/CBMia0FVX3lxTE02SHJGeXNxVm45MTFpME9qMzJmZ1dKeURPdzgtZE5yeGllazRaZ0RUYldOVEhmdnpxWS1PNk5tSnA0ZEYwNy1PQkZ5SC1FMkNrVGJrSFp0YmZweEZ0T3ZVTUZST3c0cGQ2RXZB?oc=5)
+
+---
 
 ### [Melancholia, narcissism, and the shadow of Freud](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWNVRlpBMG5qNTlweWYtVVh3U1dIY056bWQxYVNWX3dDSjBGVkdQbmFEVW5fMnREdjZpdmdXREdlN2xkOTN2Sk4xbnE3YjdjNmVCa1ZaQ3FzLXA5WnQxWFNraWd3ZUNEWHpxSHNGYVltRTJjY2JoSzRjdEw5LVpmNkthWGFjY3JSbHk4RGFQU1RyZw?oc=5)
 

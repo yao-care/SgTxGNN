@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irinotecan. 1 predicted indications."
 permalink: /news/irinotecan/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Irinotecan News
@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Irinotecan with the latest h
 
 ## Related News (50)
 
+### [Finding where breast cancer has spread: AI scans medical records to spot metastatic disease - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSUw3ZjcyZXRSQ19IVG5tNy03VVV5OXdnQ2RYNDNyeXNyemM3Y0s0R2dYdlN3RG4wdlk0SGdzYjM3NTJBcmV0R0U3aXJWSDZRWmo1V3FIM0NBaFVpOGdUVlV1UU5HNktIempUbzRRY0lPNDI0MkZkOGRSSmliSFU?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSUw3ZjcyZXRSQ19IVG5tNy03VVV5OXdnQ2RYNDNyeXNyemM3Y0s0R2dYdlN3RG4wdlk0SGdzYjM3NTJBcmV0R0U3aXJWSDZRWmo1V3FIM0NBaFVpOGdUVlV1UU5HNktIempUbzRRY0lPNDI0MkZkOGRSSmliSFU?oc=5)
+
+---
+
 ### [When breast cancer appears to progress: recognizing pseudoprogression during treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -42,6 +52,16 @@ This page combines the AI-predicted indications for Irinotecan with the latest h
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
+
+---
+
+### [Thriver, survivor, and pre-vivor: 3 sisters deal with a family history of breast cancer - 6abc Philadelphia](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGh2Z29VMGtmY1puQklNeXUyQzRwdVR0N3NEVS04VGdFSm5SRi1WdTI4UUZZdUoteTd3TW5lTy03UUY2UEljX24yTmlJeFljSFVIb0tGRzJGRVpvRkJmM1F6dnFYNTlUaEkyYVVLTEdsWGxxTXJKdFkxOVQ4XzVkazJOMWI3NFNFVnJDMnJJLXpzUHBHM0lvQ1ZWNmdxWTRYN0FuV9IBqgFBVV95cUxOQjlvbkQwMUYwNmdjd1ByOWVxdEF2cnF0X0lrOGR5cE1hQTdkcTE1RldpdUJiMjI5dldqZXJ4UFk0bzB4RzhqemNqSGpwQVJ5YmtfSUpfR3o0NmNyLUdjM3doQjFNNG5vQ2lWTDNuRWpxSndCN20wZFRjc1FPc05CRWtTbnhlZDRDYnBEanRhWEhTOEU0MUFraGsxeGJVUV9ZdGNjR0RqT3lTZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [6abc Philadelphia](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGh2Z29VMGtmY1puQklNeXUyQzRwdVR0N3NEVS04VGdFSm5SRi1WdTI4UUZZdUoteTd3TW5lTy03UUY2UEljX24yTmlJeFljSFVIb0tGRzJGRVpvRkJmM1F6dnFYNTlUaEkyYVVLTEdsWGxxTXJKdFkxOVQ4XzVkazJOMWI3NFNFVnJDMnJJLXpzUHBHM0lvQ1ZWNmdxWTRYN0FuV9IBqgFBVV95cUxOQjlvbkQwMUYwNmdjd1ByOWVxdEF2cnF0X0lrOGR5cE1hQTdkcTE1RldpdUJiMjI5dldqZXJ4UFk0bzB4RzhqemNqSGpwQVJ5YmtfSUpfR3o0NmNyLUdjM3doQjFNNG5vQ2lWTDNuRWpxSndCN20wZFRjc1FPc05CRWtTbnhlZDRDYnBEanRhWEhTOEU0MUFraGsxeGJVUV9ZdGNjR0RqT3lTZw?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bloomberg](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmZHdlpqSm1SVUNvNTFWbXF4a2s5WVJGTzU4c3E3SlJTNkNEbXlpOTM0aTRlTnNNazBGZkN3Mjl4Zm1EVlVrTXhfUGUzeW5MdEtEa2NSVFFBY2htZlllQzlrblV2M1p6UTFwaFFtbEUzcWlhNW9Ra2JQSlJSd1Y2cWItZG1odTkwRTg5T0VlZWJBUFFyM3BVNlhkQ3VHbDFpODZhZ0RSMUlJRlJJQUc3YnA3X2FxMFpLejhUdU9GbThOdDYxWGhCLV9B?oc=5)
-
----
-
-### [Experimental vaccines target resistance to breast cancer drugs](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM254NjJyWWNXOTIweHc5dnY2dGtXRkFRWUhDU3VzMnJtOFM3VVZsWkxVeTk4a1VZQW9fUGlUV0J6M3JDVHV6YVAxVHdWdVRJLUUyTUdfRUxZcjc5UTNSOFBpeXpjVXZERUlWN2dRLVFaTTNXRlpQaUJhNkFhYWRwNW1LeWlRMkhQdUl2NUJMRDEwbFctcVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Pharmafile](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM254NjJyWWNXOTIweHc5dnY2dGtXRkFRWUhDU3VzMnJtOFM3VVZsWkxVeTk4a1VZQW9fUGlUV0J6M3JDVHV6YVAxVHdWdVRJLUUyTUdfRUxZcjc5UTNSOFBpeXpjVXZERUlWN2dRLVFaTTNXRlpQaUJhNkFhYWRwNW1LeWlRMkhQdUl2NUJMRDEwbFctcVE?oc=5)
-
----
-
-### [Kylie Minogue Launches Limited-Edition T-Shirt to Support Breast Cancer Charities - Rolling Stone Australia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVQ1bTctYnRXdnI3eHFhNGNoNmhmODdHbEtFNm50MGxyVzZrR0RGRmlNcWlBMVJ5OHNmamZLNFNxWWlMNi1ZUFZqN1NIOGE5T1UzRFZLZmNySkRTWWVjNU1xYVFiVENMYkJ4RkRyYldJVm1SVnNVb0RLWUhGd245cWhkZDFwcG5pWmRrOEVWNWdSZkRpZWZXMGQyNG1oNHVWQVBocm9qVmtLQQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Rolling Stone Australia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVQ1bTctYnRXdnI3eHFhNGNoNmhmODdHbEtFNm50MGxyVzZrR0RGRmlNcWlBMVJ5OHNmamZLNFNxWWlMNi1ZUFZqN1NIOGE5T1UzRFZLZmNySkRTWWVjNU1xYVFiVENMYkJ4RkRyYldJVm1SVnNVb0RLWUhGd245cWhkZDFwcG5pWmRrOEVWNWdSZkRpZWZXMGQyNG1oNHVWQVBocm9qVmtLQQ?oc=5)
 
 ---
 

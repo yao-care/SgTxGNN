@@ -3,9 +3,9 @@ layout: default
 title: "airway (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about airway (asthma). 27 articles, 2 related drugs."
+description: "Health news about airway (asthma). 26 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # airway (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about airway (asthma)?">
-<strong>airway (asthma)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
+<strong>airway (asthma)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “airway” and lists th
 </ul>
 </div>
 
-## Related News (27)
+## Related News (26)
 
 ### [Review Links Airway Foreign Bodies to Biofilm, Inflammation and Scarring](https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1VnZkxPRWh6MzZVdnZSeFE2bWFNMnc5YmpWMzZvQVNSLWdnLW5GeUtCODh6THRNdjN4ZEkzN2pMMlFLZFRabTExenMwOVgwV2gtdGRaT09VVTE3Z0ZUTlZYRjdPdHZDSUNHRTdZV3JSdEpiREp6TDR5bFlySUtIMVp6aUNZZzRmLUhycGhXX3Q5bjF5MWNLSzZsREM?oc=5)
 
@@ -237,14 +237,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNW
 2026-12-02
 
 Source: [Irish Mirror](https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2tvQXZTZVRDOHA1MWpSaVIzVmdwNzJPTUlQUmlibGl2by1EdmxmaXBSczNuM3FoVkxDTEp2cDRtTF9MaVcyUlh3RF9KWlJhMGl4bldsRkE3Z0xna3BVX3RBMVFfX3hpb09BbTI3NGRvOGQ2LVZZb050cVhyMWNKbHZZY3ZEUGo5ZVB1UGdXVlNNcmkzMjRycGRCb9IBoAFBVV95cUxOdG5KNVF2M2xMdGEtU1M5QmpQYkl1NkxzSEQyZVVHTzFoTkFlS2RGeW1pMTJONnBLSk84WWlyLUNVZjMwTEpEdEpjbVFCdlNYN1lRMWsxSVg4RjAxNmd2UGtJNVFMSnYzX0M0VW9uN01LOHc0TThRSm5aMTJSX3pQbjNtWkVTb04taU52cjkzWERkdDhVVlhva1ZEY0lVMmgt?oc=5)
-
----
-
-### [Exdensur (depemokimab injection) receives a positive reimbursement recommendation from CDA-AMC for adults and adolescents with severe eosinophilic asthma](https://news.google.com/rss/articles/CBMimwJBVV95cUxOajh4a2JPdVJtblNCRkZsc2F6WWNiUWhLOGxjVjhaaEtBakhJS1lIX2c0ZkdqMUVtQkxGSHdQbEVWUEVmc1k3OTNyLVBLbUVTY1RiX3JnaVJSRklCXzl3M2EyQ1NiR0pKZVFIRFg4cTFkeHV5Z3c3N1FIaWcxandmazh2VGwxMXFtUEdWWmE3UGR1Y1Nzc1JOMWpQX2w5TnRjMTM5YzRaLWJod3ZxeUFra0pDbHNlSmUyWFhwRUdUMFBlQmhKZmE1Y1U3dGtrNjc5MFg0aFAtemxnSXJMX0FXSmN1cEZ3OEVMTDRZdzRadERMakZ5TW1CR2drR3Fqb3A2M3hrR1NsVHhBRUUzUDJxQ2t4T1hVbml2SnBr?oc=5)
-
-2026-12-02
-
-Source: [BioSpace](https://news.google.com/rss/articles/CBMimwJBVV95cUxOajh4a2JPdVJtblNCRkZsc2F6WWNiUWhLOGxjVjhaaEtBakhJS1lIX2c0ZkdqMUVtQkxGSHdQbEVWUEVmc1k3OTNyLVBLbUVTY1RiX3JnaVJSRklCXzl3M2EyQ1NiR0pKZVFIRFg4cTFkeHV5Z3c3N1FIaWcxandmazh2VGwxMXFtUEdWWmE3UGR1Y1Nzc1JOMWpQX2w5TnRjMTM5YzRaLWJod3ZxeUFra0pDbHNlSmUyWFhwRUdUMFBlQmhKZmE1Y1U3dGtrNjc5MFg0aFAtemxnSXJMX0FXSmN1cEZ3OEVMTDRZdzRadERMakZ5TW1CR2drR3Fqb3A2M3hrR1NsVHhBRUUzUDJxQ2t4T1hVbml2SnBr?oc=5)
 
 ---
 

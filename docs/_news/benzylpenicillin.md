@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benzylpenicillin. 7 predicted indications."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Benzylpenicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Benzylpenicillin</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <li>pericoronitis</li>
 <li class="indication-matched">gingival recession<span class="indication-tag">📰 receding gums</span></li>
 <li class="indication-matched">canker sore<span class="indication-tag">📰 mouth ulcer</span></li>
-<li>ulcerative stomatitis</li>
+<li class="indication-matched">ulcerative stomatitis<span class="indication-tag">📰 mouth ulcers</span></li>
 <li>denture stomatitis</li>
 <li class="indication-matched">chemotherapy-induced oral mucositis<span class="indication-tag">📰 oral mucositis</span></li>
 <li>leukoplakia of gingiva</li>
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Huge medical breakthrough as experts now think they can cure mouth ulcers quicker - Daily Express](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjVvUWZnRzdpU056aHdPR1dWbEpuRnhTOXJDOHVKX0xNNjFGODNvQUhNOC1pT0RuaFRnbE9IaWd5cmZKSE53RjFINlpYNDBrTVNRYzJnRTdJWFF1TXB6TTN2VG1EaVdxU1NiQ0ZfZUtzQkJQak1NZThCZUc1Z3RzSnV0MHBkVjE40gGOAUFVX3lxTE5ONkhfMTRrTUJybThqMWZzSWlHWWxUSkJ4c0dXb2xnX09JcVBqUUpzSEhfeFYwbnZ5dV9JMTY1eWRod19zZnYxV2tlQUd0QXNSYXR1cmViSDNmamJSVjJoWGFPYTBEcjhreE1OeG8tRmZmaVBsUWR4anQ4WXhaV0JYTnd4aEFLYV9UVGxsc3c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">mouth ulcers</span>
+
+<span class="news-basis">Link: “mouth ulcers” → predicted indication “ulcerative stomatitis” (L5)</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjVvUWZnRzdpU056aHdPR1dWbEpuRnhTOXJDOHVKX0xNNjFGODNvQUhNOC1pT0RuaFRnbE9IaWd5cmZKSE53RjFINlpYNDBrTVNRYzJnRTdJWFF1TXB6TTN2VG1EaVdxU1NiQ0ZfZUtzQkJQak1NZThCZUc1Z3RzSnV0MHBkVjE40gGOAUFVX3lxTE5ONkhfMTRrTUJybThqMWZzSWlHWWxUSkJ4c0dXb2xnX09JcVBqUUpzSEhfeFYwbnZ5dV9JMTY1eWRod19zZnYxV2tlQUd0QXNSYXR1cmViSDNmamJSVjJoWGFPYTBEcjhreE1OeG8tRmZmaVBsUWR4anQ4WXhaV0JYTnd4aEFLYV9UVGxsc3c?oc=5)
+
+---
 
 ### [Can receding gums grow back? What dentists say and the habits that may protect your gums - Yahoo Health](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT1o2NFNFeGRGMWFodC1ZajVud2w4ZFM3RndYc2FRLVRzVVQ2ekxEa1ZhSXFHYmE3bnlDRjBWUFBpcUxtUUpJRGl4eTJ4QWFQTkJBVmFPVUFzdW0xbnhxekF4dFZ6a3hsa0RLblEySmdlaWZQazRCZlZUTW85RlcwUTB0dDlIM1VHQ19pV01VMWVKSVFyeXNBN1hLb3BVcnNLYlB4bVpmTnlndjhIem8xekJQcVFKQ0tjVEJtZ1huUW5GTGxoVkt1YU5nV09zdTRlMGlEbjZnN0Z2WTRvcnQ3UE54MVo3Nks0WWhDV1hB?oc=5)
 

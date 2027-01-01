@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fimasartan. 3 predicted indications."
 permalink: /news/fimasartan/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Fimasartan News
@@ -84,6 +84,16 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi1AFBVV95cUx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [TCTMD.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHlZX3QtMGtMTnhQb21QR0ZxbHdzRVhZN3NMTXlOTDlfWWNaYS1BcVFMVjBaWG56am4xRGZEZ1R5TFd5SjlyWExMWVVkV29ucEdDdllLeVhNLVgyNGpfUFB2b0llanhSdzBXZk5yMnJ6blBLN2FlRjdBT051UUpTblZMWGZmVzBQcTluZHVnYUtlNmNrel9TMTZEQnQ?oc=5)
+
+---
+
+### [Alembic Pharma gets USFDA nod for injection to control blood pressure in severe hypertension - ET Manufacturing](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNXzI0YVIxS2V1aEstai1FMGRHX2QwbTAyc3I2UmRfS3U0U0FLM2FlZ2xuNEtVaEIwU0ZEU29VMTFPbkhyX2h3ckxZTDlUbXppLTQ5TF9ULW9WTFAtdmFQaWd3aWZ6VllXeFlnOTNxUXRxZUtPMElrcHRpUVcxdnE2Y1A2RGhILXMyRXZvWFZaMURaVlVRYWViSFMyNGw2R3I5NVIzSG5Nak4zMWV0dWNvTDZoWkhaRlplRE9GX3dWamQ1WDM3X2RYOHZISlpyY2haX3BCZjRndnNHX21MbUdPNkN2akZuV2UzYzZmYWVWTXRyZzV6S3YzZUVkTmIyNTdWODJFaFlRY1B5a2lVZXZVWEozVGRsRXNKX0Nia21qTHVVQTk3alJobkFoYXhQd1Z1Z2ZTOEhqOGNWZkHSAYcCQVVfeXFMUGVSeUdnSXpZaTFiT2huSmZzR1FTS0d6Y0NzSWx1dVRORENoRGJEdXdWRWpxeU5RN3pjdFJUc05nVFN2X0l6cThMRkMtVHdjR2Q4U09sd2NyOGpDY0ozdjhFQVI3YmFJV21UNW0xajBsY2E5Z3JQRVFtNFF3ZW9mNi1pb3p3NTlLRzQzVnc1b1VyYjdhcjJOeFpLS0NyZWtqSml3WW5TeWI3ODV5Q3JUUUtwZENGMGJfSExkRWdUaUlib3pEZ0Nualc5NGFzV3pnTk14c05qQWRuZmpNUDBHNnhxeExnTmZ5em1mUUZtYWtMd0IxYnFnRXY2d0xJeFRBZ1ppQ1F0QTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNXzI0YVIxS2V1aEstai1FMGRHX2QwbTAyc3I2UmRfS3U0U0FLM2FlZ2xuNEtVaEIwU0ZEU29VMTFPbkhyX2h3ckxZTDlUbXppLTQ5TF9ULW9WTFAtdmFQaWd3aWZ6VllXeFlnOTNxUXRxZUtPMElrcHRpUVcxdnE2Y1A2RGhILXMyRXZvWFZaMURaVlVRYWViSFMyNGw2R3I5NVIzSG5Nak4zMWV0dWNvTDZoWkhaRlplRE9GX3dWamQ1WDM3X2RYOHZISlpyY2haX3BCZjRndnNHX21MbUdPNkN2akZuV2UzYzZmYWVWTXRyZzV6S3YzZUVkTmIyNTdWODJFaFlRY1B5a2lVZXZVWEozVGRsRXNKX0Nia21qTHVVQTk3alJobkFoYXhQd1Z1Z2ZTOEhqOGNWZkHSAYcCQVVfeXFMUGVSeUdnSXpZaTFiT2huSmZzR1FTS0d6Y0NzSWx1dVRORENoRGJEdXdWRWpxeU5RN3pjdFJUc05nVFN2X0l6cThMRkMtVHdjR2Q4U09sd2NyOGpDY0ozdjhFQVI3YmFJV21UNW0xajBsY2E5Z3JQRVFtNFF3ZW9mNi1pb3p3NTlLRzQzVnc1b1VyYjdhcjJOeFpLS0NyZWtqSml3WW5TeWI3ODV5Q3JUUUtwZENGMGJfSExkRWdUaUlib3pEZ0Nualc5NGFzV3pnTk14c05qQWRuZmpNUDBHNnhxeExnTmZ5em1mUUZtYWtMd0IxYnFnRXY2d0xJeFRBZ1ppQ1F0QTA?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
----
-
-### [Preconception TyG-BMI Linked to Pregnancy Hypertension After Frozen Embryo Transfer](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
 
 ---
 

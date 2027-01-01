@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 46 articles, 1 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 47 articles, 1 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>46 news articles</strong> and 1 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Mesothelioma Risk from Toys Reaches Canada](https://news.google.com/rss/articles/CBMijwFBVV95cUxORV9ieUhZbGw2aFZnZGFROXNJRF9EOUNvVXpMUkcyaG51RGpianR6c0pvSFhMeml4WW9kOUYyeFp5Xzd4TEtMcVQyOERZLXgtSEtJS2ZXQ2hPNGlma1JTb3VTOVo0TzFWRmFYT0NEVVk1SnlEdy1VcXN3a0pUWHp2dzU0TGRyRWczNTNJcXZNTQ?oc=5)
+
+2026-12-31
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMijwFBVV95cUxORV9ieUhZbGw2aFZnZGFROXNJRF9EOUNvVXpMUkcyaG51RGpianR6c0pvSFhMeml4WW9kOUYyeFp5Xzd4TEtMcVQyOERZLXgtSEtJS2ZXQ2hPNGlma1JTb3VTOVo0TzFWRmFYT0NEVVk1SnlEdy1VcXN3a0pUWHp2dzU0TGRyRWczNTNJcXZNTQ?oc=5)
+
+---
+
+### [WA Companies Fined for Asbestos Violations - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiekFVX3lxTE5DaXIyYS1ocUVwMks4VXVxTGRuT21JbVZZSVVXZmRLRFNyUkNvc2tyTFpfaGJFeHBNVkZEZ0dQWmJubmFmbXBJUVdfUVh2NzgyUHB4NGtKSlV5QndGVFZpSUpPU29VR2Fyb284UzdRUkNTYjZiYmNrNHZB?oc=5)
+
+2026-12-30
+
+Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMiekFVX3lxTE5DaXIyYS1ocUVwMks4VXVxTGRuT21JbVZZSVVXZmRLRFNyUkNvc2tyTFpfaGJFeHBNVkZEZ0dQWmJubmFmbXBJUVdfUVh2NzgyUHB4NGtKSlV5QndGVFZpSUpPU29VR2Fyb284UzdRUkNTYjZiYmNrNHZB?oc=5)
+
+---
 
 ### [West Virginia Widow Wins Mesothelioma Benefits Appeal](https://news.google.com/rss/articles/CBMingFBVV95cUxQRmxaVTkzc0RjN19WalZqZFRfODFUX3EtU0V4MmYwczg0MUliMUZJdUVwM3l1dUlTUFJ4dFJ4a1JISE40S1lrMWNQZ3NOZkEtQS1RajNEWWZQdmFpeThJTWdvN2RiT0ZxSU03Q18wZ2hYUkI2NFVLaHRNQllDSi1Sb01HLVpLRTBFV3BRdUFEYTJxUXZmX014SFF1OS1VZw?oc=5)
 
@@ -389,14 +405,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxQb
 2026-12-02
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVklraHJ3ZXlVcll0djVyZ0VoRkluVkRNUUkxNWUxV0QtQzFnY0ZsXzlqcTJ1T2VfTTRmdFNZSTJhelVWdFpOOFlwSnRkTjR2ZXhiUG5BaEE3aUlOaUlPRXd2LUtDbHNYNkJleGNzclBMZDFXU2J5OVVkUEpPZmhpSGZNWF9TVENZdGJSejVpZGxqeWpMT3R1Zg?oc=5)
-
----
-
-### [Talcum Powder Mesothelioma Lawsuit - Sokolove Law](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXUlFJdjR0UzhZZnVCZzBOTUxPSzM5SlFVMjZacmNrbS1HZnZ0Z2k3RHNIeWxub3FybzQ4Nng0d09PUkNJM21Za2lyTWZabUtsNFRrcnIwLVBMeFlGbzZ3aC1UUnJwWk5EdXZzclg4cWlCOEE2ZnZVNndSRVBmQQ?oc=5)
-
-2026-12-02
-
-Source: [Sokolove Law](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXUlFJdjR0UzhZZnVCZzBOTUxPSzM5SlFVMjZacmNrbS1HZnZ0Z2k3RHNIeWxub3FybzQ4Nng0d09PUkNJM21Za2lyTWZabUtsNFRrcnIwLVBMeFlGbzZ3aC1UUnJwWk5EdXZzclg4cWlCOEE2ZnZVNndSRVBmQQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "eye condition (eye disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye condition (eye disease). 29 articles, 2 related drugs."
+description: "Health news about eye condition (eye disease). 28 articles, 2 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # eye condition (eye disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about eye condition (eye disease)?">
-<strong>eye condition (eye disease)</strong> currently has <strong>29 news articles</strong> and 2 related drugs.
+<strong>eye condition (eye disease)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “eye condition” and l
 </ul>
 </div>
 
-## Related News (29)
+## Related News (28)
 
 ### [Johnson & Johnson Acquires Ollin Biosciences to Accelerate Eye Disease Treatments - World Business Outlook](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0I4ZmxzU1BETFN4di1Yai1CM3UwWEtWU3dianJXSjI3V1BTRDRXNFZUYndxRFozazlsa2VjdVBVcGV2SXJ4M3RVVzNFSzcyelpZbU1wZGZGaGRVNmpUQWt6NzJBYS12cXpRWW1GYXlWUkJuNzA5MVlQYUl0dENhVEF2UVJHcTczUUxCejY5LU5mUk1lRkkxcUd2eVVkcU8wZFl2emFYc24xMHdXMjBnbDl6Zw?oc=5)
 
@@ -254,14 +254,6 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ
 2026-12-03
 
 Source: [North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
-
----
-
-### [Review synthesizes monoclonal antibody evidence and monitoring for immune-related eye diseases](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOejltblloR3hTMjRPcXAybGs1RHJVdTh6MDdnbXFHek9yWTh3emtuS3JGcjZIaWs1NUozRkdHMUJQNVBUcUdfaERVYkdyWFl6b3BrNzRheVpDbGN5LXFXSmZSenBIZ01CVXRmY3dBNi1tcUlnU2NubVhIUmJ2UDVXM3E2VjhiZFFXMlYxQW02c0x0Tk5qWWJBSkJHaEdXd1owTHY4WEYxOVBRR3dDYjZGYnpMZndiek95SWNz?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOejltblloR3hTMjRPcXAybGs1RHJVdTh6MDdnbXFHek9yWTh3emtuS3JGcjZIaWs1NUozRkdHMUJQNVBUcUdfaERVYkdyWFl6b3BrNzRheVpDbGN5LXFXSmZSenBIZ01CVXRmY3dBNi1tcUlnU2NubVhIUmJ2UDVXM3E2VjhiZFFXMlYxQW02c0x0Tk5qWWJBSkJHaEdXd1owTHY4WEYxOVBRR3dDYjZGYnpMZndiek95SWNz?oc=5)
 
 ---
 

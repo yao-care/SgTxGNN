@@ -3,9 +3,9 @@ layout: default
 title: "meningococcal disease (meningococcal infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about meningococcal disease (meningococcal infection). 13 articles, 1 related drugs."
+description: "Health news about meningococcal disease (meningococcal infection). 17 articles, 1 related drugs."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # meningococcal disease (meningococcal infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about meningococcal disease (meningococcal infection)?">
-<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “meningococcal disease�
 </ul>
 </div>
 
-## Related News (13)
+## Related News (17)
+
+### [Ichilov: Baby Dies of Suspected Meningococcal Infection](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOXZTS0dFRFNSXzRCTGZSYmlycnJHZjZoZFVCcXN6bUtZVjlzN3l6ckF6UDRXYVBnYmYwMzVYZS1Nb2theGZTTlY4Rk1ySThlblFjcXJkd0xicXp6MnVRSHVBckdDbFFhRzNMSEVzUGhnSHRzWFRwWlByaFQ5LVROdzE1QQ?oc=5)
+
+2026-12-31
+
+Source: [JFeed](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOXZTS0dFRFNSXzRCTGZSYmlycnJHZjZoZFVCcXN6bUtZVjlzN3l6ckF6UDRXYVBnYmYwMzVYZS1Nb2theGZTTlY4Rk1ySThlblFjcXJkd0xicXp6MnVRSHVBckdDbFFhRzNMSEVzUGhnSHRzWFRwWlByaFQ5LVROdzE1QQ?oc=5)
+
+---
+
+### [In Lviv region, a 4-month-old girl died from meningococcal infection - ІА Король Данило](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVh3ZUpWQ3Q0Vm11ck5SdnFGRTQ0cGJnYnpfSHRQSGRqRHk1SFVQcC1zSFRZT2p4UkpTUlJJcFBaMjhnOFZsazVqNTFUdmdXbG1EUV9pSFBKZFZvbC1nd0VTa2Z4MjRWOFVDR0gyWS1McV9HeHgxNlk3QVlObFdZVElyU3d0V3ctakpJSFJUVTgzMHZRREEtV05kcnVSSzVyODVYcEpNclhnM0FQUnRIdDN1N2d4Wk0?oc=5)
+
+2026-12-31
+
+Source: [ІА Король Данило](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVh3ZUpWQ3Q0Vm11ck5SdnFGRTQ0cGJnYnpfSHRQSGRqRHk1SFVQcC1zSFRZT2p4UkpTUlJJcFBaMjhnOFZsazVqNTFUdmdXbG1EUV9pSFBKZFZvbC1nd0VTa2Z4MjRWOFVDR0gyWS1McV9HeHgxNlk3QVlObFdZVElyU3d0V3ctakpJSFJUVTgzMHZRREEtV05kcnVSSzVyODVYcEpNclhnM0FQUnRIdDN1N2d4Wk0?oc=5)
+
+---
+
+### [Returns of rabies, surge in meningococcal disease cases mark Ho Chi Minh City's 2026 health picture - Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbXRWbFhBVWdzanF2V2x5Y045NGVuNzR2bFUySm1kc2JQSndZZlpTQ2FGbmlVemlycmdkZXg5eFBFWEFfV19QdVdMaDBqUjZGV2FUMW1VTGNGdjF0NjhmUUQ0MFluU2lMeU50ZEVmeklDYTlDY0JhWjlRYzI4Y29heWdqX2VWVmc4ZHRzNjUwbGZLaWpwQkpxYUFTTlFCLUw2OFd0b180S2k0NkQySlU5azZTSnBWNnlLQzF3VFFISGJmWlpST3VfS0x5bDlZUUdFb3lyZllQSGt4aEU?oc=5)
+
+2026-12-30
+
+Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbXRWbFhBVWdzanF2V2x5Y045NGVuNzR2bFUySm1kc2JQSndZZlpTQ2FGbmlVemlycmdkZXg5eFBFWEFfV19QdVdMaDBqUjZGV2FUMW1VTGNGdjF0NjhmUUQ0MFluU2lMeU50ZEVmeklDYTlDY0JhWjlRYzI4Y29heWdqX2VWVmc4ZHRzNjUwbGZLaWpwQkpxYUFTTlFCLUw2OFd0b180S2k0NkQySlU5azZTSnBWNnlLQzF3VFFISGJmWlpST3VfS0x5bDlZUUdFb3lyZllQSGt4aEU?oc=5)
+
+---
+
+### [Preventing the meningococcal meningitis threat through active immune defense.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0daazZwUTRnWWFtZEliWVZkU2lUM0RNbGpsa0pJN2VqeUtFYnBxbE5qeXY3aUZrLUh1emZVRGJSTVdUdzg4a3Ftd29FcW9OYmxZaDFKYWdpN0l4cjlnTi11VEJWYzExYVRYRHR5ZXBXdVhVN1pNWUprdzE0XzNKRk00dnQxdW9nZlhoaUFWX1RMdw?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0daazZwUTRnWWFtZEliWVZkU2lUM0RNbGpsa0pJN2VqeUtFYnBxbE5qeXY3aUZrLUh1emZVRGJSTVdUdzg4a3Ftd29FcW9OYmxZaDFKYWdpN0l4cjlnTi11VEJWYzExYVRYRHR5ZXBXdVhVN1pNWUprdzE0XzNKRk00dnQxdW9nZlhoaUFWX1RMdw?oc=5)
+
+---
+
+### [Meningococcal disease: Beware of asymptomatic sources of infection.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUGg3amcxLS16eUhoR2tYLVBHRW40YzVHelJ4SDdkc2NJcWlpSTJONWR3cldYODdvQmdadHZOZWdjWVB4TzFHb0RGMUo3YlFBZm1ZYTRBR0pUV0xpQVRXNGw5c1lDOENsaTNmajVrTHBGZzFaQ0IwZHQtaGZmTDAxWGdJV2VSZw?oc=5)
+
+2026-12-28
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUGg3amcxLS16eUhoR2tYLVBHRW40YzVHelJ4SDdkc2NJcWlpSTJONWR3cldYODdvQmdadHZOZWdjWVB4TzFHb0RGMUo3YlFBZm1ZYTRBR0pUV0xpQVRXNGw5c1lDOENsaTNmajVrTHBGZzFaQ0IwZHQtaGZmTDAxWGdJV2VSZw?oc=5)
+
+---
 
 ### [Vaccinations, Tafuri: "Teens Are at Risk from Meningococcal Disease—It's Essential to Get Them Vaccinated" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
 
@@ -125,14 +165,6 @@ Source: [Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl
 2026-12-02
 
 Source: [Guelph News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlhDSVctZ2hmWEtrLXZOSlpCMXlmTElBTTdZQW5mSkdwdFloTG9rSFhDOUMwUHBZSHlGTTI4aURlSzY3cDVLRVY4UVBRQmZTYV9EZVdiTXd6c0V6QlJSZGdfamFlOTZzem1kS0g1XzlmSjZDeUQxMGRmQ19LelBqM2lmSFJFbU5lNHZEM3VqWGlnR2Y5RTFrQ21EbUc0cklBb3dfQkRaOFNCZGN3Rzl3RnJHb21mRTVl?oc=5)
-
----
-
-### [UK Detects Meningococcal Disease Outbreak in Southeast London - Tempo.co English](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWVfTDlHZlRUMTZybl9DcWV3bHJsNFNLR3pldXVqdEoza2FLRFB3ajlBSzM0MWZTY2pwcFJ5U05jbUdsdUJjSnVUZmlpLU91elpPYjVSejhsbDVJaWh6LUgwaHFFOXhkM3JpN3M1dWF4RmJhbXpfY0tNNkNNZHgwNl9tZU1BSjhUblRFcmZwRGpaM3RpekI3X1dR?oc=5)
-
-2026-12-02
-
-Source: [Tempo.co English](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWVfTDlHZlRUMTZybl9DcWV3bHJsNFNLR3pldXVqdEoza2FLRFB3ajlBSzM0MWZTY2pwcFJ5U05jbUdsdUJjSnVUZmlpLU91elpPYjVSejhsbDVJaWh6LUgwaHFFOXhkM3JpN3M1dWF4RmJhbXpfY0tNNkNNZHgwNl9tZU1BSjhUblRFcmZwRGpaM3RpekI3X1dR?oc=5)
 
 ---
 

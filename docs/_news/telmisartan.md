@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Telmisartan News
@@ -90,6 +90,16 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi1AFBVV95cUx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [TCTMD.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHlZX3QtMGtMTnhQb21QR0ZxbHdzRVhZN3NMTXlOTDlfWWNaYS1BcVFMVjBaWG56am4xRGZEZ1R5TFd5SjlyWExMWVVkV29ucEdDdllLeVhNLVgyNGpfUFB2b0llanhSdzBXZk5yMnJ6blBLN2FlRjdBT051UUpTblZMWGZmVzBQcTluZHVnYUtlNmNrel9TMTZEQnQ?oc=5)
+
+---
+
+### [Alembic Pharma gets USFDA nod for injection to control blood pressure in severe hypertension - ET Manufacturing](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNXzI0YVIxS2V1aEstai1FMGRHX2QwbTAyc3I2UmRfS3U0U0FLM2FlZ2xuNEtVaEIwU0ZEU29VMTFPbkhyX2h3ckxZTDlUbXppLTQ5TF9ULW9WTFAtdmFQaWd3aWZ6VllXeFlnOTNxUXRxZUtPMElrcHRpUVcxdnE2Y1A2RGhILXMyRXZvWFZaMURaVlVRYWViSFMyNGw2R3I5NVIzSG5Nak4zMWV0dWNvTDZoWkhaRlplRE9GX3dWamQ1WDM3X2RYOHZISlpyY2haX3BCZjRndnNHX21MbUdPNkN2akZuV2UzYzZmYWVWTXRyZzV6S3YzZUVkTmIyNTdWODJFaFlRY1B5a2lVZXZVWEozVGRsRXNKX0Nia21qTHVVQTk3alJobkFoYXhQd1Z1Z2ZTOEhqOGNWZkHSAYcCQVVfeXFMUGVSeUdnSXpZaTFiT2huSmZzR1FTS0d6Y0NzSWx1dVRORENoRGJEdXdWRWpxeU5RN3pjdFJUc05nVFN2X0l6cThMRkMtVHdjR2Q4U09sd2NyOGpDY0ozdjhFQVI3YmFJV21UNW0xajBsY2E5Z3JQRVFtNFF3ZW9mNi1pb3p3NTlLRzQzVnc1b1VyYjdhcjJOeFpLS0NyZWtqSml3WW5TeWI3ODV5Q3JUUUtwZENGMGJfSExkRWdUaUlib3pEZ0Nualc5NGFzV3pnTk14c05qQWRuZmpNUDBHNnhxeExnTmZ5em1mUUZtYWtMd0IxYnFnRXY2d0xJeFRBZ1ppQ1F0QTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNXzI0YVIxS2V1aEstai1FMGRHX2QwbTAyc3I2UmRfS3U0U0FLM2FlZ2xuNEtVaEIwU0ZEU29VMTFPbkhyX2h3ckxZTDlUbXppLTQ5TF9ULW9WTFAtdmFQaWd3aWZ6VllXeFlnOTNxUXRxZUtPMElrcHRpUVcxdnE2Y1A2RGhILXMyRXZvWFZaMURaVlVRYWViSFMyNGw2R3I5NVIzSG5Nak4zMWV0dWNvTDZoWkhaRlplRE9GX3dWamQ1WDM3X2RYOHZISlpyY2haX3BCZjRndnNHX21MbUdPNkN2akZuV2UzYzZmYWVWTXRyZzV6S3YzZUVkTmIyNTdWODJFaFlRY1B5a2lVZXZVWEozVGRsRXNKX0Nia21qTHVVQTk3alJobkFoYXhQd1Z1Z2ZTOEhqOGNWZkHSAYcCQVVfeXFMUGVSeUdnSXpZaTFiT2huSmZzR1FTS0d6Y0NzSWx1dVRORENoRGJEdXdWRWpxeU5RN3pjdFJUc05nVFN2X0l6cThMRkMtVHdjR2Q4U09sd2NyOGpDY0ozdjhFQVI3YmFJV21UNW0xajBsY2E5Z3JQRVFtNFF3ZW9mNi1pb3p3NTlLRzQzVnc1b1VyYjdhcjJOeFpLS0NyZWtqSml3WW5TeWI3ODV5Q3JUUUtwZENGMGJfSExkRWdUaUlib3pEZ0Nualc5NGFzV3pnTk14c05qQWRuZmpNUDBHNnhxeExnTmZ5em1mUUZtYWtMd0IxYnFnRXY2d0xJeFRBZ1ppQ1F0QTA?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [HealthDay](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQlZiaEs
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY01WM1FPN0VIOGpoaFBsMmtERVREY01YSExfemdObS10LTI1dHNiNlRTMGkxTVl6NWxybDgyRVVhQlJ1Wk0xZWNuWjJ4WUVoaDFpR3oybjEzTXFyQ285Vk5aUm9RTVlNQWxxQ3BrczFXRE5mOUpnYWpNb09jVDNqY2ZESGNhZ3hDd2hXVUhUWldSQzl5TmpWdlp6T0t6VC1FWFQya3dlVjFjcjQ?oc=5)
-
----
-
-### [Food Contaminants Tied to Diabetes, Hypertension, and CVD Risk - Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXB5TnA3NHZaRUFFZDNaQUhNM2s4ZHFOU2lTdk5pNmxPMF9mc2FhQW92d0pXejFSMUt2Rmx5NFgtVnltWnRHUDBqOFlBZXdWUWtMZ1NRWUtmZENnYzdGZW02d3NvTEM4ZWZRTU52YnNKb0RjaE5MdkM1Y3lZRmpLZHlUcUlydzdFVDI2MU1rbFBWcXZvc2NzTlIzNA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXB5TnA3NHZaRUFFZDNaQUhNM2s4ZHFOU2lTdk5pNmxPMF9mc2FhQW92d0pXejFSMUt2Rmx5NFgtVnltWnRHUDBqOFlBZXdWUWtMZ1NRWUtmZENnYzdGZW02d3NvTEM4ZWZRTU52YnNKb0RjaE5MdkM1Y3lZRmpLZHlUcUlydzdFVDI2MU1rbFBWcXZvc2NzTlIzNA?oc=5)
 
 ---
 

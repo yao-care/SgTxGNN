@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to L-Tyrosine. 10 predicted indications."
 permalink: /news/l-tyrosine/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # L-Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about L-Tyrosine?">
-<strong>L-Tyrosine</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>L-Tyrosine</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for L-Tyrosine with the latest h
 <p><a href="{{ '/drugs/l-tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (40)
 
 ### [Predators' Aiden Fink: Pots pair in AHL shootout loss - CBS Sports](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2ctVG5Xa2lXbjUwSkUzZDVGVUl2c29YaVFOZ2ZSUUxreVNiYktiN0xnQ3ZINUdDZjllblczZXc0YWhraTQwdjh2R2V2SUhWT1JOYW9oS05ObUxnMGZrQklVMEhfVVJOQ3VTRUZVUk9HWENzd2xKTkoydk13LXNQc0xDa0tFTHFaQ29XcnVCdE1oOVhxeWtiSl9nUU5UOTg?oc=5)
 
@@ -441,16 +441,6 @@ Source: [CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHpsN1
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [Sportstar](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ1FXM0s3ZmVhNU5Tc1JFcldLTnJNRlhIWmdScXlUZnF3dmdIekZxTWxlY3FnWmtXSjRCakdhUXJVWTlaVFdtc19sUVFrRHBibFJ4NDRVdTBLdU8tNm1mZS04QmVzdS1kZURSWXNkdGI0TnBrMHJqODhNWEZVSTl5SXRFS1VRUWliMjZqUklnTXU0SDliUkwxWExQNlRETjhXN3RmZS1uM3hWNDZaRUEwOHR3cDRSNWZpNWtsbEkzX3JQanFZU19WeXRyWGRxbFlpa05PUTlGdTM1YTJhQVBmNw?oc=5)
-
----
-
-### [Q&A: Recognizing & Managing POTS in Clinical Practice - Physicians Weekly](https://news.google.com/rss/articles/CBMikAFBVV95cUxOajhEeGdRenRKeWs1OGRtSFhfbVB6bEJoMmNMWHdwWG9aMHFLWG9FbmxCcnp2TGl6VUMySGVBZTl2MV9aaFliR2pnR0R2R3A3WU12WjRkLUwzQ21reTdkYUlwVE5rUWRQbnhWZC1FNlFYakFScE4xVVpkSTJEN0Zib2x6NkFsUm8yRDEtRU9YcVI?oc=5)
-
-2026-12-02 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMikAFBVV95cUxOajhEeGdRenRKeWs1OGRtSFhfbVB6bEJoMmNMWHdwWG9aMHFLWG9FbmxCcnp2TGl6VUMySGVBZTl2MV9aaFliR2pnR0R2R3A3WU12WjRkLUwzQ21reTdkYUlwVE5rUWRQbnhWZC1FNlFYakFScE4xVVpkSTJEN0Zib2x6NkFsUm8yRDEtRU9YcVI?oc=5)
 
 ---
 

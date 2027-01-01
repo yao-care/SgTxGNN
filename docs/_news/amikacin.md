@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amikacin. 10 predicted indications."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Amikacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Amikacin?">
-<strong>Amikacin</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Amikacin</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <li>congenital analbuminemia</li>
 <li>polyclonal hyperviscosity syndrome</li>
 <li>hyperamylasemia</li>
-<li>meningococcemia</li>
+<li class="indication-matched">meningococcemia<span class="indication-tag">📰 meningococcemia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [An infant died of meningococcemia in the Lviv region](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWxqUlhrV2p4ZGp1LVQ2czM5M2xzb1J2QldJMjVHRVF6TUYxYzBKTUtHdUxhckRIRWdhZ044X1J6TkVmRGhLdXMzRlBNc2JlWDg2dzNoU01UUmcwNlN1UnI4WnZOcjBhN3J6al9jVWVndnpvYnNOSG9hMnJDY1lLanpLb1M0QVE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">meningococcemia</span>
+
+<span class="news-basis">Link: “meningococcemia” → predicted indication “meningococcemia” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWxqUlhrV2p4ZGp1LVQ2czM5M2xzb1J2QldJMjVHRVF6TUYxYzBKTUtHdUxhckRIRWdhZ044X1J6TkVmRGhLdXMzRlBNc2JlWDg2dzNoU01UUmcwNlN1UnI4WnZOcjBhN3J6al9jVWVndnpvYnNOSG9hMnJDY1lLanpLb1M0QVE?oc=5)
+
+---
 
 ### [Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
 

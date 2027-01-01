@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about mental health (depression). 50 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # mental health (depression) News
@@ -54,6 +54,14 @@ Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVczbEV
 2026-12-29
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/as-society-ages-and-mental-health-concerns-take-hold-managing-healthcare-cost-is-key)
+
+---
+
+### [Female with mental health crisis restrained near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOFhjaWhFSmhhRFF5bV9qSG1mblFveWNLRlktOTBBMkxUTVhlRWVXeEpTeGh3WTU3Sy1uOHNWc3JrbElaTkRTelBtQXl2Yl9fZW1wbVJMZjlmaTI3ZHJILUp6dldpS0FnenlkeDhpeTJJMnV6RnBJX0h1X2U4a0M2QUpIOGMxcXN2dUNYdzdoREp1QjlhOHZvbUY1RVZTUUllNklDZ3RoZXQzb0lnVlZTbXVrVFl1aG1HTjJHVjNONWhyZUcyMTh0Tk1HMUdNMkoxSEdr?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOFhjaWhFSmhhRFF5bV9qSG1mblFveWNLRlktOTBBMkxUTVhlRWVXeEpTeGh3WTU3Sy1uOHNWc3JrbElaTkRTelBtQXl2Yl9fZW1wbVJMZjlmaTI3ZHJILUp6dldpS0FnenlkeDhpeTJJMnV6RnBJX0h1X2U4a0M2QUpIOGMxcXN2dUNYdzdoREp1QjlhOHZvbUY1RVZTUUllNklDZ3RoZXQzb0lnVlZTbXVrVFl1aG1HTjJHVjNONWhyZUcyMTh0Tk1HMUdNMkoxSEdr?oc=5)
 
 ---
 
@@ -422,14 +430,6 @@ Source: [Geo News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXFBajZo
 2026-12-11
 
 Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLVFvV2FMV1RwZTFfZjJ6MnhQaEpLYTU2aDVpYVBzMUhrTkpLUFFZOFR0bTU3cGZwei1CQ1d5QnlhRVNzbjRyX2lPUUcycFF2c2dqU00tc2tuMk5RYW5FS1E3NUlPQWg4a3ZCOC1jYm9GNmFyOXhBekJpZTRSa2JETWpxTTBMZy1TdVFqY0lCWTE5VmtycjVhZ05NOFBXRV9XbjFlWlFnazU?oc=5)
-
----
-
-### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
-
-2026-12-10
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
 
 ---
 

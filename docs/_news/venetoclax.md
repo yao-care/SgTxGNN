@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>33 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>34 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [CCRAN Announces 4th Annual Pan-Tumour Biomarkers Conference: Proceeding Towards the Establishment of a National Strategy for Advancing Comprehensive Genomic Profiling in Metastatic Cancer Care - PR Newswire Canada](https://news.google.com/rss/articles/CBMi5gJBVV95cUxPemhma1p1WXllV2YxTTVza2JnYWp3Sno0NlZ0WjlqbFlHWVJkMHVIOG5BYmJEeXhEY05BbnhBbmVTX1NvdmdfR2lHOHE2NzFBaFhGUHhkZzA5cDZVTXVEZVNORnNKa3RSbFJ5SzFlaVVWMWJYVjNodWxJTV9sV2NfT0VBU1hnWU1UeG9ueVNkTTFCNzkxT0VkX2kwOWF4SmlGNzZzeFpMVFMyYnFPNk82ekFGYVdPcmhoYUQ5RWgwdXp4b2ZaVy0wZTFtNUdOaVNIV1hrMEpkTXphY0FjME1yNEViYV9fOG9Kd1duM3hEZHZrZXAzNHdxaWgtRnBNRHF3R3BTeEVMM0M4V2VyMllPdDZKMlJ0TzFKNzhDYUY2S3RTbkYxd0ljTVQ3S0hVdG9IekhIVnFPbkVrQ25nek1iN3lsbkpCMmZNYVlmajhxU3hzTjB0WTVxcFpzclRwWDlrUW9FTFNB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
+
+<span class="news-basis">Link: “metastatic cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMi5gJBVV95cUxPemhma1p1WXllV2YxTTVza2JnYWp3Sno0NlZ0WjlqbFlHWVJkMHVIOG5BYmJEeXhEY05BbnhBbmVTX1NvdmdfR2lHOHE2NzFBaFhGUHhkZzA5cDZVTXVEZVNORnNKa3RSbFJ5SzFlaVVWMWJYVjNodWxJTV9sV2NfT0VBU1hnWU1UeG9ueVNkTTFCNzkxT0VkX2kwOWF4SmlGNzZzeFpMVFMyYnFPNk82ekFGYVdPcmhoYUQ5RWgwdXp4b2ZaVy0wZTFtNUdOaVNIV1hrMEpkTXphY0FjME1yNEViYV9fOG9Kd1duM3hEZHZrZXAzNHdxaWgtRnBNRHF3R3BTeEVMM0M4V2VyMllPdDZKMlJ0TzFKNzhDYUY2S3RTbkYxd0ljTVQ3S0hVdG9IekhIVnFPbkVrQ25nek1iN3lsbkpCMmZNYVlmajhxU3hzTjB0WTVxcFpzclRwWDlrUW9FTFNB?oc=5)
+
+---
 
 ### [Florida Man Accused Of Killing Mother With Stage 4 Cancer On Christmas Morning - Tampa Free Press](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVFOWlJVeDY1QVQwdkJuQ0FEM0VRSEVBaklkdXA0eXIyTmFRUDBFMG5FYm5TTk5RdEtJU1RmM2JsWjAzcUptcjhYWE5NRmFRXzE4M0tVaXhVYi05bEpfa2dHdnl6YUhoQWtsdERUdzJucGlRMk5RN09ycW5OLXQ3aTFHYTNKVmJCcnhQTE03ZUF0TFkyLU9WVFZTY0EtVnJVSWlFelZR?oc=5)
 

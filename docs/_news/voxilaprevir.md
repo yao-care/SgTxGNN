@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Voxilaprevir. 10 predicted indications."
 permalink: /news/voxilaprevir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Voxilaprevir News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Voxilaprevir with the latest
 
 ## Related News (50)
 
+### [Knowledge Nugget | What is Monkey fever? The tick-borne infection raising concern in Karnataka - The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFFlLS1iNHc3eks0VThpZUxIa2gzN0c5VDNQeHFrZzZyVWF6NTlEYWtJZU4waUdZNldYMXY1MlFSM0ZING4zaUYyZjV1WGhlN3A5R1BtbjByYWtrNTN6WTdMMmRBc2R2VlFoRTJrMVNjYk5PY1ZqUDFiTDllM2pfc0YtbWFFekJ1VEdCTDNOOU43alJNaEE2TlBMNVVycFBVVkk4U3o4dGhwdWIyZWZPWm4ybjdKUVpOLXJiRFdUUmlpcEZSekRIbzlab9IB0gFBVV95cUxQeDBNb3d0S2JKamlDcnhoT09McjN5azFUd1hHVkFTZlNsalRONmNfeDJrbjVBM1lzWldOclZVLUxVRkJucl9EVVZtc1IxVmg1STc4aXVMLUJKOHBaV28wdnpzak43RGFZVktDcnU0dXpJRzdjU0w0UEI5bEk5WHF5cklXcHRFenJmSjlVQTRnVWNBdFhibnhmMVJQaUFDemRoaUNKRGNIUEFuVHN0cDZjQWpSQTJ1YmRDS1RGM2RHM2xVMExZS3FuWlpfcjFMV1dFRUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFFlLS1iNHc3eks0VThpZUxIa2gzN0c5VDNQeHFrZzZyVWF6NTlEYWtJZU4waUdZNldYMXY1MlFSM0ZING4zaUYyZjV1WGhlN3A5R1BtbjByYWtrNTN6WTdMMmRBc2R2VlFoRTJrMVNjYk5PY1ZqUDFiTDllM2pfc0YtbWFFekJ1VEdCTDNOOU43alJNaEE2TlBMNVVycFBVVkk4U3o4dGhwdWIyZWZPWm4ybjdKUVpOLXJiRFdUUmlpcEZSekRIbzlab9IB0gFBVV95cUxQeDBNb3d0S2JKamlDcnhoT09McjN5azFUd1hHVkFTZlNsalRONmNfeDJrbjVBM1lzWldOclZVLUxVRkJucl9EVVZtc1IxVmg1STc4aXVMLUJKOHBaV28wdnpzak43RGFZVktDcnU0dXpJRzdjU0w0UEI5bEk5WHF5cklXcHRFenJmSjlVQTRnVWNBdFhibnhmMVJQaUFDemRoaUNKRGNIUEFuVHN0cDZjQWpSQTJ1YmRDS1RGM2RHM2xVMExZS3FuWlpfcjFMV1dFRUE?oc=5)
+
+---
+
 ### [Hepatitis B and C in India - GK Today](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PcGZqNURjYVkzcG02T0RGZE5vYVZ1blg5UXRkMS1FaFg5Z1R1Q3RqTERnV0lsXzZLTlFCMlgzdlVUaC1NSDNZaU5Va2NkQ2pXbE1rVE5ieldIVXFXMFZR?oc=5)
 
 2026-12-31 <span class="news-indication-tag">hepatitis</span>
@@ -54,6 +64,46 @@ Source: [GK Today](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PcGZqNURj
 
 ---
 
+### [Monkey fever: K'taka Health minister visits Thirthahalli, directs officials to step up preventive measures - The Rahnuma Daily](https://news.google.com/rss/articles/CBMitAFBVV95cUxOQXAzRmRIX1dYZTk4c1Yxam12aklTOFZwLWNsTXBKOWh6NXJVS2tyOTFxTE5QZkk4TmhBTjU0NGJzSUlCLWxZOS1wMm9pejFIall0TlBOcGZRWW1Da25lOWdoMGp5TmlBU094QVpuXy1LNDl3MFFwblBnOGh2X1drd1FHRFJELWNBYzhCSU9KZ29NOF9Mak9UTWdLOEppQTRTNF9LSjI1NkRzWDJ1ODh4bE8wMjI?oc=5)
+
+2026-12-30 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Rahnuma Daily](https://news.google.com/rss/articles/CBMitAFBVV95cUxOQXAzRmRIX1dYZTk4c1Yxam12aklTOFZwLWNsTXBKOWh6NXJVS2tyOTFxTE5QZkk4TmhBTjU0NGJzSUlCLWxZOS1wMm9pejFIall0TlBOcGZRWW1Da25lOWdoMGp5TmlBU094QVpuXy1LNDl3MFFwblBnOGh2X1drd1FHRFJELWNBYzhCSU9KZ29NOF9Mak9UTWdLOEppQTRTNF9LSjI1NkRzWDJ1ODh4bE8wMjI?oc=5)
+
+---
+
+### [Monkey fever in Karnataka: Beyond reactive measures - Deccan Herald](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2wxVl9iOEhiaThQS2J6Q1Q4THhsSk9EV2VMX3VyR21lekxRdGc1LUl6N2JncTA1eEg0S0ZqbEpjT0h2VzVEVDBXazFid01uZEo0RDFzYUxjRk9jQ2luYUxsWldLYk5xWDJHRHY0UzNOT19nR3hkakVJZERmenVpNUh0NkQ4ZWNCbTdZbVdCakUyc190T2RDUHU2QjhDZjh2ZHZ2SUlhb0c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2wxVl9iOEhiaThQS2J6Q1Q4THhsSk9EV2VMX3VyR21lekxRdGc1LUl6N2JncTA1eEg0S0ZqbEpjT0h2VzVEVDBXazFid01uZEo0RDFzYUxjRk9jQ2luYUxsWldLYk5xWDJHRHY0UzNOT19nR3hkakVJZERmenVpNUh0NkQ4ZWNCbTdZbVdCakUyc190T2RDUHU2QjhDZjh2ZHZ2SUlhb0c?oc=5)
+
+---
+
+### [As Kyasanur Forest Disease claims first life this season in Karnataka, vaccine rollout timeline remains u - The Times of India](https://news.google.com/rss/articles/CBMimAJBVV95cUxPYUtueWI0YXFVNDN2bHVMSVQxUkJsM1ZBUi03RHh6R1BEQTdERDJuYmFnZ1RnVC1TZTdlbzZHc0FXQ3hvOFV2bEgySENEMGg5R21ILWJVUjhHQjhLT0RLc1hPaXhuUjhycnp0emhwWEdXN1JoZ0gwTFhwU3Y4MlRBQ1padUJfdXJicEowNlhfM0tnZmd4Si1nVU5zVEdXWC1UZ3dseVdudzdOT1l5eEhoNDFydmszaGpUNnVsN1g0V3pFcDhjSVR1T3BwNERzb1JYUTNJN2kwc0RwTmZYTEp3NTYzVW5XRG5xeWpJc0tjbmFaWF9OS1ZaSVJLRVRiUFZvZ1IzSXlTV1BDOHhOQm9sQjhJQnA4aTJl0gGeAkFVX3lxTE80eVZPVDhHVEZaMXByMFNjTnFISktjRGc2emJKWHEzMnVVdU82b0FrbXItWlBpQlV2VjVPYnFGQWpYaEptdWdQVmJxeGt2MXNDMzBNMFVwQnF4RkVsNUEzVnVNdGFIWDZ6ektITlRpTDVEZFBBVElfLXB2MG9ILXpvdmhEWldOMENpWXRsS09pbGtDSXlobU9Qa0pmUG1SY3BhTVN2OThGSDNDR1VnNlJ0U0NYM1VnREJwdUpteGxhZHlIS2QwWDVDWnZEa2NhV1hwUlBOSnBnQVAwSkcwMUNiemJOYXRoQkU4VnBtUzBBWXVZaEdzR3N2NGwtWUdSZTJoUlFycXZjOExaTGx4LS1QUFpQMDUxYVpIOWJ2U3c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kyasanur forest disease</span>
+
+<span class="news-basis">Link: “kyasanur forest disease” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMimAJBVV95cUxPYUtueWI0YXFVNDN2bHVMSVQxUkJsM1ZBUi03RHh6R1BEQTdERDJuYmFnZ1RnVC1TZTdlbzZHc0FXQ3hvOFV2bEgySENEMGg5R21ILWJVUjhHQjhLT0RLc1hPaXhuUjhycnp0emhwWEdXN1JoZ0gwTFhwU3Y4MlRBQ1padUJfdXJicEowNlhfM0tnZmd4Si1nVU5zVEdXWC1UZ3dseVdudzdOT1l5eEhoNDFydmszaGpUNnVsN1g0V3pFcDhjSVR1T3BwNERzb1JYUTNJN2kwc0RwTmZYTEp3NTYzVW5XRG5xeWpJc0tjbmFaWF9OS1ZaSVJLRVRiUFZvZ1IzSXlTV1BDOHhOQm9sQjhJQnA4aTJl0gGeAkFVX3lxTE80eVZPVDhHVEZaMXByMFNjTnFISktjRGc2emJKWHEzMnVVdU82b0FrbXItWlBpQlV2VjVPYnFGQWpYaEptdWdQVmJxeGt2MXNDMzBNMFVwQnF4RkVsNUEzVnVNdGFIWDZ6ektITlRpTDVEZFBBVElfLXB2MG9ILXpvdmhEWldOMENpWXRsS09pbGtDSXlobU9Qa0pmUG1SY3BhTVN2OThGSDNDR1VnNlJ0U0NYM1VnREJwdUpteGxhZHlIS2QwWDVDWnZEa2NhV1hwUlBOSnBnQVAwSkcwMUNiemJOYXRoQkU4VnBtUzBBWXVZaEdzR3N2NGwtWUdSZTJoUlFycXZjOExaTGx4LS1QUFpQMDUxYVpIOWJ2U3c?oc=5)
+
+---
+
+### [UT Khader urges precautions after monkey fever death in Shivamogga district](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWGFwTW9SOEhCdjY0ZGxVb3d4dXppVWprdTBOREx0UFBjWGZFUnI0bnhoVTZfb0pRaGtUR2gxWEtMdU1yT3plcE1QbUxJVlJ1WjF0WFV6VlFfaG1LYjVjX3I3dmMwY2Z5bWxqRG03SGUwOUdoTnpJdWd5azhUQ2tvT0lXWE9jUW5UN0Z6SVp0N0JGbTloQkQtYTFWYXA0WF9HeU5vUA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [coastaldigest.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWGFwTW9SOEhCdjY0ZGxVb3d4dXppVWprdTBOREx0UFBjWGZFUnI0bnhoVTZfb0pRaGtUR2gxWEtMdU1yT3plcE1QbUxJVlJ1WjF0WFV6VlFfaG1LYjVjX3I3dmMwY2Z5bWxqRG03SGUwOUdoTnpJdWd5azhUQ2tvT0lXWE9jUW5UN0Z6SVp0N0JGbTloQkQtYTFWYXA0WF9HeU5vUA?oc=5)
+
+---
+
 ### [2026 Hepatitis Highlights: Top 10 Most-Read Stories on Contagion - Contagion Live](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeU4xODdYOHE4bS1IMExWZGxyTnNCeFpOSjBuZURGaHByZi1VQ1pqT3hqa0Y2X25HTXZqUFlzaGoxSjBMQ01rcHR3aW5PWFl6ZlhjZU5TVHd3aUR1bHFIRHd6YTRHdENoVnF4dUw2eW1uZ2hCM1UwZFZTYUVZRTlLRTBOUXk4TmtjUjRLd0Vn?oc=5)
 
 2026-12-30 <span class="news-indication-tag">hepatitis</span>
@@ -61,6 +111,26 @@ Source: [GK Today](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PcGZqNURj
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Contagion Live](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeU4xODdYOHE4bS1IMExWZGxyTnNCeFpOSjBuZURGaHByZi1VQ1pqT3hqa0Y2X25HTXZqUFlzaGoxSjBMQ01rcHR3aW5PWFl6ZlhjZU5TVHd3aUR1bHFIRHd6YTRHdENoVnF4dUw2eW1uZ2hCM1UwZFZTYUVZRTlLRTBOUXk4TmtjUjRLd0Vn?oc=5)
+
+---
+
+### [Minister visits monkey fever patients in Shivamogga orders protection for plantation workers - The Week](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOVZoV2Qxd1Zsb05DU0t3aFFYMFVpcUI2QkZpRzVvUGU4RXZyN1VZZTA5aGRHUFhaQ0RrN2R1Q2VaYjNoeUYxUUNtR2NGdHJKMVpVVDB2OC1RT0U4SUJnbGpKMnZlbVRFZVlhRTZDcjc0Z3U5SGk1TExYMENONWRTbC1uR3hUMjA5TUlnX1Vvblg1WWNwSUs0OVRFNUtVdldBeW5HbDNZMmhKX2duOU5DWlFwT1dOUzFSckNHTWpMR1kzNklEbmRrS1NBVVgtbkxUTXZtU3JPb2ZDMW1JTzVsS1FnaHYtZUdlTElhRGpB0gHuAUFVX3lxTFA5VmhXZDF3VmxvTkNTS3doUVgwVWlxQjZCRmlHNW9QZThFdnI3VVllMDloZEdQWFpDRGs3ZHVDZVpiM2h5RjFRQ21HY0Z0ckoxWlVUMHY4LVFPRThJQmdsakoydmVtVEVlWWFFNkNyNzRndTlIaTVMTFgwQ041ZFNsLW5HeFQyMDlNSWdfVW9uWDVZY3BJSzQ5VEU1S1V2V0F5bkdsM1kyaEpfZ245TkNaUXBPV05TMVJyQ0dNakxHWTM2SURuZGtLU0FVWC1uTFRNdm1Tck9vZkMxbUlPNWxLUWdodi1lR2VMSWFEakE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOVZoV2Qxd1Zsb05DU0t3aFFYMFVpcUI2QkZpRzVvUGU4RXZyN1VZZTA5aGRHUFhaQ0RrN2R1Q2VaYjNoeUYxUUNtR2NGdHJKMVpVVDB2OC1RT0U4SUJnbGpKMnZlbVRFZVlhRTZDcjc0Z3U5SGk1TExYMENONWRTbC1uR3hUMjA5TUlnX1Vvblg1WWNwSUs0OVRFNUtVdldBeW5HbDNZMmhKX2duOU5DWlFwT1dOUzFSckNHTWpMR1kzNklEbmRrS1NBVVgtbkxUTXZtU3JPb2ZDMW1JTzVsS1FnaHYtZUdlTElhRGpB0gHuAUFVX3lxTFA5VmhXZDF3VmxvTkNTS3doUVgwVWlxQjZCRmlHNW9QZThFdnI3VVllMDloZEdQWFpDRGs3ZHVDZVpiM2h5RjFRQ21HY0Z0ckoxWlVUMHY4LVFPRThJQmdsakoydmVtVEVlWWFFNkNyNzRndTlIaTVMTFgwQ041ZFNsLW5HeFQyMDlNSWdfVW9uWDVZY3BJSzQ5VEU1S1V2V0F5bkdsM1kyaEpfZ245TkNaUXBPV05TMVJyQ0dNakxHWTM2SURuZGtLU0FVWC1uTFRNdm1Tck9vZkMxbUlPNWxLUWdodi1lR2VMSWFEakE?oc=5)
+
+---
+
+### [Monkey Fever: Khader Makes Mestris Responsible For Workers; Free Tick Oil - The Bengaluru Live](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX0xjXzk5b2RPRlR3SlU2VlFQTG9BRWs0V05fUndieUpRRExtQmVCYlV5RkN6UDlRbWJtSjVWNklDV3FiTWFFSFdJXzEtLWUwZ2JfaXRObHZVMHRXSHlaRVItbmRtdFNDUkEtOXJPUVByZGpyeW1nMEF1NXhzNTAyRUNZNGxHMmo0OUJUUWlFakI3V2R3YzVYZ3NoTXpoYU5yTGVtdDhrblBSYm9RRThyRTN1SDBsX2gwWEhJc0dRT2EyQ0w1N1o3WjJmSjlFai1YbmZWM3lNQ2Q2WTg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Bengaluru Live](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX0xjXzk5b2RPRlR3SlU2VlFQTG9BRWs0V05fUndieUpRRExtQmVCYlV5RkN6UDlRbWJtSjVWNklDV3FiTWFFSFdJXzEtLWUwZ2JfaXRObHZVMHRXSHlaRVItbmRtdFNDUkEtOXJPUVByZGpyeW1nMEF1NXhzNTAyRUNZNGxHMmo0OUJUUWlFakI3V2R3YzVYZ3NoTXpoYU5yTGVtdDhrblBSYm9RRThyRTN1SDBsX2gwWEhJc0dRT2EyQ0w1N1o3WjJmSjlFai1YbmZWM3lNQ2Q2WTg?oc=5)
 
 ---
 
@@ -471,76 +541,6 @@ Source: [The Week](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVEh6RUtK
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [TipRanks](https://news.google.com/rss/articles/CBMihAJBVV95cUxOLVcySExYVDBfb1J5SVJUT0RRalBuWlFDM0tvU01kQlUxTDNUVVYtWURyVFhyMGY1TnpIdGs0WFREbEtZdnVKTWpGdGMtR1Z3cWtGSEFad0NrcFpwbUdlNms2cXJoZHVXaEszVlZMczFzeWJ5cnBNdXVLYUQ4aXM2bUo5UnVPb3pkRTBFazg2M0RjcHZZLVJSWWRwOUgta1Z1eHZYSzl3ZlRpV0ZvYzh4ZHllSXpwQi15bEhRenVyUVVJZUo5TmU2dEdKQTNoLXpoenN3ekVneVRFRmVhbFZ5b2ctbGpKVHd5YktCYlVyU20zSkY5X2g2NUlLN3NHNGgwM0Y5dg?oc=5)
-
----
-
-### [Sagara Monkey Fever Response Targets Five Villages - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWDFOdWZ0UER1NkZpSEZyY1ZvMVFzYS02akFXTHp2THlJLWlwSkdQNVZkMEh6QkpEMVZ4WHZDTlU2Mkd5Q0hwNlRBM2E1djVIMUxOR2U0djlySVRPUDAwVEVBeFp2UlpuVXJnOGtZd3Qxcnh6UmZGMGV3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">monkey fever</span>
-
-<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
-
-Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWDFOdWZ0UER1NkZpSEZyY1ZvMVFzYS02akFXTHp2THlJLWlwSkdQNVZkMEh6QkpEMVZ4WHZDTlU2Mkd5Q0hwNlRBM2E1djVIMUxOR2U0djlySVRPUDAwVEVBeFp2UlpuVXJnOGtZd3Qxcnh6UmZGMGV3?oc=5)
-
----
-
-### [Early detection can save lives – Dr Dodzi-Antwi intensifies Hepatitis awareness campaign](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVE14UDZURnJjVDlkcFlrZVQzTVJxYUt0VE1HNGI2TURNaTMtVWNNbW9tUHkyYXl5cEdJZ1Y4bHZIUFlfd2ctY0c5SlNsM3UyQjZUTkQ5V1ZOLTVSTDVmUXJXVWRzUmV2cjFuRS1IRHp4TXA1czlpNVNwc1I2bmRMNmVteXFnZF85TU9PUU43RkdJQ3M0R1lmOVNsNE1yYVpDZjh2eUU0elZrRDRIT3gwWUlzYU9DUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVE14UDZURnJjVDlkcFlrZVQzTVJxYUt0VE1HNGI2TURNaTMtVWNNbW9tUHkyYXl5cEdJZ1Y4bHZIUFlfd2ctY0c5SlNsM3UyQjZUTkQ5V1ZOLTVSTDVmUXJXVWRzUmV2cjFuRS1IRHp4TXA1czlpNVNwc1I2bmRMNmVteXFnZF85TU9PUU43RkdJQ3M0R1lmOVNsNE1yYVpDZjh2eUU0elZrRDRIT3gwWUlzYU9DUQ?oc=5)
-
----
-
-### [Gyre Therapeutics (GYRE) Gets China NMPA Nod for CONPRAY in Chronic Hepatitis B](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUpaRFNvVzczT3BFNzE5M3dIbjlvMWlWQW03emRpdktGMHYxQ3RHWG05UTNieHU0aUdacWQ4QkZHY0pPRXhycE9jd1BPYTdrc09YX2hmYzJYZE9MOTB1Z0J5bHVpNTZBMGZscXZGbHhjck9KTDJkbFluR2FzM0M0My1WUkpOM0tjTU9GMVBXb29PMk9lU2U3eGhEODFFVnlFanJyNk9aRVFLVk9MN2xSUXFybnVuZEk?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUpaRFNvVzczT3BFNzE5M3dIbjlvMWlWQW03emRpdktGMHYxQ3RHWG05UTNieHU0aUdacWQ4QkZHY0pPRXhycE9jd1BPYTdrc09YX2hmYzJYZE9MOTB1Z0J5bHVpNTZBMGZscXZGbHhjck9KTDJkbFluR2FzM0M0My1WUkpOM0tjTU9GMVBXb29PMk9lU2U3eGhEODFFVnlFanJyNk9aRVFLVk9MN2xSUXFybnVuZEk?oc=5)
-
----
-
-### [U.S. GAO - Hepatitis B: Trends, Vaccines, and Testing During Pregnancy - U.S. Government Accountability Office (.gov)](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvbmtDRnMzcWxSVTZfN2JSMTZ0a1dWUV9neUozYkNFNUpSUlZqcUVWNGZsU19uc2kwX3pnaHBBYzkxUTVpbG90Sk1Pc3pBbzVLUEZyUg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [U.S. Government Accountability Office (.gov)](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvbmtDRnMzcWxSVTZfN2JSMTZ0a1dWUV9neUozYkNFNUpSUlZqcUVWNGZsU19uc2kwX3pnaHBBYzkxUTVpbG90Sk1Pc3pBbzVLUEZyUg?oc=5)
-
----
-
-### [Liver Disease Often Diagnosed At Advanced Stage - The National Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5)
-
-2026-12-16 <span class="news-indication-tag">liver disease</span>
-
-<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
-
-Source: [The National Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5)
-
----
-
-### [Cirrhosis Complications Track Higher Odds of Same-Hospital Readmission](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjRGSldscjJobGlvRFZwM3M3Y2puR2NrMEFublpWYUtGTUpBWmZURnpUUlhqZW41YmU4dlJRa0NPUGZwNmtjTmctdTBtcjdLeHJiSHVkNDBYRVZnTmFtLTYwSm51SzhxQjVhX3ZCcXNuZm9XR3AyWVA5dkVjalg0Q0xnTDNJZU44SzhYWTNjYkJlNElybVZEcWdyNA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cirrhosis</span>
-
-<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjRGSldscjJobGlvRFZwM3M3Y2puR2NrMEFublpWYUtGTUpBWmZURnpUUlhqZW41YmU4dlJRa0NPUGZwNmtjTmctdTBtcjdLeHJiSHVkNDBYRVZnTmFtLTYwSm51SzhxQjVhX3ZCcXNuZm9XR3AyWVA5dkVjalg0Q0xnTDNJZU44SzhYWTNjYkJlNElybVZEcWdyNA?oc=5)
-
----
-
-### [Mothers and Infants Face Gaps in Hepatitis C Screening and Care in San Francisco - Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
 
 ---
 

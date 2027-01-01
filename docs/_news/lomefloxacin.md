@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lomefloxacin. 10 predicted indications."
 permalink: /news/lomefloxacin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Lomefloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Lomefloxacin?">
-<strong>Lomefloxacin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Lomefloxacin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <p><a href="{{ '/drugs/lomefloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Patient transferred for croup to Children’s Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0QybWNKZGRQWmxNWVpsNUFieWhITkxJR2I1MjhPTFEyS2RmbkFtb2lSdUtIR0M1S3FxeWM5VXBwdmxKeGh1Y2JxOWREaVlxb1pYSjYzM3JEV3lwNmRRYVhTejgxWVh0eG5zMmx6b0VJb2JweTNPRk5Od2ItREhRSFlnQTRFQXgwMDduLTBPOHV2U1ZSVzZneHVFbkVVbUJ5QUJ3RjFGLWlySWFMTUtVM0J0MVBQY3NXb2xEUWQ2VEZPNmU5bHNsQXBsSHI?oc=5)
 
@@ -131,16 +131,6 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVWJ6cTQ
 <span class="news-basis">Link: “heart valve disease” → predicted indication “heart valve disease” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc2RrbmRGYXZXSXdRWlRQYVh2N01uRFNBNXVnLVhVLXllQXpSTXY3ZkFmWmJURi1LV2JhY1BFN0VhcS1BQ195QU5LeHBXNjRrQXlpb0JBZ1BjekQxZHY5SDgyczZ1TGpRVkR2QlJMRTRUcFZOR290NVNheThKaWZmMEhURFJvMG1hTmhBa1dtMHNOcnZTWWlsSW9yTE1Id25YdkRtZlE1Z3pCOGZKc3BIY3ZOWXJXUVlreDQwSXpZNTl5NnFnNjBZS2ZVQ2JHNWo4bm9Sd2RjdTfSAd4BQVVfeXFMT2J2X1FEaHZiX3BTUEwwdzRRbEd3TVd5Ty0xLVQ0LVFRbUlxYmxsTGtqWG9yT0N0R0lLOXgzU3dITTkybFo3X2Y1b3ZINmtGTlRwSnFoUVoweEp4OFBxeGpIQ2E2b3RROHdBRlJjcDBObjVybjh1Um1ZdlRiUTZDM1hjQWowamZFZk9HTmJaVzY5LWp5SUdmX1BlVDN3RWZ4c1ZOMDk2TWNZUWRZZm5iNzJndHFzUlhmSHZUQmpIdUZaenN2YXdkdXJqVS13emdlOUU5bFMzNVJiRGQ1OWN3?oc=5)
-
----
-
-### [Here's Why You May Have Heart Valve Disease and Not Know It - Baptist Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQm0zbG1HMjgxd2lKQ1JiR3ZuZVloUDJwOTdtZmJ5d0dFN243THZxOXZYMjd2Y1ZsRk45amVxM1JwQkdEcmNOcTY5V2g1LVFkUGYyNlN0d3FJbF9ZbDBFeDJuOVlUSWt3R0JRcDhLX2RHVS1nMnJxeG5XSkdYYXViVFJBSEloelRYU3lfYzdfbVpxbWFNXzBqQ2pldUVjdTRRbEc0?oc=5)
-
-2026-12-01 <span class="news-indication-tag">heart valve disease</span>
-
-<span class="news-basis">Link: “heart valve disease” → predicted indication “heart valve disease” (L5)</span>
-
-Source: [Baptist Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQm0zbG1HMjgxd2lKQ1JiR3ZuZVloUDJwOTdtZmJ5d0dFN243THZxOXZYMjd2Y1ZsRk45amVxM1JwQkdEcmNOcTY5V2g1LVFkUGYyNlN0d3FJbF9ZbDBFeDJuOVlUSWt3R0JRcDhLX2RHVS1nMnJxeG5XSkdYYXViVFJBSEloelRYU3lfYzdfbVpxbWFNXzBqQ2pldUVjdTRRbEc0?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Trazodone News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <li>schizoid personality disorder</li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
-<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobia</span></li>
+<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobias</span></li>
 <li>Ohdo syndrome and variants</li>
 </ul></li>
 </ul>
@@ -70,6 +70,16 @@ Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVczbEV
 <span class="news-basis">Link: “mental health” → original (approved) indication</span>
 
 Source: [Straits Times](https://www.straitstimes.com/singapore/health/as-society-ages-and-mental-health-concerns-take-hold-managing-healthcare-cost-is-key)
+
+---
+
+### [Female with mental health crisis restrained near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOFhjaWhFSmhhRFF5bV9qSG1mblFveWNLRlktOTBBMkxUTVhlRWVXeEpTeGh3WTU3Sy1uOHNWc3JrbElaTkRTelBtQXl2Yl9fZW1wbVJMZjlmaTI3ZHJILUp6dldpS0FnenlkeDhpeTJJMnV6RnBJX0h1X2U4a0M2QUpIOGMxcXN2dUNYdzdoREp1QjlhOHZvbUY1RVZTUUllNklDZ3RoZXQzb0lnVlZTbXVrVFl1aG1HTjJHVjNONWhyZUcyMTh0Tk1HMUdNMkoxSEdr?oc=5)
+
+2026-12-28 <span class="news-indication-tag">mental health</span>
+
+<span class="news-basis">Link: “mental health” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOFhjaWhFSmhhRFF5bV9qSG1mblFveWNLRlktOTBBMkxUTVhlRWVXeEpTeGh3WTU3Sy1uOHNWc3JrbElaTkRTelBtQXl2Yl9fZW1wbVJMZjlmaTI3ZHJILUp6dldpS0FnenlkeDhpeTJJMnV6RnBJX0h1X2U4a0M2QUpIOGMxcXN2dUNYdzdoREp1QjlhOHZvbUY1RVZTUUllNklDZ3RoZXQzb0lnVlZTbXVrVFl1aG1HTjJHVjNONWhyZUcyMTh0Tk1HMUdNMkoxSEdr?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN
 <span class="news-basis">Link: “mental health” → original (approved) indication</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzdHQWozQnMzbmh0S3VNQ3Y0RVhPMjM0QjNuUFcxa244bWNKenJkYm1Tdk41WHdZSlVTaDE2RG1VWWRLeTMzSGwta1p6bzRKNkM5cnhPLXBFTnNwWWpRMXpkb3FIcWRHdEhKUHNuM0tFNmZZZjg5ZGtUVjVBUnJVbmtoMmxhWHJ0Uy1fNGNfU2Y5UHAxTlhpbUZKV0VSdVNRS0M0ckIzSFBnY0hobE5sNktB?oc=5)
-
----
-
-### [Whoever masters AI phobia will succeed Trump - The Straits Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOGlyWUJiYnBUVGxWOGc0dDVsRzdyMk5hMVRTbHJYNmFNRFdsWTJZN1prMnUwYlVLVFZwQmdTM0N2ZThrRlpWM21ZZWRUbk5XNHY3VTVjWmtHX3VMZWFtdU1zczRhT3Vhay1uZW9BOXEzVW5JX1FkQWh3M25TZDNaX1VQUURtNnVB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [The Straits Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOGlyWUJiYnBUVGxWOGc0dDVsRzdyMk5hMVRTbHJYNmFNRFdsWTJZN1prMnUwYlVLVFZwQmdTM0N2ZThrRlpWM21ZZWRUbk5XNHY3VTVjWmtHX3VMZWFtdU1zczRhT3Vhay1uZW9BOXEzVW5JX1FkQWh3M25TZDNaX1VQUURtNnVB?oc=5) · [The Irish Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbklNX1lvYnY0TUt2SVVMR29TQ2k3NnRycVoxS3kwMXllVC1nSmV0QU5Xak56TkhoMzBKTmpEMUtQNTVzOUlvTjk0cFNFYU9VQXhhS3g0V082Y3ZGbzVTSFM2VXVjTHBOMTgtbzd0RFhJUEhVRUo5S24yWEpkeHh2Q3JXTEt5Tk4ybkhSQW1UVGFIMVNxRllB?oc=5)
 
 ---
 

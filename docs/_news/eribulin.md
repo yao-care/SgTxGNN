@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Eribulin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Eribulin?">
-<strong>Eribulin</strong> currently has <strong>49 news articles</strong>, with 9 predicted indications.
+<strong>Eribulin</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>autosomal recessive familial Mediterranean fever</li>
 <li>dermatofibrosarcoma protuberans</li>
-<li class="indication-matched">pleural mesothelioma<span class="indication-tag">📰 mesothelioma</span></li>
+<li class="indication-matched">pleural mesothelioma<span class="indication-tag">📰 pleural mesothelioma</span></li>
 <li class="indication-matched">malignant peritoneal mesothelioma<span class="indication-tag">📰 peritoneal mesothelioma</span></li>
 <li>pleural adenomatoid tumor</li>
 <li>pleural biphasic mesothelioma</li>
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <p><a href="{{ '/drugs/eribulin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Mesothelioma Risk from Toys Reaches Canada](https://news.google.com/rss/articles/CBMijwFBVV95cUxORV9ieUhZbGw2aFZnZGFROXNJRF9EOUNvVXpMUkcyaG51RGpianR6c0pvSFhMeml4WW9kOUYyeFp5Xzd4TEtMcVQyOERZLXgtSEtJS2ZXQ2hPNGlma1JTb3VTOVo0TzFWRmFYT0NEVVk1SnlEdy1VcXN3a0pUWHp2dzU0TGRyRWczNTNJcXZNTQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMijwFBVV95cUxORV9ieUhZbGw2aFZnZGFROXNJRF9EOUNvVXpMUkcyaG51RGpianR6c0pvSFhMeml4WW9kOUYyeFp5Xzd4TEtMcVQyOERZLXgtSEtJS2ZXQ2hPNGlma1JTb3VTOVo0TzFWRmFYT0NEVVk1SnlEdy1VcXN3a0pUWHp2dzU0TGRyRWczNTNJcXZNTQ?oc=5)
+
+---
+
+### [WA Companies Fined for Asbestos Violations - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiekFVX3lxTE5DaXIyYS1ocUVwMks4VXVxTGRuT21JbVZZSVVXZmRLRFNyUkNvc2tyTFpfaGJFeHBNVkZEZ0dQWmJubmFmbXBJUVdfUVh2NzgyUHB4NGtKSlV5QndGVFZpSUpPU29VR2Fyb284UzdRUkNTYjZiYmNrNHZB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMiekFVX3lxTE5DaXIyYS1ocUVwMks4VXVxTGRuT21JbVZZSVVXZmRLRFNyUkNvc2tyTFpfaGJFeHBNVkZEZ0dQWmJubmFmbXBJUVdfUVh2NzgyUHB4NGtKSlV5QndGVFZpSUpPU29VR2Fyb284UzdRUkNTYjZiYmNrNHZB?oc=5)
+
+---
 
 ### [When Imaging Guides Complex Visceral Surgery in a Giant Dedifferentiated Retroperitoneal Liposarcoma: A Case Report](https://news.google.com/rss/articles/CBMiggJBVV95cUxPU0wyU09sd1hRUXZhc0s3TDY2X0dGd0UxbzlrZmI4MU1JTVVnVHNxc0RURWJpMERFVnh5Yll6bEZaakt2OGVIektwYlVZV0I2LW91Q2JmQjV5NkV5WGEza3NsTTM2Um5pMEQtcUNyXzY0TkYwbnJ3NVlNTGtZZ1JWZS0xaEl0bWhHUHNISWwyTVM0aFBHWVJQR3dacnZzZTFPbTV5UXBQc21uZEl5MlVZTGhZUUxfaTlWWTRaQW9fSWlObHBHSXZVenM2aWhhckc3OWc1NllCUUltTkh5NDhCa25YX0xNamVRYlhqdXhmVnFVQTNZMnJvVTdJazZ1cTFUWWc?oc=5)
 
@@ -520,16 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxQb
 <span class="news-basis">Link: “pleural mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVklraHJ3ZXlVcll0djVyZ0VoRkluVkRNUUkxNWUxV0QtQzFnY0ZsXzlqcTJ1T2VfTTRmdFNZSTJhelVWdFpOOFlwSnRkTjR2ZXhiUG5BaEE3aUlOaUlPRXd2LUtDbHNYNkJleGNzclBMZDFXU2J5OVVkUEpPZmhpSGZNWF9TVENZdGJSejVpZGxqeWpMT3R1Zg?oc=5)
-
----
-
-### [Talcum Powder Mesothelioma Lawsuit - Sokolove Law](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXUlFJdjR0UzhZZnVCZzBOTUxPSzM5SlFVMjZacmNrbS1HZnZ0Z2k3RHNIeWxub3FybzQ4Nng0d09PUkNJM21Za2lyTWZabUtsNFRrcnIwLVBMeFlGbzZ3aC1UUnJwWk5EdXZzclg4cWlCOEE2ZnZVNndSRVBmQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">mesothelioma</span>
-
-<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
-
-Source: [Sokolove Law](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXUlFJdjR0UzhZZnVCZzBOTUxPSzM5SlFVMjZacmNrbS1HZnZ0Z2k3RHNIeWxub3FybzQ4Nng0d09PUkNJM21Za2lyTWZabUtsNFRrcnIwLVBMeFlGbzZ3aC1UUnJwWk5EdXZzclg4cWlCOEE2ZnZVNndSRVBmQQ?oc=5)
 
 ---
 

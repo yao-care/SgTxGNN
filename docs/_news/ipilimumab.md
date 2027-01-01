@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ipilimumab. 1 predicted indications."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Ipilimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Ipilimumab?">
-<strong>Ipilimumab</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
+<strong>Ipilimumab</strong> currently has <strong>36 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,67 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (36)
+
+### [Former FBI Agent John Connolly Dies at 86 After Melanoma Battle](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWFFN2NEZ3ZxUzlEN1pDWkNqdHQ5dklKNkVsZUZtUnR2aUwxTWJUV0lCR09SZzZPUUoxR1Q4MThzS0VELWRxY3NpUnF6LW0wZ29adE5VTjBucEhpRHN1YUFVY3ZKZ2JwVkdtSnAwRHVxYXBjVXllWkIyZ1ctd09ibzBSRS1lb1NKZ2h5b2E0dw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWFFN2NEZ3ZxUzlEN1pDWkNqdHQ5dklKNkVsZUZtUnR2aUwxTWJUV0lCR09SZzZPUUoxR1Q4MThzS0VELWRxY3NpUnF6LW0wZ29adE5VTjBucEhpRHN1YUFVY3ZKZ2JwVkdtSnAwRHVxYXBjVXllWkIyZ1ctd09ibzBSRS1lb1NKZ2h5b2E0dw?oc=5)
+
+---
+
+### [Moderna's melanoma shot cut recurrence 42% — and 2026's biggest stories were the ones nobody clicked - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PaWsxc0NNbzVQSHZYVC1GTVVjYnRUOEsta05EZFhlOHZqemNwakRIUnlOZzdrTTNrVHhpR3RETDIybWFYc2szN3NSMG5DSHhzRjZKcUt1SjRwS1U?oc=5)
+
+2026-12-31 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PaWsxc0NNbzVQSHZYVC1GTVVjYnRUOEsta05EZFhlOHZqemNwakRIUnlOZzdrTTNrVHhpR3RETDIybWFYc2szN3NSMG5DSHhzRjZKcUt1SjRwS1U?oc=5)
+
+---
+
+### [Merck (NYSE:MRK) Stock Slips Premarket as Futures Dip, With Melanoma Vaccine Under FDA Priority Review](https://news.google.com/rss/articles/CBMizwFBVV95cUxOeGRhQ1U1UC1iX0libFhta05ReGRrYXBoOHc4YXRGRTNLTVRxOTJHTXBJU01GOFdrOTR3dTUxUEp5LVlJMnR0VzdhazB3UmJURDVJRjRmVmprd3p6X1dPLWZJV0J4bUJKRm05NXFaeE1yenctbDN1QWNFZkdsc2NtYmFTSDR0Z1h6X2w1YXVLNm1oMUZ4WWJlbnNYU3Z1OW00OUduazdqM0w0cHRaRk1FSi0tVkFjajNxQzczOHl1SHcyODN1b19XZ1F4czhHWGM?oc=5)
+
+2026-12-31 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [kalkine.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxOeGRhQ1U1UC1iX0libFhta05ReGRrYXBoOHc4YXRGRTNLTVRxOTJHTXBJU01GOFdrOTR3dTUxUEp5LVlJMnR0VzdhazB3UmJURDVJRjRmVmprd3p6X1dPLWZJV0J4bUJKRm05NXFaeE1yenctbDN1QWNFZkdsc2NtYmFTSDR0Z1h6X2w1YXVLNm1oMUZ4WWJlbnNYU3Z1OW00OUduazdqM0w0cHRaRk1FSi0tVkFjajNxQzczOHl1SHcyODN1b19XZ1F4czhHWGM?oc=5)
+
+---
+
+### [Nerissa Balland, Stage III - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoV1d5Y2VaRkdyZEx1SGpEM0RteG5YZkN1RHVkek5uTVh2RVFUS0djWk85Y21iTzlhak1BRVh2WjZNNXU1R20zM2pwNzFUdGlyTUJNWDY4c21vczVZNXBEbl9pOFZLQnR4bkQwWjZoUzM3NVIyS0JjdlFHTmZkZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoV1d5Y2VaRkdyZEx1SGpEM0RteG5YZkN1RHVkek5uTVh2RVFUS0djWk85Y21iTzlhak1BRVh2WjZNNXU1R20zM2pwNzFUdGlyTUJNWDY4c21vczVZNXBEbl9pOFZLQnR4bkQwWjZoUzM3NVIyS0JjdlFHTmZkZw?oc=5)
+
+---
+
+### [Pfizer May Face Viagra Melanoma Lawsuits Next Year - Top Class Actions](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG1heTBWNzFnR3JCX29DZG1fV0M2MkhUMDJuaHJpQkdMdWViX3RNOE44MFZzUFFDYXg1X1pYQThWUjZiUHgxZlp5czhXNkpfT0ZkSzZaOVRQa1hCNEFfampiaDJ1QW5xQTllZFAwNlQ4cmo3YVRDbXBwQWRWMTJDSTVkaHpEUm44N2M2QmUtZEY3U2VBRlJlLVhZWXF6UFpOcHVxYWRVdmNsaVBfM2FHeVV3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG1heTBWNzFnR3JCX29DZG1fV0M2MkhUMDJuaHJpQkdMdWViX3RNOE44MFZzUFFDYXg1X1pYQThWUjZiUHgxZlp5czhXNkpfT0ZkSzZaOVRQa1hCNEFfampiaDJ1QW5xQTllZFAwNlQ4cmo3YVRDbXBwQWRWMTJDSTVkaHpEUm44N2M2QmUtZEY3U2VBRlJlLVhZWXF6UFpOcHVxYWRVdmNsaVBfM2FHeVV3?oc=5)
+
+---
+
+### [UM study finds antimalarial drug can suppress melanoma growth and spread - The Macau Post Daily](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxSWhVOUlmYWtxZjVIV2RyZXhkUnRQSVhVTE8wWnk2Zlc0dGhnMWMtNktkOVFjWVNQLXllbG1YMWdQU2k4RTRfcVFVdVFxR2lQOWd3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [The Macau Post Daily](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxSWhVOUlmYWtxZjVIV2RyZXhkUnRQSVhVTE8wWnk2Zlc0dGhnMWMtNktkOVFjWVNQLXllbG1YMWdQU2k4RTRfcVFVdVFxR2lQOWd3?oc=5)
+
+---
 
 ### [Family of late Northumberland mum who battled melanoma takes on Boxing Day dip - Chronicle Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZW53c3NRUzR5VlRTUm1kTGtGYzdoVVlEUmJGSTlJSWE0VlZQX3RpYU5pYnRWV2d3NTIwODF4dW12dVk3OEI4YlZ5UUhkVXRPbG9Ub0h4SldHdkYwcE1iYkI2anBaMXdlZVJYanlCZXVVMUZOWk13Q3VmNDRTcVpUbFpRcnpad1VRWC1MSldkSlpXVDNKUkRPNGQ1V1TSAaIBQVVfeXFMTWRPVVVmdFJFR0NIOUFfWThPa0N2NkxNTmJrU2VsVmtNRFUyNUpMWkp4RzBBTUVEaS01MjFoVDFUanUwa2RiN3RjNi14bmtNOG1lZ3JWeU0zYTJLb0htMVFwaDdoNHhlakpib2U2djRxMEJsTFZURC1Kb3hEU0xaYVNGbXNkOS1GYzU4MlMxZ1FlR2djdVEtY1RsLWR6dFREY3d3?oc=5)
 
@@ -102,16 +162,6 @@ Source: [Aurora Israel](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdjZ
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzRZajQ2M3pMSjVsODBkT2F6MWhwcHB4RjBaYVVPRnlwb2dZM2JWb3A1U25vOWhyaGh3MEh5Y1FDX1lIcGRYMEV2YUhueFcxR3RxeDdGOTBkOGJ3SGNUZEFJZ1RHYXAyamFySVRwamVFbG1BdGVSOVBneTcyU0x2aXkwZ1h2cVZUcUhxYTVYTjBSYk1KdHc2VnlUbG9CcUxzM2c?oc=5)
-
----
-
-### [Pfizer May Face Viagra Melanoma Lawsuits Next Year - Top Class Actions](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG1heTBWNzFnR3JCX29DZG1fV0M2MkhUMDJuaHJpQkdMdWViX3RNOE44MFZzUFFDYXg1X1pYQThWUjZiUHgxZlp5czhXNkpfT0ZkSzZaOVRQa1hCNEFfampiaDJ1QW5xQTllZFAwNlQ4cmo3YVRDbXBwQWRWMTJDSTVkaHpEUm44N2M2QmUtZEY3U2VBRlJlLVhZWXF6UFpOcHVxYWRVdmNsaVBfM2FHeVV3?oc=5)
-
-2026-12-25 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Top Class Actions](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG1heTBWNzFnR3JCX29DZG1fV0M2MkhUMDJuaHJpQkdMdWViX3RNOE44MFZzUFFDYXg1X1pYQThWUjZiUHgxZlp5czhXNkpfT0ZkSzZaOVRQa1hCNEFfampiaDJ1QW5xQTllZFAwNlQ4cmo3YVRDbXBwQWRWMTJDSTVkaHpEUm44N2M2QmUtZEY3U2VBRlJlLVhZWXF6UFpOcHVxYWRVdmNsaVBfM2FHeVV3?oc=5)
 
 ---
 

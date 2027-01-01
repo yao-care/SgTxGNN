@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Zanubrutinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Zanubrutinib?">
-<strong>Zanubrutinib</strong> currently has <strong>34 news articles</strong>, with 6 predicted indications.
+<strong>Zanubrutinib</strong> currently has <strong>36 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (36)
+
+### [Zanubrutinib/Rituximab Supports a Chemo-Free Standard in Older Patients With MCL](https://news.google.com/rss/articles/CBMitgFBVV95cUxONzkxTk1hUVhKYkV3RG1oZzE3ZkVVMk1rWmVkYXpDamdnV3ZCS1VkRGdsVW50WXp2ZkFuNHl0SlN1Z2dWSjhZY0JNLXhJLTJOM0lvcDVZUnBYZlNzSmJzRjMzRVdQLUdId21ncnJWWFZiZlljUXhvbFdsRkJmQ3NHalYxUlphY1hRRkNzVmdNTGgyZmV0MWF2QmNCUjNqUWJZTVBmS2hGajdyck93TnhDUGpaeEc4Zw?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Rituximab</span> <span class="news-drug-tag">Zanubrutinib</span>
+
+<span class="news-basis">Link: “zanubrutinib” → the news mentions this drug</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMitgFBVV95cUxONzkxTk1hUVhKYkV3RG1oZzE3ZkVVMk1rWmVkYXpDamdnV3ZCS1VkRGdsVW50WXp2ZkFuNHl0SlN1Z2dWSjhZY0JNLXhJLTJOM0lvcDVZUnBYZlNzSmJzRjMzRVdQLUdId21ncnJWWFZiZlljUXhvbFdsRkJmQ3NHalYxUlphY1hRRkNzVmdNTGgyZmV0MWF2QmNCUjNqUWJZTVBmS2hGajdyck93TnhDUGpaeEc4Zw?oc=5)
+
+---
+
+### [UTSW team identify mitochondrial protein FAM210A as drug target in B-cell lymphoma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0l4WjlnakItUV9ZTnhMNi10WTJ6aXRiNXNfdzQxWnpSZ3Zlb3hseldVVVVpWG9OaE5mdHRtajBtUVF2ck5WcG5JS0VLZ0FGSlRyb1oxbmNkbG9CazlkZjlFXzJ5UzljUDdLa05UUlNaSk9heGhUM282TjhvUHN0LXhEUklFX2g3Q0ZV?oc=5)
+
+2026-12-29 <span class="news-indication-tag">b-cell lymphoma</span>
+
+<span class="news-basis">Link: “b-cell lymphoma” → original (approved) indication</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0l4WjlnakItUV9ZTnhMNi10WTJ6aXRiNXNfdzQxWnpSZ3Zlb3hseldVVVVpWG9OaE5mdHRtajBtUVF2ck5WcG5JS0VLZ0FGSlRyb1oxbmNkbG9CazlkZjlFXzJ5UzljUDdLa05UUlNaSk9heGhUM282TjhvUHN0LXhEUklFX2g3Q0ZV?oc=5)
+
+---
 
 ### [California Confirms Ladera Ranch Ewing Sarcoma Cancer Cluster](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTJuY2VLa3Vwd2ZvaUN6UWsxdUU3SF9vZDdaYi1SMC1iTHllM2dtcXVSc09wT2NiS2VpSnJ6aDJrR3lLd3JwT1dxMFE0dWhoNTNhNXVZRjVxOW5yYXR3ZTR2aG1vUEx2SkxiWEU5VmFUZTRMTTAtQVREcWlLZkE4Y2lncHVmZGNrRkJETjdlRjlwb2h0eEdtMjBJMGU2RUNa?oc=5)
 

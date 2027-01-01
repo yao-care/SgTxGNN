@@ -3,9 +3,9 @@ layout: default
 title: "headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about headache (migraine). 47 articles, 1 related drugs."
+description: "Health news about headache (migraine). 50 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about headache (migraine)?">
-<strong>headache (migraine)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
+<strong>headache (migraine)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “headache” and lists 
 </ul>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [Will Riley (migraine) questionable Friday - NBC Sports](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONkhtV3NTamxYNG1oX2VsZUxyMjY5SjZkVnJJeWpkeE1Sc3RQckpCbTF5ZEhOamdDQ2dkR1BaZEE1cE9QbThBOERhNXBkV0ViYnhuRnkyZ3hsQjFpcm5GeTctaU1yUmtxTG84dFJRMVJwaEMteGtEbDdJOF9qcHo3ZFZlSkprMGdOX3BiclE1NXB6WlBxWmhlSDJSS1JuS1lmYjlmMmp2YnFFa0E?oc=5)
+
+2027-01-01
+
+Source: [NBC Sports](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONkhtV3NTamxYNG1oX2VsZUxyMjY5SjZkVnJJeWpkeE1Sc3RQckpCbTF5ZEhOamdDQ2dkR1BaZEE1cE9QbThBOERhNXBkV0ViYnhuRnkyZ3hsQjFpcm5GeTctaU1yUmtxTG84dFJRMVJwaEMteGtEbDdJOF9qcHo3ZFZlSkprMGdOX3BiclE1NXB6WlBxWmhlSDJSS1JuS1lmYjlmMmp2YnFFa0E?oc=5)
+
+---
+
+### [Woman with migraine and lower back pain en route to hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWQ5b1VZWWNLeFZfR2xXbTVtbm9IS2FRLWdGaDc3OUhzZXRQejFMc1R4dmpnMFFZOVBHUkRpMjJBUFRESjlsaS00MUFXY0FHOXpoeTh2dkJscGVRTEdGWDFkRy15cHZ6SXdPdDhFcEhrb1RHS3Yybk5PZ2s0bG5ZdkpCOUtkbWtHOV9lb0wtTENoSTlkNWp1UVljNnZ2NW9WNWNUdnNiMGR3elQ4YnlUN21xN0FqRklFUXVpSW83SFpNeEpLYmY4UlcxVHNnaFNvZXc?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWQ5b1VZWWNLeFZfR2xXbTVtbm9IS2FRLWdGaDc3OUhzZXRQejFMc1R4dmpnMFFZOVBHUkRpMjJBUFRESjlsaS00MUFXY0FHOXpoeTh2dkJscGVRTEdGWDFkRy15cHZ6SXdPdDhFcEhrb1RHS3Yybk5PZ2s0bG5ZdkpCOUtkbWtHOV9lb0wtTENoSTlkNWp1UVljNnZ2NW9WNWNUdnNiMGR3elQ4YnlUN21xN0FqRklFUXVpSW83SFpNeEpLYmY4UlcxVHNnaFNvZXc?oc=5)
+
+---
+
+### [Doctor warns of 'really serious' condition that's more than 'just a headache' - Irish Mirror](https://news.google.com/rss/articles/CBMiowFBVV95cUxONlFpSUR5X0dwVGJpM29YVXBjZWZYOEJpQVlpeDVKSGkySEdBMXVVQk5YcEdsdnhMQS1pc3JWZFhmYW5lWE5UOUxoU2gzeWNVSlZWVk9DdUtxSk9VNTZuUkg3NXRUT3dTdXhhYUx6XzJnb3lpLTM5dFlYYjhuOEpXN2JDQzBLT056RXhKa2FvUGZ3bFFoci1ISUlQT1VuVkctU1RN0gGoAUFVX3lxTFAwTXJxdW9FM1Jxc21iNVRHSEwtSzdIbUpEVEJjYkxEWll3UUtSczZEbzBERWdCVjh4WXpIQVYyY1J6eHIxOUZtdHoyMkFKQ1puTGtqUjhqZjNUNEc5WnNncVZJeXVlSFlSQmljMzVZcjI5Q1ZjbDA0MHllckROblFEZ0c0WjVDTVVtQVVweWRGRDh3R0w2bV82TF9UNTRTUlhOWmRmUGpFNQ?oc=5)
+
+2026-12-31
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMiowFBVV95cUxONlFpSUR5X0dwVGJpM29YVXBjZWZYOEJpQVlpeDVKSGkySEdBMXVVQk5YcEdsdnhMQS1pc3JWZFhmYW5lWE5UOUxoU2gzeWNVSlZWVk9DdUtxSk9VNTZuUkg3NXRUT3dTdXhhYUx6XzJnb3lpLTM5dFlYYjhuOEpXN2JDQzBLT056RXhKa2FvUGZ3bFFoci1ISUlQT1VuVkctU1RN0gGoAUFVX3lxTFAwTXJxdW9FM1Jxc21iNVRHSEwtSzdIbUpEVEJjYkxEWll3UUtSczZEbzBERWdCVjh4WXpIQVYyY1J6eHIxOUZtdHoyMkFKQ1puTGtqUjhqZjNUNEc5WnNncVZJeXVlSFlSQmljMzVZcjI5Q1ZjbDA0MHllckROblFEZ0c0WjVDTVVtQVVweWRGRDh3R0w2bV82TF9UNTRTUlhOWmRmUGpFNQ?oc=5)
+
+---
+
+### [Thé et migraine : le lien observé parmi cinq boissons - Presse Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV3RiNE1VelN2TWZvdFdGTDNUV2NtT3piWEZSUTQ3bXZtRFNxUjdwdkNEby04cnFhU29Jcm9jMUpnR3lpcC05TnZWaVd3dHJYZnFSb3pvT2RUUVZqLUJOTnlMa0VwRmdQRHFoVGE0aFVYSnhUeXA4M3FwSHRlRE5nYnJ3SWstWm8?oc=5)
+
+2026-12-31
+
+Source: [Presse Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV3RiNE1VelN2TWZvdFdGTDNUV2NtT3piWEZSUTQ3bXZtRFNxUjdwdkNEby04cnFhU29Jcm9jMUpnR3lpcC05TnZWaVd3dHJYZnFSb3pvT2RUUVZqLUJOTnlMa0VwRmdQRHFoVGE0aFVYSnhUeXA4M3FwSHRlRE5nYnJ3SWstWm8?oc=5)
+
+---
+
+### [Signs of health condition millions dismiss as 'just a headache' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlhTN2s0TU1lekVPQXVVZTJWa0V0QVQ4QVZDZVRtWHhVOWFCU2NIMFpEYnJOYUpxUm5rZnJ3amxCSzdTUl9hOEpnVHdxcW05WEtUaGZ1T1dJLWE4QXlILTBUaHhZSjFrdF9IdHk4c1hGLU1KOHVCTGIyRVkwR2c0ZU5Ha2thdEo3VzdfcUV30gGTAUFVX3lxTE93NkdmajU2RzdVeHZlUGtMLUlXV2lkYUVYcGt2VXBzdnVSVUR3Q2F4aDhWYXplRVdaYk1JNk9RaG5sSG9YaE1yVEhqMnFXaEdJSlNPMmYzWEZtVkhZN0xmTlBQRUxsNEJuNnV0bzY0M1NNY1hvSjMwUEhwUlJicTlXUzJHeFFhZHBxRXdlX2JRLUgxTQ?oc=5)
+
+2026-12-31
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlhTN2s0TU1lekVPQXVVZTJWa0V0QVQ4QVZDZVRtWHhVOWFCU2NIMFpEYnJOYUpxUm5rZnJ3amxCSzdTUl9hOEpnVHdxcW05WEtUaGZ1T1dJLWE4QXlILTBUaHhZSjFrdF9IdHk4c1hGLU1KOHVCTGIyRVkwR2c0ZU5Ha2thdEo3VzdfcUV30gGTAUFVX3lxTE93NkdmajU2RzdVeHZlUGtMLUlXV2lkYUVYcGt2VXBzdnVSVUR3Q2F4aDhWYXplRVdaYk1JNk9RaG5sSG9YaE1yVEhqMnFXaEdJSlNPMmYzWEZtVkhZN0xmTlBQRUxsNEJuNnV0bzY0M1NNY1hvSjMwUEhwUlJicTlXUzJHeFFhZHBxRXdlX2JRLUgxTQ?oc=5)
+
+---
+
+### [Acupuncture Linked to an MRI Change in Migraine Study](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVHZ3YlNEVFpnVFBKSF9Da1FRaDZDTnd3ZFNkcDVGUWZSUnVlc0xGdlBUdklERV9icEhZQTRaTWM5R1ZSeDRpeGNBdTZld3o4bnNRakswaUoxSzl2WWdqYTAyODllejVCeXVUa19ndUN3MXJ0Z1ZsSm1hcnBreWlNbGpYQTc?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVHZ3YlNEVFpnVFBKSF9Da1FRaDZDTnd3ZFNkcDVGUWZSUnVlc0xGdlBUdklERV9icEhZQTRaTWM5R1ZSeDRpeGNBdTZld3o4bnNRakswaUoxSzl2WWdqYTAyODllejVCeXVUa19ndUN3MXJ0Z1ZsSm1hcnBreWlNbGpYQTc?oc=5)
+
+---
+
+### [Coffee or Tea? Scientists Explore Which Everyday Drinks Are Linked to Migraine - Medical Dialogues](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDFJVUdmXzBOVXBxU05MSHdvTWREOC1NNE1hQ1hBZ1Y3U1hkRHp3TC05SkVoVHQ3MEFHeWRlWUpoSF9yZ1NVUzIyQktLVXhIR1hhMzdJSHpaYzNPbVdkcGl6WTUzR0swYXNFTVlNOG13XzQ4X3h6Y1BaYkVUU0dfcnd6WFVoMmdrcWROekJ3NGgxYTdKLTNLbzBtZW4wVlRlVnN4NnlBY0ZmQ2VUM0N3bEk0c2NLZnVmZTU4enZCVXc0cEthTUxHYzlhRkMyZmJmMWtodG9sMXZZUE5weEZ2NtIB5gFBVV95cUxQQm9pVXNqU2F6TGR2dEcyczlvN3ZxSUUydEozbDIyOGF1enVEaHRacUk1bDg1SUxrNnRIQzR3R0RDNTN2RFZfWlBXNGoxUzg1WDd4YldqSGZhX2paQnJNcWViYVBvZFVwQ245UVl0NVliYzhsZS1zTVpIdGdnQ0p1YmJYTk5JM3lvQk5zZjNYaVg4OHBBd2JLS2JrTy1XOEJOSzMtd1BwdHpFd1Z5b3hwX2l6bkJMRmRMd3VTZTVHcGJoTlc0OU5xOUl3SGZjYVpQZ24yTkdId3dXNHl4alhINnZpbElGZw?oc=5)
+
+2026-12-31
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDFJVUdmXzBOVXBxU05MSHdvTWREOC1NNE1hQ1hBZ1Y3U1hkRHp3TC05SkVoVHQ3MEFHeWRlWUpoSF9yZ1NVUzIyQktLVXhIR1hhMzdJSHpaYzNPbVdkcGl6WTUzR0swYXNFTVlNOG13XzQ4X3h6Y1BaYkVUU0dfcnd6WFVoMmdrcWROekJ3NGgxYTdKLTNLbzBtZW4wVlRlVnN4NnlBY0ZmQ2VUM0N3bEk0c2NLZnVmZTU4enZCVXc0cEthTUxHYzlhRkMyZmJmMWtodG9sMXZZUE5weEZ2NtIB5gFBVV95cUxQQm9pVXNqU2F6TGR2dEcyczlvN3ZxSUUydEozbDIyOGF1enVEaHRacUk1bDg1SUxrNnRIQzR3R0RDNTN2RFZfWlBXNGoxUzg1WDd4YldqSGZhX2paQnJNcWViYVBvZFVwQ245UVl0NVliYzhsZS1zTVpIdGdnQ0p1YmJYTk5JM3lvQk5zZjNYaVg4OHBBd2JLS2JrTy1XOEJOSzMtd1BwdHpFd1Z5b3hwX2l6bkJMRmRMd3VTZTVHcGJoTlc0OU5xOUl3SGZjYVpQZ24yTkdId3dXNHl4alhINnZpbElGZw?oc=5)
+
+---
+
+### [68-year-old man with headache at dialysis center, Syracuse NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa2x0MGtWamtsX2xCWFZlNEZoeTdHMml1eVY5YnBsVEh2Rmt4OEdUQzA3RkFIVDdabGtkb25hcEVqd0FqVmJTOXdUcEFVQ0VFd3BYaDQ0d0F3SEpMLWtTV3d3VVVQMXJ5b1FSdFdzbmhVeTBvd0tycG9IWEZsSDlqX3EtUkd5bllMTlJCd3JKVEgxRGw3c2EtRVZVcUQtQWVnQzItdmxMVTNlelVnTFZfMjA0N3BXY3RJR3hOckxR?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa2x0MGtWamtsX2xCWFZlNEZoeTdHMml1eVY5YnBsVEh2Rmt4OEdUQzA3RkFIVDdabGtkb25hcEVqd0FqVmJTOXdUcEFVQ0VFd3BYaDQ0d0F3SEpMLWtTV3d3VVVQMXJ5b1FSdFdzbmhVeTBvd0tycG9IWEZsSDlqX3EtUkd5bllMTlJCd3JKVEgxRGw3c2EtRVZVcUQtQWVnQzItdmxMVTNlelVnTFZfMjA0N3BXY3RJR3hOckxR?oc=5)
+
+---
 
 ### [Depo jab victim suffered 8-hour migraine before brain tumour bulged out forehead - Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
 
@@ -365,46 +429,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyZVJIS
 2026-12-04
 
 Source: [Digital Trends](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWV6V093bFBjdTU4dklnaWdtUkpYQzdPWlRua3ZnOGVaMkxYNGFfRl9jZzFjUG0zNUlPYlpjd2FYQXJZbk95bjVJX2FlQnUwbVIwN0lzYlg2MG5Ydmloby1jcmNPLU05SW1xR2p4Tkk5bzNaaGZheDJTTXNwWk5pcDdteGM2S3ZudFppcnpuejNZazhjUkFTZTgwcDZET0ducG1kRkttNHBkRWlIb3ZPQg?oc=5)
-
----
-
-### [Expert shares red-flag headache symptoms that require urgent medical attention](https://news.google.com/rss/articles/CBMixAFBVV95cUxPVWdVWXVSNWdJRWtWTXZ2aVB6b3plUnNUbHNWV3RIV2JORUFZd2ZEY2lUSlR0WDhYVC1JU3p5bTJYWmd0OFk1YU9sTFREVDNkYl9XNFY3SURIbW1QWHFlR3NzR1g1WkFSNEFvSGNZbGN3TE1UcWJnN3hSVTdKeGlSTjRfWFYtODk4cUc3VnRoRWdpbnhWVzZOR2MwSzBZM2pHQWlwa0UtRlZINVhLQUJ0Q1VHNTd0ZVdjblo4T1FTbE1ZQzQ5?oc=5)
-
-2026-12-03
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxPVWdVWXVSNWdJRWtWTXZ2aVB6b3plUnNUbHNWV3RIV2JORUFZd2ZEY2lUSlR0WDhYVC1JU3p5bTJYWmd0OFk1YU9sTFREVDNkYl9XNFY3SURIbW1QWHFlR3NzR1g1WkFSNEFvSGNZbGN3TE1UcWJnN3hSVTdKeGlSTjRfWFYtODk4cUc3VnRoRWdpbnhWVzZOR2MwSzBZM2pHQWlwa0UtRlZINVhLQUJ0Q1VHNTd0ZVdjblo4T1FTbE1ZQzQ5?oc=5)
-
----
-
-### [AbbVie (NYSE:ABBV) Advances UBRELVY With Positive Migraine Trial Results - Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
-
-2026-12-03
-
-Source: [Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
-
----
-
-### [Lundbeck advances migraine drug bocunebart into Phase III - European Pharmaceutical Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWW9tYU1rTWtPSV81Q2hTdm1SaFBMLUZtSklFZzkzOUpDUUhTRXpKWWdPczhlT3RSaWM4Nm5FTmpsa252TWRxeWh0NEVLRVViMk1HM2FlNDBkbFNiWm1XWThVaFlabDcyaWxWY0JZZGtJVHdMQ1FkeGs1NDVKcHlXRFYzaFIxSm9zV2ZUQXBJRXJZSXUzZmY2NzY4NFE0Q3p0Q1ZkbTVTTGVLeU52QmpSVzJnOUNmeGJGVm5VYzQxeHpJM1dZS0N2YjYwREl6bzBXVEtqdmdtOThlS3hP?oc=5)
-
-2026-12-03
-
-Source: [European Pharmaceutical Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWW9tYU1rTWtPSV81Q2hTdm1SaFBMLUZtSklFZzkzOUpDUUhTRXpKWWdPczhlT3RSaWM4Nm5FTmpsa252TWRxeWh0NEVLRVViMk1HM2FlNDBkbFNiWm1XWThVaFlabDcyaWxWY0JZZGtJVHdMQ1FkeGs1NDVKcHlXRFYzaFIxSm9zV2ZUQXBJRXJZSXUzZmY2NzY4NFE0Q3p0Q1ZkbTVTTGVLeU52QmpSVzJnOUNmeGJGVm5VYzQxeHpJM1dZS0N2YjYwREl6bzBXVEtqdmdtOThlS3hP?oc=5)
-
----
-
-### [Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market? - Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxQV3NJZVY5MW5JTmV1Zi1NNFV4RFhlSm9DYjB1SmFiOWM1VFpmc1NlUXdWVTZWOGNRTkNsYUxDRFhwTENQbjFsTEZSd0EtS0FwbVdCTXRaU05JaDBfTV80Z2VVcjdoXzJmX25OMjdUNzJ4VWNleHJRT3pNMGZ0clhZT1IxRkFZVU5MZ1hMamdKaUR1VG5JN1R3cjIxOEdDQQ?oc=5)
-
-2026-12-03
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxQV3NJZVY5MW5JTmV1Zi1NNFV4RFhlSm9DYjB1SmFiOWM1VFpmc1NlUXdWVTZWOGNRTkNsYUxDRFhwTENQbjFsTEZSd0EtS0FwbVdCTXRaU05JaDBfTV80Z2VVcjdoXzJmX25OMjdUNzJ4VWNleHJRT3pNMGZ0clhZT1IxRkFZVU5MZ1hMamdKaUR1VG5JN1R3cjIxOEdDQQ?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
-
----
-
-### [Headache Clinic trial: Ex-patient woke mid-procedure, begged for it to stop, court hears](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdTBfNjR1MWZMa1M3NXYtMmcyb3lRSFp5R0NNUDNiQUlzLXBLVDcwdnNsZ1lYVFdKMF85M2lCUllQZkdXNkFCTjJvdmVDTjhMVFdZeXlKRlNLbXVoS0hxOUdwOUtkMENheUlKZ0dSSEhHLXYzcDdtTl9KT1dTck4zNjBCMjdIVlBHd0xRX3ItRnZjdlpMSVA5WWVIeXFnNVUtSE9CX2Q2NG1UN0x3TTRLcFJ6TTNFQUFRRkc2ajBxNW9VSUhHSTkzampkYmMzS2JlTHlRR0RqVW80S0dhQS14clZ3MA?oc=5)
-
-2026-12-03
-
-Source: [News24](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdTBfNjR1MWZMa1M3NXYtMmcyb3lRSFp5R0NNUDNiQUlzLXBLVDcwdnNsZ1lYVFdKMF85M2lCUllQZkdXNkFCTjJvdmVDTjhMVFdZeXlKRlNLbXVoS0hxOUdwOUtkMENheUlKZ0dSSEhHLXYzcDdtTl9KT1dTck4zNjBCMjdIVlBHd0xRX3ItRnZjdlpMSVA5WWVIeXFnNVUtSE9CX2Q2NG1UN0x3TTRLcFJ6TTNFQUFRRkc2ajBxNW9VSUhHSTkzampkYmMzS2JlTHlRR0RqVW80S0dhQS14clZ3MA?oc=5)
 
 ---
 
