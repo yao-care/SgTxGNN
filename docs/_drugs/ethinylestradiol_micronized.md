@@ -40,8 +40,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 ## One-Sentence Summary
 
 Ethinylestradiol is a synthetic estrogen that is registered in Singapore only as a component of combination products.
-The TxGNN model predicts it may be relevant to **血漿鋅偏高 (zinc, elevated plasma)**, but **no clinical trials and no publications** were found to support this direction.
+The TxGNN model predicts it may be relevant to **zinc, elevated plasma**, but **no clinical trials and no publications** were found to support this direction.
 This is a model-only prediction.
+
+<!-- review:begin sg-lang-20270101-ethinylestradiol_micronized-1 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "The TxGNN model predicts it may be relevant to **血漿鋅偏高 (zinc, elevated plasma)**, but **no clinical trials and no publications** were found to support this direction." Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 SgTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SgTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end sg-lang-20270101-ethinylestradiol_micronized-1 -->
 
 ## Quick Overview
 
@@ -142,6 +148,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available, so n" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: norelgestromin and ethinyl estradiol prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10fa1458-c8ed-4197-922a-1ba7271d2b02) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 9 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2027-01-01 | The TxGNN model predicts it may be relevant to **血漿鋅偏高 (zinc, elevated plasma)**, but **no clinical trials and no publications** were found to support this direction. | Corrected | [本站語言設定 SgTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SgTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

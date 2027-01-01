@@ -36,9 +36,26 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-如果有幫助，我可以改做範圍不同的工作，例如協助您檢視產生這類 Evidence Pack 的資料流程（欄位一致性、缺漏值處理等）。
 ## Dimenhydrinate Bp: Allergic urticaria
 {: .text-alpha }
+
+<!-- review:begin sg-lang-20270101-dimenhydrinate_bp-1 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "如果有幫助，我可以改做範圍不同的工作，例如協助您檢視產生這類 Evidence Pack 的資料流程（欄位一致性、缺漏值處理等）。" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. This passage was a note addressed to the site maintainers, not part of the report, and has been removed. Source: [本站語言設定 SgTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SgTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end sg-lang-20270101-dimenhydrinate_bp-1 -->
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Sciences Authority data (the register of therapeutic products). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2027-01-01 | 如果有幫助，我可以改做範圍不同的工作，例如協助您檢視產生這類 Evidence Pack 的資料流程（欄位一致性、缺漏值處理等）。 | Corrected | [本站語言設定 SgTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SgTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

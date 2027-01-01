@@ -39,7 +39,13 @@ Evidence Level: **L3** | Predicted Indications: **8**
 ## One-Sentence Summary
 
 Fluoxetine is a selective serotonin reuptake inhibitor (SSRI) that is marketed in Singapore as an antidepressant and psychiatric medicine.
-The TxGNN model predicts it may be effective for **分裂型人格障礙 (schizotypal personality disorder)**, with an evidence level of **L3**: there are **no registered clinical trials** and **10 publications**, the most relevant being one small open-label study of fluoxetine in borderline and schizotypal personality disorders (no RCT).
+The TxGNN model predicts it may be effective for **schizotypal personality disorder**, with an evidence level of **L3**: there are **no registered clinical trials** and **10 publications**, the most relevant being one small open-label study of fluoxetine in borderline and schizotypal personality disorders (no RCT).
+
+<!-- review:begin sg-lang-20270101-fluoxetine-1 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "The TxGNN model predicts it may be effective for **分裂型人格障礙 (schizotypal personality disorder)**, with an evidence level of **L3**: there are **no registered clinical trials** and **10 publications**, the most relevant being one small open-label study of fluoxetine in borderline and schizotypal personality disorders (no RCT)." Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 SgTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SgTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end sg-lang-20270101-fluoxetine-1 -->
 
 ## Quick Overview
 
@@ -150,6 +156,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "All 7 registrations are single-ingredient products and currently valid; the five above are a selection" | Corrected (revised 2026-11-24; earlier version kept in the record) | [HSA – Listing of registered therapeutic products (data.gov.sg)](https://data.gov.sg/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prozac (fluoxetine hydrochloride) prescribing information, Dista Products Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c88f33ed-6dfb-4c5e-bc01-d8e36dd97299) |
 | 2026-12-25 | Summary of HSA registration facts in Singapore (counted over 6 current registrations) | Added a sourced section | [HSA register of therapeutic products (data.gov.sg)](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
+| 2027-01-01 | The TxGNN model predicts it may be effective for **分裂型人格障礙 (schizotypal personality disorder)**, with an evidence level of **L3**: there are **no registered clinical trials** and **10 publications**, the most relevant being one small open-label study of fluoxetine in borderline and schizotypal personality disorders (no RCT). | Corrected | [本站語言設定 SgTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SgTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 
