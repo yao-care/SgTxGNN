@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about autoimmune (multiple sclerosis). 50 articles, 4 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # autoimmune (multiple sclerosis) News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “autoimmune” and list
 </div>
 
 ## Related News (50)
+
+### [Suspected Autoimmune Encephalitis With Predominant Neuropsychiatric Manifestations in a Young Woman: A Case Report](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlg4U016alFUZkluVms0djhNbUNQWUoyY25XaGxFcEI3RVg5TXhDUjJadFRGVVBDMF9CaHJRWGpyaTg3SVpnckdwUlpqMVNtQWtWOHRjdGgxV1JvbzFsV1ROQ0lSUWhEWUxYQmVDeEpCMHZhdEgyN0NNQk42bURNdDd4azNSbXZfOURmRUhabV8xQWFqbDBOOTlxY0owaHpsdXpJVm9MNm5kX0QwdFNqWkcxUjgwczNCTFljVlMwdTdPNmtocGFQVHRQRmNZUmlvYUtMNWQ1UDgwTjUwa0k4aVFxTEdZSTg?oc=5)
+
+2026-12-30
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlg4U016alFUZkluVms0djhNbUNQWUoyY25XaGxFcEI3RVg5TXhDUjJadFRGVVBDMF9CaHJRWGpyaTg3SVpnckdwUlpqMVNtQWtWOHRjdGgxV1JvbzFsV1ROQ0lSUWhEWUxYQmVDeEpCMHZhdEgyN0NNQk42bURNdDd4azNSbXZfOURmRUhabV8xQWFqbDBOOTlxY0owaHpsdXpJVm9MNm5kX0QwdFNqWkcxUjgwczNCTFljVlMwdTdPNmtocGFQVHRQRmNZUmlvYUtMNWQ1UDgwTjUwa0k4aVFxTEdZSTg?oc=5)
+
+---
 
 ### [Autoimmune Myositis: Advances and Unmet Needs | Rare Diseases Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
 
@@ -422,14 +430,6 @@ Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVdqYX
 2026-12-17
 
 Source: [NeurologyLive](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSkRTLWxtYlg3dUhEYlMwM0lMOTk4VkVvQVA1bG9sTGtWdUd4ZkI0UWI0UUJtbDVVZk9MdFlPTjNiNGFkZ2c4SXpFbC1panpLWWJMeXNOb2h3V0gzMFFJVzBNNkdzZk9JRUN3QlhaZjZIVmJQWjJkV1p2Qk1oc2tmaTJ2VUE3ZExjRXBvcVJ0RW84UQ?oc=5)
-
----
-
-### [Learning to give myself grace as my symptoms follow changes in weather - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0V1czdqOEJMLTllUnJrejlxYWs0WUU3MjRHc1pSLTNQazhnQWNpS1NsQWJmWVFYNUdfdEFMeVZySTBCTGFXYjc1UW1uN3NZOThrWGpNSG5mWTlpcUN4ZmFaTVFKa2gxbXZzNWJ5bTdnTEdFNTFqQkRzZ052NnBINjRxWWc1RkxPdmRMYjgzRFV2dXY5VmxpUTgxWDNjUFB1SVI2cVpKSndjZVI3OXg3WkVVMm5JRzdX?oc=5)
-
-2026-12-16
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0V1czdqOEJMLTllUnJrejlxYWs0WUU3MjRHc1pSLTNQazhnQWNpS1NsQWJmWVFYNUdfdEFMeVZySTBCTGFXYjc1UW1uN3NZOThrWGpNSG5mWTlpcUN4ZmFaTVFKa2gxbXZzNWJ5bTdnTEdFNTFqQkRzZ052NnBINjRxWWc1RkxPdmRMYjgzRFV2dXY5VmxpUTgxWDNjUFB1SVI2cVpKSndjZVI3OXg3WkVVMm5JRzdX?oc=5)
 
 ---
 

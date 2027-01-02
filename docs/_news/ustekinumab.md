@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ustekinumab. 10 predicted indications."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Ustekinumab News
@@ -43,6 +43,86 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Changing Your Foot Angle as You Walk May Ease Knee Arthritis, Small Trial Finds - Around Prague](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDgxRjhxQkc1dUF5akJWYjJjX2J1YUZnd0dkaDZYZTBrS2h5V24wLWN1U1o3azNQWXZ3N3ZGMFZ4SXN1ampwLXFUUFVEYVE0SDlfSTFnZ01qQXVFUm1iQlBsdFVBTE5WNXNYZWZyX0hsODR5TEtQdzVzNjBBNEtzTVlLUHBnSDhPcHhOY0VraFg0Z1kyYXE3ZlpUaWxJMFFSYTFuRHB0ZDZWRVRER2xkOWstLVBWaGhTd1E?oc=5)
+
+2027-01-02 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDgxRjhxQkc1dUF5akJWYjJjX2J1YUZnd0dkaDZYZTBrS2h5V24wLWN1U1o3azNQWXZ3N3ZGMFZ4SXN1ampwLXFUUFVEYVE0SDlfSTFnZ01qQXVFUm1iQlBsdFVBTE5WNXNYZWZyX0hsODR5TEtQdzVzNjBBNEtzTVlLUHBnSDhPcHhOY0VraFg0Z1kyYXE3ZlpUaWxJMFFSYTFuRHB0ZDZWRVRER2xkOWstLVBWaGhTd1E?oc=5)
+
+---
+
+### [Personalized Walking Adjustments Reduced Pain in a Knee Osteoarthritis Trial](https://news.google.com/rss/articles/CBMirAFBVV95cUxOckxlT0pYemtvTmdzdW1uOVdpdkNnbXU4TGxxY243djZyTjlHUE9NamtkUzFWNVFNbFpKaGZHbExoNEtyZ3NsUnZmVFdUak5SN3VIZjAydlpzRFRiTE1IbW9xM3VDS1FUMlJWLXYyX204WnN1NElJV1hRXzZ5Qmg4WlRmdldJU1hjeUZkUklIbjVyQWRTclJCUGVQSHpkOTh2MHNuVURIcHAzY2p6?oc=5)
+
+2027-01-02 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [dukagjini.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxOckxlT0pYemtvTmdzdW1uOVdpdkNnbXU4TGxxY243djZyTjlHUE9NamtkUzFWNVFNbFpKaGZHbExoNEtyZ3NsUnZmVFdUak5SN3VIZjAydlpzRFRiTE1IbW9xM3VDS1FUMlJWLXYyX204WnN1NElJV1hRXzZ5Qmg4WlRmdldJU1hjeUZkUklIbjVyQWRTclJCUGVQSHpkOTh2MHNuVURIcHAzY2p6?oc=5)
+
+---
+
+### [A Small Change to The Way You Walk Could Help Protect Your Knees From Osteoarthritis, Study Finds](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUF0MUF2bDB4azd4VGJVSE1zbEx6cTdGdVdTVnZpV09vX1haVGl0YVpxalhld1hEbGZmb1hvVWpNUUE0cy0zeUhVZjFpNTFOOHN0N3NaZzRDR2dxTnRKRDlZdzVKbUpwSUFHMGh3QU1oTWhvWFZCdU44MlA4VUd6Um5ibjlTTkMwSmQwMllZcmdubnIxZHd0cUpfMzdORmsxNWFjdXB2OHlGNzY0R1JnNTkycmlKUUNYSFk0MmpOajNqbk0?oc=5)
+
+2027-01-02 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUF0MUF2bDB4azd4VGJVSE1zbEx6cTdGdVdTVnZpV09vX1haVGl0YVpxalhld1hEbGZmb1hvVWpNUUE0cy0zeUhVZjFpNTFOOHN0N3NaZzRDR2dxTnRKRDlZdzVKbUpwSUFHMGh3QU1oTWhvWFZCdU44MlA4VUd6Um5ibjlTTkMwSmQwMllZcmdubnIxZHd0cUpfMzdORmsxNWFjdXB2OHlGNzY0R1JnNTkycmlKUUNYSFk0MmpOajNqbk0?oc=5)
+
+---
+
+### [This Popular Osteoarthritis Drug Was Supposed to Ease Knee Pain. Instead, a Placebo Worked Just as Well](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVHJXdVpSUEZqTG1qaEZwS1dkd3hES2ZPLVpsUC02b3Y4WGJuQ0pMSGw0NWhUbGc1anByNWZVbDNSTFNYWl9pcjlEZFVQQi1NVWpVakVkZkpmQmdFeHc2bE44a1NhREV1anlUZkVxd2l2TGc0ZGdzU1E5dFhGSU4tME95czAwZUhURENkS0tPbThON2RTSmtqT211WDdmcEw5LWZ0OFM3ZDJVTWtnNENwd3o3OA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Inc.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVHJXdVpSUEZqTG1qaEZwS1dkd3hES2ZPLVpsUC02b3Y4WGJuQ0pMSGw0NWhUbGc1anByNWZVbDNSTFNYWl9pcjlEZFVQQi1NVWpVakVkZkpmQmdFeHc2bE44a1NhREV1anlUZkVxd2l2TGc0ZGdzU1E5dFhGSU4tME95czAwZUhURENkS0tPbThON2RTSmtqT211WDdmcEw5LWZ0OFM3ZDJVTWtnNENwd3o3OA?oc=5)
+
+---
+
+### [Genetic Mapping Flags a Synovial Fibroblast Candidate in Knee Osteoarthritis](https://news.google.com/rss/articles/CBMiowFBVV95cUxON0E2UjFvakd1dmxiMnc0RF9NMmc1elhkdFI3ZVRuc1BGVmpiWWNYRzhKbU16cWtSWlI3S1hUMmJoVHV2ZW1mdU41emtvQTF2T0RFSDJYdWM5QVhOVUo5bmxlR3cxbU55VWg4R2t2aWxsbjN5bXEybjI1ek1TSDloRURpdng0UmI2RHAxeEN0XzYzcUlfeUk1a1dMOUkwSzlJQTQw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxON0E2UjFvakd1dmxiMnc0RF9NMmc1elhkdFI3ZVRuc1BGVmpiWWNYRzhKbU16cWtSWlI3S1hUMmJoVHV2ZW1mdU41emtvQTF2T0RFSDJYdWM5QVhOVUo5bmxlR3cxbU55VWg4R2t2aWxsbjN5bXEybjI1ek1TSDloRURpdng0UmI2RHAxeEN0XzYzcUlfeUk1a1dMOUkwSzlJQTQw?oc=5)
+
+---
+
+### [WNT1’s Effects on Osteoarthritis Shift Across Disease Stages in Mice](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0F6dVlSYzQyX2hHN2dKV1ZaZDBaeDMtYU54TEZoSXlIa3YzZDNtQVJPd09STThfWG1BTldlSUdWN2ZURURMM2pRUkp2NGNBclNOSWUwZ1FMeDRlYmZpYmZRd0FNZnFrYWpTaDUydGViNl9VYUxBM3RtNXJPSFk0dEtDZXJoQzlvZkEwa3NZSjhsU3ZudWN3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0F6dVlSYzQyX2hHN2dKV1ZaZDBaeDMtYU54TEZoSXlIa3YzZDNtQVJPd09STThfWG1BTldlSUdWN2ZURURMM2pRUkp2NGNBclNOSWUwZ1FMeDRlYmZpYmZRd0FNZnFrYWpTaDUydGViNl9VYUxBM3RtNXJPSFk0dEtDZXJoQzlvZkEwa3NZSjhsU3ZudWN3?oc=5)
+
+---
+
+### [Wnt1 Bone-Building Signal Worsened Osteoarthritis in Mice at Later Disease Stages](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkdQMk5pQmxWZU1GWFNmU0N4U1R2eU5ybDdaRjBHalhDUnktVzdzd092RGRDc2Q5RWlvYVlUczVGZ3lERDRZaldYNWJxaFVxUFJiZWgwVmdkMnVxLUxyMEFyeHZVT25RRVlOODVJUllYX1cwNVBIcDkwdXFNeC1Ub0o3WmZvQ3JUS3NaVVRHQWxQdDhGOWdZLTdyQl93aWV3TWNVVnNuZjZWa1k?oc=5)
+
+2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkdQMk5pQmxWZU1GWFNmU0N4U1R2eU5ybDdaRjBHalhDUnktVzdzd092RGRDc2Q5RWlvYVlUczVGZ3lERDRZaldYNWJxaFVxUFJiZWgwVmdkMnVxLUxyMEFyeHZVT25RRVlOODVJUllYX1cwNVBIcDkwdXFNeC1Ub0o3WmZvQ3JUS3NaVVRHQWxQdDhGOWdZLTdyQl93aWV3TWNVVnNuZjZWa1k?oc=5)
+
+---
+
+### [Destroys dementia, inflammation, pain, arthritis, os - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHdRSjlEU0YzZ2c3MlcyMTVhUjlJSlVYWmM3aXlVT3pnQV85bVpIUDI3RU4wV1VwR19pNTNiUThLN1VMcTVBdkgzMVJlZFhfdmNwODVLcHVMdXFXTmQ5eXFVRWc0aUVPcTR1RENhMlJMSHRQRWdGcG1IdW5ZU213QTNTbG1yRlBic1FROVAxMjd5aTRuQklQT1FKV1QtSnVIUUQ3TGlNajh4d045S2M1bnVQSE5EZDFHeUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHdRSjlEU0YzZ2c3MlcyMTVhUjlJSlVYWmM3aXlVT3pnQV85bVpIUDI3RU4wV1VwR19pNTNiUThLN1VMcTVBdkgzMVJlZFhfdmNwODVLcHVMdXFXTmQ5eXFVRWc0aUVPcTR1RENhMlJMSHRQRWdGcG1IdW5ZU213QTNTbG1yRlBic1FROVAxMjd5aTRuQklQT1FKV1QtSnVIUUQ3TGlNajh4d045S2M1bnVQSE5EZDFHeUE?oc=5)
+
+---
 
 ### [Adverse Childhood Experiences Linked to Self-Reported Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
 
@@ -461,86 +541,6 @@ Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMijwFBVV95cU
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5)
-
----
-
-### [sNDA filed for roflumilast foam in psoriasis for children aged 2-11 - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJWM2RkMFFScVBEQmxhYzlyRHI5cHRpOF91dmItRVVCTldabjRuRlV5ZDRTSVlpQmdaZEZ3T1hONjhvd2hMbV8zLXIyc2JBZVBSemhmcFNUaGJIbjM4THBhRmtucVF2MTBucXY1MERjNnVCVm1iTEVValhYR0hnbUgwWm9FREIwSUVwTENSMUxPaXJicGYwX2M1M09pbllqdjl2dk5RbkprZFZsWlRBeg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJWM2RkMFFScVBEQmxhYzlyRHI5cHRpOF91dmItRVVCTldabjRuRlV5ZDRTSVlpQmdaZEZ3T1hONjhvd2hMbV8zLXIyc2JBZVBSemhmcFNUaGJIbjM4THBhRmtucVF2MTBucXY1MERjNnVCVm1iTEVValhYR0hnbUgwWm9FREIwSUVwTENSMUxPaXJicGYwX2M1M09pbllqdjl2dk5RbkprZFZsWlRBeg?oc=5)
-
----
-
-### [How to Protect Your Vision From Atopic Dermatitis Eye Complications - Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUYyY3o1cmYwTFlkLThmampqV2pDOEZiSlhva2w3UVZTLVhmWGtuUWpjdldQcENBM0Q0ZVdTSVIwdWZ4TlFaa1VSX3BwVTJNYzAwVTA5Mkh4enh0M1lKS3hoV24yakhjNnl5bV9ldlhVWlczanQ2akJ4V1o3OGFRNDhFbw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
-
-Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUYyY3o1cmYwTFlkLThmampqV2pDOEZiSlhva2w3UVZTLVhmWGtuUWpjdldQcENBM0Q0ZVdTSVIwdWZ4TlFaa1VSX3BwVTJNYzAwVTA5Mkh4enh0M1lKS3hoV24yakhjNnl5bV9ldlhVWlczanQ2akJ4V1o3OGFRNDhFbw?oc=5)
-
----
-
-### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxQN01mTWVhQnFlV0VzVGpvVVROd1ZtZ1hHTHVKcEJKamMxWUdKajJUcW56ak44S3B2eDFIWUV1MkFIUk5BWXpURGg5a1lhcFFMY3NRZHVHUmhtdllxOFBfN3RWS3VwTU13M1Z0NWg2XzN6RTZEYW5xLWlEX2JXMHg1MEt3SVFzbkdEZ0Rvc1hDZkQybFhtLUxPOGlxaTJhc3hnVW1VbFZQM2ZCbzM2WWZKemFBUzItWDdrSXFMbHBsNzFWV19oM0dQa1BVbDBGSk15WkVCTENYRTFLTjFhamNtQldQUXBCN0ZyelNNT1pXdDBFdGJNTGxoUW9uWXh3X1FldnkxbFFEZ0JOOXV0YWR2cV9TN3N1UkE?oc=5)
-
----
-
-### [Individualizing Atopic Dermatitis Treatment Across Age Groups - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktSRFVzLUR1RmZEbWIzSUdwOTh6Yk9OWkQ4TmJFNEpyVDlONEcxM2tNNDdBcUJFQTJKaG5SeGR5SHN5SWJWUHphbHNEVHpJMVZJeGZnS0lxbklJVUZpZXRuajE1NnZDVnFPSzViWVI3UHktU3JZeXY5MzZfdWxoQWFac2lxV3locU1FY3lvWE9vTXhJdDFIaDBlYkFYSGJ0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktSRFVzLUR1RmZEbWIzSUdwOTh6Yk9OWkQ4TmJFNEpyVDlONEcxM2tNNDdBcUJFQTJKaG5SeGR5SHN5SWJWUHphbHNEVHpJMVZJeGZnS0lxbklJVUZpZXRuajE1NnZDVnFPSzViWVI3UHktU3JZeXY5MzZfdWxoQWFac2lxV3locU1FY3lvWE9vTXhJdDFIaDBlYkFYSGJ0?oc=5)
-
----
-
-### [Single Injection Shows Promise in Reversing Osteoarthritis in Animal Tests](https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3RqTzNPTUt4OGw4dnlHU3h1UUpYcHpSWDhxWS1RaU40bUdBSXV3MG9pSHdKcDZHQmJnSVFxWUU5V3M2NkEwaVRsdTRZZHQzeDFOTWdwdGVTMEs3MGZWWGZwTFZWMGp1TnpxZi0wZzFYSGFhOE9NUkQxVXRJWlRXeElFRVJqU21DdGp1SzJ0aUJlVjNFRm1XUy0tMktuZHBLcEFv?oc=5)
-
-2026-12-21 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3RqTzNPTUt4OGw4dnlHU3h1UUpYcHpSWDhxWS1RaU40bUdBSXV3MG9pSHdKcDZHQmJnSVFxWUU5V3M2NkEwaVRsdTRZZHQzeDFOTWdwdGVTMEs3MGZWWGZwTFZWMGp1TnpxZi0wZzFYSGFhOE9NUkQxVXRJWlRXeElFRVJqU21DdGp1SzJ0aUJlVjNFRm1XUy0tMktuZHBLcEFv?oc=5)
-
----
-
-### [TV Chosun Examines Arthritis Risks and Joint Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWERnOVpmZXQwdHdueTdoY2dyRFVPb1oyR2t0Rk91aF96dktZRllwSXdWbjRUVi1EUnVraVdSQkR4OTBpLUhpbnNTbU45NE9yVDZnaFFrVFNXLVh3bi1hRVpfeFc2dFhSTTYtOHBDc3BydzBjSVVSWDc2ek9ESm1mVjBLRU1oUkRrVU1KSlFn?oc=5)
-
-2026-12-21 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWERnOVpmZXQwdHdueTdoY2dyRFVPb1oyR2t0Rk91aF96dktZRllwSXdWbjRUVi1EUnVraVdSQkR4OTBpLUhpbnNTbU45NE9yVDZnaFFrVFNXLVh3bi1hRVpfeFc2dFhSTTYtOHBDc3BydzBjSVVSWDc2ek9ESm1mVjBLRU1oUkRrVU1KSlFn?oc=5)
-
----
-
-### [Arcutis Files sNDA for Roflumilast Foam in Children Aged 2 to 11 With Psoriasis - The Dermatology Digest](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWVIQzJwVnZfa3FoZVhJdjg3SEdHN2xlUEFDWWlkTTViYWdTS1RBeU9laE9sR2gwQWlZR1I5ckE4QTgyUmhvdU9SV0t5d1NSV2FnUURNMnNoTVUwYmlDdWpvV0FWd3lsLWpnRkl1VEpnU2IzV01qXzhLTFUxdDdmdUl6OUY5SlAwa0JEUFhiT0I0MFh6YWM0VEIyNXpBMHRxYkNfSXAwSVVqQQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWVIQzJwVnZfa3FoZVhJdjg3SEdHN2xlUEFDWWlkTTViYWdTS1RBeU9laE9sR2gwQWlZR1I5ckE4QTgyUmhvdU9SV0t5d1NSV2FnUURNMnNoTVUwYmlDdWpvV0FWd3lsLWpnRkl1VEpnU2IzV01qXzhLTFUxdDdmdUl6OUY5SlAwa0JEUFhiT0I0MFh6YWM0VEIyNXpBMHRxYkNfSXAwSVVqQQ?oc=5) · [HCP Live](https://news.google.com/rss/articles/CBMinwFBVV95cUxONHZxVzFteWFFLVphMjhMXzBVdmRCSjZ4MWFEU2tLaEFJQTlyb0djbWt5RHhoWldPdDNkR05mNmk1U0c1QmJiMW9PWTN0Sk00c2s2aHJIRUtMTnNXaTB3X194cDNkX19mTHQ5cV9oV3FTZ0F4ckVCMDNLdVdiS21IU3FHYTBURzctckJTRm5sRm9JallVNnlYaWVvaVgzck0?oc=5)
-
----
-
-### [Pediatric Psoriasis: Arcutis Files sNDA for Roflumilast Foam Down to Age 2 - Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVE04Y2NPZWlraVY0MkYwS1diRVRaa2dUeHE2ME1MdFluOXIyOTk4cEVhM2tkcDZMbVI4SUVpdW84RmRZWkt1Z1N3SzhXczVZU2JKZHpyaWZ2Y0VqUGxPOTEyOXZxaV83UWFndGhPU00yZEFwZHVNSklOaVlTdWFIR2NkODlJRkV4SUx4SkdIVU42ekpzT0ZPQzVLRlk3M010eTUzcHQ3UQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVE04Y2NPZWlraVY0MkYwS1diRVRaa2dUeHE2ME1MdFluOXIyOTk4cEVhM2tkcDZMbVI4SUVpdW84RmRZWkt1Z1N3SzhXczVZU2JKZHpyaWZ2Y0VqUGxPOTEyOXZxaV83UWFndGhPU00yZEFwZHVNSklOaVlTdWFIR2NkODlJRkV4SUx4SkdIVU42ekpzT0ZPQzVLRlk3M010eTUzcHQ3UQ?oc=5)
 
 ---
 

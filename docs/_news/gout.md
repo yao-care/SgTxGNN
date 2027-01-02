@@ -3,9 +3,9 @@ layout: default
 title: "hyperuricemia (gout) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hyperuricemia (gout). 35 articles, 13 related drugs."
+description: "Health news about hyperuricemia (gout). 34 articles, 13 related drugs."
 permalink: /news/gout/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # hyperuricemia (gout) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about hyperuricemia (gout)?">
-<strong>hyperuricemia (gout)</strong> currently has <strong>35 news articles</strong> and 13 related drugs.
+<strong>hyperuricemia (gout)</strong> currently has <strong>34 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,7 @@ This page brings together the latest health news about “hyperuricemia” and l
 </ul>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [Hyperuricemia is significantly associated with elevated carotid intima-media thickness in adolescents](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
 
@@ -318,14 +318,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2t4R2
 2026-12-04
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRXJkc3hoaXRkaWthTnB3amhTVmFsYndIeFJNTlhtQVlZWERQVEJNTHBfUkN4b0pnLVJUc0VRSHUwdzJiN3ZLbG00TUl1bnpFcThpU29SSGZQUzRFMDl3dUdnM2xQbkE1bnFaZ0FfaUdMVlBMNUhDQnhBbTg2M3FSWVZiWjFFOG4yNzltU0tPNEU4czE5SzFXREVIcEhUR01zRUh6dXRwRzRtUGdvSDJ0czE4cWYwZmhtaDBfUmVHYVdnZGFTaVhaLdIByAFBVV95cUxQRXJkc3hoaXRkaWthTnB3amhTVmFsYndIeFJNTlhtQVlZWERQVEJNTHBfUkN4b0pnLVJUc0VRSHUwdzJiN3ZLbG00TUl1bnpFcThpU29SSGZQUzRFMDl3dUdnM2xQbkE1bnFaZ0FfaUdMVlBMNUhDQnhBbTg2M3FSWVZiWjFFOG4yNzltU0tPNEU4czE5SzFXREVIcEhUR01zRUh6dXRwRzRtUGdvSDJ0czE4cWYwZmhtaDBfUmVHYVdnZGFTaVhaLQ?oc=5)
-
----
-
-### [JD Sports takes Mary Fowler, Gout Gout and a trans-Tasman all-star cast off duty in new Christmas campaign via Andpeople - Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
-
-2026-12-03
-
-Source: [Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
 
 ---
 

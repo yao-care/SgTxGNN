@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flavoxate. 8 predicted indications."
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Flavoxate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Flavoxate?">
-<strong>Flavoxate</strong> currently has <strong>38 news articles</strong>, with 8 predicted indications.
+<strong>Flavoxate</strong> currently has <strong>40 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Flavoxate with the latest he
 <p><a href="{{ '/drugs/flavoxate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (40)
+
+### [Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">peptic ulcer</span>
+
+<span class="news-basis">Link: “peptic ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5)
+
+---
 
 ### [Petition for ADHD education in schools reaches 30k signatures | The Independent - newspaper](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWR5dEdpZjFocVNLUWd0SkJqRmZVZWVyTVRpeHdPY01aNTB4a2MycUlvSUJ5U0dodGVhTEhqWmdDTHZ6TF9YNlRDbDlRMVVBZjZyRmJRZ0RaOW1taFBlTjVxS2ZobmwyMmdtek9mbDZROVVGekFEdjZkeVRiSHlWNXVlM0FrS0FNWGNaV2tTOUw1M1lYbW1Xb2lHazFweHlFaDlnVFFtSnJtc3FkZ3VueTZKUHd6dmJRancw?oc=5)
 
@@ -59,6 +69,16 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWR5dEdpZ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5) · [The Independent](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElPR1FqWGhBaUZSRHBmb0FxNUVhZXAyWWRSd0VVeTBlWXltX1NISUFiTmY4TWIxS3JLdTJIbHJsaEgxckJ0eFNSXzFiU0JFdnpac2huOUtYYm9kME84d0o2SVBEeVltLWg2aUVDLXNQN3VwOXRjZHl5ckZ1SmhpOEs1TENKT2JiUGRFN1R1U1B5U2RlbmpiMWFlNEYzM1JiSjdhWTZJS3JERlk?oc=5)
+
+---
+
+### [Large Genetic Study Maps Duodenal Ulcer Risk, With Caveats](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">duodenal ulcer</span>
+
+<span class="news-basis">Link: “duodenal ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5)
 
 ---
 

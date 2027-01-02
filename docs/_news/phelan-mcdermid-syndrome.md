@@ -3,9 +3,9 @@ layout: default
 title: "phelan-mcdermid syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about phelan-mcdermid syndrome. 2 articles, 2 related drugs."
+description: "Health news about phelan-mcdermid syndrome. 3 articles, 2 related drugs."
 permalink: /news/phelan-mcdermid-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2027-01-02
 ---
 
 # phelan-mcdermid syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about phelan-mcdermid syndrome?">
-<strong>phelan-mcdermid syndrome</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>phelan-mcdermid syndrome</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “phelan-mcdermid syndro
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Phelan-McDermid syndrome may be more common than previously indicated](https://news.google.com/rss/articles/CBMiogFBVV95cUxONTZscm9WZDR5TldHaW1DWUlfZ0RHcE5Vc0oycjVja1lLOVZGN0VyLURrbFRGME9ZMVB5MUE0eXdwaTFsODVBQk8ycTgtM25HSmIwUjVYajdrS3JhQ2JhenFEZjhyQXV6NS15aUFJYl85Y1YzODRJRW5EUE9iWXRHUlFTeXhoM3BhX1RwWGxJWFYyQm9kRWxYNVE0NEpLbmxMNnfSAacBQVVfeXFMTTY0Y1UxbUg3eS0yYndDMHpxdDc2X3hoYTFacE1QME9zTmdLY2xIdHpEcElmcGQ0WTR6ZW8tMkI3Yk1SRDZWUDFOai1Va054QzRmU1I3WVhQeDA4eHJjXzRJd1pmM0lXc0VrOWFsZmNURkFjU0QxSVhJMUZJbVpSbE9ZRHViaVdURXlhekhsSEtFRGVVMXYySU8zcTVDLXZ1cnduWWZYYkU?oc=5)
+
+2027-01-02
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiogFBVV95cUxONTZscm9WZDR5TldHaW1DWUlfZ0RHcE5Vc0oycjVja1lLOVZGN0VyLURrbFRGME9ZMVB5MUE0eXdwaTFsODVBQk8ycTgtM25HSmIwUjVYajdrS3JhQ2JhenFEZjhyQXV6NS15aUFJYl85Y1YzODRJRW5EUE9iWXRHUlFTeXhoM3BhX1RwWGxJWFYyQm9kRWxYNVE0NEpLbmxMNnfSAacBQVVfeXFMTTY0Y1UxbUg3eS0yYndDMHpxdDc2X3hoYTFacE1QME9zTmdLY2xIdHpEcElmcGQ0WTR6ZW8tMkI3Yk1SRDZWUDFOai1Va054QzRmU1I3WVhQeDA4eHJjXzRJd1pmM0lXc0VrOWFsZmNURkFjU0QxSVhJMUZJbVpSbE9ZRHViaVdURXlhekhsSEtFRGVVMXYySU8zcTVDLXZ1cnduWWZYYkU?oc=5)
+
+---
 
 ### [From Regression to Revelation: SHANK3-related Phelan-McDermid Syndrome Presenting as Lennox-Gastaut Syndrome (P3-8.008) - Neurology® Journals](https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTW5BVkFHWE9jVEZPdHdOSkJlb2VVb05UMXRpOEl1YUlfd094ZkVRaDU4QVlLWjRjR1d5WUV1NmZnVk5na2x4eUlHdnNjN3gtUnlycy1rR0RSWjdWTlhRNG5yLVpLWFJ3Tmd2Vkxvbw?oc=5)
 

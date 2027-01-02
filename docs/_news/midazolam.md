@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midazolam. 1 predicted indications."
 permalink: /news/midazolam/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Midazolam News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>43 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>42 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (42)
 
 ### [Virtual reality may ease anxiety during lung cancer chemotherapy | Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
 
@@ -470,16 +470,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [citybuzz -](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUGVkanVfVk1pWUVrUVViYkJEdG9oMHMxNjc0cE5RTjZKZDdkSXdtZ2wxZXVaSFZWWWVwYWZ5R2xDelNhVFVRTWZHNWdNcDdobEYzWlBINkI2ZFlVLUlnZzc3Y3RCRzRjRkZLRUpmdmxWTE5HbVVXZzFaSVRMajhpci13RFhoMktfMEVGWVVDajFYTVFNaWJzbFJiTWQ2STl3U2wyS25JX09wOHNoNzdBYzdJMTZrRnY3ci1zMkU2R2psbF9wMGQydXFPVEJ0TmVnb0ppNw?oc=5)
-
----
-
-### [Rising Psychological Risk Factor May Fuel Young Adult Anxiety - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMTS0tUkRZYnF4bVBDRTc4OS12d2g5c0x0OWVjd2oxTHpubmJIQjBWeFljRnM4Y2NQdzRqY2llVDdPN0tmZGxQTDFZdHNKaUdPc1BEenhyaUFtcnJ4eV8wVmt3V29NZk1KbVRjRkN0UG0xenMtQklwNTk4QmFBUU1GZW5sWlVPbWlF?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMTS0tUkRZYnF4bVBDRTc4OS12d2g5c0x0OWVjd2oxTHpubmJIQjBWeFljRnM4Y2NQdzRqY2llVDdPN0tmZGxQTDFZdHNKaUdPc1BEenhyaUFtcnJ4eV8wVmt3V29NZk1KbVRjRkN0UG0xenMtQklwNTk4QmFBUU1GZW5sWlVPbWlF?oc=5)
 
 ---
 

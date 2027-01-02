@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ethambutol News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>23 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Ichilov: Baby Dies of Suspected Meningococcal Infection](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOXZTS0dFRFNSXzRCTGZSYmlycnJHZjZoZFVCcXN6bUtZVjlzN3l6ckF6UDRXYVBnYmYwMzVYZS1Nb2theGZTTlY4Rk1ySThlblFjcXJkd0xicXp6MnVRSHVBckdDbFFhRzNMSEVzUGhnSHRzWFRwWlByaFQ5LVROdzE1QQ?oc=5)
 
@@ -89,6 +89,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0daaz
 
 ---
 
+### [Recurrent Pneumoperitoneum Without a Demonstrable Perforation: A Diagnostic Dilemma in Suspected Primary Peritonitis](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5)
+
+---
+
 ### [Meningococcal disease: Beware of asymptomatic sources of infection.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUGg3amcxLS16eUhoR2tYLVBHRW40YzVHelJ4SDdkc2NJcWlpSTJONWR3cldYODdvQmdadHZOZWdjWVB4TzFHb0RGMUo3YlFBZm1ZYTRBR0pUV0xpQVRXNGw5c1lDOENsaTNmajVrTHBGZzFaQ0IwZHQtaGZmTDAxWGdJV2VSZw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">meningococcal disease</span>
@@ -96,6 +106,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0daaz
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUGg3amcxLS16eUhoR2tYLVBHRW40YzVHelJ4SDdkc2NJcWlpSTJONWR3cldYODdvQmdadHZOZWdjWVB4TzFHb0RGMUo3YlFBZm1ZYTRBR0pUV0xpQVRXNGw5c1lDOENsaTNmajVrTHBGZzFaQ0IwZHQtaGZmTDAxWGdJV2VSZw?oc=5)
+
+---
+
+### [Pseudomyxoma Peritonei Presenting With Ascites and Bacterial Peritonitis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
 
 ---
 
@@ -256,16 +276,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcXVmSWdYMkhmb
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2xLY2Rpbk5JOVFJVEZHVjMyVHVxcFVnSC1wbmoyOExlSTBlV2ZpbjhBMGV5TTlDNGxRUGJHdzF5c3A4emxuWGlKaW1fZl85V3dCUk84V2plR0dBQnJRSFF1dnJteWs2bzc2ZXlFSVF2MEJib05pS3JNMy1pMnN4TXk1TXhDQzcyZF9oUEJvTDBlSXlEM3RSZFNmanl4Yzgyeml2bVB1RkNOYTdCRW91LXlBdXpmc3dpUm04MklSdzZWT2dUNU54d2UwZE5yYlZkSTZqQ1pDd1ozR0pBRzZ2SlZDZk9mMXRidkE?oc=5)
-
----
-
-### [Rare meningococcal disease case confirmed at Ontario school — Here’s what you need to know - Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
 
 ---
 

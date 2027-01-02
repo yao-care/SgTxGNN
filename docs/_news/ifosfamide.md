@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ifosfamide. 10 predicted indications."
 permalink: /news/ifosfamide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ifosfamide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Three-time breast cancer survivor inspires new Nevada fertility preservation insurance law - Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+---
 
 ### [Finding where breast cancer has spread: AI scans medical records to spot metastatic disease - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSUw3ZjcyZXRSQ19IVG5tNy03VVV5OXdnQ2RYNDNyeXNyemM3Y0s0R2dYdlN3RG4wdlk0SGdzYjM3NTJBcmV0R0U3aXJWSDZRWmo1V3FIM0NBaFVpOGdUVlV1UU5HNktIempUbzRRY0lPNDI0MkZkOGRSSmliSFU?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdE
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOajE0U19xMXNEMUNfaXU3X0x5TkQxdFY5dzFSVnBLdVpUdnRCSHZJSmU1bjRiNzNhcDFvODN2cFNXaVZXWG02SXhqRUNJaEpuaHhROHBxVmdMeGw2MFB3SVNMUHMyWm5aNW9WaW13RVJrUjRqS2ZoUmN3QVZVd2p5YWJIUTZlRzlpenpPS25R?oc=5)
-
----
-
-### [Decoding the mechanism of anti-hormonal resistance: A new treatment direction for advanced breast cancer.](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
 
 ---
 

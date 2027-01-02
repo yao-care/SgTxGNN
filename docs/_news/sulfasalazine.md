@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfasalazine. 8 predicted indications."
 permalink: /news/sulfasalazine/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Sulfasalazine News
@@ -41,6 +41,86 @@ This page combines the AI-predicted indications for Sulfasalazine with the lates
 </div>
 
 ## Related News (50)
+
+### [Changing Your Foot Angle as You Walk May Ease Knee Arthritis, Small Trial Finds - Around Prague](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDgxRjhxQkc1dUF5akJWYjJjX2J1YUZnd0dkaDZYZTBrS2h5V24wLWN1U1o3azNQWXZ3N3ZGMFZ4SXN1ampwLXFUUFVEYVE0SDlfSTFnZ01qQXVFUm1iQlBsdFVBTE5WNXNYZWZyX0hsODR5TEtQdzVzNjBBNEtzTVlLUHBnSDhPcHhOY0VraFg0Z1kyYXE3ZlpUaWxJMFFSYTFuRHB0ZDZWRVRER2xkOWstLVBWaGhTd1E?oc=5)
+
+2027-01-02 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDgxRjhxQkc1dUF5akJWYjJjX2J1YUZnd0dkaDZYZTBrS2h5V24wLWN1U1o3azNQWXZ3N3ZGMFZ4SXN1ampwLXFUUFVEYVE0SDlfSTFnZ01qQXVFUm1iQlBsdFVBTE5WNXNYZWZyX0hsODR5TEtQdzVzNjBBNEtzTVlLUHBnSDhPcHhOY0VraFg0Z1kyYXE3ZlpUaWxJMFFSYTFuRHB0ZDZWRVRER2xkOWstLVBWaGhTd1E?oc=5)
+
+---
+
+### [Personalized Walking Adjustments Reduced Pain in a Knee Osteoarthritis Trial](https://news.google.com/rss/articles/CBMirAFBVV95cUxOckxlT0pYemtvTmdzdW1uOVdpdkNnbXU4TGxxY243djZyTjlHUE9NamtkUzFWNVFNbFpKaGZHbExoNEtyZ3NsUnZmVFdUak5SN3VIZjAydlpzRFRiTE1IbW9xM3VDS1FUMlJWLXYyX204WnN1NElJV1hRXzZ5Qmg4WlRmdldJU1hjeUZkUklIbjVyQWRTclJCUGVQSHpkOTh2MHNuVURIcHAzY2p6?oc=5)
+
+2027-01-02 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [dukagjini.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxOckxlT0pYemtvTmdzdW1uOVdpdkNnbXU4TGxxY243djZyTjlHUE9NamtkUzFWNVFNbFpKaGZHbExoNEtyZ3NsUnZmVFdUak5SN3VIZjAydlpzRFRiTE1IbW9xM3VDS1FUMlJWLXYyX204WnN1NElJV1hRXzZ5Qmg4WlRmdldJU1hjeUZkUklIbjVyQWRTclJCUGVQSHpkOTh2MHNuVURIcHAzY2p6?oc=5)
+
+---
+
+### [A Small Change to The Way You Walk Could Help Protect Your Knees From Osteoarthritis, Study Finds](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUF0MUF2bDB4azd4VGJVSE1zbEx6cTdGdVdTVnZpV09vX1haVGl0YVpxalhld1hEbGZmb1hvVWpNUUE0cy0zeUhVZjFpNTFOOHN0N3NaZzRDR2dxTnRKRDlZdzVKbUpwSUFHMGh3QU1oTWhvWFZCdU44MlA4VUd6Um5ibjlTTkMwSmQwMllZcmdubnIxZHd0cUpfMzdORmsxNWFjdXB2OHlGNzY0R1JnNTkycmlKUUNYSFk0MmpOajNqbk0?oc=5)
+
+2027-01-02 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUF0MUF2bDB4azd4VGJVSE1zbEx6cTdGdVdTVnZpV09vX1haVGl0YVpxalhld1hEbGZmb1hvVWpNUUE0cy0zeUhVZjFpNTFOOHN0N3NaZzRDR2dxTnRKRDlZdzVKbUpwSUFHMGh3QU1oTWhvWFZCdU44MlA4VUd6Um5ibjlTTkMwSmQwMllZcmdubnIxZHd0cUpfMzdORmsxNWFjdXB2OHlGNzY0R1JnNTkycmlKUUNYSFk0MmpOajNqbk0?oc=5)
+
+---
+
+### [This Popular Osteoarthritis Drug Was Supposed to Ease Knee Pain. Instead, a Placebo Worked Just as Well](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVHJXdVpSUEZqTG1qaEZwS1dkd3hES2ZPLVpsUC02b3Y4WGJuQ0pMSGw0NWhUbGc1anByNWZVbDNSTFNYWl9pcjlEZFVQQi1NVWpVakVkZkpmQmdFeHc2bE44a1NhREV1anlUZkVxd2l2TGc0ZGdzU1E5dFhGSU4tME95czAwZUhURENkS0tPbThON2RTSmtqT211WDdmcEw5LWZ0OFM3ZDJVTWtnNENwd3o3OA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Inc.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVHJXdVpSUEZqTG1qaEZwS1dkd3hES2ZPLVpsUC02b3Y4WGJuQ0pMSGw0NWhUbGc1anByNWZVbDNSTFNYWl9pcjlEZFVQQi1NVWpVakVkZkpmQmdFeHc2bE44a1NhREV1anlUZkVxd2l2TGc0ZGdzU1E5dFhGSU4tME95czAwZUhURENkS0tPbThON2RTSmtqT211WDdmcEw5LWZ0OFM3ZDJVTWtnNENwd3o3OA?oc=5)
+
+---
+
+### [Genetic Mapping Flags a Synovial Fibroblast Candidate in Knee Osteoarthritis](https://news.google.com/rss/articles/CBMiowFBVV95cUxON0E2UjFvakd1dmxiMnc0RF9NMmc1elhkdFI3ZVRuc1BGVmpiWWNYRzhKbU16cWtSWlI3S1hUMmJoVHV2ZW1mdU41emtvQTF2T0RFSDJYdWM5QVhOVUo5bmxlR3cxbU55VWg4R2t2aWxsbjN5bXEybjI1ek1TSDloRURpdng0UmI2RHAxeEN0XzYzcUlfeUk1a1dMOUkwSzlJQTQw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxON0E2UjFvakd1dmxiMnc0RF9NMmc1elhkdFI3ZVRuc1BGVmpiWWNYRzhKbU16cWtSWlI3S1hUMmJoVHV2ZW1mdU41emtvQTF2T0RFSDJYdWM5QVhOVUo5bmxlR3cxbU55VWg4R2t2aWxsbjN5bXEybjI1ek1TSDloRURpdng0UmI2RHAxeEN0XzYzcUlfeUk1a1dMOUkwSzlJQTQw?oc=5)
+
+---
+
+### [WNT1’s Effects on Osteoarthritis Shift Across Disease Stages in Mice](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0F6dVlSYzQyX2hHN2dKV1ZaZDBaeDMtYU54TEZoSXlIa3YzZDNtQVJPd09STThfWG1BTldlSUdWN2ZURURMM2pRUkp2NGNBclNOSWUwZ1FMeDRlYmZpYmZRd0FNZnFrYWpTaDUydGViNl9VYUxBM3RtNXJPSFk0dEtDZXJoQzlvZkEwa3NZSjhsU3ZudWN3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0F6dVlSYzQyX2hHN2dKV1ZaZDBaeDMtYU54TEZoSXlIa3YzZDNtQVJPd09STThfWG1BTldlSUdWN2ZURURMM2pRUkp2NGNBclNOSWUwZ1FMeDRlYmZpYmZRd0FNZnFrYWpTaDUydGViNl9VYUxBM3RtNXJPSFk0dEtDZXJoQzlvZkEwa3NZSjhsU3ZudWN3?oc=5)
+
+---
+
+### [Wnt1 Bone-Building Signal Worsened Osteoarthritis in Mice at Later Disease Stages](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkdQMk5pQmxWZU1GWFNmU0N4U1R2eU5ybDdaRjBHalhDUnktVzdzd092RGRDc2Q5RWlvYVlUczVGZ3lERDRZaldYNWJxaFVxUFJiZWgwVmdkMnVxLUxyMEFyeHZVT25RRVlOODVJUllYX1cwNVBIcDkwdXFNeC1Ub0o3WmZvQ3JUS3NaVVRHQWxQdDhGOWdZLTdyQl93aWV3TWNVVnNuZjZWa1k?oc=5)
+
+2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkdQMk5pQmxWZU1GWFNmU0N4U1R2eU5ybDdaRjBHalhDUnktVzdzd092RGRDc2Q5RWlvYVlUczVGZ3lERDRZaldYNWJxaFVxUFJiZWgwVmdkMnVxLUxyMEFyeHZVT25RRVlOODVJUllYX1cwNVBIcDkwdXFNeC1Ub0o3WmZvQ3JUS3NaVVRHQWxQdDhGOWdZLTdyQl93aWV3TWNVVnNuZjZWa1k?oc=5)
+
+---
+
+### [Destroys dementia, inflammation, pain, arthritis, os - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHdRSjlEU0YzZ2c3MlcyMTVhUjlJSlVYWmM3aXlVT3pnQV85bVpIUDI3RU4wV1VwR19pNTNiUThLN1VMcTVBdkgzMVJlZFhfdmNwODVLcHVMdXFXTmQ5eXFVRWc0aUVPcTR1RENhMlJMSHRQRWdGcG1IdW5ZU213QTNTbG1yRlBic1FROVAxMjd5aTRuQklQT1FKV1QtSnVIUUQ3TGlNajh4d045S2M1bnVQSE5EZDFHeUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHdRSjlEU0YzZ2c3MlcyMTVhUjlJSlVYWmM3aXlVT3pnQV85bVpIUDI3RU4wV1VwR19pNTNiUThLN1VMcTVBdkgzMVJlZFhfdmNwODVLcHVMdXFXTmQ5eXFVRWc0aUVPcTR1RENhMlJMSHRQRWdGcG1IdW5ZU213QTNTbG1yRlBic1FROVAxMjd5aTRuQklQT1FKV1QtSnVIUUQ3TGlNajh4d045S2M1bnVQSE5EZDFHeUE?oc=5)
+
+---
 
 ### [Adverse Childhood Experiences Linked to Self-Reported Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
 
@@ -459,86 +539,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUx
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2xid1h6S3oyOU9ZY1gtT1VzRGVkbURQODJYZzdLSDZoaVdvdVUwa01VSG1FOU5MOFFxdlU0di10NG9xVW5NaVhiNnNRWC1ETm9kQVJRcGhDQnNISHJNSDFmNjE4RHhEeE5yQkgxN0RMZzA1RnhQVzhNQTdQb0xFNS1WS05NOEVlQU1HSjJNN2RkdUlfNG1GVnNjOA?oc=5)
-
----
-
-### [Osteoarthritis Review Maps Complement’s Two-Sided Role in Joint Damage](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5)
-
----
-
-### [Contoured Inserts Offer No Edge in Midfoot Arthritis](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTJuR294ZjRFczlRTml1N0g0ZjJMZFJ3YlJRUUFyU01sc3o3SUUwanVaaEVVbGM3Y1lKazJlQUhBYjVzWkROQTlfZnlGTDA0MVVPWHFnaU8xaWpENURCSmY3TWNKVUZQQVFyUkZHVzN3MkFqT0doNFQ2RVVtMmt0Q0E2b0pLekRTWkI3VzViY0EzcFFsOEpkdDJnLUN2eDVzTVIzbw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTJuR294ZjRFczlRTml1N0g0ZjJMZFJ3YlJRUUFyU01sc3o3SUUwanVaaEVVbGM3Y1lKazJlQUhBYjVzWkROQTlfZnlGTDA0MVVPWHFnaU8xaWpENURCSmY3TWNKVUZQQVFyUkZHVzN3MkFqT0doNFQ2RVVtMmt0Q0E2b0pLekRTWkI3VzViY0EzcFFsOEpkdDJnLUN2eDVzTVIzbw?oc=5)
-
----
-
-### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
-
-2026-12-17 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
-
----
-
-### [Akkermansia eased cartilage damage in a mouse osteoarthritis study](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2xIRWUwbm9KN0tBeWpqOER1NHlOVDY3NjhSNnJwVE41VzhXMnRRRUZUazFHMjNXa0NUeDA5TGVGTjliZFNrRFRqbDVCcW9SN1QzZnU4cnEzeUo1V0dDeHlZM25XRmo4NXFrM214aEZxZE02TjlyOUdTMXl6WG44SkdJcllqZWdrMWV3RExtYXc2UDBFZ0E?oc=5)
-
-2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2xIRWUwbm9KN0tBeWpqOER1NHlOVDY3NjhSNnJwVE41VzhXMnRRRUZUazFHMjNXa0NUeDA5TGVGTjliZFNrRFRqbDVCcW9SN1QzZnU4cnEzeUo1V0dDeHlZM25XRmo4NXFrM214aEZxZE02TjlyOUdTMXl6WG44SkdJcllqZWdrMWV3RExtYXc2UDBFZ0E?oc=5)
-
----
-
-### [Thinking bone and joint pain due to development, going to the doctor was diagnosed with blood cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVklpVnRxeUJGV0E2TmpiclVKN002eVFOc0FMdWY3TVJEdUR1QXBtMWF3a0MyOFFUeDgwMDE0Qk90NkhBbGRVRjZhNmxQb2dJY2FRNlFlZDdJbTFtOU5BR0lCMmZsY1E0eGwyS1ZDZHFON2JhQnBEdzFaYng5Yy1oTzZRMlpEZTZKNkRXNy1PelVPbXplelhOdlFzbk8zYmozWnhyeXYyZW9ZdzlnZjVfdC1wUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVklpVnRxeUJGV0E2TmpiclVKN002eVFOc0FMdWY3TVJEdUR1QXBtMWF3a0MyOFFUeDgwMDE0Qk90NkhBbGRVRjZhNmxQb2dJY2FRNlFlZDdJbTFtOU5BR0lCMmZsY1E0eGwyS1ZDZHFON2JhQnBEdzFaYng5Yy1oTzZRMlpEZTZKNkRXNy1PelVPbXplelhOdlFzbk8zYmozWnhyeXYyZW9ZdzlnZjVfdC1wUQ?oc=5)
-
----
-
-### [From empiric cell therapy to precision mesenchymal stromal cell and extracellular vesicle therapy for osteoarthritis - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVkg4S1JPcUNoUWdKdDBROEdyeHE1TEEyWk9ZQ1dCSDZ3SDRIWmllZDRad292T1BFSm80aXpVZGtxdndrS1ltNzVtVVZaeTNtdzJLTE9ENFAxS3A2SDRVTnNpMzZHNllYQU13?oc=5)
-
-2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVkg4S1JPcUNoUWdKdDBROEdyeHE1TEEyWk9ZQ1dCSDZ3SDRIWmllZDRad292T1BFSm80aXpVZGtxdndrS1ltNzVtVVZaeTNtdzJLTE9ENFAxS3A2SDRVTnNpMzZHNllYQU13?oc=5)
-
----
-
-### [How massage helps reduce knee pain due to osteoarthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVW1uZDJQQUp1UlZfR0doRGJQQ3NDVEM4RmxvbHJYYm9WM2hXblNwZ2xIbEQ4OTVRSG1jOWFWc2Z5N3NwRThkaWJLTkNLSmxXS19XV1FaSFlHWkdrcDZPMlpCbDI1OTczbmctbVowZVpwbU81Y0lWZEEtZzBZTG8zYzdNRnNWbjZWdWpyZy14VEdsVi1qV0Nad2hsTjU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVW1uZDJQQUp1UlZfR0doRGJQQ3NDVEM4RmxvbHJYYm9WM2hXblNwZ2xIbEQ4OTVRSG1jOWFWc2Z5N3NwRThkaWJLTkNLSmxXS19XV1FaSFlHWkdrcDZPMlpCbDI1OTczbmctbVowZVpwbU81Y0lWZEEtZzBZTG8zYzdNRnNWbjZWdWpyZy14VEdsVi1qV0Nad2hsTjU?oc=5)
-
----
-
-### [Knee osteoarthritis relief at Allendale Acupuncture](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3B4d3ZyMWM3UFcxNngyUm5TNXRIbEJhZlpBdmI0a2FKQUlUSmRQRVlIMUtOZ0lqMWc4VTFmcTF4eVNrRDg3SW5Ec3pINzRVYVRzaGhnN0pKX25QSGFfank1MkUtcndjNzhQSC1meWNfUWtGb0drX1pjUW1OOVJUSGNsU1FYd1V6WTIwZGhTMTl1NUU3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [WOODTV.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3B4d3ZyMWM3UFcxNngyUm5TNXRIbEJhZlpBdmI0a2FKQUlUSmRQRVlIMUtOZ0lqMWc4VTFmcTF4eVNrRDg3SW5Ec3pINzRVYVRzaGhnN0pKX25QSGFfank1MkUtcndjNzhQSC1meWNfUWtGb0drX1pjUW1OOVJUSGNsU1FYd1V6WTIwZGhTMTl1NUU3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sorafenib. 6 predicted indications."
 permalink: /news/sorafenib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Sorafenib News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Sorafenib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Three-time breast cancer survivor inspires new Nevada fertility preservation insurance law - Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+---
 
 ### [Finding where breast cancer has spread: AI scans medical records to spot metastatic disease - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSUw3ZjcyZXRSQ19IVG5tNy03VVV5OXdnQ2RYNDNyeXNyemM3Y0s0R2dYdlN3RG4wdlk0SGdzYjM3NTJBcmV0R0U3aXJWSDZRWmo1V3FIM0NBaFVpOGdUVlV1UU5HNktIempUbzRRY0lPNDI0MkZkOGRSSmliSFU?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbXlGRWY
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5)
-
----
-
-### [Male Breast Cancer: Leone on Endocrine Therapy and the ETHAN Trial - Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
 
 ---
 

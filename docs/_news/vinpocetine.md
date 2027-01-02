@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Vinpocetine News
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0o3aWtvSE5xc1JTVExteTZtbGRUOFBSeEVSNHhtY0M1bjNpSmstenhOSURRMkNuS0RLQ0prUkczSUM1bEVsWnlaNFQ3LWI1UE1FdkJhU2xTQm0zZWEzck83UkFIakpSWHV0dFJfRTBNRXRQclhGd21DeHEta2k5enYtLVpXcVFVeVUwRXB3?oc=5)
+
+---
+
+### [Destroys dementia, inflammation, pain, arthritis, os - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHdRSjlEU0YzZ2c3MlcyMTVhUjlJSlVYWmM3aXlVT3pnQV85bVpIUDI3RU4wV1VwR19pNTNiUThLN1VMcTVBdkgzMVJlZFhfdmNwODVLcHVMdXFXTmQ5eXFVRWc0aUVPcTR1RENhMlJMSHRQRWdGcG1IdW5ZU213QTNTbG1yRlBic1FROVAxMjd5aTRuQklQT1FKV1QtSnVIUUQ3TGlNajh4d045S2M1bnVQSE5EZDFHeUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHdRSjlEU0YzZ2c3MlcyMTVhUjlJSlVYWmM3aXlVT3pnQV85bVpIUDI3RU4wV1VwR19pNTNiUThLN1VMcTVBdkgzMVJlZFhfdmNwODVLcHVMdXFXTmQ5eXFVRWc0aUVPcTR1RENhMlJMSHRQRWdGcG1IdW5ZU213QTNTbG1yRlBic1FROVAxMjd5aTRuQklQT1FKV1QtSnVIUUQ3TGlNajh4d045S2M1bnVQSE5EZDFHeUE?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfNmp
 <span class="news-basis">Link: “smooth brain” → predicted indication “lissencephaly” (L5)</span>
 
 Source: [Bleap](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYUQ4YVlQX3BWMzdKWmN0VUo3eVJ3WEs3N3JFTU0yUC1Ha2psendzcUlqQWVkdUZ2dHlmNF9EYzZ3RU9TZ3ljZm9oT0dhRkdxNjAzeGdsSlZwLXRLRlVIdg?oc=5)
-
----
-
-### [Dementia Risk Elevated After Stroke, With Time-Varying Hazard Ratios - Neurology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUczVWg0Rjc3am5DdnhDdFJ0U3VHMU5veXdDUnJZZXBPeDdhUHRKNmFUbkZzaHY3XzVCZDNkNVRZMC1Tc3FNRTdVZWZ3aVV0Z0FsbnJNUGl0REdXQnlGOWpHdTdncVNtZ280Tkw0aWxoSF8xVi1oU2c4a1lsWkxtM0pVb2dQM29YSVRUekFYSDNxdTlONHZ2c2FqM3BheXEwMzQ0Q2ktSEV3Zw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUczVWg0Rjc3am5DdnhDdFJ0U3VHMU5veXdDUnJZZXBPeDdhUHRKNmFUbkZzaHY3XzVCZDNkNVRZMC1Tc3FNRTdVZWZ3aVV0Z0FsbnJNUGl0REdXQnlGOWpHdTdncVNtZ280Tkw0aWxoSF8xVi1oU2c4a1lsWkxtM0pVb2dQM29YSVRUekFYSDNxdTlONHZ2c2FqM3BheXEwMzQ0Q2ktSEV3Zw?oc=5)
 
 ---
 

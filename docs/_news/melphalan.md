@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Melphalan. 6 predicted indications."
 permalink: /news/melphalan/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Melphalan News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Melphalan with the latest he
 </div>
 
 ## Related News (50)
+
+### [Three-time breast cancer survivor inspires new Nevada fertility preservation insurance law - Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+---
 
 ### [Finding where breast cancer has spread: AI scans medical records to spot metastatic disease - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSUw3ZjcyZXRSQ19IVG5tNy03VVV5OXdnQ2RYNDNyeXNyemM3Y0s0R2dYdlN3RG4wdlk0SGdzYjM3NTJBcmV0R0U3aXJWSDZRWmo1V3FIM0NBaFVpOGdUVlV1UU5HNktIempUbzRRY0lPNDI0MkZkOGRSSmliSFU?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOa
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
-
----
-
-### [England Widens Access to Life-Extending Breast Cancer Drug After Campaign](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmZHdlpqSm1SVUNvNTFWbXF4a2s5WVJGTzU4c3E3SlJTNkNEbXlpOTM0aTRlTnNNazBGZkN3Mjl4Zm1EVlVrTXhfUGUzeW5MdEtEa2NSVFFBY2htZlllQzlrblV2M1p6UTFwaFFtbEUzcWlhNW9Ra2JQSlJSd1Y2cWItZG1odTkwRTg5T0VlZWJBUFFyM3BVNlhkQ3VHbDFpODZhZ0RSMUlJRlJJQUc3YnA3X2FxMFpLejhUdU9GbThOdDYxWGhCLV9B?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bloomberg](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmZHdlpqSm1SVUNvNTFWbXF4a2s5WVJGTzU4c3E3SlJTNkNEbXlpOTM0aTRlTnNNazBGZkN3Mjl4Zm1EVlVrTXhfUGUzeW5MdEtEa2NSVFFBY2htZlllQzlrblV2M1p6UTFwaFFtbEUzcWlhNW9Ra2JQSlJSd1Y2cWItZG1odTkwRTg5T0VlZWJBUFFyM3BVNlhkQ3VHbDFpODZhZ0RSMUlJRlJJQUc3YnA3X2FxMFpLejhUdU9GbThOdDYxWGhCLV9B?oc=5)
 
 ---
 

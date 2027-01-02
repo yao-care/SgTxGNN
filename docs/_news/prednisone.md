@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prednisone. 9 predicted indications."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Prednisone News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 </div>
 
 ## Related News (50)
+
+### [Suspected Autoimmune Encephalitis With Predominant Neuropsychiatric Manifestations in a Young Woman: A Case Report](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlg4U016alFUZkluVms0djhNbUNQWUoyY25XaGxFcEI3RVg5TXhDUjJadFRGVVBDMF9CaHJRWGpyaTg3SVpnckdwUlpqMVNtQWtWOHRjdGgxV1JvbzFsV1ROQ0lSUWhEWUxYQmVDeEpCMHZhdEgyN0NNQk42bURNdDd4azNSbXZfOURmRUhabV8xQWFqbDBOOTlxY0owaHpsdXpJVm9MNm5kX0QwdFNqWkcxUjgwczNCTFljVlMwdTdPNmtocGFQVHRQRmNZUmlvYUtMNWQ1UDgwTjUwa0k4aVFxTEdZSTg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">autoimmune</span>
+
+<span class="news-basis">Link: “autoimmune” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlg4U016alFUZkluVms0djhNbUNQWUoyY25XaGxFcEI3RVg5TXhDUjJadFRGVVBDMF9CaHJRWGpyaTg3SVpnckdwUlpqMVNtQWtWOHRjdGgxV1JvbzFsV1ROQ0lSUWhEWUxYQmVDeEpCMHZhdEgyN0NNQk42bURNdDd4azNSbXZfOURmRUhabV8xQWFqbDBOOTlxY0owaHpsdXpJVm9MNm5kX0QwdFNqWkcxUjgwczNCTFljVlMwdTdPNmtocGFQVHRQRmNZUmlvYUtMNWQ1UDgwTjUwa0k4aVFxTEdZSTg?oc=5)
+
+---
 
 ### [Autoimmune Myositis: Advances and Unmet Needs | Rare Diseases Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
 
@@ -530,16 +540,6 @@ Source: [La Voz de Madrid](https://news.google.com/rss/articles/CBMi2wFBVV95cUxP
 <span class="news-basis">Link: “neurological” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiigJBVV95cUxNZ0t4bG1rSVp0Zm9hc21nTU51RlRsYUVmYlBLdm5kcHR3UWpEZ2tqQ1pXck1raXVfTUY1VDFJY0RValJnWGdDSXd3RTFROWo0NmhFSUZaVU9sZlV6a3Nja3BDcGpmUnV4bnh6VGM2eDZPdXZ5LVotNl83WGt2M0pNR3VCd1pNYXBjZEhQODNNLTJENmx4anBnSzdTT2ZDTGhHUjRoREJrTU9fZHpjT2pGY19TSHkySnRCTTdJMUpLLXF5MkRHbjN3WmtWVUlFQkZ4WUtwQWhZOUhxd3BPdkZ1WDNkLXl6a1g3UXg4TE10VHBqSmduYUFQczVQc0R1VXYwbmFySHFCUVBIUQ?oc=5)
-
----
-
-### [Experimental CAR T Trials Suspended After Patient Dies From Severe Neurological Complications - International Business Times](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MYi1BeGxad0xaTVI1U2VIcUljTjlQb01uSTNkVHlpaEdrOTRITFZjdERsbE5Yb1RlbHlzT0ZOcWNGTlhxUE81aXFjU3JNb3M2N0dNVjlNTGk2b29mNXdfTGVKc1Y?oc=5)
-
-2026-12-18 <span class="news-indication-tag">neurological</span>
-
-<span class="news-basis">Link: “neurological” → original (approved) indication</span>
-
-Source: [International Business Times](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MYi1BeGxad0xaTVI1U2VIcUljTjlQb01uSTNkVHlpaEdrOTRITFZjdERsbE5Yb1RlbHlzT0ZOcWNGTlhxUE81aXFjU3JNb3M2N0dNVjlNTGk2b29mNXdfTGVKc1Y?oc=5)
 
 ---
 

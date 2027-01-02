@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sildenafil. 0 predicted indications."
 permalink: /news/sildenafil/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # Sildenafil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Sildenafil?">
-<strong>Sildenafil</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Sildenafil</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Sildenafil with the latest h
 <p><a href="{{ '/drugs/sildenafil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [FDA Advisory No.2026-1983 || Public Health Warning on the Presence of Sildenafil Citrate in Muscleman Food Supplement for Men](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOEcxUmJsUkFjaW1NcVNMWVhSeFljRjdBbGFNNG1KcEk1NFdzSkVQdU9lekF0Q1lqS3FRMkxSaGcxblBBNDJNd1dlYS1QSGFneTk0aThpRDFLNUh3M1ZkdnpVdFgwdWxPTGZYeFZBNVFlWV9lWG00X19TREtXSEEzbjVEQkNnVng0aVF2THhtV200RC1uX1BrcGJ5NmlYY0lkS1pSVl8yVjFvYVBkWTZQS1ZmUDVUdjJaRWUyYnZ4Q2pycEVUc3FQcmhMRVdOSzhPbGtYaXpvSXpwbnVSWGtF?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Sildenafil</span>
+
+<span class="news-basis">Link: “sildenafil” → the news mentions this drug</span>
+
+Source: [https://www.fda.gov.ph/](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOEcxUmJsUkFjaW1NcVNMWVhSeFljRjdBbGFNNG1KcEk1NFdzSkVQdU9lekF0Q1lqS3FRMkxSaGcxblBBNDJNd1dlYS1QSGFneTk0aThpRDFLNUh3M1ZkdnpVdFgwdWxPTGZYeFZBNVFlWV9lWG00X19TREtXSEEzbjVEQkNnVng0aVF2THhtV200RC1uX1BrcGJ5NmlYY0lkS1pSVl8yVjFvYVBkWTZQS1ZmUDVUdjJaRWUyYnZ4Q2pycEVUc3FQcmhMRVdOSzhPbGtYaXpvSXpwbnVSWGtF?oc=5)
+
+---
 
 ### [Sildenafil for PAH: Pulmonary Arterial Hypertension Review - View UM66xPPFC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
 

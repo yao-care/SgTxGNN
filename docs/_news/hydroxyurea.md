@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Hydroxyurea News
@@ -50,6 +50,26 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMilgFBVV95cUxPLVVaeTk2
 
 ---
 
+### [Three-time breast cancer survivor inspires new Nevada fertility preservation insurance law - Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+---
+
+### [Woman with ovarian cancer has abdominal pain at home, Plant City FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVJ4UExWVmdEQ1NxeUEwTGFYS1F6Q21LRjNNSEtxZ09mMW02eGZmMTNHcG92cWpCZUI5ajJBaFRrSjBYNlZGWFNQQ0E0TFJvc215anB2M2hMNy1EQXhjeTdCMVpWN3pPYlo3QzZSVTZobG4tTGZvZ3NPNFRqX1BaNzJ5TnZEWVE1M2N2dUdrVU5VVFF4dFBXaU5tbHpNY3plZW9xUEU5WHEtcnpua1VGa3FsLVEzQXZEXzZ4MXo1MDhRUXE5SjRPVw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVJ4UExWVmdEQ1NxeUEwTGFYS1F6Q21LRjNNSEtxZ09mMW02eGZmMTNHcG92cWpCZUI5ajJBaFRrSjBYNlZGWFNQQ0E0TFJvc215anB2M2hMNy1EQXhjeTdCMVpWN3pPYlo3QzZSVTZobG4tTGZvZ3NPNFRqX1BaNzJ5TnZEWVE1M2N2dUdrVU5VVFF4dFBXaU5tbHpNY3plZW9xUEU5WHEtcnpua1VGa3FsLVEzQXZEXzZ4MXo1MDhRUXE5SjRPVw?oc=5)
+
+---
+
 ### [Former FBI Agent John Connolly Dies at 86 After Melanoma Battle](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWFFN2NEZ3ZxUzlEN1pDWkNqdHQ5dklKNkVsZUZtUnR2aUwxTWJUV0lCR09SZzZPUUoxR1Q4MThzS0VELWRxY3NpUnF6LW0wZ29adE5VTjBucEhpRHN1YUFVY3ZKZ2JwVkdtSnAwRHVxYXBjVXllWkIyZ1ctd09ibzBSRS1lb1NKZ2h5b2E0dw?oc=5)
 
 2026-12-31 <span class="news-indication-tag">melanoma</span>
@@ -57,6 +77,16 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMilgFBVV95cUxPLVVaeTk2
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWFFN2NEZ3ZxUzlEN1pDWkNqdHQ5dklKNkVsZUZtUnR2aUwxTWJUV0lCR09SZzZPUUoxR1Q4MThzS0VELWRxY3NpUnF6LW0wZ29adE5VTjBucEhpRHN1YUFVY3ZKZ2JwVkdtSnAwRHVxYXBjVXllWkIyZ1ctd09ibzBSRS1lb1NKZ2h5b2E0dw?oc=5)
+
+---
+
+### [Dermatomyositis Relapse Led to Detection of Ovarian Cancer in One Case](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWRoQWlucXFuWXRJdTRYNkU1VkhQTjJ6OXlza3RXNjh5YWdsdlY1QUZfMzBlZ2U0NVkxMWRkV0lOM3V1MERYSVR4MzRUX21JUnVHWE10aElyY3pySUE3WjAzVE9vUTVIVzRyaXkyVzRidWtIdzdFcFhjbzVGSE5ZbU15bmdYeWZaUWJzU19ucWV2UXlRempHaHppQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWRoQWlucXFuWXRJdTRYNkU1VkhQTjJ6OXlza3RXNjh5YWdsdlY1QUZfMzBlZ2U0NVkxMWRkV0lOM3V1MERYSVR4MzRUX21JUnVHWE10aElyY3pySUE3WjAzVE9vUTVIVzRyaXkyVzRidWtIdzdFcFhjbzVGSE5ZbU15bmdYeWZaUWJzU19ucWV2UXlRempHaHppQQ?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3V
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMHdBR2lLams3a2RLZl8wVW1aT2JWdW5rYVYyX3JXUDh1SWtkNHAwcDNDZHdGN0YxWGVqVktoVS1WWnpCVHVqSlpBay1DcXBZZDFKRnJPY0ZSeGVHNmRaanpqRXF6Z19BZkQ4Z0gwaTJrNlExNWZVZTJFZ20tcFYyNGE4VGhHUGJLU2otWF9iYmRlRm1PMWpUbkZPUTNCb2ZXRWJXdjkwMU9JZWt4ZFh0dUdFdmFBckNfTFBEM3J2NXp0Ml9RZVE?oc=5)
-
----
-
-### [Can Some People With Metastatic HER2+ Breast Cancer Stop Treatment? - Cure Today](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOEN6ZTZwS0Z3eU9nVm9FUTFnQTFLLWttbHZnNGlxNENncFg2OUZvUFR1b3hrTzRCUlEtWjNoN2RKQVd5MXY5eTFxRnpfLXFZRkZ1SFRCT1ZiR3NHbVo1OE9JTUlWVGVMS1gzVHdWaXVOd19kOUE5a25oSlVLR3F1ZzM2ZGFfcU9ZRWNhTWNMU1NWeWJwNTlOM3Q2OUg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Cure Today](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOEN6ZTZwS0Z3eU9nVm9FUTFnQTFLLWttbHZnNGlxNENncFg2OUZvUFR1b3hrTzRCUlEtWjNoN2RKQVd5MXY5eTFxRnpfLXFZRkZ1SFRCT1ZiR3NHbVo1OE9JTUlWVGVMS1gzVHdWaXVOd19kOUE5a25oSlVLR3F1ZzM2ZGFfcU9ZRWNhTWNMU1NWeWJwNTlOM3Q2OUg?oc=5)
-
----
-
-### [Dermatologists See Promise in AI for Melanoma, With Caveats](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM3FpM1FTUUQtTXpfVktEeVFUUVp0amJIVHAzNnYxcm9feExYQ2NaLVV5OVVoX2o5OE9wOEZuUHFqLXZ0OFBhUEU2NlBrVEFwOEYyV0cwMnV4TmRYTlJQVGplU0VGUHpBSTdpYU5FNWpJOHdNNlpUV0VsaDNpS21QRDF5ZmhLYWt2SGY1WFBQeS1iLVBKcWV2bDB5NVFwcjlMRm43Wi10cmk?oc=5)
-
-2026-12-23 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM3FpM1FTUUQtTXpfVktEeVFUUVp0amJIVHAzNnYxcm9feExYQ2NaLVV5OVVoX2o5OE9wOEZuUHFqLXZ0OFBhUEU2NlBrVEFwOEYyV0cwMnV4TmRYTlJQVGplU0VGUHpBSTdpYU5FNWpJOHdNNlpUV0VsaDNpS21QRDF5ZmhLYWt2SGY1WFBQeS1iLVBKcWV2bDB5NVFwcjlMRm43Wi10cmk?oc=5)
-
----
-
-### [First-Line Treatment Landscape in HR+/HER2– Advanced Breast Cancer](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWxpVDFCUFRWeW1ta1hmbFdMUVlUZ3hCLWVCWHh5c3h4QWtTTmE0TkM3WllfNGFteG50dW9ROFpEOEtCM3JLNTlrMV9sM0hFdzF2S3hVelQxWmJSbTA4VkVmM3BIdDA0TEVFVl9kLW9OaVV5NFdtOUJ0T1ItMzAxUERJOHZjcUsyQnBjdDh2TkhOTXZ6Wkp6MmVMLXNZTmdP?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWxpVDFCUFRWeW1ta1hmbFdMUVlUZ3hCLWVCWHh5c3h4QWtTTmE0TkM3WllfNGFteG50dW9ROFpEOEtCM3JLNTlrMV9sM0hFdzF2S3hVelQxWmJSbTA4VkVmM3BIdDA0TEVFVl9kLW9OaVV5NFdtOUJ0T1ItMzAxUERJOHZjcUsyQnBjdDh2TkhOTXZ6Wkp6MmVMLXNZTmdP?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Cabazitaxel News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 </div>
 
 ## Related News (50)
+
+### [Three-time breast cancer survivor inspires new Nevada fertility preservation insurance law - Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+---
 
 ### [Finding where breast cancer has spread: AI scans medical records to spot metastatic disease - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSUw3ZjcyZXRSQ19IVG5tNy03VVV5OXdnQ2RYNDNyeXNyemM3Y0s0R2dYdlN3RG4wdlk0SGdzYjM3NTJBcmV0R0U3aXJWSDZRWmo1V3FIM0NBaFVpOGdUVlV1UU5HNktIempUbzRRY0lPNDI0MkZkOGRSSmliSFU?oc=5)
 
@@ -531,16 +541,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDJTaGxxVUxQZ
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzNaRTBuWjY0aWZYNW1lZlpFMHczdkw1TnpIbnBPWmJSTkhndFVxeEJhamhIWGh4THBIc2xzX19FMVBTbTlISzhWNGc5SG53UTB5N21YNmE3MmxpSVZpdUpZb19Yb3RRNDliWlhTVlBIQlVkVXUyOXlkUHZFRXBGZlRiRGVHSWVwbVE?oc=5)
-
----
-
-### [Can I Still Have a Baby After Breast Cancer? A San Antonio Expert on Fertility, Treatment and Timing - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTEphUmdTaE1zUldKSFZ5eHFJZHNVbnVhX19FdFliMXJUZk9JWFZta2dfdWpXb0JzMlIwemkwZWRoMnZYbDFPX1lRRnZ1d05zR3FQdk9oZk9taHc5MDRfei1tdzJ5TjFMLXhMNmZ3VXpSRnBqUG82MzF4MUxXRWRLeEVoUTJ2cUw3UkxnanRyTDJnRlBhTHFqUGZjLUlVaEJpczYyQ3BFbnkyUHVyLU1Fa1BGcGJvNXFOWkVLNVlYUWR4aW56bUFYejdFek5oQTJremRmQXRHNUlLbnIxV3ZSZUVZTnEtcDdiaDZNd2F6NA?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTEphUmdTaE1zUldKSFZ5eHFJZHNVbnVhX19FdFliMXJUZk9JWFZta2dfdWpXb0JzMlIwemkwZWRoMnZYbDFPX1lRRnZ1d05zR3FQdk9oZk9taHc5MDRfei1tdzJ5TjFMLXhMNmZ3VXpSRnBqUG82MzF4MUxXRWRLeEVoUTJ2cUw3UkxnanRyTDJnRlBhTHFqUGZjLUlVaEJpczYyQ3BFbnkyUHVyLU1Fa1BGcGJvNXFOWkVLNVlYUWR4aW56bUFYejdFek5oQTJremRmQXRHNUlLbnIxV3ZSZUVZTnEtcDdiaDZNd2F6NA?oc=5)
 
 ---
 

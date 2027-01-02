@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Risperidone. 4 predicted indications."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-20
+last_modified_at: 2027-01-02
 ---
 
 # Risperidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Risperidone?">
-<strong>Risperidone</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
+<strong>Risperidone</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Risperidone with the latest 
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Phelan-McDermid syndrome may be more common than previously indicated](https://news.google.com/rss/articles/CBMiogFBVV95cUxONTZscm9WZDR5TldHaW1DWUlfZ0RHcE5Vc0oycjVja1lLOVZGN0VyLURrbFRGME9ZMVB5MUE0eXdwaTFsODVBQk8ycTgtM25HSmIwUjVYajdrS3JhQ2JhenFEZjhyQXV6NS15aUFJYl85Y1YzODRJRW5EUE9iWXRHUlFTeXhoM3BhX1RwWGxJWFYyQm9kRWxYNVE0NEpLbmxMNnfSAacBQVVfeXFMTTY0Y1UxbUg3eS0yYndDMHpxdDc2X3hoYTFacE1QME9zTmdLY2xIdHpEcElmcGQ0WTR6ZW8tMkI3Yk1SRDZWUDFOai1Va054QzRmU1I3WVhQeDA4eHJjXzRJd1pmM0lXc0VrOWFsZmNURkFjU0QxSVhJMUZJbVpSbE9ZRHViaVdURXlhekhsSEtFRGVVMXYySU8zcTVDLXZ1cnduWWZYYkU?oc=5)
+
+2027-01-02 <span class="news-indication-tag">phelan-mcdermid syndrome</span>
+
+<span class="news-basis">Link: “phelan-mcdermid syndrome” → predicted indication “Phelan-McDermid syndrome” (L5)</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiogFBVV95cUxONTZscm9WZDR5TldHaW1DWUlfZ0RHcE5Vc0oycjVja1lLOVZGN0VyLURrbFRGME9ZMVB5MUE0eXdwaTFsODVBQk8ycTgtM25HSmIwUjVYajdrS3JhQ2JhenFEZjhyQXV6NS15aUFJYl85Y1YzODRJRW5EUE9iWXRHUlFTeXhoM3BhX1RwWGxJWFYyQm9kRWxYNVE0NEpLbmxMNnfSAacBQVVfeXFMTTY0Y1UxbUg3eS0yYndDMHpxdDc2X3hoYTFacE1QME9zTmdLY2xIdHpEcElmcGQ0WTR6ZW8tMkI3Yk1SRDZWUDFOai1Va054QzRmU1I3WVhQeDA4eHJjXzRJd1pmM0lXc0VrOWFsZmNURkFjU0QxSVhJMUZJbVpSbE9ZRHViaVdURXlhekhsSEtFRGVVMXYySU8zcTVDLXZ1cnduWWZYYkU?oc=5)
+
+---
 
 ### [From Regression to Revelation: SHANK3-related Phelan-McDermid Syndrome Presenting as Lennox-Gastaut Syndrome (P3-8.008) - Neurology® Journals](https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTW5BVkFHWE9jVEZPdHdOSkJlb2VVb05UMXRpOEl1YUlfd094ZkVRaDU4QVlLWjRjR1d5WUV1NmZnVk5na2x4eUlHdnNjN3gtUnlycy1rR0RSWjdWTlhRNG5yLVpLWFJ3Tmd2Vkxvbw?oc=5)
 

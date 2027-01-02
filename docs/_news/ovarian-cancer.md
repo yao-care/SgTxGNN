@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 39 articles, 2 related drugs."
+description: "Health news about ovarian cancer. 41 articles, 2 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>39 news articles</strong> and 2 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (39)
+## Related News (41)
 
 ### [Gene expression pattern tied to ovarian cancer recurrence | Newswise](https://news.google.com/rss/articles/CBMilgFBVV95cUxPLVVaeTk2clhmRVJGbWFLYndNT3FRXzhESVhLemV5M0tRdlpUcVI0WUNBUGJwaWpjQnVRSlJMdTBBLWpZMFVDM0lSQndGcXdzVC14eTJBUzQxUjRBSlR6MmtOaUMxQWpyeWlnNEFZMHV6WTM3bjRPX0JKN3dGNU9MXzdRbkQzSnIwbzVnRGh6alRGN2JOYkHSAZYBQVVfeXFMTy1VWnk5NnJYZkVSRm1hS2J3TU9xUV84RElYS3pleTNLUXZaVHFSNFlDQVBicGlqY0J1UUpSTHUwQS1qWTBVQzNJUkJ3RnF3c1QteHkyQVM0MVI0QUpUejJrTmlDMUFqcnlpZzRBWTB1elkzN240T19CSjd3RjVPTF83UW5EM0pyMG81Z0RoempURjdiTmJB?oc=5)
 
 2027-01-01
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMilgFBVV95cUxPLVVaeTk2clhmRVJGbWFLYndNT3FRXzhESVhLemV5M0tRdlpUcVI0WUNBUGJwaWpjQnVRSlJMdTBBLWpZMFVDM0lSQndGcXdzVC14eTJBUzQxUjRBSlR6MmtOaUMxQWpyeWlnNEFZMHV6WTM3bjRPX0JKN3dGNU9MXzdRbkQzSnIwbzVnRGh6alRGN2JOYkHSAZYBQVVfeXFMTy1VWnk5NnJYZkVSRm1hS2J3TU9xUV84RElYS3pleTNLUXZaVHFSNFlDQVBicGlqY0J1UUpSTHUwQS1qWTBVQzNJUkJ3RnF3c1QteHkyQVM0MVI0QUpUejJrTmlDMUFqcnlpZzRBWTB1elkzN240T19CSjd3RjVPTF83UW5EM0pyMG81Z0RoempURjdiTmJB?oc=5)
+
+---
+
+### [Woman with ovarian cancer has abdominal pain at home, Plant City FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVJ4UExWVmdEQ1NxeUEwTGFYS1F6Q21LRjNNSEtxZ09mMW02eGZmMTNHcG92cWpCZUI5ajJBaFRrSjBYNlZGWFNQQ0E0TFJvc215anB2M2hMNy1EQXhjeTdCMVpWN3pPYlo3QzZSVTZobG4tTGZvZ3NPNFRqX1BaNzJ5TnZEWVE1M2N2dUdrVU5VVFF4dFBXaU5tbHpNY3plZW9xUEU5WHEtcnpua1VGa3FsLVEzQXZEXzZ4MXo1MDhRUXE5SjRPVw?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVJ4UExWVmdEQ1NxeUEwTGFYS1F6Q21LRjNNSEtxZ09mMW02eGZmMTNHcG92cWpCZUI5ajJBaFRrSjBYNlZGWFNQQ0E0TFJvc215anB2M2hMNy1EQXhjeTdCMVpWN3pPYlo3QzZSVTZobG4tTGZvZ3NPNFRqX1BaNzJ5TnZEWVE1M2N2dUdrVU5VVFF4dFBXaU5tbHpNY3plZW9xUEU5WHEtcnpua1VGa3FsLVEzQXZEXzZ4MXo1MDhRUXE5SjRPVw?oc=5)
+
+---
+
+### [Dermatomyositis Relapse Led to Detection of Ovarian Cancer in One Case](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWRoQWlucXFuWXRJdTRYNkU1VkhQTjJ6OXlza3RXNjh5YWdsdlY1QUZfMzBlZ2U0NVkxMWRkV0lOM3V1MERYSVR4MzRUX21JUnVHWE10aElyY3pySUE3WjAzVE9vUTVIVzRyaXkyVzRidWtIdzdFcFhjbzVGSE5ZbU15bmdYeWZaUWJzU19ucWV2UXlRempHaHppQQ?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWRoQWlucXFuWXRJdTRYNkU1VkhQTjJ6OXlza3RXNjh5YWdsdlY1QUZfMzBlZ2U0NVkxMWRkV0lOM3V1MERYSVR4MzRUX21JUnVHWE10aElyY3pySUE3WjAzVE9vUTVIVzRyaXkyVzRidWtIdzdFcFhjbzVGSE5ZbU15bmdYeWZaUWJzU19ucWV2UXlRempHaHppQQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "narcolepsy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about narcolepsy. 5 articles, 2 related drugs."
+description: "Health news about narcolepsy. 4 articles, 2 related drugs."
 permalink: /news/narcolepsy/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-02
 ---
 
 # narcolepsy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about narcolepsy?">
-<strong>narcolepsy</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>narcolepsy</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “narcolepsy” and list
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [In A Nutshell Storytelling - Frances Southwick Struggles with Narcolepsy - CBS News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWVIelBmd21yMk1VcGtHTGoyWWxpcFQ3WlhoVWR1elJxa1FSRElEd2xieTN6UTRxYXZKNE1HcHUxekQ0cGpSRW9pRFdfVWgtYmRkb3EycVdxTXlDS0pzbW96RFc0Yzd6U3JxR0tJTjRuWmRQZHVOdWs2ODZId3EwLU5VQ1kzTVlDY3NJOW1iVHh2cFZqNWNUWFRTVTlIMHgyZTBabjVtd0VyS2JvVHEwUFdLOVF0M0FUYzdv?oc=5)
 
@@ -61,14 +61,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc
 2026-12-03
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
-
----
-
-### [Owner Shares What Life Is Like for Dog with Narcolepsy and Cataplexy (Exclusive)](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNW1pdXZXdFZIdkZHNk94cndLN25FTWd0VFBVM01LRndid0pYLVdDSVRQbzdQWElqcFRqTG51YVVQZHlSRXZyMXdIUXdkUTNoZkI0S3QwZ202RkJydGotUFNBRW5BQnBzXzJxSzh3cE1PNkRCUHNUZFhnNzNvVkhvRkI1UTlQb0dqdEZ3S3ZLRjYzZjB0dEt4WkpPRXduSlNjVEUwVUpGWUJ6cjBVMkF2M2JiamhWcmxEMEdzdlhXekh1Q3BSX3hlZVozUkptLWVnQ2lqajRnQWQ5UDg?oc=5)
-
-2026-12-02
-
-Source: [People.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNW1pdXZXdFZIdkZHNk94cndLN25FTWd0VFBVM01LRndid0pYLVdDSVRQbzdQWElqcFRqTG51YVVQZHlSRXZyMXdIUXdkUTNoZkI0S3QwZ202RkJydGotUFNBRW5BQnBzXzJxSzh3cE1PNkRCUHNUZFhnNzNvVkhvRkI1UTlQb0dqdEZ3S3ZLRjYzZjB0dEt4WkpPRXduSlNjVEUwVUpGWUJ6cjBVMkF2M2JiamhWcmxEMEdzdlhXekh1Q3BSX3hlZVozUkptLWVnQ2lqajRnQWQ5UDg?oc=5)
 
 ---
 

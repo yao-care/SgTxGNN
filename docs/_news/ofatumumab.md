@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ofatumumab. 4 predicted indications."
 permalink: /news/ofatumumab/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ofatumumab News
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 
 ### [A positive HPV test does not mean you have cervical cancer. Here's what to know](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-cervical-cancer-risk-6527016)
 
-2027-01-01 <span class="news-indication-tag">cancer</span>
+2027-01-02 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
 
@@ -55,6 +55,16 @@ Source: [CNA](https://www.channelnewsasia.com/lifestyle/women/positive-hpv-test-
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM2RITnI1TnJfbTNhNXRzc25Ya3RDN3hUS1V5TzA1Z2p2NlQyTW05NklGYVhlSFYzdE9MdE9HNUpuSFJyU2ZjaHRiMWM3MUVQSFhwdzBYeW9VWHFaUGRUTzQzR2l4M24zZUFnVWR4WTJ0OEVBUGVUel9vUkNBRmxtcVBncFZtS2RtLWJ4TkxISHZyS2NVZEdIRFNKUjhsWEdtREhURUtsSnNuRWV0MTRVaDRyckszM3NXYWNZVlZad0NVbmtZaVo5cDVqcmtRRzVfRTZzbkJn?oc=5)
+
+---
+
+### [Two Nevada Laws Take Effect Jan. 1 That Could Help Cancer Patients and Identity Theft Victims - Nevada Globe](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMWJseUZyZGR1QXVreU84UjlFdXBVcUZ6Z1ozSkVGQ2RHVHRPakdrTE1mUTNhYnJfd3cxTnpjWkVZN1dOUS0zTjNpZ0pBRk9KS25kOEVfc1JzZHpBLVRkYnZ0OTFEcU9Ub1FYNGpYRHJ3SmdYbzc2ZWpsVVNLR25OQzV2ckRXUzBZeGRLVzR4YXlJX29CVmpJbFIzdUp6a2tjMThBWWotN2JNdDRsLTd1NWZXb19xRzMtcmhtVkFsX1ZrQXg1QWI2dg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [Nevada Globe](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMWJseUZyZGR1QXVreU84UjlFdXBVcUZ6Z1ozSkVGQ2RHVHRPakdrTE1mUTNhYnJfd3cxTnpjWkVZN1dOUS0zTjNpZ0pBRk9KS25kOEVfc1JzZHpBLVRkYnZ0OTFEcU9Ub1FYNGpYRHJ3SmdYbzc2ZWpsVVNLR25OQzV2ckRXUzBZeGRLVzR4YXlJX29CVmpJbFIzdUp6a2tjMThBWWotN2JNdDRsLTd1NWZXb19xRzMtcmhtVkFsX1ZrQXg1QWI2dg?oc=5)
 
 ---
 
@@ -128,6 +138,16 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWWo4VUMw
 
 ---
 
+### [Three-time breast cancer survivor inspires new Nevada fertility preservation insurance law - Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+---
+
 ### [Virtual reality may ease anxiety during lung cancer chemotherapy | Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">anxiety</span>
@@ -165,6 +185,46 @@ Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMilgFBVV95cUxP
 <span class="news-basis">Link: “carcinoma” → predicted indication “follicular lymphoma” (L1)</span>
 
 Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWUJKQmJhV0xnakxXMmNvWlYzNVhjNkNvOVl1TWZaVWJ5QjB4VFdnU21UMWJlQ0VGaWVEQWtwVl9IUWdDWGVjNHM0VlBKWjJTSXNoSkIzd0NQQXEwMWxPeE5leFBoemlTOVl4RjA3QnB2SnFNYkVwYXljRTQ2RTRLLXE2cmFsNWlEY2kw?oc=5)
+
+---
+
+### [Can Trodelvy and Zenddmya Strengthen GILD's Oncology Outlook?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPY292dWE2ZHlhV3JxQzlQRHBUVnp4ZTRSc2UtdE9lckRFTGlFbW1XanN2Q3M0V3BkMmtMd0NQSzF3eXB2ang3WlhFcF9nbFpiRU1zYmxNbnFFdVgxLTVCWU9nQUR5bkxUejdfLThKZGs4LTQxTC16TEo4c0RuN3NRSDRBUkxkWlZtdzlTYXdZN1ZsWVJ0c1Uxa05MOXlqR0VDLTIzeDFLdjFKR01zdG42Q1c0NUtLZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMitgFBVV95cUxPY292dWE2ZHlhV3JxQzlQRHBUVnp4ZTRSc2UtdE9lckRFTGlFbW1XanN2Q3M0V3BkMmtMd0NQSzF3eXB2ang3WlhFcF9nbFpiRU1zYmxNbnFFdVgxLTVCWU9nQUR5bkxUejdfLThKZGs4LTQxTC16TEo4c0RuN3NRSDRBUkxkWlZtdzlTYXdZN1ZsWVJ0c1Uxa05MOXlqR0VDLTIzeDFLdjFKR01zdG42Q1c0NUtLZw?oc=5)
+
+---
+
+### [Gujarat retired Air Force officer fights 9 years for wife's cancer treatment claims, LIC cites 52-hour ru - The Times of India](https://news.google.com/rss/articles/CBMiigNBVV95cUxNRHN0dmdXWnlEdkhOZXVDNmpyQkphLU9TcGNMYkRtM0pwc0YyYnlMbzNtaFFJYjFEZTYtdlpWVDF4eXVncVhYOGFTVXdVcUU2SFU0OXJLU290anlHT19MQ3NpVlJ0Q3RFZXhveTNZT3NFUmxpUmR2ak8zSG4tRENXdHFCZXFIOVl5RU1YakRhMzdKYXJ3YzRtdVZBbUlLcjA0OVhuaHV1YVBSVUhLeTA5VERLODN3T0RUaEt4SHE2SFdEYkxrLU0yVFI4NTNBbGRzTDhYREhFbEtKaGVpTU9fZTNzdVhObU1Jd0NmWkk0bm1vMzM5Qk9JWkFSZXVDMURfM3NzcThoRFBlVkJ3eWVxcWJsZEJJM1pmMEhKWll6dnlNS1B1TlFYZkpSMldUSGhkNzhHTEktZmdtQnFEU1o1Y2R4dmF6NVExMm5fdlFFS2tzenlGdGl5bFNoYkZNdTVtNTJHWDI3VU5XSWQ2U0MwbEdrdTVTM19FMmlOelAtTlNzN2NQd3NTMVVn0gGPA0FVX3lxTE4yOTVWb21fQURyQXlZdlVaUGNYUVFQZTFBWE5Ec1g3Zm1jVFNmTXZKc1B3UWN1VERBMXZmY3NULVJJaTJnRnYtdHpQdThubF83RUpzZFUwNDFfREJOU0ZKNmtuaV9zN0h3Y0JQVmxqY0I5X2hkTUVYS3RabWE0eTZwOVpRZkREalk0Z1c4OTY2NzdqREZPY2JPTHI3aUNYZFdrb2hpdlVLWHo5cHdETXluVDFZUksxOEh3SW5vSnhOVUdSMkhudkt0bXMxblk5N1Bkalh6TUdqaTlpTERKdGpqdnZrckV6RExvRmlFS3l4ckNzN0Z6NGhSeG5sajFGNTJvbG1oZXpoOEpJN1dtajZRMnJIME1fWFFMejhnZndiUDFRY21heVdseFRVTnFGUzZtbEtfSU1aNkFGNUdBOEd3TjZiVTVYakFKZkRWRnBZOExJUHNYLWVuZUpaN0NJRWw4SURtWWlScFRnUTFiUVJJQTh3MVRDN2FMeGJfVlFfa1lIQTVCUkNPc2tqdU5Ydw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiigNBVV95cUxNRHN0dmdXWnlEdkhOZXVDNmpyQkphLU9TcGNMYkRtM0pwc0YyYnlMbzNtaFFJYjFEZTYtdlpWVDF4eXVncVhYOGFTVXdVcUU2SFU0OXJLU290anlHT19MQ3NpVlJ0Q3RFZXhveTNZT3NFUmxpUmR2ak8zSG4tRENXdHFCZXFIOVl5RU1YakRhMzdKYXJ3YzRtdVZBbUlLcjA0OVhuaHV1YVBSVUhLeTA5VERLODN3T0RUaEt4SHE2SFdEYkxrLU0yVFI4NTNBbGRzTDhYREhFbEtKaGVpTU9fZTNzdVhObU1Jd0NmWkk0bm1vMzM5Qk9JWkFSZXVDMURfM3NzcThoRFBlVkJ3eWVxcWJsZEJJM1pmMEhKWll6dnlNS1B1TlFYZkpSMldUSGhkNzhHTEktZmdtQnFEU1o1Y2R4dmF6NVExMm5fdlFFS2tzenlGdGl5bFNoYkZNdTVtNTJHWDI3VU5XSWQ2U0MwbEdrdTVTM19FMmlOelAtTlNzN2NQd3NTMVVn0gGPA0FVX3lxTE4yOTVWb21fQURyQXlZdlVaUGNYUVFQZTFBWE5Ec1g3Zm1jVFNmTXZKc1B3UWN1VERBMXZmY3NULVJJaTJnRnYtdHpQdThubF83RUpzZFUwNDFfREJOU0ZKNmtuaV9zN0h3Y0JQVmxqY0I5X2hkTUVYS3RabWE0eTZwOVpRZkREalk0Z1c4OTY2NzdqREZPY2JPTHI3aUNYZFdrb2hpdlVLWHo5cHdETXluVDFZUksxOEh3SW5vSnhOVUdSMkhudkt0bXMxblk5N1Bkalh6TUdqaTlpTERKdGpqdnZrckV6RExvRmlFS3l4ckNzN0Z6NGhSeG5sajFGNTJvbG1oZXpoOEpJN1dtajZRMnJIME1fWFFMejhnZndiUDFRY21heVdseFRVTnFGUzZtbEtfSU1aNkFGNUdBOEd3TjZiVTVYakFKZkRWRnBZOExJUHNYLWVuZUpaN0NJRWw4SURtWWlScFRnUTFiUVJJQTh3MVRDN2FMeGJfVlFfa1lIQTVCUkNPc2tqdU5Ydw?oc=5)
+
+---
+
+### [Pancreatic Cancer Cases Rise in Korea as Other Cancers Fall - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEFzMDljTVB0c05aNXVWRENsYlRwWjhrOTM4Q2FFdm05Tm5McTRCWE5mZEdKcW1SeElZWXprUlU0RTZzMGpnWWFPS1RraHM2LWxsWE13c25JT0JwaHJKTXNwWWw2VDNnMnNOVl9iUjdBdlp1UVl3Sk1nUHFZNzZNbkpuM0drQlVnODlXX1g5cFFkQU9KY3o2UW45U2tqNnl3T1BZ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEFzMDljTVB0c05aNXVWRENsYlRwWjhrOTM4Q2FFdm05Tm5McTRCWE5mZEdKcW1SeElZWXprUlU0RTZzMGpnWWFPS1RraHM2LWxsWE13c25JT0JwaHJKTXNwWWw2VDNnMnNOVl9iUjdBdlp1UVl3Sk1nUHFZNzZNbkpuM0drQlVnODlXX1g5cFFkQU9KY3o2UW45U2tqNnl3T1BZ?oc=5)
+
+---
+
+### [Woman with ovarian cancer has abdominal pain at home, Plant City FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVJ4UExWVmdEQ1NxeUEwTGFYS1F6Q21LRjNNSEtxZ09mMW02eGZmMTNHcG92cWpCZUI5ajJBaFRrSjBYNlZGWFNQQ0E0TFJvc215anB2M2hMNy1EQXhjeTdCMVpWN3pPYlo3QzZSVTZobG4tTGZvZ3NPNFRqX1BaNzJ5TnZEWVE1M2N2dUdrVU5VVFF4dFBXaU5tbHpNY3plZW9xUEU5WHEtcnpua1VGa3FsLVEzQXZEXzZ4MXo1MDhRUXE5SjRPVw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVJ4UExWVmdEQ1NxeUEwTGFYS1F6Q21LRjNNSEtxZ09mMW02eGZmMTNHcG92cWpCZUI5ajJBaFRrSjBYNlZGWFNQQ0E0TFJvc215anB2M2hMNy1EQXhjeTdCMVpWN3pPYlo3QzZSVTZobG4tTGZvZ3NPNFRqX1BaNzJ5TnZEWVE1M2N2dUdrVU5VVFF4dFBXaU5tbHpNY3plZW9xUEU5WHEtcnpua1VGa3FsLVEzQXZEXzZ4MXo1MDhRUXE5SjRPVw?oc=5)
 
 ---
 
@@ -218,6 +278,16 @@ Source: [Cancer Health](https://news.google.com/rss/articles/CBMiaEFVX3lxTE85czF
 
 ---
 
+### [Savannah rescue founder Jennifer Taylor dies after cancer battle](https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEhmZkdpM2JlclluRnVBUTRORGRuSjVUem45czFncUVtSUpaLV9lWEVjc1BadEpZYkR3NkxfLXh1akgta1pFaGdSU1Y2WVhUTVdaWWNnQXNkbHJrM3p3cThUWmQ0RDFMVFI1MnhrMUdRN1NSS3M2endua0FyeThITEtxN09FbzlOeVFMNzBHUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [WJCL](https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEhmZkdpM2JlclluRnVBUTRORGRuSjVUem45czFncUVtSUpaLV9lWEVjc1BadEpZYkR3NkxfLXh1akgta1pFaGdSU1Y2WVhUTVdaWWNnQXNkbHJrM3p3cThUWmQ0RDFMVFI1MnhrMUdRN1NSS3M2endua0FyeThITEtxN09FbzlOeVFMNzBHUQ?oc=5)
+
+---
+
 ### [Right Gonadal Artery Pseudoaneurysm and Haemorrhagic Occipital Lesion in Metastatic Choriocarcinoma: A Radiological Case Report](https://news.google.com/rss/articles/CBMikgJBVV95cUxQNDAyMGRHalR5V2pGVWpFSmJNXzRHd2VFeGczdmd4bnhhUHYyWlQzanF6STVMWHVLWU9WcHdNMFAtT0dnUk5zU3JSbWtQMGpjZGVHLXVubWVKQXZET0Rjd2JubXZkM3Jia0FSOUlwa2c4OUhScGlKeFBHMlI4VVg2T0tQRVFxUnRnVlJqdURCemdWNTVIZnE1ZnZkWlZVaXg4ZW0xdWtIeEZlSEtEbnJ5Qmx1VUVpSmNLajkwYVdHQjFLYmFkNDZKQ2dTMmxBOEd1OUpnOWZacllkckNadlZsVzcxNU5rTXdGYUw3SnFWTFl3UXcxTUVkWEpycTdwZk1zcDRwZDZxYkRhX0kyMzZJVmZB?oc=5)
 
 2026-12-31 <span class="news-indication-tag">metastatic</span>
@@ -248,6 +318,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV
 
 ---
 
+### [Ovarian Tumor Case Showed Small-Cell Features After Treatment](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2lOai1UcEhfRDlreVYtMXhqZXRfQTJwX2FNRDAwNm1leWwwU1FjVUw5Y0ljX1l4YncxMGYwaGxQTWdjR0tVcGZkMldUUTZMYTRGYUlha2VVd290UnBuSVYwOElYb0ZCdTg2YVY2VEFVT09ScUxPVGZBQUtHWE1LR25BdmJTdWdpd0U4YXB1aw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2lOai1UcEhfRDlreVYtMXhqZXRfQTJwX2FNRDAwNm1leWwwU1FjVUw5Y0ljX1l4YncxMGYwaGxQTWdjR0tVcGZkMldUUTZMYTRGYUlha2VVd290UnBuSVYwOElYb0ZCdTg2YVY2VEFVT09ScUxPVGZBQUtHWE1LR25BdmJTdWdpd0U4YXB1aw?oc=5)
+
+---
+
 ### [Mesenchymal Tumor Cells Linked to Metastasis in Colorectal Cancer](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcEhINUZWSWJNczhKYmI4UWMyZ2pVbnBiZlRaSk5Tamw0NElURU9fR19IUGgzSmNYZjlKdG9JdnFaQmlYWi1hU3dFdWwtdWFnOURQRDdHZXVaRUxGWm9yMzNmZ1B2MnIxSW1WZ3VkekRBRUt4ZWJLYU9oMFE5VlExMHhlNHFaTjNCM0I3S1VrVjhIZkhE?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span>
@@ -255,6 +335,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcEhINUZWSWJNczhKYmI4UWMyZ2pVbnBiZlRaSk5Tamw0NElURU9fR19IUGgzSmNYZjlKdG9JdnFaQmlYWi1hU3dFdWwtdWFnOURQRDdHZXVaRUxGWm9yMzNmZ1B2MnIxSW1WZ3VkekRBRUt4ZWJLYU9oMFE5VlExMHhlNHFaTjNCM0I3S1VrVjhIZkhE?oc=5)
+
+---
+
+### [Dermatomyositis Relapse Led to Detection of Ovarian Cancer in One Case](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWRoQWlucXFuWXRJdTRYNkU1VkhQTjJ6OXlza3RXNjh5YWdsdlY1QUZfMzBlZ2U0NVkxMWRkV0lOM3V1MERYSVR4MzRUX21JUnVHWE10aElyY3pySUE3WjAzVE9vUTVIVzRyaXkyVzRidWtIdzdFcFhjbzVGSE5ZbU15bmdYeWZaUWJzU19ucWV2UXlRempHaHppQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWRoQWlucXFuWXRJdTRYNkU1VkhQTjJ6OXlza3RXNjh5YWdsdlY1QUZfMzBlZ2U0NVkxMWRkV0lOM3V1MERYSVR4MzRUX21JUnVHWE10aElyY3pySUE3WjAzVE9vUTVIVzRyaXkyVzRidWtIdzdFcFhjbzVGSE5ZbU15bmdYeWZaUWJzU19ucWV2UXlRempHaHppQQ?oc=5)
 
 ---
 
@@ -445,96 +535,6 @@ Source: [Tampa Free Press](https://news.google.com/rss/articles/CBMipgFBVV95cUxP
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
 
 Source: [더파마뉴스](https://news.google.com/rss/articles/CBMikgFBVV95cUxQckd6dWw5TE1hM0dJNEN3T1dtc0ZkLVF0R182SGIwWGMwSnR1STRGeXMyNGh4OG1HdEcxVlVObEZraUZibkF0MTM1Z0Q5WWdKWEZqWjNxNFo1em9PMXdGN1hXXzY3T2h5aGZLQjNvRDY2OXFaYzVEbmNnRzhoVi1uaVRIRDMwQWpWMFp5dTVkX09mZw?oc=5)
-
----
-
-### [Isolated humeral metastasis from lymph node-negative transverse colon cancer: a case report and literature review](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWUyNmxLVUszajYtYzB0NFFVZWxoS0F1LTNuTVBOcUdEUE0wSlNmMW1wQkhVTFZvVXFwSXVHTVFRcU9WTUw4TVJBLWlJZ054QzZoY1l2d1BLV1FibzF2VEpWVGlTWDFFSGE1eU5mUmpfV1lYZmw3MW54WndZSm41cGszSHlQMjVYTXMxaTd0TUZuclZMU3F0R2p0aXZHanRwMERVcWtnVTAwSms3TWhjSXlyMlZ1R08yeGVuX1psQ3BpVk5YbVhsUUNadUxhbFRvN2cw?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWUyNmxLVUszajYtYzB0NFFVZWxoS0F1LTNuTVBOcUdEUE0wSlNmMW1wQkhVTFZvVXFwSXVHTVFRcU9WTUw4TVJBLWlJZ054QzZoY1l2d1BLV1FibzF2VEpWVGlTWDFFSGE1eU5mUmpfV1lYZmw3MW54WndZSm41cGszSHlQMjVYTXMxaTd0TUZuclZMU3F0R2p0aXZHanRwMERVcWtnVTAwSms3TWhjSXlyMlZ1R08yeGVuX1psQ3BpVk5YbVhsUUNadUxhbFRvN2cw?oc=5)
-
----
-
-### [Bacteria Acquired in Childhood Could Lead to Stomach Cancer, but an Experimental Vaccine May Prevent It - Discover Magazine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0lpQS05SW94aFk2SmV2VkEzdjZCWVlWQzN6bWc5X3E1Zk9tT1k5MnlrTU9XZXM4b2VubzhYSUVEZC1mSzRyRzJLSlJ0V0k2WUdXT2NuYXhDMHR1NDFzSFdMQVFla2RPNFNHYWdlZzdfMFdfcGp0ajdnYVdiNW5mZWFQY3FoVllraktjekhLclk2QVJldm1ERlVrQlpOZjlJSG5yMlJlbzU1dnRCQ1NYYmprRzhxN1RJZEdneU5RTGp5RlNWeVkxZ1FsS1daSWFtN29qZmhNRlo?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [Discover Magazine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0lpQS05SW94aFk2SmV2VkEzdjZCWVlWQzN6bWc5X3E1Zk9tT1k5MnlrTU9XZXM4b2VubzhYSUVEZC1mSzRyRzJLSlJ0V0k2WUdXT2NuYXhDMHR1NDFzSFdMQVFla2RPNFNHYWdlZzdfMFdfcGp0ajdnYVdiNW5mZWFQY3FoVllraktjekhLclk2QVJldm1ERlVrQlpOZjlJSG5yMlJlbzU1dnRCQ1NYYmprRzhxN1RJZEdneU5RTGp5RlNWeVkxZ1FsS1daSWFtN29qZmhNRlo?oc=5)
-
----
-
-### [New Vaccine With Common Bacteria In Its Crosshairs Could Help In The Fight Against Stomach Cancer](https://news.google.com/rss/articles/CBMiygFBVV95cUxNc3h5d2tzVXZmeGlOak1OeXgzWVNZQ3RuRFZ4amttZzZ2UVlpeWg0OF9yVmJ1ZFZuZzBtNlJxVy12QjdHNzNBWEFyZkVoU1gyR0Rla2p5eGtKVW9OY24wUDdQMVh1Y1MybXk5bGQ2M1FOQmNZQ3NlX1F4NWV6UjZKOU5yWTQ4RkJ6WDB6SC00N0E4Uk1fVjZFbi12ZUkzUzFfSHYtbXAzSDJTeTVaRDBadWpOU0dkaUkzZEc2RjJEY2EyR2xjY1pGZXdn?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [IFLScience](https://news.google.com/rss/articles/CBMiygFBVV95cUxNc3h5d2tzVXZmeGlOak1OeXgzWVNZQ3RuRFZ4amttZzZ2UVlpeWg0OF9yVmJ1ZFZuZzBtNlJxVy12QjdHNzNBWEFyZkVoU1gyR0Rla2p5eGtKVW9OY24wUDdQMVh1Y1MybXk5bGQ2M1FOQmNZQ3NlX1F4NWV6UjZKOU5yWTQ4RkJ6WDB6SC00N0E4Uk1fVjZFbi12ZUkzUzFfSHYtbXAzSDJTeTVaRDBadWpOU0dkaUkzZEc2RjJEY2EyR2xjY1pGZXdn?oc=5)
-
----
-
-### [97% vs 8%: Cancer Survival Rates Depend on Detection Stage](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5)
-
----
-
-### [Man, 67, accused of shooting his mother with stage 4 cancer on Christmas allegedly told partner, ‘Mom is dead,’ then said he shot her - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMipgJBVV95cUxObXprYTNGWGNnclE3ZFNPNktvUjhtb1g0eUd6QTZ0NjFTb0dHaHNHQTFiOTduNmhSOFF6ZndFVXZGemhlYkp5bEdfSHVEcnpxaFhzVXg2NHRWMWFSaGx6VHUzSjl2bnFqRE9icnFNRkdJVHdUX3JqNGc4UVB4bEFvYlBUOTh2dU5GTjNqMmxVbFBOWlA5MklnOFdyaTdHVi1MMGhjYTNCNVk0LVdScFExMkh1SEJJSU9jcmRlSllCSzI1N1RraWFfdWkzeXFHYi1WTmRZdE1RWWZ2NUdxZWxXdVFGcUYzX3NEazRIYXo4NlpzYWdaUC1VOFdScG1FcUFKOHMwRlVybFk2b29YZG5Lemh4aFVvSGlhRWRENl9EV2NYbVJydlE?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1); “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMipgJBVV95cUxObXprYTNGWGNnclE3ZFNPNktvUjhtb1g0eUd6QTZ0NjFTb0dHaHNHQTFiOTduNmhSOFF6ZndFVXZGemhlYkp5bEdfSHVEcnpxaFhzVXg2NHRWMWFSaGx6VHUzSjl2bnFqRE9icnFNRkdJVHdUX3JqNGc4UVB4bEFvYlBUOTh2dU5GTjNqMmxVbFBOWlA5MklnOFdyaTdHVi1MMGhjYTNCNVk0LVdScFExMkh1SEJJSU9jcmRlSllCSzI1N1RraWFfdWkzeXFHYi1WTmRZdE1RWWZ2NUdxZWxXdVFGcUYzX3NEazRIYXo4NlpzYWdaUC1VOFdScG1FcUFKOHMwRlVybFk2b29YZG5Lemh4aFVvSGlhRWRENl9EV2NYbVJydlE?oc=5)
-
----
-
-### [Weighing New Maintenance Options in Small Cell Lung Cancer - Targeted Oncology](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFZPdUNIZHJYQno4OWEyTEYyMHg4QlJqdnlhNHpmMFJfMkdzX01NdzdMZEN5WTRHZWJBVDJNRDdIeDFYUkwtR25LMHZHaEhtdThSMjdYaEZ4bFdFS19Mc0U5MmoweWhfd08xR3hRRTBwQ1VueE9kT25YWUQ5U0hxOGo5ZVVhUmM?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFZPdUNIZHJYQno4OWEyTEYyMHg4QlJqdnlhNHpmMFJfMkdzX01NdzdMZEN5WTRHZWJBVDJNRDdIeDFYUkwtR25LMHZHaEhtdThSMjdYaEZ4bFdFS19Mc0U5MmoweWhfd08xR3hRRTBwQ1VueE9kT25YWUQ5U0hxOGo5ZVVhUmM?oc=5)
-
----
-
-### [Can Preoperative Exercise Reduce Cancer Recurrence? - UVA Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVVh0MmREbm5OTXUwRVV0NzFDU19XUTB0c2hzekJmTWxwbUo3akE3aXhJbExMV2RmZnFBOU9kRGV4ODVvV1J5RmlERnRERVVrM050UWlOWWdPMlN6dG5Qc0FiVHhwd25sRi1vZ2k3MjlTeDBhNlM3eERIQ0YxRFByLXl1MWdIeHZYUkE?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [UVA Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVVh0MmREbm5OTXUwRVV0NzFDU19XUTB0c2hzekJmTWxwbUo3akE3aXhJbExMV2RmZnFBOU9kRGV4ODVvV1J5RmlERnRERVVrM050UWlOWWdPMlN6dG5Qc0FiVHhwd25sRi1vZ2k3MjlTeDBhNlM3eERIQ0YxRFByLXl1MWdIeHZYUkE?oc=5)
-
----
-
-### [Warriors With A Purpose expands cancer outreach in Johannesburg - The Citizen](https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1Rld01MRkFOVjhMaXEyQVdWSERuTXR3M283Zk9kQ2ZhQ3FnRllOYVhGWkprMkpTbW9MOURqRUxxcTEwQXRqRmdoSGVMUUxXanoxT29hUXk0Y2ZkUG90YmwtN3g1RHZ3aENXTmZyTWVHYV9HNGlTZkdGRHVZcTg3ZTVPcm1CX05UaGNMOElEOUYyNzlPazVTbXJlQ0dxV0JOMHo3ZVVta2FYcTFiODlvRg?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1)</span>
-
-Source: [The Citizen](https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1Rld01MRkFOVjhMaXEyQVdWSERuTXR3M283Zk9kQ2ZhQ3FnRllOYVhGWkprMkpTbW9MOURqRUxxcTEwQXRqRmdoSGVMUUxXanoxT29hUXk0Y2ZkUG90YmwtN3g1RHZ3aENXTmZyTWVHYV9HNGlTZkdGRHVZcTg3ZTVPcm1CX05UaGNMOElEOUYyNzlPazVTbXJlQ0dxV0JOMHo3ZVVta2FYcTFiODlvRg?oc=5)
-
----
-
-### [‘Together we fight’: Lincoln Lutheran basketball rallies around coach with Stage 4 cancer](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2NTNUZCN0sySHJ1UEhjZWE2aDYwdndRcmJzbW9hTFNxZFJyWEM1dnlHYXVBWTF3WG9teFhXa0xkVlotUmtnbzB1Njl5eFFhM09HaG1VV3NlXzk1RS1Ka1phQ1ptaUUzNm5VMnlYSUxvM1JoS3JHcWRUb3ljMVZxN1hjOUlmakdZM0NHTTNsZUtnMnpVREVscmk1d2RZajY5VG5JMTdsWkdMT2VZ?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stage 4 cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L1); “stage 4 cancer” → predicted indication “metastatic neoplasm” (L5)</span>
-
-Source: [JournalStar.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2NTNUZCN0sySHJ1UEhjZWE2aDYwdndRcmJzbW9hTFNxZFJyWEM1dnlHYXVBWTF3WG9teFhXa0xkVlotUmtnbzB1Njl5eFFhM09HaG1VV3NlXzk1RS1Ka1phQ1ptaUUzNm5VMnlYSUxvM1JoS3JHcWRUb3ljMVZxN1hjOUlmakdZM0NHTTNsZUtnMnpVREVscmk1d2RZajY5VG5JMTdsWkdMT2VZ?oc=5)
 
 ---
 

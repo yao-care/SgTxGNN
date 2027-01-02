@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludrocortisone. 8 predicted indications."
 permalink: /news/fludrocortisone/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Fludrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>31 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>32 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Surgical removal of a 2.5kg ovarian teratoma from a 14-week pregnant woman.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGU5SjNrSXVJZVRfUkp0Y1BkMDBha3o2UjRaRWtqSFU0UElSUk81dFdiampFcHpaSG9nbXAySmZKWXFXVzFpR2lKamVhTzVIWVZIX2Y1N3hoMURxOUJON1BUTHJlbHEzdk1oaTNwMjBDc3Q3UmtUYmxoVHMyTkVLT3N2M3ZkdEZGS0hv?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ovarian teratoma</span>
+
+<span class="news-basis">Link: “ovarian teratoma” → predicted indication “dermoid cyst of ovary” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGU5SjNrSXVJZVRfUkp0Y1BkMDBha3o2UjRaRWtqSFU0UElSUk81dFdiampFcHpaSG9nbXAySmZKWXFXVzFpR2lKamVhTzVIWVZIX2Y1N3hoMURxOUJON1BUTHJlbHEzdk1oaTNwMjBDc3Q3UmtUYmxoVHMyTkVLT3N2M3ZkdEZGS0hv?oc=5)
+
+---
 
 ### [Johnson & Johnson Acquires Ollin Biosciences to Accelerate Eye Disease Treatments - World Business Outlook](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0I4ZmxzU1BETFN4di1Yai1CM3UwWEtWU3dianJXSjI3V1BTRDRXNFZUYndxRFozazlsa2VjdVBVcGV2SXJ4M3RVVzNFSzcyelpZbU1wZGZGaGRVNmpUQWt6NzJBYS12cXpRWW1GYXlWUkJuNzA5MVlQYUl0dENhVEF2UVJHcTczUUxCejY5LU5mUk1lRkkxcUd2eVVkcU8wZFl2emFYc24xMHdXMjBnbDl6Zw?oc=5)
 

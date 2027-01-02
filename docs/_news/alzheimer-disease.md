@@ -3,9 +3,9 @@ layout: default
 title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 37 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 38 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # dementia (alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
+<strong>dementia (alzheimer disease)</strong> currently has <strong>38 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (37)
+## Related News (38)
 
 ### [SGLT2 Inhibitors Linked to Lower Delirium Hazard in Dementia](https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0o3aWtvSE5xc1JTVExteTZtbGRUOFBSeEVSNHhtY0M1bjNpSmstenhOSURRMkNuS0RLQ0prUkczSUM1bEVsWnlaNFQ3LWI1UE1FdkJhU2xTQm0zZWEzck83UkFIakpSWHV0dFJfRTBNRXRQclhGd21DeHEta2k5enYtLVpXcVFVeVUwRXB3?oc=5)
 
 2026-12-31
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0o3aWtvSE5xc1JTVExteTZtbGRUOFBSeEVSNHhtY0M1bjNpSmstenhOSURRMkNuS0RLQ0prUkczSUM1bEVsWnlaNFQ3LWI1UE1FdkJhU2xTQm0zZWEzck83UkFIakpSWHV0dFJfRTBNRXRQclhGd21DeHEta2k5enYtLVpXcVFVeVUwRXB3?oc=5)
+
+---
+
+### [Destroys dementia, inflammation, pain, arthritis, os - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHdRSjlEU0YzZ2c3MlcyMTVhUjlJSlVYWmM3aXlVT3pnQV85bVpIUDI3RU4wV1VwR19pNTNiUThLN1VMcTVBdkgzMVJlZFhfdmNwODVLcHVMdXFXTmQ5eXFVRWc0aUVPcTR1RENhMlJMSHRQRWdGcG1IdW5ZU213QTNTbG1yRlBic1FROVAxMjd5aTRuQklQT1FKV1QtSnVIUUQ3TGlNajh4d045S2M1bnVQSE5EZDFHeUE?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHdRSjlEU0YzZ2c3MlcyMTVhUjlJSlVYWmM3aXlVT3pnQV85bVpIUDI3RU4wV1VwR19pNTNiUThLN1VMcTVBdkgzMVJlZFhfdmNwODVLcHVMdXFXTmQ5eXFVRWc0aUVPcTR1RENhMlJMSHRQRWdGcG1IdW5ZU213QTNTbG1yRlBic1FROVAxMjd5aTRuQklQT1FKV1QtSnVIUUQ3TGlNajh4d045S2M1bnVQSE5EZDFHeUE?oc=5)
 
 ---
 

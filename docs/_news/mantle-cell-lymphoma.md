@@ -3,9 +3,9 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 8 articles, 3 related drugs."
+description: "Health news about mantle cell lymphoma. 7 articles, 3 related drugs."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # mantle cell lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “mantle cell lymphoma�
 </ul>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Study links chemotherapy plus radiation to longer survival in early mantle cell lymphoma—but cannot prove radiation caused the benefit - Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnVuUUVNN2pRbmtyRWx1clRTU3E1enF3dHFGemhfQWx0VEF0S3pGQjRWa2o5ekl3WXBiTnk4RFdjYUpQelN0NjhmV2NLMmlzcF9rVG1IQ2RSejRabWN3VXlfa21ZMktubXljSUhkRmJ0Nlg5ZUtBcWgyNWNmLUE5cDVxZFpWb1c1bVhqbVRlTFc4WlFDYm9pT3J3?oc=5)
 
@@ -93,14 +93,6 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5
 2026-12-12
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOEgtdEZIMWFtZlhWX2lQb0dGTXBOZ0p2NmNWTGF3SDUtb1RsWmhJdkJrMW9xQWQ1b2U5eTdYbm9BVWJic3BMZlFpLV80LUc3Yzk4VFlfdTNHMFFCRnRjZDk2SVV0VkxsS0RpOG8ycFZxUU12Uk5lNG9rX1JYSF85UGpQRjczaENsNENiNWZJdjJmYklFQ25vT2h5LXMzRmVwcHFBcndwaXF1R1pnd25IY2JleVhTUQ?oc=5)
-
----
-
-### [Imugene (ASX:IMU) Records New Complete Response in Mantle Cell Lymphoma Ahead of ASH 2026 Poster Presentation](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeVc2MXVnNzAtVk00VDFFRE51VnBnRDZCeTFucFRfdnNpa2ZiT19rZ0FDSzJfbThWSjNhWFJTZ2FCOFctRzF0cE9OWEdYY2hCWDVxSV9lR2Z5N2NRWEt5cU1OMmJNSFlPVE5QdDFYb2Fqa3picy1yLXdVeTlWNXg1N3VWX0FidFZEZW52RlpwVV9fNDdGdU13UE8waVh0Z0p0VFVIS0dZWnIzQW93U1l0WjYxekk3aXROVmdEdloxMVppdjBBYVBxLVBHaUV5SXdPcHIwWl9iSnIxOGZ6bmc?oc=5)
-
-2026-12-03
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeVc2MXVnNzAtVk00VDFFRE51VnBnRDZCeTFucFRfdnNpa2ZiT19rZ0FDSzJfbThWSjNhWFJTZ2FCOFctRzF0cE9OWEdYY2hCWDVxSV9lR2Z5N2NRWEt5cU1OMmJNSFlPVE5QdDFYb2Fqa3picy1yLXdVeTlWNXg1N3VWX0FidFZEZW52RlpwVV9fNDdGdU13UE8waVh0Z0p0VFVIS0dZWnIzQW93U1l0WjYxekk3aXROVmdEdloxMVppdjBBYVBxLVBHaUV5SXdPcHIwWl9iSnIxOGZ6bmc?oc=5)
 
 ---
 

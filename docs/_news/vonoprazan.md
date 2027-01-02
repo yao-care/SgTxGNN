@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vonoprazan. 8 predicted indications."
 permalink: /news/vonoprazan/
-last_modified_at: 2026-12-16
+last_modified_at: 2027-01-02
 ---
 
 # Vonoprazan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Vonoprazan?">
-<strong>Vonoprazan</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Vonoprazan</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Vonoprazan with the latest h
 <p><a href="{{ '/drugs/vonoprazan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Characterization of Clinical Profiles of Adults With Acid Peptic Disorders Treated With Vonoprazan: A Multicenter Observational Study](https://news.google.com/rss/articles/CBMigAJBVV95cUxNT0VPbEpkRUEzZEdVTFJOLXVRZjFhMDZRRlBFR3RkemJuUUpGU0xMcndqakNOcW42RnFpVGotUEE5QkppWk9vWGk2NU9aTVZkU19kbnQtNDhTNHNNWDB0NEVROVMyeHI1SmZ4Y2RFdWc5S0E0dWxhZXVzb0ROQXV6dzdmV050V3FGU2huU2JTeFc2V2dQYV9FRUFKcUpRSmNKTTA3T1VjR1RPT1VnVUliTi01WEpGdWZxTHJhc3UyUkFUUHFVbVRYMjJEcUdDZ2EtRTBMbjdPalhSZUNyZVh1RG9jVE43X0tLRjF6MmJwMFhmU1hSUWpyVWJodmdvZUZ0?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Vonoprazan</span>
+
+<span class="news-basis">Link: “vonoprazan” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxNT0VPbEpkRUEzZEdVTFJOLXVRZjFhMDZRRlBFR3RkemJuUUpGU0xMcndqakNOcW42RnFpVGotUEE5QkppWk9vWGk2NU9aTVZkU19kbnQtNDhTNHNNWDB0NEVROVMyeHI1SmZ4Y2RFdWc5S0E0dWxhZXVzb0ROQXV6dzdmV050V3FGU2huU2JTeFc2V2dQYV9FRUFKcUpRSmNKTTA3T1VjR1RPT1VnVUliTi01WEpGdWZxTHJhc3UyUkFUUHFVbVRYMjJEcUdDZ2EtRTBMbjdPalhSZUNyZVh1RG9jVE43X0tLRjF6MmJwMFhmU1hSUWpyVWJodmdvZUZ0?oc=5)
+
+---
 
 ### [Japanese Surveillance Tracks Vonoprazan Use With Low-Dose Aspirin](https://news.google.com/rss/articles/CBMilAFBVV95cUxPdjBBMGg4YlU1bFRjNUpjZ3Z0ZnhpODR4UnhfOG1Jd1pBV2d6bWY3REZiTUgyaGJXaEFZbFFYQjl4QVlUbVJNbE9DbHZ4UGdGYmRCSFpJUFN0b2U0ZUVHdDF1VDc2MG9pS2Q1UXZLNFlnMmNRN1g5TXpvd0QzVTl4R1k3ZmxnWlE4SG9DQUtMNU5weVAx?oc=5)
 
